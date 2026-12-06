@@ -25263,6 +25263,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "publicado": [
@@ -37709,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-45",
       "Artículo 45. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial y cuantía de las pen"
     ]
   ],
   "publicandolos": [
@@ -37971,6 +37989,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-17",
       "Artículo 17. Gestión operativa de las empresas objeto d"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-20",
+      "Artículo 20. Autorización y registro."
     ]
   ],
   "puentes": [
@@ -38809,6 +38833,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-78",
       "Artículo 78. Garantías en la publicidad de medicamentos"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "publicitario": [
@@ -39189,6 +39219,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "puros": [
@@ -39329,6 +39365,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "puritos": [
@@ -40035,6 +40077,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "puntuales": [
@@ -42505,6 +42553,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro de abogados inscritos, información"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "pudo": [
@@ -43329,6 +43383,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Acompañante."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
+      "Artículo sexto. Atribuciones de las Audiencias Provinci"
     ]
   ],
   "publicitadas": [
@@ -44131,6 +44203,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "publiciten": [
@@ -44519,6 +44597,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "puntualmente": [
@@ -44899,6 +44983,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
     ]
   ],
   "puntuaciones": [
@@ -45945,6 +46041,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "pusieren": [
@@ -46059,6 +46167,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-113",
       "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pugna": [
@@ -47071,6 +47185,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "publications": [
@@ -47309,6 +47429,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "purisima": [
@@ -47511,6 +47637,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "pure": [
@@ -48146,6 +48278,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."

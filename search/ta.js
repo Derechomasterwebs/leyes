@@ -4175,6 +4175,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de la Marina Mercante."
     ]
   ],
   "tasa": [
@@ -7857,6 +7863,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "taquillas": [
@@ -8767,6 +8779,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-17",
       "Artículo 17. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "tacita": [
@@ -10133,6 +10151,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-67",
       "Artículo 67. Derechos de los colegiados expedientados."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-21",
+      "Artículo 21. De la presentación y proclamación de candi"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "tablones": [
@@ -12399,6 +12435,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "tabaquica": [
@@ -13081,6 +13129,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "tarifaria": [
@@ -13335,6 +13389,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Comprobaciones e inspecciones de la Comisió"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección General de Transportes por Carre"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "tardar": [
@@ -16699,6 +16765,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "tasador": [
@@ -17075,6 +17147,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-114",
       "Artículo 114. Título de la acción."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "tanques": [
@@ -17671,6 +17749,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "tarjetas": [
@@ -18561,6 +18645,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-43",
+      "Artículo 43. Acreditación de la capacitación profesiona"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "talones": [
@@ -18665,6 +18761,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-41",
       "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "tafia": [
@@ -20393,6 +20507,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tarjeta": [
@@ -24703,6 +24823,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "taximetro": [
@@ -25505,6 +25631,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "tasan": [
@@ -27143,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "taibilla": [
@@ -27745,6 +27883,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "talon": [
@@ -28235,6 +28385,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-20",
       "Artículo 20. Determinación del uso y edificabilidad de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "tarado": [
@@ -28385,6 +28541,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Accesibilidad al público."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-46",
+      "Artículo 46. Recursos administrativos y jurisdiccionale"
     ]
   ],
   "tangones": [
@@ -28405,6 +28567,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tablilla": [
@@ -28577,6 +28745,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-73",
+      "Artículo 73. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-79",
+      "Artículo 79. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -28715,6 +28913,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "tampon": [
@@ -29645,6 +29849,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "tabulado": [
@@ -30451,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Instalación y comprobación del funcionamien"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "taludes": [
@@ -31165,6 +31381,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "talas": [
@@ -31894,6 +32116,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -32883,6 +33111,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "taqu": [
@@ -32931,6 +33171,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ]
+  ],
+  "tabernero": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "tarrega": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

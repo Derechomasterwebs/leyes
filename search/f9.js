@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["f9"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "f97": [
@@ -27,6 +33,12 @@ window.BOE_SEARCH_SHARDS["f9"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "f96": [

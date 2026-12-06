@@ -9663,6 +9663,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Administración del régimen de reaseguro."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión presupuestaria ministerial."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-42",
+      "Artículo 42. Tesorero."
     ]
   ],
   "genere": [
@@ -11511,6 +11523,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones de procedencia."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-54",
+      "Artículo 54. Condiciones para su reconocimiento."
     ]
   ],
   "generar": [
@@ -16827,6 +16845,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "geografico": [
@@ -19063,6 +19087,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "genetica": [
@@ -19947,6 +19989,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "genealogico": [
@@ -23689,6 +23737,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "geolocalizacion": [
@@ -26235,6 +26289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2000-16561",
+      "title1",
+      "articulo-unico-ambito-objetivo",
+      "Artículo único. Ámbito objetivo."
     ]
   ],
   "generada": [
@@ -27667,6 +27727,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-68",
       "Artículo 68. Denominaciones."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-5",
+      "Artículo 5. Especies objeto de la ayuda."
     ]
   ],
   "geotermicos": [
@@ -29184,6 +29250,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-16",
       "Artículo 16. Generaciones de créditos en los Presupuest"
@@ -31181,6 +31271,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Rectificación de deficiencias."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generado": [
@@ -33181,6 +33277,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-58",
       "Artículo 58. Secretaría de las Demarcaciones territoria"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-21",
+      "Artículo 21. De la presentación y proclamación de candi"
     ]
   ],
   "generica": [
@@ -33927,6 +34029,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-48",
       "Artículo 48. Obtención de copias certificadas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-36",
+      "Artículo 36. De la competencia genérica."
     ]
   ],
   "generalmente": [
@@ -40055,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "gestiona": [
@@ -40549,6 +40663,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencia para emitir informes."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geograficamente": [
@@ -41567,6 +41693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Juntas de Expurgo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "gestionaran": [
@@ -42519,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-97",
       "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "genericamente": [
@@ -42895,6 +43033,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "geodesia": [
@@ -42963,6 +43113,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "geografia": [
@@ -43225,6 +43393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "geodesicas": [
@@ -43239,6 +43413,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido, elaboración y difusión."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "geoinformacion": [
@@ -43585,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-22",
       "Artículo 22. Creación y mantenimiento del empleo."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "geologicas": [
@@ -44617,6 +44803,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "generaran": [
@@ -44943,6 +45141,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Destino de los recursos del fondo."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
     ]
   ],
   "generarse": [
@@ -46731,6 +46935,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "articulo-unico-prototipo-racial-de-la-raza-bovina-de-lidia",
+      "Artículo único. Prototipo racial de la raza bovina de l"
     ]
   ],
   "gestionables": [
@@ -49899,6 +50109,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Carreteras."
     ]
   ],
   "geles": [
@@ -49989,6 +50205,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "generalhasta": [
@@ -52101,6 +52323,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Fecha y frecuencia de las inspecciones técn"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-21",
+      "Artículo 21. Autorización para el inicio de la construc"
     ]
   ],
   "gest": [
@@ -52435,6 +52663,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "georreferenciales": [
@@ -52663,6 +52897,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "gestionarian": [
+    [
+      "BOE-A-2000-21833",
+      "title6",
+      "art-20",
+      "Artículo 20. Patrimonio."
     ]
   ]
 };

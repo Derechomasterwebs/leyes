@@ -17367,6 +17367,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "obstaculizar": [
@@ -27641,6 +27653,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Exención de depósitos y cauciones. Costas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "obran": [
@@ -30591,6 +30609,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-17",
+      "Artículo 17. Otorgamiento y renuncia a las ayudas."
     ]
   ],
   "observados": [
@@ -40661,6 +40685,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-12",
       "Artículo 12. Obligaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones y facultades de los inspector"
     ]
   ],
   "obsta": [
@@ -43105,6 +43135,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-15",
+      "Artículo 15. Composición y naturaleza."
     ]
   ],
   "observado": [
@@ -47205,6 +47241,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
     ]
   ],
   "obtenerla": [
@@ -48501,6 +48543,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-12",
+      "Artículo 12. Convocatoria, constitución y régimen de ad"
     ]
   ],
   "observara": [
@@ -50491,6 +50545,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines y funciones del Colegio."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-14",
+      "Artículo 14. De las atribuciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-60",
+      "Artículo 60. Extinción de la responsabilidad disciplina"
     ]
   ],
   "obre": [
@@ -51225,6 +51291,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-28",
       "Artículo 28. Actos inscribibles y depósito de documenta"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
     ]
   ],
   "obstara": [
@@ -52015,6 +52087,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-41",
       "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "objetivamente": [
@@ -52851,6 +52935,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "obtenerlos": [
@@ -56315,6 +56417,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "obtuviere": [
@@ -56645,6 +56753,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-49",
+      "Artículo 49. De los recursos económicos de los Colegios"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-quinto-juzgados-de-menores",
+      "Artículo quinto. Juzgados de Menores."
     ]
   ],
   "obedece": [
@@ -56985,6 +57105,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-9",
       "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "obsoletas": [
@@ -57059,6 +57185,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
     ]
   ],
   "obesidad": [
@@ -59405,6 +59537,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "obste": [
@@ -59925,6 +60069,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Contratación centralizada de servicios de "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
     ]
   ],
   "obtendria": [
@@ -60209,6 +60359,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "obedeciere": [
@@ -63399,6 +63561,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-33",
       "Artículo 33. Principios fundamentales del sistema de va"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-60",
+      "Artículo 60. Modernización y reconversión."
     ]
   ],
   "observacional": [
@@ -63813,6 +63981,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-10",
       "Artículo 10. Criterios de valoración específicos para l"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "obstaculizadas": [
@@ -63943,6 +64117,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-227",
       "Artículo 227. Deber de lealtad."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "observable": [
@@ -64377,6 +64557,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-11",
       "Artículo 11. Pérdida del derecho a la recompensa."
+    ]
+  ],
+  "objetivar": [
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ]
 };

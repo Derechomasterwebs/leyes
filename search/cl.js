@@ -361,6 +361,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Evaluación de los peligros para el medio am"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-23",
+      "Artículo 23. Tramitación y resolución de las solicitude"
     ]
   ],
   "clasificacion": [
@@ -16605,6 +16611,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-56",
       "Artículo 56. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Ayuda al Desarrollo."
     ]
   ],
   "climatica": [
@@ -19467,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "clasificaciones": [
@@ -22793,6 +22811,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-3",
       "Artículo 3. Lista de productos y servicios."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "claro": [
@@ -23485,6 +23515,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de Marca."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "clinicos": [
@@ -28649,6 +28685,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "climaticamente": [
@@ -29711,6 +29753,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "climaticos": [
@@ -31225,6 +31273,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "clausurar": [
@@ -31579,6 +31633,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-47",
       "Artículo 47. Medidas para fomentar un uso eficiente y s"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clausurada": [
@@ -32221,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "claren": [

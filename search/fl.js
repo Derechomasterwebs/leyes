@@ -1161,6 +1161,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
     ]
   ],
   "fletes": [
@@ -1645,6 +1657,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "flote": [
@@ -1803,6 +1833,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-12",
       "Artículo 12. Obligaciones del coordinador de seguridad "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-30",
+      "Artículo 30. Inspección y control de la botadura de buq"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "flujos": [
@@ -4289,6 +4337,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "flora": [
@@ -5101,6 +5155,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "flagrante": [
@@ -7871,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fletadores": [
@@ -7897,6 +7981,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-78",
       "Artículo 78. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
     ]
   ],
   "flete": [
@@ -9151,6 +9241,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluido": [
@@ -10865,6 +10961,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-62",
+      "Artículo 62. Paralización definitiva de buques pesquero"
     ]
   ],
   "flojamente": [
@@ -12187,6 +12289,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "florones": [
@@ -12198,6 +12306,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -12569,6 +12683,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ]
+  ],
+  "fluorescente": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ]
 };

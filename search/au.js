@@ -19519,6 +19519,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "autonomo": [
@@ -32269,6 +32275,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "audiovisual": [
@@ -36713,6 +36725,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-18",
       "Artículo 18. Permisos e interrupciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-20",
+      "Artículo 20. Funcionamiento."
     ]
   ],
   "ausentarse": [
@@ -38611,6 +38629,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la condición de residente."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "audioconferencias": [
@@ -42903,6 +42927,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-12",
       "Artículo 12. De la dependencia, responsabilidad y deber"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-11",
+      "Artículo 11. Número de planes de mejora."
     ]
   ],
   "autobuses": [
@@ -43325,6 +43355,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "autentico": [
@@ -50117,6 +50159,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-6",
       "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-58",
+      "Artículo 58. Programas de construcción, modernización y"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "auditores": [
@@ -52757,6 +52817,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 25/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
     ]
   ],
   "autoconsumo": [
@@ -54041,6 +54125,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las franquicias y exenciones"
     ]
   ],
   "audio": [
@@ -55065,6 +55167,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "autoturismos": [
@@ -55121,6 +55229,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Aplicación del tipo superreducido del Impu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "audible": [
@@ -55251,6 +55371,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Transporte en taxi adaptado."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "auditorios": [
@@ -55825,6 +55957,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-49",
       "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-5",
+      "Artículo 5. Tránsito de animales por centros de concent"
     ]
   ],
   "autorizase": [
@@ -56687,6 +56825,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
     ]
   ],
   "autorizo": [
@@ -57037,6 +57181,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-aprobacion-de-los-estatutos",
       "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-10",
+      "Artículo 10. Veterinarios autorizados."
     ]
   ],
   "ausentado": [
@@ -57421,6 +57577,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Acompañante."
     ]
   ],
   "autotutela": [
@@ -57813,6 +57981,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-65",
       "Artículo 65. Escrutinio."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-74",
+      "Artículo 74. Procedimiento electivo."
     ]
   ],
   "auditiva": [
@@ -58521,6 +58695,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-30",
       "Artículo 30. Inspección."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspección."
     ]
   ],
   "ausente": [
@@ -59123,6 +59303,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-45",
       "Artículo 45. Del Vicesecretario."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-29",
+      "Artículo 29. Del Vicesecretario."
     ]
   ],
   "autoadministre": [
@@ -60124,6 +60310,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-14",
       "Artículo 14. Autorización de los costes de personal de "
@@ -61533,6 +61725,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "autofinanciacion": [
@@ -62465,6 +62663,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-20",
       "Artículo 20. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-7",
+      "Artículo 7. Exenciones."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-7",
+      "Artículo 7. Resolución del procedimiento."
     ]
   ],
   "autocartera": [
@@ -63003,6 +63219,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inversión."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-7",
+      "Artículo 7. Compromisos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "auna": [
@@ -63385,6 +63619,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "aumentarse": [
@@ -63883,6 +64123,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "autorizarlas": [
@@ -64337,6 +64589,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-7",
       "Artículo 7. Propuesta de nivel de retribución de refere"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-86",
+      "Artículo 86. Compañías aéreas titulares de licencias de"
     ]
   ],
   "autoconsumidos": [
@@ -65283,6 +65541,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-26",
       "Artículo 26. La Asamblea General."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-15",
+      "Artículo 15. Composición y naturaleza."
     ]
   ],
   "autoproductores": [
@@ -65857,6 +66121,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-66",
       "Artículo 66. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "autenticos": [
@@ -66295,6 +66577,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de los productos pesqueros."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "aularios": [
@@ -68211,6 +68511,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "automatizadas": [
@@ -68605,6 +68911,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-79",
       "Artículo 79. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
     ]
   ],
   "autoliquidado": [
@@ -68865,6 +69177,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "autoliquidando": [
@@ -71551,6 +71869,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-8",
       "Artículo 8. Autentificación de documentos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
     ]
   ],
   "auditivos": [
@@ -72243,6 +72567,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-12",
+      "Artículo 12. Base de datos del sistema de redes."
     ]
   ],
   "autorreposicion": [
@@ -72851,6 +73181,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Supervisión, inspección y evaluación de la"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-31",
+      "Artículo 31. Del Interventor."
     ]
   ],
   "aumentarlos": [
@@ -72899,6 +73235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "autocaravana": [
@@ -73193,6 +73535,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-43",
       "Artículo 43. Canal presencial o digital alternativo."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones para la colocación del marcado "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "autonomicamente": [
@@ -74189,6 +74561,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-30",
       "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvención para la minoración de anualidad"
     ]
   ],
   "auxilia": [
@@ -74935,6 +75319,46 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Formalidades de la inscripción."
+    ]
+  ],
+  "auxiliables": [
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
+    ]
+  ],
+  "auriles": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "aubarells": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "autorizatorio": [
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-21",
+      "Artículo 21. Autorización para el inicio de la construc"
+    ]
+  ],
+  "autoadhesivas": [
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
     ]
   ]
 };

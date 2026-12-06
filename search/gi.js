@@ -477,6 +477,36 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-1",
+      "Artículo 1. Indemnizaciones relativas a pasajeros."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "girar": [
@@ -641,6 +671,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-24",
       "Artículo 24. La responsabilidad disciplinaria de los ab"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "giros": [
@@ -733,6 +769,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "gitana": [
@@ -1043,6 +1085,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-22",
       "Artículo 22. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "girando": [
@@ -1765,6 +1813,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title9",
       "art-76",
       "Artículo 76. Denegación y concesión de la protección en"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ginecologicas": [
@@ -2035,6 +2089,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "giran": [
@@ -2385,6 +2451,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-20-bis",
       "Artículo 20 bis. Desempeño de cargos académicos en la U"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "gitanas": [
@@ -2815,6 +2887,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-65",
+      "Artículo 65. Resolución de los procedimientos de respon"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "gigahertzios": [
@@ -3079,6 +3169,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "giratorio": [

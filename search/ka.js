@@ -111,6 +111,12 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

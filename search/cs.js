@@ -289,6 +289,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title3",
       "art-6",
       "Artículo 6. Concesión de suplementos de crédito en el p"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "csp": [
@@ -657,6 +663,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2013-de-9-de-diciem",
       "Artículo único. Modificación de la Ley 21/2013, de 9 de"
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-13",
+      "Artículo 13. Autoridades responsables y competencias."
     ]
   ],
   "csrd": [

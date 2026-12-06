@@ -727,6 +727,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "evaluacion": [
@@ -11193,6 +11199,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes para la iniciación de la activ"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "evaluado": [
@@ -13939,6 +13963,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación sanitaria de riesgos por emision"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de distribución."
     ]
   ],
   "evaluaran": [
@@ -14553,6 +14583,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-20",
+      "Artículo 20. Sistema de vigilancia."
     ]
   ],
   "evaluaciones": [
@@ -16551,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-27",
+      "Artículo 27. Grado de llenado."
     ]
   ],
   "evita": [
@@ -17551,6 +17593,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-14",
       "Artículo 14. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y ámbito del Consejo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "evaluadas": [
@@ -19055,6 +19109,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "evaporada": [
@@ -19093,6 +19153,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "evaluados": [
@@ -20175,6 +20241,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-62",
       "Artículo 62. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "eviten": [
@@ -23195,6 +23267,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. De la ordenación del ejercicio y la activi"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes de los colegiados."
     ]
   ],
   "evacuen": [
@@ -24057,6 +24135,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "evitan": [
@@ -24453,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-106",
       "Artículo 106. Ingresos ordinarios y extraordinarios."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
     ]
   ],
   "evitados": [
@@ -25377,6 +25467,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas ulteriores."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "eventualidad": [

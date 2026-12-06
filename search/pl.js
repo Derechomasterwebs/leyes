@@ -16917,6 +16917,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. El Presidente del Gobierno."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "planteadas": [
@@ -19443,6 +19455,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2001-10249",
+      "title1",
+      "art-5",
+      "Artículo 5. Puestos de trabajo y empleos excluidos."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title7",
+      "art-29",
+      "Artículo 29. Becarios."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "plantee": [
@@ -21487,6 +21517,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "planteada": [
@@ -24559,6 +24595,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-52",
       "Artículo 52. Ejercicio profesional y colegiación."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-81",
+      "Artículo 81. Del Secretario general del Consejo General"
     ]
   ],
   "plenaria": [
@@ -25191,6 +25233,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "plenas": [
@@ -25795,6 +25849,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido y principios."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
     ]
   ],
   "plen": [
@@ -30247,6 +30307,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "platino": [
@@ -30333,6 +30405,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-79",
       "Artículo 79. Adaptación de la Ley del Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "plomo": [
@@ -30731,6 +30809,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Preparación de muestras y métodos de anális"
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-1",
+      "Artículo 1. Prohibición."
     ]
   ],
   "plasticos": [
@@ -31867,6 +31951,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-41",
       "Artículo 41. Depósito de las Laureadas y Medallas Milit"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-11",
+      "Artículo 11. Placas de los vagones cisterna y contenedo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las franquicias y exenciones"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos de circulación."
     ]
   ],
   "plastico": [
@@ -33559,6 +33667,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
     ]
   ],
   "plantaciones": [
@@ -35773,6 +35893,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "planchas": [
@@ -35811,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plasticas": [
@@ -37117,6 +37261,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-56",
+      "Artículo 56. De la reclamación judicial de honorarios."
     ]
   ],
   "placa": [
@@ -39725,6 +39875,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-85",
       "Artículo 85. Causas de separación y nulidad."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "plural": [
@@ -40101,6 +40269,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la no celebración de las sesione"
     ]
   ],
   "plenarios": [
@@ -40163,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "plurianualidad": [
@@ -43291,6 +43471,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Apilamiento temporal de estiércoles, produc"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de las explotaciones."
     ]
   ],
   "planificaran": [
@@ -44769,6 +44955,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Ensayos de pre y postcontrol."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "plaga": [
@@ -45179,6 +45371,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "plantea": [
@@ -45485,6 +45683,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "plumas": [
@@ -46459,6 +46663,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "pluviometrica": [
@@ -47233,6 +47443,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
     ]
   ],
   "plioceno": [
@@ -47675,6 +47897,22 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "playeros": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "plurideficientes": [
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ]
 };

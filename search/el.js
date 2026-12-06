@@ -6471,6 +6471,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-113",
       "Artículo 113. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-45",
+      "Artículo 45. Elección de cargos colegiados."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-74",
+      "Artículo 74. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "elaborando": [
@@ -10533,6 +10563,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-16",
       "Artículo 16. Competencias del Consejo de Administración"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "elaboraran": [
@@ -25881,6 +25917,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Directrices generales. Ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-12",
+      "Artículo 12. Responsabilidad de los inspectores y subin"
     ]
   ],
   "elegir": [
@@ -33383,6 +33425,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "elige": [
@@ -34305,6 +34359,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen de funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-48",
+      "Artículo 48. Órganos representativos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-23",
+      "Artículo 23. De la proclamación de electos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-24",
+      "Artículo 24. De la constitución de la Junta Directiva."
     ]
   ],
   "electronicamente": [
@@ -37573,6 +37651,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-140",
       "Artículo 140. Vacantes en los Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "els": [
@@ -37757,6 +37841,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición de la comisión negociadora."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
     ]
   ],
   "eligen": [
@@ -39587,6 +39677,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-17",
       "Artículo 17. Aplicación de Remanentes de Tesorería en e"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-18",
+      "Artículo 18. Aplicación de remanentes de tesorería en e"
     ]
   ],
   "eleven": [
@@ -39757,6 +39859,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-119",
       "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "elegible": [
@@ -41051,6 +41159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-55",
+      "Artículo 55. Presupuestos."
     ]
   ],
   "elevado": [
@@ -42353,6 +42467,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Materias de enseñanza."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "electivos": [
@@ -42859,6 +42979,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-16",
+      "Artículo 16. Atribuciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 53/1984, de 26 de d"
     ]
   ],
   "elaborarlo": [
@@ -46533,6 +46671,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-5",
+      "Artículo 5. Estipulación sobre los límites."
     ]
   ],
   "elevando": [
@@ -46835,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-20",
       "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-63",
+      "Artículo 63. Competencias en materia de variedades come"
     ]
   ],
   "electas": [
@@ -47229,6 +47379,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la condición de residente."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-74",
+      "Artículo 74. Procedimiento electivo."
     ]
   ],
   "eliminatorias": [
@@ -50517,6 +50673,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-139",
       "Artículo 139. Condiciones de elegibilidad de los miembr"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-27",
+      "Artículo 27. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-30",
+      "Artículo 30. Ceses."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-13",
+      "Artículo 13. De la duración del mandato de los cargos d"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-75",
+      "Artículo 75. Posesión y duración de los cargos."
     ]
   ],
   "elusion": [
@@ -51261,6 +51441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-23",
       "Artículo 23. Retirada, limitación y modificación de la "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "elevandose": [
@@ -51389,6 +51575,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-119",
       "Artículo 119. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "elcano": [
@@ -52167,6 +52359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-67",
       "Artículo 67. Comisión Coordinadora."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-26",
+      "Artículo 26. El Tesorero general."
     ]
   ],
   "elevarlas": [
@@ -53815,6 +54013,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-10",
+      "Artículo 10. Elevación de los límites aplicables a los "
     ]
   ],
   "electromagneticas": [
@@ -56589,6 +56793,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-25",
       "Artículo 25. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
     ]
   ],
   "elaeis": [
@@ -57131,6 +57341,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1834-2008-de-",
       "Artículo segundo. Modificación del Real Decreto 1834/20"
+    ],
+    [
+      "BOE-A-2001-7669",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
     ]
   ],
   "elaboro": [
@@ -57491,6 +57707,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Convocatoria de elecciones a los cargos de"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-73",
+      "Artículo 73. Convocatoria de las elecciones."
     ]
   ],
   "elparrafo": [
@@ -57613,6 +57835,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "elipometrica": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ]
+  ],
+  "elipometrico": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "elipometricos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

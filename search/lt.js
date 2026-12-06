@@ -30,5 +30,21 @@ window.BOE_SEARCH_SHARDS["lt"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "ltda": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "lter": [
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

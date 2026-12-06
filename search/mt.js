@@ -215,6 +215,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 bis. Excepciones a la provisión obligatoria "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "mta": [

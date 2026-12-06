@@ -11057,6 +11057,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-41",
+      "Artículo 41. Trámites posteriores a la admisión."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "dada": [
@@ -13293,6 +13317,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, conceptos y finalidad."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
     ]
   ],
   "daninos": [
@@ -14179,6 +14209,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "articulo-cuarto-ambito-de-aplicacion",
       "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-20",
+      "Artículo 20. De los electores y de los elegibles."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "darles": [
@@ -14771,6 +14813,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
     ]
   ],
   "danar": [
@@ -14971,6 +15019,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas generales de protección."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies objeto de forestación."
     ]
   ],
   "danando": [
@@ -16367,6 +16421,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "dab": [
@@ -16933,6 +16993,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "daten": [

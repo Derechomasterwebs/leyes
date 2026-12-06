@@ -2489,6 +2489,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-81",
       "Artículo 81. Administración y disposición."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de actividad de los beneficiarios de l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "afectos": [
@@ -15335,6 +15347,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-9",
       "Artículo 9. Proyectos conjuntos con otras Administracio"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "afiliado": [
@@ -15595,6 +15619,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "afianzado": [
@@ -17863,6 +17899,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-94",
       "Artículo 94. Aplicación de las garantías de financiació"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la regulación del tratamie"
     ]
   ],
   "afectaran": [
@@ -18519,6 +18567,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas generales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-59",
+      "Artículo 59. Nuevas construcciones de buques pesqueros."
     ]
   ],
   "afectiva": [
@@ -18753,6 +18807,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-136",
       "Artículo 136. Funciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "afectarlo": [
@@ -18989,6 +19049,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "aforamiento": [
@@ -19089,6 +19155,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-13",
       "Artículo 13. Creación o adquisición de participaciones "
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones de los planes de mejora."
     ]
   ],
   "afectividad": [
@@ -21951,6 +22023,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Libertad de reunión y de asociación."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "afrontarse": [
@@ -22851,6 +22929,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
     ]
   ],
   "afectarla": [
@@ -23169,6 +23253,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "afirmativas": [
@@ -23879,6 +23969,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Mecanismos de coordinación."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "afianzar": [
@@ -25751,6 +25847,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Trámites previos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-54",
+      "Artículo 54. Modificación de la Ley 50/1998, de 30 de d"
     ]
   ],
   "afiliaran": [
@@ -26585,6 +26699,28 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones ambientales."
+    ]
+  ],
+  "afilado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "aflatoxinas": [
+    [
+      "BOE-A-2001-3667",
+      "title1",
+      "art-1",
+      "Artículo 1. Toma de muestras para el control oficial."
+    ],
+    [
+      "BOE-A-2001-3667",
+      "title1",
+      "art-2",
+      "Artículo 2. Preparación de muestras y métodos de anális"
     ]
   ]
 };

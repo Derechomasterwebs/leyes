@@ -797,6 +797,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "icom": [
@@ -1230,6 +1236,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -2425,6 +2437,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "icg": [

@@ -4287,6 +4287,30 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-26",
       "Artículo 26. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-26",
+      "Artículo 26. Vocales de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-14",
+      "Artículo 14. De las atribuciones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 1/1986, de 7 de ene"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "ostentada": [
@@ -4421,6 +4445,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "ostenta": [
@@ -6533,6 +6563,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-6",
       "Artículo 6. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-quinto-juzgados-de-menores",
+      "Artículo quinto. Juzgados de Menores."
     ]
   ],
   "ostentaria": [
@@ -7475,6 +7517,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "oscilacion": [
@@ -7705,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "oscuras": [
@@ -7725,6 +7779,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "ostomia": [
@@ -8145,6 +8205,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "oscurecidos": [
@@ -8299,6 +8365,22 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ]
+  ],
+  "oscila": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ]
+  ],
+  "osborne": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

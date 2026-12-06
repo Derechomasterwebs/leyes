@@ -1641,6 +1641,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-36",
       "Artículo 36. Contratación de personal laboral con cargo"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección técnica de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-37",
+      "Artículo 37. Contratación de personal laboral con cargo"
     ]
   ],
   "verse": [
@@ -13171,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-69",
       "Artículo 69. Reglamento de uso."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "verificacion": [
@@ -21457,6 +21481,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos del centro solicitante de la equ"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "velaran": [
@@ -22975,6 +23005,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "ventura": [
@@ -25191,6 +25227,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Compatibilidad e incompatibilidad."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "versar": [
@@ -25577,6 +25625,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Objeto de las peticiones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "vendra": [
@@ -35213,6 +35267,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-111",
+      "Artículo 111. Función inspectora en materia de ordenaci"
     ]
   ],
   "veintisiete": [
@@ -37765,6 +37831,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "veguerias": [
@@ -38473,6 +38545,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "vela": [
@@ -39147,6 +39231,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "version": [
@@ -40741,6 +40831,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Montes de dominio público y montes patrimo"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "vegueria": [
@@ -43699,6 +43795,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza de los Colegios Profesionales de"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-39",
+      "Artículo 39. Decano."
     ]
   ],
   "verdadera": [
@@ -44019,6 +44121,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Personas y entidades vinculadas a grupos u "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-8",
+      "Artículo 8. Destino ulterior de los bienes y efectos."
     ]
   ],
   "vencimientos": [
@@ -44501,6 +44609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-cuarto-instrumentos-de-gestion-de-la-deuda-externa",
       "Artículo cuarto. Instrumentos de gestión de la deuda ex"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "veran": [
@@ -45459,6 +45573,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "versen": [
@@ -46037,6 +46163,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-17",
+      "Artículo 17. Constitución y toma de acuerdos."
     ]
   ],
   "vendedores": [
@@ -49353,6 +49485,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "verbalmente": [
@@ -50991,6 +51129,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. Aprobación de los proyectos. Expropiación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
     ]
   ],
   "verificables": [
@@ -51427,6 +51583,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29. Registro de sanciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "venia": [
@@ -52065,6 +52227,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-3",
+      "Artículo 3. Antigüedad de los vehículos."
     ]
   ],
   "velarse": [
@@ -52843,6 +53011,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
     ]
   ],
   "ventajosas": [
@@ -56513,6 +56687,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "venda": [
@@ -56761,6 +56941,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vendidos": [
@@ -57369,6 +57555,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-39",
+      "Artículo 39. Medidas de control."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicación de los precios y excepciones."
     ]
   ],
   "veterinario": [
@@ -58333,6 +58531,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "vestibulo": [
@@ -59893,6 +60097,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "verificarlos": [
@@ -59999,6 +60209,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vecinas": [
@@ -62237,6 +62459,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-163",
       "Artículo 163. Desplazamiento temporal de menores con fi"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "vedada": [
@@ -62559,6 +62787,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "versaran": [
@@ -63309,6 +63543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "veintiun": [
@@ -63833,6 +64073,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-10249",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
     ]
   ],
   "venza": [
@@ -64249,6 +64501,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "ventanilla": [
@@ -65327,6 +65585,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "velando": [
@@ -66411,6 +66675,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Actuaciones en caso de incumplimiento. [Ane"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "verificando": [
@@ -67505,6 +67775,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-51",
       "Artículo 51. Medicamentos de plantas medicinales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "vegetacion": [
@@ -67915,6 +68191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "verter": [
@@ -68653,6 +68935,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "veda": [
@@ -68745,6 +69039,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "vendido": [
@@ -69047,6 +69347,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veleros": [
@@ -69085,6 +69397,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-82",
       "Artículo 82. Adecuación al ordenamiento comunitario de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "veria": [
@@ -69605,6 +69923,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "venciera": [
@@ -69631,6 +69955,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-358",
       "Artículo 358. Plazo de adhesión o de oposición."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "vencedora": [
@@ -69783,6 +70113,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-23",
       "Artículo 23. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
     ]
   ],
   "vendiendo": [
@@ -70281,6 +70617,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
       "Artículo quinto. Definición de las instalaciones del su"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ventanillas": [
@@ -70743,6 +71085,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "verdes": [
@@ -74717,6 +75065,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vetar": [
@@ -74887,6 +75241,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "vertidas": [
@@ -78777,6 +79137,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "verdaderamente": [
@@ -79789,6 +80155,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -80509,6 +80881,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vegadeo": [
@@ -80583,6 +80961,38 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "verdugo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "veragua": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "veletos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "vecilla": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

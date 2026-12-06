@@ -3025,6 +3025,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-3",
       "Artículo 3. Autorización de los materiales de base."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "erradicar": [
@@ -3425,6 +3437,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de las prestaciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "erupciones": [
@@ -3797,6 +3821,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-27",
+      "Artículo 27. Grado de llenado."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "erronea": [
@@ -4337,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas no reintegrables."
     ]
   ],
   "erasmus": [
@@ -4627,6 +4669,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-20",
       "Artículo 20. Intervención para rectificaciones y alusio"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-32",
+      "Artículo 32. Otras infracciones."
     ]
   ],
   "erha": [
@@ -5893,6 +5947,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eringii": [

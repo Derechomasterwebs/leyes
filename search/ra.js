@@ -3819,6 +3819,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de la Marina Mercante."
     ]
   ],
   "radioelectronico": [
@@ -4003,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-29",
       "Artículo 29. Prescripciones relativas al mantenimiento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "radas": [
@@ -6461,6 +6491,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "raza": [
@@ -7437,6 +7473,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "rastrear": [
@@ -10997,6 +11039,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-44",
       "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "razonable": [
@@ -12021,6 +12075,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
     ]
   ],
   "razonado": [
@@ -12569,6 +12629,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-21",
+      "Artículo 21. De la presentación y proclamación de candi"
     ]
   ],
   "racionalizacion": [
@@ -15583,6 +15649,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2001-10249",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "razonablemente": [
@@ -17755,6 +17833,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "ratificar": [
@@ -18147,6 +18231,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Supuestos de paralización."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
     ]
   ],
   "rastrojeras": [
@@ -22271,6 +22361,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-19",
       "Artículo 19. Asamblea General de colegiados."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "ratifican": [
@@ -24253,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "razonadamente": [
@@ -25226,6 +25334,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -26365,6 +26479,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-88",
       "Artículo 88. Principio de igualdad territorial y proced"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-60",
+      "Artículo 60. Modernización y reconversión."
     ]
   ],
   "ramos": [
@@ -29765,6 +29885,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-6",
+      "Artículo 6. Recalificación de las tierras agrícolas for"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
     ]
   ],
   "racionales": [
@@ -31047,6 +31185,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito del Colegio."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo."
     ]
   ],
   "radiotelevision": [
@@ -31433,6 +31583,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-21",
+      "Artículo 21. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-60",
+      "Artículo 60. Adscripción del ente público Radiotelevisi"
     ]
   ],
   "radicado": [
@@ -31681,6 +31867,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-14",
       "Artículo 14. Suspensión y cese de las actividades del c"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-6",
+      "Artículo 6. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-32",
+      "Artículo 32. Exención en el Impuesto sobre la Renta de "
     ]
   ],
   "radicara": [
@@ -34203,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos especiales para la concesión de"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
     ]
   ],
   "racionalmente": [
@@ -38233,6 +38443,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones."
     ]
   ],
   "rastreo": [
@@ -38761,6 +39001,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "rampa": [
@@ -39195,6 +39447,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros, servicios y unidades de referencia"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "radioactivas": [
@@ -39289,6 +39547,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-24",
       "Artículo 24. Registro de zonas protegidas."
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-1",
+      "Artículo 1. Prohibición."
     ]
   ],
   "racista": [
@@ -40795,6 +41059,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación sanitaria de riesgos por emision"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "rasantes": [
@@ -42069,6 +42357,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "radiocomunicaciones": [
@@ -42809,6 +43109,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "ralentizaran": [
@@ -42873,6 +43179,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Condecoraciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "radiofrecuencias": [
@@ -43193,6 +43505,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radiolocalizacion": [
@@ -43321,6 +43639,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radioenlace": [
@@ -43717,6 +44041,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "radioenlaces": [
@@ -43967,6 +44297,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "ram": [
@@ -45003,6 +45339,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignia y logotipo."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "rastreos": [
@@ -47649,6 +47997,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "ranking": [
@@ -47887,6 +48241,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "ramaje": [
@@ -48473,6 +48833,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Infracciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "radicacion": [
@@ -49102,6 +49468,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -50929,6 +51301,44 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "rabicano": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "rata": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "radiotelegrafia": [
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ]
+  ],
+  "radiomaritimos": [
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ]
 };

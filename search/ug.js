@@ -165,6 +165,18 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de concesión de las ayu"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ugms": [

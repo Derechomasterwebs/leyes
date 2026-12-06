@@ -3613,6 +3613,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title8",
       "art-90",
       "Artículo 90. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-88",
+      "Artículo 88. Cotización a las Mutualidades Generales de"
     ]
   ],
   "isciii": [
@@ -3669,6 +3675,18 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-13",
       "Artículo 13. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción, principio"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "isobata": [
@@ -4069,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "isoconductividad": [
@@ -4785,6 +4809,30 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-29",
       "Artículo 29. Reclamación de deudas contraídas con el In"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "isr": [
@@ -4893,6 +4941,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos para la realización de las publi"
     ]
   ],
   "isocianatos": [

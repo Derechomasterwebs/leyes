@@ -7267,6 +7267,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "usando": [
@@ -8303,6 +8309,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "usualmente": [
@@ -9609,6 +9627,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "usufructuario": [
@@ -12117,6 +12141,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-38",
       "Artículo 38. Facultades de los cargos del Consejo Gener"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
     ]
   ],
   "usurpados": [

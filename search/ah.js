@@ -1725,6 +1725,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title3",
       "art-12",
       "Artículo 12. Retenciones e ingresos a cuenta por rendim"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "ahorradores": [
@@ -1839,6 +1845,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-7",
       "Artículo 7. Inversiones subvencionables."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inversión."
     ]
   ],
   "ahorradoras": [

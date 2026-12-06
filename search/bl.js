@@ -2387,6 +2387,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-5",
+      "Artículo 5. Especies objeto de la ayuda."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
     ]
   ],
   "bloqueada": [
@@ -4587,6 +4599,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "blandas": [
@@ -5329,6 +5347,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-20",
       "Artículo 20. Presentación de la solicitud."
+    ]
+  ],
+  "blanquecina": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

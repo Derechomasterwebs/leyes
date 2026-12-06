@@ -1059,6 +1059,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-16",
       "Artículo 16. Normas especiales de recogida y eliminació"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "brazos": [
@@ -2587,6 +2593,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "bruselas": [
@@ -4757,6 +4769,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "bruta": [
@@ -5515,6 +5545,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-20",
+      "Artículo 20. Agencia Estatal de Administración Tributar"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "brinda": [
@@ -6115,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Modificación de la Ley 43/1995, de 27 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
     ]
   ],
   "brazoladas": [
@@ -6149,6 +6197,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-16",
       "Artículo 16. Condecoración de la Cruz de Guerra."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "brumeo": [
@@ -6997,6 +7051,30 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-7",
+      "Artículo 7. Animales de abasto."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "brucella": [
@@ -7107,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "bruscamente": [
@@ -7967,6 +8051,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "brindando": [
@@ -8177,6 +8267,60 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-36",
       "Artículo 36. Imposición de las condecoraciones de la Cr"
+    ]
+  ],
+  "bragado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "bragados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "brevilineos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "brochas": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "brevilineo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "brazales": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de la entidad organizadora de"
     ]
   ],
   "rural": [
@@ -2379,6 +2385,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "rubrica": [
@@ -2951,6 +2963,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-83",
       "Artículo primero. Modificación del artículo 83 de la Le"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-3",
+      "Artículo 3. Gestión presupuestaria ministerial."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión presupuestaria en los organismos pú"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-73",
+      "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-tercero-reforma-de-titulos-capitulos-y-articulos-de",
+      "Artículo tercero. Reforma de Títulos, capítulos y artíc"
     ]
   ],
   "rurales": [
@@ -4817,6 +4853,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "rusticos": [
@@ -5317,6 +5377,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-60",
       "Artículo 60. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "ruedas": [
@@ -5955,6 +6027,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title3",
+      "art-6",
+      "Artículo 6. Deducción por inversiones en el Impuesto so"
     ]
   ],
   "rubi": [
@@ -5987,6 +6083,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "ruego": [
@@ -6959,6 +7061,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "rumores": [
@@ -7263,6 +7377,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-17",
       "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-6",
+      "Artículo 6. Recalificación de las tierras agrícolas for"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-52",
+      "Artículo 52. Modificación de la disposición adicional s"
     ]
   ],
   "ruinas": [
@@ -7468,6 +7600,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-15",
       "Artículo 15. Transferencias de crédito del Instituto Na"
@@ -8447,6 +8585,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ruleta": [
@@ -8585,6 +8729,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "rubielos": [

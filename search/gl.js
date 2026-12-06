@@ -253,6 +253,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-4",
       "Artículo 4. Evaluación de los riesgos de explosión."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "globales": [
@@ -3335,6 +3347,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignias de la Real y Militar Orden."
+    ]
+  ],
+  "glucemia": [
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
     ]
   ]
 };

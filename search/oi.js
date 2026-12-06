@@ -4930,5 +4930,13 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "art-1",
       "Artículo 1. Objeto."
     ]
+  ],
+  "oic": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ]
   ]
 };

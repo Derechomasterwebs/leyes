@@ -4997,6 +4997,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Compatibilidad del logotipo raza autóctona "
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "lote": [
@@ -5969,6 +5975,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "longisimos": [
@@ -10683,6 +10695,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-70",
+      "Artículo 70. Primera venta de productos pesqueros."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-111",
+      "Artículo 111. Función inspectora en materia de ordenaci"
     ]
   ],
   "localizados": [
@@ -12179,6 +12209,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
     ]
   ],
   "logopedas": [
@@ -13329,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-34-quater",
       "Artículo 34 quater. Normativa aplicable y exacción del "
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "lograre": [
@@ -14337,6 +14385,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "longitud": [
@@ -15503,6 +15557,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-36",
       "Artículo 36. Impuesto sobre Actividades de Juego."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-68",
+      "Artículo 68. Requisitos para los cambios de base."
     ]
   ],
   "losas": [
@@ -16995,6 +17055,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-39",
+      "Artículo 39. Medidas de control."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-70",
+      "Artículo 70. Primera venta de productos pesqueros."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-71",
+      "Artículo 71. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "logrono": [
@@ -17117,6 +17213,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "longitudes": [
@@ -18543,6 +18645,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Impuesto General Indirecto Canario."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "lorqui": [
@@ -19209,6 +19317,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "loco": [
@@ -19601,6 +19715,44 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ]
+  ],
+  "lombardo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "lordosis": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "longilineos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "lonizantes": [
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ]
 };

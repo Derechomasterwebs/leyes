@@ -2833,6 +2833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de la Marina Mercante."
     ]
   ],
   "facilitando": [
@@ -6285,6 +6291,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "favorables": [
@@ -8847,6 +8859,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Oposiciones y observaciones de terceros."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones y facultades de los inspector"
     ]
   ],
   "facultada": [
@@ -13841,6 +13865,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "facultado": [
@@ -32721,6 +32757,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-54",
+      "Artículo 54. Del visado."
     ]
   ],
   "facultadas": [
@@ -33119,6 +33161,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-76",
       "Artículo 76. Ejercicio de la acción por violación de ma"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-51",
+      "Artículo 51. Cuotas ordinarias."
     ]
   ],
   "fabricacion": [
@@ -35303,6 +35351,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Sanciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-16",
+      "Artículo 16. Incumplimiento."
     ]
   ],
   "falseados": [
@@ -38231,6 +38303,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "facilmente": [
@@ -40151,6 +40235,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-40",
       "Artículo 40. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "facil": [
@@ -44187,6 +44277,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Transbordos."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitud de autorización."
     ]
   ],
   "favoritismo": [
@@ -48019,6 +48115,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-27",
       "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "favorecera": [
@@ -48671,6 +48785,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-54",
       "Artículo 54. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title5",
+      "art-16",
+      "Artículo 16. Exportación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspección."
     ]
   ],
   "fabricado": [
@@ -51475,6 +51607,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-13",
       "Artículo 13. Exigencias básicas de salubridad (HS) «Hig"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "fachada": [
@@ -51731,6 +51869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Diseño y fabricación de emisiones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "falte": [
@@ -54973,6 +55117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-41",
       "Artículo 41. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "factico": [
@@ -56657,6 +56807,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "farmaceuticas": [
@@ -57211,6 +57367,48 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-17",
       "Artículo 17. Derecho a determinadas prestaciones de los"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-83",
+      "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitud de autorización."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazo de validez."
     ]
   ],
   "faltando": [
@@ -60541,6 +60739,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Maestranza."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial y cuantía de las pen"
     ]
   ],
   "falsedades": [
@@ -61391,6 +61595,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "facilitador": [
@@ -61901,6 +62111,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-58",
       "Artículo 58. Contenido de la solicitud de nulidad o cad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "farmacologicos": [
@@ -62065,6 +62281,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Tratamientos medicamentosos."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "falseen": [
@@ -64089,6 +64311,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "facilitasen": [
@@ -64635,6 +64863,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "fabricados": [
@@ -67135,6 +67369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-89",
       "Artículo 89. Indemnización a los viajeros."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
     ]
   ],
   "facturando": [
@@ -67599,6 +67839,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-undecimo-modificacion-del-reglamento-por-el-que-se-",
       "Artículo undécimo. Modificación del Reglamento por el q"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
     ]
   ],
   "faltan": [
@@ -68601,6 +68847,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones para la colocación del marcado "
     ]
   ],
   "farmaceutico": [
@@ -69697,6 +69949,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facturarse": [
@@ -70783,6 +71041,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-10",
       "Artículo 10. Documento de transporte."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
     ]
   ],
   "favorecedor": [
@@ -71265,6 +71529,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento para la financiación pública"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "favorecedora": [
@@ -71857,6 +72127,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-4",
+      "Artículo 4. Requisitos de información."
     ]
   ],
   "facilitarlos": [
@@ -72323,6 +72599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
     ]
   ],
   "faenar": [
@@ -72417,6 +72699,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Excepciones y adaptaciones en pequeños mata"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-65",
+      "Artículo 65. Concepto de puerto base."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-66",
+      "Artículo 66. Establecimiento de puerto base."
     ]
   ],
   "faena": [
@@ -72829,6 +73123,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-33",
       "Artículo 33. Obligaciones de los interesados."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducción para el fomento del uso de las nu"
     ]
   ],
   "facto": [
@@ -73411,6 +73711,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
     ]
   ],
   "facsimiles": [
@@ -73505,6 +73817,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-57",
       "Artículo 57. Delegados provinciales, territoriales o in"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
     ]
   ],
   "favorecedoras": [
@@ -73555,6 +73873,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-26",
+      "Artículo 26. Renta activa de inserción."
     ]
   ],
   "fallecieran": [
@@ -74907,6 +75231,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Actuaciones de la autoridad competente."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "farmacologos": [
@@ -76039,6 +76369,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
     ]
   ],
   "falsearen": [
@@ -76777,6 +77113,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Rectificación de deficiencias."
+    ]
+  ],
+  "facado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "facados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "farre": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

@@ -1127,6 +1127,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-3",
+      "Artículo 3. Bonificaciones."
     ]
   ],
   "ambiente": [
@@ -8261,6 +8267,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Reglas para el disfrute de los permisos a t"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "ambientales": [
@@ -13053,6 +13065,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-9",
       "Artículo 9. Suspensión de la relación laboral."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-17",
+      "Artículo 17. Créditos ampliables del Presupuesto del In"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "ampare": [
@@ -13337,6 +13367,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-11",
       "Artículo 11. Trashumancia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "ampliaciones": [
@@ -15397,6 +15433,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Licencia de estación de barco (LEB)."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "ampliarse": [
@@ -16257,6 +16305,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-35",
+      "Artículo 35. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimiento del organismo notificado"
     ]
   ],
   "amortizacion": [
@@ -17293,6 +17359,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-2",
+      "Artículo 2. Incentivos a la reinversión en empresas de "
     ]
   ],
   "ampliado": [
@@ -18003,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Reconocimiento de derechos pasivos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "amortizar": [
@@ -18537,6 +18615,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación del plazo de pago."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-11",
+      "Artículo 11. De las limitaciones presupuestarias."
     ]
   ],
   "amortizaciones": [
@@ -19391,6 +19475,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-59",
       "Artículo 59. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-50",
+      "Artículo 50. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficiente de corrección monetaria."
     ]
   ],
   "ampliada": [
@@ -20733,6 +20841,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos y obligaciones de los vocales."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "amparandose": [
@@ -20837,6 +20951,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "amplia": [
@@ -21727,6 +21847,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. La Junta Consultiva en materia de conflicto"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "amplie": [
@@ -21939,6 +22071,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Retirada, limitación y modificación de la "
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-7",
+      "Artículo 7. Compromisos."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amortizada": [
@@ -22427,6 +22571,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
     ]
   ],
   "amparado": [
@@ -24583,6 +24733,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "amarres": [
@@ -24893,6 +25049,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
     ]
   ],
   "amenazada": [
@@ -25923,6 +26085,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20. Sanciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-105",
+      "Artículo 105. Clases."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-59",
+      "Artículo 59. Sanciones disciplinarias."
     ]
   ],
   "amparada": [
@@ -27327,6 +27513,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza de los Colegios Profesionales de"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la regulación del tratamie"
     ]
   ],
   "amplios": [
@@ -27479,6 +27677,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-87",
       "Artículo 87. Establecimiento de sucursales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "ambulatorio": [
@@ -27607,6 +27811,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-16",
       "Artículo 16. Tratamiento ambulatorio."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "amistosos": [
@@ -31517,6 +31727,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-27",
       "Artículo 27. Solicitud."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "amigable": [
@@ -32355,6 +32577,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-2",
+      "Artículo 2. Incentivos a la reinversión en empresas de "
     ]
   ],
   "amiga": [
@@ -33155,6 +33383,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amonestar": [

@@ -2579,6 +2579,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
     ]
   ],
   "aisladamente": [
@@ -2983,6 +2989,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "aislada": [
@@ -4451,6 +4463,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "aislando": [
@@ -5223,6 +5241,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "ain": [
@@ -5349,6 +5373,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-4",
       "Artículo 4. Controles y toma de muestras previos al mov"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-9",
+      "Artículo 9. Propietarios o responsables de las explotac"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "airef": [

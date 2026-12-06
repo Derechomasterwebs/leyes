@@ -12357,6 +12357,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-38",
+      "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "tiempos": [
@@ -13669,6 +13681,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-42",
+      "Artículo 42. Intrusismo profesional."
     ]
   ],
   "titulados": [
@@ -15355,6 +15373,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "tipicidad": [
@@ -16125,6 +16149,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-11",
+      "Artículo 11. Composición del Pleno de la Junta de Coord"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "tiendas": [
@@ -18261,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles a efectuar por los servicios de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "titulizaciones": [
@@ -18499,6 +18547,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-17",
       "Artículo 17. Centros docentes y de investigación."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen presupuestario."
     ]
   ],
   "tipicos": [
@@ -18561,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "tic": [
@@ -20997,6 +21063,66 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inversión."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-16",
+      "Artículo 16. Adquisición de tierras."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-6",
+      "Artículo 6. Recalificación de las tierras agrícolas for"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
     ]
   ],
   "tirada": [
@@ -21053,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-18",
       "Artículo 18. Diseño y fabricación de emisiones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
     ]
   ],
   "tiradas": [
@@ -22275,6 +22407,48 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-151",
       "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-47",
+      "Artículo 47. Régimen de las infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-75",
+      "Artículo 75. Posesión y duración de los cargos."
     ]
   ],
   "tie": [
@@ -22457,6 +22631,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "timbrar": [
@@ -23737,6 +23917,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-158",
       "Artículo 158. Competencias del Centro de Estudios del C"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-20",
+      "Artículo 20. Firma y visado de documentos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-26",
+      "Artículo 26. Dirección de obra para la construcción de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "ticket": [
@@ -25183,6 +25393,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-1",
+      "Artículo 1. Prohibición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "titeres": [
@@ -25541,6 +25763,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tipificadores": [
@@ -25607,6 +25835,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "tietar": [
@@ -25845,6 +26079,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "tipografica": [
@@ -26397,6 +26637,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "tisular": [
@@ -26563,6 +26809,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-16",
       "Artículo 16. Documentación requerida."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tintos": [
@@ -26743,6 +26995,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "tiesa": [

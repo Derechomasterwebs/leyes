@@ -3427,6 +3427,54 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones de los planes de mejora."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-14",
+      "Artículo 14. Modalidades de la primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de las explotaciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-74",
+      "Artículo 74. Procedimiento electivo."
     ]
   ],
   "joyas": [
@@ -3501,6 +3549,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-25",
       "Artículo 25. Obligaciones de registro documental."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "joyeria": [
@@ -3781,6 +3835,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "joiosa": [
@@ -3855,6 +3915,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "jodar": [

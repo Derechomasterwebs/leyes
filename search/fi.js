@@ -46503,6 +46503,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-34",
       "Artículo 34. Obligaciones de las asociaciones de utilid"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
     ]
   ],
   "finalizado": [
@@ -48939,6 +48945,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la condición de residente."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-20",
+      "Artículo 20. Firma y visado de documentos."
     ]
   ],
   "firmado": [
@@ -52145,6 +52157,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Ventas parciales y transferencias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-32",
+      "Artículo 32. Modificación del texto refundido de la Ley"
     ]
   ],
   "fijo": [
@@ -56943,6 +56961,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-35",
+      "Artículo 35. Entrada en servicio de los buques de pabel"
     ]
   ],
   "finiquito": [
@@ -58319,6 +58349,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-41",
       "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-43",
+      "Artículo 43. Libros de actas."
     ]
   ],
   "finaliza": [
@@ -58729,6 +58765,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-3",
+      "Artículo 3. Bonificaciones."
     ]
   ],
   "fijando": [
@@ -59900,6 +59954,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title3",
+      "art-9",
+      "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -62135,6 +62201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "financieramente": [
@@ -63003,6 +63075,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-10",
       "Artículo 10. Entidades de certificación."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "fiscalizacion": [
@@ -64733,6 +64811,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto de la ley y definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-72",
+      "Artículo 72. Modificación de la Ley 11/1983, de 16 de a"
     ]
   ],
   "firmara": [
@@ -65287,6 +65377,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-87",
       "Artículo 87. Elecciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-28",
+      "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-31",
+      "Artículo 31. Del Interventor."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "fiscalizador": [
@@ -66749,6 +66857,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-1",
+      "Artículo 1. Prohibición."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-14",
+      "Artículo 14. Modalidades de la primera instalación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "fiscalia": [
@@ -68325,6 +68451,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-46",
       "Artículo 46. Del Tesorero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "firman": [
@@ -68671,6 +68809,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-65",
       "Artículo 65. Composición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 66/1997, de 30 de d"
     ]
   ],
   "financiarlas": [
@@ -70147,6 +70291,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-20",
       "Artículo 20. Cláusula de libre de circulación."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
     ]
   ],
   "finalizados": [
@@ -70563,6 +70719,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-26",
       "Artículo 26. Transferencias de fondos."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-109",
+      "Artículo 109. Requisitos y efectos de la reducción de l"
     ]
   ],
   "fiabilidad": [
@@ -73035,6 +73197,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas sobre buen estado ecológico de las a"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "financiado": [
@@ -73853,6 +74027,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los avales del Estado."
     ]
   ],
   "figurando": [
@@ -74131,6 +74317,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fidelizacion": [
@@ -79829,6 +80021,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-13",
       "Artículo 13. Gestión."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducción para el fomento del uso de las nu"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title3",
+      "art-6",
+      "Artículo 6. Deducción por inversiones en el Impuesto so"
     ]
   ],
   "finca": [
@@ -80991,6 +81219,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Cuota de pantalla."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "fitosanitario": [
@@ -82447,6 +82681,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-1",
+      "Artículo 1. Cooperativas agrarias."
     ]
   ],
   "firmadas": [
@@ -83265,6 +83529,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejecutividad de acuerdos y actas."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "filatelico": [
@@ -83603,6 +83891,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-8",
+      "Artículo 8. Elevación de los límites de reducción en la"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-11",
+      "Artículo 11. Elevación de los límites de aportación a p"
     ]
   ],
   "finalizada": [
@@ -86145,6 +86445,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-30",
       "Artículo 30. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-31",
+      "Artículo 31. Retribuciones de los miembros de las Carre"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
+      "Artículo séptimo. Funciones de los Secretarios en las S"
     ]
   ],
   "finalizare": [
@@ -86479,6 +86791,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "ficticios": [
@@ -87509,6 +87827,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "fijase": [
@@ -89869,6 +90193,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "fiscalizando": [
@@ -90855,6 +91191,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicaciones y suministro de información"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fina": [
@@ -90911,6 +91253,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "filtrado": [
@@ -90985,6 +91333,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12-bis",
       "Artículo 12 bis. Obligaciones de información sobre segu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "fisiologicas": [
@@ -91149,6 +91503,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de protección animal."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "fitogeneticos": [
@@ -91860,6 +92220,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
@@ -93883,6 +94249,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-45",
       "Artículo 45. Revisión de inscripciones en el Registro."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-13",
+      "Artículo 13. Autoridades responsables y competencias."
     ]
   ],
   "fiae": [
@@ -95245,6 +95617,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Derivados cárnicos curado-madurados."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "finito": [
@@ -95903,6 +96287,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "ficticiamente": [
@@ -96345,6 +96741,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fideicomisaria": [
@@ -96903,6 +97305,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Régimen presupuestario, económico-financier"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title5",
+      "art-23",
+      "Artículo 23. Régimen económico-financiero, de contabili"
     ]
   ],
   "fidedignas": [
@@ -97547,6 +97955,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-47",
       "Artículo 47. Exención."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "filtren": [
@@ -99453,6 +99867,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "finura": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

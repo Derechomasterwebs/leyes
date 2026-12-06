@@ -10929,6 +10929,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-74",
       "Artículo 74. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-17",
+      "Artículo 17. Constitución y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidente del Colegio."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
     ]
   ],
   "emergencias": [
@@ -15879,6 +15897,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-49",
       "Artículo 49. Régimen de impugnación de actos del Consej"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title8",
+      "art-57",
+      "Artículo 57. De los actos colegiales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title12",
+      "art-65",
+      "Artículo 65. Recursos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "emanadas": [
@@ -16457,6 +16493,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Director técnico."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "embargo": [
@@ -21319,6 +21367,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-31",
       "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "empleabilidad": [
@@ -24221,6 +24275,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "empresarios": [
@@ -26113,6 +26179,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "empleen": [
@@ -26949,6 +27021,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "empleadas": [
@@ -31367,6 +31445,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
     ]
   ],
   "empleara": [
@@ -34531,6 +34615,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los beneficiarios."
     ]
   ],
   "emitio": [
@@ -38005,6 +38095,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-66",
       "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "embriaguez": [
@@ -41125,6 +41221,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de la pesca-turismo."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-42",
+      "Artículo 42. Certificación de aparatos, elementos, mate"
     ]
   ],
   "emita": [
@@ -42257,6 +42371,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantía."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
     ]
   ],
   "emitan": [
@@ -46425,6 +46545,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Otras condiciones exigibles a los proyectos"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
     ]
   ],
   "embalajes": [
@@ -47123,6 +47249,60 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-6",
+      "Artículo 6. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "emplazamientos": [
@@ -49191,6 +49371,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-52",
       "Artículo 52. Protección de los montes contra agentes no"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
     ]
   ],
   "emisoras": [
@@ -49889,6 +50075,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "emisor": [
@@ -54145,6 +54343,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "embajada": [
@@ -54351,6 +54555,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-11",
       "Artículo 11. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "emanen": [
@@ -54485,6 +54695,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones del Director."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "eminentemente": [
@@ -54699,6 +54915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Retenciones e ingresos a cuenta por rendimi"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-11",
+      "Artículo 11. De las competencias de la Junta General."
     ]
   ],
   "embarcar": [
@@ -56679,6 +56901,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-56",
       "Artículo 56. Renuncia de la marca."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "empezando": [
@@ -57535,6 +57763,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Emisión del billete aéreo."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "emanar": [
@@ -58523,6 +58757,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-6",
+      "Artículo 6. Emblema oficial."
     ]
   ],
   "emprestito": [
@@ -58719,6 +58965,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-18",
       "Artículo 18. Pensionados eméritos."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-cuarto-prolongacion-transitoria-de-la-edad-para-el-",
+      "Artículo cuarto. Prolongación transitoria de la edad pa"
     ]
   ],
   "embalses": [
@@ -60055,6 +60307,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "embarcaderos": [
@@ -60467,6 +60725,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-3",
       "Artículo 3. Venta y suministro de los productos del tab"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "emerito": [
@@ -61871,6 +62135,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-36",
       "Artículo 36. Competencias de las Juntas Rectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "emplazara": [
@@ -63207,6 +63477,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-19",
       "Artículo 19. Red de alerta."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "empezaran": [
@@ -63987,6 +64275,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17-bis",
       "Artículo 17 bis. Declaración de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-62",
+      "Artículo 62. Paralización definitiva de buques pesquero"
     ]
   ],
   "embajador": [
@@ -66383,6 +66677,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "emergency": [
@@ -67694,6 +67994,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2008-16386",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

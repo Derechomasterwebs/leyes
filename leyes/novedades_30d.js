@@ -1,10 +1,34 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-05T23:32:48.918619+00:00",
-  "desde": "2026-11-05",
-  "hasta": "2026-12-05",
+  "generado": "2026-12-06T00:02:52.467833+00:00",
+  "desde": "2026-11-06",
+  "hasta": "2026-12-06",
   "total": 93,
   "items": [
+    {
+      "idBoe": "BOE-A-2026-23176",
+      "titulo": "Real Decreto 957/2026, de 4 de noviembre, de desarrollo del régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave en el sistema de la Seguridad Social.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-05",
+      "totalArticulos": 19,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2011-13119",
+      "titulo": "Real Decreto 1148/2011, de 29 de julio, para la aplicación y desarrollo, en el sistema de la Seguridad Social, de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave.",
+      "rango": "Real Decreto",
+      "ambito": "Estatal",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-05",
+      "totalArticulos": 9,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2011-13119/indice.js"
+    },
     {
       "idBoe": "BOE-A-2026-24928",
       "titulo": "Real Decreto 1066/2026, de 26 de noviembre, por el que se regula la comercialización y uso de los gases fluorados de efecto invernadero, refrigerantes naturales y equipos que los contienen, y la formación de los profesionales que los manipulan.",
@@ -2974,134 +2998,6 @@ window.BOE_NOVEDADES_30D = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-23265/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-23177",
-      "titulo": "Real Decreto 958/2026, de 4 de noviembre, por el que se adoptan medidas de impulso de la tecnología DAB+ en el servicio de radiodifusión sonora digital terrestre.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-05",
-      "totalArticulos": 7,
-      "modificados": 7,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Especificaciones técnicas de las emisiones y número de canales radiofónicos en cada red de radiodifusión sonora digital terrestre.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito estatal.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Medidas de impulso de la tecnología DAB+ en el servicio de comunicación audiovisual de radiodifusión sonora digital terrestre de ámbito autonómico y local.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Gestión técnica de las redes de radiodifusión sonora digital terrestre.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Sistema de alerta automática de seguridad.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Características de los aparatos receptores de radiodifusión sonora digital terrestre.",
-          "nota": "Ref. BOE-A-2026-23177 (vigencia 2027-02-06)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-23177/indice.js"
-    },
-    {
-      "idBoe": "BOE-A-2026-23176",
-      "titulo": "Real Decreto 957/2026, de 4 de noviembre, de desarrollo del régimen jurídico de la prestación económica por cuidado de menores afectados por cáncer u otra enfermedad grave en el sistema de la Seguridad Social.",
-      "rango": "Real Decreto",
-      "ambito": "Estatal",
-      "tipo": "nueva_norma",
-      "fecha": "2026-11-05",
-      "totalArticulos": 19,
-      "modificados": 19,
-      "cambios": [
-        {
-          "slug": "art-1",
-          "titulo": "Artículo 1. Objeto.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-2",
-          "titulo": "Artículo 2. Ámbito de aplicación.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-3",
-          "titulo": "Artículo 3. Situación protegida.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-4",
-          "titulo": "Artículo 4. Situaciones asimiladas a ingreso hospitalario.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-5",
-          "titulo": "Artículo 5. Enfermedades graves.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-6",
-          "titulo": "Artículo 6. Acreditación del padecimiento del cáncer u otra enfermedad grave.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-7",
-          "titulo": "Artículo 7. Personas beneficiarias.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-8",
-          "titulo": "Artículo 8. Concurrencia de personas beneficiarias.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-9",
-          "titulo": "Artículo 9. Situaciones especiales.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        },
-        {
-          "slug": "art-10",
-          "titulo": "Artículo 10. Periodos mínimos de cotización.",
-          "nota": "Ref. BOE-A-2026-23176 (vigencia 2027-01-05)",
-          "derogado": false
-        }
-      ],
-      "indiceScript": "leyes/BOE-A-2026-23176/indice.js"
     }
   ]
 };

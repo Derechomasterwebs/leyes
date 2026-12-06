@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Promoción exterior."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ceuta": [
@@ -10633,6 +10639,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "certificado": [
@@ -14945,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cebo": [
@@ -20029,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-30",
       "Artículo 30. Regulación de las asistencias de los miemb"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-75",
+      "Artículo 75. Posesión y duración de los cargos."
     ]
   ],
   "cedidas": [
@@ -20631,6 +20655,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los primeros transformadore"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "celebrar": [
@@ -29049,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-septimo-concurrencia-de-bonificaciones",
       "Artículo séptimo. Concurrencia de bonificaciones."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "cesar": [
@@ -30373,6 +30433,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-20",
       "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-30",
+      "Artículo 30. Ceses."
     ]
   ],
   "cerradas": [
@@ -30783,6 +30849,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducción para el fomento del uso de las nu"
     ]
   ],
   "cerrado": [
@@ -32979,6 +33057,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-16",
       "Artículo 16. Cese del estatuto."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-31",
+      "Artículo 31. Moción de censura."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "cesado": [
@@ -34129,6 +34219,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-15",
       "Artículo 15. Condiciones ambientales."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-4",
+      "Artículo 4. Requisitos de los cedentes."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
     ]
   ],
   "cesionarias": [
@@ -34931,6 +35051,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
+      "Artículo sexto. Atribuciones de las Audiencias Provinci"
     ]
   ],
   "celebra": [
@@ -35113,6 +35245,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Formalización notarial y publicidad regist"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-73",
+      "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
     ]
   ],
   "celebrarlo": [
@@ -37475,6 +37613,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-78",
       "Artículo 78. Sobrecostes y derecho al pleno resarcimien"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "cesa": [
@@ -44709,6 +44853,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
     ]
   ],
   "cedulas": [
@@ -46491,6 +46647,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Adscripción al Patronato."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios de las ayudas."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de las actividades inspectoras."
     ]
   ],
   "cerramientos": [
@@ -46805,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "cerveza": [
@@ -47635,6 +47815,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-82",
       "Artículo 82. Aplicación para las Comunidades Autónomas "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
     ]
   ],
   "ceremonias": [
@@ -47945,6 +48131,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-157",
       "Artículo 157."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "centralicen": [
@@ -48587,6 +48779,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Colaboración con los órganos competentes de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
     ]
   ],
   "cesionarios": [
@@ -48919,6 +49123,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 19/1994, de 6 de ju"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los cesionarios agrarios."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "cedan": [
@@ -49143,6 +49371,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "cero": [
@@ -50149,6 +50383,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "certifiquen": [
@@ -50903,6 +51143,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Certificado de restitución."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "centesima": [
@@ -51951,6 +52197,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-16",
+      "Artículo 16. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-9",
+      "Artículo 9. De las Juntas Generales ordinarias."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-10",
+      "Artículo 10. De las Juntas Generales extraordinarias."
+    ],
+    [
+      "BOE-A-2000-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Programación de los asuntos encomendados al"
     ]
   ],
   "censal": [
@@ -52541,6 +52811,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Actividades Económicas."
     ]
   ],
   "centrara": [
@@ -53864,6 +54140,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-5",
+      "Artículo 5. De la cuenta de operaciones comerciales."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-5",
       "Artículo 5. De la cuenta de operaciones comerciales."
@@ -55625,6 +55913,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-32",
       "Artículo 32. Duración del mandato de los consejeros y s"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los trabajadores."
     ]
   ],
   "centralizara": [
@@ -55887,6 +56181,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-19",
+      "Artículo 19. Subdirección General de Investigación en T"
     ]
   ],
   "cesce": [
@@ -56247,6 +56547,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-24",
       "Artículo 24. Imagen institucional."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "cercanias": [
@@ -56435,6 +56741,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-87",
       "Artículo 87. El título de transporte."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "cef": [
@@ -57249,6 +57561,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "centenario": [
@@ -57837,6 +58155,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "cercas": [
@@ -58327,6 +58651,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cervezas": [
@@ -59007,6 +59349,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "cercarlo": [
@@ -59107,6 +59461,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-48",
       "Artículo 48. Licencia."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
     ]
   ],
   "centralizado": [
@@ -59415,6 +59775,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios del sistema de información conta"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "celestes": [
@@ -60813,6 +61185,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
     ]
   ],
   "certificable": [
@@ -60901,6 +61279,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cen": [
@@ -61793,6 +62177,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las instalaciones de carga y"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
     ]
   ],
   "cederlas": [
@@ -61855,6 +62251,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
     ]
   ],
   "cederlo": [
@@ -64039,6 +64441,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Concepto y delimitación."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-19",
+      "Artículo 19. Subdirección General de Investigación en T"
     ]
   ],
   "ceguera": [
@@ -64253,6 +64661,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-14",
+      "Artículo 14. Subdirecciones Generales y otros órganos."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-19",
+      "Artículo 19. Subdirección General de Investigación en T"
     ]
   ],
   "certifican": [
@@ -64541,6 +64961,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-28",
+      "Artículo 28. Del Secretario."
     ]
   ],
   "cerraran": [
@@ -64959,6 +65385,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "cerda": [
@@ -65353,6 +65785,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso a las células y tejidos y condicion"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-8",
+      "Artículo 8. La función inspectora de la Administración "
     ]
   ],
   "certifico": [
@@ -65519,6 +65957,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro general de explotaciones ganaderas"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "censado": [
@@ -66035,6 +66479,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-58",
+      "Artículo 58. Programas de construcción, modernización y"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "cerradura": [
@@ -66601,6 +67057,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-16",
+      "Artículo 16. Atribuciones."
     ]
   ],
   "cesase": [
@@ -66983,6 +67445,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Mesas sectoriales: composición y funciones."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "cebra": [
@@ -68039,6 +68513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones generales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "cercioraran": [
@@ -68077,6 +68557,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de los explotadores de la empr"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-21",
+      "Artículo 21. Retirada de la autorización."
     ]
   ],
   "cerciore": [
@@ -68771,6 +69257,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-48",
+      "Artículo 48. Confección y liquidación de presupuestos d"
     ]
   ],
   "cecina": [
@@ -69071,6 +69563,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la no celebración de las sesione"
     ]
   ],
   "centenarios": [
@@ -69193,6 +69691,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-34",
       "Artículo 34. Precios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "cerdanya": [
@@ -69207,6 +69711,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "cea": [
@@ -69569,6 +70079,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "cenazgo": [
@@ -70009,6 +70525,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "cervicales": [
@@ -71403,6 +71925,78 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ]
+  ],
+  "celoide": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ]
+  ],
+  "cefalico": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "cesionista": [
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los trabajadores."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de las explotaciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de incompatibilidades."
+    ]
+  ],
+  "cesionistas": [
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficiarios de las ayudas."
+    ]
+  ],
+  "cedron": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "cerrajera": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

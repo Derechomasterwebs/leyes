@@ -361,6 +361,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "municipal": [
@@ -5849,6 +5861,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-1",
       "Artículo 1. De la Fisioterapia."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "municipio": [
@@ -9045,6 +9069,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "muladares": [
@@ -11089,6 +11125,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Garantías de abastecimiento y dispensación."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-18",
+      "Artículo 18. Subdirección General de Redes y Centros de"
     ]
   ],
   "multilingues": [
@@ -11599,6 +11641,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "mundial": [
@@ -24851,6 +24899,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. De la dependencia, responsabilidad y deber"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-72",
+      "Artículo 72. Remisión de información."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-19",
+      "Artículo 19. Inspección."
     ]
   ],
   "mutua": [
@@ -27947,6 +28007,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "mutual": [
@@ -30933,6 +30999,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación de la Ley 53/1997, de 27 de n"
     ]
   ],
   "mutilacion": [
@@ -31499,6 +31589,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial y cuantía de las pen"
     ]
   ],
   "mutualismo": [
@@ -32083,6 +32185,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-5",
       "Artículo 5. Base de datos de población protegida del Si"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "multisectoriales": [
@@ -35501,6 +35609,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-120",
       "Artículo 120. De la Mutualidad de los Procuradores."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-8",
+      "Artículo 8. Elevación de los límites de reducción en la"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-13",
+      "Artículo 13. Mutualidad de deportistas profesionales."
     ]
   ],
   "mugeju": [
@@ -35785,6 +35905,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-90",
       "Artículo 90. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-88",
+      "Artículo 88. Cotización a las Mutualidades Generales de"
     ]
   ],
   "mutilaciones": [
@@ -36425,6 +36551,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-90",
       "Artículo 90. Cotización a las Mutualidades Generales de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-88",
+      "Artículo 88. Cotización a las Mutualidades Generales de"
     ]
   ],
   "multiplicara": [
@@ -36895,6 +37027,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "mueran": [
@@ -37079,6 +37223,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "multiplicadores": [
@@ -37489,6 +37639,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "multigrupo": [
@@ -37849,6 +38011,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado sanitario."
     ]
   ],
   "mutualizacion": [
@@ -38675,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-39",
+      "Artículo 39. Medidas de control."
     ]
   ],
   "multiplicacion": [
@@ -41555,6 +41729,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-46",
       "Artículo 46. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-39",
+      "Artículo 39. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones no concurrentes del extinguido S"
     ]
   ],
   "mutatis": [
@@ -43843,6 +44029,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "multicultural": [
@@ -44099,6 +44297,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Muestreos ambientales específicos."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-6",
+      "Artículo 6. Envases y embalajes."
     ]
   ],
   "mudas": [
@@ -44697,6 +44901,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-19",
       "Artículo 19. Jefe de la guardia de seguridad."
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-1",
+      "Artículo 1. Prohibición."
     ]
   ],
   "multipunto": [
@@ -44831,6 +45041,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "multiprovincial": [
@@ -45409,6 +45625,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "mutagenico": [
@@ -46177,6 +46399,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-septimo-modificacion-del-real-decreto-2392-2004-de-",
       "Artículo séptimo. Modificación del Real Decreto 2392/20"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "multinivel": [
@@ -46731,6 +46965,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "multifuncional": [
@@ -47211,6 +47451,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "muschata": [
@@ -47415,6 +47661,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-4-10",
       "Artículo 4. Clasificación de los peróxidos orgánicos y "
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "murete": [
@@ -47747,6 +47999,68 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ]
+  ],
+  "muslo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "mulato": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mulata": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "musculada": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "musculado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "murube": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mulatos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

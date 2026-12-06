@@ -17867,6 +17867,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-21",
+      "Artículo 21. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidente del Colegio."
     ]
   ],
   "dia": [
@@ -24719,6 +24737,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
     ]
   ],
   "direccion": [
@@ -31485,6 +31509,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "directivo": [
@@ -33405,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-16",
       "Artículo 16. Celebración de reuniones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-17",
+      "Artículo 17. Constitución y toma de acuerdos."
     ]
   ],
   "dicte": [
@@ -48807,6 +48843,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "discriminacion": [
@@ -58269,6 +58311,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "disenaran": [
@@ -78131,6 +78197,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "digitales": [
@@ -79565,6 +79637,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "dictando": [
@@ -81415,6 +81499,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "discrepancias": [
@@ -82475,6 +82565,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Libertad profesional y derecho a trabajar."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-64",
+      "Artículo 64. Empresas mixtas."
     ]
   ],
   "disponga": [
@@ -84045,6 +84141,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-50",
       "Artículo 50. Revocación, disolución y liquidación."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "dispensado": [
@@ -88631,6 +88745,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "articulo-sexto-incentivos",
       "Artículo sexto. Incentivos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "diera": [
@@ -90967,6 +91087,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
       "Artículo undécimo bis. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "diaria": [
@@ -97125,6 +97251,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-86",
       "Artículo 86. Sustitución por el farmacéutico."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "distribuir": [
@@ -98677,6 +98809,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "diferencias": [
@@ -103373,6 +103511,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2001-6821",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-16",
+      "Artículo 16. Generaciones de créditos en los Presupuest"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 53/1984, de 26 de d"
     ]
   ],
   "disconforme": [
@@ -105353,6 +105509,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "distribuye": [
@@ -105613,6 +105775,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-32",
       "Artículo primero. Modificación del apartado 2 del artíc"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
     ]
   ],
   "dimision": [
@@ -106179,6 +106347,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-24",
+      "Artículo 24. Los Vicepresidentes."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-40",
+      "Artículo 40. Vicedecano."
     ]
   ],
   "disenado": [
@@ -116685,6 +116865,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "directos": [
@@ -120969,6 +121155,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-41",
       "Artículo 41. Depósito de las Laureadas y Medallas Milit"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-53",
+      "Artículo 53. De la disolución de los Colegios."
     ]
   ],
   "disolverse": [
@@ -121765,6 +121957,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-81",
       "Artículo 81. Funciones de los Colegios de Procuradores."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-6821",
+      "title1",
+      "art-5",
+      "Artículo 5. Funcionamiento."
     ]
   ],
   "disponen": [
@@ -122885,6 +123089,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
     ]
   ],
   "dirige": [
@@ -133669,6 +133879,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "distritos": [
@@ -133923,6 +134139,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-8",
+      "Artículo 8. La función inspectora de la Administración "
     ]
   ],
   "distrito": [
@@ -134591,6 +134813,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
     ]
   ],
   "diplomas": [
@@ -135187,6 +135421,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-19",
       "Artículo 19. Certificados y diplomas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "discrecional": [
@@ -135843,6 +136083,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Permanencia en el exterior."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorizaciones de transporte."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de la entidad organizadora de"
     ]
   ],
   "discriminatorios": [
@@ -139057,6 +139309,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-26",
       "Artículo 26. Caudales ambientales."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "diarios": [
@@ -141983,6 +142247,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los inspectores y subinspe"
     ]
   ],
   "diferir": [
@@ -142967,6 +143249,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la regulación del tratamie"
     ]
   ],
   "difundira": [
@@ -146065,6 +146353,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "divisas": [
@@ -146571,6 +146865,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Información a remitir a los servicios del e"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "distorsionada": [
@@ -148299,6 +148599,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-68",
       "Artículo 68. Concepto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "divida": [
@@ -150365,6 +150677,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "dictarla": [
@@ -152911,6 +153235,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "divergentes": [
@@ -154017,6 +154347,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "dimensiones": [
@@ -156231,6 +156579,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-82",
+      "Artículo 82. Promoción de los productos pesqueros."
     ]
   ],
   "divulgarse": [
@@ -160629,6 +160983,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-13",
+      "Artículo 13. Control de las ayudas."
     ]
   ],
   "disfunciones": [
@@ -161635,6 +162001,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-8",
       "Artículo 8. Promoción en el trabajo."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-6",
+      "Artículo 6. Clases de miembros."
     ]
   ],
   "difundiendose": [
@@ -161861,6 +162233,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-7",
+      "Artículo 7. Compromisos."
     ]
   ],
   "dinerarios": [
@@ -162549,6 +162927,96 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Profesores colaboradores."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-2",
+      "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-5",
+      "Artículo 5. Normativa reguladora."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-6",
+      "Artículo 6. Emblema oficial."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-7",
+      "Artículo 7. Fines de los Colegios Oficiales."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos del ejercicio profesional"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-10",
+      "Artículo 10. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-11",
+      "Artículo 11. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-14",
+      "Artículo 14. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title6",
+      "art-32",
+      "Artículo 32. Capacidad patrimonial"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title6",
+      "art-33",
+      "Artículo 33. Recursos económicos ordinarios."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title6",
+      "art-34",
+      "Artículo 34. Recursos económicos extraordinarios."
     ]
   ],
   "diplomatico": [
@@ -162983,6 +163451,78 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-8",
       "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos y demás tributos en relación con "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de actividad de los beneficiarios de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos de circulación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "diplomaticas": [
@@ -163645,6 +164185,54 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento y forma de adjudicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos y demás tributos en relación con "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "difunto": [
@@ -165871,6 +166459,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-16",
+      "Artículo 16. Reordenación de las tasas por la prestació"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "diapositivas": [
@@ -166031,6 +166637,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "dineraria": [
@@ -166405,6 +167017,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "diversa": [
@@ -166551,6 +167175,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-60",
       "Artículo 60. Naturaleza y objeto de la recompensa."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "disfruten": [
@@ -167239,6 +167869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-46",
       "Artículo 46. Producción de efectos y protección provisi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "disenados": [
@@ -168081,6 +168717,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-6",
+      "Artículo 6. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-8",
+      "Artículo 8. Presunción de conformidad con los requisito"
     ]
   ],
   "diamante": [
@@ -168107,6 +168755,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "dividira": [
@@ -168987,6 +169641,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-21",
+      "Artículo 21. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "din": [
@@ -169025,6 +169691,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "disfrutara": [
@@ -169945,6 +170617,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos del ejercicio profesional"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-10",
+      "Artículo 10. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-20",
+      "Artículo 20. Firma y visado de documentos."
     ]
   ],
   "disciplinares": [
@@ -170395,6 +171091,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-24",
       "Artículo 24. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-54",
+      "Artículo 54. Recursos."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
     ]
   ],
   "disponibilidades": [
@@ -171695,6 +172403,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones de residencia y no residencia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de actividad de los beneficiarios de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
     ]
   ],
   "dio": [
@@ -172399,6 +173137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-50",
       "Artículo 50. Procedimiento de inscripción de las modifi"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "dieron": [
@@ -173193,6 +173937,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-15",
       "Artículo 15. Rehabilitación."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-14",
+      "Artículo 14. Controles."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-39",
+      "Artículo 39. Inspección y reconocimiento en puertos ext"
     ]
   ],
   "dictandose": [
@@ -175251,6 +176007,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones por tratamientos terapéuticos."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-20",
+      "Artículo 20. Sistema de vigilancia."
     ]
   ],
   "distantes": [
@@ -176201,6 +176963,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-46",
       "Artículo 46. Salidas de fin de semana."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-7",
+      "Artículo 7. Reducción a un año del plazo para la bonifi"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación del régimen de las entidades "
     ]
   ],
   "disciplinar": [
@@ -176919,6 +177693,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2001-6821",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-2000-18754",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "dividirse": [
@@ -179537,6 +180335,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dictaron": [
@@ -180681,6 +181485,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Asignación de créditos."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-23",
+      "Artículo 23. Convenios de colaboración con entidades fi"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-1",
+      "Artículo 1. Plan General de Publicaciones."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación del régimen de las entidades "
     ]
   ],
   "diagnosticado": [
@@ -180971,6 +181793,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-35",
       "Artículo 35. Cargaderos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "dilucidar": [
@@ -181041,6 +181869,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title39",
       "art-18-7",
       "Artículo 18. Almacenamientos intermedios."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "divisorias": [
@@ -181121,6 +181961,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "divergencias": [
@@ -181201,6 +182047,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-61",
       "Artículo 61. Mecanismos de solución de conflictos."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "disoluciones": [
@@ -181559,6 +182411,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
     ]
   ],
   "disponiendose": [
@@ -182067,6 +182925,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito científico y tecnológico."
     ]
   ],
   "distinciones": [
@@ -182669,6 +183533,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-7",
+      "Artículo 7. Distinciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-25",
+      "Artículo 25. El Secretario general."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title7",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title13",
+      "art-66",
+      "Artículo 66. Distinciones y premios."
     ]
   ],
   "disueltas": [
@@ -184159,6 +185053,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de distribución."
     ]
   ],
   "distorsionadores": [
@@ -184821,6 +185727,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la deducción por actividade"
     ]
   ],
   "didacticos": [
@@ -185343,6 +186255,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-20",
       "Artículo 20. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-5",
+      "Artículo 5. Centros de publicaciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "disenarse": [
@@ -185579,6 +186509,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Garantías de eficacia."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "dirigentes": [
@@ -185689,6 +186625,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
     ]
   ],
   "dimensionar": [
@@ -187057,6 +187999,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-17",
       "Artículo 17. Disolución."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
     ]
   ],
   "distinguen": [
@@ -187377,6 +188325,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "dictan": [
@@ -187997,6 +188951,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-6",
+      "Artículo 6. Envases y embalajes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Actividades Económicas."
     ]
   ],
   "distinguido": [
@@ -189053,6 +190025,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "distribuciones": [
@@ -189963,6 +190947,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-13-1985-de-25-de-mayo-",
       "Artículo único. Modificación de la Ley 13/1985, de 25 d"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "difundido": [
@@ -190687,6 +191677,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-38",
       "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title7",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "distinguidas": [
@@ -192849,6 +193851,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "diese": [
@@ -193747,6 +194755,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Secretario general."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "dispensadas": [
@@ -194987,6 +196001,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas socioeconómicas y condiciones de es"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "divorciados": [
@@ -195607,6 +196627,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-59",
       "Artículo 59. Reducción por obtención de rendimientos de"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-36",
+      "Artículo 36. Límite cuantitativo excluyente de la oblig"
     ]
   ],
   "disminuyendo": [
@@ -196119,6 +197145,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-9",
       "Artículo 9. Suspensión de la relación laboral."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
     ]
   ],
   "diga": [
@@ -196469,6 +197501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "distension": [
@@ -196691,6 +197729,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "dictarlo": [
@@ -197877,6 +198921,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-39",
       "Artículo 39. Uso de la marca."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "dispusiere": [
@@ -198275,6 +199325,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Reintegros de cantidades: mandamientos de "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "divulgarlos": [
@@ -198599,6 +199655,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "dilatorio": [
@@ -198769,6 +199831,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-96",
       "Artículo 96. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "dictase": [
@@ -204499,6 +205567,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-8",
       "Artículo 8. Implementación."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "disimular": [
@@ -205599,6 +206673,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "distintivas": [
@@ -205881,6 +206961,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title5",
+      "art-16",
+      "Artículo 16. Exportación."
     ]
   ],
   "dispares": [
@@ -209465,6 +210551,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
     ]
   ],
   "diversificaciones": [
@@ -210497,6 +211601,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title3",
+      "art-6",
+      "Artículo 6. Deducción por inversiones en el Impuesto so"
     ]
   ],
   "distribuirlos": [
@@ -211165,6 +212275,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title35",
       "art-6-9",
       "Artículo 6. Distancias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "diplomacia": [
@@ -211963,6 +213079,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-50",
       "Artículo 50. Mantenimiento y restauración del carácter "
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-16",
+      "Artículo 16. Actuación de las autoridades competentes."
     ]
   ],
   "diversificar": [
@@ -212643,6 +213771,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-24",
       "Artículo 24. Prohibición de revelación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
     ]
   ],
   "disrupcion": [
@@ -213207,6 +214341,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Los Jefes de Estado Mayor del Ejército de T"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "distribuirlas": [
@@ -213465,6 +214605,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Precio equitativo."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen especial de las fusiones, escision"
     ]
   ],
   "diferidos": [
@@ -214013,6 +215159,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "distributed": [
@@ -216759,6 +217911,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-7",
       "Artículo 7. Objetivos de la Red Nacional."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "disgregada": [
@@ -217125,6 +218283,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "dividirlo": [
@@ -217265,6 +218429,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "dignos": [
@@ -217903,6 +219073,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-15",
       "Artículo 15. De la representación y defensa de la profe"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
     ]
   ],
   "diluyentes": [
@@ -217985,6 +219161,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-1-1996-de-1",
       "Artículo primero. Modificación de la Ley Orgánica 1/199"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "distanciados": [
@@ -219449,6 +220631,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
     ]
   ],
   "dictamente": [
@@ -221697,6 +222885,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-32",
       "Artículo 32. Exenciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "dilatoria": [
@@ -221771,6 +222965,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-66",
       "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "discordante": [
@@ -222303,6 +223503,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "divulgativa": [
@@ -224245,6 +225451,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Art. 10. Prórrogas de la duración del subsidio y declar"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-34",
+      "Artículo 34. Atribuciones."
     ]
   ],
   "divulgador": [
@@ -224437,6 +225649,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Aprobación de las unidades de conservación "
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
     ]
   ],
   "disuadirlos": [
@@ -224940,6 +226158,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -225789,6 +227013,52 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ]
+  ],
+  "dinamogena": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ]
+  ],
+  "discreto": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "distales": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "discuten": [
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
+    ]
+  ],
+  "disintiera": [
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ]
 };

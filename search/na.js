@@ -2201,6 +2201,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la función inspector"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-44",
+      "Artículo 44. El Registro de Profesionales del Sector Pe"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "nacional": [
@@ -3953,6 +3971,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "navegaciones": [
@@ -4435,6 +4465,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-10",
       "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-28",
+      "Artículo 28. Inspección y control de la construcción en"
     ]
   ],
   "nacionales": [
@@ -6143,6 +6179,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-58",
+      "Artículo 58. Programas de construcción, modernización y"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-62",
+      "Artículo 62. Paralización definitiva de buques pesquero"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "naviera": [
@@ -6463,6 +6523,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-32",
+      "Artículo 32. Construcción en el extranjero de buques de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-39",
+      "Artículo 39. Inspección y reconocimiento en puertos ext"
     ]
   ],
   "navales": [
@@ -6963,6 +7035,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "naturaleza": [
@@ -8047,6 +8125,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "naviero": [
@@ -9867,6 +9957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
     ]
   ],
   "naval": [
@@ -11001,6 +11097,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-6",
       "Artículo 6. Límites de cobertura de la responsabilidad "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "naufragados": [
@@ -11737,6 +11839,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-59",
       "Artículo 59. Zona de navegación 4."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegabilidad": [
@@ -11985,6 +12093,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-113",
       "Artículo 113. Actualización de las inscripciones en el "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "nacimiento": [
@@ -14385,6 +14511,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "nacera": [
@@ -14825,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-54",
       "Artículo 54. Consulta pública de expedientes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "navidad": [
@@ -15685,6 +15823,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-26",
       "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
     ]
   ],
   "nacion": [
@@ -17159,6 +17303,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-8",
+      "Artículo 8. Designación de los representantes de las En"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "nauticos": [
@@ -17431,6 +17593,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-9",
+      "Artículo 9. Tipos de inspectores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "naciones": [
@@ -19709,6 +19895,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos disponibles para consulta."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "nacientes": [
@@ -20771,6 +20963,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-general-de-la-seguri",
       "Artículo primero. Modificación de la Ley General de la "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "navegado": [
@@ -21135,6 +21333,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "nave": [
@@ -21449,6 +21659,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-9",
       "Artículo 9. Reparación de daños sobrevenidos durante la"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "nacidos": [
@@ -21883,6 +22099,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "nacionalizado": [
@@ -22141,6 +22363,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de especies y ejemplares."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "naturalmente": [
@@ -22417,6 +22645,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-6",
       "Artículo 6. Riesgos políticos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "nada": [
@@ -22725,6 +22959,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "nariz": [
@@ -23895,6 +24135,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "nazantini": [
@@ -25091,6 +25337,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "najerilla": [
@@ -25921,6 +26173,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "nalga": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "natu": [
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ]
 };

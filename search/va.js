@@ -14761,6 +14761,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
     ]
   ],
   "validaciones": [
@@ -25877,6 +25883,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "valorando": [
@@ -26773,6 +26785,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "vagones": [
@@ -27249,6 +27267,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos que deben cumplir los vagones ci"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-11",
+      "Artículo 11. Placas de los vagones cisterna y contenedo"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-14",
+      "Artículo 14. Inspecciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
     ]
   ],
   "vascuence": [
@@ -30043,6 +30121,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-75",
       "Artículo 75. Acuerdo sancionador."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "valorativas": [
@@ -32635,6 +32719,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "variaran": [
@@ -33841,6 +33937,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-62",
+      "Artículo 62. Impuesto sobre Bienes Inmuebles."
     ]
   ],
   "valorizacion": [
@@ -35191,6 +35293,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valencia": [
@@ -35919,6 +36033,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-88",
       "Artículo 88. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-79",
+      "Artículo 79. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-86",
+      "Artículo 86. Fondo de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "valenciana": [
@@ -36665,6 +36803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "valenciano": [
@@ -38629,6 +38773,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "varie": [
@@ -39483,6 +39639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "variedades": [
@@ -41227,6 +41389,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-40",
       "Artículo 40. Medidas especiales dirigidas al ámbito esc"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "valiosos": [
@@ -41531,6 +41699,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vallado": [
@@ -41817,6 +41991,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "vainilla": [
@@ -42021,6 +42201,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title10",
       "art-179",
       "Artículo 179. Normas generales."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-32",
+      "Artículo 32. Otras infracciones."
     ]
   ],
   "vacias": [
@@ -42735,6 +42945,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "valorizable": [
@@ -44327,6 +44549,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
     ]
   ],
   "variados": [
@@ -44805,6 +45033,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-98",
       "Artículo 98. Requisitos para la delegación de funciones"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
     ]
   ],
   "vales": [
@@ -45565,6 +45799,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "varillas": [
@@ -45663,6 +45903,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicaciones y suministro de información"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "valorador": [
@@ -46027,6 +46273,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes para la iniciación de la activ"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "validen": [
@@ -46313,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "valoran": [
@@ -47257,6 +47521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "valijas": [
@@ -47435,6 +47705,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "valverde": [
@@ -47917,6 +48193,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-9",
+      "Artículo 9. Bonificación de intereses."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-20",
+      "Artículo 20. Tramitación de las ayudas."
     ]
   ],
   "valorizara": [
@@ -48709,6 +48997,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
     ]
   ],
   "vascos": [
@@ -49289,6 +49583,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vaciar": [
@@ -49393,6 +49705,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-83",
       "Art. 83. Segregación."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "valvula": [
@@ -50315,6 +50633,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title26",
       "art-1203",
       "Artículo 1203."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "valian": [
@@ -51255,6 +51579,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Desembalses de referencia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vascularizacion": [
@@ -51615,6 +51945,46 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "variopinta": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "vazquena": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "valdepusa": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "valdecarabanos": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "valdeancho": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

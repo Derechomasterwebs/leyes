@@ -3239,6 +3239,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-21",
+      "Artículo 21. Retirada de la autorización."
     ]
   ],
   "zootecnicas": [

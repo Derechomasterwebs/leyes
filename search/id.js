@@ -14035,6 +14035,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ideas": [
@@ -15185,6 +15191,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "articulo-primero-cuenta-ahorro-empresa",
       "Artículo primero. Cuenta ahorro-empresa."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones y facultades de los inspector"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-25",
+      "Artículo 25. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
     ]
   ],
   "idoneos": [
@@ -15853,6 +15877,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-140",
       "Artículo 140. Vacantes en los Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-9",
+      "Artículo 9. Convocatorias."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "identica": [
@@ -18531,6 +18567,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-29",
       "Artículo 29. Notificaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "ideologicas": [
@@ -19309,6 +19351,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "idoneas": [
@@ -23497,6 +23545,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-20",
       "Artículo 20. Información exigida sobre las comunicacion"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-4",
+      "Artículo 4. Características y presentación de los preci"
     ]
   ],
   "ida": [
@@ -23931,6 +23985,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "idoneamente": [
@@ -25803,6 +25863,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Acompañante."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-76",
+      "Artículo 76. Reuniones del Pleno del Consejo General."
     ]
   ],
   "ideales": [
@@ -25835,6 +25907,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-21",
       "Artículo 21. Organización de la información sobre Delim"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-57",
+      "Artículo 57. Real Patronato sobre Discapacidad."
     ]
   ],
   "identifican": [
@@ -26311,6 +26389,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "idi": [

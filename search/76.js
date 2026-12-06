@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["76"] = {
       "title5",
       "art-54",
       "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-55",
+      "Artículo 55. Reembolsos del Estado al Instituto de Créd"
     ]
   ]
 };

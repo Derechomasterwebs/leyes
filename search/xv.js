@@ -429,6 +429,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos de circulación."
     ]
   ],
   "xviii": [
@@ -575,6 +581,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos de circulación."
     ]
   ]
 };

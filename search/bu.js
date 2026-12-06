@@ -6605,6 +6605,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
     ]
   ],
   "buceo": [
@@ -7285,6 +7291,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-14",
       "Artículo 14. Normas específicas de seguridad."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bursatil": [
@@ -7587,6 +7599,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title9",
       "art-45",
       "Artículo 45. Desistimiento y modificación de las oferta"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la regulación del tratamie"
     ]
   ],
   "busquen": [
@@ -9587,6 +9605,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-9-bis",
       "Artículo 9 bis. Mantenimiento del derecho de residencia"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "buscaran": [
@@ -10135,6 +10159,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "burlon": [
@@ -11265,6 +11301,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-1",
       "Artículo 1. Reglas de explotación del trasvase Tajo-Seg"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "bueu": [
@@ -11325,6 +11367,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-19",
       "Artículo 19. Plazos para la solicitud de la suspensión "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "bucal": [
@@ -11819,6 +11867,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "bujalance": [
@@ -11923,6 +11977,28 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-23",
       "Artículo 23. Prohibiciones."
+    ]
+  ],
+  "burraco": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "buceite": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

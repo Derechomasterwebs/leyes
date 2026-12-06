@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["cz"] = {
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
     ]
+  ],
+  "czec": [
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ]
   ]
 };

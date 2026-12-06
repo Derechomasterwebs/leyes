@@ -2239,6 +2239,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
     ]
   ],
   "atribuido": [
@@ -7147,6 +7153,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-12",
       "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "ateniendose": [
@@ -7413,6 +7425,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "atribuciones": [
@@ -14563,6 +14581,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "atribuyendose": [
@@ -14969,6 +14993,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-11",
+      "Artículo 11. Número de planes de mejora."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "atribuira": [
@@ -15613,6 +15649,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "atribuyen": [
@@ -16937,6 +16979,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales."
     ]
   ],
   "atendera": [
@@ -19325,6 +19373,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-15",
       "Artículo 15. Transferencias de crédito del Instituto Na"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-15",
+      "Artículo 15. Transferencias de crédito del Instituto Na"
     ]
   ],
   "atribuirle": [
@@ -20555,6 +20609,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "atmosferico": [
@@ -20707,6 +20767,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Multifuncionalidad de los montes."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "atestigua": [
@@ -24187,6 +24253,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "atribuyera": [
@@ -24683,6 +24755,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-16",
+      "Artículo 16. De la Comisión Ejecutiva."
     ]
   ],
   "atraido": [
@@ -25053,6 +25131,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-38",
+      "Artículo 38. Sanciones."
     ]
   ],
   "atribuyendola": [
@@ -25717,6 +25801,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "athos": [
@@ -27243,6 +27333,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de la subcontratación."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "atenderan": [
@@ -28439,6 +28535,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-18",
       "Artículo 18. Obligaciones de los colegiados."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "atendran": [
@@ -29165,6 +29267,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-14",
       "Artículo 14. Funciones del Consejo de Orientación Estra"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "atlas": [
@@ -29221,6 +29329,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-10",
       "Artículo 10. Exclusiones al precio fijo."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "atlantica": [
@@ -30405,6 +30519,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "articulo-unico-prototipo-racial-de-la-raza-bovina-de-lidia",
+      "Artículo único. Prototipo racial de la raza bovina de l"
     ]
   ],
   "atentar": [
@@ -30683,6 +30803,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-37",
+      "Artículo 37. Infracciones."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "atane": [
@@ -31425,6 +31557,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-13",
       "Artículo 13. Incapacidad permanente."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "atracciones": [
@@ -31623,6 +31773,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "atipicas": [
@@ -34231,6 +34387,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-78",
       "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "atacar": [
@@ -35321,6 +35483,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "aterrice": [
@@ -35623,6 +35791,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-9",
       "Artículo 9. Comercialización."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "atocha": [
@@ -36335,6 +36515,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-33",
+      "Artículo 33. Prohibición de ingresos atípicos."
     ]
   ],
   "atentados": [
@@ -39399,6 +39585,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
     ]
   ],
   "atravesando": [
@@ -39755,6 +39947,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ]
+  ],
+  "atanasio": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "atance": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "atribuia": [
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ]
 };

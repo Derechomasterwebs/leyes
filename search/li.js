@@ -18645,6 +18645,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "listado": [
@@ -22999,6 +23005,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "liquidacion": [
@@ -26513,6 +26525,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Validez del pasaporte."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "librar": [
@@ -26647,6 +26677,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-25",
+      "Artículo 25. El Secretario general."
     ]
   ],
   "limitrofes": [
@@ -27093,6 +27129,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-46",
       "Artículo 46. Organización de la extinción de los incend"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los beneficiarios."
     ]
   ],
   "litigios": [
@@ -28587,6 +28647,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-25",
       "Artículo 25. Tribunal."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-38",
+      "Artículo 38. De la obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-63",
+      "Artículo 63. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "limiten": [
@@ -31378,6 +31462,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de los Presupuestos Generales del Es"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-1",
       "Artículo 1. Ámbito de los Presupuestos Generales del Es"
@@ -35429,6 +35519,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-48",
       "Artículo 48. Méritos."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "libres": [
@@ -37217,6 +37313,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-66",
+      "Artículo 66. Establecimiento de puerto base."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-68",
+      "Artículo 68. Requisitos para los cambios de base."
     ]
   ],
   "literarias": [
@@ -38941,6 +39049,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "liquidadores": [
@@ -42509,6 +42623,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-86",
       "Artículo 86. Canon de los Colegios."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-2",
+      "Artículo 2. Incentivos a la reinversión en empresas de "
     ]
   ],
   "liquidativo": [
@@ -43905,6 +44025,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Colaboración entre los órganos interesados"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
     ]
   ],
   "ligada": [
@@ -44549,6 +44675,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title5",
+      "art-24",
+      "Artículo 24. Contratación."
     ]
   ],
   "licitaciones": [
@@ -44839,6 +44971,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-13",
       "Artículo 13. Planes Directores de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "licitadores": [
@@ -47659,6 +47803,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-76",
       "Artículo 76. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title11",
+      "art-62",
+      "Artículo 62. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
     ]
   ],
   "liberales": [
@@ -47733,6 +47889,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "libranzas": [
@@ -47771,6 +47939,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "literarios": [
@@ -48252,6 +48426,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
     ],
     [
       "BOE-A-2006-3377",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-2000-24118",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -49863,6 +50049,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "liquido": [
@@ -50797,6 +50989,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-19",
       "Artículo 19. Objetos de arte y antigüedades."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "limitadas": [
@@ -51537,6 +51735,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "lienzos": [
@@ -52111,6 +52327,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-29",
       "Artículo 29. Acciones frente a entidades aseguradoras s"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "liquidadas": [
@@ -53141,6 +53369,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "limitados": [
@@ -53791,6 +54025,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "limitativas": [
@@ -54237,6 +54477,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "liquidatorios": [
@@ -54621,6 +54885,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "litigioso": [
@@ -54707,6 +54977,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-117",
       "Artículo 117. Comunicación al adquirente."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "litispendencia": [
@@ -56579,6 +56855,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "liquidas": [
@@ -58295,6 +58577,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-10",
       "Artículo 10. Realizados con fondos librados a justifica"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-39",
+      "Artículo 39. Decano."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribución y transferencia de créditos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
     ]
   ],
   "librados": [
@@ -61603,6 +61915,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Normativa aplicable y exacción del Impuesto"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-19",
+      "Artículo 19. Reducción de los tipos de gravamen especia"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-20",
+      "Artículo 20. Reducción de los tipos de gravamen especia"
     ]
   ],
   "liquidaran": [
@@ -62103,6 +62433,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-62",
       "Artículo 62. Liquidación definitiva."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las franquicias y exenciones"
     ]
   ],
   "litigiosos": [
@@ -62255,6 +62603,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "librador": [
@@ -63701,6 +64055,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-34",
       "Artículo 34. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
     ]
   ],
   "libren": [
@@ -64085,6 +64445,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-19",
       "Artículo 19. Acción protectora de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitud de autorización."
     ]
   ],
   "limito": [
@@ -65195,6 +65567,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "liar": [
@@ -67643,6 +68021,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "liberalizacion": [
@@ -68011,6 +68395,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Dependencia y funciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 25/1988, de 29 de j"
     ]
   ],
   "liberaliza": [
@@ -69353,6 +69761,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-85-bis",
       "Artículo 85 bis. Libranzas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "literalmente": [
@@ -69671,6 +70085,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-23",
       "Artículo 23. Prórroga de los plazos de cumplimiento y e"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
     ]
   ],
   "licitadas": [
@@ -69967,6 +70387,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "limitativa": [
@@ -70715,6 +71141,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-78",
       "Artículo 78. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-76",
+      "Artículo 76. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "libretas": [
@@ -72071,6 +72503,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "limpiaran": [
@@ -72091,6 +72529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "limpiados": [
@@ -72897,6 +73341,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "limpiara": [
@@ -72905,6 +73355,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-45",
       "Artículo 45. Control final."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
     ]
   ],
   "linaje": [
@@ -73277,6 +73733,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "limpiarlos": [
@@ -73511,6 +73979,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho de adquisición preferente. Tanteo "
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lisimetricas": [
@@ -73973,6 +74447,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación de venta."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "articulo-unico-prototipo-racial-de-la-raza-bovina-de-lidia",
+      "Artículo único. Prototipo racial de la raza bovina de l"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "ligamento": [
@@ -74001,6 +74499,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Procedimientos entre graneleros y terminale"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones del transporte para los interc"
     ]
   ],
   "limpiaparabrisas": [
@@ -75601,6 +76105,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "limitarles": [
@@ -75927,6 +76437,44 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicaciones y suministro de información"
+    ]
+  ],
+  "liston": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "lisardo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "litograficas": [
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "lizacion": [
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-39",
+      "Artículo 39. Inspección y reconocimiento en puertos ext"
     ]
   ]
 };

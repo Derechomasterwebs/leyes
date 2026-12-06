@@ -13793,6 +13793,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Cuentas anuales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "unilateral": [
@@ -14425,6 +14431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "unilaterales": [
@@ -14871,6 +14883,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "uniones": [
@@ -17299,6 +17317,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-40",
       "Artículo 40. El Secretario General y el Vicesecretario "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
     ]
   ],
   "unidas": [
@@ -19067,6 +19091,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "universalidad": [
@@ -19635,6 +19677,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-63",
       "Artículo 63. Legitimación para recurrir."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "unitario": [
@@ -22441,6 +22489,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unida": [
@@ -22881,6 +22941,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-44",
       "Artículo 44. Representación en el supuesto de asistenci"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "unido": [
@@ -24181,6 +24247,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-25",
       "Artículo 25. Órganos colegiados y órganos unipersonales"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos de gobierno."
     ]
   ],
   "unspsc": [
@@ -30193,6 +30265,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Alternativas propuestas y su solución."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "unificar": [
@@ -31459,6 +31543,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-76",
       "Artículo 76. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-74",
+      "Artículo 74. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "unificadas": [
@@ -32963,6 +33059,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "unifilar": [

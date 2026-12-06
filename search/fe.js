@@ -3845,6 +3845,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6821",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
+      "Artículo segundo. Reforma de la disposición adicional ú"
     ]
   ],
   "fermentacion": [
@@ -12711,6 +12723,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title11",
       "art-50",
       "Artículo 50. Deber de abstención."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "ferial": [
@@ -18703,6 +18721,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-18",
       "Artículo 18. Práctica de las comunicaciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "festivo": [
@@ -18909,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "ferreas": [
@@ -20111,6 +20141,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "feminista": [
@@ -22739,6 +22781,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "fechara": [
@@ -23297,6 +23357,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Domicilio."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "fed": [
@@ -23825,6 +23891,108 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-29",
       "Artículo 29. Control y reintegro de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-22",
+      "Artículo 22. Información y seguimiento."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-11",
+      "Artículo 11. Deber de información."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos y objetivos de las ayudas."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-4",
+      "Artículo 4. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-5",
+      "Artículo 5. Distribución y transferencia de créditos."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimiento de los porcentajes correspo"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios básicos del procedimiento de con"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-6",
+      "Artículo 6. Supresión de las limitaciones en el derecho"
     ]
   ],
   "fepyme": [
@@ -24495,6 +24663,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-65",
+      "Artículo 65. Resolución de los procedimientos de respon"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-4",
+      "Artículo 4. Dirección General de Ferrocarriles."
     ]
   ],
   "ferratas": [

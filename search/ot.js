@@ -6703,6 +6703,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Colaboración de las entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-44",
+      "Artículo 44. De los derechos de los colegiados."
     ]
   ],
   "otorgue": [
@@ -10359,6 +10365,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-62",
       "Artículo 62. Responsabilidad del transmitente y del oto"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
     ]
   ],
   "otorgandole": [
@@ -13079,6 +13091,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "otpce": [
@@ -13143,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-111",
       "Artículo 111. Facultades del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "otorgasen": [
@@ -13999,6 +14023,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los beneficiarios."
     ]
   ],
   "otorgarlas": [
@@ -14319,6 +14349,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "ote": [
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

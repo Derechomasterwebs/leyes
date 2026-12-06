@@ -43,6 +43,66 @@ window.BOE_SEARCH_SHARDS["lp"] = {
       "title4",
       "art-15",
       "Artículo 15. Sanciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del Reglamento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-10",
+      "Artículo 10. Atribuciones y facultades de los inspector"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-48",
+      "Artículo 48. Infracciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-53",
+      "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-54",
+      "Artículo 54. Medidas no sancionadoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-55",
+      "Artículo 55. Indemnización por daños y perjuicios."
     ]
   ],
   "lps": [

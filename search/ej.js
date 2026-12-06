@@ -12851,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejecutividad de acuerdos y actas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ejes": [
@@ -13683,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutiva": [
@@ -17117,6 +17129,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
     ]
   ],
   "ejercido": [
@@ -21525,6 +21549,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "ejercitarse": [
@@ -26197,6 +26227,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-45",
       "Artículo 45. Prescripción de acciones."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los inspectores y subinspe"
     ]
   ],
   "ejemplo": [
@@ -28345,6 +28387,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-28",
+      "Artículo 28. Régimen de Seguridad Social de los Cuerpos"
     ]
   ],
   "ejecutoriedad": [
@@ -33021,6 +33069,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-73",
       "Artículo 73. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-8",
+      "Artículo 8. La función inspectora de la Administración "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-14",
+      "Artículo 14. Establecimientos de distribución."
     ]
   ],
   "ejecutarla": [
@@ -34055,6 +34115,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "ejecutarlas": [
@@ -38049,6 +38115,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-13",
+      "Artículo 13. De la duración del mandato de los cargos d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "ejemplaridad": [
@@ -38857,6 +38935,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejercicio de la profesión en grupo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-26",
+      "Artículo 26. Del Decano."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "ejerciente": [
@@ -39279,6 +39369,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-143",
       "Artículo 143. Normas electorales generales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "ejercitando": [
@@ -39989,6 +40085,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-48",
+      "Artículo 48. Modificación de la Ley de Expropiación For"
     ]
   ],
   "ejecutaba": [
@@ -42113,6 +42215,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-33",
+      "Artículo 33. Opción por tributar por obligación persona"
     ]
   ],
   "ejecutoras": [
@@ -44555,6 +44663,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-27",
       "Artículo 27. Valoración del suelo en régimen de equidis"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ejeme": [

@@ -44,5 +44,19 @@ window.BOE_SEARCH_SHARDS["ax"] = {
       "art-77",
       "Artículo 77. Requisitos."
     ]
+  ],
+  "axiblanco": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
   ]
 };

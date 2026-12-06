@@ -14177,6 +14177,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-49",
       "Artículo 49. Solicitud de inscripción de las modificaci"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-13",
+      "Artículo 13. Control de las ayudas."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "ajeno": [
@@ -15013,6 +15043,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-8",
       "Artículo 8. Inadmisión de peticiones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos de las operaciones."
     ]
   ],
   "ajuar": [

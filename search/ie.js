@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-12",
       "Artículo 12. Laboratorios oficiales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "iet": [
@@ -559,6 +565,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "ief": [
@@ -819,6 +837,14 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-2",
       "Artículo 2. Incapacidad permanente."
+    ]
+  ],
+  "ieirpfi": [
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
     ]
   ]
 };

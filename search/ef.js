@@ -12303,6 +12303,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-85",
       "Artículo 85. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-84",
+      "Artículo 84. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "efectuara": [
@@ -23223,6 +23235,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
     ]
   ],
   "eficazmente": [
@@ -23747,6 +23765,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-63",
       "Artículo 63. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-30",
+      "Artículo 30. Del Tesorero."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "eficientes": [
@@ -24451,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-18",
       "Artículo 18. Reserva para nuevos entrantes."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción, fines y d"
     ]
   ],
   "efectuando": [
@@ -24927,6 +24981,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-41",
       "Artículo 41. El Tesorero y el Vicetesorero."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
     ]
   ],
   "efectuarlas": [
@@ -25165,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-71",
       "Artículo 71. Verificación de la variedad."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-8",
+      "Artículo 8. Destino ulterior de los bienes y efectos."
     ]
   ],
   "efectuo": [
@@ -25593,6 +25665,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "efluente": [
@@ -26443,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "efp": [

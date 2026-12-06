@@ -5677,6 +5677,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-19",
       "Artículo 19. Programas comarcales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-64",
+      "Artículo 64. Empresas mixtas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "equidad": [
@@ -8175,6 +8187,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-57",
+      "Artículo 57. Real Patronato sobre Discapacidad."
     ]
   ],
   "equivalentes": [
@@ -9391,6 +9409,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-10",
       "Artículo 10. Imposición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificación del artículo 70 de la Ley 11/"
     ]
   ],
   "equipajes": [
@@ -9963,6 +9987,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
     ]
   ],
   "equipamiento": [
@@ -12655,6 +12691,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
     ]
   ],
   "equitativo": [
@@ -13455,6 +13503,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Uso de los sistemas de identificación autom"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equivalent": [
@@ -16499,6 +16553,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas generales."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
     ]
   ],
   "equipan": [
@@ -17835,6 +17901,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las medidas alternativas q"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equinoccial": [
@@ -18755,6 +18827,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equidistribucion": [

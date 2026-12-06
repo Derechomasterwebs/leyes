@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["36"] = {
       "art-6-2",
       "Artículo 6. Intensidad de campo máxima permitida."
     ]
+  ],
+  "36r03": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ]
   ]
 };

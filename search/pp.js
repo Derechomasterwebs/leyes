@@ -372,5 +372,13 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "art-13",
       "Artículo 13. Precio final del mercado peninsular y de l"
     ]
+  ],
+  "ppii": [
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
+    ]
   ]
 };

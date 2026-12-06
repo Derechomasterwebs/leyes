@@ -1461,6 +1461,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Sistema financiero."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "apoyado": [
@@ -15541,6 +15553,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-29",
       "Artículo 29. Sustitución del procurador en determinadas"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
     ]
   ],
   "aprecie": [
@@ -20395,6 +20413,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de eficacia."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del Reglamento."
     ]
   ],
   "aprobara": [
@@ -26847,6 +26871,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-49",
       "Artículo 49. Clases de faltas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "apoyen": [
@@ -35191,6 +35221,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
     ]
   ],
   "apertura": [
@@ -37821,6 +37857,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
     ]
   ],
   "apuesta": [
@@ -40969,6 +41023,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-23",
       "Artículo 23. Autoridad competente para certificar la co"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "aparejada": [
@@ -44993,6 +45059,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-92",
+      "Artículo 92. Concurrencia de responsabilidades."
     ]
   ],
   "aprendizajes": [
@@ -53407,6 +53479,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación obligatoria."
     ]
   ],
   "aplicativa": [
@@ -58801,6 +58885,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Prueba de uso."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "apoderado": [
@@ -59743,6 +59833,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "apreciacion": [
@@ -65917,6 +66013,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "aplicandose": [
@@ -69317,6 +69419,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "apta": [
@@ -69673,6 +69787,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-21",
       "Artículo 21. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "apreciada": [
@@ -70281,6 +70401,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-8",
       "Artículo 8. Efectos de los reconocimientos médicos y de"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-4",
+      "Artículo 4. Beneficiarios."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-36",
+      "Artículo 36. Convocatoria y sesiones."
     ]
   ],
   "aplazadas": [
@@ -72011,6 +72155,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Moderación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-8",
+      "Artículo 8. Concurrencia de sanciones."
     ]
   ],
   "aparicion": [
@@ -72823,6 +72973,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "aprobando": [
@@ -73101,6 +73263,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-73",
       "Artículo 73. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
     ]
   ],
   "aproximado": [
@@ -73907,6 +74075,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-38",
       "Artículo 38. El Presidente."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-56",
+      "Artículo 56. Bienes del Colegio."
     ]
   ],
   "aparejador": [
@@ -75021,6 +75195,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-47",
       "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "aperitivos": [
@@ -75071,6 +75251,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "aplazamiento": [
@@ -76541,6 +76727,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-14",
+      "Artículo 14. Modalidades de la primera instalación."
     ]
   ],
   "aportarse": [
@@ -78035,6 +78227,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-12",
       "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de las explotaciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-12",
+      "Artículo 12. De la Seguridad Social."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "apreciados": [
@@ -78515,6 +78731,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-17",
       "Artículo 17. Registro Central de Extranjeros."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "apoye": [
@@ -80347,6 +80569,42 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-18",
       "Artículo 18. Expulsión."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-90",
+      "Artículo 90. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "apud": [
@@ -81935,6 +82193,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "apartandose": [
@@ -84391,6 +84661,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-79",
       "Artículo 79. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "apoyaran": [
@@ -84711,6 +84993,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-57",
       "Artículo 57. Calidad sanitaria."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "aportarlo": [
@@ -85339,6 +85627,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-7",
       "Artículo 7. Comité de recursos."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "aportarlos": [
@@ -85787,6 +86087,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
     ]
   ],
   "aproxime": [
@@ -86067,6 +86385,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-19",
       "Artículo 19. La Dirección de Programas e Industria."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "aporofobia": [
@@ -86671,6 +86995,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-31",
       "Artículo 31. Aplazamientos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "aportarsele": [
@@ -87763,6 +88093,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-36",
       "Artículo 36. Laudo por acuerdo de las partes."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "aprovechados": [
@@ -88667,6 +89003,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General de Política de la Pequeñ"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "apresamiento": [
@@ -88687,6 +89029,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "aprovechen": [
@@ -90891,6 +91245,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "apuntes": [
@@ -91893,6 +92253,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificación de los programas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
     ]
   ],
   "aprehendidos": [
@@ -91973,6 +92339,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "aparecieren": [
@@ -93193,6 +93565,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "aparto": [
@@ -93775,6 +94153,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-132",
       "Artículo 132. Contenido del documento de constitución."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-48",
+      "Artículo 48. Modificación de la Ley de Expropiación For"
     ]
   ],
   "apego": [
@@ -94605,6 +94989,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-48",
       "Artículo 48. Cumplimiento del rendimiento eléctrico equ"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aprovisionamientos": [
@@ -95819,6 +96209,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-105",
+      "Artículo 105. Clases."
     ]
   ],
   "aproximar": [
@@ -96453,6 +96867,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-229",
       "Artículo 229. Deber de evitar situaciones de conflicto "
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "apilado": [
@@ -97485,6 +97905,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Reglas aplicables a las certificaciones, ap"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-14",
+      "Artículo 14. Inspecciones de las Administraciones públi"
     ]
   ],
   "aplanados": [
@@ -98705,6 +99131,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-86",
       "Artículo 86."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "aprehensor": [
@@ -98802,6 +99234,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
     ],
     [
       "BOE-A-1995-16257",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -100111,6 +100549,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "apilados": [
@@ -100493,6 +100937,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-11",
       "Artículo 11. Generalidades. Condiciones técnicas."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "aproximarse": [
@@ -100657,6 +101107,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-39",
+      "Artículo 39. Inspección y reconocimiento en puertos ext"
     ]
   ],
   "aproximen": [
@@ -100713,6 +101169,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-42",
       "Artículo 42. Bloqueo de pasos a nivel."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-4",
+      "Artículo 4. Clasificación Nacional de Buques."
     ]
   ],
   "apartadero": [
@@ -100845,6 +101307,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "aproximandose": [
@@ -101689,6 +102157,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-32",
       "Artículo 32. Reducción o retirada de las condiciones de"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "aplicarles": [
@@ -102929,6 +103403,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Presunción de control."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "apunta": [
@@ -103167,6 +103647,38 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ]
+  ],
+  "aplomos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "aplomadas": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "apuntando": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "aporcado": [
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ]
 };

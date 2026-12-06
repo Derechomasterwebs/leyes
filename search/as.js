@@ -6831,6 +6831,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asistencia": [
@@ -9531,6 +9537,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-72",
       "Artículo 72. Entregas a cuenta de las participaciones a"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "asignados": [
@@ -26077,6 +26089,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-13",
       "Artículo 13. Vicerrectores."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "asistencial": [
@@ -28533,6 +28557,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Tramitación de las ayudas sociales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "aspecto": [
@@ -49777,6 +49807,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-19",
       "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de los inspectores y subinspe"
     ]
   ],
   "asunto": [
@@ -53975,6 +54023,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
+      "Artículo séptimo. Funciones de los Secretarios en las S"
     ]
   ],
   "asistentes": [
@@ -55233,6 +55287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Causas de abstención."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-25",
+      "Artículo 25. Ayudas no reintegrables."
     ]
   ],
   "asistenciales": [
@@ -60501,6 +60561,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento de solicitud de inclusión de "
     ]
   ],
   "asimila": [
@@ -61105,6 +61171,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio general de asimilación con el abo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-35",
+      "Artículo 35. Otras normas comunes."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "ascensores": [
@@ -62599,6 +62683,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-12",
       "Artículo 12. Fase de resolución."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Programación Económica"
     ]
   ],
   "aspira": [
@@ -62847,6 +62949,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "asignen": [
@@ -65277,6 +65385,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "asociativas": [
@@ -66065,6 +66179,66 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-31",
       "Artículo 31. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-9",
+      "Artículo 9. Bonificación de intereses."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-41",
+      "Artículo 41. Instrumentos de la política de ordenación "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-56",
+      "Artículo 56. Entidades asociativas y organizaciones sin"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-110",
+      "Artículo 110. Suspensión condicional."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los cesionarios agrarios."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "asociativa": [
@@ -66631,6 +66805,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-30",
       "Artículo 30. Régimen jurídico de la inscripción."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-14",
+      "Artículo 14. Modalidades de la primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
     ]
   ],
   "asesora": [
@@ -67173,6 +67365,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos para la realización de las publi"
     ]
   ],
   "asociarse": [
@@ -67433,6 +67637,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejercicio de la profesión en grupo."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "asume": [
@@ -68619,6 +68829,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-11",
       "Artículo 11. Composición."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "asumirla": [
@@ -70005,6 +70221,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-14",
+      "Artículo 14. Subdirecciones Generales y otros órganos."
     ]
   ],
   "asamblearios": [
@@ -74705,6 +74927,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Resolución de autorización."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-7",
+      "Artículo 7. Resolución del procedimiento."
     ]
   ],
   "aseguradores": [
@@ -76019,6 +76247,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Derechos."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
     ]
   ],
   "asignable": [
@@ -76069,6 +76303,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "asignarsele": [
@@ -77533,6 +77773,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los avales del Estado."
     ]
   ],
   "asimilaran": [
@@ -77799,6 +78045,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-67",
       "Artículo 67. Fondo mutual y garantías financieras."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "asimiladas": [
@@ -78563,6 +78815,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-8",
+      "Artículo 8. Destino ulterior de los bienes y efectos."
     ]
   ],
   "asilados": [
@@ -79391,6 +79649,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la concesión de microcréditos p"
     ]
   ],
   "astillado": [
@@ -80031,6 +80295,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección y seguimiento de las prestaciones"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-15",
+      "Artículo 15. Secretaría General."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-39",
+      "Artículo 39. Modificación de la Ley 53/1984, de 26 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-42",
+      "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
     ]
   ],
   "asentadas": [
@@ -81025,6 +81313,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-16",
       "Artículo 16. Cese del estatuto."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "ascendiente": [
@@ -83017,6 +83323,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-110",
       "Artículo 110. Representaciones."
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-12",
+      "Artículo 12. Convocatoria, constitución y régimen de ad"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "asistieren": [
@@ -85559,6 +85877,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "asumiendolas": [
@@ -86371,6 +86695,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "astronomicas": [
@@ -86743,6 +87079,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-49",
       "Artículo 49. Régimen de impugnación de actos del Consej"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "aseguramientos": [
@@ -87137,6 +87485,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-50",
       "Artículo 50. La Asamblea de la Demarcación territorial."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-32",
+      "Artículo 32. Composición."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos del ejercicio profesional"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-8",
+      "Artículo 8. Constitución y funcionamiento de la Junta G"
     ]
   ],
   "asemejaran": [
@@ -87411,6 +87783,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-26",
+      "Artículo 26. Vocales de la Junta de Gobierno."
     ]
   ],
   "asegurandose": [
@@ -87773,6 +88151,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "asalariado": [
@@ -87925,6 +88309,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de las explotaciones."
     ]
   ],
   "aseguraba": [
@@ -88175,6 +88565,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Ponencias."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
+      "Artículo séptimo. Funciones de los Secretarios en las S"
     ]
   ],
   "asignandoseles": [
@@ -88467,6 +88863,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-40",
       "Artículo 40. El Secretario General y el Vicesecretario "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
     ]
   ],
   "aseos": [
@@ -88819,6 +89221,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito territorial."
     ]
   ],
   "asumirse": [
@@ -89089,6 +89503,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Períodos de cotización."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-1",
+      "Artículo 1. Cooperativas agrarias."
     ]
   ],
   "asistent": [
@@ -89229,6 +89649,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-17",
+      "Artículo 17. Creación de unidades o centros mixtos y as"
     ]
   ],
   "asociase": [
@@ -90079,6 +90505,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
     ]
   ],
   "asequibles": [
@@ -91051,6 +91483,96 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-66",
+      "Artículo 66. Establecimiento de puerto base."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-23",
+      "Artículo 23. Tramitación y resolución de las solicitude"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-24",
+      "Artículo 24. Modificación de las solicitudes de autoriz"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-25",
+      "Artículo 25. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-26",
+      "Artículo 26. Dirección de obra para la construcción de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-28",
+      "Artículo 28. Inspección y control de la construcción en"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-29",
+      "Artículo 29. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-30",
+      "Artículo 30. Inspección y control de la botadura de buq"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-31",
+      "Artículo 31. Pruebas oficiales de buques construidos en"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "astrakanes": [
@@ -91377,6 +91899,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
     ]
   ],
   "ascienden": [
@@ -91550,6 +92078,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-4",
+      "Artículo 4. De la financiación de los créditos aprobado"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-4",
       "Artículo 4. De la financiación de los créditos aprobado"
@@ -91843,6 +92377,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-17",
+      "Artículo 17. Iniciación a instancia de personas interes"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-31",
+      "Artículo 31. Pruebas oficiales de buques construidos en"
     ]
   ],
   "asimetricas": [
@@ -91971,6 +92529,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-59",
       "Artículo 59. Patrimonio propio no comprometido."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "asignarlas": [
@@ -92775,6 +93339,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-54",
       "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-55",
+      "Artículo 55. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "asimilar": [
@@ -93121,6 +93691,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "asociativos": [
@@ -93763,6 +94339,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "asimilen": [
@@ -93911,6 +94493,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-31",
       "Artículo 31. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "asilada": [
@@ -94177,6 +94765,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "asbestos": [
@@ -94637,6 +95231,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-76",
       "Artículo 76. Objetividad y calidad de la información y "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-27",
+      "Artículo 27. Patrocinio de reuniones científicas."
     ]
   ],
   "asesorias": [
@@ -94829,6 +95429,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "asegurable": [
@@ -95455,6 +96061,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-84",
       "Artículo 84. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asiente": [
@@ -96005,6 +96617,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-21",
       "Artículo 21. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2001-6821",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "asideros": [
@@ -96025,6 +96643,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Condiciones de seguridad y habitabilidad pa"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "ascensional": [
@@ -96075,6 +96699,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "assistance": [
@@ -96655,6 +97285,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "astil": [
@@ -96677,6 +97313,90 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "astracanados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "astisucios": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "astiblancos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "astiacaramelados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "astinegros": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "astiverdes": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "astifinos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "astifinas": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "astiblancas": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

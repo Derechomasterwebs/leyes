@@ -8983,6 +8983,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Distinciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos y demás tributos en relación con "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
     ]
   ],
   "crudo": [
@@ -9979,6 +10015,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "cruces": [
@@ -10713,6 +10767,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-44",
       "Artículo 44. Insignias."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "cria": [
@@ -17469,6 +17535,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Deber de información."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
     ]
   ],
   "cree": [
@@ -20671,6 +20755,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-17",
       "Artículo 17. Empresas de trabajo temporal."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Igualdad de trato y oportunidades."
     ]
   ],
   "creatividad": [
@@ -21093,6 +21183,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Áreas."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crimen": [
@@ -22329,6 +22425,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-99",
       "Artículo 99. Modificación de la Ley 26/2003, de 17 de j"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
     ]
   ],
   "criticas": [
@@ -23281,6 +23383,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "crudos": [
@@ -24669,6 +24777,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Emisión del billete aéreo."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-10",
+      "Artículo 10. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "crmf": [
@@ -25849,6 +25969,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-24",
       "Artículo 24. Proclamación de electos y acta de proclama"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-39",
+      "Artículo 39. Decano."
     ]
   ],
   "creaciones": [
@@ -29069,6 +29195,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-21",
+      "Artículo 21. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-36",
+      "Artículo 36. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -30213,6 +30357,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-16",
       "Artículo 16. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
     ]
   ],
   "cronologica": [
@@ -32123,6 +32273,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -32335,6 +32491,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Control de la calidad de las aguas de baño."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "creyese": [
@@ -33465,6 +33627,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     [
       "BOE-A-2007-10867",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -35549,6 +35717,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Fines de la información obtenida."
+    ]
+  ],
+  "cromatica": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ]
 };

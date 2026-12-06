@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["02"] = {
       "art-65",
       "Artículo 65. Cuantía de la ayuda."
     ]
+  ],
+  "02xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
   ]
 };

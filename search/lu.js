@@ -2369,6 +2369,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen de actividades."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-1",
+      "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento en el Impuesto sobre la Renta "
     ]
   ],
   "lugares": [
@@ -4187,6 +4199,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "lunes": [
@@ -5781,6 +5799,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "lubricantes": [
@@ -7027,6 +7063,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Aplicación del Plan General de Contabilidad"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-22",
+      "Artículo 22. Tratamiento en el Impuesto sobre la Renta "
     ]
   ],
   "luminica": [
@@ -7471,6 +7519,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "lucernarios": [
@@ -7589,6 +7661,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "luminiscencia": [
@@ -8183,6 +8267,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-10",
       "Artículo 10. Políticas de memoria democrática."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "lucharon": [
@@ -9199,6 +9289,28 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ]
+  ],
+  "lucero": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "luceros": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

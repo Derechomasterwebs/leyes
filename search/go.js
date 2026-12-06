@@ -4567,6 +4567,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "gozara": [
@@ -5373,6 +5379,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-21",
       "Artículo 21. Finalización."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la regulación del tratamie"
     ]
   ],
   "gozan": [
@@ -5951,6 +5969,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Garantías de los terceros países autorizado"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-45",
+      "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-1",
+      "Artículo 1. De la naturaleza jurídica de los Colegios y"
     ]
   ],
   "goza": [
@@ -8555,6 +8591,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gomera": [
@@ -8863,6 +8905,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales en las provincias en las que no rad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "gondola": [
@@ -9567,6 +9621,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "gomero": [
@@ -9817,6 +9877,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "golpearse": [
@@ -10085,6 +10151,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Rectificación de deficiencias."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "gofrado": [

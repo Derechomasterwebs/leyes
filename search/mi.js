@@ -3141,6 +3141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "militar": [
@@ -15411,6 +15417,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
+      "Artículo segundo. Reforma de la disposición adicional ú"
     ]
   ],
   "migratoria": [
@@ -15841,6 +15853,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-tercero-principios-rectores-de-la-politica-espanola",
       "Artículo tercero. Principios rectores de la política es"
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación."
     ]
   ],
   "micromodulos": [
@@ -22765,6 +22783,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "minerales": [
@@ -25087,6 +25117,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-47",
+      "Artículo 47. Pensiones no concurrentes del extinguido S"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
     ]
   ],
   "mineros": [
@@ -26117,6 +26183,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-17",
+      "Artículo 17. Creación de unidades o centros mixtos y as"
     ]
   ],
   "mixta": [
@@ -27489,6 +27567,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-17",
+      "Artículo 17. Creación de unidades o centros mixtos y as"
     ]
   ],
   "minoraran": [
@@ -27833,6 +27923,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-76",
       "Artículo 76. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-74",
+      "Artículo 74. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "minusvalias": [
@@ -30487,6 +30589,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "minusvalia": [
@@ -31125,6 +31245,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-57",
+      "Artículo 57. Real Patronato sobre Discapacidad."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-10",
+      "Artículo 10. Elevación de los límites aplicables a los "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
     ]
   ],
   "minorias": [
@@ -31565,6 +31709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "minoraciones": [
@@ -31783,6 +31933,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
     ]
   ],
   "milesimas": [
@@ -31815,6 +31971,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "minorado": [
@@ -32315,6 +32477,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "mineralogia": [
@@ -34091,6 +34277,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-4",
+      "Artículo 4. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-6",
+      "Artículo 6. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-16561",
+      "title1",
+      "articulo-unico-ambito-objetivo",
+      "Artículo único. Ámbito objetivo."
     ]
   ],
   "milesima": [
@@ -35325,6 +35529,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-64",
       "Artículo 64. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la deducción por actividade"
     ]
   ],
   "migracion": [
@@ -36211,6 +36421,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-2",
       "Artículo 2. Actuación de la Policía Judicial."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "miras": [
@@ -36413,6 +36629,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión Delegada del Gobierno para Asuntos"
+    ],
+    [
+      "BOE-A-2000-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "ministra": [
@@ -39739,6 +39961,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "minoritarios": [
@@ -39929,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-36",
       "Artículo 36. Participaciones en el capital de la socied"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "milla": [
@@ -40247,6 +40487,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-19",
       "Artículo 19. Prestaciones familiares de la Seguridad So"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
     ]
   ],
   "minoren": [
@@ -40435,6 +40681,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "minorarse": [
@@ -42057,6 +42309,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "mililitro": [
@@ -42911,6 +43175,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-10",
+      "Artículo 10. Subvención para la minoración de anualidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
     ]
   ],
   "miercoles": [
@@ -43927,6 +44209,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-14",
       "Artículo 14. Responsabilidades."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "miden": [
@@ -45803,6 +46091,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la concesión de microcréditos p"
     ]
   ],
   "midan": [
@@ -47157,6 +47451,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "microorganismos": [
@@ -47601,6 +47901,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-28",
       "Artículo 28. Reconocimiento intermedio."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "minucioso": [
@@ -47627,6 +47933,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-35",
       "Artículo 35. Atribuciones del Tesorero-Contador."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "mieles": [
@@ -48715,6 +49027,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "miteco": [
@@ -48983,6 +49301,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title21",
       "art-14-11",
       "Artículo 14. Restricciones ambientales al uso de caudal"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "minicentrales": [
@@ -49859,6 +50183,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "microclima": [
@@ -50979,6 +51309,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ]
+  ],
+  "miura": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mirones": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

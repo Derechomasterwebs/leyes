@@ -3079,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Preparación y envío de informes."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "optimas": [
@@ -3249,6 +3255,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-18",
       "Artículo 18. Rendimiento de las nuevas plantas de recup"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
     ]
   ],
   "optimizacion": [
@@ -4061,6 +4073,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "articulo-vigesimo-primero-racionalizacion-de-los-costes-del-",
       "Artículo vigésimo primero. Racionalización de los coste"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-segundo-optimizacion-de-las-tareas-jurisdiccionales",
+      "Artículo segundo. Optimización de las tareas jurisdicci"
     ]
   ],
   "operen": [
@@ -17941,6 +17959,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-26",
       "Artículo 26. Caudales ambientales."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "optara": [
@@ -18153,6 +18183,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "optar": [
@@ -21437,6 +21473,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-89",
       "Artículo 89. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "opte": [
@@ -26639,6 +26681,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Suspensión de la solicitud y examen de la "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "operaran": [
@@ -30999,6 +31053,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-27",
       "Artículo 27. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
     ]
   ],
   "operarse": [
@@ -32395,6 +32455,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-13",
       "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "optase": [
@@ -32825,6 +32891,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Calificación de los programas."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "optico": [
@@ -32923,6 +33001,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las instalaciones de carga y"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "opalo": [
@@ -32949,6 +33039,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "opusieran": [
@@ -33733,6 +33829,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-20",
       "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-21",
+      "Artículo 21. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "oponga": [
@@ -34545,6 +34653,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-36",
       "Artículo 36. Agotamiento del derecho de marca."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "oponen": [
@@ -34863,6 +34983,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-15",
       "Artículo 15. Normas aplicables a la solución del litigi"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "optativo": [
@@ -36095,6 +36221,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-55",
+      "Artículo 55. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "operatividad": [
@@ -36649,6 +36781,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de incorporación de nuevos u "
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Organización, Procedim"
     ]
   ],
   "optimicen": [
@@ -36857,6 +36995,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-17",
+      "Artículo 17. Iniciación a instancia de personas interes"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "operadora": [
@@ -37195,6 +37351,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-49",
       "Artículo 49. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-16",
+      "Artículo 16. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
     ]
   ],
   "optima": [
@@ -37467,6 +37647,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-36",
       "Artículo 36. Creación del Sistema nacional para la segu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "oponible": [
@@ -37733,6 +37919,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguimiento del cumplimiento del servicio d"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "opis": [
@@ -41071,6 +41263,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-8",
       "Artículo 8. Promoción en el trabajo."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación obligatoria."
     ]
   ],
   "opinar": [
@@ -41831,6 +42029,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-66",
       "Artículo 66. Productos y tarifas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "opinables": [

@@ -2249,6 +2249,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "soberania": [
@@ -18897,6 +18915,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "solidos": [
@@ -32959,6 +32983,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Selección de los proyectos."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducción para el fomento del uso de las nu"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducción por gastos de formación de person"
     ]
   ],
   "soporta": [
@@ -33015,6 +33051,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sorteos": [
@@ -36819,6 +36861,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-30",
       "Artículo 30. Evaluación."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-65",
+      "Artículo 65. Concepto de puerto base."
     ]
   ],
   "solidarias": [
@@ -38585,6 +38639,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Cantidades unitarias."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-48",
+      "Artículo 48. Deuda Pública."
     ]
   ],
   "solicitaran": [
@@ -43709,6 +43769,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
     ]
   ],
   "sobrantes": [
@@ -45743,6 +45809,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-55",
+      "Artículo 55. De los honorarios."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-17",
+      "Artículo 17. Obligaciones de los comerciantes u operado"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2000-13864",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "solucionado": [
@@ -47683,6 +47773,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-1",
+      "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "soportes": [
@@ -54073,6 +54175,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Distribución territorial de las subvencione"
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas excepcionales."
     ]
   ],
   "sordera": [
@@ -57791,6 +57899,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
     ]
   ],
   "societarias": [
@@ -58345,6 +58459,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "soportaran": [
@@ -59095,6 +59215,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "socavar": [
@@ -59285,6 +59411,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-14",
       "Artículo 14. Legitimados para instar el procedimiento d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "soportara": [
@@ -61521,6 +61653,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-47-ter",
       "Artículo 47 ter. Coordinación de competencias exacciona"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "someterlas": [
@@ -61625,6 +61775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-31",
+      "Artículo 31. Del Interventor."
     ]
   ],
   "sobrepase": [
@@ -62227,6 +62383,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Traslado de producción."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "sobrepasara": [
@@ -63149,6 +63311,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-7",
+      "Artículo 7. Establecimiento de los porcentajes correspo"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos de las explotaciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "soportado": [
@@ -63931,6 +64117,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "solicitarlo": [
@@ -64739,6 +64937,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11-ter",
       "Artículo 11 ter. Anulación por laudo de acuerdos societ"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-69",
+      "Artículo 69. Modificación de la Ley 24/1988, de 28 de j"
     ]
   ],
   "solucionar": [
@@ -65979,6 +66183,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "solicito": [
@@ -68785,6 +69001,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-45",
       "Artículo 45. Instalaciones con potencia superior a 50 M"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "sobrevuelen": [
@@ -69065,6 +69287,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-18",
       "Artículo 18. Emisión de ruido de los vehículos de motor"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "soja": [
@@ -69899,6 +70127,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-120",
       "Artículo 120. De la Mutualidad de los Procuradores."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
     ]
   ],
   "soportarlo": [
@@ -70245,6 +70479,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "soporto": [
@@ -70513,6 +70753,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "sobraron": [
@@ -70653,6 +70905,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-57",
       "Artículo 57. Formación y divulgación forestal."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-67",
+      "Artículo 67. Cambios de puerto base."
     ]
   ],
   "socioformativo": [
@@ -70961,6 +71219,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "solicitare": [
@@ -72025,6 +72289,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-74",
       "Artículo 74. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "sostuvieren": [
@@ -72125,6 +72395,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "solicitaren": [
@@ -73585,6 +73861,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Condiciones de ejecución y explotación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
     ]
   ],
   "soberana": [
@@ -74563,6 +74845,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Función de las autoridades competentes."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "sod": [
@@ -76203,6 +76497,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "sospechosas": [
@@ -78007,6 +78307,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-12",
       "Artículo 12. Reparos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-31",
+      "Artículo 31. Pruebas oficiales de buques construidos en"
     ]
   ],
   "soportarlas": [
@@ -78165,6 +78471,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-21",
       "Artículo 21. De las personas sujetas a la jurisdicción "
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-18",
+      "Artículo 18. Presentación fuera de plazo de la solicitu"
     ]
   ],
   "someten": [
@@ -78377,6 +78689,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "sordociegas": [
@@ -79547,6 +79865,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "solapa": [
@@ -79777,6 +80101,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Reparaciones o sustituciones de partes de c"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
     ]
   ],
   "sovietica": [
@@ -82405,6 +82735,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "sostenido": [
@@ -82647,6 +82989,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "solidamente": [
@@ -82833,6 +83181,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Garantías de fiabilidad y seguridad."
+    ],
+    [
+      "BOE-A-2000-18754",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "sostenibiiidad": [
@@ -83033,6 +83387,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-85",
       "Artículo 85. Deducciones de la cuota."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-36",
+      "Artículo 36. Límite cuantitativo excluyente de la oblig"
     ]
   ],
   "sobrevaloren": [
@@ -83335,6 +83695,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Evaluación de la seguridad de un producto."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-9",
+      "Artículo 9. Propietarios o responsables de las explotac"
     ]
   ],
   "solicitandole": [
@@ -83415,6 +83781,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Alta y baja en el Registro de Mediadores e"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "solapes": [
@@ -85315,6 +85687,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-33",
       "Artículo 33. Composición y funciones de la Comisión Eje"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
     ]
   ],
   "solventes": [
@@ -86177,6 +86555,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "so2": [
@@ -87221,6 +87611,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-123",
       "Artículo 123. Comunicaciones comerciales audiovisuales "
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos del personal."
     ]
   ],
   "sobreimpresion": [
@@ -87409,6 +87805,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "solipedos": [
@@ -87907,6 +88309,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
     ]
   ],
   "sobreembalajes": [
@@ -88991,6 +89405,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-20",
       "Artículo 20. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "solucionen": [
@@ -90853,6 +91273,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de la compensación equitativa"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "solana": [
@@ -92723,6 +93149,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "sobresaldran": [
@@ -93127,6 +93559,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "solsona": [
@@ -93223,6 +93661,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "soporiferas": [
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ]
+  ],
+  "sorban": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

@@ -209,6 +209,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
       "Artículo séptimo. Tasa por los servicios de inspección "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "iaip": [

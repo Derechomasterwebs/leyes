@@ -11973,6 +11973,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-15",
+      "Artículo 15. Composición y naturaleza."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "volviendo": [
@@ -12299,6 +12311,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-156",
       "Artículo 156. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-39",
+      "Artículo 39. Prescripción."
     ]
   ],
   "votado": [
@@ -12943,6 +12961,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-15",
       "Artículo 15. Responsabilidad de las asociaciones inscri"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "vote": [
@@ -17963,6 +17993,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "votarse": [
@@ -18031,6 +18067,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-11",
       "Artículo 11. Desarrollo de las sesiones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "votaran": [
@@ -18117,6 +18159,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "votara": [
@@ -18629,6 +18683,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "volantes": [
@@ -20849,6 +20909,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión Permanente."
     ]
   ],
   "voluminosos": [
@@ -21257,6 +21329,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "voluntades": [
@@ -21731,6 +21809,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-19",
       "Artículo 19. Marcado CE."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios básicos del procedimiento de con"
     ]
   ],
   "volframio": [
@@ -22779,6 +22863,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "voluminosa": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ]
 };

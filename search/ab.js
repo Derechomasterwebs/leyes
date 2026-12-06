@@ -669,6 +669,66 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas ulteriores."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-28",
+      "Artículo 28. Inspección y control de la construcción en"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-33",
+      "Artículo 33. Inspección y control de buques procedentes"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-34",
+      "Artículo 34. Inspección y control de buques procedentes"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de la Marina Mercante."
     ]
   ],
   "abril": [
@@ -5367,6 +5427,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
     ]
   ],
   "abastecimiento": [
@@ -7091,6 +7157,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de protección animal."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "abandono": [
@@ -8205,6 +8283,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-22",
       "Artículo 22. Constitución de la garantía."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes para la iniciación de la activ"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "abusiva": [
@@ -12573,6 +12663,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-54",
       "Artículo 54. Baja."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos de los cesionarios agrarios."
     ]
   ],
   "absorcion": [
@@ -18515,6 +18611,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-42",
       "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
     ]
   ],
   "abandonar": [
@@ -19345,6 +19447,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas ulteriores."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "abuso": [
@@ -20321,6 +20435,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones del Consejo de Personal."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
     ]
   ],
   "abarca": [
@@ -20701,6 +20821,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Campaña de comercialización."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-7",
+      "Artículo 7. Condiciones para la colocación del marcado "
     ]
   ],
   "abstenerse": [
@@ -22633,6 +22771,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-15",
+      "Artículo 15. Composición y naturaleza."
     ]
   ],
   "abstendran": [
@@ -23795,6 +23939,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "abogacia": [
@@ -27679,6 +27829,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Programas comarcales."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "abonado": [
@@ -29261,6 +29417,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-4",
       "Artículo 4. Validación de tiempos."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-3",
+      "Artículo 3. Bonificaciones."
     ]
   ],
   "absoluto": [
@@ -31671,6 +31833,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de las actividades inspectoras."
     ]
   ],
   "abran": [
@@ -32525,6 +32693,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-17",
       "Artículo 17. Visado diferido y convenios de visado."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "abonarsele": [
@@ -34017,6 +34191,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "abancalamiento": [
@@ -34855,6 +35035,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title10",
       "art-68",
       "Artículo 68. Expedientes disciplinarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
+      "Artículo sexto. Atribuciones de las Audiencias Provinci"
     ]
   ],
   "abusivo": [
@@ -36425,6 +36623,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-80",
       "Artículo 80. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-92",
+      "Artículo 92. Concurrencia de responsabilidades."
     ]
   ],
   "absolutoria": [
@@ -39205,6 +39415,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones."
     ]
   ],
   "abreviaturas": [
@@ -39723,6 +39951,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-44",
+      "Artículo 44. Nulidad de pleno derecho."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "abastezca": [
@@ -40207,6 +40447,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "abonasen": [
@@ -40975,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de las actividades inspectoras."
     ]
   ],
   "abogadas": [
@@ -41789,6 +42047,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-10-2",
       "Artículo 10. Venteos normal y de emergencia."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "abatible": [
@@ -42139,6 +42403,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-2",
       "Artículo 2. Ámbito, alcance y domicilio."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
     ]
   ],
   "abrazaderas": [
@@ -43127,6 +43397,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
     ]
   ],
   "abordando": [
@@ -43689,6 +43965,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "abandonaron": [
@@ -44067,6 +44355,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-8",
       "Artículo 8. Formación de unidad en casos de cambio de p"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "abastecer": [
@@ -44689,6 +44983,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Primas del reaseguro."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-73",
+      "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
     ]
   ],
   "abogacias": [
@@ -45023,6 +45323,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-108",
       "Artículo 108. Subasta con proposición económica en sobr"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "abastecidos": [
@@ -45465,6 +45771,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-4",
       "Artículo 4. Partes de los productos de la pesca."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "abarcados": [
@@ -45549,6 +45861,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inversión."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-7",
+      "Artículo 7. Animales de abasto."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-20",
+      "Artículo 20. Autorización y registro."
     ]
   ],
   "abandonada": [
@@ -45617,6 +45953,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-18",
       "Artículo 18. Comunicaciones."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
     ]
   ],
   "abastezcan": [
@@ -45939,6 +46281,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Activación de terminales de Inmarsat."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-28",
+      "Artículo 28. Inspección y control de la construcción en"
     ]
   ],
   "abanderarlo": [
@@ -46241,6 +46589,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-42",
       "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2001-3129",
+      "title1",
+      "art-4",
+      "Artículo 4. Retribuciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
     ]
   ],
   "abocadas": [
@@ -47237,6 +47597,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "abordase": [
@@ -47271,6 +47637,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-11",
       "Artículo 11. Métodos de ensayo."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "about": [
@@ -47415,6 +47787,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "abarloamientos": [
@@ -47629,6 +48013,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "abaran": [
@@ -48383,6 +48773,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Funciones de la Presidencia del Consejo Ge"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidente del Colegio."
     ]
   ],
   "aboquen": [
@@ -48899,6 +49295,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "abstuviere": [
@@ -48993,6 +49395,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Registros radioeléctricos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "abeja": [
@@ -49047,6 +49455,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "abdalajis": [
@@ -49139,6 +49553,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "abstraccion": [
@@ -49163,6 +49583,46 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22. Régimen económico y financiero."
+    ]
+  ],
+  "abundan": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "abultado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "abs": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ]
+  ],
+  "abeurador": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "abrevarlos": [
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ]
 };

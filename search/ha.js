@@ -12887,6 +12887,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-7",
+      "Artículo 7. Exenciones."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-12",
+      "Artículo 12. Dirección General de la Marina Mercante."
     ]
   ],
   "halle": [
@@ -17549,6 +17561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-40",
       "Artículo 40. Incompatibilidades para el desempeño de ca"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-31",
+      "Artículo 31. Pruebas oficiales de buques construidos en"
     ]
   ],
   "haciendo": [
@@ -23841,6 +23865,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
     ]
   ],
   "habilitadas": [
@@ -26361,6 +26391,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "habitadas": [
@@ -30865,6 +30901,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes en "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-7",
+      "Artículo 7. Reducción a un año del plazo para la bonifi"
     ]
   ],
   "habilita": [
@@ -32173,6 +32215,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-71",
+      "Artículo 71. De la condición para ser elegibles."
     ]
   ],
   "habil": [
@@ -37241,6 +37289,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos. Acta del Consejo."
     ]
   ],
   "habidas": [
@@ -37549,6 +37603,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-20",
       "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "haberle": [
@@ -44495,6 +44561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Iniciativas subvencionables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-60",
+      "Artículo 60. Modernización y reconversión."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de la pesca-turismo."
     ]
   ],
   "habilitara": [
@@ -46071,6 +46149,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hacerlas": [
@@ -46223,6 +46313,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-73",
       "Artículo 73. Procedimiento de extinción."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
     ]
   ],
   "habersela": [
@@ -47103,6 +47199,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "haberlos": [
@@ -47315,6 +47423,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "habrian": [
@@ -48863,6 +48977,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-59",
       "Artículo 59. Orden del día."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-1",
+      "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "hayanse": [
@@ -49241,6 +49373,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-segundo-instalaciones-existentes",
+      "Artículo segundo. Instalaciones existentes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "habitualidad": [
@@ -49483,6 +49633,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "habiendolos": [
@@ -50713,6 +50869,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-43",
       "Artículo 43. Cálculo de la indemnización de daños y per"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-32",
+      "Artículo 32. Construcción en el extranjero de buques de"
     ]
   ],
   "habitante": [
@@ -51081,6 +51243,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "hallada": [
@@ -51289,6 +51457,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "habla": [
@@ -51943,6 +52117,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18. Otros criterios para la determinación de l"
+    ],
+    [
+      "BOE-A-2001-11455",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas excepcionales."
     ]
   ],
   "habilitando": [
@@ -54771,6 +54951,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Prestaciones en beneficio de la comunidad."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "hablantes": [
@@ -55209,6 +55395,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-18",
+      "Artículo 18. Presentación fuera de plazo de la solicitu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "habilito": [
@@ -58059,6 +58257,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "halar": [
@@ -59015,6 +59219,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-130",
       "Artículo 130. Procedimiento para otorgar concesiones de"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
     ]
   ],
   "haces": [
@@ -59211,6 +59421,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho a la asistencia jurídica gratuita."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "habiendosela": [
@@ -59451,6 +59667,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Gastos e inversiones para habituar a los em"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-4",
+      "Artículo 4. Deducción por gastos de formación de person"
     ]
   ],
   "hablada": [
@@ -59851,6 +60073,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Cobertura del reaseguro."
+    ]
+  ],
+  "hacha": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "hamburgo": [
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ]
 };

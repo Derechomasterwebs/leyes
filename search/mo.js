@@ -11121,6 +11121,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos de carácter personal."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "motivo": [
@@ -20573,6 +20585,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Sistema financiero."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-10",
+      "Artículo 10. Veterinarios autorizados."
     ]
   ],
   "monitorizacion": [
@@ -33927,6 +33945,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Trámites especiales para la concesión de l"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes para la iniciación de la activ"
     ]
   ],
   "moderar": [
@@ -34412,6 +34436,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2002-24154",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidente."
+    ],
+    [
+      "BOE-A-2001-5061",
       "title1",
       "art-5",
       "Artículo 5. Presidente."
@@ -35047,6 +35077,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "modifican": [
@@ -38477,6 +38519,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-63",
+      "Artículo 63. Paralización temporal de buques pesqueros."
     ]
   ],
   "motivarlo": [
@@ -40403,6 +40451,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-18",
+      "Artículo 18. Funciones de la Asamblea General."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-30",
+      "Artículo 30. Ceses."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-31",
+      "Artículo 31. Moción de censura."
     ]
   ],
   "mociones": [
@@ -41759,6 +41825,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19. Planificación ambiental."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
     ]
   ],
   "montes": [
@@ -43263,6 +43335,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Redenominación de los instrumentos jurídico"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficiente de corrección monetaria."
     ]
   ],
   "moral": [
@@ -46731,6 +46815,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Servicios esenciales de la comunidad."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "mobiliarios": [
@@ -47821,6 +47917,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-14",
       "Artículo 14. Movilidad."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title8",
+      "art-57",
+      "Artículo 57. De los actos colegiales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "motivara": [
@@ -51217,6 +51325,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-10",
+      "Artículo 10. Orden del día."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "motivando": [
@@ -51923,6 +52043,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-77",
       "Artículo 77. Reparación del daño e indemnización."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "monaco": [
@@ -54647,6 +54773,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-25",
       "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "motorizados": [
@@ -57027,6 +57159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-19",
+      "Artículo 19. De la mesa electoral."
     ]
   ],
   "modernos": [
@@ -57095,6 +57233,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
     ]
   ],
   "modulara": [
@@ -57431,6 +57575,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-36",
+      "Artículo 36. Modificación de la Ley 30/1984, de 2 de ag"
     ]
   ],
   "motivaciones": [
@@ -57669,6 +57819,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-68",
       "Artículo 68. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "morado": [
@@ -58081,6 +58249,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "motivaba": [
@@ -60873,6 +61047,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-42",
       "Artículo 42. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
     ]
   ],
   "modificandola": [
@@ -61081,6 +61261,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Beneficiarios de las ayudas del Plan."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-36",
+      "Artículo 36. Límite cuantitativo excluyente de la oblig"
     ]
   ],
   "morbilidad": [
@@ -61813,6 +61999,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "molturados": [
@@ -62287,6 +62479,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "moto": [
@@ -64511,6 +64715,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines del sistema de información contable."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
     ]
   ],
   "monodosis": [
@@ -67295,6 +67505,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "articulo-decimoctavo-aranceles-registrales-y-notariales",
       "Artículo decimoctavo. Aranceles registrales y notariale"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-59",
+      "Artículo 59. Sanciones disciplinarias."
     ]
   ],
   "moluscos": [
@@ -67597,6 +67813,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-70",
+      "Artículo 70. Primera venta de productos pesqueros."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-73",
+      "Artículo 73. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "molido": [
@@ -67901,6 +68135,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "motopropulsores": [
@@ -68009,6 +68249,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "moderen": [
@@ -68125,6 +68377,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de la cartuchería."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "moridor": [
@@ -68421,6 +68679,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Intervención administrativa sobre los emis"
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-segundo-instalaciones-existentes",
+      "Artículo segundo. Instalaciones existentes."
     ]
   ],
   "montadores": [
@@ -68629,6 +68893,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Clasificación de la cartografía oficial."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
     ]
   ],
   "modificarlas": [
@@ -68685,6 +68955,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-20",
       "Artículo 20. Mantenimiento de las instalaciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la salud."
     ]
   ],
   "motorizadas": [
@@ -69265,6 +69541,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-41",
       "Artículo 41. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
     ]
   ],
   "monofonicos": [
@@ -70847,6 +71129,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Cotización."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-27",
+      "Artículo 27. Patrocinio de reuniones científicas."
     ]
   ],
   "monitorizada": [
@@ -71217,6 +71505,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
     ]
   ],
   "montado": [
@@ -71599,6 +71893,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-31",
       "Artículo 31. Especialidades del derecho de superficie o"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "modelizando": [
@@ -72091,6 +72391,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-13",
       "Artículo 13. Prohibiciones a la comercialización."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "molinos": [
@@ -72117,6 +72423,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "modelaciones": [
@@ -72727,6 +73039,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Requisitos de los centros de enseñanzas ar"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-41",
+      "Artículo 41. Instrumentos de la política de ordenación "
     ]
   ],
   "monografia": [
@@ -73463,6 +73787,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "monetizarse": [
@@ -73509,6 +73839,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4.º"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "moderarse": [
@@ -73611,6 +73947,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "morteros": [
@@ -73695,6 +74037,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "mojonera": [
@@ -73897,6 +74245,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-84",
       "Artículo 84. Beneficiarios y requisitos generales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
     ]
   ],
   "morfotipos": [
@@ -73919,6 +74273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-19",
       "Artículo 19. Tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "modesta": [
@@ -74013,6 +74373,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "motoristas": [
@@ -74741,6 +75107,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "mogones": [
@@ -76159,6 +76531,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "montellano": [
@@ -76449,6 +76827,66 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ]
+  ],
+  "morrillo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mosqueado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "morcillo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "monumentalizacion": [
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ]
+  ],
+  "molinar": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "molinet": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

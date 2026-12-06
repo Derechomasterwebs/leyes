@@ -583,6 +583,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidente del Colegio."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación del texto refundido de la Ley "
     ]
   ],
   "historico": [
@@ -7893,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "historicos": [
@@ -9145,6 +9163,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-66-bis",
       "Artículo 66 bis. Contenido de los planes especiales de "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hidraulicos": [
@@ -9825,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-34",
       "Artículo 34. Investigación, desarrollo y conocimiento h"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-81",
+      "Artículo 81. Declaración de interés general de determin"
     ]
   ],
   "hierbas": [
@@ -13869,6 +13899,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-81",
+      "Artículo 81. Declaración de interés general de determin"
     ]
   ],
   "hidricos": [
@@ -21677,6 +21719,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "hipotecados": [
@@ -24131,6 +24179,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12. De la dependencia, responsabilidad y deber"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "hipotecarias": [
@@ -24907,6 +24961,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "historicamente": [
@@ -25639,6 +25699,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title13",
+      "art-66",
+      "Artículo 66. Distinciones y premios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "hitos": [
@@ -26343,6 +26415,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-43",
       "Artículo 43. Convocatoria."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "hidroelectricos": [
@@ -27151,6 +27241,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-36",
       "Artículo 36. Solicitudes de subvención. Lugar y plazo d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-7",
+      "Artículo 7. Resolución del procedimiento."
     ]
   ],
   "hipocarbonicos": [
@@ -27577,6 +27679,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-28",
       "Artículo 28. Información posterior a la celebración del"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-12",
+      "Artículo 12. Base de datos del sistema de redes."
     ]
   ],
   "higienicas": [
@@ -30889,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "articulo-vigesimo-transparencia-de-la-informacion-en-el-merc",
       "Artículo vigésimo. Transparencia de la información en e"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "hidroelectrica": [
@@ -31915,6 +32029,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes en "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-10",
+      "Artículo 10. Veterinarios autorizados."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "hibridada": [
@@ -33423,6 +33561,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-5",
+      "Artículo 5. Vocales en las provincias en las que no rad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "higienica": [
@@ -33533,6 +33683,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "hidrogeno": [
@@ -35259,6 +35415,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-9",
       "Artículo 9. Administración local."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "hilados": [
@@ -37991,6 +38153,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de las Leyes 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "hidrofugas": [
@@ -38537,6 +38705,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13. Certificado de seguridad radioeléctrica."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "higroscopico": [
@@ -39045,6 +39219,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ]
+  ],
+  "hipermetria": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "hidalgo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "hidroplanos": [
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ]
 };

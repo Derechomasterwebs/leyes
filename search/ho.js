@@ -1223,6 +1223,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-9",
       "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del Reglamento."
     ]
   ],
   "homologacion": [
@@ -3015,6 +3021,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Adquisición de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "hospital": [
@@ -7835,6 +7853,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "homologado": [
@@ -15457,6 +15481,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
     ]
   ],
   "hospitalizados": [
@@ -17935,6 +17965,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-46",
       "Artículo 46. Alto control económico-financiero del Esta"
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-6",
+      "Artículo 6. Superficie agrícola indemnizable."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
     ]
   ],
   "hoteles": [
@@ -24569,6 +24611,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas para promover la formación y educac"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "hotelera": [
@@ -25751,6 +25799,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "hospedaje": [
@@ -26813,6 +26867,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title13",
+      "art-66",
+      "Artículo 66. Distinciones y premios."
     ]
   ],
   "horarias": [
@@ -27385,6 +27445,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "honorifica": [
@@ -27629,6 +27701,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-37",
       "Artículo 37. Deberes esenciales de los procuradores."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "horizontales": [
@@ -29339,6 +29417,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "hospederia": [
@@ -29513,6 +29603,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "horticultura": [
@@ -29593,6 +29689,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "horcajadas": [
@@ -30733,6 +30835,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "homopolar": [
@@ -31081,6 +31195,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-32",
       "Artículo 32. Ascensos."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "horquillas": [
@@ -32907,6 +33027,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "hondo": [
@@ -32915,6 +33041,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "hoces": [
@@ -33249,6 +33381,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title11",
       "art-36",
       "Artículo 36. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-27",
+      "Artículo 27. Patrocinio de reuniones científicas."
     ]
   ],
   "hondas": [
@@ -34183,6 +34321,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "honduras": [
@@ -34423,6 +34567,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ]
+  ],
+  "hondos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "hocico": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "hoyas": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

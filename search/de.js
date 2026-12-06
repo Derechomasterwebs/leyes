@@ -4751,6 +4751,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-15",
       "Artículo 15. Acometidas e instalaciones de enlace."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "desatraque": [
@@ -9511,6 +9517,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "destinados": [
@@ -22459,6 +22477,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Inscripción y registro de los operadores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "designaran": [
@@ -31287,6 +31311,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-64",
       "Artículo 64. Funciones de la Comisión de Coordinación y"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de control."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimiento del organismo notificado"
     ]
   ],
   "desarrollara": [
@@ -40215,6 +40251,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "desarrollada": [
@@ -48461,6 +48515,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Destino de los recursos del fondo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "designados": [
@@ -60091,6 +60157,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Publicación de la solicitud."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-90",
+      "Artículo 90. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desarrollar": [
@@ -64563,6 +64653,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-51",
+      "Artículo 51. Cuotas ordinarias."
     ]
   ],
   "deudas": [
@@ -69009,6 +69105,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-12",
+      "Artículo 12. Actos y resoluciones del Director."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-1",
+      "Artículo 1. Cooperativas agrarias."
     ]
   ],
   "denegar": [
@@ -76095,6 +76209,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
     ]
   ],
   "derivarse": [
@@ -79229,6 +79355,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Proyectos conjuntos con otras Administracio"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-4",
+      "Artículo 4. Superficies objeto de forestación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
     ]
   ],
   "denominarse": [
@@ -79585,6 +79723,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-79",
       "Artículo 79. Agencia Española de Protección de Datos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "defender": [
@@ -80409,6 +80559,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-46",
+      "Artículo 46. Funciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
     ]
   ],
   "denominadas": [
@@ -82107,6 +82287,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "desarrollarlas": [
@@ -87179,6 +87371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "desempeno": [
@@ -92691,6 +92889,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones del Plan."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-3",
+      "Artículo 3. Antigüedad de los vehículos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-41",
+      "Artículo 41. Inspección y control del proceso de desgua"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
     ]
   ],
   "descargada": [
@@ -94185,6 +94407,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-59",
       "Artículo 59. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-60",
+      "Artículo 60. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-2",
+      "Artículo 2. Incentivos a la reinversión en empresas de "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
     ]
   ],
   "derivadas": [
@@ -98139,6 +98397,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "decrete": [
@@ -100345,6 +100609,72 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Comercialización."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-39",
+      "Artículo 39. Medidas de control."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-41",
+      "Artículo 41. Instrumentos de la política de ordenación "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-71",
+      "Artículo 71. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-111",
+      "Artículo 111. Función inspectora en materia de ordenaci"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "deficiente": [
@@ -100695,6 +101025,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-39",
       "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-50",
+      "Artículo 50. Infracciones leves."
     ]
   ],
   "deterioro": [
@@ -104009,6 +104345,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "desempene": [
@@ -110127,6 +110475,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Fecha de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "desconocidos": [
@@ -110351,6 +110705,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Notificaciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-93",
+      "Artículo 93. Prescripción de infracciones y sanciones."
     ]
   ],
   "declarados": [
@@ -113869,6 +114229,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Presentación de escritos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "destruidos": [
@@ -114309,6 +114687,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "denuncias": [
@@ -118381,6 +118765,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-68",
+      "Artículo 68. Requisitos para los cambios de base."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "desean": [
@@ -119495,6 +119897,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "articulo-octavo-exclusiones",
       "Artículo octavo. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-26",
+      "Artículo 26. Renta activa de inserción."
     ]
   ],
   "desarrollados": [
@@ -131539,6 +131947,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Deterioro temporal del estado de las masas"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "deficit": [
@@ -139737,6 +140151,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-98",
       "Artículo 98. Atribuciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "define": [
@@ -140983,6 +141409,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "destete": [
@@ -145485,6 +145917,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Nombres comerciales anteriores."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "defectuosa": [
@@ -155833,6 +156271,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "deudoras": [
@@ -164155,6 +164599,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-46",
       "Artículo 46. Régimen económico del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "definitivo": [
@@ -168155,6 +168605,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-54",
+      "Artículo 54. Del visado."
     ]
   ],
   "denominados": [
@@ -168715,6 +169177,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Fundamento."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "democraticos": [
@@ -169347,6 +169821,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "decida": [
@@ -172977,6 +173463,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-decimoquinto-acceso-de-las-personas-discapacitadas-",
       "Artículo decimoquinto. Acceso de las personas discapaci"
+    ],
+    [
+      "BOE-A-2001-10249",
+      "title1",
+      "art-9",
+      "Artículo 9. Conocimiento del castellano."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
     ]
   ],
   "definirse": [
@@ -177869,6 +178367,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-21",
+      "Artículo 21. Funciones de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-7",
+      "Artículo 7. Resolución del procedimiento."
     ]
   ],
   "desestimatoria": [
@@ -182435,6 +182945,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "articulo-sexto-incentivos",
       "Artículo sexto. Incentivos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-26",
+      "Artículo 26. Renta activa de inserción."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
     ]
   ],
   "demuestre": [
@@ -189467,6 +189989,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-6",
+      "Artículo 6. Requisitos de los trabajadores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-39",
+      "Artículo 39. Inspección y reconocimiento en puertos ext"
     ]
   ],
   "desempenada": [
@@ -190207,6 +190759,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-9",
+      "Artículo 9. Secretaría de las Comisiones Provinciales d"
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-2",
+      "Artículo 2"
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición."
     ]
   ],
   "desfavorables": [
@@ -191577,6 +192147,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-decimocuarto-infracciones-y-sanciones",
       "Artículo decimocuarto. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "desistimiento": [
@@ -197273,6 +197849,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
     ]
   ],
   "descanso": [
@@ -203015,6 +203597,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "decaigan": [
@@ -206655,6 +207243,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sustanciales de las condicio"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-45",
+      "Artículo 45. Elección de cargos colegiados."
     ]
   ],
   "descubiertos": [
@@ -206861,6 +207455,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-segundo-garantias-por-cambio-de-empresario",
       "Artículo segundo. Garantías por cambio de empresario."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
     ]
   ],
   "dejados": [
@@ -207743,6 +208343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
     ]
   ],
   "deduce": [
@@ -209027,6 +209633,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-48",
       "Artículo 48. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18-bis",
+      "Artículo 18 bis. Procedimiento del organismo notificado"
     ]
   ],
   "desaparezca": [
@@ -212513,6 +213125,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
     ]
   ],
   "devengados": [
@@ -217559,6 +218183,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-20",
       "Artículo 20. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-110",
+      "Artículo 110. Suspensión condicional."
     ]
   ],
   "denegaciones": [
@@ -231659,6 +232289,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. De la dependencia, responsabilidad y deber"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-14",
+      "Artículo 14. Subdirecciones Generales y otros órganos."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito científico y tecnológico."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-15",
+      "Artículo 15. Áreas científico-tecnológicas del organism"
     ]
   ],
   "dependen": [
@@ -237425,6 +238079,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-54",
       "Artículo 54. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
     ]
   ],
   "desequilibrio": [
@@ -237649,6 +238321,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-75",
+      "Artículo 75. Normas de gestión presupuestaria de determ"
     ]
   ],
   "designo": [
@@ -239077,6 +239755,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Financiación del déficit de tarifa."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "determinan": [
@@ -241327,6 +242011,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-76",
+      "Artículo 76. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
     ]
   ],
   "determinarse": [
@@ -243143,6 +243839,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Capital social y fondo mutual."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-45",
+      "Artículo 45. Actos de suscripción de acciones y de apor"
     ]
   ],
   "deliberar": [
@@ -249963,6 +250665,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "demostrada": [
@@ -253301,6 +254015,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-83",
       "Artículo 83. Solicitud de la habilitación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-73",
+      "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
     ]
   ],
   "depositaria": [
@@ -255115,6 +255835,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-6",
       "Artículo 6. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-32",
+      "Artículo 32. Construcción en el extranjero de buques de"
     ]
   ],
   "desempena": [
@@ -258253,6 +258979,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza de los Colegios Profesionales de"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "derogados": [
@@ -260065,6 +260803,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Extensión de la cobertura."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title9",
+      "art-59",
+      "Artículo 59. Reglamento General."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title9",
+      "art-60",
+      "Artículo 60. Reglamentos de las instituciones del Coleg"
     ]
   ],
   "deportivo": [
@@ -264125,6 +264875,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "deleguen": [
@@ -266275,6 +267037,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Protección del dominio público hidráulico "
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la no celebración de las sesione"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "deduzcan": [
@@ -266979,6 +267777,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "democracia": [
@@ -270073,6 +270883,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "destituido": [
@@ -272205,6 +273021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones de uso."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
     ]
   ],
   "depositados": [
@@ -275247,6 +276069,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "declaran": [
@@ -276979,6 +277807,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-38",
       "Artículo 38. Medidas de garantía de la solvencia futura"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-4",
+      "Artículo 4. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "decimales": [
@@ -282627,6 +283467,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-32",
+      "Artículo 32. Construcción en el extranjero de buques de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
     ]
   ],
   "designarse": [
@@ -283031,6 +283889,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración del mandato de los representantes "
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
     ]
   ],
   "determinandose": [
@@ -283549,6 +284413,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Acuíferos compartidos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "desviaciones": [
@@ -288205,6 +289075,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la deducción por actividade"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
     ]
   ],
   "defina": [
@@ -288855,6 +289755,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
     ]
   ],
   "denegara": [
@@ -291237,6 +292143,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-104",
+      "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
     ]
   ],
   "derivara": [
@@ -291419,6 +292343,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-46",
       "Artículo 46. Incumplimiento de condiciones y graduación"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "desviacion": [
@@ -292249,6 +293179,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-45",
+      "Artículo 45. Anulabilidad."
     ]
   ],
   "deficitaria": [
@@ -294792,6 +295728,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-9",
+      "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
@@ -297929,6 +298871,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "describira": [
@@ -298635,6 +299589,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Al"
     ]
   ],
   "describa": [
@@ -299817,6 +300777,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "desembolsados": [
@@ -301301,6 +302267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "demoras": [
@@ -301725,6 +302697,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-49",
       "Artículo 49. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-50",
+      "Artículo 50. Información de la evolución de la Deuda de"
     ]
   ],
   "destacara": [
@@ -306725,6 +307703,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimientos y pruebas no periódicas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "desestimado": [
@@ -310071,6 +311061,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "articulo-decimo-financiacion-y-control-de-los-incentivos",
       "Artículo décimo. Financiación y control de los incentiv"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-14",
+      "Artículo 14. Autorización de los costes de personal de "
     ]
   ],
   "detallara": [
@@ -310739,6 +311735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Emisión de informes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "desglosada": [
@@ -311281,6 +312283,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-85",
       "Artículo 85. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-84",
+      "Artículo 84. Transferencias a Comunidades Autónomas cor"
     ]
   ],
   "desglosara": [
@@ -312509,6 +313517,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Exposición y donación de los trabajos de l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
     ]
   ],
   "devuelta": [
@@ -313579,6 +314593,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "delimitado": [
@@ -314223,6 +315243,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
     ]
   ],
   "descriptivo": [
@@ -314743,6 +315769,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-16",
       "Artículo 16. Instalaciones interiores o receptoras."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "definidores": [
@@ -317517,6 +318555,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Desarrollo Industrial"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-8",
+      "Artículo 8. Subvención de capital."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los beneficiarios."
     ]
   ],
   "decreciente": [
@@ -318791,6 +319865,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-74",
       "Artículo 74. Modificación de la Ley 15/1980, de 22 de a"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
     ]
   ],
   "desglosen": [
@@ -320859,6 +321939,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Adscripción de los módulos, materias o asig"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-57",
+      "Artículo 57. Real Patronato sobre Discapacidad."
     ]
   ],
   "demande": [
@@ -321053,6 +322139,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-80",
       "Artículo 80. Clases de recursos económicos."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "desproporcionadas": [
@@ -324843,6 +325935,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "articulo-undecimo-reintegro-de-los-beneficios",
       "Artículo undécimo. Reintegro de los beneficios."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-4",
+      "Artículo 4. Devoluciones y reintegro de los beneficios."
     ]
   ],
   "desahucio": [
@@ -326883,6 +327981,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Certificado de aptitud psicológica."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "destinandose": [
@@ -327547,6 +328651,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "desistir": [
@@ -328899,6 +330009,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimientos para la emisión y modificaci"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title3",
+      "art-8",
+      "Artículo 8. Principios básicos del procedimiento de con"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
+      "Artículo segundo. Reforma de la disposición adicional ú"
     ]
   ],
   "denegarse": [
@@ -329417,6 +330551,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia y efectos del reconocimiento."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-37",
+      "Artículo 37. Funciones."
     ]
   ],
   "devastacion": [
@@ -330291,6 +331431,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 25/1988, de 29 de j"
     ]
   ],
   "demolidos": [
@@ -330909,6 +332067,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-17",
       "Artículo 17. Desafectación de montes demaniales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "dejandolos": [
@@ -332467,6 +333631,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de los Procedimientos Contenciosos d"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-24",
+      "Artículo 24. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "detalla": [
@@ -333357,6 +334545,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. De la aprobación de los estados de gastos e"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-2",
+      "Artículo 2. De la aprobación de los estados de gastos e"
     ]
   ],
   "devengar": [
@@ -334049,6 +335243,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
     ]
   ],
   "destinarlos": [
@@ -334177,6 +335377,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Crioconservación de gametos y preembriones"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "desafecten": [
@@ -334741,6 +335953,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
     ]
   ],
   "despegue": [
@@ -335115,6 +336339,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-21",
       "Artículo 21. Emisión de ruido de las aeronaves subsónic"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "devengado": [
@@ -336753,6 +337995,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuación específica de los miembros de la"
+    ],
+    [
+      "BOE-A-2001-6007",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2001-6007",
+      "title1",
+      "art-2",
+      "Artículo 2. Relaciones con la Administración General de"
     ]
   ],
   "dedicada": [
@@ -337271,6 +338525,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Información que deberán presentar los prime"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "desnaturalizado": [
@@ -337617,6 +338895,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-79",
       "Artículo 79. Alteraciones en el entorno."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-55",
+      "Artículo 55. Otorgamiento y retirada del reconocimiento"
     ]
   ],
   "deportes": [
@@ -338999,6 +340283,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-28",
+      "Artículo 28. Exhibiciones."
     ]
   ],
   "desgravacion": [
@@ -341385,6 +342675,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-15",
       "Artículo 15. Modificación de la Ley 40/1998, de 9 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-25",
+      "Artículo 25. Exención de la vivienda habitual en el Imp"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
     ]
   ],
   "desperdicios": [
@@ -341519,6 +342845,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "decimo": [
@@ -342199,6 +343543,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "articulo-decimo-financiacion-y-control-de-los-incentivos",
       "Artículo décimo. Financiación y control de los incentiv"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-19",
+      "Artículo 19. De la mesa electoral."
     ]
   ],
   "debieran": [
@@ -344167,6 +345517,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "desratizacion": [
@@ -344401,6 +345763,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "deducibles": [
@@ -345591,6 +346959,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracción tributaria por determinar o acr"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "destinase": [
@@ -346545,6 +347919,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-17",
       "Artículo 17. Régimen especial de bienes usados, objetos"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "decies": [
@@ -347479,6 +348859,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-11",
       "Artículo 11. Inspecciones extraordinarias."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "descuente": [
@@ -352651,6 +354037,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2001-3129",
+      "title1",
+      "art-4",
+      "Artículo 4. Retribuciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "depender": [
@@ -353083,6 +354481,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "articulo-decimotercero-forma-y-duracion-del-contrato-de-trab",
       "Artículo decimotercero. Forma y duración del contrato d"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "decimocuarto": [
@@ -353617,6 +355021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-28",
       "Artículo 28. Protección del dominio público hidráulico "
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
     ]
   ],
   "defendera": [
@@ -354059,6 +355469,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-12",
       "Artículo 12. Comité de Coordinación."
+    ],
+    [
+      "BOE-A-2000-21828",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-13864",
+      "title1",
+      "art-4",
+      "Artículo 4. Programación de los asuntos encomendados al"
     ]
   ],
   "defenderlas": [
@@ -354345,6 +355767,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. El Director General."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-56",
+      "Artículo 56. Bienes del Colegio."
     ]
   ],
   "declarasen": [
@@ -354559,6 +355987,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-9",
       "Artículo 9. Comercialización."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-39",
+      "Artículo 39. Medidas de control."
     ]
   ],
   "desplazarse": [
@@ -356797,6 +358231,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Publicación del registro de la marca."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-9",
+      "Artículo 9. Modificaciones de la autorización."
     ]
   ],
   "denegaran": [
@@ -357431,6 +358889,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de expedición."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-4",
+      "Artículo 4. Devoluciones y reintegro de los beneficios."
     ]
   ],
   "detenidas": [
@@ -357755,6 +359225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-28",
       "Artículo 28. Inspecciones, sanciones y transmisión de l"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "denegatorias": [
@@ -358031,6 +359507,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-sexto-modificacion-de-la-ley-45-1999-de-29-de-novie",
       "Artículo sexto. Modificación de la Ley 45/1999, de 29 d"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "destina": [
@@ -358537,6 +360019,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-131",
       "Artículo 131. Modificación de la Ley 14/1986, de 25 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del Reglamento."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desplegara": [
@@ -359955,6 +361449,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
     ]
   ],
   "describiran": [
@@ -360993,6 +362493,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-66",
       "Artículo 66. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-16",
+      "Artículo 16. Iniciación de oficio."
     ]
   ],
   "derivacion": [
@@ -362413,6 +363919,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-91",
       "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-10",
+      "Artículo 10. Elevación de los límites aplicables a los "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
     ]
   ],
   "desplazado": [
@@ -363361,6 +364879,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-36",
       "Artículo 36. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-4",
+      "Artículo 4. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-97",
+      "Artículo 97. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-105",
+      "Artículo 105. Clases."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "detenido": [
@@ -364541,6 +366089,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de la autorización."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-55",
+      "Artículo 55. Otorgamiento y retirada del reconocimiento"
     ]
   ],
   "desempenaran": [
@@ -365335,6 +366889,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Ámbito de actividad."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title6",
+      "art-34",
+      "Artículo 34. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "desestimarlas": [
@@ -367173,6 +368745,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la deducción por actividade"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title3",
+      "art-7",
+      "Artículo 7. Reducción del plazo de permanencia de los e"
     ]
   ],
   "declinado": [
@@ -368319,6 +369921,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-73",
       "Artículo 73. Causas de caducidad."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
     ]
   ],
   "declinar": [
@@ -373591,6 +375199,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-62",
       "Artículo 62. Protección administrativa."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "debieren": [
@@ -373823,6 +375437,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-19",
       "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
     ]
   ],
   "desiertas": [
@@ -374147,6 +375767,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-13",
       "Artículo 13. Visado."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-44",
+      "Artículo 44. El Registro de Profesionales del Sector Pe"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Organización, Procedim"
     ]
   ],
   "deberian": [
@@ -375107,6 +376739,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "defienda": [
@@ -376025,6 +377663,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "desestimatorio": [
@@ -377013,6 +378657,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-54",
+      "Artículo 54. Del visado."
     ]
   ],
   "describe": [
@@ -377693,6 +379349,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "defunciones": [
@@ -379517,6 +381179,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-80",
       "Artículo 80. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-76",
+      "Artículo 76. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-78",
+      "Artículo 78. Retenciones a practicar a las Entidades lo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "demorarse": [
@@ -382797,6 +384477,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "deseado": [
@@ -384435,6 +386121,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
     ]
   ],
   "deudores": [
@@ -385587,6 +387279,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Notificaciones, comunicaciones y cómputo de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-37",
+      "Artículo 37. Inspecciones y reconocimientos no programa"
     ]
   ],
   "devuelva": [
@@ -388459,6 +390157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-27",
       "Artículo 27. Distancias."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-6",
+      "Artículo 6. Dirección General de Programación Económica"
     ]
   ],
   "desigualdad": [
@@ -388859,6 +390563,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Colegiados ejercientes."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dediquen": [
@@ -390245,6 +391955,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "delimitaciones": [
@@ -390985,6 +392707,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen de los cargos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-22",
+      "Artículo 22. Presidente del Colegio."
     ]
   ],
   "desatendiendo": [
@@ -393351,6 +395079,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-54",
       "Artículo 54. Cuidados de enfermería."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos del ejercicio profesional"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-12",
+      "Artículo 12. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "designarlos": [
@@ -393533,6 +395279,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "desnaturaliza": [
@@ -395463,6 +397221,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "desburocratizacion": [
@@ -398361,6 +400125,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-30",
       "Artículo 30. El Consejo de Colegio."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-7",
+      "Artículo 7. Distinciones."
     ]
   ],
   "desalacion": [
@@ -398741,6 +400517,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-273-quater",
       "Artículo 273 quater. Recarga artificial de acuíferos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "delta": [
@@ -398809,6 +400591,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Caudales ambientales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "desembalse": [
@@ -399487,6 +401275,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "desarrollarlos": [
@@ -399755,6 +401555,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-70",
+      "Artículo 70. Primera venta de productos pesqueros."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "degradacion": [
@@ -401135,6 +402947,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-55",
       "Artículo 55. Caducidad por falta de renovación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del texto refundido de la Ley"
     ]
   ],
   "deformidades": [
@@ -401409,6 +403227,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Elaboración, contenido y aprobación del Pl"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-1",
+      "Artículo 1. Plan General de Publicaciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-15",
+      "Artículo 15. Competencias de la Secretaría de la Junta "
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
     ]
   ],
   "deformaciones": [
@@ -401477,6 +403325,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-16",
       "Artículo 16. Defectos específicos importantes de los co"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-18",
+      "Artículo 18. Fugas, derrames o deformaciones de cistern"
     ]
   ],
   "declarandolos": [
@@ -402873,6 +404727,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-34",
+      "Artículo 34. Atribuciones."
     ]
   ],
   "desinversiones": [
@@ -403502,6 +405362,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
@@ -404337,6 +406203,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-56",
       "Artículo 56. Valoración de la experiencia profesional d"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
     ]
   ],
   "descontar": [
@@ -404947,6 +406819,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Períodos y actividades computables para la "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "desinsectacion": [
@@ -405747,6 +407625,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Porcentajes de reducción aplicables a dete"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-47",
+      "Artículo 47. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "delimitativo": [
@@ -405793,6 +407683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
     ]
   ],
   "desocupados": [
@@ -406507,6 +408403,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-2",
       "Artículo 2. Definición de desplazado."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-33",
+      "Artículo 33. Opción por tributar por obligación persona"
     ]
   ],
   "definiendose": [
@@ -407639,6 +409541,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
     ]
   ],
   "destilador": [
@@ -409859,6 +411767,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcas anteriores."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
     ]
   ],
   "deducibilidad": [
@@ -410163,6 +412077,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
     ]
   ],
   "demostrado": [
@@ -410933,6 +412853,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-38",
       "Artículo 38. Imposición de la condecoración de la Medal"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "denunciadas": [
@@ -411185,6 +413111,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Deberes de los productores."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "descubrir": [
@@ -412483,6 +414421,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-55",
       "Artículo 55. Medios de contención."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desalojo": [
@@ -412961,6 +414911,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "declarativo": [
@@ -414497,6 +416459,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento de inspección y control."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "despojado": [
@@ -415183,6 +417151,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
     ]
   ],
   "desprendiere": [
@@ -417437,6 +419411,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-58-bis",
       "Artículo 58 bis. Condiciones para el ejercicio de la ac"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-73",
+      "Artículo 73. Convocatoria de las elecciones."
     ]
   ],
   "devolverle": [
@@ -418605,6 +420585,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Premio Extraordinario."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
     ]
   ],
   "designarle": [
@@ -419659,6 +421645,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "demuestran": [
@@ -420707,6 +422705,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-7",
+      "Artículo 7. Fines de los Colegios Oficiales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines de los Colegios y del Consejo General"
     ]
   ],
   "departamental": [
@@ -420871,6 +422881,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Coordinación archivística."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-14",
+      "Artículo 14. Secretaría de la Junta de Coordinación de "
     ]
   ],
   "desconectadas": [
@@ -420885,6 +422901,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-24",
+      "Artículo 24. Vigilancia."
     ]
   ],
   "despreciables": [
@@ -421141,6 +423163,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "deseadas": [
@@ -421337,6 +423365,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-64",
+      "Artículo 64. Modificación de la Ley 13/1998, de 4 de ma"
     ]
   ],
   "denegandola": [
@@ -421493,6 +423527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Difusión de los documentos de archivo y de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "delimito": [
@@ -421847,6 +423887,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desmontes": [
@@ -422669,6 +424715,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-103",
       "Artículo 103. Otras medidas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
     ]
   ],
   "descargador": [
@@ -422755,6 +424807,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-22",
+      "Artículo 22. Requisitos de las operaciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-23",
+      "Artículo 23. Responsabilidad del cargador."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-24",
+      "Artículo 24. Vigilancia."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
     ]
   ],
   "descargadoras": [
@@ -423725,6 +425813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-18",
+      "Artículo 18. Fugas, derrames o deformaciones de cistern"
     ]
   ],
   "degradadas": [
@@ -425241,6 +427335,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-37",
+      "Artículo 37. Infracciones."
     ]
   ],
   "desabastecimiento": [
@@ -425649,6 +427761,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 30/1995, de 8 de no"
     ]
   ],
   "descarbonizada": [
@@ -425907,6 +428025,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-55",
+      "Artículo 55. Presupuestos."
     ]
   ],
   "devueltas": [
@@ -426161,6 +428285,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "desacoplamiento": [
@@ -427021,6 +429157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "declive": [
@@ -429067,6 +431209,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de los beneficiarios."
     ]
   ],
   "debilidades": [
@@ -429365,6 +431519,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title3",
+      "art-22",
+      "Artículo 22. Información y seguimiento."
     ]
   ],
   "desempenos": [
@@ -430483,6 +432643,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
       "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-7",
+      "Artículo 7. Reducción a un año del plazo para la bonifi"
     ]
   ],
   "derecha": [
@@ -430929,6 +433095,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-10",
+      "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "delacion": [
@@ -433361,6 +435545,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-3",
+      "Artículo 3. Antigüedad de los vehículos."
     ]
   ],
   "demostradores": [
@@ -433937,6 +436127,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido del registro."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "decisora": [
@@ -434299,6 +436495,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-16",
+      "Artículo 16. Incumplimiento."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
     ]
   ],
   "desvelar": [
@@ -435677,6 +437885,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-20",
       "Artículo 20. Bases y coordinación de la planificación g"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-21",
+      "Artículo 21. Bases y coordinación de la planificación g"
     ]
   ],
   "descargarlo": [
@@ -435993,6 +438207,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "declarable": [
@@ -436601,6 +438821,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-20",
       "Artículo 20. Modificación de la Tasa por Inspecciones y"
+    ],
+    [
+      "BOE-A-2001-3319",
+      "title1",
+      "articulo-primero-modificacion-de-la-ley-10-1998-de-21-de-abr",
+      "Artículo primero. Modificación de la Ley 10/1998, de 21"
     ]
   ],
   "detraeran": [
@@ -436711,6 +438937,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-7",
       "Artículo 7. Justificación de las operaciones de limpiez"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones del transporte para los interc"
     ]
   ],
   "depilar": [
@@ -439187,6 +441419,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-16",
+      "Artículo 16. Atribuciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title7",
+      "art-35",
+      "Artículo 35. De los miembros de la Comisión de Deontolo"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "debatira": [
@@ -439715,6 +441977,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-138",
       "Artículo 138. Ocupación o expropiación forzosa de biene"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-42",
+      "Artículo 42. Eficacia de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title12",
+      "art-64",
+      "Artículo 64. Eficacia."
     ]
   ],
   "demoler": [
@@ -440015,6 +442289,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6-bis",
       "Artículo 6 bis. Uso de los sistemas de identificación a"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
     ]
   ],
   "destrincaje": [
@@ -442363,6 +444643,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro Nacional de Infracciones Graves a "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title2",
+      "art-40-bis",
+      "Artículo 40 bis. Control de la pesca ilegal, no declara"
     ]
   ],
   "desembarques": [
@@ -442425,6 +444711,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Desembarques."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "designador": [
@@ -443555,6 +445847,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "decapodos": [
@@ -444813,6 +447111,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios específicos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "descarta": [
@@ -446217,6 +448521,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "despachante": [
@@ -446983,6 +449293,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
     ]
   ],
   "desnacionalizadas": [
@@ -448133,6 +450449,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-12",
+      "Artículo 12. Control de las ayudas."
     ]
   ],
   "degradaran": [
@@ -448385,6 +450707,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-108",
       "Artículo 108. Otras subvenciones a las Entidades locale"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "desagregando": [
@@ -448577,6 +450905,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-16",
       "Artículo 16. Seguimiento y control."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "desempleada": [
@@ -448795,6 +451129,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-76",
       "Artículo 76. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-74",
+      "Artículo 74. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "desemboque": [
@@ -449181,6 +451527,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para la obtención de ayudas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-54",
+      "Artículo 54. Recursos."
     ]
   ],
   "desvalidas": [
@@ -449333,6 +451685,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "decenio": [
@@ -449867,6 +452225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-318",
       "Artículo 318."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "detraido": [
@@ -450227,6 +452591,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "desembocado": [
@@ -451097,6 +453467,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones de los planes de mejora."
     ]
   ],
   "detectando": [
@@ -452497,6 +454873,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Actividades a realizar durante los accesos"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
     ]
   ],
   "despresurizacion": [
@@ -452865,6 +455247,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "desincentivacion": [
@@ -453417,6 +455805,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
     [
       "BOE-A-2003-4376",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -457239,6 +459633,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "desavenencias": [
@@ -457529,6 +459929,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desmontar": [
@@ -457717,6 +460123,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "desenganchado": [
@@ -457899,6 +460323,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-46",
       "Artículo 46. Moderación de la velocidad. Casos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "deteniendose": [
@@ -461735,6 +464165,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "articulo-cincuenta-y-cinco",
       "Artículo cincuenta y cinco."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "devolvieren": [
@@ -462137,6 +464573,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Principio general de asimilación con el abo"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-58",
+      "Artículo 58. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "destituidas": [
@@ -462579,6 +465033,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "descuidos": [
@@ -463771,6 +466231,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-81",
+      "Artículo 81. Declaración de interés general de determin"
     ]
   ],
   "deterministas": [
@@ -466849,6 +469315,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-10",
       "Artículo 10. Actuaciones en relación con el coste del a"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "desalada": [
@@ -466869,6 +469341,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "decalogo": [
@@ -467081,6 +469559,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para la obtención de las ayudas."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "deyeccion": [
@@ -467811,6 +470295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones del transporte para los interc"
     ]
   ],
   "deflagraciones": [
@@ -468845,6 +471335,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "delegatario": [
@@ -469043,6 +471545,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-14",
       "Artículo 14. Objetivos de calidad acústica para ruido a"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "decore": [
@@ -469475,6 +471983,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Delimitación y calificación de zonas rural"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "deslocalizado": [
@@ -470167,6 +472681,84 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Reglas aplicables a las certificaciones, ap"
+    ]
+  ],
+  "desvinculando": [
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ]
+  ],
+  "destenido": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "degollados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "derribados": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "descolgado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "decargador": [
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
+    ]
+  ],
+  "destacable": [
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-65",
+      "Artículo 65. Concepto de puerto base."
+    ]
+  ],
+  "dedicarla": [
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-8",
+      "Artículo 8. Transmisión de cedentes a cesionarios o a s"
+    ]
+  ],
+  "decoroso": [
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-52",
+      "Artículo 52. Gastos."
     ]
   ]
 };

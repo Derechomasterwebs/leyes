@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-49",
       "Artículo 49. Nulidad de los actos de los órganos colegi"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
     ]
   ],
   "vulnerar": [
@@ -701,6 +707,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-21",
       "Artículo 21. Reclamaciones y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "vuelva": [
@@ -3815,6 +3827,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Control de las compañías aéreas o de sus ag"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "vuelo": [

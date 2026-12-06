@@ -16155,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "articulo-sexto-incentivos",
       "Artículo sexto. Incentivos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-28",
+      "Artículo 28. Del Secretario."
     ]
   ],
   "analizar": [
@@ -19741,6 +19747,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-78",
       "Artículo 78. Anticipos a favor de los Ayuntamientos por"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-76",
+      "Artículo 76. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "animales": [
@@ -21991,6 +22003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "anomalias": [
@@ -22719,6 +22737,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Comunicación de la propuesta de requerimien"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-24",
+      "Artículo 24. Vigilancia."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "anuncios": [
@@ -25169,6 +25199,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Redenominación de los instrumentos jurídico"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "anuncio": [
@@ -26477,6 +26513,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Consejos Autonómicos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title12",
+      "art-64",
+      "Artículo 64. Eficacia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
     ]
   ],
   "aneca": [
@@ -33775,6 +33829,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligación de ejercer con expresa mención "
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "anulabilidad": [
@@ -34017,6 +34083,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-48",
       "Artículo 48. Ejecutividad de acuerdos y actas."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-45",
+      "Artículo 45. Anulabilidad."
     ]
   ],
   "aneja": [
@@ -34229,6 +34301,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-34",
       "Artículo 34. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-59",
+      "Artículo 59. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "analogica": [
@@ -34393,6 +34477,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "anormal": [
@@ -34701,6 +34791,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
     ]
   ],
   "anualidades": [
@@ -42373,6 +42469,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-40",
       "Artículo 40. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-3",
+      "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
     ]
   ],
   "antiguo": [
@@ -43089,6 +43197,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-19",
+      "Artículo 19. De la mesa electoral."
     ]
   ],
   "analoga": [
@@ -47359,6 +47479,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-septimo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo séptimo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
+      "Artículo segundo. Reforma de la disposición adicional ú"
     ]
   ],
   "anonimas": [
@@ -50139,6 +50277,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-7",
       "Artículo 7. Inicio y duración de la relación laboral."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-22",
+      "Artículo 22. Del procedimiento electivo."
     ]
   ],
   "anejas": [
@@ -51711,6 +51855,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-59",
       "Artículo 59. Fundamento y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "analizadas": [
@@ -52347,6 +52497,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Nulidad y anulabilidad."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title8",
+      "art-57",
+      "Artículo 57. De los actos colegiales."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title9",
+      "art-45",
+      "Artículo 45. Anulabilidad."
     ]
   ],
   "anormalmente": [
@@ -54343,6 +54505,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-26",
       "Artículo 26. Normas de referencia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
     ]
   ],
   "anormales": [
@@ -55191,6 +55359,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del Real Decreto 772/1999, de "
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "anunciado": [
@@ -55765,6 +55939,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-57",
       "Artículo 57. Prescripción de infracciones y sanciones. "
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-95",
+      "Artículo 95. Actuaciones previas y de investigación."
     ]
   ],
   "anonimato": [
@@ -56829,6 +57009,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "anuarios": [
@@ -56855,6 +57047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Biblioteca Nacional de España."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-12",
+      "Artículo 12. Derechos de los colegiados."
     ]
   ],
   "anticipados": [
@@ -58807,6 +59005,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-4",
+      "Artículo 4. Inversiones y gastos subvencionables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 74 de la Ley 11/"
     ]
   ],
   "anatomia": [
@@ -58911,6 +59121,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "anadira": [
@@ -59705,6 +59921,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligación de ejercer con expresa mención "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
     ]
   ],
   "anadirla": [
@@ -60291,6 +60513,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos esenciales."
     ]
   ],
   "angulo": [
@@ -60583,6 +60817,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "anularan": [
@@ -62261,6 +62501,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "andalucia": [
@@ -63917,6 +64169,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
     ]
   ],
   "anteiglesias": [
@@ -64751,6 +65015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-13",
       "Artículo 13. Puesta en red."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "anule": [
@@ -65445,6 +65715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "ancianidad": [
@@ -65531,6 +65807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantía."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 41/1998, de 9 de dic"
     ]
   ],
   "ancha": [
@@ -65869,6 +66151,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-29",
       "Artículo 29. Condecoraciones de las Medallas del Ejérci"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "analizando": [
@@ -66321,6 +66615,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Organización, Procedim"
     ]
   ],
   "anticipen": [
@@ -67283,6 +67583,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-74",
       "Artículo 74. Medicamentos destinados al tratamiento de "
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "anillos": [
@@ -69163,6 +69475,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-6-5",
       "Artículo 6. Prescripciones de seguridad de la instalaci"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "anulada": [
@@ -70707,6 +71031,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-79",
       "Artículo 79. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
     ]
   ],
   "analcoholica": [
@@ -71541,6 +71889,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "anclajes": [
@@ -71591,6 +71963,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title3",
+      "art-6",
+      "Artículo 6. Deducción por inversiones en el Impuesto so"
     ]
   ],
   "anteceden": [
@@ -73751,6 +74135,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Límite para la sustancia «NOGE»."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "antropologico": [
@@ -74643,6 +75033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "anotando": [
@@ -74821,6 +75217,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-53",
       "Artículo 53. Descripción de las condecoraciones corresp"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza, principios, ámbito y estructura"
     ]
   ],
   "anonimizada": [
@@ -75297,6 +75699,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-12",
       "Artículo 12. Junta General."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-46",
+      "Artículo 46. Modificación del texto articulado de la Le"
     ]
   ],
   "anada": [
@@ -76099,6 +76507,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "anulase": [
@@ -76297,6 +76711,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "antropologia": [
@@ -77405,6 +77825,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-93",
       "Artículo 93. Tasas en materia de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "analogicos": [
@@ -77763,6 +78189,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-88",
       "Artículo 88. Fondos de Compensación Interterritorial."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-86",
+      "Artículo 86. Fondo de Compensación Interterritorial."
     ]
   ],
   "analogias": [
@@ -78053,6 +78485,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-22",
       "Artículo 22. Recogida y atención de animales."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-20",
+      "Artículo 20. Autorización y registro."
     ]
   ],
   "ansiedad": [
@@ -78429,6 +78867,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-septimo-tasa-por-los-servicios-de-inspeccion-y-cont",
       "Artículo séptimo. Tasa por los servicios de inspección "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "antiincrustantes": [
@@ -78599,6 +79043,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "anticipe": [
@@ -79065,6 +79515,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-47",
       "Artículo 47. Exención."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "antihelada": [
@@ -79781,6 +80237,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "analizaron": [
@@ -80389,6 +80851,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-tercero-reforma-de-titulos-capitulos-y-articulos-de",
+      "Artículo tercero. Reforma de Títulos, capítulos y artíc"
     ]
   ],
   "anexionarse": [
@@ -81247,6 +81715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
     ]
   ],
   "anularen": [
@@ -82211,6 +82685,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "antequera": [
@@ -82777,6 +83263,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "antecedidas": [
@@ -82855,6 +83347,38 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Depósito de cuentas anuales."
+    ]
+  ],
+  "anteado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "angulosa": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "anchas": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "antibloqueo": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ]
 };

@@ -15249,6 +15249,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos de traslados e indemnización corresp"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
     ]
   ],
   "organizativos": [
@@ -22267,6 +22279,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-15",
       "Artículo 15. Exposición y donación de los trabajos de l"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito científico y tecnológico."
     ]
   ],
   "orientara": [
@@ -22557,6 +22575,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Descontaminación de suelos."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ordenadora": [
@@ -23913,6 +23937,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-56",
       "Artículo 56. Ordenación de la actividad profesional hac"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "organolepticas": [
@@ -25289,6 +25325,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-80",
       "Artículo 80. Criterios para la formulación de la propue"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones y ámbito del Consejo."
     ]
   ],
   "ordenara": [
@@ -26655,6 +26697,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-20",
+      "Artículo 20. Subdirección General de Programas Internac"
     ]
   ],
   "organizativas": [
@@ -29437,6 +29485,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-30",
+      "Artículo 30. Organización de las zonas."
     ]
   ],
   "ordenando": [
@@ -30003,6 +30057,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-74",
+      "Artículo 74. Modificación de la Ley 25/1988, de 29 de j"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "ordenado": [
@@ -33979,6 +34057,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-74",
       "Artículo 74. Expediente de revocación de la licencia."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
     ]
   ],
   "originado": [
@@ -36513,6 +36597,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-77",
+      "Artículo 77. De la Comisión Permanente."
     ]
   ],
   "ordenarle": [
@@ -37395,6 +37491,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-68",
       "Artículo 68. Efectos de la declaración de nulidad."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-29",
+      "Artículo 29. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación del texto refundido de la Ley"
     ]
   ],
   "organiza": [
@@ -37991,6 +38099,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-19",
       "Artículo 19. Organización territorial del Colegio."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-11",
+      "Artículo 11. Estructura en el ámbito estatal."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-27",
+      "Artículo 27. Las zonas."
     ]
   ],
   "organicas": [
@@ -41625,6 +41745,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Empresas conservadoras."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title6",
+      "art-26",
+      "Artículo 26. Patrimonio del Organismo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "organizativa": [
@@ -43917,6 +44049,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
     ]
   ],
   "originarios": [
@@ -44219,6 +44357,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-25",
       "Artículo 25. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
     ]
   ],
   "oro": [
@@ -44803,6 +44947,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "originen": [
@@ -45779,6 +45935,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-6",
       "Artículo 6. El Consejo."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-17",
+      "Artículo 17. El Consejo."
     ]
   ],
   "oralmente": [
@@ -47645,6 +47807,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Ámbito subjetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "organizativo": [
@@ -48421,6 +48589,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Prevención de explosiones y protección cont"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
     ]
   ],
   "ordenadores": [
@@ -48645,6 +48819,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones subvencionables y límites de la"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-3",
+      "Artículo 3. Deducción para el fomento del uso de las nu"
     ]
   ],
   "originar": [
@@ -49193,6 +49373,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
     ]
   ],
   "organizado": [
@@ -52607,6 +52793,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-34",
       "Artículo 34. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "originara": [
@@ -53031,6 +53223,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de inscripción."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-35",
+      "Artículo 35. Entrada en servicio de los buques de pabel"
     ]
   ],
   "ordenaran": [
@@ -54671,6 +54869,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-16",
+      "Artículo 16. Iniciación de oficio."
     ]
   ],
   "ortopedias": [
@@ -57955,6 +58165,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "orfebreria": [
@@ -60367,6 +60595,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Acompañante."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de la entidad organizadora de"
     ]
   ],
   "organizada": [
@@ -61147,6 +61387,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "orales": [
@@ -62221,6 +62467,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "originaran": [
@@ -62643,6 +62895,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones de los funcionarios del Esta"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-28",
+      "Artículo 28. Retribuciones del personal de las Fuerzas "
     ]
   ],
   "ordenen": [
@@ -62837,6 +63101,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
     ]
   ],
   "ordenare": [
@@ -63345,6 +63615,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Tasa de publicación."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-22",
+      "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
     ]
   ],
   "orienten": [
@@ -64567,6 +64849,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas sobre honorarios profesionales."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "ornamentales": [
@@ -64743,6 +65043,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-31",
       "Artículo 31. Composición de la Comisión de Protección d"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orientarse": [
@@ -66243,6 +66549,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-45",
+      "Artículo 45. De los deberes de los colegiados."
     ]
   ],
   "origenes": [
@@ -66715,6 +67027,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-64",
       "Artículo 64. Régimen jurídico de los convenios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
     ]
   ],
   "ortofotografia": [
@@ -67055,6 +67373,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-14",
       "Artículo 14. Conciertos y contratos con Empresas de los"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-55",
+      "Artículo 55. De los honorarios."
     ]
   ],
   "orografia": [
@@ -69229,6 +69553,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ordenarlo": [
@@ -69579,6 +69927,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "organelepticos": [
@@ -70105,6 +70459,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "originare": [
@@ -70419,6 +70779,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
     ]
   ],
   "orpesa": [
@@ -70626,6 +70992,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
     ],
     [
       "BOE-A-2014-6525",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
@@ -70927,6 +71299,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "oregon": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

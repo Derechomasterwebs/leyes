@@ -6783,6 +6783,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-40",
+      "Artículo 40. Procedimiento especial sumario de retenció"
     ]
   ],
   "futuro": [
@@ -22973,6 +22979,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-20",
       "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-16",
+      "Artículo 16. Iniciación de oficio."
     ]
   ],
   "fundamentada": [
@@ -25487,6 +25499,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-27",
       "Artículo 27. Revisión de actos en vía administrativa."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-31",
+      "Artículo 31. Moción de censura."
     ]
   ],
   "funcionalmente": [
@@ -33991,6 +34009,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-61",
       "Artículo 61. Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-4",
+      "Artículo 4. Funcionamiento."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-18754",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "fuesen": [
@@ -37673,6 +37709,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-53",
       "Artículo 53. Ausencia de carácter distintivo o de renom"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
     ]
   ],
   "funde": [
@@ -38607,6 +38655,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento para la declaración de pérdi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "fundamente": [
@@ -39361,6 +39415,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Participación de los cuotapartícipes en los"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen presupuestario."
     ]
   ],
   "fusionadas": [
@@ -43001,6 +43067,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-68",
       "Artículo 68. Comisiones de Sector Profesional."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
     ]
   ],
   "fundamentaran": [
@@ -44581,6 +44653,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-34",
       "Artículo 34. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines de los Colegios y del Consejo General"
     ]
   ],
   "fundarse": [
@@ -45057,6 +45141,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-86",
       "Artículo 86. Transformación de la marca de la Unión."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-40",
+      "Artículo 40. De la desestimación de solicitudes y recur"
     ]
   ],
   "funcionado": [
@@ -45711,6 +45801,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-78",
       "Artículo 78. Tipos impositivos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "funcionariales": [
@@ -46789,6 +46885,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-47",
       "Artículo 47. Fusiones y escisiones de empresas."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-27",
+      "Artículo 27. Régimen especial de las fusiones, escision"
     ]
   ],
   "funcionariado": [
@@ -46933,6 +47035,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-38",
+      "Artículo 38. De la obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "funebres": [
@@ -48101,6 +48215,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Ramos de seguro."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
     ]
   ],
   "fuertes": [
@@ -48849,6 +48969,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-26",
       "Artículo 26. Fuentes de energía."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-18",
+      "Artículo 18. Fugas, derrames o deformaciones de cistern"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "fungible": [
@@ -49097,6 +49235,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-21",
       "Artículo 21. Inventario."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title6",
+      "art-27",
+      "Artículo 27. Inventario."
     ]
   ],
   "fumadoras": [
@@ -49197,6 +49341,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "fuerteventura": [
@@ -49487,6 +49637,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-6",
+      "Artículo 6. Vocales en las provincias en las que radiqu"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "fundador": [
@@ -50269,6 +50431,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "fundadora": [
@@ -51759,6 +51933,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "fumat": [
@@ -51829,6 +52009,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     [
       "BOE-A-2007-10867",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -52345,6 +52531,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-30",
       "Artículo 30. Gestión eficaz de las aguas para abastecim"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "fumigenos": [
@@ -52781,6 +52973,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-20",
       "Artículo 20. Emisión de ruido de embarcaciones de recre"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fundir": [
@@ -53013,6 +53211,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "fuentenueva": [

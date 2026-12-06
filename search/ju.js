@@ -23881,6 +23881,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-65",
+      "Artículo 65. Tasas."
     ]
   ],
   "jugada": [
@@ -24679,6 +24685,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-48",
+      "Artículo 48. Modificación de la Ley de Expropiación For"
     ]
   ],
   "justifican": [
@@ -26875,6 +26887,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-6",
+      "Artículo 6. Clases de miembros."
     ]
   ],
   "justifique": [
@@ -29197,6 +29215,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-9",
       "Artículo 9. Ponencias de trabajo."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "justificado": [
@@ -36197,6 +36221,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-39",
+      "Artículo 39. Decano."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-56",
+      "Artículo 56. Entidades asociativas y organizaciones sin"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-101",
+      "Artículo 101. Infracciones muy graves."
     ]
   ],
   "jueces": [
@@ -38765,6 +38813,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Relaciones institucionales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-56",
+      "Artículo 56. Modificación del artículo 70 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
     ]
   ],
   "juvenil": [
@@ -43949,6 +44009,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-75",
+      "Artículo 75. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "justificandose": [
@@ -47093,6 +47171,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-48",
+      "Artículo 48. Modificación de la Ley de Expropiación For"
     ]
   ],
   "justifica": [
@@ -48429,6 +48513,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-32",
+      "Artículo 32. Construcción en el extranjero de buques de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
     ]
   ],
   "justificase": [
@@ -49941,6 +50043,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-1980-de-22-",
       "Artículo único. Modificación de la Ley Orgánica 3/1980,"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-98",
+      "Artículo 98. Del apresamiento o retención de buques y e"
     ]
   ],
   "juicios": [
@@ -51211,6 +51319,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-27",
       "Artículo 27. El Pleno."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-cuarto-prolongacion-transitoria-de-la-edad-para-el-",
+      "Artículo cuarto. Prolongación transitoria de la edad pa"
     ]
   ],
   "jurista": [
@@ -51789,6 +51903,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "jurisprudencial": [
@@ -52171,6 +52297,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-26",
+      "Artículo 26. El Tesorero general."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación obligatoria."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-5",
+      "Artículo 5. Efectos de la no celebración de las sesione"
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-6",
+      "Artículo 6. Efectos de la negativa a constituir una com"
     ]
   ],
   "juzguen": [
@@ -52915,6 +53071,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-51",
       "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "jubilaciones": [
@@ -54353,6 +54521,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "judicatura": [
@@ -55927,6 +56101,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Contrato a tiempo parcial y contrato de rel"
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen de ayudas."
     ]
   ],
   "jure": [

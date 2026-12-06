@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title3",
       "art-4",
       "Artículo 4. Categorías de plantas de vivero."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "uva": [
@@ -537,6 +543,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "uve": [

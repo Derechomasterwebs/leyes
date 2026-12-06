@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2001-2343 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2001-2343"] = {
+  "idBoe": "BOE-A-2001-2343",
+  "titulo": "Real Decreto 37/2001, de 19 de enero, por el que se actualiza la cuantía de las indemnizaciones por daños previstas en la Ley 48/1960, de 21 de julio, de Navegación Aérea.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20010119",
+  "fechaPublicacion": "20010202",
+  "fechaVigencia": "20010502",
+  "fechaActualizacionBoe": "20251218T190421Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2001/01/19/37",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Indemnizaciones relativas a pasajeros.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Indemnizaciones relativas a ocupantes de vuelos que no constituyen transporte.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Indemnizaciones relativas a equipajes y mercancías.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Indemnizaciones relativas a daños en la superficie.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Estipulación sobre los límites.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Obligación de informar.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-2343/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

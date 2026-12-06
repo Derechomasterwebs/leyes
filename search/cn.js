@@ -717,6 +717,18 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title4",
       "art-8",
       "Artículo 8. Consejo Rector."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "cnmv": [
@@ -1725,6 +1737,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "cnmc": [
@@ -2013,6 +2031,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "cni": [

@@ -1515,6 +1515,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-41",
       "Artículo 41. Entrada y registro en oficina de procurado"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "guias": [
@@ -4363,6 +4369,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-59",
       "Artículo 59. Garantías de idoneidad."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-10",
+      "Artículo 10. Deberes."
     ]
   ],
   "guardadoras": [
@@ -7969,6 +7981,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-26",
+      "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-29",
+      "Artículo 29. Deducción en el Impuesto sobre Sociedades "
     ]
   ],
   "guie": [
@@ -10011,6 +10041,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guion": [
@@ -10415,6 +10463,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-14",
       "Artículo 14. Gestión de la ayuda."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación del guión y el estandarte de Su Al"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guarderia": [
@@ -10683,6 +10743,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-9",
       "Artículo 9. Cesión de especímenes CITES."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "guipuzcoa": [
@@ -14551,6 +14617,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación institucional territorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "guardado": [
@@ -16179,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "guardasen": [
@@ -16549,6 +16627,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ]
+  ],
+  "guarre": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

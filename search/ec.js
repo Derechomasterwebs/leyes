@@ -8601,6 +8601,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Inscripción registral de las explotaciones "
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ecologicos": [
@@ -14347,6 +14353,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-47",
       "Artículo 47. Exención."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "economista": [
@@ -14703,6 +14715,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "ecogeograficos": [
@@ -14915,6 +14933,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-82",
       "Artículo 82. Aplicación para las Comunidades Autónomas "
+    ]
+  ],
+  "economicofinanciero": [
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ]
 };

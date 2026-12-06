@@ -2527,6 +2527,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "fresco": [
@@ -3867,6 +3873,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Otros productos de alimentación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-70",
+      "Artículo 70. Primera venta de productos pesqueros."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-71",
+      "Artículo 71. El transporte anterior a la primera venta."
     ]
   ],
   "frontera": [
@@ -6291,6 +6315,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones subvencionables y límites de la"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
     ]
   ],
   "fraccionada": [
@@ -9107,6 +9137,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "fraccionadas": [
@@ -9731,6 +9767,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "francesa": [
@@ -10041,6 +10083,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "franceses": [
@@ -10435,6 +10483,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Franquicia."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos y demás tributos en relación con "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-7",
+      "Artículo 7. Sustitución de bienes y efectos."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-8",
+      "Artículo 8. Destino ulterior de los bienes y efectos."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de actividad de los beneficiarios de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
     ]
   ],
   "frio": [
@@ -11195,6 +11297,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "franca": [
@@ -12539,6 +12647,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "frutas": [
@@ -13865,6 +13979,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
     ]
   ],
   "frances": [
@@ -14799,6 +14919,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones previas en situaciones de emerg"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "fronterizo": [
@@ -15029,6 +15155,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "fraudulentamente": [
@@ -15971,6 +16103,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
       "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-2",
+      "Artículo 2. Infracciones."
     ]
   ],
   "fraccionados": [
@@ -16777,6 +16915,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-60",
       "Artículo 60. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-61",
+      "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-39",
+      "Artículo 39. Consecuencias del cambio de residencia."
     ]
   ],
   "frustrado": [
@@ -17417,6 +17573,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-60",
       "Artículo 60. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-61",
+      "Artículo 61. Pago fraccionado del Impuesto sobre Socied"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
     ]
   ],
   "franjas": [
@@ -17779,6 +17947,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "frustrar": [
@@ -18801,6 +18975,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantía."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
     ]
   ],
   "fraccionables": [
@@ -19847,6 +20027,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-9",
       "Artículo 9. Instalaciones de inspección."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "frontales": [
@@ -20019,6 +20205,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
     ]
   ],
   "frenar": [
@@ -20179,6 +20371,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fructificaciones": [
@@ -20305,6 +20503,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación técnica."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "fruto": [
@@ -20571,6 +20787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-8",
       "Artículo 8. Recolección, extracción de semillas y produ"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "fracturacion": [
@@ -21941,6 +22163,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-segundo-reforma-de-la-disposicion-adicional-unica-d",
+      "Artículo segundo. Reforma de la disposición adicional ú"
     ]
   ],
   "franquicias": [
@@ -22009,6 +22237,60 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-30",
       "Artículo 30. Límites cuantitativos de la garantía."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-2",
+      "Artículo 2. Franquicias a la importación."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-8",
+      "Artículo 8. Destino ulterior de los bienes y efectos."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-9",
+      "Artículo 9. Cese de actividad de los beneficiarios de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-12",
+      "Artículo 12. Alcance de las franquicias y exenciones."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las franquicias y exenciones"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-15",
+      "Artículo 15. Despacho de equipajes personales."
     ]
   ],
   "fruncirse": [
@@ -22219,6 +22501,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-36",
       "Artículo 36. Sistemas de franqueo y pago de los servici"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "fregeneda": [
@@ -22371,6 +22659,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "freila": [
@@ -22453,6 +22747,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-19",
       "Artículo 19. Condiciones de prescripción y dispensación"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "fraccionandose": [
@@ -22855,6 +23155,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-77",
+      "Artículo 77. Normalización."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "franquista": [
@@ -22995,6 +23307,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
     ]
   ],
   "fragmentarios": [
@@ -23595,6 +23913,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "fritas": [
@@ -23795,6 +24119,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-61",
       "Artículo 61. Vehículos adaptados."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "franquearlas": [
@@ -24159,6 +24489,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Estabilidad y francobordo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "fraccione": [
@@ -24211,6 +24547,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "frigiliana": [
@@ -24911,6 +25253,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Componentes del currículo mixto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "frontalmente": [
@@ -25013,6 +25361,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "fronto": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "franquearan": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ]
 };

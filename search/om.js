@@ -3845,6 +3845,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
     ]
   ],
   "omitira": [
@@ -3915,6 +3921,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
     ]
   ],
   "omc": [
@@ -4141,6 +4153,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-62",
       "Artículo 62. Actuaciones complementarias."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "omnivoros": [
@@ -4333,6 +4351,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ]
+  ],
+  "omecillo": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

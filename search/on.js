@@ -2191,6 +2191,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-de-financia",
       "Artículo primero. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "onzas": [
@@ -2519,6 +2525,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-31",
       "Artículo 31. Exacción del Impuesto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-2",
+      "Artículo 2. Incentivos a la reinversión en empresas de "
     ]
   ],
   "onomastica": [
@@ -2795,6 +2813,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
     ]
   ],
   "onr": [
@@ -3765,6 +3789,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "oncologicos": [
@@ -3853,6 +3883,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-17",
       "Artículo 17. Otros aspectos técnicos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "onobrychis": [
@@ -4073,6 +4109,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2000-18754",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "ondulada": [

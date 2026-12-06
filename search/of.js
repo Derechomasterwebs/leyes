@@ -16237,6 +16237,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-27",
+      "Artículo 27. Patrocinio de reuniones científicas."
     ]
   ],
   "ofrecen": [
@@ -17067,6 +17073,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-15",
       "Artículo 15. Importación de países terceros."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-20",
+      "Artículo 20. Subdirección General de Programas Internac"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "oferentes": [
@@ -19427,6 +19445,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-80",
+      "Artículo 80. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "oficinales": [
@@ -19681,6 +19705,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-101",
       "Artículo 101. Infracciones de medicamentos."
+    ],
+    [
+      "BOE-A-2001-5185",
+      "title1",
+      "articulo-unico-aprobacion-de-las-normas-de-correcta-elaborac",
+      "Artículo único. Aprobación de las normas de correcta el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "oferte": [
@@ -20375,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-9",
       "Artículo 9. Supuestos de inadmisión."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "ofertarse": [
@@ -20943,6 +20985,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-28",
+      "Artículo 28. Del Secretario."
     ]
   ],
   "ofimaticos": [
@@ -21121,6 +21169,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-10",
       "Artículo 10. Subsecretaría de Industria, Turismo y Come"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-9",
+      "Artículo 9. Dirección General de Organización, Procedim"
     ]
   ],
   "oferente": [
@@ -23127,6 +23181,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-19",
       "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
     ]
   ],
   "oftalmologo": [

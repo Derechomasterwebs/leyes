@@ -5685,6 +5685,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-19",
       "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title5",
+      "art-48",
+      "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-13",
+      "Artículo 13. Deberes de los colegiados."
     ]
   ],
   "etnologico": [
@@ -6553,6 +6565,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-19",
+      "Artículo 19. Subdirección General de Investigación en T"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-7",
+      "Artículo 7. Fines de los Colegios Oficiales."
     ]
   ],
   "etiquetas": [
@@ -7419,6 +7443,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-9",
       "Artículo 9. Comercialización."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-21",
+      "Artículo 21. Comprobaciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
     ]
   ],
   "etico": [
@@ -8099,6 +8147,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines de los Colegios y del Consejo General"
     ]
   ],
   "etnicas": [
@@ -9569,6 +9629,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-26",
       "Artículo 26. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title5",
+      "art-16",
+      "Artículo 16. Exportación."
     ]
   ],
   "etnica": [
@@ -10135,6 +10201,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-12",
       "Artículo 12. Misión, principios y valores de las biblio"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "etnicos": [
@@ -10221,6 +10293,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-21",
       "Artículo 21. No discriminación."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "etarias": [
@@ -11307,6 +11385,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos del contrato."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "etnozootecnia": [
@@ -11525,6 +11609,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "etil": [
@@ -11615,6 +11705,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-11",
       "Artículo 11. Deberes."
+    ]
+  ],
+  "etiquetaje": [
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-20",
+      "Artículo 20. Documentación obligatoria."
     ]
   ]
 };

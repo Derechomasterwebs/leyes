@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["52"] = {
       "art-34",
       "Artículo 34. Objeto, ámbito de aplicación y régimen jur"
     ]
+  ],
+  "52r01": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ]
   ]
 };

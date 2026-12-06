@@ -841,6 +841,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "turismo": [
@@ -10403,6 +10409,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-17",
       "Artículo 17. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-14",
+      "Artículo 14. De las atribuciones de la Junta Directiva."
     ]
   ],
   "tuviese": [
@@ -13939,6 +13951,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-43",
       "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-45",
+      "Artículo 45. Reconocimiento de complementos para mínimo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "tuviesen": [
@@ -14793,6 +14823,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-9",
       "Artículo 9. Evaluación extraordinaria para determinar l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-57",
+      "Artículo 57. Real Patronato sobre Discapacidad."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title2",
+      "art-3",
+      "Artículo 3. Bonificaciones."
     ]
   ],
   "tutelado": [
@@ -15363,6 +15411,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los Jefes de Distritos Maríti"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "turistico": [
@@ -16133,6 +16187,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-73",
+      "Artículo 73. Modificación de la Ley 42/1998, de 15 de d"
     ]
   ],
   "tumultuosos": [
@@ -16563,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
     ]
   ],
   "turisticas": [
@@ -16955,6 +17021,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
     ]
   ],
   "tumbas": [
@@ -17127,6 +17205,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "tunel": [
@@ -17425,6 +17509,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "tutorizada": [
@@ -17805,6 +17895,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-141",
       "Artículo 141. Administradores en sociedades tuteladas."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-tercero-adaptacion-transitoria-del-curso-teorico-pr",
+      "Artículo tercero. Adaptación transitoria del curso teór"
     ]
   ],
   "tutelando": [
@@ -18457,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Secretaría General de Turismo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "tuberia": [
@@ -20799,6 +20901,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-13",
       "Artículo 13. Declaración de modificación y baja de inst"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "tur": [
@@ -21209,6 +21317,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-3",
       "Artículo 3. Baremos de indemnización."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-7",
+      "Artículo 7. Animales de abasto."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "tuberosum": [
@@ -21443,6 +21575,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-9",
       "Artículo 9. Seguimiento y control de la actividad de pe"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-74-ter",
+      "Artículo 74 ter. Condiciones de la pesca-turismo."
     ]
   ],
   "tundido": [
@@ -21853,6 +21997,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "turis": [
@@ -22819,6 +22969,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición de la ONE."
+    ]
+  ],
+  "tumecillo": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

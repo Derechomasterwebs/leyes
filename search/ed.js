@@ -2351,6 +2351,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title10",
       "art-67",
       "Artículo 67. Derechos de los colegiados expedientados."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 25/1998, de 13 de j"
     ]
   ],
   "edicto": [
@@ -2697,6 +2703,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión presupuestaria en los organismos pú"
     ]
   ],
   "educacion": [
@@ -8629,6 +8641,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas físicas periódicas."
+    ],
+    [
+      "BOE-A-2001-1436",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-6",
+      "Artículo 6. Animales de reproducción o producción."
     ]
   ],
   "edificio": [
@@ -11613,6 +11637,66 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-10",
       "Artículo 10. Subsecretaría de Industria, Turismo y Come"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-1",
+      "Artículo 1. Plan General de Publicaciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión presupuestaria en los organismos pú"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-5",
+      "Artículo 5. Centros de publicaciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-9",
+      "Artículo 9. Requisitos para la realización de las publi"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-11",
+      "Artículo 11. Composición del Pleno de la Junta de Coord"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-15",
+      "Artículo 15. Secretaría General."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "editor": [
@@ -11867,6 +11951,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-35",
       "Artículo 35. Reproducción de la marca en diccionarios."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "edulcorantes": [
@@ -13061,6 +13157,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-5",
       "Artículo 5. Ingresos por actividades."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-4",
+      "Artículo 4. Gestión presupuestaria en los organismos pú"
     ]
   ],
   "edictal": [
@@ -13723,6 +13825,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Turismo y Comercio."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-1",
+      "Artículo 1. Plan General de Publicaciones."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-2",
+      "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
     ]
   ],
   "editara": [
@@ -15691,6 +15811,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "educacionfpydeportes": [
@@ -16003,6 +16129,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
     ]
   ],
   "educarlos": [

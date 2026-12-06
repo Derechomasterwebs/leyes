@@ -169,6 +169,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-7",
       "Artículo 7. Transporte."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-27",
+      "Artículo 27. Grado de llenado."
     ]
   ],
   "kilogramos": [
@@ -1975,6 +1981,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "kilogramo": [
@@ -2343,6 +2361,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas generales."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-3",
+      "Artículo 3. Indemnizaciones relativas a equipajes y mer"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "kioto": [
@@ -2949,6 +2985,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de las variables de distribución"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
     ]
   ],
   "kilotoneladas": [
@@ -3204,6 +3246,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
   "kilohercio": [
     [
       "BOE-A-2001-24965",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-24357",
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 73 de la Ley 11/"

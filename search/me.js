@@ -2935,6 +2935,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "media": [
@@ -7753,6 +7759,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-69",
+      "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-33",
+      "Artículo 33. Inspección y control de buques procedentes"
     ]
   ],
   "medidas": [
@@ -25911,6 +25941,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-65",
       "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
     ]
   ],
   "mencion": [
@@ -36621,6 +36657,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
     ]
   ],
   "metodos": [
@@ -40465,6 +40519,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "mensajes": [
@@ -41247,6 +41307,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Intercambio electrónico de datos entre los"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "meces": [
@@ -42111,6 +42177,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión Delegada de Enfermería del Consejo"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "memorias": [
@@ -44819,6 +44891,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-81",
       "Artículo 81. Presentación de la solicitud de registro i"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "mensuales": [
@@ -52275,6 +52353,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-52",
       "Artículo 52. Competencias de la Junta de Gobierno Terri"
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-91",
+      "Artículo 91. Responsables."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-9",
+      "Artículo 9. Funciones de las entidades o servicios de t"
     ]
   ],
   "meteorologicos": [
@@ -53637,6 +53727,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Calificación desestimatoria del registrador"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "meras": [
@@ -54261,6 +54357,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-103",
       "Artículo 103. Modificación de la Ley 10/1975, de 10 de "
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "medicion": [
@@ -55219,6 +55321,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicación de los precios y excepciones."
     ]
   ],
   "merindades": [
@@ -55917,6 +56025,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "medicos": [
@@ -58799,6 +58913,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-2",
       "Artículo 2. Alcance subjetivo del Inventario de Entes d"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
     ]
   ],
   "medicina": [
@@ -60479,6 +60599,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. La Comisión de Metrología Legal."
+    ],
+    [
+      "BOE-A-2001-7669",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
     ]
   ],
   "meteorologica": [
@@ -61161,6 +61287,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-10",
       "Artículo 10. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas a adoptar por el maquinista o cual"
     ]
   ],
   "meteorologia": [
@@ -61957,6 +62089,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de servidumbre acústica."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metodologias": [
@@ -65429,6 +65567,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "menoscabar": [
@@ -65725,6 +65869,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "meramente": [
@@ -68391,6 +68541,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-68",
       "Artículo 68. Comisiones de Sector Profesional."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
     ]
   ],
   "metricas": [
@@ -68633,6 +68789,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-13",
       "Artículo 13. Gestión indirecta por las Corporaciones Lo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "mediciones": [
@@ -71097,6 +71259,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-16",
       "Artículo 16. Mención de la pertenencia a un grupo."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación del régimen de las entidades "
     ]
   ],
   "mensurables": [
@@ -71943,6 +72111,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-16",
       "Artículo 16. Residencia de familiares de becarios."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
     ]
   ],
   "mencionaran": [
@@ -74099,6 +74273,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-60",
       "Artículo 60. Fundamentación de la solicitud de nulidad "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
     ]
   ],
   "medicamentos": [
@@ -75465,6 +75645,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14-bis",
+      "Artículo 14 bis. Transmisión de los vehículos que se ha"
     ]
   ],
   "mentalmente": [
@@ -75997,6 +76189,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-7",
+      "Artículo 7. Distinciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-34",
+      "Artículo 34. Recompensas, cruces, medallas y pensiones "
     ]
   ],
   "mecenazgo": [
@@ -77257,6 +77461,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Certificado de aptitud psicológica."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title4",
+      "art-9",
+      "Artículo 9. Requisitos del ejercicio profesional"
     ]
   ],
   "mezclados": [
@@ -77885,6 +78095,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-11",
       "Artículo 11. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "metodologica": [
@@ -78603,6 +78819,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "menguadas": [
@@ -80395,6 +80617,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos especiales para la concesión de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "merecen": [
@@ -81843,6 +82071,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales en las Comunidades Autónomas unipro"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "menoscabe": [
@@ -82483,6 +82729,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-74",
       "Artículo 74. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
     ]
   ],
   "menosprecien": [
@@ -82685,6 +82943,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Derechos."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "medioambiente": [
@@ -84427,6 +84691,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-13",
       "Artículo 13. Montes catalogados de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "mejoraran": [
@@ -84677,6 +84947,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "metas": [
@@ -85165,6 +85441,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "mezclado": [
@@ -88485,6 +88773,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "metilico": [
@@ -90413,6 +90707,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "megavatio": [
@@ -92157,6 +92457,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "medical": [
@@ -92319,6 +92625,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "mencionando": [
@@ -92679,6 +92991,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-8",
       "Artículo 8. Normas para la valoración de las centrales "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "metacrilatos": [
@@ -93957,6 +94275,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-12",
       "Artículo 12. Secretaría General de Industria."
+    ],
+    [
+      "BOE-A-2001-7669",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2001-7669",
+      "title1",
+      "art-2",
+      "Artículo 2. Supervisión y coordinación."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-1",
+      "Artículo 1. Organización general del Departamento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
     ]
   ],
   "metrologica": [
@@ -95739,6 +96081,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-73",
       "Artículo 73. Régimen de utilización del dominio público"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "memorandum": [
@@ -97273,6 +97621,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-41",
+      "Artículo 41. Limitación del señalamiento inicial de las"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-43",
+      "Artículo 43. Pensiones no revalorizables durante el año"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-44",
+      "Artículo 44. Limitación del importe de la revalorizació"
     ]
   ],
   "mecanizado": [
@@ -97743,6 +98109,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-37",
+      "Artículo 37. Infracciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "mercadotecnia": [
@@ -98015,6 +98393,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-50",
       "Artículo 50. Medicamentos homeopáticos."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "menus": [
@@ -98927,6 +99311,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-43",
+      "Artículo 43. De las clases de colegiados."
     ]
   ],
   "mediatico": [
@@ -99363,6 +99753,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-25",
       "Artículo 25. Lotes."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
     ]
   ],
   "mequinenza": [
@@ -99449,6 +99845,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-9",
       "Artículo 9. Formato y contenido."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "meta": [
@@ -99585,6 +99993,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mercas": [
@@ -100543,6 +100957,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "menguella": [
@@ -100993,6 +101413,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title11",
       "art-126",
       "Artículo 126. Distinciones y honores."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title13",
+      "art-66",
+      "Artículo 66. Distinciones y premios."
     ]
   ],
   "mecanograficamente": [
@@ -101727,6 +102153,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Ayuda anticipada."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "medula": [
@@ -101831,6 +102263,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     [
       "BOE-A-2007-10867",
       "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
       "art-2",
       "Artículo 2. Definiciones."
     ]
@@ -102405,6 +102843,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "meco": [
@@ -102505,6 +102949,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "mesquida": [
@@ -102553,6 +103003,130 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ]
+  ],
+  "mesomorfa": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-1",
+      "Artículo 1. Morfotipo."
+    ]
+  ],
+  "meleno": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "meano": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mexicano": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "mediolineos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "meanos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "menudo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "meuros": [
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-51",
+      "Artículo 51. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-52",
+      "Artículo 52. Avales de las entidades públicas empresari"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-54",
+      "Artículo 54. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-55",
+      "Artículo 55. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-57",
+      "Artículo 57. Fondo de Ayuda al Desarrollo."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-58",
+      "Artículo 58. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-72",
+      "Artículo 72. Subvenciones a las entidades locales por s"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-74",
+      "Artículo 74. Otras subvenciones a las Entidades locales"
     ]
   ]
 };

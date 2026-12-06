@@ -25809,6 +25809,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title3",
+      "art-3",
+      "Artículo 3. Fines de los Colegios y del Consejo General"
     ]
   ],
   "garantes": [
@@ -27269,6 +27275,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-cuarto-tipo-del-impuesto-sobre-el-valor-anadido-apl",
       "Artículo cuarto. Tipo del Impuesto sobre el Valor Añadi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "galvanicos": [
@@ -29821,6 +29833,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Recursos materiales."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-38",
+      "Artículo 38. Modificación de la Ley 12/1995, de 11 de m"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito científico y tecnológico."
     ]
   ],
   "garantista": [
@@ -30227,6 +30251,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-59",
+      "Artículo 59. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento en el Impuesto sobre la Renta "
     ]
   ],
   "gama": [
@@ -30933,6 +30969,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-15",
       "Artículo 15. Transmisiones forzosas y mortis causa."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gastronomia": [
@@ -31363,6 +31405,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Previsión de riesgos sobre las cosas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "garantizarlo": [
@@ -32323,6 +32371,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "articulo-cuarto-modificacion-de-la-ley-21-2001-de-27-de-dici",
       "Artículo cuarto. Modificación de la Ley 21/2001, de 27 "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-18137",
+      "title1",
+      "art-1",
+      "Artículo 1. Cooperativas agrarias."
     ]
   ],
   "gaseoso": [
@@ -33861,6 +33921,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "gasoducto": [
@@ -34279,6 +34345,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "gamba": [
@@ -34669,6 +34747,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-33",
       "Art. 33. Movimientos y atraques."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gaceta": [
@@ -34731,6 +34815,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "garitas": [
@@ -35507,6 +35597,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "garros": [
@@ -35615,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "gazpachos": [
@@ -35843,6 +35945,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-119",
       "Artículo 119. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "galindo": [
@@ -35963,6 +36071,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "gallinera": [
@@ -36225,6 +36339,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "galgas": [
@@ -36331,6 +36451,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title14",
       "art-317",
       "Artículo 317."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "galleteria": [
@@ -36745,6 +36871,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones de la entidad pública empresarial"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-55",
+      "Artículo 55. Modificación de la Ley 11/1998, de 24 de a"
     ]
   ],
   "gaseous": [
@@ -37675,6 +37807,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias."
+    ]
+  ],
+  "gargantillo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "gallardo": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "gamero": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "garantizase": [
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-30",
+      "Artículo 30. Ceses."
+    ]
+  ],
+  "garaballes": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "galactica": [
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ]
 };

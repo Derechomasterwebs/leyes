@@ -2457,6 +2457,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "ilicito": [
@@ -3681,6 +3687,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-12",
+      "Artículo 12. Seguros."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-5",
+      "Artículo 5. Estipulación sobre los límites."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "ilegalidades": [
@@ -3883,6 +3907,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-79",
       "Artículo 79. Decomiso."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ilicitos": [
@@ -6525,6 +6555,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-2",
+      "Artículo 2. De las relaciones con la Administración del"
     ]
   ],
   "ilustrativa": [
@@ -7271,6 +7307,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "iluminadas": [
@@ -7515,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-13",
       "Artículo 13. Tratamiento de los miembros de la Orden."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-2",
+      "Artículo 2. De las relaciones con la Administración del"
     ]
   ],
   "ilusoria": [
@@ -7675,6 +7723,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title28",
       "art-13-4",
       "Artículo 13. Instalaciones de seguridad."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-5",
+      "Artículo 5. Distintivo indicativo de transporte de meno"
     ]
   ],
   "iluminarlos": [

@@ -9027,6 +9027,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento de inspección y control."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 46/1998, de 17 de d"
     ]
   ],
   "bienal": [
@@ -9491,6 +9503,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Información a los usuarios."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-21",
+      "Artículo 21. Funciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-34",
+      "Artículo 34. Atribuciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-55",
+      "Artículo 55. Presupuestos."
     ]
   ],
   "biblioteca": [
@@ -12819,6 +12849,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-9",
       "Artículo 9. Causas de suspensión y revocación de la hom"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "biometricos": [
@@ -13585,6 +13627,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "bic": [
@@ -13691,6 +13739,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-4",
+      "Artículo 4. Acciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
     ]
   ],
   "bidireccional": [
@@ -15529,6 +15601,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
     ]
   ],
   "bicentenario": [
@@ -18033,6 +18111,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-14",
+      "Artículo 14. Condiciones del transporte para los interc"
     ]
   ],
   "biomedica": [
@@ -18539,6 +18623,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-60",
       "Artículo 60. Garantías de respeto a los postulados étic"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción, principio"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-4",
+      "Artículo 4. Acciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-17",
+      "Artículo 17. Subdirección General de Evaluación y Fomen"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-19",
+      "Artículo 19. Subdirección General de Investigación en T"
     ]
   ],
   "bilingue": [
@@ -18791,6 +18911,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-28",
       "Artículo 28. Asistencias por la concurrencia a reunione"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-59",
+      "Artículo 59. Modificación de la Ley 1/1986, de 7 de ene"
     ]
   ],
   "biografia": [
@@ -21069,6 +21195,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Ámbito territorial de los colegios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "bibliometricos": [
@@ -24451,6 +24583,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-22",
       "Artículo 22. Solicitudes múltiples."
+    ]
+  ],
+  "bizcos": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "bisagras": [
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ]
+  ],
+  "bioinformatica": [
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ]
+  ],
+  "biungulados": [
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-7",
+      "Artículo 7. Animales de abasto."
     ]
   ]
 };

@@ -8529,6 +8529,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-3",
+      "Artículo 3. Indicación de los precios y excepciones."
     ]
   ],
   "utilizan": [
@@ -16007,6 +16019,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-4",
       "Artículo 4. Información que debe remitirse a la Adminis"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "utiliza": [
@@ -18049,6 +18079,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
     ]
   ],
   "uterinos": [
@@ -18547,6 +18583,32 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-8",
       "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ]
+  ],
+  "uta": [
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-7",
+      "Artículo 7. Tipo y cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-13",
+      "Artículo 13. Primera instalación."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
     ]
   ]
 };

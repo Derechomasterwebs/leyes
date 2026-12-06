@@ -7301,6 +7301,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-37",
       "Artículo 37. Funciones de la Agencia Española de Medica"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "viaria": [
@@ -15015,6 +15021,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Cartel informativo."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "violencia": [
@@ -24527,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "virtuales": [
@@ -26899,6 +26923,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Derechos."
+    ],
+    [
+      "BOE-A-2001-10249",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo."
     ]
   ],
   "viceversa": [
@@ -33005,6 +33035,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2001-941",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de incompatibilidades."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-41",
+      "Artículo 41. Modificación del artículo 106 de la Ley 13"
     ]
   ],
   "vigesimoquinta": [
@@ -36183,6 +36225,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-127",
       "Artículo 127. Convalidación."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-7",
+      "Artículo 7. Inamovilidad de los límites establecidos."
     ]
   ],
   "videoconferencias": [
@@ -38103,6 +38151,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de los Procedimientos Contenciosos d"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-5",
+      "Artículo 5. Presidente."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-23",
+      "Artículo 23. El Presidente."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-39",
+      "Artículo 39. Decano."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title3",
+      "art-8",
+      "Artículo 8. Funciones de los Colegios Oficiales"
     ]
   ],
   "vinculo": [
@@ -40599,6 +40677,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-7",
+      "Artículo 7. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2000-13864",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición."
     ]
   ],
   "vigilara": [
@@ -41527,6 +41617,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "articulo-undecimo-bis-mantenimiento-de-bonificaciones",
       "Artículo undécimo bis. Mantenimiento de bonificaciones."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-42",
+      "Artículo 42. Revalorización y modificación de los valor"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "videoconferencia": [
@@ -41985,6 +42093,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-39-bis",
       "Artículo 39 bis. Entrevistas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "viajeros": [
@@ -47075,6 +47189,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-14",
+      "Artículo 14. Imputación fiscal de primas de contratos d"
     ]
   ],
   "vicepresidencia": [
@@ -49361,6 +49481,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Concurrencia de responsabilidad patrimonial"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "viniendo": [
@@ -49973,6 +50099,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-17",
+      "Artículo 17. Pago fraccionado del Impuesto sobre Sucesi"
     ]
   ],
   "vincula": [
@@ -52891,6 +53029,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-9",
+      "Artículo 9. Derechos."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-42",
+      "Artículo 42. Tesorero."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-54",
+      "Artículo 54. Recursos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-54",
+      "Artículo 54. Del visado."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-82",
+      "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title15",
+      "art-83",
+      "Artículo 83. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "viniese": [
@@ -53687,6 +53867,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "vincular": [
@@ -55613,6 +55805,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. El Secretario General y el Vicesecretario "
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-12",
+      "Artículo 12. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-29",
+      "Artículo 29. Del Vicesecretario."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
     ]
   ],
   "visado": [
@@ -56649,6 +56859,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Convenios con las entidades de crédito."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-12",
+      "Artículo 12. Base de datos del sistema de redes."
     ]
   ],
   "vivas": [
@@ -58325,6 +58541,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-54-bis",
       "Artículo 54 bis. Acceso público."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "viajero": [
@@ -58771,6 +58993,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-90",
       "Artículo 90. Exclusión de viajeros."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-1",
+      "Artículo 1. Indemnizaciones relativas a pasajeros."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "vinos": [
@@ -59361,6 +59601,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones absolutas."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "vino": [
@@ -61115,6 +61361,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
     ]
   ],
   "videojuegos": [
@@ -61437,6 +61689,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "videomagneticos": [
@@ -61469,6 +61733,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "video": [
@@ -61815,6 +62085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "viniesen": [
@@ -61931,6 +62207,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-110",
       "Artículo 110. Bases y tipos de cotización a la Segurida"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "vicies": [
@@ -63579,6 +63867,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Niveles genéricos de referencia."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-51",
+      "Artículo 51. Cuotas ordinarias."
     ]
   ],
   "viajen": [
@@ -63721,6 +64021,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-66",
       "Artículo 66. Obligaciones de los transportistas."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "violentas": [
@@ -65623,6 +65929,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-49",
       "Artículo 49. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-50",
+      "Artículo 50. Información de la evolución de la Deuda de"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-36",
+      "Artículo 36. Inspecciones y reconocimientos programados"
     ]
   ],
   "vinieren": [
@@ -66269,6 +66593,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Cuantía de la pensión de jubilación para t"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-21",
+      "Artículo 21. De la presentación y proclamación de candi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "vinculaciones": [
@@ -66833,6 +67169,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Créditos vinculantes."
+    ],
+    [
+      "BOE-A-2001-6918",
+      "title1",
+      "art-8",
+      "Artículo 8. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-92",
+      "Artículo 92. Concurrencia de responsabilidades."
     ]
   ],
   "viese": [
@@ -67065,6 +67413,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-5",
       "Artículo 5. Condiciones generales para el cumplimiento "
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
     ]
   ],
   "vive": [
@@ -68705,6 +69059,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Zonas y períodos de navegación."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
     ]
   ],
   "viario": [
@@ -69117,6 +69501,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Deber de información."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-3",
+      "Artículo 3. Dirección General de Carreteras."
     ]
   ],
   "vision": [
@@ -70069,6 +70459,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-8",
+      "Artículo 8. Secretaría General Técnica."
     ]
   ],
   "vitales": [
@@ -71167,6 +71563,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-19",
+      "Artículo 19. De la mesa electoral."
     ]
   ],
   "vieran": [
@@ -71303,6 +71705,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-26",
       "Artículo 26. Usufructo y otras instituciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title3",
+      "art-6",
+      "Artículo 6. Clases de miembros."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-15",
+      "Artículo 15. Constitución y adopción de acuerdos."
     ]
   ],
   "vicepresidenta": [
@@ -71527,6 +71947,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Departamento de Protocolo."
+    ],
+    [
+      "BOE-A-2000-18754",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición."
     ]
   ],
   "vicerrectoras": [
@@ -72209,6 +72635,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-40",
+      "Artículo 40. Modificación del texto refundido de la Ley"
     ]
   ],
   "videollamada": [
@@ -72323,6 +72761,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Muerte y supervivencia."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "vivieran": [
@@ -72753,6 +73197,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-11",
       "Artículo 11. Trashumancia."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-16",
+      "Artículo 16. Instalaciones autorizadas."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title3",
+      "art-19",
+      "Artículo 19. Requisitos para la autorización de los cen"
     ]
   ],
   "viernes": [
@@ -73385,6 +73841,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-34",
       "Artículo 34. Ventajas económicas."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-36",
+      "Artículo 36. Límite cuantitativo excluyente de la oblig"
     ]
   ],
   "viuda": [
@@ -73603,6 +74065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-45",
       "Artículo 45. Reconocimiento de los complementos para la"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-46",
+      "Artículo 46. Reconocimiento de los complementos para la"
     ]
   ],
   "visibles": [
@@ -74127,6 +74595,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-8",
       "Artículo 8. Diseños de componentes de productos complej"
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-4",
+      "Artículo 4. Características y presentación de los preci"
     ]
   ],
   "vispera": [
@@ -74601,6 +75081,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "vigesimoprimera": [
@@ -75031,6 +75517,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnizaciones por gastos de viaje."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "virgen": [
@@ -75845,6 +76337,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-28",
       "Artículo 28. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-63",
+      "Artículo 63. Competencias en materia de variedades come"
     ]
   ],
   "vid": [
@@ -76099,6 +76597,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Técnico especialista en vitivinicultura."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "visitados": [
@@ -76211,6 +76715,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-13",
+      "Artículo 13. Mutualidad de deportistas profesionales."
     ]
   ],
   "viveros": [
@@ -76477,6 +76993,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title3",
+      "art-73",
+      "Artículo 73. Medidas reglamentarias."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-75",
+      "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
     ]
   ],
   "visitan": [
@@ -76717,6 +77245,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. La Dirección General de Servicios para la F"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
     ]
   ],
   "visor": [
@@ -77319,6 +77859,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen de funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "violento": [
@@ -79335,6 +79881,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "vigo": [
@@ -79643,6 +80195,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "visitante": [
@@ -80669,6 +81227,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "viticultoras": [
@@ -81155,6 +81719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-78",
       "Artículo 78. Coeficientes correctores de aplicación a l"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vise": [
@@ -81733,6 +82303,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
     ]
   ],
   "viejo": [
@@ -82257,6 +82833,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Funciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
     ]
   ],
   "viso": [
@@ -82345,6 +82927,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "visitaran": [
@@ -82869,6 +83457,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "vilafranca": [
@@ -83505,6 +84099,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-6",
+      "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación de puesta en el mercado y pue"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title4",
+      "art-13",
+      "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-18",
+      "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la salud."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-25",
+      "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title7",
+      "art-26",
+      "Artículo 26. Incentivos."
     ]
   ],
   "viscosidad": [
@@ -84343,6 +84997,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-13-4",
       "Artículo 13. Reserva de recursos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "villar": [
@@ -84363,6 +85023,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "vicario": [
@@ -84377,6 +85043,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-15",
       "Artículo 15. Exención del canon de regulación y de la t"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "villamartin": [
@@ -84635,6 +85307,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "victorias": [
@@ -85693,6 +86371,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "vialidades": [
@@ -85869,6 +86553,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title15",
       "art-357",
       "Artículo 357."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "viciosa": [
@@ -86633,6 +87329,66 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-38",
       "Artículo 38. Los decanos de las demarcaciones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-45",
+      "Artículo 45. Elección de cargos colegiados."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-2",
+      "Artículo 2. De las relaciones con la Administración del"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-12",
+      "Artículo 12. De la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-27",
+      "Artículo 27. De los Vicedecanos."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-70",
+      "Artículo 70. Del Pleno."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-72",
+      "Artículo 72. Forma de elección."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-74",
+      "Artículo 74. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-77",
+      "Artículo 77. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-80",
+      "Artículo 80. De los Vicedecanos del Consejo General."
     ]
   ],
   "vicedecano": [
@@ -87007,6 +87763,48 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-55",
       "Artículo 55. Del Decano territorial."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-30",
+      "Artículo 30. Organización de las zonas."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-35",
+      "Artículo 35. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-38",
+      "Artículo 38. Constitución."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-40",
+      "Artículo 40. Vicedecano."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-20",
+      "Artículo 20. De los electores y de los elegibles."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-32",
+      "Artículo 32. De los vocales."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-80",
+      "Artículo 80. De los Vicedecanos del Consejo General."
     ]
   ],
   "vigesimosexta": [
@@ -87829,6 +88627,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "viabilice": [
@@ -88967,6 +89771,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "villarrobledo": [
@@ -89097,6 +89907,62 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Gerente."
+    ]
+  ],
+  "villamarta": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "vistahermosa": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "vindicar": [
+    [
+      "BOE-A-2001-4294",
+      "title7",
+      "art-56",
+      "Artículo 56. Bienes del Colegio."
+    ]
+  ],
+  "villalvilla": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "villoria": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "villaviudas": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "villadangos": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

@@ -4763,6 +4763,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Concesión de crédito."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "ciudadano": [
@@ -23161,6 +23173,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "ciertas": [
@@ -23811,6 +23829,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos y demás tributos en relación con "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circunscrita": [
@@ -24759,6 +24789,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-19",
       "Artículo 19. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-7",
+      "Artículo 7. Secretario."
     ]
   ],
   "ciencia": [
@@ -28547,6 +28583,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-de-los-tipos-impositivos-del-i",
       "Artículo tercero. Modificación de los tipos impositivos"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "circunscripciones": [
@@ -29047,6 +29089,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "circunscripcion": [
@@ -30035,6 +30083,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "civica": [
@@ -34247,6 +34301,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "citan": [
@@ -34999,6 +35059,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-79",
       "Artículo 79. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-33",
+      "Artículo 33. Inspección y control de buques procedentes"
     ]
   ],
   "cinematograficas": [
@@ -35715,6 +35793,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "articulo-decimotercero-fomento-de-energias-renovables",
       "Artículo decimotercero. Fomento de energías renovables."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "ciegos": [
@@ -36325,6 +36409,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-4",
+      "Artículo 4. Características técnicas de los vehículos."
     ]
   ],
   "cigarrillos": [
@@ -37825,6 +37915,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-5-2",
       "Artículo 5. Normas sobre el diseño y construcción de lo"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cientificas": [
@@ -39341,6 +39437,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Emisión del pasaje marítimo."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title4",
+      "art-78",
+      "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales."
     ]
   ],
   "circos": [
@@ -40029,6 +40143,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "cinegeticas": [
@@ -40379,6 +40499,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "cines": [
@@ -42577,6 +42715,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-47",
       "Artículo 47. Insignias de la Medalla Militar."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cinematografia": [
@@ -43155,6 +43299,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-15",
       "Artículo 15. Bonificaciones en los precios de los centr"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 17/1994, de 8 de ju"
     ]
   ],
   "circunscriban": [
@@ -43631,6 +43781,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-137",
       "Artículo 137. Sección de centros de mantenimiento de ma"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "circunscribiran": [
@@ -44409,6 +44565,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Libro de registro de explotación apícola."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "circenses": [
@@ -44637,6 +44799,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "cisternas": [
@@ -45281,6 +45449,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Reconocimiento de normas técnicas equivalen"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-12",
+      "Artículo 12. Inspecciones por accidentes."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-18",
+      "Artículo 18. Fugas, derrames o deformaciones de cistern"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las instalaciones de carga y"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-27",
+      "Artículo 27. Grado de llenado."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
     ]
   ],
   "cisterna": [
@@ -45763,6 +45985,102 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-7",
+      "Artículo 7. Vagones cisterna y contenedores cisterna."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-8",
+      "Artículo 8. Organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-9",
+      "Artículo 9. Registro de contraseñas."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-10",
+      "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-11",
+      "Artículo 11. Placas de los vagones cisterna y contenedo"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-14",
+      "Artículo 14. Inspecciones de las Administraciones públi"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title4",
+      "art-18",
+      "Artículo 18. Fugas, derrames o deformaciones de cistern"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-25",
+      "Artículo 25. Requisitos de las instalaciones de carga y"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-26",
+      "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-27",
+      "Artículo 27. Grado de llenado."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-28",
+      "Artículo 28. Requisitos de las operaciones de carga y d"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-31",
+      "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title6",
+      "art-32",
+      "Artículo 32. Otras infracciones."
     ]
   ],
   "circularan": [
@@ -45915,6 +46233,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-11",
+      "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-14",
+      "Artículo 14. Permisos de circulación."
     ]
   ],
   "cigarrillo": [
@@ -48947,6 +49277,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-97",
       "Artículo 97. Prerrogativas, tratamiento y distinciones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title2",
+      "art-6",
+      "Artículo 6. Emblema oficial."
     ]
   ],
   "circunscribe": [
@@ -49263,6 +49599,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title5",
+      "art-29",
+      "Artículo 29. Comprobaciones."
     ]
   ],
   "ciemat": [
@@ -49313,6 +49655,138 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-130",
       "Artículo 130. Plan de Investigación energética y medioa"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-35",
+      "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title1",
+      "articulo-unico-aprobacion",
+      "Artículo único. Aprobación."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza jurídica, adscripción, fines y d"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title2",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-4",
+      "Artículo 4. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-5",
+      "Artículo 5. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-6",
+      "Artículo 6. Funciones del Consejo Rector."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-7",
+      "Artículo 7. El Comité de Dirección."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-8",
+      "Artículo 8. El Presidente."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-11",
+      "Artículo 11. El Director General."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-13",
+      "Artículo 13. Ámbito de gestión y apoyo técnico."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-14",
+      "Artículo 14. Ámbito científico y tecnológico."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title4",
+      "art-15",
+      "Artículo 15. Áreas científico-tecnológicas del organism"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-16",
+      "Artículo 16. Creación de unidades de I+D."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-17",
+      "Artículo 17. Creación de unidades o centros mixtos y as"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title5",
+      "art-18",
+      "Artículo 18. Unidades especiales de I+D."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title6",
+      "art-20",
+      "Artículo 20. Patrimonio."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title6",
+      "art-21",
+      "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title6",
+      "art-22",
+      "Artículo 22. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title6",
+      "art-23",
+      "Artículo 23. Régimen de personal."
     ]
   ],
   "cie": [
@@ -49419,6 +49893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
     ]
   ],
   "cil": [
@@ -50699,6 +51179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "circunscritos": [
@@ -51191,6 +51677,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
     ]
   ],
   "citarle": [
@@ -53331,6 +53823,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ciruelas": [
@@ -53635,6 +54133,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cinemometros": [
@@ -54881,6 +55385,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
     ]
   ],
   "civismo": [
@@ -55237,6 +55747,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-26",
       "Artículo 26. Protección con espuma para productos de la"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "cimentar": [
@@ -55319,6 +55841,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "ciempozuelos": [
@@ -55725,6 +56253,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-17",
       "Artículo 17. Áreas funcionales."
+    ]
+  ],
+  "cinchado": [
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "circunvalen": [
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
+    ]
+  ],
+  "cientificotecnicos": [
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

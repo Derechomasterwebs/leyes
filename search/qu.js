@@ -9849,6 +9849,48 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Reuniones."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-33",
+      "Artículo 33. Sesiones."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-17",
+      "Artículo 17. Constitución y toma de acuerdos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-30",
+      "Artículo 30. Ceses."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-76",
+      "Artículo 76. Reuniones del Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-2",
+      "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-4",
+      "Artículo 4. Efectos de la incomparecencia de las Comisi"
     ]
   ],
   "quejas": [
@@ -13743,6 +13785,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-161",
       "Artículo 161. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "queja": [
@@ -15767,6 +15815,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-30",
       "Artículo 30. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-17",
+      "Artículo 17. Modificación de la tasa del medicamento."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-10",
+      "Artículo 10. Plazo de validez."
     ]
   ],
   "quintos": [
@@ -19583,6 +19649,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "quinque": [
@@ -19749,6 +19821,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Académicos Supernumerarios."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "quepa": [
@@ -21405,6 +21483,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Facultades de los inspectores."
+    ],
+    [
+      "BOE-A-2001-3129",
+      "title1",
+      "art-5",
+      "Artículo 5. Procedimiento."
     ]
   ],
   "quisiera": [
@@ -25479,6 +25563,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "quincena": [
@@ -25631,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-27",
       "Artículo 27. Evaluaciones para el ascenso."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title15",
+      "art-84",
+      "Artículo 84. De la confección y liquidación de presupue"
     ]
   ],
   "quirurgicos": [
@@ -25855,6 +25951,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen Presupuestario de las Entidades cr"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen presupuestario de las entidades cr"
     ]
   ],
   "quirurgicas": [
@@ -27385,6 +27487,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-38",
       "Artículo 38. Protección provisional."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-50",
+      "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
     ]
   ],
   "quemar": [
@@ -28297,6 +28405,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-86",
       "Artículo 86. Aplicación del Fondo de Garantía del siste"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-79",
+      "Artículo 79. Porcentajes de participación de las Comuni"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-80",
+      "Artículo 80. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-82",
+      "Artículo 82. Financiación en el año 2001 de las Comunid"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
     ]
   ],
   "quedasen": [
@@ -28401,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-31",
+      "Artículo 31. Disolución y liquidación de los Fondos de "
     ]
   ],
   "queso": [
@@ -28805,6 +28949,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Coeficientes reductores."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "quincuagesimo": [
@@ -28963,6 +29113,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quart": [
@@ -29423,6 +29579,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "quier": [
@@ -29693,6 +29855,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-5",
+      "Artículo 5. Alcance de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-25",
+      "Artículo 25. Caducidad de las autorizaciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección y control del proceso construct"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-44",
+      "Artículo 44. Aprobación y homologación de aparatos, ele"
     ]
   ],
   "queridos": [

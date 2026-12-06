@@ -2995,6 +2995,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-14",
       "Artículo 14. Recursos y fin de la vía administrativa."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-53",
+      "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title1",
+      "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
+      "Artículo primero. Unificación de las oposiciones a las "
     ]
   ],
   "agrupar": [
@@ -9219,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Fomento de la producción integrada."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-29",
+      "Artículo 29. Procedimiento electoral."
     ]
   ],
   "agroalimentaria": [
@@ -13847,6 +13865,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-119",
       "Artículo 119. Modificación de la Ley 38/1994, de 30 de "
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
     ]
   ],
   "agricola": [
@@ -14907,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-38",
+      "Artículo 38. De la obligatoriedad de la colegiación."
     ]
   ],
   "agilidad": [
@@ -17371,6 +17401,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "agrupacion": [
@@ -19097,6 +19133,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "articulo-cuarto-ambito-de-aplicacion",
       "Artículo cuarto. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6008",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación del texto refundido de la Ley"
     ]
   ],
   "agota": [
@@ -21079,6 +21127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1515-2007-de-",
       "Artículo segundo. Modificación del Real Decreto 1515/20"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "agregado": [
@@ -22471,6 +22525,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-52",
       "Artículo 52. Forma y contenido del Registro de Marcas."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "agiles": [
@@ -25939,6 +26005,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-101",
       "Artículo 101. Tipos impositivos en el Impuesto sobre el"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "agrupamiento": [
@@ -26249,6 +26321,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title2",
+      "art-1",
+      "Artículo 1. De la naturaleza jurídica de los Colegios y"
     ]
   ],
   "agricultores": [
@@ -27591,6 +27669,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Animales de la especie canina potencialment"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-37",
+      "Artículo 37. Infracciones."
     ]
   ],
   "agotaren": [
@@ -27853,6 +27937,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-57",
+      "Artículo 57. Principios generales."
     ]
   ],
   "agresion": [
@@ -28429,6 +28519,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-41",
       "Artículo 41. Recursos contra los actos colegiales."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-41",
+      "Artículo 41. Resolución del expediente."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title12",
+      "art-65",
+      "Artículo 65. Recursos."
     ]
   ],
   "agregarla": [
@@ -32785,6 +32887,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Creación del Sistema Especial para Trabajad"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayudas a la primera instalación."
     ]
   ],
   "agricultor": [
@@ -33883,6 +33991,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-5",
       "Artículo 5. Necesidad de autorización administrativa."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-4",
+      "Artículo 4. Normas generales de circulación."
     ]
   ],
   "agraviada": [
@@ -34611,6 +34725,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-6",
+      "Artículo 6. Infracciones y sanciones."
     ]
   ],
   "agronomico": [
@@ -35639,6 +35759,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-9",
       "Artículo 9. Colegiación única y ejercicio en territorio"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "agotasen": [
@@ -36347,6 +36479,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-11",
       "Artículo 11. Tramitación y contestación de peticiones a"
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificaciones de los planes de mejora."
     ]
   ],
   "agropecuarias": [
@@ -36647,6 +36785,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-54",
       "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title5",
+      "art-55",
+      "Artículo 55. Reembolsos del Estado al Instituto de Créd"
     ]
   ],
   "agotase": [
@@ -36805,6 +36949,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-67",
       "Artículo 67. Compatibilidad del Programa Nacional para "
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "agroambientales": [
@@ -36873,6 +37023,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-68",
       "Artículo 68. Ruptura de compromisos agroambientales par"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-4",
+      "Artículo 4. Actuaciones objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-9",
+      "Artículo 9. Criterios para el mejor cumplimiento de los"
     ]
   ],
   "agravan": [
@@ -36913,6 +37075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ],
   "agujas": [
@@ -36933,6 +37101,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "aguardientes": [
@@ -37025,6 +37199,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "aguada": [
@@ -37485,6 +37665,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-89",
       "Artículo 89. Clasificación y tasas aplicables."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title8",
+      "art-87",
+      "Artículo 87. Bases y tipos de cotización a la Seguridad"
     ]
   ],
   "aglutina": [
@@ -39031,6 +39217,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-49",
+      "Artículo 49. Conservación de documentos y justificantes"
     ]
   ],
   "agroambien": [
@@ -40015,6 +40207,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "aga460": [
@@ -40493,6 +40691,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-19",
       "Artículo 19. Comunicaciones y suministro de información"
+    ]
+  ],
+  "agrimensores": [
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ]
+  ],
+  "agramon": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

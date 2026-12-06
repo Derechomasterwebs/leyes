@@ -2327,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-78",
       "Artículo 78. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "aereas": [
@@ -5563,6 +5569,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-21",
       "Artículo 21. Normas para la valoración de aeropuertos."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aeroportuarias": [
@@ -6267,6 +6285,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-12",
       "Artículo 12. Valores límite de inmisión y emisión."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aespj": [
@@ -7965,6 +8001,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-71",
       "Artículo 71. Tasa por prestación de servicios y utiliza"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "aeronave": [
@@ -11459,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-31",
       "Artículo 31. Inicio del procedimiento de inspección de "
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
     ]
   ],
   "aerodromos": [
@@ -13205,6 +13253,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title4",
       "art-15",
       "Artículo 15. De la representación y defensa de la profe"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-7",
+      "Artículo 7. Subsecretaría de Fomento."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aeroespaciales": [
@@ -13909,6 +13969,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2001-7669",
+      "title1",
+      "art-1",
+      "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-84",
+      "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
     ]
   ],
   "aerotermica": [
@@ -15157,6 +15229,30 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-65",
+      "Artículo 65. Resolución de los procedimientos de respon"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-2",
+      "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aede": [
@@ -16209,6 +16305,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimientos relativos al otorgamiento o "
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aeronautico": [
@@ -17087,6 +17189,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title6",
+      "art-66",
+      "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-13",
+      "Artículo 13. Dirección General de Aviación Civil."
     ]
   ],
   "aeronavegabilidad": [
@@ -17719,6 +17833,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-8",
       "Artículo 8. Directivas de aeronavegabilidad."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "aeroclubes": [
@@ -17803,6 +17929,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "aenor": [
@@ -19983,6 +20115,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ]
+  ],
+  "aerogramas": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ]
 };

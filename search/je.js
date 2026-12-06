@@ -2381,6 +2381,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-5061",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "jerarquicamente": [
@@ -3693,6 +3699,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-26",
       "Artículo 26. Normas particulares sobre traslados al ext"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title6",
+      "art-21",
+      "Artículo 21. Medidas de protección de la salud."
     ]
   ],
   "jefatura": [
@@ -6011,6 +6023,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "jefaturas": [
@@ -6681,6 +6699,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Importe de la bonificación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "jerarquizados": [
@@ -6753,6 +6777,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "jesus": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2001-3129 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2001-3129"] = {
+  "idBoe": "BOE-A-2001-3129",
+  "titulo": "Real Decreto 89/2001, de 2 de febrero, por el que se regula la asignación de puestos de trabajo a determinados funcionarios del Cuerpo Especial y del Cuerpo de Ayudantes de Instituciones Penitenciarias por razones de edad.",
+  "rango": "Real Decreto",
+  "ambito": "Estatal",
+  "fechaDisposicion": "20010202",
+  "fechaPublicacion": "20010215",
+  "fechaVigencia": "20010307",
+  "fechaActualizacionBoe": "20251218T190425Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es/rd/2001/02/02/89",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Requisitos.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Determinación de los puestos de trabajo.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Retribuciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Procedimiento.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Participación en procedimientos de provisión de puestos de trabajo mediante concurso.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2001-3129/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

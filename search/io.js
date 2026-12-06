@@ -817,6 +817,48 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title6",
       "art-73",
       "Artículo 73. Tasas y precios públicos por servicios pre"
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-8",
+      "Artículo 8. Productos procedentes de países terceros."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "ion": [
@@ -955,6 +997,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
     ]
   ],
   "iones": [
@@ -1009,6 +1057,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-21",
       "Artículo 21. Exenciones de notificación y entrega de de"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "iop": [
@@ -1035,6 +1089,14 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title2",
       "art-19",
       "Artículo 19. Instrucciones operativas para participante"
+    ]
+  ],
+  "ionizados": [
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
     ]
   ]
 };

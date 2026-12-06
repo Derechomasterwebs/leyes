@@ -2659,6 +2659,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "drenando": [
@@ -2675,6 +2681,14 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-127",
       "Artículo 127. Condiciones de la autorización de extracc"
+    ]
+  ],
+  "driebes": [
+    [
+      "BOE-A-2000-24357",
+      "title5",
+      "art-78",
+      "Artículo 78. Declaración de interés general de determin"
     ]
   ]
 };

@@ -39,6 +39,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title1",
       "art-7",
       "Artículo 7. Distribución territorial de créditos."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-6",
+      "Artículo 6. Supresión de las limitaciones en el derecho"
     ]
   ],
   "ifva": [

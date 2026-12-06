@@ -374,5 +374,37 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "art-6-ter",
       "Artículo 6 ter. Uso de sistemas de identificación y seg"
     ]
+  ],
+  "lrjpac": [
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-18",
+      "Artículo 18. Solicitudes para la iniciación de la activ"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-22",
+      "Artículo 22. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-23",
+      "Artículo 23. Tramitación y resolución de las solicitude"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-38",
+      "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title4",
+      "art-49",
+      "Artículo 49. Procedimiento sancionador."
+    ]
   ]
 };

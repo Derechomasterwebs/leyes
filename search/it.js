@@ -3643,6 +3643,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-6",
+      "Artículo 6. Inspección técnica de los vehículos."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de la entidad organizadora de"
     ]
   ],
   "items": [
@@ -4083,6 +4095,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-82",
       "Artículo 82. Aplicación para las Comunidades Autónomas "
+    ]
+  ],
+  "itae": [
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-81",
+      "Artículo 81. Liquidación definitiva de la participación"
     ]
   ]
 };

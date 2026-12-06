@@ -24705,6 +24705,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-39-bis",
       "Artículo 39 bis. Moderación de las sanciones."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "cuantitativa": [
@@ -25427,6 +25433,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitud de autorización."
     ]
   ],
   "cualitativa": [
@@ -26083,6 +26095,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipos de inversión."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title3",
+      "art-6",
+      "Artículo 6. Solicitud de autorización."
     ]
   ],
   "cultura": [
@@ -28273,6 +28297,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-43",
+      "Artículo 43. Recepción de aparatos, elementos, material"
     ]
   ],
   "cubierto": [
@@ -32805,6 +32835,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-20",
       "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title1",
+      "art-10",
+      "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-2000-24368",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las franquicias y exenciones"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado sanitario."
     ]
   ],
   "cumpliendo": [
@@ -52369,6 +52417,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-19",
       "Artículo 19. Resolución del procedimiento."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-13",
+      "Artículo 13. Principios generales de la actividad inspe"
     ]
   ],
   "cuantificables": [
@@ -55223,6 +55277,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-32",
       "Artículo 32. El Consejo Interautonómico."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title11",
+      "art-62",
+      "Artículo 62. Procedimiento."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-40",
+      "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title8",
+      "art-41",
+      "Artículo 41. Resolución del expediente."
     ]
   ],
   "cuidado": [
@@ -61587,6 +61659,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-50",
       "Artículo 50. Fiestas y Patrón institucionales."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
     ]
   ],
   "culpa": [
@@ -65147,6 +65231,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-12",
       "Artículo 12. Régimen interno."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-15",
+      "Artículo 15. Constitución y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2001-4392",
+      "title5",
+      "art-17",
+      "Artículo 17. Constitución y toma de acuerdos."
     ]
   ],
   "cuantias": [
@@ -67741,6 +67837,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-16",
       "Artículo 16. Dictamen médico."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title3",
+      "art-22",
+      "Artículo 22. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title4",
+      "art-38",
+      "Artículo 38. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido de las actividades inspectoras."
     ]
   ],
   "cuantitativos": [
@@ -71425,6 +71539,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11. Estandarte de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-42",
+      "Artículo 42. Tesorero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-28",
+      "Artículo 28. Del Secretario."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-30",
+      "Artículo 30. Del Tesorero."
     ]
   ],
   "cualitativos": [
@@ -72171,6 +72303,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-79",
       "Artículo 79. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
     ]
   ],
   "culmina": [
@@ -74611,6 +74749,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-83",
       "Artículo 83. Bienes inmuebles."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-14",
+      "Artículo 14. Obligaciones de operadores, empresas opera"
     ]
   ],
   "cuestionar": [
@@ -74933,6 +75083,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-102",
       "Artículo 102. Reuniones de los Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2001-4294",
+      "title4",
+      "art-19",
+      "Artículo 19. Sesiones."
     ]
   ],
   "cumplimentarse": [
@@ -75779,6 +75935,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-76",
+      "Artículo 76. Anticipos a favor de los Ayuntamientos por"
     ]
   ],
   "curador": [
@@ -77581,6 +77749,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2001-2907",
+      "title2",
+      "art-6",
+      "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
     ]
   ],
   "cuantifique": [
@@ -80933,6 +81113,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-segundo-modificaciones-de-la-ley-organica-del-poder",
       "Artículo segundo. Modificaciones de la Ley Orgánica del"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-quinto-juzgados-de-menores",
+      "Artículo quinto. Juzgados de Menores."
     ]
   ],
   "cumpliria": [
@@ -81755,6 +81941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. Asesoría Jurídica."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title10",
+      "art-56",
+      "Artículo 56. De la reclamación judicial de honorarios."
     ]
   ],
   "cumpliendose": [
@@ -83155,6 +83347,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-90",
       "Artículo 90. Funciones del Tesorero-Contador."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title8",
+      "art-37",
+      "Artículo 37. De las competencias específicas."
     ]
   ],
   "cumpliera": [
@@ -83919,6 +84117,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-92",
       "Artículo 92. El título de transporte."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "curve": [
@@ -84885,6 +85089,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-36",
+      "Artículo 36. Límite cuantitativo excluyente de la oblig"
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title5",
+      "art-37",
+      "Artículo 37. Límite cuantitativo excluyente de la oblig"
+    ],
+    [
+      "BOE-A-2000-21833",
+      "title3",
+      "art-11",
+      "Artículo 11. El Director General."
     ]
   ],
   "cuerdas": [
@@ -85469,6 +85697,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-58-bis",
       "Artículo 58 bis. Composición integra del expediente adm"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cultivadas": [
@@ -85705,6 +85939,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-1",
       "Artículo 1. Ambito de aplicación."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cuarter": [
@@ -87135,6 +87375,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Disposición de la acción procesal."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-76",
+      "Artículo 76. Reuniones del Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-77",
+      "Artículo 77. De la Comisión Permanente."
     ]
   ],
   "cumplian": [
@@ -88921,6 +89173,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-40",
+      "Artículo 40. De la desestimación de solicitudes y recur"
     ]
   ],
   "curriculum": [
@@ -89154,6 +89412,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title2",
+      "art-13",
+      "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2000-24265",
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
@@ -89591,6 +89855,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-31",
       "Artículo 31. Régimen de funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-13",
+      "Artículo 13. De la duración del mandato de los cargos d"
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-quinto-juzgados-de-menores",
+      "Artículo quinto. Juzgados de Menores."
+    ],
+    [
+      "BOE-A-2000-23661",
+      "title2",
+      "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
+      "Artículo séptimo. Funciones de los Secretarios en las S"
     ]
   ],
   "cubre": [
@@ -90547,6 +90829,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-9",
       "Artículo 9. Pequeños agricultores."
+    ],
+    [
+      "BOE-A-2001-942",
+      "title1",
+      "art-7",
+      "Artículo 7. Acciones objeto de ayuda y cuantías."
     ]
   ],
   "cuartel": [
@@ -92895,6 +93183,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-27",
       "Artículo 27. Funciones del Bibliotecario y de los Deleg"
+    ],
+    [
+      "BOE-A-2001-2908",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias de la Junta de Coordinación d"
     ]
   ],
   "cuantificado": [
@@ -93457,6 +93751,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Previsión de transferencias de pequeña cua"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
     ]
   ],
   "cubico": [
@@ -93663,6 +93969,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Previsión de transferencias de pequeña cua"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cup": [
@@ -94069,6 +94381,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-86",
       "Artículo 86. Transformación de la marca de la Unión."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-77",
+      "Artículo 77. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-2000-17597",
+      "title2",
+      "art-8",
+      "Artículo 8. Presunción de conformidad con los requisito"
     ]
   ],
   "cumplirla": [
@@ -94666,6 +94990,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2001-24964",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2000-24265",
       "title1",
       "art-8",
       "Artículo 8. Principios generales."
@@ -97235,6 +97565,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 73 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2000-24118",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cuantificable": [
@@ -98707,6 +99049,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. Vigilancia del cumplimiento de las obligac"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen del Cuerpo único de Notarios."
     ]
   ],
   "curiosidad": [
@@ -98849,6 +99197,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-11",
       "Artículo 11. Participación en Programas de movilidad de"
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-8",
+      "Artículo 8. Acompañante."
+    ],
+    [
+      "BOE-A-2001-8503",
+      "title1",
+      "art-11",
+      "Artículo 11. Duración máxima del viaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-18",
+      "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
     ]
   ],
   "cursa": [
@@ -99217,6 +99583,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de incumplimiento."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "cuidarla": [
@@ -99471,6 +99843,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-17",
       "Artículo 17. Plazos de remisión de cuentas a la Interve"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-44",
+      "Artículo 44. Modificación del texto refundido de la Ley"
     ]
   ],
   "cualifica": [
@@ -99717,6 +100095,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Trazabilidad."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "cuestan": [
@@ -100283,6 +100667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2000-19388",
+      "title2",
+      "art-2",
+      "Artículo 2. Requisitos de la especialidad farmacéutica "
     ]
   ],
   "cumplia": [
@@ -101111,6 +101501,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
     ]
   ],
   "currican": [
@@ -101711,6 +102107,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-16",
+      "Artículo 16. Adquisición de tierras."
     ]
   ],
   "cumplimenten": [
@@ -102889,6 +103291,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-2",
+      "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "cura": [
@@ -103635,6 +104049,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Nueva tarifa de último recurso de gas natur"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title14",
+      "art-79",
+      "Artículo 79. Del Decano-Presidente del Consejo General."
     ]
   ],
   "custodios": [
@@ -103829,6 +104249,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-22",
       "Artículo 22. Entrega de piezas de caza por los cazadore"
+    ],
+    [
+      "BOE-A-2001-2990",
+      "title1",
+      "art-3",
+      "Artículo 3. Prototipo racial por encastes."
     ]
   ],
   "curio": [
@@ -103887,6 +104313,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-26",
       "Artículo 26. Convocatoria y celebración de las eleccion"
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-4",
+      "Artículo 4. Indemnizaciones relativas a daños en la sup"
     ]
   ],
   "culebro": [
@@ -105463,6 +105895,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2001-2343",
+      "title1",
+      "art-2",
+      "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
     ]
   ],
   "cuentia": [
@@ -105995,6 +106433,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignias de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cuartelada": [
@@ -106709,6 +107153,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2001-5302",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del Reglamento."
     ]
   ],
   "cuja": [
@@ -106767,6 +107217,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-39",
       "Artículo 39. Recursos económicos del colegio."
+    ],
+    [
+      "BOE-A-2001-11052",
+      "title2",
+      "art-17",
+      "Artículo 17. Cómputo de determinadas ayudas."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title9",
+      "art-49",
+      "Artículo 49. De los recursos económicos de los Colegios"
     ]
   ],
   "culminan": [

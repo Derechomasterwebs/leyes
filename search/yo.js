@@ -91,6 +91,12 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "title2",
       "art-1",
       "Artículo 1. Reconocimiento del estatuto de apátrida."
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "yodada": [

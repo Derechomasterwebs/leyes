@@ -5977,6 +5977,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-5",
       "Artículo 5. Validez del pasaporte."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
     ]
   ],
   "duda": [
@@ -6597,6 +6603,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos del personal."
     ]
   ],
   "duren": [
@@ -8753,6 +8765,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-7",
       "Artículo 7. Vigencia de los informes de capacidad físic"
+    ],
+    [
+      "BOE-A-2001-8796",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de los organismos de control."
     ]
   ],
   "duodecimo": [
@@ -8947,6 +8965,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "articulo-duodecimo-exclusiones",
       "Artículo duodécimo. Exclusiones."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title1",
+      "art-7",
+      "Artículo 7. Reducción a un año del plazo para la bonifi"
     ]
   ],
   "duraran": [
@@ -9617,6 +9641,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title4",
+      "art-58",
+      "Artículo 58. Constitución de la «Sociedad Estatal Corre"
     ]
   ],
   "duplicadas": [
@@ -10181,6 +10211,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-25",
       "Artículo 25. Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-2000-16561",
+      "title1",
+      "articulo-unico-ambito-objetivo",
+      "Artículo único. Ámbito objetivo."
     ]
   ],
   "dudar": [

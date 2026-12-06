@@ -20,5 +20,13 @@ window.BOE_SEARCH_SHARDS["54"] = {
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
     ]
+  ],
+  "542a": [
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-10",
+      "Artículo 10. Competencias específicas en materia de mod"
+    ]
   ]
 };

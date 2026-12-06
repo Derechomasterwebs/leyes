@@ -69,6 +69,18 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas de gestión presupuestaria de determ"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-74",
+      "Artículo 74. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-75",
+      "Artículo 75. Normas de gestión presupuestaria de determ"
     ]
   ],
   "912a": [
@@ -107,6 +119,12 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "911b": [
@@ -133,6 +151,44 @@ window.BOE_SEARCH_SHARDS["91"] = {
       "title7",
       "art-71",
       "Artículo 71. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-69",
+      "Artículo 69. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-80",
+      "Artículo 80. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-82",
+      "Artículo 82. Financiación en el año 2001 de las Comunid"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-83",
+      "Artículo 83. Liquidación definitiva de la participación"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-85",
+      "Artículo 85. Aplicación del Fondo de Garantía del Siste"
+    ]
+  ],
+  "911a": [
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-84",
+      "Artículo 84. Transferencias a Comunidades Autónomas cor"
     ]
   ]
 };

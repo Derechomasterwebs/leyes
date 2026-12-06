@@ -99,6 +99,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen de recursos humanos."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "cmm": [

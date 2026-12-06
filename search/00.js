@@ -256,5 +256,45 @@ window.BOE_SEARCH_SHARDS["00"] = {
       "art-68",
       "Artículo 68. Cuantificación de los coeficientes de la t"
     ]
+  ],
+  "0002xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
+  ],
+  "001xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
+  ],
+  "002xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
+  ],
+  "0006xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
+  ],
+  "0003xv": [
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
+    ]
   ]
 };

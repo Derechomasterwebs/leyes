@@ -563,6 +563,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2001-2586",
+      "title1",
+      "art-7",
+      "Artículo 7. Vocales en las Comunidades Autónomas unipro"
     ]
   ],
   "einecs": [
@@ -607,6 +613,12 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-25",
       "Artículo 25. Tasas por los Servicios de Inspección y Co"
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-12",
+      "Artículo 12. Tasas por la prestación de servicios por l"
     ]
   ],
   "eit": [

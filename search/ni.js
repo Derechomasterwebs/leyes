@@ -4861,6 +4861,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2000-21432",
+      "title3",
+      "art-19",
+      "Artículo 19. Realización de las actividades inspectoras"
     ]
   ],
   "ninos": [
@@ -6397,6 +6403,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-organica-de-financia",
       "Artículo tercero. Modificación de la Ley Orgánica de Fi"
+    ],
+    [
+      "BOE-A-2000-16127",
+      "title1",
+      "art-10",
+      "Artículo 10. Dirección General del Instituto Geográfico"
     ]
   ],
   "niquel": [
@@ -7977,6 +7989,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "ninas": [

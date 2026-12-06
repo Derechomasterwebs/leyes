@@ -1233,6 +1233,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title4",
+      "art-30",
+      "Artículo 30. Modificación del régimen de las entidades "
     ]
   ],
   "xiii": [
@@ -1799,6 +1805,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-25",
       "Artículo 25. Datos de azúcar e isoglucosa."
+    ],
+    [
+      "BOE-A-2001-336",
+      "title5",
+      "art-15",
+      "Artículo 15. De las reuniones de la Junta Directiva."
     ]
   ],
   "xiphias": [

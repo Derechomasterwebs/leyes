@@ -209,6 +209,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-70",
       "Artículo 70. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-68",
+      "Artículo 68. Participación de los municipios en los tri"
     ]
   ],
   "rcer": [
@@ -437,6 +443,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title7",
       "art-33",
       "Artículo 33. Régimen de control."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title1",
+      "art-6",
+      "Artículo 6. De los presupuestos de los entes referidos "
     ]
   ],
   "rco2sg": [

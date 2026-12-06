@@ -995,6 +995,66 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-3",
+      "Artículo 3. Requisitos generales."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-4",
+      "Artículo 4. Certificado sanitario."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de redes de vigilancia."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-9",
+      "Artículo 9. Propietarios o responsables de las explotac"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-11",
+      "Artículo 11. Mantenimiento del sistema de redes."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-12",
+      "Artículo 12. Base de datos del sistema de redes."
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema Nacional de Redes de Vigilancia Ep"
     ]
   ],
   "epigrafes": [
@@ -3017,6 +3077,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-11",
       "Artículo 11. Autorizaciones excepcionales para la modif"
+    ],
+    [
+      "BOE-A-2001-940",
+      "title1",
+      "art-15",
+      "Artículo 15. Controles."
     ]
   ],
   "epidemiologicas": [
@@ -3327,6 +3393,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7. Base de datos del Sistema de alerta sanitar"
+    ],
+    [
+      "BOE-A-2000-19137",
+      "title2",
+      "art-8",
+      "Artículo 8. Sistema de redes de vigilancia."
     ]
   ],
   "epizootias": [
@@ -3669,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-87",
       "Artículo 87. Tasa de Aterrizaje."
+    ],
+    [
+      "BOE-A-2000-24357",
+      "title1",
+      "art-11",
+      "Artículo 11. Nueva regulación de la tasa de aterrizaje."
     ]
   ],
   "episodio": [
@@ -3835,6 +3913,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-7",
       "Artículo 7. Comisión de Evaluación."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title3",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "epidemiologico": [
@@ -3939,6 +4023,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-20",
       "Artículo 20. Planes de emergencia."
+    ],
+    [
+      "BOE-A-2001-8157",
+      "title4",
+      "art-16",
+      "Artículo 16. Subdirección General de Servicios Aplicado"
     ]
   ],
   "epresa": [

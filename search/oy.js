@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-49-1960-de-21-de-jul",
       "Artículo tercero. Modificación de la Ley 49/1960, de 21"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "oyente": [

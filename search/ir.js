@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Administración General d"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title11",
+      "art-61",
+      "Artículo 61. Procedimiento."
     ]
   ],
   "iran": [
@@ -3065,6 +3071,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-94",
       "Artículo 94. Obligaciones de los colegiados y de los in"
+    ],
+    [
+      "BOE-A-2001-336",
+      "title12",
+      "art-63",
+      "Artículo 63. Competencias."
     ]
   ],
   "irretroactividad": [
@@ -5021,6 +5033,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-15",
       "Artículo 15. Anticipos de la ayuda y garantías."
+    ],
+    [
+      "BOE-A-2000-24269",
+      "title1",
+      "art-3",
+      "Artículo 3. Procedimiento en caso de divergencias."
     ]
   ],
   "irrevocable": [
@@ -5419,6 +5437,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-13",
       "Artículo 13. Traslado de producción."
+    ],
+    [
+      "BOE-A-2000-22616",
+      "title2",
+      "art-12",
+      "Artículo 12. Mejora de la previsión social voluntaria d"
     ]
   ],
   "irse": [
@@ -5959,6 +5983,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Obligaciones relativas a las participa"
+    ],
+    [
+      "BOE-A-2000-23660",
+      "title1",
+      "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
+      "Artículo primero. Reforma del articulado de la Ley Orgá"
     ]
   ],
   "irrecurribles": [
@@ -6793,6 +6823,60 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-quinto-definicion-de-las-instalaciones-del-subgrupo",
       "Artículo quinto. Definición de las instalaciones del su"
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para la autorización de instalac"
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de autorización de tratamiento "
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-8",
+      "Artículo 8. Productos procedentes de países terceros."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-9",
+      "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-10",
+      "Artículo 10. Responsabilidades."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-12",
+      "Artículo 12. Salvaguardia."
     ]
   ],
   "irrogados": [
@@ -7149,6 +7233,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-27",
       "Artículo 27. Normas generales sobre asistencias."
+    ],
+    [
+      "BOE-A-2000-24265",
+      "title7",
+      "art-80",
+      "Artículo 80. Entregas a cuenta de la participación de l"
     ]
   ],
   "irrogase": [
@@ -7539,6 +7629,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
     ]
   ],
   "irav": [
@@ -7723,6 +7819,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-6",
+      "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2001-6699",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones."
     ]
   ],
   "irrealizable": [
