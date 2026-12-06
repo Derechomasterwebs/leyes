@@ -23893,6 +23893,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones contables."
     ]
   ],
   "jugada": [
@@ -24697,6 +24703,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-48",
       "Artículo 48. Modificación de la Ley de Expropiación For"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-141",
+      "Artículo 141. Mutuo acuerdo: Bonificaciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento y gestión de las energías renovabl"
     ]
   ],
   "justifican": [
@@ -30635,6 +30653,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-11",
       "Artículo 11. Realizados con fondos del anticipo de caja"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-89",
+      "Artículo 89. Reparcelación económica."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-52",
+      "Artículo 52. Causas de expropiación."
     ]
   ],
   "juntas": [
@@ -34127,6 +34157,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-31",
       "Artículo 31. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-43",
+      "Artículo 43. Causas de revocación."
     ]
   ],
   "justificando": [
@@ -34891,6 +34933,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-31",
+      "Artículo 31. Ausencias y desplazamientos de los cargos "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-67",
+      "Artículo 67. Disposiciones comunes a cualquier alteraci"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-38",
+      "Artículo 38. Procedimiento de enajenación de bienes inm"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a ofrecer en el arrendamiento "
     ]
   ],
   "justificados": [
@@ -36251,6 +36329,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración y coordinación entre Adminis"
     ]
   ],
   "jueces": [
@@ -38843,6 +38927,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-19",
       "Artículo 19. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-190",
+      "Artículo 190. Funciones de inspección."
     ]
   ],
   "juvenil": [
@@ -42469,6 +42559,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-94",
+      "Artículo 94. Expropiación de los terrenos destinados pa"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-108",
+      "Artículo 108. Desarrollo del sistema de compensación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-140",
+      "Artículo 140. Fijación definitiva en vía administrativa"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-141",
+      "Artículo 141. Mutuo acuerdo: Bonificaciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-142",
+      "Artículo 142. Pago del justiprecio en especie."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-241",
+      "Artículo 241. Motivación y notificación de los acuerdos"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-17",
+      "Artículo 17. Adquisición por expropiación forzosa."
     ]
   ],
   "judicialmente": [
@@ -44573,6 +44717,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Exenciones y bonificaciones en tasas o prec"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "justificante": [
@@ -46779,6 +46935,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8. Dirección y seguimiento de las prestaciones"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "jurado": [
@@ -47207,6 +47375,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-48",
       "Artículo 48. Modificación de la Ley de Expropiación For"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-94",
+      "Artículo 94. Expropiación de los terrenos destinados pa"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-140",
+      "Artículo 140. Fijación definitiva en vía administrativa"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-189",
+      "Artículo 189. Observatorio de precios inmobiliarios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-241",
+      "Artículo 241. Motivación y notificación de los acuerdos"
     ]
   ],
   "justifica": [
@@ -47791,6 +47995,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-72",
+      "Artículo 72. Medidas en relación con viviendas deshabit"
     ]
   ],
   "justificaciones": [
@@ -49041,6 +49257,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Unidad de los Procedimientos Contenciosos d"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
     ]
   ],
   "juveniles": [
@@ -51433,6 +51655,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-37",
       "Artículo 37. Adaptación de los contratos de seguros for"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
     ]
   ],
   "jurista": [
@@ -51543,6 +51771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-organica-de-financiaci",
       "Artículo sexto. Modificación de la Ley Orgánica de Fina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
     ]
   ],
   "juro": [
@@ -51607,6 +51841,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-9",
       "Artículo 9. Deberes."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
     ]
   ],
   "justificarla": [
@@ -51835,6 +52075,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-21",
       "Artículo 21. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "juzgar": [
@@ -52023,6 +52269,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-444",
+      "Artículo 444. Hecho imponible."
     ]
   ],
   "jurisprudencial": [
@@ -52725,6 +52977,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos sociales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "jurados": [
@@ -54199,6 +54463,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title7",
+      "art-12",
+      "Artículo 12. Almacenamiento, transporte y venta."
     ]
   ],
   "justos": [
@@ -54819,6 +55089,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-38",
       "Artículo 38. Potestades."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-189",
+      "Artículo 189. Observatorio de precios inmobiliarios."
     ]
   ],
   "justificare": [
@@ -55103,6 +55379,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "jubilada": [

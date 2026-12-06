@@ -5917,6 +5917,114 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-3",
+      "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen excepcional."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-11",
+      "Artículo 11. Inscripción."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias de las Comisiones de Garantía"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-17",
+      "Artículo 17. Competencia."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-18",
+      "Artículo 18. Destrucción de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-19",
+      "Artículo 19. Conservación de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-20",
+      "Artículo 20. Destrucción de grabaciones ilegales."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-21",
+      "Artículo 21. Información al público."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-23",
+      "Artículo 23. Derecho de acceso a las grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-24",
+      "Artículo 24. Régimen de cancelación de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-25",
+      "Artículo 25. Cancelación parcial de imágenes y sonidos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-396",
+      "Artículo 396. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-398",
+      "Artículo 398. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-541",
+      "Artículo 541. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-543",
+      "Artículo 543. Tarifas."
     ]
   ],
   "gravemente": [
@@ -9261,6 +9369,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-10",
+      "Artículo 10. Gratuidad de determinados servicios de com"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
     ]
   ],
   "gratuita": [
@@ -12237,6 +12369,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas especiales en competiciones o encu"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-3",
+      "Artículo 3. Solicitud."
     ]
   ],
   "grabacion": [
@@ -13121,6 +13259,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title2",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen excepcional."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-11",
+      "Artículo 11. Inscripción."
     ]
   ],
   "graduado": [
@@ -15589,6 +15745,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal de las Fuerzas "
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "gratificaciones": [
@@ -19167,6 +19329,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-59",
       "Artículo 59. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-12",
+      "Artículo 12. Multas."
     ]
   ],
   "graduaran": [
@@ -19445,6 +19619,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-28",
       "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-51",
+      "Artículo 51. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -22953,6 +23139,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-291",
+      "Artículo 291. Objeto del tributo."
     ]
   ],
   "gratuitas": [
@@ -23477,6 +23669,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de recuperación de envíos y modific"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud del voto por correo en caso de en"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-25",
+      "Artículo 25. Cesiones administrativas."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-45",
+      "Artículo 45. Cesiones gratuitas del uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-46",
+      "Artículo 46. Cesiones gratuitas de bienes muebles y der"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-82",
+      "Artículo 82. Destino del dominio público."
     ]
   ],
   "graficos": [
@@ -23689,6 +23911,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido y formalización documental del P"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Planes Estratégicos Municipales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ],
   "gratuitos": [
@@ -24659,6 +24905,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "gratuitamente": [
@@ -26465,6 +26729,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title2",
+      "art-3",
+      "Artículo 3. Restitución de bienes inmuebles o derechos "
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
     ]
   ],
   "grasas": [
@@ -28009,6 +28285,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutuo disenso."
     ]
   ],
   "graven": [
@@ -28587,6 +28869,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de adjudicación de las viviendas mi"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-88",
+      "Artículo 88. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
     ]
   ],
   "granalla": [
@@ -29209,6 +29515,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-67",
       "Artículo 67. Tarifa."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-87",
+      "Artículo 87. Servicio de mediación en materia de vivien"
     ]
   ],
   "grandeza": [
@@ -29661,6 +29985,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-43",
       "Artículo 43. Condecoraciones de la Laureada Colectiva."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-23",
+      "Artículo 23. Derecho de acceso a las grabaciones."
     ]
   ],
   "graduara": [
@@ -30041,6 +30371,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-227",
+      "Artículo 227. Carteles y otros soportes de publicidad."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-514",
+      "Artículo 514. Tarifas."
     ]
   ],
   "grabado": [
@@ -30295,6 +30637,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-3",
+      "Artículo 3. Solicitud."
     ]
   ],
   "graduandose": [
@@ -30351,6 +30699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-218",
+      "Artículo 218. Actividades que impiden o perturban el us"
     ]
   ],
   "gravar": [
@@ -30653,6 +31007,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-1",
       "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title3",
+      "art-15",
+      "Artículo 15. Capacidad legal."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-44",
+      "Artículo 44. Cesión gratuita de la propiedad de bienes "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
     ]
   ],
   "gravimetrica": [
@@ -30795,6 +31173,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-180",
+      "Artículo 180. Hecho imponible."
     ]
   ],
   "grandezas": [
@@ -31565,6 +31949,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "gravosa": [
@@ -31881,6 +32277,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-245",
+      "Artículo 245. Nulidad de los convenios urbanísticos de "
     ]
   ],
   "graficas": [
@@ -32267,6 +32669,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 13/1996, de 30 de d"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-33",
+      "Artículo 33. Publicidad."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-27",
+      "Artículo 27. Contenido y documentos de las propuestas d"
     ]
   ],
   "grande": [
@@ -33079,6 +33493,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "graciable": [
@@ -33279,6 +33699,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-149",
+      "Artículo 149. Bases provisionales."
     ]
   ],
   "granallas": [
@@ -33543,6 +33969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-unico-aprobacion-de-la-instruccion-tecnica-compleme",
       "Artículo único. Aprobación de la Instrucción técnica co"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "grua": [
@@ -34007,6 +34439,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "graciosa": [
@@ -34071,6 +34515,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-43",
       "Artículo 43. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-222",
+      "Artículo 222. Edificación en parcela inferior a la míni"
     ]
   ],
   "grosores": [
@@ -35039,6 +35489,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios objetivos de concesión de las ayu"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "grifos": [
@@ -35103,6 +35559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "grafito": [
@@ -36857,6 +37319,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-225",
+      "Artículo 225. Prohibiciones."
     ]
   ],
   "gross": [
@@ -37009,6 +37477,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
     ]
   ],
   "gravet": [
@@ -37129,6 +37603,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-20",
       "Artículo 20. Valoración de los derechos por servicios p"
+    ]
+  ],
+  "griega": [
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios constitutivos, ámbito territoria"
     ]
   ]
 };

@@ -3475,6 +3475,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title14",
       "art-74",
       "Artículo 74. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-162",
+      "Artículo 162. Gestión del Fondo de Tierras."
     ]
   ],
   "joyas": [
@@ -3623,6 +3629,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-128",
       "Artículo 128. Exhibiciones o subastas ocasionales."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
     ]
   ],
   "josep": [
@@ -3809,6 +3821,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-396",
+      "Artículo 396. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-398",
+      "Artículo 398. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
     ]
   ],
   "joan": [
@@ -3869,6 +3905,30 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title43",
       "art-1967",
       "Artículo 1967."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-167",
+      "Artículo 167. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-168",
+      "Artículo 168. Exención."
     ]
   ],
   "jojoba": [

@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-65",
+      "Artículo 65. Planificación sectorial y cambio climático"
     ]
   ],
   "statu": [
@@ -357,6 +363,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamientos."
     ]
   ],
   "stot": [

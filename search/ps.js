@@ -661,6 +661,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-16",
       "Artículo 16. Enumeración."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "psicologicos": [
@@ -2097,6 +2103,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-15",
+      "Artículo 15. Del cese."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-30",
+      "Artículo 30. Protección del menor."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "psicologos": [
@@ -2195,6 +2225,72 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Actuación del equipo técnico."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-21",
+      "Artículo 21. Modificación del ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-22",
+      "Artículo 22. Acuerdo de segregación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-23",
+      "Artículo 23. Requisitos del acuerdo de segregación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-26",
+      "Artículo 26. Constitución y funciones del Consejo Gener"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-37",
+      "Artículo 37. Competencias indelegables de la Junta de G"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-64",
+      "Artículo 64. Recursos contra los actos de los órganos c"
     ]
   ],
   "psicologico": [
@@ -2593,6 +2689,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-3",
       "Artículo 3. Condiciones psicofísicas."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "psiquico": [
@@ -2873,6 +2975,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-18",
       "Artículo 18. Valoración de las áreas funcionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "psicosociales": [
@@ -3303,6 +3411,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos del personal."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "psiquicos": [
@@ -3587,6 +3701,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-14",
+      "Artículo 14. Causas de incapacidad e inhabilitación."
     ]
   ],
   "psicotecnicas": [
@@ -6597,6 +6717,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Centros de reconocimiento."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-10",
+      "Artículo 10. Miembros de Honor."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "psicofarmacos": [
@@ -7213,6 +7351,84 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-66",
       "Artículo 66. Sanción de separación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-10",
+      "Artículo 10. Miembros de Honor."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-13",
+      "Artículo 13. Ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-14",
+      "Artículo 14. Fundamentos del ejercicio de la profesión."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-15",
+      "Artículo 15. Formación continuada."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-16",
+      "Artículo 16. Autonomía profesional."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-17",
+      "Artículo 17. Publicidad y competencia desleal."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-18",
+      "Artículo 18. Derechos del cliente y/o usuario."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-26",
+      "Artículo 26. Constitución y funciones del Consejo Gener"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
     ]
   ],
   "psicometricas": [
@@ -7401,6 +7617,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Cálculo de los precios de los términos de p"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios constitutivos, ámbito territoria"
     ]
   ],
   "psicologa": [

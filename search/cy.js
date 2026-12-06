@@ -88,5 +88,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-1",
       "Artículo 1. Ámbito de aplicación."
     ]
+  ],
+  "cydonia": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
   ]
 };

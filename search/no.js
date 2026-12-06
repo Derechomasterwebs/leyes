@@ -13177,6 +13177,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Sistema de calificaciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "notorio": [
@@ -13937,6 +13943,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-60",
       "Artículo 60. Elecciones de los órganos colegiales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracción de normas higiénico-sanitarias"
     ]
   ],
   "notificado": [
@@ -24885,6 +24897,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-167",
+      "Artículo 167. Beneficios."
     ]
   ],
   "notificar": [
@@ -28093,6 +28111,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-13",
       "Artículo 13. Efectos sobre las órdenes de transferencia"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "noche": [
@@ -28467,6 +28491,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "normalmente": [
@@ -35577,6 +35607,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-8",
       "Artículo 8. Contenido de los modelos normalizados de so"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "nombraran": [
@@ -36643,6 +36691,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-18",
       "Artículo 18. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-6",
+      "Artículo 6. Desembolso y representación del capital."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la composición del accio"
     ]
   ],
   "nomenclatura": [
@@ -37077,6 +37137,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-9",
       "Artículo 9. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-19",
+      "Artículo 19. Obligaciones contables."
     ]
   ],
   "normativos": [
@@ -39195,6 +39261,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-53",
       "Artículo 53. Avales para garantizar valores de renta fi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-312",
+      "Artículo 312. Tarifas."
     ]
   ],
   "nombrarle": [
@@ -42685,6 +42757,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Distinciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. Prohibición de podas drásticas e indiscrimi"
     ]
   ],
   "notificarlo": [
@@ -43131,6 +43209,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "normalizados": [
@@ -44449,6 +44533,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "nominados": [
@@ -44799,6 +44889,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-38",
       "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-154",
+      "Artículo 154. Procedimiento de las licencias urbanístic"
     ]
   ],
   "notoriamente": [
@@ -45797,6 +45893,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-19",
       "Artículo 19. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-6",
+      "Artículo 6. Consumidores cualificados de energía eléctr"
     ]
   ],
   "notificados": [
@@ -46953,6 +47061,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-69",
+      "Artículo 69. Plazos de prescripción."
     ]
   ],
   "norte": [
@@ -48593,6 +48707,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de inscripción."
     ]
   ],
   "noniesdecies": [
@@ -49347,6 +49467,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
       "Artículo noveno. Modalidad procesal en materia de permi"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-22",
+      "Artículo 22. Procedimiento de información al público."
     ]
   ],
   "nonies": [
@@ -49535,6 +49661,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-quinto-modificacion-de-la-ley-37-1992-de-28-de-dici",
       "Artículo quinto. Modificación de la Ley 37/1992, de 28 "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-septies",
+      "Artículo 167 septies. Suspensión de la autorización de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-octies",
+      "Artículo 167 octies. Cancelación de la inscripción en e"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-undecies",
+      "Artículo 167 undecies. Procedimiento sancionador y pres"
     ]
   ],
   "novovicies": [
@@ -49695,6 +49845,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-7",
       "Artículo 7. Coordinación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-88",
+      "Artículo 88. Participación."
     ]
   ],
   "notorias": [
@@ -50313,6 +50469,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-12",
       "Artículo 12. Gastos de las actuaciones de las comisione"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-69",
+      "Artículo 69. Afectación presunta."
     ]
   ],
   "nombrarse": [
@@ -51651,6 +51813,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-54",
+      "Artículo 54. Deber general de colaboración en la defens"
     ]
   ],
   "nombro": [
@@ -52781,6 +52955,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-35",
       "Artículo 35. Composición de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-68",
+      "Artículo 68. Imposición de sanciones y competencias de "
     ]
   ],
   "notorios": [
@@ -53579,6 +53759,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-18",
       "Artículo 18. Continuidad de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-321",
+      "Artículo 321. Tramitación del procedimiento simplificad"
     ]
   ],
   "nomenclator": [
@@ -54261,6 +54447,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-30",
       "Artículo 30. Inspección y control de la botadura de buq"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
     ]
   ],
   "notificarla": [
@@ -54419,6 +54611,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Comprobación y resolución."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de las empresas navieras."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitantes y condiciones de acceso a la "
     ]
   ],
   "nocivos": [
@@ -55111,6 +55321,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-7",
+      "Artículo 7. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la circulación del material"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-17",
+      "Artículo 17. Principios rectores en materia de sanidad "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-278",
+      "Artículo 278. Protección de los montes contra agentes n"
     ]
   ],
   "notifica": [
@@ -55317,6 +55563,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-36",
       "Artículo 36. Autorización de la publicidad."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-24",
+      "Artículo 24. Responsables del pago."
     ]
   ],
   "notificante": [
@@ -56271,6 +56535,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "articulo-decimoctavo-aranceles-registrales-y-notariales",
       "Artículo decimoctavo. Aranceles registrales y notariale"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-231",
+      "Artículo 231. Competencias de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-29",
+      "Artículo 29. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-24",
+      "Artículo 24. Novación de la donación universal."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-26",
+      "Artículo 26. Novación y mutuo disenso en caso de premor"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-27",
+      "Artículo 27. Reglas comunes a la novación y al mutuo di"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-63",
+      "Artículo 63. Novación."
     ]
   ],
   "notoriedad": [
@@ -57621,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-78",
       "Artículo 78. De la segregación."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de inscripción."
     ]
   ],
   "notificase": [
@@ -57893,6 +58199,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "articulo-tercero-modificacion-del-real-decreto-1164-2001-de-",
       "Artículo tercero. Modificación del Real Decreto 1164/20"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "novedosos": [
@@ -58181,6 +58493,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de calidad."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la circulación del material"
     ]
   ],
   "nociva": [
@@ -58539,6 +58857,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "novedad": [
@@ -59155,6 +59485,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-17",
       "Artículo 17. Tiempo de trabajo."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "novatorios": [
@@ -59709,6 +60045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "articulo-ciento-sesenta",
       "Artículo ciento sesenta."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-16",
+      "Artículo 16. Autorización para la adquisición de accion"
     ]
   ],
   "notables": [
@@ -61023,6 +61365,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-70",
       "Artículo 70. Cesión de cartera."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-99",
+      "Artículo 99. De la rectificación de errores."
     ]
   ],
   "nocional": [
@@ -61883,6 +62231,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "novillostoros": [
@@ -62005,6 +62359,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujeción al Código de Buenas Prácticas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-63",
+      "Artículo 63. Novación."
     ]
   ],
   "nominen": [
@@ -62375,6 +62735,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ]
+  ],
+  "normalizadora": [
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "novadas": [
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-93",
+      "Artículo 93. Liquidación de concesiones y autorizacione"
+    ]
+  ],
+  "novado": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-24",
+      "Artículo 24. Novación de la donación universal."
     ]
   ]
 };

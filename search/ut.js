@@ -15449,6 +15449,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-33",
       "Artículo 33. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-1",
+      "Artículo 1. Locales utilizables en los procesos elector"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-344",
+      "Artículo 344. Infracciones graves."
     ]
   ],
   "utensilios": [
@@ -15667,6 +15679,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas de protección de la maternidad."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "utilizo": [
@@ -16049,6 +16067,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-83",
+      "Artículo 83. Necesidad de título habilitante."
     ]
   ],
   "utiliza": [
@@ -17825,6 +17849,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-82",
+      "Artículo 82. Destino del dominio público."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "uti": [
@@ -18221,6 +18257,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "utilizaron": [
@@ -18627,6 +18669,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-15",
       "Artículo 15. Ayudas a la primera instalación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-123",
+      "Artículo 123. Normas excepcionales de utilización de re"
     ]
   ],
   "uts": [

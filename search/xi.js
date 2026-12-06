@@ -775,6 +775,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-25",
       "Artículo 25. Datos de azúcar e isoglucosa."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xiv": [
@@ -1239,6 +1251,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación del régimen de las entidades "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xiii": [
@@ -1811,6 +1829,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-15",
       "Artículo 15. De las reuniones de la Junta Directiva."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xiphias": [
@@ -2001,6 +2025,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xinzo": [

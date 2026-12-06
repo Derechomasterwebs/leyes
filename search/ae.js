@@ -2339,6 +2339,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-58",
       "Artículo 58. Recintos aduaneros fiscales y de inspecció"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos generales y normas de conducta."
     ]
   ],
   "aereas": [
@@ -5587,6 +5599,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión y revocación de las autorizacio"
     ]
   ],
   "aeroportuarias": [
@@ -6309,6 +6333,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-16",
+      "Artículo 16. Acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
     ]
   ],
   "aespj": [
@@ -8013,6 +8055,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones y obligaciones exigidas a los "
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de autorización."
     ]
   ],
   "aeronave": [
@@ -13529,6 +13583,18 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-3",
+      "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
     ]
   ],
   "aeepp": [
@@ -13575,6 +13641,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "aesf": [
@@ -15271,6 +15343,66 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de usuarios."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos generales y normas de conducta."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-15",
+      "Artículo 15. Separación contable."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-16",
+      "Artículo 16. Acceso a las instalaciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-18",
+      "Artículo 18. Información."
     ]
   ],
   "aede": [
@@ -20147,6 +20279,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ]
+  ],
+  "aeste": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-76",
+      "Artículo 76. Consorcios urbanísticos."
     ]
   ]
 };

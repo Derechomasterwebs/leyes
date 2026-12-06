@@ -383,6 +383,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title6",
       "art-20",
       "Artículo 20. Obras y mejoras a cargo del arrendatario."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "zanja": [
@@ -427,6 +433,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "zar": [
@@ -719,6 +731,18 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title2",
       "art-7",
       "Artículo 7. Autoridad de protección portuaria."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
     ]
   ],
   "zapata": [
@@ -929,6 +953,14 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "zarpar": [
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones del capitán del buque."
     ]
   ]
 };

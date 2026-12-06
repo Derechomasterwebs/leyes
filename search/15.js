@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["15"] = {
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
+  ],
+  "15rpr": [
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ]
   ]
 };

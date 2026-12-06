@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title6",
       "art-88",
       "Artículo 88. Tarifa del Impuesto sobre la Renta de las "
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "ptd": [

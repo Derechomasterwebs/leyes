@@ -6501,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-30",
+      "Artículo 30. Facultades de los cargos de la organizació"
     ]
   ],
   "elaborando": [
@@ -6887,6 +6893,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-33",
       "Artículo 33. Opiniones y sugerencias de los ciudadanos."
+    ],
+    [
+      "BOE-A-1999-10240",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones de la Comisión Interministerial d"
     ]
   ],
   "elaboracion": [
@@ -25971,6 +25983,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-10",
       "Artículo 10. Publicaciones y publicidad institucional."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-79",
+      "Artículo 79. Obligaciones de los operadores en inspecci"
     ]
   ],
   "elegir": [
@@ -27391,6 +27415,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. Capacidad de obrar ante la inspección."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25-ter",
+      "Artículo 25 ter. Distribución de las viviendas por rese"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "elegiran": [
@@ -27915,6 +27951,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-29",
       "Artículo 29. Comisión Clínica."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas plantaciones."
     ]
   ],
   "electorales": [
@@ -29257,6 +29299,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Libro de Depósito de Condiciones Generales"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-74",
+      "Artículo 74. Inventario navarro de emisiones y de sumid"
     ]
   ],
   "electoral": [
@@ -33503,6 +33551,54 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud del voto por correo en caso de en"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-40",
+      "Artículo 40. Derecho de los colegiados a participar en "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-307",
+      "Artículo 307. Electores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "elige": [
@@ -34461,6 +34557,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-30",
       "Artículo 30. Comisión de Cuidados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-70",
+      "Artículo 70. Procedimiento de votación, escrutinio y pr"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-239",
+      "Artículo 239. Composición y funcionamiento."
     ]
   ],
   "electronicamente": [
@@ -35701,6 +35821,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-33",
       "Artículo 33. Plazo para la decisión del Gobierno."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "eluda": [
@@ -35881,6 +36007,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "elabora": [
@@ -37937,6 +38075,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Las zonas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de adjudicación."
     ]
   ],
   "eligen": [
@@ -39785,6 +39929,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Nombramiento y cese de directivos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
     ]
   ],
   "eleven": [
@@ -39961,6 +40111,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-79",
+      "Artículo 79. Del procedimiento."
     ]
   ],
   "elegible": [
@@ -40575,6 +40731,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-40",
+      "Artículo 40. Derecho de los colegiados a participar en "
     ]
   ],
   "elevaran": [
@@ -41273,6 +41441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-43",
       "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-108",
+      "Artículo 108. Estatutos."
     ]
   ],
   "elevado": [
@@ -43105,6 +43279,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Modificación de la Ley 53/1984, de 26 de d"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de garantías de los cargos de la O"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-31",
+      "Artículo 31. Ausencias y desplazamientos de los cargos "
     ]
   ],
   "elaborarlo": [
@@ -43131,6 +43317,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
     ]
   ],
   "eliminadas": [
@@ -46171,6 +46363,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. La Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de adjudicación."
     ]
   ],
   "elevados": [
@@ -47499,6 +47697,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-74",
       "Artículo 74. Procedimiento electivo."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-6",
+      "Artículo 6. De la elección y nombramiento."
     ]
   ],
   "eliminatorias": [
@@ -47749,6 +47953,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-99",
+      "Artículo 99. Plan de obras y plan coordinado de obras."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes de movilidad sostenible."
     ]
   ],
   "electrico": [
@@ -50155,6 +50371,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-53",
       "Artículo 53. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "elegibilidad": [
@@ -50823,6 +51045,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-75",
       "Artículo 75. Posesión y duración de los cargos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-62",
+      "Artículo 62. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-68",
+      "Artículo 68. Condiciones de elegibilidad."
     ]
   ],
   "elusion": [
@@ -51719,6 +51953,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación."
     ]
   ],
   "elcano": [
@@ -52435,6 +52675,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-116",
       "Artículo 116. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "elevarla": [
@@ -52503,6 +52749,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. El Tesorero general."
+    ],
+    [
+      "BOE-A-1999-10240",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Comisión Ejecutiva."
     ]
   ],
   "elevarlas": [
@@ -52907,6 +53159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Normas especiales relativas a los transform"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "eliminado": [
@@ -53101,6 +53359,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Compensaciones por tala de arbolado."
     ]
   ],
   "elor": [
@@ -53799,6 +54075,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-90",
+      "Artículo 90. Prescripción de las infracciones y sancion"
     ]
   ],
   "electrodomesticos": [
@@ -53843,6 +54125,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Publicaciones excluidas del depósito legal."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "elevan": [
@@ -54587,6 +54875,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios rectores en materia de promoció"
     ]
   ],
   "electromovilidad": [
@@ -55545,6 +55839,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Impuesto Complementario."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "elaboradoras": [
@@ -55813,6 +56113,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Registro nacional y Catálogo nacional de ma"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-281",
+      "Artículo 281. Estadística forestal extremeña."
     ]
   ],
   "electa": [
@@ -55899,6 +56205,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-47",
       "Artículo 47. Constitución de la Junta de Gobierno elect"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-11",
+      "Artículo 11. De las atribuciones como Presidente de la "
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-43",
+      "Artículo 43. De la disolución de la Asamblea."
     ]
   ],
   "elche": [
@@ -56395,6 +56713,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-67",
+      "Artículo 67. Disposiciones comunes a cualquier alteraci"
     ]
   ],
   "eligio": [
@@ -56545,6 +56869,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Vigilancia de la salud."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-350",
+      "Artículo 350. Infracciones."
     ]
   ],
   "elevadora": [
@@ -57467,6 +57797,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-12-3",
       "Artículo 12. Información que deberá figurar en el instr"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "electora": [
@@ -57535,6 +57871,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Constitución de sindicatos y asociaciones e"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "electrovalvulas": [
@@ -58075,6 +58417,28 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "electividad": [
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-2",
+      "Artículo 2. Principios constitutivos, ámbito territoria"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-51",
+      "Artículo 51. Elecciones para la constitución de Junta R"
+    ]
+  ],
+  "electromedica": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
     ]
   ]
 };

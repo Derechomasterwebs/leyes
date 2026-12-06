@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["tg"] = {
       "art-9",
       "Artículo 9. Transferencia del Fondo de Garantía de Serv"
     ]
+  ],
+  "tgss": [
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
+    ]
   ]
 };

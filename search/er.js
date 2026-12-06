@@ -3037,6 +3037,48 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del suelo rural de valor agrícol"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-108",
+      "Artículo 108. Objetivos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-73",
+      "Artículo 73. Sumideros de carbono."
     ]
   ],
   "erradicar": [
@@ -3449,6 +3491,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-93",
+      "Artículo 93. Liquidación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-94",
+      "Artículo 94. Derecho de adquisición preferente."
     ]
   ],
   "erupciones": [
@@ -4567,6 +4621,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-8",
       "Artículo 8. Eficiencia energética y rehabilitación de e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-40",
+      "Artículo 40. Eficiencia energética en la edificación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
     ]
   ],
   "erradicando": [
@@ -4805,6 +4871,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-120",
       "Artículo 120. Anulabilidad de los actos y acuerdos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
     ]
   ],
   "erupcion": [
@@ -5133,6 +5205,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-9",
       "Artículo 9. Erradicación rápida en una fase inicial de "
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "erandio": [
@@ -5509,6 +5587,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-2",
       "Artículo 2. Entidades inscribibles."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-64",
+      "Artículo 64. Efectos de la entrada en vigor de los Plan"
     ]
   ],
   "erosiones": [
@@ -5591,6 +5675,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
     ]
   ],
   "erosiva": [
@@ -6045,6 +6135,28 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-61",
       "Artículo 61. Ámbito funcional de las actuaciones compro"
+    ]
+  ],
+  "erwinia": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la circulación del material"
+    ]
+  ],
+  "eriobotrya": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ]
 };

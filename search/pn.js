@@ -81,6 +81,18 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title2",
       "art-12",
       "Artículo 12. Calendario previsto para el acceso a instr"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-40",
+      "Artículo 40. Eficiencia energética en la edificación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
     ]
   ],
   "pnacc": [
@@ -95,6 +107,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-7",
       "Artículo 7. Seguimiento y notificación de las políticas"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-61",
+      "Artículo 61. Adaptación al cambio climático."
     ]
   ],
   "pnot": [

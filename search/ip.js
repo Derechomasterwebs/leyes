@@ -379,6 +379,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Suficiencia Adquisitiva por Renta Adecu"
     ]
   ],
   "iprem": [

@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["29"] = {
       "art-11",
       "Artículo 11. Préstamo a la Tesorería General de la Segu"
     ]
+  ],
+  "29bis": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ]
   ]
 };

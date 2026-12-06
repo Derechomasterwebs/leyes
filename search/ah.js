@@ -1809,6 +1809,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
     ]
   ],
   "ahogo": [
@@ -1851,6 +1857,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title2",
       "art-5",
       "Artículo 5. Tipos de inversión."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-57",
+      "Artículo 57. Mitigación en el sector residuos."
     ]
   ],
   "ahorradoras": [

@@ -579,6 +579,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-37",
       "Artículo 37. Limitaciones del derecho de marca."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "epidemiologica": [
@@ -1055,6 +1067,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-13",
       "Artículo 13. Sistema Nacional de Redes de Vigilancia Ep"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-30",
+      "Artículo 30. Programas oficiales de vigilancia, control"
     ]
   ],
   "epigrafes": [
@@ -3083,6 +3107,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-15",
       "Artículo 15. Controles."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas fitosanitarias en las zonas que no "
     ]
   ],
   "epidemiologicas": [
@@ -3217,6 +3253,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-7",
       "Artículo 7. Evaluación sanitaria de riesgos por emision"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "epidemiologicos": [
@@ -3399,6 +3441,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistema de redes de vigilancia."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-29",
+      "Artículo 29. Declaración oficial de enfermedad."
     ]
   ],
   "epizootias": [
@@ -3919,6 +3967,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "epidemiologico": [
@@ -4029,6 +4083,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ],
   "epresa": [

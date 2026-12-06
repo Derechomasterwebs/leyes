@@ -835,6 +835,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-37",
       "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-106",
+      "Artículo 106. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-123",
+      "Artículo 123. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-182",
+      "Artículo 182. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "hecha": [
@@ -5437,6 +5467,36 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-27",
       "Artículo 27. Bienes y medios económicos del Instituto C"
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligados principales al pago."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-338",
+      "Artículo 338. Exenciones."
     ]
   ],
   "helipuertos": [
@@ -6005,6 +6065,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "herederos": [
@@ -8461,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-59",
+      "Artículo 59. Registro de la huella de carbono de produc"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "herencia": [
@@ -12419,6 +12497,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-68",
+      "Artículo 68. Pactos con transmisión actual."
     ]
   ],
   "hereditario": [
@@ -12697,6 +12787,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-3",
       "Artículo 3. Técnicas que dan lugar a una modificación g"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-12",
+      "Artículo 12. Sujetos."
     ]
   ],
   "heredera": [
@@ -12789,6 +12891,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-9",
       "Artículo 9. Entrega de los bienes."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-66",
+      "Artículo 66. Concepto."
     ]
   ],
   "helvetica": [
@@ -12803,6 +12917,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-39",
       "Artículo 39. Etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ],
   "hermeticamente": [
@@ -12965,6 +13085,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Relación de cualificaciones y unidades de c"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-12",
+      "Artículo 12. Lote."
     ]
   ],
   "hereditarios": [
@@ -14685,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
     ]
   ],
   "hectogrado": [
@@ -15251,6 +15389,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ],
   "hertzianas": [
@@ -15941,6 +16085,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-225",
+      "Artículo 225. Prohibiciones."
     ]
   ],
   "hemicelulosa": [
@@ -16017,6 +16167,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-septimo-modificacion-de-la-ley-15-2015-de-2-de-juli",
       "Artículo séptimo. Modificación de la Ley 15/2015, de 2 "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50",
+      "Artículo 50. Definición amplia y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-80",
+      "Artículo 80. Efectos."
     ]
   ],
   "hermetica": [
@@ -16131,6 +16305,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-271-bis",
+      "Artículo 271 bis. Conservación y mejora en los montes p"
     ]
   ],
   "heterogeneo": [
@@ -16531,6 +16711,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "articulo-uno-modificacion-de-la-ley-19-1994-de-6-de-julio-de",
       "Artículo uno. Modificación de la Ley 19/1994, de 6 de j"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
     ]
   ],
   "heredades": [
@@ -16833,6 +17025,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
     ]
   ],
   "hevc": [
@@ -16917,6 +17121,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Compensaciones por tala de arbolado."
     ]
   ],
   "henificado": [
@@ -17049,6 +17265,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-55",
+      "Artículo 55. Del Presidente."
     ]
   ],
   "hemeroteca": [
@@ -17875,6 +18097,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-14",
       "Artículo 14. Previsión de transferencias de pequeña cua"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "hepatologos": [
@@ -17883,6 +18111,34 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-80",
       "Artículo 80. Ayudas sociales a los afectados por la hep"
+    ]
+  ],
+  "herederas": [
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-37",
+      "Artículo 37. Transmisión mortis causa."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ]
+  ],
+  "heniles": [
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ]
 };

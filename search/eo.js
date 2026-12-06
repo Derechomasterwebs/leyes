@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-31",
+      "Artículo 31. Energía eólica."
     ]
   ],
   "eolicidad": [
@@ -241,6 +253,24 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-31",
+      "Artículo 31. Energía eólica."
     ]
   ],
   "eolicas": [
@@ -321,6 +351,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-45",
       "Artículo 45. Instalaciones con potencia superior a 50 M"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento y gestión de las energías renovabl"
     ]
   ],
   "eod": [

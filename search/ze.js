@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title5",
       "art-37",
       "Artículo 37. Alternancia de artes menores."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de inscripción."
     ]
   ],
   "zepim": [

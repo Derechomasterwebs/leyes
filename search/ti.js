@@ -12369,6 +12369,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-315",
+      "Artículo 315. Personas responsables."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-334",
+      "Artículo 334. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-355",
+      "Artículo 355. Hecho imponible."
     ]
   ],
   "tiempos": [
@@ -13687,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-42",
       "Artículo 42. Intrusismo profesional."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones."
     ]
   ],
   "titulados": [
@@ -15385,6 +15421,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-147",
+      "Artículo 147. Obligaciones de los beneficiarios de la c"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-decies",
+      "Artículo 167 decies. Sanciones de las entidades privada"
     ]
   ],
   "tipicidad": [
@@ -15465,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-37",
       "Artículo 37. Principios disciplinarios básicos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title8",
+      "art-130",
+      "Artículo 130. Del ejercicio de la potestad sancionadora"
     ]
   ],
   "tipificar": [
@@ -16759,6 +16813,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
     ]
   ],
   "ticu": [
@@ -18651,6 +18717,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-9",
+      "Artículo 9. Libertad de pactos."
     ]
   ],
   "tic": [
@@ -20311,6 +20383,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-15",
       "Artículo 15. Supuestos de devolución."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-31",
+      "Artículo 31. Administración."
     ]
   ],
   "tierras": [
@@ -21147,6 +21231,72 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones de las entidades o servicios de t"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-33",
+      "Artículo 33. Actuaciones dirigidas a la incorporación d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuaciones dirigidas a la participación d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitantes y condiciones de acceso a la "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-41",
+      "Artículo 41. Solicitantes y condiciones de acceso a la "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-43",
+      "Artículo 43. De la explotación provisional de las tierr"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-94",
+      "Artículo 94. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-110",
+      "Artículo 110. Idoneidad de terrenos para el riego."
     ]
   ],
   "tirada": [
@@ -21209,6 +21359,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa editorial."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ],
   "tiradas": [
@@ -23977,6 +24133,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "ticket": [
@@ -24017,6 +24185,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Grados."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "tienda": [
@@ -24859,6 +25033,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos obligatorios mínimos de venta o c"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-149",
+      "Artículo 149. Bases provisionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-281",
+      "Artículo 281. Estadística forestal extremeña."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-54",
+      "Artículo 54. Deber general de colaboración en la defens"
     ]
   ],
   "tireostatico": [
@@ -25017,6 +25209,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Aprovechamiento y explotación de los b"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-224",
+      "Artículo 224. Obras en edificios catalogados."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-35",
+      "Artículo 35. Enajenación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title7",
+      "art-97",
+      "Artículo 97. Criterios de utilización de bienes patrimo"
     ]
   ],
   "tipifi": [
@@ -26503,6 +26713,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
     ]
   ],
   "tiflotecnico": [
@@ -26857,6 +27073,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tintos": [
@@ -27115,6 +27337,60 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-51",
       "Artículo 51. Descripción común y uso de las condecoraci"
+    ]
+  ],
+  "tierrayalaseccion": [
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-7",
+      "Artículo 7. Comité de usuarios."
+    ]
+  ],
+  "tierrayalos": [
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-17",
+      "Artículo 17. Reciprocidad con terceros países."
+    ]
+  ],
+  "titucion": [
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ]
+  ],
+  "tipologica": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ]
+  ],
+  "tipologico": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-40",
+      "Artículo 40. Determinaciones sobre las zonas urbanístic"
+    ]
+  ],
+  "times": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ]
 };

@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title4",
       "art-36-quinquies",
       "Artículo 36 quinquies. Mecanismos de evaluación de las "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación profesional, universidades e inv"
     ]
   ],
   "spreader": [
@@ -145,6 +151,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title3",
       "art-10",
       "Artículo 10. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "spas": [

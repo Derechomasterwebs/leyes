@@ -3657,6 +3657,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-28",
       "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-127",
+      "Artículo 127. Contenido y efectos de la resolución por "
     ]
   ],
   "ultimada": [
@@ -3713,6 +3719,18 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-62",
+      "Artículo 62. Aprobación definitiva de los Planes de Ord"
     ]
   ],
   "ultimas": [
@@ -5841,6 +5859,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-8",
       "Artículo 8. Destino ulterior de los bienes y efectos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligaciones informativas y de publicidad."
     ]
   ],
   "ultimacion": [
@@ -6011,6 +6035,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-120",
+      "Artículo 120. Ejecución de la urbanización en el sistem"
     ]
   ],
   "ultimen": [
@@ -6535,6 +6565,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title6",
       "art-45",
       "Artículo 45. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
     ]
   ],
   "ultraperiferica": [
@@ -6929,6 +6965,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-7",
       "Art. 7.º Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
     ]
   ],
   "ultimadas": [
@@ -7593,6 +7635,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-9",
       "Artículo 9. Módulo Básico Estatal."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-23",
+      "Artículo 23. Educación sobre cambio climático y transic"
     ]
   ],
   "ultraligeros": [

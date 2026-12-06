@@ -3153,6 +3153,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de las zonas marítimas y clas"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
     ]
   ],
   "militar": [
@@ -12655,6 +12679,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para el reconocimiento."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ],
   "mientras": [
@@ -26249,6 +26291,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación de unidades o centros mixtos y as"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-9",
+      "Artículo 9. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-33",
+      "Artículo 33. Contratos mixtos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "mixta": [
@@ -27633,6 +27693,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación de unidades o centros mixtos y as"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-50",
+      "Artículo 50. Del contenido de los Convenios de colabora"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-75",
+      "Artículo 75. Sociedades urbanísticas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-116",
+      "Artículo 116. Gestión del sistema de cooperación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-126",
+      "Artículo 126. Gestión del sistema de ejecución forzosa."
     ]
   ],
   "minoraran": [
@@ -28001,6 +28091,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-82",
       "Artículo 82. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-357",
+      "Artículo 357. Tarifas."
     ]
   ],
   "minusvalias": [
@@ -29013,6 +29115,54 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-65",
       "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-10",
+      "Artículo 10. Planificación estratégica en materia de ca"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina de cambio climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-16",
+      "Artículo 16. Perspectiva climática."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva climática en los presupuestos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de acción municipales para el clima"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicidad de la información."
     ]
   ],
   "minorara": [
@@ -30685,6 +30835,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "minusvalia": [
@@ -31359,6 +31527,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-66",
       "Artículo 66. Base liquidable."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de adjudicación de las viviendas mi"
     ]
   ],
   "minorias": [
@@ -32047,6 +32227,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen presupuestario de las entidades cr"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-7",
+      "Artículo 7. Cuota tributaria."
     ]
   ],
   "milesimas": [
@@ -36113,6 +36299,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de ensayo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-73",
+      "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-75",
+      "Artículo 75. Cooperación al desarrollo y proyección int"
     ]
   ],
   "minoria": [
@@ -38175,6 +38379,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-73",
       "Artículo 73. Responsabilidad conjunta y solidaria."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-213",
+      "Artículo 213. Tarifa."
     ]
   ],
   "miento": [
@@ -38943,6 +39153,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-40",
       "Artículo 40. Graduación de la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-4",
+      "Artículo 4. Perspectiva de género en el cambio climátic"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos hídricos."
     ]
   ],
   "minimamente": [
@@ -39423,6 +39645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-128",
       "Artículo 128. Modificación de la Ley 10/1998, de 21 de "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "microrredes": [
@@ -40165,6 +40393,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "minoritarios": [
@@ -40361,6 +40607,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-22",
       "Artículo 22. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
     ]
   ],
   "milla": [
@@ -40771,6 +41023,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Cálculo de la incidencia de la utilización"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "miradores": [
@@ -41147,6 +41405,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "miles": [
@@ -42537,6 +42807,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title8",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "mililitro": [
@@ -42587,6 +42875,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "miligramos": [
@@ -43421,6 +43721,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
     ]
   ],
   "miercoles": [
@@ -43893,6 +44199,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-58",
       "Artículo 58. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "minuto": [
@@ -44177,6 +44489,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-31",
       "Artículo 31. Admisión de solicitudes, escritos y comuni"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ],
   "minimicen": [
@@ -44347,6 +44665,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
     ]
   ],
   "minimizados": [
@@ -44455,6 +44791,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
     ]
   ],
   "miden": [
@@ -45081,6 +45423,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "mimeticas": [
@@ -45927,6 +46281,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "mino": [
@@ -47993,6 +48359,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-101-ter",
       "Artículo 101 ter. Infracciones de productos cosméticos "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "migas": [
@@ -48779,6 +49151,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación de los peligros que se derivan d"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
     ]
   ],
   "miel": [
@@ -49585,6 +49963,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title18",
       "art-46-6",
       "Artículo 46. Limitaciones a los plazos concesionales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
     ]
   ],
   "microirrigacion": [
@@ -49953,6 +50337,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "minutaran": [
@@ -50755,6 +51145,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ],
   "microfonicos": [
@@ -50801,6 +51197,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
     ]
   ],
   "minutara": [
@@ -51609,6 +52011,56 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-18",
       "Artículo 18. Régimen jurídico."
+    ]
+  ],
+  "minifundio": [
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
+    ]
+  ],
+  "minimizarlas": [
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-18",
+      "Artículo 18. Perspectiva climática en los instrumentos "
+    ]
+  ],
+  "microbiota": [
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ]
+  ],
+  "microfilm": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-341",
+      "Artículo 341. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ]
 };

@@ -10051,6 +10051,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "cruces": [
@@ -10821,6 +10833,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-196",
+      "Artículo 196. Otros usos y aprovechamientos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "cria": [
@@ -12789,6 +12813,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos y condiciones para la concesión"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "creadas": [
@@ -16723,6 +16753,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-44",
       "Artículo 44. Responsabilidad financiera derivada de la "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-21",
+      "Artículo 21. Modificación del ámbito territorial."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-57",
+      "Artículo 57. De la aprobación o modificación de las est"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-76",
+      "Artículo 76. Objetivos y fines."
     ]
   ],
   "creen": [
@@ -17619,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-39",
+      "Artículo 39. Constitución de Comisiones Asesoras, Comis"
     ]
   ],
   "cree": [
@@ -18167,6 +18221,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-80",
       "Artículo 80. Ayudas sociales a los afectados por la hep"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-64",
+      "Artículo 64. Recursos contra los actos de los órganos c"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-50",
+      "Artículo 50. Del contenido de los Convenios de colabora"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-64",
+      "Artículo 64. De los requisitos para la constitución de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-116",
+      "Artículo 116. Gestión del sistema de cooperación."
     ]
   ],
   "creados": [
@@ -20327,6 +20411,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Métodos de eutanasia."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "creencias": [
@@ -23231,6 +23321,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Planes Estratégicos Municipales."
     ]
   ],
   "criados": [
@@ -23717,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimientos para las exploraciones con r"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "crisis": [
@@ -25331,6 +25433,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-59",
+      "Artículo 59. Exenciones."
     ]
   ],
   "crucen": [
@@ -25399,6 +25507,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
     ]
   ],
   "cronicidad": [
@@ -26771,6 +26885,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ],
   "cruzadas": [
@@ -28695,6 +28815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "criar": [
@@ -31773,6 +31899,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Transporte marítimo."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
     ]
   ],
   "creo": [
@@ -32121,6 +32253,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-24",
       "Artículo 24. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-300",
+      "Artículo 300. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-313",
+      "Artículo 313. Cronograma del procedimiento electoral."
     ]
   ],
   "creador": [
@@ -33727,6 +33871,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la Ley."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "criptograficas": [
@@ -35875,6 +36025,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "crataegus": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "crangon": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ]
 };

@@ -1247,6 +1247,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-4",
+      "Artículo 4. Transporte marítimo o aéreo interinsular."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "flotantes": [
@@ -1675,6 +1687,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-2",
+      "Artículo 2. Embarcaciones de recreo o deportivas."
     ]
   ],
   "flote": [
@@ -3723,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos hídricos."
     ]
   ],
   "flexible": [
@@ -4343,6 +4367,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "flora": [
@@ -5185,6 +5215,54 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-202",
+      "Artículo 202. Fines."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-280",
+      "Artículo 280. Viveros forestales públicos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento de aprobación de los Centros"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
     ]
   ],
   "flagrante": [
@@ -5999,6 +6077,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-28",
       "Artículo 28. Protección del dominio público hidráulico "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos hídricos."
     ]
   ],
   "flujo": [
@@ -7251,6 +7341,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-4",
       "Artículo 4. Certificado acreditativo de un seguro."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos hídricos."
     ]
   ],
   "fletamento": [
@@ -7903,6 +8005,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-8",
       "Artículo 8. Normas especiales relativas a los transform"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "fletamiento": [
@@ -8035,6 +8143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-91",
       "Artículo 91. Responsables."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
     ]
   ],
   "flete": [
@@ -8253,6 +8367,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-3",
+      "Artículo 3. Transporte marítimo o aéreo con destino a l"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios de las compensaciones."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitudes, plazos y documentación."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "flexibilidades": [
@@ -9301,6 +9451,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fluido": [
@@ -10785,6 +10941,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-17",
       "Artículo 17. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "fluida": [
@@ -10829,6 +10991,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-23",
       "Artículo 23. Utilización de agentes y delegación de la "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
     ]
   ],
   "flexibilizada": [
@@ -11051,6 +11219,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-62",
       "Artículo 62. Paralización definitiva de buques pesquero"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-21",
+      "Artículo 21. Actividades estadísticas en materia de cam"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-50",
+      "Artículo 50. Promoción de la movilidad eléctrica y cero"
     ]
   ],
   "flojamente": [
@@ -11481,6 +11661,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
     ]
   ],
   "fluidificantes": [
@@ -11867,6 +12053,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-121",
+      "Artículo 121. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-123",
+      "Artículo 123. Tarifas."
     ]
   ],
   "flecha": [
@@ -12419,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-51",
       "Artículo 51. Información de las administraciones públic"
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "fletamentos": [

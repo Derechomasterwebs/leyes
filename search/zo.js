@@ -2199,6 +2199,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-4",
       "Artículo 4. Atribuciones competenciales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85-bis",
+      "Artículo 85 bis. Transferencias de aprovechamiento en s"
     ]
   ],
   "zonificacion": [
@@ -2453,6 +2459,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-274",
+      "Artículo 274. Zonas de actuación urgente."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-40",
+      "Artículo 40. Determinaciones sobre las zonas urbanístic"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
     ]
   ],
   "zonificaran": [
@@ -2547,6 +2583,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-26",
       "Artículo 26. Zonas de Situación Acústica Especial."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
     ]
   ],
   "zoonosis": [
@@ -4195,6 +4237,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-14",
+      "Artículo 14. Preservación de recursos genéticos."
     ]
   ],
   "zocalo": [

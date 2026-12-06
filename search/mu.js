@@ -9307,6 +9307,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "muestreo": [
@@ -22511,6 +22517,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-47",
       "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "multilaterales": [
@@ -27559,6 +27577,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-18",
       "Artículo 18. Pensionados eméritos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-4",
+      "Artículo 4. Perspectiva de género en el cambio climátic"
     ]
   ],
   "multiplex": [
@@ -28405,6 +28429,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-47",
       "Artículo 47. Registro administrativo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-16",
+      "Artículo 16. Instrumentos de aseguramiento de las renta"
     ]
   ],
   "mutualidad": [
@@ -30021,6 +30051,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Tasas."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto y comunicación de participaciones"
     ]
   ],
   "multimedia": [
@@ -34989,6 +35025,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-304",
+      "Artículo 304. Hecho imponible."
     ]
   ],
   "mutualista": [
@@ -44495,6 +44543,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-6",
       "Artículo 6. Envases y embalajes."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-14",
+      "Artículo 14. Inspección y control."
     ]
   ],
   "mudas": [
@@ -44933,6 +44987,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-17",
+      "Artículo 17. Adquisición por expropiación forzosa."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-71",
+      "Artículo 71. Concepto y clases."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-72",
+      "Artículo 72. Mutación interna."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-73",
+      "Artículo 73. Mutación interadministrativa."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-79",
+      "Artículo 79. Procedimiento."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-81",
+      "Artículo 81. Discrepancias."
     ]
   ],
   "mutilado": [
@@ -45641,6 +45737,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de especies y ejemplares."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
     ]
   ],
   "muere": [
@@ -45679,6 +45781,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title37",
       "art-1806",
       "Artículo 1806."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quinquies",
+      "Artículo 50 quinquies. Efectos de la definición entre c"
     ]
   ],
   "multiculturalidad": [
@@ -45883,6 +45991,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los peligros para la salud."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
     ]
   ],
   "multifrecuencias": [
@@ -46169,6 +46283,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-136",
       "Artículo 136. Funciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-71",
+      "Artículo 71. Concepto y clases."
     ]
   ],
   "musicas": [
@@ -46757,6 +46883,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-25",
       "Artículo 25. Condiciones generales de los procedimiento"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50",
+      "Artículo 50. Definición amplia y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-ter",
+      "Artículo 50 ter. Causas de ineficacia sobrevenida y sus"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
     ]
   ],
   "multidisciplinaria": [
@@ -47207,6 +47357,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-60",
       "Artículo 60. Fundaciones y asociaciones de carácter for"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "multirriesgo": [
@@ -47799,6 +47955,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-3-2",
       "Artículo 3. Cuantía de las ayudas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "musculo": [
@@ -48271,6 +48433,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "multiplicandola": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
     ]
   ]
 };

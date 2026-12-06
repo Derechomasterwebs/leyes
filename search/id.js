@@ -10727,6 +10727,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-34",
       "Artículo 34. Investigación, desarrollo y conocimiento h"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title8",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-212",
+      "Artículo 212. Deslinde."
     ]
   ],
   "idioma": [
@@ -14065,6 +14077,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-11",
       "Artículo 11. Libro de Depósito de Condiciones Generales"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
     ]
   ],
   "ideas": [
@@ -15937,6 +15961,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-71",
       "Artículo 71. Funcionamiento del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title9",
+      "art-15",
+      "Artículo 15. Toma de muestras y método de análisis."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-75",
+      "Artículo 75. De la encomienda de gestión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-121",
+      "Artículo 121. Causas que permiten la exclusión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-219",
+      "Artículo 219. Modificaciones de trazado."
     ]
   ],
   "identica": [
@@ -17501,6 +17555,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-42",
       "Artículo 42. Presupuestos de la indemnización de daños "
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
     ]
   ],
   "identificativa": [
@@ -18633,6 +18699,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-78",
+      "Artículo 78. Ordenación pormenorizada."
     ]
   ],
   "ideologicas": [
@@ -19869,6 +19947,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-14",
       "Artículo 14. Socios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-110",
+      "Artículo 110. Idoneidad de terrenos para el riego."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-30",
+      "Artículo 30. Concepto y alcance."
     ]
   ],
   "identifique": [
@@ -21193,6 +21283,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "idiomas": [
@@ -24093,6 +24189,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-80",
       "Artículo 80. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
     ]
   ],
   "idoneamente": [
@@ -25515,6 +25617,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimentación de los formularios RSA."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-178",
+      "Artículo 178. Catálogo de caminos públicos."
     ]
   ],
   "identificandose": [
@@ -25583,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimientos y modelos de recogida de dat"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
     ]
   ],
   "idiomaticos": [
@@ -25989,6 +26103,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title14",
       "art-76",
       "Artículo 76. Reuniones del Pleno del Consejo General."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-3",
+      "Artículo 3. Transporte marítimo o aéreo con destino a l"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-13",
+      "Artículo 13. Objetivos de la Ordenación del Territorio."
     ]
   ],
   "ideales": [
@@ -26347,6 +26479,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-50",
+      "Artículo 50. Sanciones no pecuniarias."
     ]
   ],
   "identification": [
@@ -26423,6 +26561,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-47",
       "Artículo 47. Requisitos de las denominaciones."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-2",
+      "Artículo 2. Documentación técnica."
     ]
   ],
   "identificativas": [
@@ -26991,6 +27135,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title15",
       "art-497",
       "Artículo 497. Derecho a conocer la identidad de los acc"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "ideacion": [

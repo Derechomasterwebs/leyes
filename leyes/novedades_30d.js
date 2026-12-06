@@ -1,9 +1,9 @@
 // Notificaciones de cambios normativos (últimos 30 días y vacatio legis próxima).
 window.BOE_NOVEDADES_30D = {
-  "generado": "2026-12-06T00:32:43.484374+00:00",
+  "generado": "2026-12-06T01:02:20.448158+00:00",
   "desde": "2026-11-06",
   "hasta": "2026-12-06",
-  "total": 93,
+  "total": 94,
   "items": [
     {
       "idBoe": "BOE-A-2026-23176",
@@ -424,6 +424,18 @@ window.BOE_NOVEDADES_30D = {
       "modificados": 0,
       "cambios": [],
       "indiceScript": "leyes/BOE-A-2011-17836/indice.js"
+    },
+    {
+      "idBoe": "BOE-A-2010-8618",
+      "titulo": "Ley Foral 10/2010, de 10 de mayo, del Derecho a la Vivienda en Navarra.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "tipo": "proxima_entrada_vigor",
+      "fecha": "2027-01-01",
+      "totalArticulos": 119,
+      "modificados": 0,
+      "cambios": [],
+      "indiceScript": "leyes/BOE-A-2010-8618/indice.js"
     },
     {
       "idBoe": "BOE-A-2009-8961",

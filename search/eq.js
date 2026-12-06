@@ -4407,6 +4407,108 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos generales y normas de conducta."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines de la Organización Colegial de la Odo"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, contenido y naturaleza de la ordena"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad de garantía de la efectividad del"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos y deberes de los propietarios de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-71",
+      "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-82",
+      "Artículo 82. Concepto y formas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-115",
+      "Artículo 115. Características del sistema de cooperació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-127",
+      "Artículo 127. Contenido y efectos de la resolución por "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-4",
+      "Artículo 4. Perspectiva de género en el cambio climátic"
     ]
   ],
   "equivalencia": [
@@ -5707,6 +5809,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167",
+      "Artículo 167. Régimen jurídico de las entidades privada"
     ]
   ],
   "equidad": [
@@ -10017,6 +10125,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-15",
       "Artículo 15. Despacho de equipajes personales."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 48/1960, de 21 de ju"
     ]
   ],
   "equipamiento": [
@@ -11317,6 +11437,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos de la Ley."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "equilibrio": [
@@ -13375,6 +13507,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "equipado": [
@@ -13551,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "equivalent": [
@@ -14343,6 +14487,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-12",
       "Artículo 12. Certificados."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones específicas, exenciones y equ"
     ]
   ],
   "equiparable": [
@@ -16257,6 +16407,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Profesores eméritos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
     ]
   ],
   "equipaje": [
@@ -16631,6 +16787,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-15",
       "Artículo 15. Despacho de equipajes personales."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
     ]
   ],
   "equipan": [
@@ -17443,6 +17605,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-25",
       "Artículo 25. Condiciones y requisitos básicos para el d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "equivoca": [
@@ -17735,6 +17903,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "equilibrios": [
@@ -18917,6 +19091,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "equidistribucion": [
@@ -18997,6 +19183,90 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-50",
       "Artículo 50. Condiciones de las áreas de renovación urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-71",
+      "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición de la modalidad de gestión urba"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-82",
+      "Artículo 82. Concepto y formas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos y destino de los derechos, bienes y v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97-bis",
+      "Artículo 97 bis. Redes públicas comunes a varios ámbito"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-98",
+      "Artículo 98. Disposiciones básicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-174",
+      "Artículo 174. Bienes integrantes de los patrimonios púb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-176",
+      "Artículo 176. Destino de los bienes integrantes de los "
     ]
   ],
   "equitativamente": [
@@ -19161,6 +19431,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-24",
       "Artículo 24. Funciones del Consejo General."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-26",
+      "Artículo 26. Constitución y funciones del Consejo Gener"
     ]
   ],
   "equitacion": [
@@ -20043,6 +20325,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "equidistributiva": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
     ]
   ]
 };

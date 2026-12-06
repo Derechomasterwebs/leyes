@@ -2729,6 +2729,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-48",
+      "Artículo 48. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-57",
+      "Artículo 57. De la aprobación o modificación de las est"
     ]
   ],
   "duplicidad": [
@@ -3079,6 +3097,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-25",
       "Artículo 25. Registro Nacional de Asociaciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Planes Estratégicos Municipales."
     ]
   ],
   "duplicidades": [
@@ -3617,6 +3647,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-del-estatuto-de-los-",
       "Artículo segundo. Modificación de la Ley del Estatuto d"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "dudas": [
@@ -6001,6 +6043,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Facultades del grupo nacional de acompañam"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-170",
+      "Artículo 170. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-172",
+      "Artículo 172. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-173",
+      "Artículo 173. Tarifas."
     ]
   ],
   "duda": [
@@ -6633,6 +6705,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Solicitudes de expedición del título."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "duren": [
@@ -7893,6 +7983,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Documentación exigible."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-7",
+      "Artículo 7. Información."
     ]
   ],
   "duplicado": [
@@ -9093,6 +9189,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-32",
       "Artículo 32. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-31",
+      "Artículo 31. Horario."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-22",
+      "Artículo 22. Horario."
     ]
   ],
   "duodecima": [
@@ -9677,6 +9785,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-segundo-modificacion-de-las-disposiciones-de-la-par",
+      "Artículo segundo. Modificación de las disposiciones de "
     ]
   ],
   "duplicadas": [
@@ -10247,6 +10361,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "articulo-unico-ambito-objetivo",
       "Artículo único. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
     ]
   ],
   "dudar": [
@@ -11137,6 +11257,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-36",
       "Artículo 36. Junta general de acreedores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-347",
+      "Artículo 347. Decomisos."
     ]
   ],
   "duplicaran": [
@@ -11515,6 +11641,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "dudoso": [
@@ -13539,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-29",
       "Art. 29. Sanciones a los empresarios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación y avances del planeamiento."
     ]
   ],
   "duraste": [
@@ -13889,6 +14027,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-28",
       "Artículo 28. Junta Asistencial."
+    ]
+  ],
+  "dureza": [
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ]
 };

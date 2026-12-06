@@ -937,6 +937,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-61",
       "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
     ]
   ],
   "chocolaterias": [
@@ -3825,6 +3831,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "chaenomeles": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "chupen": [
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ]
+  ],
+  "chivos": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ]
 };

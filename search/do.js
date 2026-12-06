@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-88",
       "Artículo 88. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-94",
+      "Artículo 94. Declaración de interés general."
     ]
   ],
   "doce": [
@@ -8159,6 +8165,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-27",
       "Artículo 27. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades dispositivas del donante."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos de la revocación respecto a los bi"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-40",
+      "Artículo 40. Computación y colación de donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-43",
+      "Artículo 43. Causas de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
     ]
   ],
   "donaciones": [
@@ -14697,6 +14745,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones de seguimiento."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrumentos para la planificación, impleme"
     ]
   ],
   "doctorado": [
@@ -16641,6 +16695,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-35",
       "Artículo 35. Creación de las Escalas de los Organismos "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
     ]
   ],
   "doctora": [
@@ -22661,6 +22721,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-23",
       "Artículo 23. Calendario laboral, jornada y horario."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "domingo": [
@@ -23121,6 +23193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-42",
       "Artículo 42. Supuestos de notificaciones con dos intent"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "dotados": [
@@ -24655,6 +24733,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-58",
       "Artículo 58. Recintos aduaneros fiscales y de inspecció"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-139",
+      "Artículo 139. Contratación con empresas de asistencia t"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-76",
+      "Artículo 76. Consorcios urbanísticos."
     ]
   ],
   "dota": [
@@ -25035,6 +25125,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19. Información sobre el contenido del Registr"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
     ]
   ],
   "dotada": [
@@ -25643,6 +25739,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
     ]
   ],
   "dolor": [
@@ -26505,6 +26607,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Información obligatoria."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-57",
+      "Artículo 57. Mitigación en el sector residuos."
     ]
   ],
   "doctrina": [
@@ -27059,6 +27191,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Servicios Jurídicos delegados centrales."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "documentales": [
@@ -28981,6 +29119,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-49",
       "Artículo 49. Conservación de documentos y justificantes"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-14",
+      "Artículo 14. Preservación de recursos genéticos."
     ]
   ],
   "domiciliado": [
@@ -30411,6 +30555,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
     ]
   ],
   "domiciliada": [
@@ -32415,6 +32565,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8",
       "Artículo 8. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
     ]
   ],
   "dominadas": [
@@ -32489,6 +32645,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-103",
+      "Artículo 103. Declaración de puesta en riego."
     ]
   ],
   "documentados": [
@@ -35619,6 +35781,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19",
       "Artículo 19. Actas y certificaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-139",
+      "Artículo 139. Tarifas."
     ]
   ],
   "dolosa": [
@@ -36011,6 +36185,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-61",
+      "Artículo 61. Responsabilidades."
     ]
   ],
   "dotandola": [
@@ -36981,6 +37173,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-15",
       "Artículo 15. Anotaciones marginales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-46",
+      "Artículo 46. Elevación a escritura Pública e inscripció"
     ]
   ],
   "dominante": [
@@ -38629,6 +38827,162 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Actos de suscripción de acciones y de apor"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacidad del donante en la donación univer"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusulas adicionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades dispositivas del donante."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-16",
+      "Artículo 16. Testamentos y codicilos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación de la reserva de usufructo."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de las sustituciones y otras in"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-19",
+      "Artículo 19. Responsabilidad por deudas del donante."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-23",
+      "Artículo 23. Efectos de la donación fallecido el donant"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-24",
+      "Artículo 24. Novación de la donación universal."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutuo disenso."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-26",
+      "Artículo 26. Novación y mutuo disenso en caso de premor"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-28",
+      "Artículo 28. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-31",
+      "Artículo 31. Ejercicio notarial de la facultad de revoc"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento judicial de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-33",
+      "Artículo 33. Anotación preventiva del ejercicio de la r"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucesión procesal."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos de la revocación respecto a los bi"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-37",
+      "Artículo 37. Preterición, supervivencia y supervenienci"
     ]
   ],
   "domestica": [
@@ -41819,6 +42173,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
     ]
   ],
   "dominada": [
@@ -41971,6 +42337,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Gestor del sistema."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
     ]
   ],
   "doctorados": [
@@ -42245,6 +42617,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-63",
       "Artículo 63. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
     ]
   ],
   "doctoras": [
@@ -43707,6 +44085,156 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-6",
+      "Artículo 6. Capacidad del donante en la donación univer"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-7",
+      "Artículo 7. Capacidad del donatario en la donación univ"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-12",
+      "Artículo 12. Sujetos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusulas adicionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades dispositivas del donante."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de las sustituciones y otras in"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-19",
+      "Artículo 19. Responsabilidad por deudas del donante."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho de transmisión."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-23",
+      "Artículo 23. Efectos de la donación fallecido el donant"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-24",
+      "Artículo 24. Novación de la donación universal."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutuo disenso."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-26",
+      "Artículo 26. Novación y mutuo disenso en caso de premor"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-30",
+      "Artículo 30. Causas específicas de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-31",
+      "Artículo 31. Ejercicio notarial de la facultad de revoc"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento judicial de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucesión procesal."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-35",
+      "Artículo 35. Efectos de la revocación respecto a los bi"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-36",
+      "Artículo 36. Efectos de la revocación respecto a la cua"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-45",
+      "Artículo 45. Definición y sucesión contractual."
     ]
   ],
   "donativo": [
@@ -44405,6 +44933,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Designación de consejeros."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-148",
+      "Artículo 148. Investigación de la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-162",
+      "Artículo 162. Gestión del Fondo de Tierras."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-7",
+      "Artículo 7. Capacidad de obrar."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "documentes": [
@@ -44681,6 +45233,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-143",
+      "Artículo 143. Actos de parcelación."
     ]
   ],
   "dolosas": [
@@ -46077,6 +46635,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-132",
       "Artículo 132. Modificación de la Ley 25/1990, de 20 de "
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "domesticas": [
@@ -46807,6 +47371,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de los centros."
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title2",
+      "art-25",
+      "Artículo 25. Forma y plazos de las aportaciones al Fond"
     ]
   ],
   "dote": [
@@ -47383,6 +47953,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Solicitudes de autorización de uso."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "dotacionales": [
@@ -47433,6 +48009,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Desafectación de inmuebles del Estado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
     ]
   ],
   "doctoradas": [
@@ -47643,6 +48237,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Duración del régimen de protección de las v"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-7",
+      "Artículo 7. Canon arrendaticio de uso y tasas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Régimen de las actuaciones de dotación"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis. Régimen de las actuaciones de reforma "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-64",
+      "Artículo 64. Efectos de la entrada en vigor de los Plan"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-34",
+      "Artículo 34. Función urbanística de ordenación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistemas fotovoltaicos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
     ]
   ],
   "dorado": [
@@ -48801,6 +49455,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-40",
       "Artículo 40. Presupuesto anual."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-39",
+      "Artículo 39. Tarifas."
     ]
   ],
   "donadas": [
@@ -49081,6 +49741,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-9",
       "Artículo 9. Resolución y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección."
     ]
   ],
   "doras": [
@@ -49543,6 +50209,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección."
     ]
   ],
   "doctorales": [
@@ -50121,6 +50793,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-446",
       "Artículo 446. Subrogación contra los miembros de la dot"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
     ]
   ],
   "dominacion": [
@@ -50943,6 +51621,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-30",
       "Artículo 30. Normativa de funcionamiento interno."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Sorteo para las reservas generales."
     ]
   ],
   "donada": [
@@ -51045,6 +51729,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-8",
       "Artículo 8. Consulta e intercambio de información entre"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-11",
+      "Artículo 11. Objetivos generales."
     ]
   ],
   "dotarlas": [
@@ -51571,6 +52261,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
     ]
   ],
   "dotes": [
@@ -52541,6 +53237,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "doto": [
@@ -52649,6 +53351,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title24",
       "art-655",
       "Artículo 655."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-12",
+      "Artículo 12. Sujetos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-23",
+      "Artículo 23. Efectos de la donación fallecido el donant"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-25",
+      "Artículo 25. Mutuo disenso."
     ]
   ],
   "dona": [
@@ -52951,6 +53671,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Primas del reaseguro."
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-4",
+      "Artículo 4. Atención a la necesidad de recursos adicion"
     ]
   ],
   "dolar": [

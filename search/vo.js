@@ -12329,6 +12329,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-52",
+      "Artículo 52. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -12985,6 +12991,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-205",
+      "Artículo 205. Personas responsables."
     ]
   ],
   "vote": [
@@ -13271,6 +13295,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-50",
       "Artículo 50. Periodicidad y actualización del cupo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-47",
+      "Artículo 47. Sistema de escrutinio."
     ]
   ],
   "voluntariado": [
@@ -14131,6 +14161,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-23",
+      "Artículo 23. Educación sobre cambio climático y transic"
     ]
   ],
   "vocalias": [
@@ -15313,6 +15349,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
     ]
   ],
   "volcanicas": [
@@ -16107,6 +16161,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-65",
       "Artículo 65. Impuesto sobre productos intermedios."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
     ]
   ],
   "volvera": [
@@ -16445,6 +16505,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-18",
       "Artículo 18. Acogida en territorio nacional."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los Planes "
     ]
   ],
   "voluntarios": [
@@ -18011,6 +18077,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-45",
+      "Artículo 45. Voto por correo."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-69",
+      "Artículo 69. Electores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-313",
+      "Artículo 313. Cronograma del procedimiento electoral."
     ]
   ],
   "votarse": [
@@ -18701,6 +18797,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-46",
+      "Artículo 46. Actas de votación y escrutinio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "volantes": [
@@ -20325,6 +20433,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-65",
       "Artículo 65. Impuesto sobre productos intermedios."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
     ]
   ],
   "vocalia": [
@@ -21027,6 +21141,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción."
     ]
   ],
   "vocacional": [
@@ -21241,6 +21361,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Cumplimiento de valores límite de emisión y"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
     ]
   ],
   "voltio": [
@@ -21353,6 +21485,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-3",
+      "Artículo 3. Cabinas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
     ]
   ],
   "voluntades": [
@@ -21491,6 +21635,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-17",
       "Artículo 17. Niveles de emisión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "vota": [
@@ -22005,6 +22155,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-21",
       "Artículo 21. De los colegios."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "volcarlos": [
@@ -22113,6 +22269,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
     ]
   ],
   "voladizos": [
@@ -22279,6 +22441,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-6",
+      "Artículo 6. Consumidores cualificados de energía eléctr"
     ]
   ],
   "vodka": [
@@ -22353,6 +22521,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-38",
       "Artículo 38. Elección de las personas integrantes de la"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-66",
+      "Artículo 66. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "volar": [

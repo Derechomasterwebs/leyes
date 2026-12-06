@@ -5697,6 +5697,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-13",
       "Artículo 13. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
     ]
   ],
   "etnologico": [
@@ -6583,6 +6601,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-9",
       "Artículo 9. Información al paciente."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines de la Organización Colegial de la Odo"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-78",
+      "Artículo 78. Financiación."
     ]
   ],
   "etiquetas": [
@@ -7479,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "etico": [
@@ -8177,6 +8225,48 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8",
       "Artículo 8. Investigación clínica."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-23",
+      "Artículo 23. Secciones colegiales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-35",
+      "Artículo 35. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-283",
+      "Artículo 283. Hecho imponible."
     ]
   ],
   "etnicas": [
@@ -8495,6 +8585,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-4",
       "Artículo 4. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-304",
+      "Artículo 304. Hecho imponible."
     ]
   ],
   "etias": [
@@ -9659,6 +9761,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title8",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "etnica": [
@@ -10947,6 +11061,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-137",
       "Artículo 137. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
     ]
   ],
   "etcs": [
@@ -11523,6 +11643,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "etilica": [
@@ -11729,6 +11855,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-11",
       "Artículo 11. Deberes."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
     ]
   ],
   "etiquetaje": [
@@ -11737,6 +11869,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-20",
       "Artículo 20. Documentación obligatoria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ]
 };

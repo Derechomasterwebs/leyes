@@ -569,6 +569,30 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-7",
       "Artículo 7. Vocales en las Comunidades Autónomas unipro"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-3",
+      "Artículo 3. Transporte marítimo o aéreo con destino a l"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "einecs": [

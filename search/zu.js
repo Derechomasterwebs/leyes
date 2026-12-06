@@ -309,6 +309,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
     ]
   ],
   "zujar": [

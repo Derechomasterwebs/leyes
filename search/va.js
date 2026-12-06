@@ -14773,6 +14773,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-26",
       "Artículo 26. Medidas para evitar la doble imposición in"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-134",
+      "Artículo 134. Grupos auxiliares de trabajo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-240",
+      "Artículo 240. Procedimiento ordinario y procedimiento a"
     ]
   ],
   "validaciones": [
@@ -14817,6 +14829,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-216",
+      "Artículo 216. Autoliquidación y pago."
     ]
   ],
   "vallas": [
@@ -14987,6 +15005,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-16",
       "Artículo 16. Aparcamiento y elementos de control y prot"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-226",
+      "Artículo 226. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
     ]
   ],
   "valores": [
@@ -25919,6 +25949,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de las declaraciones respo"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico de autorizaciones y licenc"
     ]
   ],
   "valorando": [
@@ -27379,6 +27421,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-4",
+      "Artículo 4. Papeletas y sobres."
     ]
   ],
   "valorandose": [
@@ -28765,6 +28813,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
     ]
   ],
   "valorado": [
@@ -29367,6 +29421,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-14",
       "Artículo 14. Movilidad."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-7",
+      "Artículo 7. Indemnizaciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "valoren": [
@@ -29585,6 +29651,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-262",
+      "Artículo 262. Usos autorizables en los montes de domini"
     ]
   ],
   "variar": [
@@ -30199,6 +30271,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Domicilio."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-55",
+      "Artículo 55. De la estructura básica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-69",
+      "Artículo 69. Modificación de los Planes de Ordenación U"
     ]
   ],
   "valorativas": [
@@ -30321,6 +30411,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del Texto Refundido de la"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-104",
+      "Artículo 104. Reestructuración del patrimonio empresari"
     ]
   ],
   "valiendose": [
@@ -31333,6 +31429,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-38",
       "Artículo 38. Protección provisional."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-63",
+      "Artículo 63. Plazos máximos para las aprobaciones de lo"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-51",
+      "Artículo 51. Naturaleza del Inventario General."
     ]
   ],
   "varien": [
@@ -33281,6 +33395,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-15",
       "Artículo 15. Modalidades de actuación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-86",
+      "Artículo 86. Uso común especial."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title7",
+      "art-97",
+      "Artículo 97. Criterios de utilización de bienes patrimo"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "valorados": [
@@ -34033,6 +34165,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-69",
       "Artículo 69. Impuesto sobre Bienes Inmuebles."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-144",
+      "Artículo 144. Aprobación del Decreto."
     ]
   ],
   "valorizacion": [
@@ -39063,6 +39201,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Valores límite de exposición y valores de e"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "variara": [
@@ -41191,6 +41335,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "variante": [
@@ -41383,6 +41533,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Normas para la valoración de bienes inmueb"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "valdra": [
@@ -41457,6 +41613,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-36",
+      "Artículo 36. Efectos de la revocación respecto a la cua"
     ]
   ],
   "valorarlos": [
@@ -41837,6 +41999,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "vallado": [
@@ -43247,6 +43415,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-204",
+      "Artículo 204. Exenciones."
     ]
   ],
   "valoricen": [
@@ -44347,6 +44521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-9",
       "Artículo 9. Comercialización con referencia a una varie"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-25",
+      "Artículo 25. Material vegetal de reproducción."
     ]
   ],
   "vacacion": [
@@ -44957,6 +45137,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "valioso": [
@@ -44989,6 +45175,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-16",
+      "Artículo 16. Instrumentos de aseguramiento de las renta"
     ]
   ],
   "valorable": [
@@ -45189,6 +45381,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-26",
       "Artículo 26. Limpieza de las cisternas o contenedores c"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-85",
+      "Artículo 85. El Plan de Vivienda de Navarra."
     ]
   ],
   "vales": [
@@ -45713,6 +45917,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-426",
       "Artículo 426. Comunicación del siniestro."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-37",
+      "Artículo 37. Preterición, supervivencia y supervenienci"
     ]
   ],
   "vaca": [
@@ -47747,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-30",
       "Artículo 30. Requisitos para los establecimientos de co"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "valedero": [
@@ -48373,6 +48589,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-20",
       "Artículo 20. Tramitación de las ayudas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "valorizara": [
@@ -49549,6 +49771,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-3",
       "Artículo 3. Plan de restauración: requisitos generales "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-63",
+      "Artículo 63. Producción integrada y otras menciones de "
     ]
   ],
   "val": [
@@ -50287,6 +50515,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "valla": [
@@ -50983,6 +51217,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas plantaciones."
     ]
   ],
   "valmuel": [
@@ -51423,6 +51663,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35. Jefes de seguridad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
     ]
   ],
   "vaiven": [
@@ -52179,6 +52425,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "valedor": [
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-18",
+      "Artículo 18. Derechos del cliente y/o usuario."
+    ]
+  ],
+  "valedera": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
     ]
   ]
 };

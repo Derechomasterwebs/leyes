@@ -18043,6 +18043,42 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-17",
       "Artículo 17. Certificación a petición del titular inter"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-22",
+      "Artículo 22. Información y participación ciudadana en e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-37",
+      "Artículo 37. Establecimiento de un derecho de superfici"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-85",
+      "Artículo 85. El Plan de Vivienda de Navarra."
     ]
   ],
   "ciclo": [
@@ -23853,6 +23889,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "circunscrita": [
@@ -24807,6 +24861,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Secretario."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-59",
+      "Artículo 59. Exenciones."
     ]
   ],
   "ciencia": [
@@ -30363,6 +30423,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Movimiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "cinematografica": [
@@ -35107,6 +35179,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cinematograficas": [
@@ -35829,6 +35913,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-356",
+      "Artículo 356. Exenciones y sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-544",
+      "Artículo 544. Exenciones y bonificaciones."
     ]
   ],
   "ciegos": [
@@ -36445,6 +36547,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "cigarrillos": [
@@ -39503,6 +39617,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-24",
       "Artículo 24. Imposibilidad de entrega de los envíos pos"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-330",
+      "Artículo 330. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-16",
+      "Artículo 16. Testamentos y codicilos."
     ]
   ],
   "circos": [
@@ -40197,6 +40329,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-79",
+      "Artículo 79. Puntos de recarga de vehículos eléctricos "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-514",
+      "Artículo 514. Tarifas."
     ]
   ],
   "cinegeticas": [
@@ -40621,6 +40765,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-11",
       "Artículo 11. Inspecciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "cif": [
@@ -40893,6 +41043,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quater",
+      "Artículo 42 quáter. Obligaciones y contenido de la info"
     ]
   ],
   "cios": [
@@ -40907,6 +41069,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-67",
       "Artículo 67. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigilancia."
     ]
   ],
   "civicos": [
@@ -41017,6 +41185,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "circuito": [
@@ -41685,6 +41859,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-30",
       "Artículo 30. Gestión eficaz de las aguas para abastecim"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "circunstanciada": [
@@ -42429,6 +42609,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "cifrada": [
@@ -42781,6 +42973,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "cinematografia": [
@@ -43519,6 +43717,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-44",
+      "Artículo 44. Impulso a la movilidad sostenible."
     ]
   ],
   "ciberneticos": [
@@ -46165,6 +46369,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "circularan": [
@@ -47037,6 +47247,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Etiquetado y publicidad."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "citando": [
@@ -48801,6 +49017,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "cin": [
@@ -49507,6 +49729,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-10",
       "Artículo 10. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-45",
+      "Artículo 45. De los textos articulados y refundidos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-82",
+      "Artículo 82. Ejercicio de las funciones inspectoras."
     ]
   ],
   "cierres": [
@@ -49713,6 +49947,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-29",
       "Artículo 29. Comprobaciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-177",
+      "Artículo 177. Zona de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-338",
+      "Artículo 338. Infracciones muy graves."
     ]
   ],
   "ciemat": [
@@ -50527,6 +50785,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Depósito de cuentas anuales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "ciem": [
@@ -51059,6 +51323,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "citandoles": [
@@ -51305,6 +51581,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-168",
+      "Artículo 168. Exención."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-356",
+      "Artículo 356. Exenciones y sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-544",
+      "Artículo 544. Exenciones y bonificaciones."
     ]
   ],
   "circunscritos": [
@@ -51545,6 +51845,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Interoperabilidad de formatos de factura el"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "ciii": [
@@ -51553,6 +51859,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-48",
       "Artículo 48. Requisitos de los subproductos entregados "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "circe": [
@@ -52085,6 +52397,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-40",
       "Artículo 40. Faltas sancionables."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-187",
+      "Artículo 187. Modificación y revisión."
     ]
   ],
   "cinturones": [
@@ -52855,6 +53173,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-180",
+      "Artículo 180. Hecho imponible."
     ]
   ],
   "ciclismo": [
@@ -53297,6 +53639,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-10",
       "Artículo 10. Exigencias básicas de seguridad estructura"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "cito": [
@@ -53403,6 +53751,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-9",
       "Artículo 9. Programas de muestreo y seguimiento de la c"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina de cambio climático de Navarra."
     ]
   ],
   "ciberresiliencia": [
@@ -55071,6 +55425,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "ciales": [
@@ -55781,6 +56141,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-114",
+      "Artículo 114. Tarifa."
     ]
   ],
   "ciervo": [
@@ -56451,6 +56817,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "cix": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ]
+  ],
+  "civ": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ]
 };

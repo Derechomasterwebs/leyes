@@ -829,6 +829,36 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-10",
+      "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-217",
+      "Artículo 217. Obras de urbanización o edificación en co"
     ]
   ],
   "jazz": [
@@ -1353,6 +1383,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
     ]
   ],
   "jaen": [
@@ -2003,6 +2039,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "jabones": [
@@ -2047,6 +2089,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title6",
       "art-27",
       "Artículo 27. Establecimientos fraccionadores."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "jauria": [
@@ -2129,6 +2177,18 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigilancia sanitaria en el ganado porcino."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "jarras": [

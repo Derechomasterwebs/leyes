@@ -9699,6 +9699,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "articulo-decimocuarto-prestacion-economica-de-la-seguridad-s",
       "Artículo decimocuarto. Prestación económica de la Segur"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-126",
+      "Artículo 126. Gestión del sistema de ejecución forzosa."
     ]
   ],
   "genere": [
@@ -16911,6 +16923,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-45",
       "Artículo 45. Obligaciones generadas por el Instituto de"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-284",
+      "Artículo 284. Vigencia de las figuras contractuales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad de garantía de la efectividad del"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales del régimen urbanísti"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-96",
+      "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
     ]
   ],
   "geografico": [
@@ -19171,6 +19225,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-14",
+      "Artículo 14. Preservación de recursos genéticos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-280",
+      "Artículo 280. Viveros forestales públicos."
     ]
   ],
   "genetica": [
@@ -21627,6 +21693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-20",
       "Artículo 20. Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad de planeamiento urbanístico."
     ]
   ],
   "generador": [
@@ -27871,6 +27943,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-3",
+      "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-5",
+      "Artículo 5. Confirmación oficial y actuaciones inmediat"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-4",
+      "Artículo 4. Perspectiva de género en el cambio climátic"
     ]
   ],
   "geotermicos": [
@@ -29427,6 +29529,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-11",
       "Artículo 11. De las limitaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "generaus": [
@@ -32607,6 +32721,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Campo de aplicación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-83",
+      "Artículo 83. Servicios públicos de inspección."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-84",
+      "Artículo 84. Inspecciones de eficiencia energética."
     ]
   ],
   "generadora": [
@@ -34209,6 +34335,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Centros en el exterior."
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title2",
+      "art-2",
+      "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-3",
+      "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-21",
+      "Artículo 21. Información al público."
     ]
   ],
   "generalmente": [
@@ -35953,6 +36097,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-17",
       "Artículo 17. Naturaleza, funciones y supervisión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-32",
+      "Artículo 32. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quáter. Sistema de deducciones fiscales para"
     ]
   ],
   "generico": [
@@ -36705,6 +36861,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-11",
+      "Artículo 11. Inscripción."
     ]
   ],
   "geotecnico": [
@@ -36743,6 +36905,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-octavo-modificacion-del-real-decreto-836-2003-de-27",
       "Artículo octavo. Modificación del Real Decreto 836/2003"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-190",
+      "Artículo 190. Proyectos de obras y evaluación de impact"
     ]
   ],
   "geometrica": [
@@ -36955,6 +37123,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-sexto-modificacion-de-la-ley-20-1991-de-7-de-junio-",
       "Artículo sexto. Modificación de la Ley 20/1991, de 7 de"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "generadores": [
@@ -37713,6 +37887,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de las distintas situaciones proces"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "gerencia": [
@@ -40101,6 +40293,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-25",
       "Artículo 25. Nombramiento y cese de directivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "gestacion": [
@@ -40897,6 +41095,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones de la exención en los supuestos"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-188",
+      "Artículo 188. Bonificaciones."
     ]
   ],
   "geograficamente": [
@@ -42355,6 +42559,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto, contenido y naturaleza de la ordena"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-23",
+      "Artículo 23. Gestión de las Zonas de Interés Regional."
     ]
   ],
   "gestoria": [
@@ -42587,6 +42803,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "generaria": [
@@ -43019,6 +43241,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-231",
+      "Artículo 231. Competencias de la Comunidad Autónoma de "
     ]
   ],
   "geoportal": [
@@ -43529,6 +43757,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-47",
       "Artículo 47. Valoración de la calidad del servicio post"
+    ],
+    [
+      "BOE-A-1999-10037",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "geofisicos": [
@@ -44193,6 +44427,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinaciones."
     ]
   ],
   "geologicos": [
@@ -45049,6 +45289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-84",
       "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-143",
+      "Artículo 143. Contenido."
     ]
   ],
   "generaran": [
@@ -45387,6 +45633,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación generada."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
     ]
   ],
   "generarse": [
@@ -46449,6 +46701,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "germenes": [
@@ -46671,6 +46929,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento y gestión de las energías renovabl"
     ]
   ],
   "generalizadas": [
@@ -46959,6 +47223,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Selección de los Grupos de Acción Local y "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "generalist": [
@@ -49071,6 +49341,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para el reconocimiento oficial d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-14",
+      "Artículo 14. Preservación de recursos genéticos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-279",
+      "Artículo 279. Materiales forestales de reproducción."
     ]
   ],
   "geoespaciales": [
@@ -49385,6 +49667,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Actuaciones estatales de apoyo a los s"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-78",
+      "Artículo 78. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-79",
+      "Artículo 79. Información de acceso público."
     ]
   ],
   "gespro": [
@@ -51273,6 +51567,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos Next Generation EU."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de control previo aplicable a los e"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para la tramitación de subvencio"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-7",
+      "Artículo 7. Bases reguladoras y convocatoria de las sub"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-8",
+      "Artículo 8. Justificación de la aplicación de subvencio"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-10",
+      "Artículo 10. Ampliación del plazo de vigencia de los co"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-11",
+      "Artículo 11. Encargos a entes instrumentales."
     ]
   ],
   "gestalgar": [
@@ -51807,6 +52149,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-33",
+      "Artículo 33. Actuaciones dirigidas a la incorporación d"
     ]
   ],
   "genica": [
@@ -52783,6 +53137,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-32",
       "Artículo 32. Composición del Pleno."
+    ],
+    [
+      "BOE-A-1999-10037",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1999-10037",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-10037",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "geografo": [
@@ -53219,6 +53591,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos de calidad."
+    ]
+  ],
+  "germinantes": [
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ]
+  ],
+  "generalyalos": [
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-16",
+      "Artículo 16. Información al Consejo Generalyalos Consej"
+    ]
+  ],
+  "germanica": [
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-233",
+      "Artículo 233. Clasificación de los montes de la Comunid"
     ]
   ]
 };

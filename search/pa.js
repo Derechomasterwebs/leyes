@@ -20721,6 +20721,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Transformación de productos a bordo."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
     ]
   ],
   "patrones": [
@@ -21299,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-58",
+      "Artículo 58. Cálculo de la huella de carbono y planes d"
     ]
   ],
   "paisajisticos": [
@@ -21457,6 +21469,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-30",
+      "Artículo 30. Energía hidroeléctrica."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-31",
+      "Artículo 31. Energía eólica."
     ]
   ],
   "patente": [
@@ -26995,6 +27025,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-296",
+      "Artículo 296. Composición."
     ]
   ],
   "participantes": [
@@ -31793,6 +31829,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones específicas en materia de difu"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-48",
+      "Artículo 48. Transición al vehículo eléctrico o cero em"
     ]
   ],
   "pastizal": [
@@ -33521,6 +33563,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-5",
+      "Artículo 5. Confirmación oficial y actuaciones inmediat"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-7",
+      "Artículo 7. Indemnizaciones."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
     ]
   ],
   "paletas": [
@@ -39071,6 +39137,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de este Real Decreto."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-50",
+      "Artículo 50. Del contenido de los Convenios de colabora"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-71",
+      "Artículo 71. De las instrucciones, circulares y órdenes"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-44",
+      "Artículo 44. Impulso a la movilidad sostenible."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-73",
+      "Artículo 73. Sumideros de carbono."
     ]
   ],
   "parametros": [
@@ -41497,6 +41611,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
     ]
   ],
   "pasara": [
@@ -47929,6 +48049,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-35",
       "Artículo 35. Adaptación de los compromisos por pensione"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-220",
+      "Artículo 220. Tarifa."
     ]
   ],
   "pactada": [
@@ -48489,6 +48621,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligaciones informativas y de publicidad."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a ofrecer en el arrendamiento "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-95",
+      "Artículo 95. Modificación de la inscripción."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-98",
+      "Artículo 98. Contención de precios en las zonas de merc"
     ]
   ],
   "padres": [
@@ -56271,6 +56433,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "articulo-tercero-regimen-fiscal-de-entidades-dedicadas-al-ar",
       "Artículo tercero. Régimen fiscal de entidades dedicadas"
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del seguro."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-68",
+      "Artículo 68. Pobreza energética."
     ]
   ],
   "pagas": [
@@ -59291,6 +59471,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-66",
       "Artículo 66. Base liquidable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-185",
+      "Artículo 185. Caducidad de los efectos del ejercicio de"
     ]
   ],
   "pagandose": [
@@ -59607,6 +59793,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "articulo-decimoseptimo-modificacion-de-la-ley-2-1994-de-30-d",
       "Artículo decimoséptimo. Modificación de la Ley 2/1994, "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto, tipología y caracteres esenciale"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-sexies",
+      "Artículo 50 sexies. Definición de los futuros derechos "
     ]
   ],
   "paliativos": [
@@ -63207,6 +63405,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-94",
       "Artículo 94. Límite de responsabilidad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
     ]
   ],
   "papeletas": [
@@ -63683,6 +63887,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-3",
+      "Artículo 3. Cabinas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-4",
+      "Artículo 4. Papeletas y sobres."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-46",
+      "Artículo 46. Actas de votación y escrutinio."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-47",
+      "Artículo 47. Sistema de escrutinio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "paralizada": [
@@ -63763,6 +64015,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-45",
       "Artículo 45. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-189",
+      "Artículo 189. Licencias y permisos municipales."
     ]
   ],
   "patrimonios": [
@@ -64287,6 +64545,132 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones posteriores a la remisión."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title7",
+      "art-118",
+      "Artículo 118. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividad de intervención en el uso del sue"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-83",
+      "Artículo 83. Usos y destino de los derechos, bienes y v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-138",
+      "Artículo 138. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-173",
+      "Artículo 173. Constitución y naturaleza."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-174",
+      "Artículo 174. Bienes integrantes de los patrimonios púb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-175",
+      "Artículo 175. Reserva de terrenos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-176",
+      "Artículo 176. Destino de los bienes integrantes de los "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-177",
+      "Artículo 177. Gestión de los patrimonios públicos de su"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-178",
+      "Artículo 178. Disposición de los bienes de los patrimon"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-179",
+      "Artículo 179. Derecho de superficie."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-11",
+      "Artículo 11. Planes de Gestión."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisición a título oneroso de bienes inm"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-52",
+      "Artículo 52. Inscripción registral."
     ]
   ],
   "paralizado": [
@@ -64925,6 +65309,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-29",
       "Artículo 29. Prescripción."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-52",
+      "Artículo 52. Prescripción de infracciones y sanciones."
     ]
   ],
   "padrones": [
@@ -66069,6 +66465,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Formación en protección radiológica del pac"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "patrocinios": [
@@ -73549,6 +73951,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
     ]
   ],
   "paredes": [
@@ -76951,6 +77359,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido y formalización documental del P"
     ]
   ],
   "paralelo": [
@@ -78651,6 +79065,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-54",
       "Artículo 54. Cargas del Estado no asumidas por la Comun"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pamplona": [
@@ -78785,6 +79205,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes de movilidad sostenible."
     ]
   ],
   "parlamentarios": [
@@ -79681,6 +80107,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-45",
+      "Artículo 45. De los textos articulados y refundidos."
     ]
   ],
   "partidos": [
@@ -81289,6 +81721,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-11",
+      "Artículo 11. Libertad de ordenación de pastos, hierbas "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-222",
+      "Artículo 222. Uso común prioritario."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-266",
+      "Artículo 266. Cambio del uso forestal."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-521",
+      "Artículo 521. Hecho Imponible."
     ]
   ],
   "parlamentarias": [
@@ -81969,6 +82443,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-2",
+      "Artículo 2. Patrimonio de Navarra."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-77",
+      "Artículo 77. Adscripción de bienes y derechos a las Ins"
     ]
   ],
   "paliativo": [
@@ -82633,6 +83119,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de las ayudas."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del suelo rural de valor agrícol"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-125",
+      "Artículo 125. Definición y fines."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-130",
+      "Artículo 130. Integración ambiental de la concentración"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-30",
+      "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento de aprobación de los Centros"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "paridad": [
@@ -82905,6 +83463,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-20",
       "Artículo 20. Subcomisiones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo social sobre política de cambio "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-86",
+      "Artículo 86. Consejo de la Vivienda de Navarra."
     ]
   ],
   "paisajistico": [
@@ -83051,6 +83621,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-143",
+      "Artículo 143. Contenido."
     ]
   ],
   "parlamentario": [
@@ -83895,6 +84471,222 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-94",
+      "Artículo 94. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-96",
+      "Artículo 96. Reordenación de la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-112",
+      "Artículo 112. Declaración de interés de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-125",
+      "Artículo 125. Definición y fines."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-126",
+      "Artículo 126. Tipos de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-129",
+      "Artículo 129. Obligatoriedad de la concentración parcel"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-130",
+      "Artículo 130. Integración ambiental de la concentración"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-132",
+      "Artículo 132. Aspectos generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-133",
+      "Artículo 133. Comisiones locales de concentración parce"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-134",
+      "Artículo 134. Grupos auxiliares de trabajo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-135",
+      "Artículo 135. Colaboración y coordinación entre Adminis"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-136",
+      "Artículo 136. Fases del procedimiento de concentración "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-137",
+      "Artículo 137. Comunicación de actuaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-138",
+      "Artículo 138. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-141",
+      "Artículo 141. Iniciación a solicitud de los interesados"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-142",
+      "Artículo 142. Finalidad y plazo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-143",
+      "Artículo 143. Contenido."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-144",
+      "Artículo 144. Aprobación del Decreto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-145",
+      "Artículo 145. Perímetro de la concentración."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-146",
+      "Artículo 146. Efectos del Decreto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-147",
+      "Artículo 147. Obligaciones de los beneficiarios de la c"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-148",
+      "Artículo 148. Investigación de la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-149",
+      "Artículo 149. Bases provisionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-152",
+      "Artículo 152. Aprobación y contenido."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-154",
+      "Artículo 154. Protocolización e inscripción."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-158",
+      "Artículo 158. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-164",
+      "Artículo 164. Entrega."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-166",
+      "Artículo 166. Requisitos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-167",
+      "Artículo 167. Beneficios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-168",
+      "Artículo 168. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-332",
+      "Artículo 332. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-333",
+      "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-335",
+      "Artículo 335. Sanciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
     ]
   ],
   "pasen": [
@@ -84937,6 +85729,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-15",
       "Artículo 15. Cuotas participativas de asociación de la "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-22",
+      "Artículo 22. Información y participación ciudadana en e"
     ]
   ],
   "pasan": [
@@ -87045,6 +87843,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "pasado": [
@@ -88955,6 +89777,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuantía."
     ]
   ],
   "paralice": [
@@ -89071,6 +89905,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-84",
       "Artículo 84. Prescripción de faltas y sanciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-40",
+      "Artículo 40. Prescripción."
     ]
   ],
   "paraiso": [
@@ -89705,6 +90545,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-2",
+      "Artículo 2. Desembolso de las subscripciones."
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-3",
+      "Artículo 3. Entidad depositaria."
     ]
   ],
   "paginas": [
@@ -91897,6 +92749,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "pagaderas": [
@@ -92155,6 +93019,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-276",
       "Artículo 276. Momento y forma del pago del dividendo."
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-1",
+      "Artículo 1. Subscripción de acciones."
     ]
   ],
   "particularizarse": [
@@ -93457,6 +94327,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "padecidos": [
@@ -94043,6 +94919,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-121",
       "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-103",
+      "Artículo 103. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-116",
+      "Artículo 116. Adquisición a título oneroso de títulos r"
     ]
   ],
   "paladio": [
@@ -94471,6 +95359,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "paralimpico": [
@@ -94873,6 +95767,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "pandemia": [
@@ -95067,6 +95967,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "parir": [
@@ -95185,6 +96091,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Transbordos."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "papeles": [
@@ -95711,6 +96623,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-9",
       "Artículo 9. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "pagadas": [
@@ -96355,6 +97279,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Alcance de la cobertura."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de espectadores y asistentes."
     ]
   ],
   "participaba": [
@@ -96829,6 +97765,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-304",
+      "Artículo 304. Hecho imponible."
     ]
   ],
   "pague": [
@@ -99285,6 +100233,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación y avances del planeamiento."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-119",
+      "Artículo 119. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "pasaportes": [
@@ -99635,6 +100613,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-8",
       "Artículo 8. Comercialización en lotes y etiquetado."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ],
   "padecen": [
@@ -102605,6 +103589,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Realización de las actividades inspectoras"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-3",
+      "Artículo 3. Información sobre normas y programas de nor"
     ]
   ],
   "paternidad": [
@@ -103595,6 +104585,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-1",
+      "Artículo 1. Subscripción de acciones."
     ]
   ],
   "pareceres": [
@@ -106385,6 +107381,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-articulado-de-la-ley-s",
       "Artículo único. Modificación del texto articulado de la"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
     ]
   ],
   "padron": [
@@ -107381,6 +108383,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-2011-de-21-de-jul",
       "Artículo segundo. Modificación de la Ley 20/2011, de 21"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quater",
+      "Artículo 42 quáter. Obligaciones y contenido de la info"
     ]
   ],
   "padronal": [
@@ -107697,6 +108705,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición temporal y requisitos aplicables "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-44",
+      "Artículo 44. Prohibiciones y limitaciones a la facultad"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-172",
+      "Artículo 172. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-448",
+      "Artículo 448. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-30",
+      "Artículo 30. Causas específicas de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-sexies",
+      "Artículo 50 sexies. Definición de los futuros derechos "
     ]
   ],
   "padezcan": [
@@ -107879,6 +108923,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-27",
       "Artículo 27. Internamiento terapéutico."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-266",
+      "Artículo 266. Cambio del uso forestal."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Conceptos relativos a las reservas."
     ]
   ],
   "padecido": [
@@ -108159,6 +109215,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-33",
+      "Artículo 33. Composición de la Junta de Gobierno."
     ]
   ],
   "particularidad": [
@@ -108335,6 +109397,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-22",
       "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-58",
+      "Artículo 58. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación de urgencia."
     ]
   ],
   "parque": [
@@ -109317,6 +110391,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Puntos de cruce y entradas y salidas de ve"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "pasando": [
@@ -110183,6 +111269,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-64",
+      "Artículo 64. Depósito previo y convenios de colaboració"
     ]
   ],
   "pacifico": [
@@ -110281,6 +111373,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-54",
       "Artículo 54. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "paciente": [
@@ -111377,6 +112475,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-bis",
+      "Artículo 18 bis. Definición y funciones de los Planes T"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "participativa": [
@@ -112447,6 +113581,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-69",
+      "Artículo 69. Adaptación en materia de salud y sectores "
     ]
   ],
   "patologias": [
@@ -113199,6 +114345,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, principios, ámbito y estructura"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
     ]
   ],
   "paralimpicos": [
@@ -114069,6 +115221,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de las sustituciones y otras in"
     ]
   ],
   "pantanosas": [
@@ -115305,6 +116463,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50. Fiestas y Patrón institucionales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-4",
+      "Artículo 4. Patronazgo."
     ]
   ],
   "patologia": [
@@ -115691,6 +116855,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-19",
       "Artículo 19. Condición psicofísica global."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
     ]
   ],
   "pagara": [
@@ -116155,6 +117325,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Pago de la indemnización."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-189",
+      "Artículo 189. Devengo."
     ]
   ],
   "padecida": [
@@ -116351,6 +117533,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-11",
       "Artículo 11. Análisis de riesgo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "palomillas": [
@@ -118335,6 +119523,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-2",
+      "Artículo 2. Desembolso de las subscripciones."
     ]
   ],
   "pagase": [
@@ -118717,6 +119911,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-32",
+      "Artículo 32. Procedimiento judicial de revocación."
     ]
   ],
   "participaron": [
@@ -118785,6 +119985,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Derechos de los Brigadistas Internacionales"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-58",
+      "Artículo 58. Actas de inspección."
     ]
   ],
   "pasada": [
@@ -119431,6 +120637,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-34",
       "Artículo 34. Excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "paridades": [
@@ -119625,6 +120843,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-33",
       "Artículo 33. Obras autorizadas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-341",
+      "Artículo 341. Vigilancia e inspección de las vías pecua"
     ]
   ],
   "pactaren": [
@@ -119989,6 +121213,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Muestras oficiales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-40",
+      "Artículo 40. Computación y colación de donaciones."
     ]
   ],
   "partible": [
@@ -120987,6 +122217,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-541",
+      "Artículo 541. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-543",
+      "Artículo 543. Tarifas."
     ]
   ],
   "pasta": [
@@ -121211,6 +122453,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos exigidos para la concesión de l"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-3",
+      "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
     ]
   ],
   "parafrasis": [
@@ -121721,6 +122975,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "paralelepipedo": [
@@ -121763,6 +123023,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Trazabilidad de los productos del tabaco."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-143",
+      "Artículo 143. Tarifa."
     ]
   ],
   "patentemente": [
@@ -121983,6 +123249,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyectos técnicos de ejecución material."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-138",
+      "Artículo 138. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-143",
+      "Artículo 143. Actos de parcelación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-145",
+      "Artículo 145. Actos de parcelación urbanística."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-152",
+      "Artículo 152. Actos sometidos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-213",
+      "Artículo 213. Parcelación en suelo no urbanizable de pr"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-214",
+      "Artículo 214. Parcelación en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-215",
+      "Artículo 215. Parcelación en suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-216",
+      "Artículo 216. Restantes parcelaciones."
     ]
   ],
   "paralelas": [
@@ -122527,6 +123865,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones más graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "patines": [
@@ -122773,6 +124129,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-30",
       "Artículo 30. Funciones de la Agencia Estatal de Evaluac"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-22",
+      "Artículo 22. Procedimiento de información al público."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ],
   "paisajistica": [
@@ -123585,6 +124959,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-bis",
+      "Artículo 3 bis. Derecho subjetivo de acceso a vivienda "
     ]
   ],
   "paraje": [
@@ -123789,6 +125169,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido del derecho de propiedad del sue"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-204",
+      "Artículo 204. Clases de infracciones y tipos legales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-208",
+      "Artículo 208. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-213",
+      "Artículo 213. Parcelación en suelo no urbanizable de pr"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-214",
+      "Artículo 214. Parcelación en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-215",
+      "Artículo 215. Parcelación en suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-216",
+      "Artículo 216. Restantes parcelaciones."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
     ]
   ],
   "patronatos": [
@@ -124361,6 +125795,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines, funciones y facultades de los Colegi"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-tercero-promocion-publica",
+      "Artículo tercero. Promoción pública."
     ]
   ],
   "patologica": [
@@ -125217,6 +126657,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-23",
+      "Artículo 23. Derecho de acceso a las grabaciones."
     ]
   ],
   "pauta": [
@@ -127023,6 +128469,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-9",
       "Artículo 9. Criterios para el mejor cumplimiento de los"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-225",
+      "Artículo 225. Prohibiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-231",
+      "Artículo 231. Competencias de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-276",
+      "Artículo 276. Consecuencias derivadas de la producción "
     ]
   ],
   "pasten": [
@@ -127393,6 +128857,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "parece": [
@@ -128721,6 +130191,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "palinurus": [
@@ -130227,6 +131703,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Contenido del proyecto básico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
     ]
   ],
   "participare": [
@@ -130799,6 +132287,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-45",
+      "Artículo 45. Voto por correo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-47",
+      "Artículo 47. Sistema de escrutinio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "paperia": [
@@ -131075,6 +132587,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
     ]
   ],
   "paulatino": [
@@ -132061,6 +133579,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-276",
+      "Artículo 276. Consecuencias derivadas de la producción "
     ]
   ],
   "patogeno": [
@@ -133037,6 +134567,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-4",
+      "Artículo 4. Patronazgo."
     ]
   ],
   "patrimonializar": [
@@ -133395,6 +134931,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-126",
+      "Artículo 126. Tipos de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-127",
+      "Artículo 127. Iniciativa para la promoción de las conce"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-160",
+      "Artículo 160. Constitución."
     ]
   ],
   "paneuropeo": [
@@ -134451,6 +136005,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-9",
       "Artículo 9. Comercialización con referencia a una varie"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de Conservación."
     ]
   ],
   "patrullas": [
@@ -134681,6 +136241,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-40",
       "Artículo 40. Zonas geográficas de UAS generales por raz"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
     ]
   ],
   "paramilitares": [
@@ -134747,6 +136313,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "palacete": [
@@ -135245,6 +136817,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Títulos de Técnico Básico que se establecen"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "palautordera": [
@@ -135705,6 +137283,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
     ]
   ],
   "paisajisticas": [
@@ -135731,6 +137315,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrumentos o Planes de la Ordenación del"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
     ]
   ],
   "patrocino": [
@@ -135819,6 +137427,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-49",
       "Artículo 49. Objeto y dotación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-222",
+      "Artículo 222. Uso común prioritario."
     ]
   ],
   "pastorean": [
@@ -136161,6 +137775,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-93",
       "Artículo 93. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-53",
+      "Artículo 53. Función y límites."
     ]
   ],
   "pandeo": [
@@ -137231,6 +138851,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "parfait": [
@@ -137431,6 +139057,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "passeport": [
@@ -138241,6 +139873,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "pareados": [
@@ -138787,6 +140425,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Requisitos especiales para la concesión de"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-23",
+      "Artículo 23. Educación sobre cambio climático y transic"
     ]
   ],
   "papada": [
@@ -138849,6 +140493,60 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ]
+  ],
+  "patroneen": [
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del seguro."
+    ]
+  ],
+  "patroneada": [
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
+    ]
+  ],
+  "parta": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
+    ]
+  ],
+  "pactaron": [
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-294",
+      "Artículo 294. Escisión, fusión y extinción de las organ"
+    ]
+  ],
+  "palien": [
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ]
+  ],
+  "paletizada": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-143",
+      "Artículo 143. Tarifa."
     ]
   ]
 };

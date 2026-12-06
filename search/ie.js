@@ -337,6 +337,30 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-84",
+      "Artículo 84. Autoridad competente."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-165",
+      "Artículo 165. Concepto de entidades privadas colaborado"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-ter",
+      "Artículo 167 ter. Acreditación de las entidades privada"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-quater",
+      "Artículo 167 quater. Procedimiento para la inscripción "
     ]
   ],
   "iet": [

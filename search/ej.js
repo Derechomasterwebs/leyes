@@ -11581,6 +11581,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Protección individual."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-350",
+      "Artículo 350. Infracciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-115",
+      "Artículo 115. Características del sistema de cooperació"
     ]
   ],
   "ejecutar": [
@@ -12857,6 +12869,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-64",
+      "Artículo 64. Efectos de la entrada en vigor de los Plan"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-72",
+      "Artículo 72. Medidas en relación con viviendas deshabit"
     ]
   ],
   "ejes": [
@@ -13207,6 +13231,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6. Programas nacional y regionales"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
     ]
   ],
   "eje": [
@@ -13707,6 +13737,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ejecutiva": [
@@ -17165,6 +17201,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-73",
       "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "ejercido": [
@@ -22651,6 +22693,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Adquisición del derecho."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-12",
+      "Artículo 12. Arrendamiento con opción de compra."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-50",
+      "Artículo 50. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
     ]
   ],
   "ejercerlos": [
@@ -22865,6 +22925,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-26",
       "Artículo 26. Causas de la revocación y sus efectos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
     ]
   ],
   "ejecutarse": [
@@ -23725,6 +23791,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-14",
       "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-41",
+      "Artículo 41. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-158",
+      "Artículo 158. Plazos y caducidad de las licencias y las"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-171",
+      "Artículo 171. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-59",
+      "Artículo 59. Registro de la huella de carbono de produc"
     ]
   ],
   "ejecutivos": [
@@ -26305,6 +26407,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-29",
       "Artículo 29. Derecho de rescate."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-50",
+      "Artículo 50. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
     ]
   ],
   "ejemplo": [
@@ -33165,6 +33285,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-60",
       "Artículo 60. Contrato de servicios de gestión de autoví"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencia para la ejecución del régimen d"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-37",
+      "Artículo 37. Establecimiento de un derecho de superfici"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-57",
+      "Artículo 57. Actuación inspectora."
     ]
   ],
   "ejecutarla": [
@@ -34205,6 +34343,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-164",
+      "Artículo 164. Entrega."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-269",
+      "Artículo 269. Conservación y mejora de los montes de do"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas plantaciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
     ]
   ],
   "ejecutarlas": [
@@ -34303,6 +34471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-59",
       "Artículo 59. Modificación de la Ley 8/1972, de 10 de ma"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-5",
+      "Artículo 5. Confirmación oficial y actuaciones inmediat"
     ]
   ],
   "ejecute": [
@@ -36477,6 +36651,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-100",
+      "Artículo 100. De los límites a la revisión."
     ]
   ],
   "ejercio": [
@@ -37685,6 +37865,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-38",
       "Artículo 38. Facultades de los cargos del Consejo Gener"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-30",
+      "Artículo 30. Facultades de los cargos de la organizació"
     ]
   ],
   "ejecutables": [
@@ -38259,6 +38445,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-182",
+      "Artículo 182. Bienes sujetos a derechos de tanteo y ret"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-186",
+      "Artículo 186. Tanteo y retracto ejercidos sobre transmi"
     ]
   ],
   "ejemplaridad": [
@@ -38375,6 +38573,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-19",
       "Artículo 19. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-77",
+      "Artículo 77. Auditorías energéticas en las administraci"
     ]
   ],
   "ejercientes": [
@@ -39079,6 +39289,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-43",
       "Artículo 43. De las clases de colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-51",
+      "Artículo 51. Elecciones para la constitución de Junta R"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-68",
+      "Artículo 68. Condiciones de elegibilidad."
     ]
   ],
   "ejerciente": [
@@ -39507,6 +39747,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-43",
       "Artículo 43. De las clases de colegiados."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-40",
+      "Artículo 40. Derecho de los colegiados a participar en "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de colegiado."
     ]
   ],
   "ejercitando": [
@@ -39689,6 +39959,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-83",
+      "Artículo 83. Necesidad de título habilitante."
     ]
   ],
   "ejercitasen": [
@@ -39807,6 +40083,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title15",
       "art-524",
       "Artículo 524. Delegación de la representación y ejercic"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title5",
+      "art-24",
+      "Artículo 24. Derecho de tanteo y retracto sobre instala"
     ]
   ],
   "ejercitase": [
@@ -40117,6 +40399,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10. Servicios Jurídicos delegados provinciales"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
     ]
   ],
   "ejecutoriados": [
@@ -40223,6 +40511,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-48",
       "Artículo 48. Modificación de la Ley de Expropiación For"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-13",
+      "Artículo 13. Reparación e indemnización de los daños."
     ]
   ],
   "ejecutaba": [
@@ -41117,6 +41411,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-45",
       "Artículo 45. Suspensión, sobreseimiento y reanudación d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "ejerciera": [
@@ -41283,6 +41583,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-48",
       "Artículo 48. Licencia."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-24",
+      "Artículo 24. Responsables del pago."
     ]
   ],
   "ejercitandose": [
@@ -41679,6 +41991,66 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Permanente. Composición. Sesiones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-26",
+      "Artículo 26. Artistas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-48",
+      "Artículo 48. Responsables."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguridad e higiene."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "ejecutorio": [
@@ -41873,6 +42245,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-14",
+      "Artículo 14. Información."
     ]
   ],
   "ejecutor": [
@@ -44731,6 +45109,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos relativos a la donación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso a la propiedad."
     ]
   ],
   "ejecutarlos": [
@@ -44857,6 +45247,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas para que los poderes públicos prese"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-71",
+      "Artículo 71. Administración pública ejemplarizante."
     ]
   ],
   "ejecutaren": [

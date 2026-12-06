@@ -1507,6 +1507,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicidad de la información."
     ]
   ],
   "breve": [
@@ -2429,6 +2435,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-5",
+      "Artículo 5. Aval del Estado al Banco de España para res"
     ]
   ],
   "brazo": [
@@ -4799,6 +4811,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-5",
+      "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-18",
+      "Artículo 18. Liquidaciones."
     ]
   ],
   "bruta": [
@@ -6793,6 +6823,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-9",
       "Artículo 9. Requisitos de certificación aplicables a la"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "bromo": [
@@ -7639,6 +7675,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
     ]
   ],
   "brli": [

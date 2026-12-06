@@ -1999,6 +1999,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title7",
       "art-80",
       "Artículo 80. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
     ]
   ],
   "kilogramo": [
@@ -2397,6 +2409,24 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "kioto": [
@@ -2593,6 +2623,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-ter",
+      "Artículo 42 ter. Indicios de no habitación."
     ]
   ],
   "kilometro": [
@@ -3015,6 +3051,60 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-27",
+      "Artículo 27. Fomento de cooperativas o grupos de consum"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-106",
+      "Artículo 106. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-114",
+      "Artículo 114. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-514",
+      "Artículo 514. Tarifas."
     ]
   ],
   "kilotoneladas": [
@@ -3299,6 +3389,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "kilometrica": [

@@ -151,6 +151,132 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías de información."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title1",
+      "articulo-unico-aprobacion-de-los-estatutos",
+      "Artículo único. Aprobación de los Estatutos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-1",
+      "Artículo 1. Composición de la Organización Colegial de "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-5",
+      "Artículo 5. Tratamiento legal."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-12",
+      "Artículo 12. Requerimientos para el ejercicio profesion"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporaciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-20",
+      "Artículo 20. Ámbito territorial de los Colegios Oficial"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-21",
+      "Artículo 21. Estatutos colegiales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-26",
+      "Artículo 26. Estatutos de los Consejos Autonómicos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-27",
+      "Artículo 27. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-28",
+      "Artículo 28. Estatutos del Consejo General."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-29",
+      "Artículo 29. Régimen de garantías de los cargos de la O"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-34",
+      "Artículo 34. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-43",
+      "Artículo 43. Competencia."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-44",
+      "Artículo 44. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-46",
+      "Artículo 46. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-48",
+      "Artículo 48. Composición y cuota de votos."
     ]
   ],
   "odio": [
@@ -563,6 +689,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-35",
+      "Artículo 35. Responsabilidad disciplinaria."
     ]
   ],
   "odontologia": [
@@ -643,6 +775,102 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-3",
       "Artículo 3. Garantías de independencia."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-1",
+      "Artículo 1. Composición de la Organización Colegial de "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-4",
+      "Artículo 4. Patronazgo."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-6",
+      "Artículo 6. Informes a la Administración."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines de la Organización Colegial de la Odo"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-12",
+      "Artículo 12. Requerimientos para el ejercicio profesion"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-13",
+      "Artículo 13. Incorporaciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-14",
+      "Artículo 14. Causas de incapacidad e inhabilitación."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-16",
+      "Artículo 16. Información al Consejo Generalyalos Consej"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-28",
+      "Artículo 28. Estatutos del Consejo General."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-30",
+      "Artículo 30. Facultades de los cargos de la organizació"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-31",
+      "Artículo 31. Ausencias y desplazamientos de los cargos "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-32",
+      "Artículo 32. Incompatibilidades para el desempeño de ca"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
     ]
   ],
   "ods": [
@@ -763,6 +991,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-17",
       "Artículo 17. La autopsia judicial."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
     ]
   ],
   "odontologicos": [
@@ -825,6 +1059,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "odontoestomatologico": [
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-43",
+      "Artículo 43. Competencia."
     ]
   ]
 };

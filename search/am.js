@@ -7599,6 +7599,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Inadmisión de peticiones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-50",
+      "Artículo 50. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-55",
+      "Artículo 55. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-202",
+      "Artículo 202. Consecuencias legales de las infracciones"
     ]
   ],
   "ampliara": [
@@ -8279,6 +8297,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quáter. Sistema de deducciones fiscales para"
     ]
   ],
   "ambientales": [
@@ -12267,6 +12297,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-73",
       "Artículo 73. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento de aprobación de los Centros"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusulas adicionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "ampliando": [
@@ -13107,6 +13155,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "articulo-vigesimo-permiso-por-maternidad-y-paternidad",
       "Artículo vigésimo. Permiso por maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-9",
+      "Artículo 9. Superficie."
     ]
   ],
   "ampare": [
@@ -13397,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "ampliaciones": [
@@ -14573,6 +14633,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibición de fumar."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
     ]
   ],
   "amejoramiento": [
@@ -14671,6 +14737,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-27",
+      "Artículo 27. Adquisición de bienes y derechos por trasp"
     ]
   ],
   "amplien": [
@@ -14811,6 +14883,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Anotaciones marginales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "amarillo": [
@@ -15095,6 +15173,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
     ]
   ],
   "ampara": [
@@ -15475,6 +15559,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del artículo 74 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "ampliarse": [
@@ -16365,6 +16455,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen de información."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-82",
+      "Artículo 82. Ejercicio de las funciones inspectoras."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
     ]
   ],
   "amortizacion": [
@@ -18135,6 +18237,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-65",
       "Artículo 65. Informes remitidos a la Inspección de Trab"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ],
   "amortizar": [
@@ -19595,6 +19715,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-61",
       "Artículo 61. Coeficiente de corrección monetaria."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "ampliada": [
@@ -20949,6 +21075,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "amparandose": [
@@ -22541,6 +22673,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-21",
       "Artículo 21. Dirección General del Servicio Exterior."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
     ]
   ],
   "amueblar": [
@@ -23287,6 +23425,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-4",
       "Artículo 4. Operaciones prohibidas y sanción de nulidad"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-60",
+      "Artículo 60. Agrupaciones de productores o transformado"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-322",
+      "Artículo 322. Medidas provisionales."
     ]
   ],
   "amparara": [
@@ -23675,6 +23825,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Amortización del déficit."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
     ]
   ],
   "ampliatorio": [
@@ -24877,6 +25033,60 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Procedimiento en caso de mutuo acuerdo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-147",
+      "Artículo 147. Obligaciones de los beneficiarios de la c"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-181",
+      "Artículo 181. Investigación, recuperación posesoria, de"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-191",
+      "Artículo 191. Deslinde y amojonamiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-213",
+      "Artículo 213. Amojonamiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-219",
+      "Artículo 219. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-240",
+      "Artículo 240. Procedimiento ordinario y procedimiento a"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-333",
+      "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
     ]
   ],
   "amarres": [
@@ -25193,6 +25403,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-13",
       "Artículo 13. Distribución y venta."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones graves."
     ]
   ],
   "amenazada": [
@@ -25315,6 +25537,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-sexto",
       "Artículo sexto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-241",
+      "Artículo 241. Deslindes de interés especial."
     ]
   ],
   "amplian": [
@@ -26247,6 +26475,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-59",
       "Artículo 59. Sanciones disciplinarias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "amparada": [
@@ -26843,6 +27077,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-1",
+      "Artículo 1. Naturaleza."
     ]
   ],
   "amortizadas": [
@@ -27675,6 +27915,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-157",
+      "Artículo 157. Régimen y efectos de las declaraciones re"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "amplios": [
@@ -27833,6 +28091,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "ambulatorio": [
@@ -28677,6 +28941,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ],
   "amenace": [
@@ -28805,6 +29075,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-172",
+      "Artículo 172. Ruina física inminente."
     ]
   ],
   "amigo": [
@@ -29083,6 +29359,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-5",
       "Artículo 5. El Real Patronato."
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "amiotrofica": [
@@ -29719,6 +30001,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "amenazadas": [
@@ -30183,6 +30471,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "america": [
@@ -32649,6 +32949,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-15",
       "Artículo 15. Campañas de información y sensibilización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "amplificacion": [
@@ -35233,6 +35545,52 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-8",
       "Artículo 8. Contenido de los modelos normalizados de so"
+    ]
+  ],
+  "amylovora": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos para la circulación del material"
+    ]
+  ],
+  "amelanchier": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "amigas": [
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-78",
+      "Artículo 78. Financiación."
+    ]
+  ],
+  "amojonados": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-219",
+      "Artículo 219. Modificaciones de trazado."
+    ]
+  ],
+  "amojonamientos": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ]
 };

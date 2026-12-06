@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
     ]
   ],
   "frecuencias": [
@@ -2533,6 +2539,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
     ]
   ],
   "fresco": [
@@ -2729,6 +2741,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Restricciones al otorgamiento de apoyo fina"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
     ]
   ],
   "fraccion": [
@@ -3891,6 +3909,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-71",
       "Artículo 71. El transporte anterior a la primera venta."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "frontera": [
@@ -6497,6 +6527,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-5",
+      "Artículo 5. Información obligatoria del etiquetado"
     ]
   ],
   "fraccionaria": [
@@ -9851,6 +9887,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
     ]
   ],
   "francesa": [
@@ -11133,6 +11181,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificación de conformidad de tipo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
     ]
   ],
   "fronteriza": [
@@ -12773,6 +12827,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "frutas": [
@@ -13783,6 +13843,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas para la promoción del reciclado de"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "frigorifico": [
@@ -13869,6 +13935,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-7",
       "Artículo 7. Subcomisiones y grupos de trabajo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-79",
+      "Artículo 79. Puntos de recarga de vehículos eléctricos "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
     ]
   ],
   "franco": [
@@ -15631,6 +15709,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-44",
       "Artículo 44. Reconocimiento, denegación, anulación y su"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "fronterizas": [
@@ -16283,6 +16367,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "fraccionados": [
@@ -17211,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Recaudación en período voluntario y en vía "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
     ]
   ],
   "fraccionado": [
@@ -18163,6 +18259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
     ]
   ],
   "frustrar": [
@@ -19539,6 +19641,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de control."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-20",
+      "Artículo 20. Pago."
     ]
   ],
   "fraudulento": [
@@ -20151,6 +20259,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "frenado": [
@@ -20427,6 +20541,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la tasa del medicamento."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
     ]
   ],
   "frenar": [
@@ -20471,6 +20591,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del suelo rural de valor agrícol"
     ]
   ],
   "frutales": [
@@ -21009,6 +21135,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-266",
+      "Artículo 266. Cambio del uso forestal."
     ]
   ],
   "fracturacion": [
@@ -22265,6 +22397,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Inspecciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-291",
+      "Artículo 291. Objeto del tributo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "frustracion": [
@@ -22813,6 +22981,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-79",
       "Artículo 79. Distribución de sellos u otros medios de f"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-12",
+      "Artículo 12. Envíos de propaganda electoral."
     ]
   ],
   "fregeneda": [
@@ -23473,6 +23653,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "franquista": [
@@ -23619,6 +23805,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Actuaciones objeto de las ayudas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-106",
+      "Artículo 106. Declaración."
     ]
   ],
   "fragmentarios": [
@@ -24919,6 +25111,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-76",
       "Artículo 76. Insuficiencia de franqueo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-12",
+      "Artículo 12. Envíos de propaganda electoral."
     ]
   ],
   "frigiliana": [
@@ -25779,6 +25977,14 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "fragmentados": [
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
     ]
   ]
 };

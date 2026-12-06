@@ -7847,6 +7847,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-10",
       "Artículo 10. Indemnización por dietas de alojamiento y "
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title5",
+      "art-7",
+      "Artículo 7. Medidas de reducción de precios en los serv"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-60",
+      "Artículo 60. Personas instituidas."
     ]
   ],
   "llevando": [
@@ -8497,6 +8509,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-29",
       "Artículo 29. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-18",
+      "Artículo 18. Liquidaciones."
     ]
   ],
   "llevan": [
@@ -10951,6 +10969,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-57",
       "Artículo 57. Propiedad y procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-41",
+      "Artículo 41. Multas coercitivas."
     ]
   ],
   "llevadas": [
@@ -13159,6 +13183,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "llegasen": [
@@ -15093,6 +15123,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-286",
+      "Artículo 286. Supuestos de rescisión de los contratos e"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
     ]
   ],
   "llevaron": [
@@ -15817,6 +15865,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-16",
       "Artículo 16. Fijación y notificación del momento de inc"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-4",
+      "Artículo 4. Recuento de las personas embarcadas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Suspensión del procedimiento sancionador e"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "llegaren": [
@@ -16347,6 +16425,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-40",
       "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-63-bis",
+      "Artículo 63 bis."
     ]
   ],
   "llamada": [
@@ -17185,6 +17269,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Convocatorias ordinarias con reserva de pla"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-65",
+      "Artículo 65. Modalidades."
     ]
   ],
   "llevados": [
@@ -17847,6 +17937,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Reconocimientos."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "llamados": [
@@ -18257,6 +18353,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50",
+      "Artículo 50. Definición amplia y sucesión intestada."
     ]
   ],
   "llamando": [
@@ -18881,6 +18983,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-16",
+      "Artículo 16. Testamentos y codicilos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50",
+      "Artículo 50. Definición amplia y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-78",
+      "Artículo 78. Efectos del finiquito o renuncia."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-80",
+      "Artículo 80. Efectos."
     ]
   ],
   "llamaran": [
@@ -19449,6 +19581,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
     ]
   ],
   "llevarlos": [
@@ -19529,6 +19667,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-184",
+      "Artículo 184. Notificación al registro administrativo d"
     ]
   ],
   "llenado": [
@@ -20509,6 +20653,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-323",
+      "Artículo 323. Devengo."
     ]
   ],
   "llano": [
@@ -20583,6 +20733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "llevaria": [
@@ -21417,6 +21573,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-16",
       "Artículo 16. Régimen de autorización."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-44",
+      "Artículo 44. Cesión gratuita de la propiedad de bienes "
     ]
   ],
   "llegarse": [
@@ -21829,6 +21991,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-50-bis",
       "Artículo 50 bis. Trabajos de restauración forestal y me"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
     ]
   ],
   "llego": [
@@ -21999,6 +22167,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de los patrones de las embarca"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "llanta": [
@@ -23357,6 +23531,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "llima": [
@@ -23575,6 +23755,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "llevaraa": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición de la modalidad de gestión urba"
     ]
   ]
 };

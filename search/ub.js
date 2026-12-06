@@ -3933,6 +3933,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-33",
+      "Artículo 33. Energía Fotovoltaica."
     ]
   ],
   "ubicaciones": [
@@ -4271,6 +4283,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-9",
       "Artículo 9. Intensidad de campo protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quater",
+      "Artículo 42 quáter. Obligaciones y contenido de la info"
     ]
   ],
   "ubiquen": [
@@ -5673,6 +5691,36 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-124",
+      "Artículo 124. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-78",
+      "Artículo 78. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-79",
+      "Artículo 79. Información de acceso público."
     ]
   ],
   "ubicada": [
@@ -6711,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-36",
       "Artículo 36. Programación de inversiones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
     ]
   ],
   "ubicado": [

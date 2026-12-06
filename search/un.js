@@ -2225,6 +2225,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Compromisos por pensiones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación de la reserva de usufructo."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "uniformes": [
@@ -2701,6 +2719,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-8",
       "Artículo 8. Contenido de los modelos normalizados de so"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
     ]
   ],
   "unicamente": [
@@ -14455,6 +14479,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "unilaterales": [
@@ -14779,6 +14809,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-144",
       "Artículo 144. Elección de los cargos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-212",
+      "Artículo 212. Deslinde."
     ]
   ],
   "uniendose": [
@@ -17359,6 +17395,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-71",
       "Artículo 71. Funcionamiento del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-15",
+      "Artículo 15. Del cese."
     ]
   ],
   "unidas": [
@@ -19285,6 +19327,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Principios y fines de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades dispositivas del donante."
     ]
   ],
   "unificacion": [
@@ -19743,6 +19791,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Direcciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-39",
+      "Artículo 39. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-139",
+      "Artículo 139. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-140",
+      "Artículo 140. Devengo."
     ]
   ],
   "unitario": [
@@ -22585,6 +22663,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Comercialización de los gases licuados del "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-154",
+      "Artículo 154. Procedimiento de las licencias urbanístic"
     ]
   ],
   "unida": [
@@ -23031,6 +23121,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
     ]
   ],
   "unido": [
@@ -24337,6 +24433,66 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-4",
       "Artículo 4. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-22",
+      "Artículo 22. Órganos de gobierno y régimen electoral."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-46",
+      "Artículo 46. Composición del Consejo General."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-60",
+      "Artículo 60. Posibilidad de remuneración de los cargos "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-61",
+      "Artículo 61. Duración y causas de cese de los cargos un"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-62",
+      "Artículo 62. Ocupación de cargos vacantes durante un ma"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-64",
+      "Artículo 64. Reprobación."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-65",
+      "Artículo 65. Censura."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-66",
+      "Artículo 66. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "unspsc": [
@@ -25771,6 +25927,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-82",
+      "Artículo 82. De los medios informáticos y telemáticos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "univoca": [
@@ -26165,6 +26333,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "articulo-undecimo-accion-protectora-del-sistema-de-la-seguri",
       "Artículo undécimo. Acción protectora del sistema de la "
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-1",
+      "Artículo 1. Concurrencia del Reino de España al undécim"
     ]
   ],
   "unifamiliares": [
@@ -26497,6 +26671,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-37",
       "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-68",
+      "Artículo 68. Exenciones objetivas."
     ]
   ],
   "unir": [
@@ -26747,6 +26933,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title15",
       "art-529-undecies",
       "Artículo 529 undecies. Duración del cargo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-undecies",
+      "Artículo 167 undecies. Procedimiento sancionador y pres"
     ]
   ],
   "unvicies": [
@@ -28349,6 +28541,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-10",
       "Artículo 10. Condiciones básicas de accesibilidad a los"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-12",
+      "Artículo 12. Sujetos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusulas adicionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-30",
+      "Artículo 30. Causas específicas de revocación."
     ]
   ],
   "uniran": [
@@ -28573,6 +28783,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-20",
       "Artículo 20. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "uniforme": [
@@ -31103,6 +31319,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentación."
     ]
   ],
   "unidos": [
@@ -31687,6 +31909,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-82",
       "Artículo 82. Otras subvenciones a las Entidades locales"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-16",
+      "Artículo 16. Autorización para la adquisición de accion"
     ]
   ],
   "unificadas": [
@@ -32043,6 +32271,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-74",
       "Artículo 74. Facultades del Presidente."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-58",
+      "Artículo 58. Del Tesorero."
     ]
   ],
   "unipersonal": [
@@ -32549,6 +32783,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Sistemas españoles reconocidos por esta ley"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-31",
+      "Artículo 31. Ausencias y desplazamientos de los cargos "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-63",
+      "Artículo 63. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-205",
+      "Artículo 205. Personas responsables."
     ]
   ],
   "unifican": [
@@ -33563,6 +33821,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-62",
       "Artículo 62. Financiación de la rehabilitación de vivie"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-9",
+      "Artículo 9. Superficie."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligación de inscripción para la adjudica"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
     ]
   ],
   "uniformados": [

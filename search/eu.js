@@ -7437,6 +7437,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-25",
       "Artículo 25. Ayuda extraordinaria y temporal para sufra"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-48",
+      "Artículo 48. Transición al vehículo eléctrico o cero em"
     ]
   ],
   "eurotaxis": [

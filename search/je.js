@@ -2387,6 +2387,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-segundo-modificacion-de-las-disposiciones-de-la-par",
+      "Artículo segundo. Modificación de las disposiciones de "
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-57",
+      "Artículo 57. De la aprobación o modificación de las est"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-64",
+      "Artículo 64. De los requisitos para la constitución de "
     ]
   ],
   "jerarquicamente": [
@@ -2857,6 +2875,60 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title9",
       "art-41",
       "Artículo 41. Los servicios de las demarcaciones."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-55",
+      "Artículo 55. De la estructura básica."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-71",
+      "Artículo 71. De las instrucciones, circulares y órdenes"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-72",
+      "Artículo 72. De la delegación de competencias."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-73",
+      "Artículo 73. Del régimen jurídico de la delegación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-74",
+      "Artículo 74. De la avocación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-78",
+      "Artículo 78. De los conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
     ]
   ],
   "jerarquico": [
@@ -3711,6 +3783,42 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-18",
       "Artículo 18. Continuidad de las actuaciones inspectoras"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-64",
+      "Artículo 64. Recursos contra los actos de los órganos c"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-62",
+      "Artículo 62. De los servicios, secciones y negociados."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-88",
+      "Artículo 88. De los actos administrativos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
     ]
   ],
   "jefatura": [
@@ -6529,6 +6637,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-12",
       "Artículo 12. Resolución de pérdida del derecho a la rec"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
     ]
   ],
   "jerez": [
@@ -6767,6 +6881,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-29",
       "Artículo 29. Personal."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "jeringuillas": [

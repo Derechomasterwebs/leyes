@@ -4317,6 +4317,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-20",
       "Artículo 20. Centros en el exterior."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-40",
+      "Artículo 40. Derecho de los colegiados a participar en "
     ]
   ],
   "ostentada": [
@@ -6105,6 +6111,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-19",
       "Artículo 19. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-19",
+      "Artículo 19. Excepciones al cumplimiento de determinado"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
     ]
   ],
   "ostentando": [
@@ -6587,6 +6611,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title4",
+      "art-36",
+      "Artículo 36. Creación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "ostentaria": [
@@ -6977,6 +7019,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-15",
       "Artículo 15. De los diferentes planes de estudios, segú"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-6",
+      "Artículo 6. Tipo de gravamen."
     ]
   ],
   "ostensiblemente": [
@@ -7293,6 +7341,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos sociales."
     ]
   ],
   "ostentados": [
@@ -7471,6 +7525,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-9",
       "Artículo 9. El precio fijo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-218",
+      "Artículo 218. Actividades que impiden o perturban el us"
     ]
   ],
   "ostentare": [
@@ -7697,6 +7757,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-13",
       "Artículo 13. Obligaciones."
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-7",
+      "Artículo 7. Iniciación."
     ]
   ],
   "oscuridad": [
@@ -7845,6 +7911,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento para otorgar las autorizacion"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "ostentaron": [

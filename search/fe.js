@@ -4171,6 +4171,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-10",
       "Artículo 10. Aumento artificial de la graduación alcohó"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "febrero": [
@@ -6475,6 +6481,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantía mínima del salario de los trabajado"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "fenomenos": [
@@ -7035,6 +7053,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-108",
+      "Artículo 108. Objetivos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-114",
+      "Artículo 114. Objetivos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-65",
+      "Artículo 65. Planificación sectorial y cambio climático"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "fechadas": [
@@ -12735,6 +12789,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title1",
+      "art-2",
+      "Artículo 2. Aranceles."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-104",
+      "Artículo 104. Reestructuración del patrimonio empresari"
     ]
   ],
   "ferial": [
@@ -12907,6 +12973,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Excepciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "ferroviarios": [
@@ -16117,6 +16189,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-56",
+      "Artículo 56. Nutrición del suelo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "fermentada": [
@@ -16313,6 +16409,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-18",
       "Artículo 18. Ejecución y puesta en servicio de las inst"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
     ]
   ],
   "feder": [
@@ -17061,6 +17193,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-82",
       "Artículo 82. Aplicación para las Comunidades Autónomas "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "feto": [
@@ -18975,6 +19113,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-55",
       "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-13",
+      "Artículo 13. Jornada electoral."
     ]
   ],
   "ferreas": [
@@ -19139,6 +19283,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-34",
       "Artículo 34. La línea límite de edificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "ferrea": [
@@ -20195,6 +20345,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-33",
       "Artículo 33. Recompensas, cruces, medallas y pensiones "
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
     ]
   ],
   "feminista": [
@@ -22539,6 +22695,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-56",
+      "Artículo 56. Nutrición del suelo."
     ]
   ],
   "ferreteria": [
@@ -23343,6 +23505,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayudas para la organización de festivales "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "fechando": [
@@ -24463,6 +24631,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Diligenciado de los títulos."
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
     ]
   ],
   "fertirrigacion": [
@@ -24489,6 +24669,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-16",
       "Artículo 16. Inversiones elegibles."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
     ]
   ],
   "fetos": [
@@ -25219,6 +25405,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-323",
+      "Artículo 323. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "fertilizadas": [

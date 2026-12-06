@@ -3369,6 +3369,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-45",
       "Artículo 45. Cambios de nombre o dirección del interesa"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-96",
+      "Artículo 96. Reordenación de la propiedad."
     ]
   ],
   "agente": [
@@ -6179,6 +6185,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-208",
+      "Artículo 208. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "agencias": [
@@ -9243,6 +9261,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "agroalimentaria": [
@@ -11411,6 +11441,72 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Prórroga de la homologación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-62",
+      "Artículo 62. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-91",
+      "Artículo 91. Nuevas transformaciones en regadío."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-295",
+      "Artículo 295. Naturaleza y adscripción del Comité Aseso"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-297",
+      "Artículo 297. Funciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-325",
+      "Artículo 325. Destino de los productos sometidos a inmo"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
     ]
   ],
   "agrario": [
@@ -13961,6 +14057,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-14",
+      "Artículo 14. Preservación de recursos genéticos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-517",
+      "Artículo 517. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-519",
+      "Artículo 519. Tarifas."
     ]
   ],
   "agricola": [
@@ -15033,6 +15159,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Alcance."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-146",
+      "Artículo 146. Indivisibilidad de fincas, parcelas y sol"
     ]
   ],
   "agilidad": [
@@ -15479,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-14",
       "Artículo 14. Agilidad en la tramitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "agrupen": [
@@ -16033,6 +16171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-66",
+      "Artículo 66. De la iniciación."
     ]
   ],
   "agoten": [
@@ -16329,6 +16473,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Prohibiciones."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-64",
+      "Artículo 64. Recursos contra los actos de los órganos c"
     ]
   ],
   "agrupaciones": [
@@ -17503,6 +17653,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "agrupacion": [
@@ -19247,6 +19403,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-28",
       "Artículo 28. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-37",
+      "Artículo 37. Establecimiento de un derecho de superfici"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ],
   "agota": [
@@ -19663,6 +19837,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-7",
       "Artículo 7. Recursos."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-7",
+      "Artículo 7. Causas de denegación."
     ]
   ],
   "agrupadas": [
@@ -21723,6 +21903,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Planes Directores de Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-101",
+      "Artículo 101. Ejecución de las obras."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-29",
+      "Artículo 29. Obligaciones de las distribuidoras energét"
     ]
   ],
   "agravamiento": [
@@ -21863,6 +22055,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-49",
       "Artículo 49. Plazo de presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-322",
+      "Artículo 322. Medidas provisionales."
     ]
   ],
   "agrupados": [
@@ -22663,6 +22861,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-37",
       "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-136",
+      "Artículo 136. Deber de conservación de las obras de urb"
     ]
   ],
   "agiles": [
@@ -22785,6 +23007,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-22",
       "Artículo 22. Sistema integrado de información."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de las empresas navieras."
     ]
   ],
   "agregadas": [
@@ -22961,6 +23189,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-29",
       "Artículo 29. Gestión e inspección del Impuesto."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-77",
+      "Artículo 77. Auditorías energéticas en las administraci"
     ]
   ],
   "agilizacion": [
@@ -23089,6 +23323,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-68",
       "Artículo 68. Presupuestos y cuentas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-139",
+      "Artículo 139. Contratación con empresas de asistencia t"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-158",
+      "Artículo 158. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "agrupa": [
@@ -25203,6 +25455,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Exenciones de constitución de garantía fin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-229",
+      "Artículo 229. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "agraria": [
@@ -26253,6 +26523,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "agrupan": [
@@ -28407,6 +28683,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-151",
       "Artículo 151. Clases de faltas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
     ]
   ],
   "agrupado": [
@@ -28675,6 +28957,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-30",
       "Artículo 30. Impugnación de los acuerdos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "agregarla": [
@@ -29357,6 +29651,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "agilizar": [
@@ -29683,6 +29989,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-44",
       "Artículo 44. Medios de gestión corporativa."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-12",
+      "Artículo 12. Envíos de propaganda electoral."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-158",
+      "Artículo 158. Supuestos de aplicación."
     ]
   ],
   "agregaciones": [
@@ -30053,6 +30371,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Contenido básico."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
     ]
   ],
   "agotamiento": [
@@ -30895,6 +31219,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-36",
       "Artículo 36. Agotamiento del derecho de marca."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-11",
+      "Artículo 11. Recursos."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
     ]
   ],
   "agrarios": [
@@ -32111,6 +32447,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-38",
       "Artículo 38. Recursos corporativos."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
     ]
   ],
   "agruparan": [
@@ -32381,6 +32723,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Deber de cooperación."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-10",
+      "Artículo 10. Solicitud y resolución."
     ]
   ],
   "agravado": [
@@ -34147,6 +34495,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "agraviada": [
@@ -35033,6 +35387,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del suelo rural de valor agrícol"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-110",
+      "Artículo 110. Idoneidad de terrenos para el riego."
     ]
   ],
   "agronomicas": [
@@ -35137,6 +35509,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas beneficiosas para la agricultura "
     ]
   ],
   "agronomica": [
@@ -35235,6 +35613,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-94",
+      "Artículo 94. Declaración de interés general."
     ]
   ],
   "agrupadoras": [
@@ -35707,6 +36091,108 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Controversias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-44",
+      "Artículo 44. Objeto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-74",
+      "Artículo 74. Información sobre la calidad de los produc"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-75",
+      "Artículo 75. Desarrollo reglamentario sobre información"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-77",
+      "Artículo 77. Protección del origen o procedencia extrem"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-78",
+      "Artículo 78. Medios de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-79",
+      "Artículo 79. Obligaciones de los operadores en inspecci"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-80",
+      "Artículo 80. Obligaciones de las agrupaciones de produc"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-81",
+      "Artículo 81. Obligaciones en inspecciones o controles a"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios rectores en materia de promoció"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-297",
+      "Artículo 297. Funciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "agrifish": [
@@ -35981,6 +36467,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimientos de resolución de conflictos"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-150",
+      "Artículo 150. Bases Definitivas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-152",
+      "Artículo 152. Aprobación y contenido."
     ]
   ],
   "agotasen": [
@@ -36059,6 +36557,54 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-229",
+      "Artículo 229. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-253",
+      "Artículo 253. Instrumentos de Gestión Forestal."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-266",
+      "Artículo 266. Cambio del uso forestal."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-271-bis",
+      "Artículo 271 bis. Conservación y mejora en los montes p"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-276",
+      "Artículo 276. Consecuencias derivadas de la producción "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "agendas": [
@@ -36115,6 +36661,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de Gestores de Reservas de la Bi"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-22",
+      "Artículo 22. Información y participación ciudadana en e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-35",
+      "Artículo 35. Gases renovables y combustibles alternativ"
     ]
   ],
   "agregando": [
@@ -36269,6 +36827,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito personal y territorial."
+    ],
+    [
+      "BOE-A-1999-10037",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-312",
+      "Artículo 312. Disposiciones generales sobre el procedim"
     ]
   ],
   "age": [
@@ -36695,6 +37265,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones de los planes de mejora."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-48",
+      "Artículo 48. Composición y cuota de votos."
     ]
   ],
   "agropecuarias": [
@@ -36853,6 +37429,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-9",
       "Artículo 9. Incompatibilidad y compatibilidad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición del uso de combustibles fósile"
     ]
   ],
   "agotando": [
@@ -37007,6 +37595,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-54",
       "Artículo 54. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
     ]
   ],
   "agotase": [
@@ -37035,6 +37629,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "articulo-noventa-y-cinco",
       "Artículo noventa y cinco."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-146",
+      "Artículo 146. Indivisibilidad de fincas, parcelas y sol"
     ]
   ],
   "agroindustriales": [
@@ -37259,6 +37859,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "aguilas": [
@@ -38565,6 +39171,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Tipología de las instalaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "agresivas": [
@@ -38689,6 +39301,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title22",
       "art-40-3",
       "Artículo 40. Medidas relativas a las concesiones para u"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "agradables": [
@@ -39081,6 +39699,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-50",
       "Artículo 50. Condicionamientos específicos para los ámb"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
     ]
   ],
   "agravio": [
@@ -39101,6 +39725,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5-2",
       "Artículo 5. Emplazamiento de las estaciones transmisora"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
     ]
   ],
   "agrios": [
@@ -39281,6 +39917,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "agrivoltaicas": [
@@ -40315,6 +40957,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos y temáticas de las actividades fo"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "agarrotamiento": [
@@ -40395,6 +41043,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-229",
+      "Artículo 229. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-266",
+      "Artículo 266. Cambio del uso forestal."
     ]
   ],
   "agravando": [
@@ -40619,6 +41279,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-13",
       "Artículo 13. Acceso y vinculación a otros estudios."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "aga003": [
@@ -40911,6 +41577,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-541",
+      "Artículo 541. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-543",
+      "Artículo 543. Tarifas."
     ]
   ],
   "agostadas": [
@@ -40965,6 +41649,46 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "agrosilvicolas": [
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ]
+  ],
+  "agrometeorologicas": [
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
+    ]
+  ],
+  "agrologicos": [
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ]
+  ],
+  "agudizadas": [
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ]
+  ],
+  "agraciado": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ]
 };

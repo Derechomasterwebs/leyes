@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["fm"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Financiación Internaci"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-1",
+      "Artículo 1. Concurrencia del Reino de España al undécim"
     ]
   ],
   "fmx": [

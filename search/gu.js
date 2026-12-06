@@ -7391,6 +7391,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "guarde": [
@@ -8023,6 +8029,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-247",
+      "Artículo 247. Celebración y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. Prohibición de podas drásticas e indiscrimi"
     ]
   ],
   "guie": [
@@ -10681,6 +10699,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-7",
       "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
     ]
   ],
   "gubernamental": [
@@ -12661,6 +12697,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-8",
+      "Artículo 8. Requisitos generales y normas de conducta."
     ]
   ],
   "guiara": [
@@ -16705,6 +16747,14 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "guardafirmes": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
     ]
   ]
 };

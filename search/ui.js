@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title1",
       "art-7",
       "Artículo 7. Coordinación internacional."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title5",
+      "art-7",
+      "Artículo 7. Medidas de reducción de precios en los serv"
     ]
   ],
   "uimp": [

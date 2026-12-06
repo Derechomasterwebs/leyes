@@ -100,5 +100,13 @@ window.BOE_SEARCH_SHARDS["wi"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "winslow": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
   ]
 };

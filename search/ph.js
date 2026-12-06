@@ -116,5 +116,13 @@ window.BOE_SEARCH_SHARDS["ph"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "photinia": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
   ]
 };

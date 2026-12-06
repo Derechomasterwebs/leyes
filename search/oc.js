@@ -1581,6 +1581,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-181",
+      "Artículo 181. Investigación, recuperación posesoria, de"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-330",
+      "Artículo 330. Tarifa."
     ]
   ],
   "oceanografia": [
@@ -3537,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Aparatos sometidos a inventario."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-114",
+      "Artículo 114. Tarifa."
     ]
   ],
   "octubre": [
@@ -5041,6 +5065,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-13",
       "Artículo 13. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestad de desahucio administrativo."
     ]
   ],
   "ocasion": [
@@ -6665,6 +6701,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Inviolabilidad de los envíos postales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-24",
+      "Artículo 24. Exclusión del Censo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-32",
+      "Artículo 32. Visado de los contratos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "ocupada": [
@@ -7267,6 +7333,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-208",
+      "Artículo 208. Restablecimiento de intrusiones de titula"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-92",
+      "Artículo 92. Ocupación directa para la obtención de ter"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-8",
+      "Artículo 8. Destino."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-119",
+      "Artículo 119. Tarifas."
     ]
   ],
   "ocasione": [
@@ -8145,6 +8247,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-105",
       "Artículo 105. Gastos de asistencia."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-219",
+      "Artículo 219. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
     ]
   ],
   "ocupabilidad": [
@@ -10373,6 +10499,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de uso de vivienda militar."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-43",
+      "Artículo 43. De la explotación provisional de las tierr"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-8",
+      "Artículo 8. Destino."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-357",
+      "Artículo 357. Tarifas."
     ]
   ],
   "octies": [
@@ -10687,6 +10843,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-bis",
+      "Artículo 167 bis. Registro de entidades privadas colabo"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-octies",
+      "Artículo 167 octies. Cancelación de la inscripción en e"
     ]
   ],
   "ocupados": [
@@ -13057,6 +13225,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
     ]
   ],
   "ocupe": [
@@ -14375,6 +14549,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "ochenta": [
@@ -15615,6 +15795,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "ocurra": [
@@ -20165,6 +20357,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-32",
+      "Artículo 32. Resolución anticipada de contratos."
     ]
   ],
   "ocupando": [
@@ -20719,6 +20917,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-38",
       "Artículo 38. Asignación de puestos de trabajo a determi"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "oculten": [
@@ -23173,6 +23389,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-25",
       "Artículo 25. Normas particulares de la zona de dominio "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-209",
+      "Artículo 209. Recuperación de oficio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-178",
+      "Artículo 178. Disposición de los bienes de los patrimon"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-29",
+      "Artículo 29. Arrendamiento de bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "ocde": [
@@ -24003,6 +24255,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-445",
       "Artículo 445. Vicios ocultos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "ocasionalmente": [
@@ -24287,6 +24545,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "octiesdecies": [
@@ -24935,6 +25199,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-71",
       "Artículo 71. Modificación de la Ley 34/1998, de 7 de oc"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-18",
+      "Artículo 18. Derechos del cliente y/o usuario."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-24",
+      "Artículo 24. Exclusión del Censo."
     ]
   ],
   "ocasionan": [
@@ -24955,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Revalorización de las pensiones del sistem"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "ocupare": [
@@ -26081,6 +26363,84 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Anotaciones relativas a la ocupación de pu"
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-42",
+      "Artículo 42. Del destino de los bienes no ocupados por "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-99",
+      "Artículo 99. Requisitos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-120",
+      "Artículo 120. Ejecución de la urbanización en el sistem"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-ter",
+      "Artículo 42 ter. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-50",
+      "Artículo 50. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-26",
+      "Artículo 26. Responsables subsidiarios."
     ]
   ],
   "ocasionadas": [
@@ -26245,6 +26605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
     ]
   ],
   "ocasionada": [
@@ -26691,6 +27057,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-20",
       "Artículo 20. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "ocultando": [
@@ -26911,6 +27283,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-82",
+      "Artículo 82. Ejercicio de las funciones inspectoras."
     ]
   ],
   "ocurrira": [
@@ -27669,6 +28047,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantías de la oferta."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-227",
+      "Artículo 227. Autorizaciones para el acondicionamiento,"
     ]
   ],
   "ocupaba": [
@@ -28303,6 +28687,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-10",
       "Artículo 10. Sistemas registradores de datos de la trav"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-7",
+      "Artículo 7. Conservación de la información."
     ]
   ],
   "octanaje": [
@@ -28613,6 +29009,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-29",
       "Artículo 29. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
     ]
   ],
   "ocasionara": [
@@ -28963,6 +29377,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "ochoa": [
@@ -30843,6 +31263,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de determinación de la línea"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "oct": [
@@ -30907,6 +31333,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-9",
       "Artículo 9. Toma de posesión, duración de los cargos y "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-62",
+      "Artículo 62. Ocupación de cargos vacantes durante un ma"
     ]
   ],
   "ocuparla": [
@@ -30927,6 +31359,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "occurring": [
@@ -31431,6 +31869,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-244",
       "Artículo 244. Cooptación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-108",
+      "Artículo 108. Desarrollo del sistema de compensación."
     ]
   ],
   "ocultasen": [
@@ -31647,6 +32091,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "ocupables": [

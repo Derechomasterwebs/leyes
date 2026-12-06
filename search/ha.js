@@ -17573,6 +17573,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Pruebas oficiales de buques construidos en"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-32",
+      "Artículo 32. Incompatibilidades para el desempeño de ca"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "haciendo": [
@@ -23895,6 +23907,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-155",
+      "Artículo 155. Fincas de titularidad desconocida."
     ]
   ],
   "habilitadas": [
@@ -26421,6 +26445,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "habitadas": [
@@ -26537,6 +26597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Condiciones mínimas de las explotaciones ap"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
     ]
   ],
   "habilitantes": [
@@ -28191,6 +28257,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimientos de resolución de conflictos"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-232",
+      "Artículo 232. Competencias de la Administración local e"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-193",
+      "Artículo 193. Medida cautelar de suspensión de actos de"
     ]
   ],
   "hardware": [
@@ -30949,6 +31039,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 17/1993, de 23 de d"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "habilita": [
@@ -32269,6 +32365,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "art-71",
       "Artículo 71. De la condición para ser elegibles."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-336",
+      "Artículo 336. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-ter",
+      "Artículo 50 ter. Causas de ineficacia sobrevenida y sus"
     ]
   ],
   "habil": [
@@ -33911,6 +34025,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-16",
+      "Artículo 16. Espacios abiertos."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-35",
+      "Artículo 35. Enajenación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-84",
+      "Artículo 84. Participación ciudadana."
     ]
   ],
   "hacersele": [
@@ -34269,6 +34413,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-cuarto",
       "Artículo cuarto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-37",
+      "Artículo 37. Transmisión mortis causa."
     ]
   ],
   "habituales": [
@@ -37355,6 +37505,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-12",
       "Artículo 12. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-135",
+      "Artículo 135. Recepción de las obras de urbanización."
     ]
   ],
   "habidas": [
@@ -37821,6 +37977,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-44",
       "Artículo 44. Procedimiento Sancionador."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "habitantes": [
@@ -41429,6 +41591,78 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-3",
+      "Artículo 3. Cabinas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a ofrecer en el arrendamiento "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-ter",
+      "Artículo 42 ter. Indicios de no habitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quater",
+      "Artículo 42 quáter. Obligaciones y contenido de la info"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-sexies",
+      "Artículo 42 sexies. Registro de Viviendas Deshabitadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-59",
+      "Artículo 59. Funciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-72",
+      "Artículo 72. Medidas en relación con viviendas deshabit"
     ]
   ],
   "habilitarse": [
@@ -41581,6 +41815,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-29",
+      "Artículo 29. Reservas en alquiler."
     ]
   ],
   "habitaciones": [
@@ -41709,6 +41949,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-8",
+      "Artículo 8. Destino."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a ofrecer en el arrendamiento "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
     ]
   ],
   "haciendas": [
@@ -43207,6 +43477,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-13",
       "Artículo 13. Efectos sobre las órdenes de transferencia"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "hallarse": [
@@ -44651,6 +44939,114 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-74-ter",
       "Artículo 74 ter. Condiciones de la pesca-turismo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-168",
+      "Artículo 168. Deber de conservación y rehabilitación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-169",
+      "Artículo 169. Inspección periódica de edificios y const"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-13",
+      "Artículo 13. Programa de intermediación pública para el"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-78",
+      "Artículo 78. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-79",
+      "Artículo 79. Información de acceso público."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-392",
+      "Artículo 392. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-393",
+      "Artículo 393. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-394",
+      "Artículo 394. Tarifas."
     ]
   ],
   "habilitara": [
@@ -46239,6 +46635,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-44",
+      "Artículo 44. Publicidad de las sanciones."
     ]
   ],
   "hacerlas": [
@@ -46397,6 +46799,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-13",
+      "Artículo 13. Reparación e indemnización de los daños."
     ]
   ],
   "habersela": [
@@ -47845,6 +48253,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-20",
+      "Artículo 20. Información periódica."
     ]
   ],
   "habida": [
@@ -49079,6 +49493,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-56",
+      "Artículo 56. De las clases de órganos administrativos."
     ]
   ],
   "hayanse": [
@@ -49281,6 +49701,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "harinas": [
@@ -49735,6 +50167,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-8",
+      "Artículo 8. Destino."
     ]
   ],
   "habiendolos": [
@@ -50111,6 +50549,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-129",
+      "Artículo 129. Liquidación de la actuación en el sistema"
     ]
   ],
   "habria": [
@@ -50971,6 +51415,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-32",
       "Artículo 32. Construcción en el extranjero de buques de"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "habitante": [
@@ -51351,6 +51801,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-220",
+      "Artículo 220. Tarifa."
     ]
   ],
   "hallada": [
@@ -52805,6 +53261,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Percepción de las dotaciones de los Fondos "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25-ter",
+      "Artículo 25 ter. Distribución de las viviendas por rese"
     ]
   ],
   "habilitaba": [
@@ -53213,6 +53675,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción de la lectura."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-23",
+      "Artículo 23. Educación sobre cambio climático y transic"
     ]
   ],
   "habeas": [
@@ -54527,6 +55001,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
     ]
   ],
   "habiten": [
@@ -54655,6 +55135,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-21",
       "Artículo 21. Condiciones particulares de las actuacione"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen de adjudicación de las viviendas mi"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos específicos de acceso a viviend"
     ]
   ],
   "hacerla": [
@@ -55071,6 +55563,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title3",
+      "art-26",
+      "Artículo 26. De las deliberaciones."
     ]
   ],
   "hablantes": [
@@ -55357,6 +55855,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "haberlas": [
@@ -56111,6 +56615,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Real Decreto-ley 11/2020, "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
     ]
   ],
   "habilitare": [
@@ -57243,6 +57753,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-267",
+      "Artículo 267. Modificación de la cubierta vegetal."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
     ]
   ],
   "hac": [
@@ -57525,6 +58047,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad normativa. Regulación del tráfico"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
     ]
   ],
   "habilitarla": [
@@ -58041,6 +58569,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
     ]
   ],
   "habitarlas": [
@@ -58759,6 +59293,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Fijación de objetivos de calidad acústica."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "habitaculos": [
@@ -59841,6 +60381,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-18",
       "Artículo 18. Elecciones de los miembros."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
     ]
   ],
   "hablare": [
@@ -60203,6 +60749,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-98",
       "Artículo 98. Del apresamiento o retención de buques y e"
+    ]
+  ],
+  "habilitaraa": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ]
+  ],
+  "habilitarapara": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-77",
+      "Artículo 77. Delegación intersubjetiva de competencias."
+    ]
+  ],
+  "habrade": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
     ]
   ]
 };

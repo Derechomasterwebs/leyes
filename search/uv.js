@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
     ]
   ],
   "uva": [
@@ -549,6 +555,24 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito."
     ]
   ],
   "uve": [

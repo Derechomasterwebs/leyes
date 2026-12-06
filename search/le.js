@@ -361,6 +361,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-segundo-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo segundo. Modificación del texto refundido de l"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-72",
+      "Artículo 72. Suspensión cautelar."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-77",
+      "Artículo 77. Protección del origen o procedencia extrem"
     ]
   ],
   "lecho": [
@@ -3327,6 +3345,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-21",
       "Artículo 21. Secretario del Consejo."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-55",
+      "Artículo 55. Del Presidente."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-13",
+      "Artículo 13. De las atribuciones como Presidente de la "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-150",
+      "Artículo 150. Procedimiento, aprobación y eficacia."
     ]
   ],
   "legales": [
@@ -11595,6 +11637,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-72",
       "Artículo 72. Requisitos"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "legible": [
@@ -13803,6 +13851,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-212",
+      "Artículo 212. Deslinde."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-42",
+      "Artículo 42. Bienes litigiosos."
     ]
   ],
   "lenguaje": [
@@ -16097,6 +16157,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuación profesional del registrador."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-157",
+      "Artículo 157. Régimen y efectos de las declaraciones re"
     ]
   ],
   "lesiona": [
@@ -16153,6 +16219,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Responsabilidad de los prestadores de serv"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-213",
+      "Artículo 213. Parcelación en suelo no urbanizable de pr"
     ]
   ],
   "lesionados": [
@@ -16413,6 +16485,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "legitimados": [
@@ -19421,6 +19499,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Procedimiento de incorporación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyectos técnicos de ejecución material."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-205",
+      "Artículo 205. Personas responsables."
     ]
   ],
   "legitimacion": [
@@ -22855,6 +22945,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-13",
       "Artículo 13. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-48",
+      "Artículo 48. De los instrumentos de colaboración."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-6",
+      "Artículo 6. Relaciones de cooperación y colaboración."
     ]
   ],
   "legislativas": [
@@ -24161,6 +24275,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title3",
+      "art-23",
+      "Artículo 23. De las atribuciones."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-44",
+      "Artículo 44. De la delegación legislativa."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-87",
+      "Artículo 87. Obligaciones de los operadores."
     ]
   ],
   "legislador": [
@@ -25511,6 +25643,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-34",
       "Artículo 34. Comisión de Protección de Obtenciones Vege"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-96",
+      "Artículo 96. De la declaración de lesividad de actos an"
     ]
   ],
   "legados": [
@@ -26499,6 +26643,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-112",
+      "Artículo 112. Responsabilidad e incompatibilidad."
     ]
   ],
   "lenguas": [
@@ -29979,6 +30129,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-18",
       "Artículo 18. Actuaciones del organismo notificado."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-57",
+      "Artículo 57. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-70",
+      "Artículo 70. Medidas cautelares."
     ]
   ],
   "leve": [
@@ -32013,6 +32175,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos previos y solicitud."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-5",
+      "Artículo 5. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-34",
+      "Artículo 34. Funciones de los cargos de la Junta de Gob"
     ]
   ],
   "lege": [
@@ -32185,6 +32359,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
     ]
   ],
   "levantarse": [
@@ -32563,6 +32743,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-37",
       "Artículo 37. Aprovechamientos maderables y leñosos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-195",
+      "Artículo 195. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "legitimado": [
@@ -33225,6 +33417,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-15",
       "Artículo 15. Persistencia en la utilización de cláusula"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-78",
+      "Artículo 78. Ordenación pormenorizada."
     ]
   ],
   "leyendas": [
@@ -33317,6 +33515,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-102",
       "Artículo 102. Modificación de la Ley 42/1994, de 30 de "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "legumbres": [
@@ -38691,6 +38901,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-37",
+      "Artículo 37. Preterición, supervivencia y supervenienci"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-45",
+      "Artículo 45. Definición y sucesión contractual."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-74",
+      "Artículo 74. Concepto."
     ]
   ],
   "lesionen": [
@@ -38963,6 +39197,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-21",
       "Artículo 21. Vulneración de los derechos del obtentor."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-62",
+      "Artículo 62. Nulidad y anulabilidad de los actos de los"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "legitime": [
@@ -39013,6 +39259,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-156",
       "Artículo 156. Persona interpuesta."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-121",
+      "Artículo 121. Causas que permiten la exclusión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-94",
+      "Artículo 94. Expropiación de los terrenos destinados pa"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-199",
+      "Artículo 199. Revisión de licencias u órdenes de ejecuc"
     ]
   ],
   "legado": [
@@ -39585,6 +39855,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-14",
+      "Artículo 14. Modos de adquisición."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-71",
+      "Artículo 71. Capacidad de la persona instituida."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-72",
+      "Artículo 72. Pactos con transmisión actual."
     ]
   ],
   "lectivo": [
@@ -40011,6 +40299,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-22",
       "Artículo 22. Presidente del Colegio."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas provisionales previas a la apertur"
     ]
   ],
   "legalizada": [
@@ -40097,6 +40403,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-80",
       "Artículo 80. Medidas de intervención."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-267",
+      "Artículo 267. Modificación de la cubierta vegetal."
     ]
   ],
   "leerse": [
@@ -40233,6 +40545,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Reglas adicionales sobre su composición y "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "leido": [
@@ -40579,6 +40897,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-92",
+      "Artículo 92. Ocupación directa para la obtención de ter"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-135",
+      "Artículo 135. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
     ]
   ],
   "legatarios": [
@@ -42187,6 +42523,72 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-336",
+      "Artículo 336. Infracciones leves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-193",
+      "Artículo 193. Medida cautelar de suspensión de actos de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-194",
+      "Artículo 194. Legalización de actos de edificación o us"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-195",
+      "Artículo 195. Actos de edificación o uso del suelo ya f"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-218",
+      "Artículo 218. Actividades que impiden o perturban el us"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-229",
+      "Artículo 229. Obras y usos realizados sin la cobertura "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-474",
+      "Artículo 474. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-476",
+      "Artículo 476. Tarifas."
     ]
   ],
   "leon": [
@@ -43283,6 +43685,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Tramitación."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-96",
+      "Artículo 96. De la declaración de lesividad de actos an"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
     ]
   ],
   "lento": [
@@ -43607,6 +44027,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Patrimonio y recursos económicos."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-18",
+      "Artículo 18. Derechos del cliente y/o usuario."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
     ]
   ],
   "legitiman": [
@@ -44123,6 +44555,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-73",
+      "Artículo 73. Pactos sin transmisión actual."
     ]
   ],
   "leidas": [
@@ -44651,6 +45089,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "ler": [
@@ -44945,6 +45395,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "lenosas": [
@@ -45243,6 +45699,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Características y presentación de los preci"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-59",
+      "Artículo 59. Registro de la huella de carbono de produc"
     ]
   ],
   "lenguajes": [
@@ -45365,6 +45839,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "lecto": [
@@ -45803,6 +46283,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y funciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
     ]
   ],
   "leidos": [
@@ -45945,6 +46431,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-15",
       "Artículo 15. Utilización de los derechos de ayuda."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Régimen de ejecución de los actos prev"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-150",
+      "Artículo 150. Procedimiento, aprobación y eficacia."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-38",
+      "Artículo 38. Efectos de la aprobación."
     ]
   ],
   "lejano": [
@@ -46165,6 +46669,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-76",
       "Artículo 76. Funciones del Secretario."
+    ],
+    [
+      "BOE-A-1999-7857",
+      "title1",
+      "art-4",
+      "Artículo 4. Modalidades de control."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
     ]
   ],
   "leader": [
@@ -46537,6 +47059,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title20",
       "art-452",
       "Artículo 452."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "levanto": [
@@ -46829,6 +47357,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-336",
+      "Artículo 336. Infracciones leves."
     ]
   ],
   "legalizables": [
@@ -46875,6 +47409,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-337",
       "Artículo 337. Libros de sucursales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
     ]
   ],
   "levantes": [
@@ -47483,6 +48023,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-54",
+      "Artículo 54. Deber general de colaboración en la defens"
     ]
   ],
   "lema": [
@@ -47953,6 +48505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14-2",
       "Artículo 14. Calderas de recuperación de lejías negras."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "lejia": [
@@ -48065,6 +48623,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-88",
       "Artículo 88. Toma de posesión."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title8",
+      "art-14",
+      "Artículo 14. Importación."
     ]
   ],
   "legitimar": [
@@ -48121,6 +48685,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-32",
       "Artículo 32. Atribuciones del Decano-Presidente."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-107",
+      "Artículo 107. Procedimiento para la aceptación de la in"
     ]
   ],
   "legitimando": [
@@ -48161,6 +48755,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-53",
       "Artículo 53. Nivel de protección."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-septies",
+      "Artículo 167 septies. Suspensión de la autorización de "
     ]
   ],
   "leonardo": [
@@ -48559,6 +49159,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-58",
       "Artículo 58. Potestad de desahucio."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestad de desahucio administrativo."
     ]
   ],
   "legionaria": [
@@ -48781,6 +49387,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-13",
+      "Artículo 13. Jornada electoral."
     ]
   ],
   "lera": [
@@ -48933,6 +49545,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-43",
       "Artículo 43. Depósito del programa."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "legitimante": [
@@ -48967,6 +49597,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-28",
       "Artículo 28. Tipos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-25",
+      "Artículo 25. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-200",
+      "Artículo 200. Actos de edificación y uso del suelo en v"
     ]
   ],
   "legitimador": [
@@ -48975,6 +49629,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-55",
       "Artículo 55. Actos nulos de pleno derecho."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-120",
+      "Artículo 120. Ejecución de la urbanización en el sistem"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-148",
+      "Artículo 148. Órgano competente y procedimiento."
     ]
   ],
   "leales": [
@@ -49549,6 +50215,90 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusulas adicionales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-26",
+      "Artículo 26. Novación y mutuo disenso en caso de premor"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-37",
+      "Artículo 37. Preterición, supervivencia y supervenienci"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-38",
+      "Artículo 38. Concepto, tipología y caracteres esenciale"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-45",
+      "Artículo 45. Definición y sucesión contractual."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-bis",
+      "Artículo 50 bis. La definición de los futuros derechos "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-ter",
+      "Artículo 50 ter. Causas de ineficacia sobrevenida y sus"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quinquies",
+      "Artículo 50 quinquies. Efectos de la definición entre c"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-sexies",
+      "Artículo 50 sexies. Definición de los futuros derechos "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-74",
+      "Artículo 74. Concepto."
     ]
   ],
   "legarse": [
@@ -49589,6 +50339,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificación del Código Civil en materia d"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-74",
+      "Artículo 74. Concepto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-75",
+      "Artículo 75. Capacidad."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-76",
+      "Artículo 76. Concepto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-79",
+      "Artículo 79. Concepto."
     ]
   ],
   "legarla": [
@@ -49799,6 +50579,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-37",
       "Artículo 37. Aprovechamientos maderables y leñosos."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "leguminosa": [
@@ -50937,6 +51723,86 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-15",
       "Artículo 15. Persistencia en la utilización de cláusula"
+    ]
+  ],
+  "legitimarael": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-73",
+      "Artículo 73. Incumplimiento de las obligaciones."
+    ]
+  ],
+  "legitimaran": [
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-153",
+      "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ]
+  ],
+  "legitimasen": [
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
+    ]
+  ],
+  "legitimarlos": [
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-229",
+      "Artículo 229. Obras y usos realizados sin la cobertura "
+    ]
+  ],
+  "leguina": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-396",
+      "Artículo 396. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-398",
+      "Artículo 398. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
+    ]
+  ],
+  "legitimaria": [
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-78",
+      "Artículo 78. Efectos del finiquito o renuncia."
+    ]
+  ],
+  "legataria": [
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ]
 };

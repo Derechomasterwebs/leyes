@@ -1587,6 +1587,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ],
   "piensos": [
@@ -3461,6 +3479,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-17",
       "Artículo 17. Creación de unidades o centros mixtos y as"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-93",
+      "Artículo 93. Liquidación de concesiones y autorizacione"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido de los pactos sucesorios."
     ]
   ],
   "piden": [
@@ -3821,6 +3851,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-68",
+      "Artículo 68. Exenciones objetivas."
     ]
   ],
   "pignoraticios": [
@@ -4051,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-sexto-modalidades-de-operaciones-de-garantia-y-obli",
       "Artículo sexto. Modalidades de operaciones de garantía "
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
     ]
   ],
   "pidiendole": [
@@ -4427,6 +4469,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Pérdida de la condición de colegiado."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-8",
+      "Artículo 8. Pérdida de la condición de colegiado."
     ]
   ],
   "pignoracion": [
@@ -4999,6 +5047,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "pintados": [
@@ -6787,6 +6847,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
     ]
   ],
   "piedra": [
@@ -6879,6 +6951,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
     ]
   ],
   "piezometros": [
@@ -7171,6 +7249,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-93",
       "Artículo 93. Aplicación del Fondo de Garantía del Siste"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva climática en los presupuestos."
     ]
   ],
   "piscinas": [
@@ -9327,6 +9411,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Libro de Depósito de Condiciones Generales"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-224",
+      "Artículo 224. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-41",
+      "Artículo 41. Contenido del contrato de compraventa y ar"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "pilas": [
@@ -10845,6 +10959,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
     ]
   ],
   "pii": [
@@ -11153,6 +11273,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pipa": [
@@ -11347,6 +11473,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-22",
+      "Artículo 22. Procedimiento de información al público."
     ]
   ],
   "pico": [
@@ -11403,6 +11535,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
     ]
   ],
   "pilar": [
@@ -11949,6 +12087,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-170",
+      "Artículo 170. Definición."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-262",
+      "Artículo 262. Usos autorizables en los montes de domini"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-283",
+      "Artículo 283. Incentivos económicos en montes."
     ]
   ],
   "pignorado": [
@@ -12205,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
     ]
   ],
   "pintado": [
@@ -12735,6 +12909,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title3",
+      "art-7",
+      "Artículo 7. Exclusiones."
     ]
   ],
   "pignorarlas": [
@@ -13275,6 +13455,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-13",
       "Artículo 13. Derivados cárnicos marinado-adobados."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "picada": [
@@ -15241,6 +15427,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ],
   "piezometro": [
@@ -15431,6 +15623,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-34",
+      "Artículo 34. Dendroenergía."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "piezometrica": [
@@ -15765,6 +15975,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "pistolas": [
@@ -17275,6 +17491,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de espectadores y asistentes."
     ]
   ],
   "pilotaje": [
@@ -17319,6 +17541,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 48/1960, de 21 de ju"
     ]
   ],
   "pizarras": [
@@ -17469,6 +17697,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "piton": [
@@ -17781,6 +18015,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "pistola": [
@@ -18139,6 +18379,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-61",
       "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
     ]
   ],
   "pinto": [
@@ -18687,6 +18933,26 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "pitiusa": [
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido de los pactos sucesorios."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-60",
+      "Artículo 60. Personas instituidas."
     ]
   ]
 };

@@ -214,5 +214,13 @@ window.BOE_SEARCH_SHARDS["aa"] = {
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
     ]
+  ],
+  "aarhus": [
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-22",
+      "Artículo 22. Información y participación ciudadana en e"
+    ]
   ]
 };

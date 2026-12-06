@@ -409,6 +409,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de las empresas navieras."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "razon": [
@@ -6515,6 +6527,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Clubes de razas y asociaciones de criadore"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-202",
+      "Artículo 202. Fines."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
     ]
   ],
   "raza": [
@@ -12665,6 +12695,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-21",
       "Artículo 21. De la presentación y proclamación de candi"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones posteriores a la remisión."
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamientos."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-7",
+      "Artículo 7. Causas de denegación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-33",
+      "Artículo 33. Potestad de planeamiento."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisición a título oneroso de bienes inm"
     ]
   ],
   "racionalizacion": [
@@ -14993,6 +15053,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Expedición del Suplemento Europeo al Título"
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de inscripción."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quater",
+      "Artículo 42 quáter. Obligaciones y contenido de la info"
     ]
   ],
   "ratificados": [
@@ -15697,6 +15787,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 17/1993, de 23 de d"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-310",
+      "Artículo 310. Hecho imponible."
     ]
   ],
   "razonablemente": [
@@ -17875,6 +17971,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Efectos de la incomparecencia de las Comisi"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-41",
+      "Artículo 41. Extinción de la responsabilidad disciplina"
     ]
   ],
   "ratificar": [
@@ -18359,6 +18461,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Estiércoles: valor agronómico y aplicación"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-11",
+      "Artículo 11. Libertad de ordenación de pastos, hierbas "
     ]
   ],
   "radiodifusion": [
@@ -20789,6 +20897,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
     ]
   ],
   "racismo": [
@@ -21253,6 +21367,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-37",
       "Artículo 37. Reglas específicas para la graduación de l"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
     ]
   ],
   "racional": [
@@ -23561,6 +23699,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-42",
+      "Artículo 42. Medidas provisionales previas a la apertur"
     ]
   ],
   "ratificase": [
@@ -24427,6 +24571,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-5",
+      "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
     ]
   ],
   "razonadamente": [
@@ -24777,6 +24933,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Duración de las comisiones de servicio."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-11",
+      "Artículo 11. Planes de Gestión."
     ]
   ],
   "ratio": [
@@ -25415,6 +25583,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Módulo económico de distribución de fondos"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-123",
+      "Artículo 123. Normas excepcionales de utilización de re"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-77",
+      "Artículo 77. Auditorías energéticas en las administraci"
     ]
   ],
   "ratios": [
@@ -25585,6 +25765,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Servicios de Prevención."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
     ]
   ],
   "rangos": [
@@ -26369,6 +26555,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "racionalizar": [
@@ -26557,6 +26761,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-60",
       "Artículo 60. Modernización y reconversión."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-82",
+      "Artículo 82. De los medios informáticos y telemáticos."
     ]
   ],
   "ramos": [
@@ -27793,6 +28009,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "razonamiento": [
@@ -29987,6 +30209,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-15",
       "Artículo 15. Medidas a adoptar por el maquinista o cual"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "racionales": [
@@ -30673,6 +30901,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
     ]
   ],
   "razonar": [
@@ -30773,6 +31007,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-63",
       "Artículo 63. Pruebas de control de conocimientos sobre "
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-7",
+      "Artículo 7. Actuaciones posteriores a la remisión."
     ]
   ],
   "racionalidad": [
@@ -31063,6 +31303,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-12",
       "Artículo 12. Principios generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "radica": [
@@ -32011,6 +32263,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-55",
+      "Artículo 55. Catálogos de bienes y espacios protegidos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-230",
+      "Artículo 230. Hecho imponible."
     ]
   ],
   "radicara": [
@@ -32277,6 +32541,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-6",
       "Artículo 6. Locales y medios materiales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-44",
+      "Artículo 44. Naturaleza."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "radioelectrico": [
@@ -35617,6 +35893,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-247",
+      "Artículo 247. Celebración y perfeccionamiento."
     ]
   ],
   "razone": [
@@ -38653,6 +38935,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad de los aspe"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
     ]
   ],
   "rastreo": [
@@ -38831,6 +39125,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
     ]
   ],
   "railes": [
@@ -39327,6 +39627,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Espacios situados en diferentes niveles."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-6",
+      "Artículo 6. Excepciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
     ]
   ],
   "radiofarmaceuticas": [
@@ -40383,6 +40713,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-25",
       "Artículo 25. Normativa aplicable y exacción del Impuest"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
     ]
   ],
   "radioavisos": [
@@ -41373,6 +41709,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Urbanización de frentes de parcela."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-53",
+      "Artículo 53. Función y límites."
     ]
   ],
   "ratificandolo": [
@@ -41847,6 +42201,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-50",
       "Artículo 50. La Asamblea de la Demarcación territorial."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-43",
+      "Artículo 43. Medidas provisionales inmediatas."
     ]
   ],
   "raspadura": [
@@ -45615,6 +45975,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad de los aspe"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "rastreos": [
@@ -46281,6 +46647,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de integración de los espacios pr"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-12",
+      "Artículo 12. Multas."
     ]
   ],
   "radicase": [
@@ -48507,6 +48879,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Equipos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-278",
+      "Artículo 278. Hecho imponible."
     ]
   ],
   "raimundo": [
@@ -48553,6 +48937,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
     ]
   ],
   "ramaje": [
@@ -49653,6 +50043,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-16",
       "Artículo 16. Archivo de la documentación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-278",
+      "Artículo 278. Hecho imponible."
     ]
   ],
   "razonaran": [
@@ -50133,6 +50535,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "rasve": [
@@ -50853,6 +51261,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos y aceptación del equipamiento."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-278",
+      "Artículo 278. Hecho imponible."
     ]
   ],
   "radioterapeuticas": [
@@ -51733,6 +52147,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones del Impuesto sobre el Valor Añad"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
     ]
   ],
   "radiomaritimos": [
@@ -51749,6 +52169,46 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-13",
       "Artículo 13. Programa de control de calidad de los aspe"
+    ]
+  ],
+  "radiomensaje": [
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
+    ]
+  ],
+  "rayas": [
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-3",
+      "Artículo 3. Emblema oficial y bandera."
+    ]
+  ],
+  "ralos": [
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-267",
+      "Artículo 267. Modificación de la cubierta vegetal."
+    ]
+  ],
+  "ramifica": [
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "ramirez": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-396",
+      "Artículo 396. Hecho imponible."
     ]
   ]
 };

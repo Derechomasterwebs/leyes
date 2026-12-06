@@ -2393,6 +2393,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos de la Entidad."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-68",
+      "Artículo 68. Afectación tácita."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-11",
+      "Artículo 11. Concepto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades dispositivas del donante."
     ]
   ],
   "lugares": [
@@ -4369,6 +4399,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-46",
       "Artículo 46. Salidas de fin de semana."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "lucrativos": [
@@ -5465,6 +5501,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. La Delegación del Gobierno para la Violenci"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-31",
+      "Artículo 31. Naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-69",
+      "Artículo 69. Adaptación en materia de salud y sectores "
     ]
   ],
   "lugano": [
@@ -5835,6 +5889,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Régimen de las actuaciones de dotación"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "lubricantes": [
@@ -6899,6 +6977,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-10",
       "Artículo 10. Prescripciones de seguridad suplementarias"
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-33",
+      "Artículo 33. Potestad de planeamiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "lucrativas": [
@@ -7099,6 +7207,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-22",
       "Artículo 22. Tratamiento en el Impuesto sobre la Renta "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "luminica": [
@@ -7125,6 +7239,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-7-1985-de-2-de-abril",
       "Artículo primero. Modificación de la Ley 7/1985, de 2 d"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "lucrativamente": [
@@ -7697,6 +7817,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "luminiscencia": [
@@ -7757,6 +7889,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-7",
       "Artículo 7. Niveles de iluminación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "ludica": [
@@ -7937,6 +8075,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lucros": [
@@ -8433,6 +8577,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-8",
       "Artículo 8. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. Prohibición de podas drásticas e indiscrimi"
     ]
   ],
   "luto": [
@@ -9201,6 +9351,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "luminaria": [
@@ -9343,6 +9499,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "ludotecas": [
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ]
 };

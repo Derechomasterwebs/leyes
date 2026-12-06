@@ -6813,6 +6813,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-8",
       "Artículo 8. Contenido de los modelos normalizados de so"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los proyectos de reglamento"
     ]
   ],
   "futuro": [
@@ -23015,6 +23021,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-221",
+      "Artículo 221. Cruce de vías pecuarias con redes de comu"
     ]
   ],
   "fundamentada": [
@@ -23287,6 +23299,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-227",
+      "Artículo 227. Autorizaciones para el acondicionamiento,"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
     ]
   ],
   "fundamento": [
@@ -25541,6 +25565,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-31",
       "Artículo 31. Moción de censura."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-64",
+      "Artículo 64. Reprobación."
     ]
   ],
   "funcionalmente": [
@@ -27497,6 +27527,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencias de funcionamiento."
     ]
   ],
   "fundacion": [
@@ -32557,6 +32599,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
     ]
   ],
   "fumando": [
@@ -33139,6 +33187,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones leves."
     ]
   ],
   "funiculares": [
@@ -33341,6 +33407,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-66",
       "Artículo 66. Funciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-45",
+      "Artículo 45. Cesiones gratuitas del uso de bienes inmue"
     ]
   ],
   "funcionara": [
@@ -34075,6 +34153,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios básicos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-183",
+      "Artículo 183. Registro administrativo de bienes sujetos"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-189",
+      "Artículo 189. Observatorio de precios inmobiliarios."
     ]
   ],
   "fuesen": [
@@ -35201,6 +35291,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-14",
       "Artículo 14. Procedimiento a seguir para el inicio de l"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-236",
+      "Artículo 236. Permutas y exclusión parcial en montes de"
     ]
   ],
   "funciona": [
@@ -35991,6 +36087,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-11",
+      "Artículo 11. Solicitudes de autorización."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-338",
+      "Artículo 338. Exenciones."
     ]
   ],
   "fundar": [
@@ -36305,6 +36413,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Capacidad para fundar."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
     ]
   ],
   "funcionaria": [
@@ -37805,6 +37925,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-17",
       "Artículo 17. Subdirección General de Evaluación y Fomen"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-222",
+      "Artículo 222. Uso común prioritario."
     ]
   ],
   "funde": [
@@ -38485,6 +38611,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-65",
+      "Artículo 65. Censura."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-148",
+      "Artículo 148. Investigación de la propiedad."
     ]
   ],
   "fundadamente": [
@@ -39209,6 +39353,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Ejecutividad e impugnabilidad de acuerdos "
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-122",
+      "Artículo 122. Liberación de la expropiación."
     ]
   ],
   "fundacionales": [
@@ -39633,6 +39789,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-21",
       "Artículo 21. Aceptación de la fusión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-294",
+      "Artículo 294. Escisión, fusión y extinción de las organ"
     ]
   ],
   "fundados": [
@@ -41317,6 +41479,84 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-142",
+      "Artículo 142. Finalidad y plazo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-183",
+      "Artículo 183. Traspasos de titularidad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-32",
+      "Artículo 32. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-95",
+      "Artículo 95. Ejecución de las redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-149",
+      "Artículo 149. Objeto."
     ]
   ],
   "fundamentara": [
@@ -41481,6 +41721,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-37",
       "Artículo 37. Acciones, hechos o servicios recompensados"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-80",
+      "Artículo 80. De los principios de colaboración, auxilio"
     ]
   ],
   "funerales": [
@@ -41869,6 +42115,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-56",
       "Artículo 56. Recursos económicos."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-5",
+      "Artículo 5. Inscripción."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-7",
+      "Artículo 7. Ventajas de los fundadores."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos sociales."
     ]
   ],
   "fundicion": [
@@ -43515,6 +43785,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Propuestas de concesión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-209",
+      "Artículo 209. Recuperación de oficio."
     ]
   ],
   "fundamentadas": [
@@ -43643,6 +43919,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title15",
       "art-519",
       "Artículo 519. Derecho a completar el orden del día y a "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-15",
+      "Artículo 15. Formación continuada."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-226",
+      "Artículo 226. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
     ]
   ],
   "fundamentarlo": [
@@ -43809,6 +44103,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-103",
+      "Artículo 103. Del fin de la vía administrativa."
     ]
   ],
   "funcionarias": [
@@ -44785,6 +45091,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-10",
       "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title3",
+      "art-6",
+      "Artículo 6. Obligatoriedad de colegiación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-62",
+      "Artículo 62. De los servicios, secciones y negociados."
     ]
   ],
   "fundarse": [
@@ -45859,6 +46177,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencias de funcionamiento."
     ]
   ],
   "funerarias": [
@@ -47921,6 +48245,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-48",
       "Artículo 48. Interceptación de las comunicaciones y med"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-49",
+      "Artículo 49. Documentación."
     ]
   ],
   "fundara": [
@@ -48365,6 +48695,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
     ]
   ],
   "fuertes": [
@@ -48535,6 +48871,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
     ]
   ],
   "fugas": [
@@ -49155,6 +49497,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "fungible": [
@@ -49421,6 +49769,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-26",
       "Artículo 26. Inventario."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title7",
+      "art-120",
+      "Artículo 120. Del régimen patrimonial."
     ]
   ],
   "fumadoras": [
@@ -50041,6 +50395,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-338",
+      "Artículo 338. Exenciones."
     ]
   ],
   "fusione": [
@@ -52381,6 +52741,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-140",
       "Artículo 140. Seguridad del producto."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "fundan": [
@@ -52825,6 +53197,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-60",
       "Artículo 60. Terminación sin declaración de responsabil"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-ter",
+      "Artículo 42 ter. Indicios de no habitación."
     ]
   ],
   "fua": [
@@ -52983,6 +53361,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-objeto-y-ambito-de-aplicacion",
       "Artículo único. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "fugaren": [
@@ -53435,6 +53819,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "fundamentandose": [
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
     ]
   ]
 };

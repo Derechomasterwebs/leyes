@@ -7055,6 +7055,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-28",
       "Artículo 28. Pólizas, reglamentos de prestaciones, base"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-77",
+      "Artículo 77. Protección del origen o procedencia extrem"
     ]
   ],
   "garantizara": [
@@ -11343,6 +11349,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Órganos de coordinación y participación de"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-20",
+      "Artículo 20. Información periódica."
     ]
   ],
   "garantizando": [
@@ -25839,6 +25851,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección del suelo rural de valor agrícol"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
     ]
   ],
   "garantes": [
@@ -26009,6 +26033,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-24-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 24/1988, de 28"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
     ]
   ],
   "gaciones": [
@@ -26563,6 +26593,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "gasoleos": [
@@ -27027,6 +27063,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "garajes": [
@@ -27311,6 +27353,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "galvanicos": [
@@ -27351,6 +27405,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido y formalización documental del P"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "gabinete": [
@@ -28483,6 +28549,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-68",
+      "Artículo 68. Exenciones objetivas."
     ]
   ],
   "gaseosas": [
@@ -29705,6 +29801,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. La lengua castellana y el resto del patrimo"
+    ],
+    [
+      "BOE-A-1999-7857",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-1999-7857",
+      "title1",
+      "art-2",
+      "Artículo 2. De la competencia que se transfiere."
     ]
   ],
   "gallegos": [
@@ -29881,6 +29989,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-14",
       "Artículo 14. Ámbito científico y tecnológico."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title3",
+      "art-30",
+      "Artículo 30. De los Gabinetes."
     ]
   ],
   "garantista": [
@@ -31459,6 +31579,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-222",
+      "Artículo 222. Uso común prioritario."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-225",
+      "Artículo 225. Prohibiciones."
     ]
   ],
   "garantizarlo": [
@@ -31805,6 +31937,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos que deben cumplir los vagones ci"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "gasoleo": [
@@ -32431,6 +32569,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Cooperativas agrarias."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistemas térmicos de los edificios de uso "
     ]
   ],
   "gaseoso": [
@@ -33781,6 +33925,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-10",
       "Artículo 10. Gestor del sistema."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
     ]
   ],
   "galvanica": [
@@ -35781,6 +35931,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
     ]
   ],
   "gaseros": [
@@ -37517,6 +37673,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "gasteropodos": [
@@ -37921,6 +38083,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-10",
       "Artículo 10. Competencias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-47",
+      "Artículo 47. Competencias."
     ]
   ],
   "gargantillo": [
@@ -37991,6 +38159,22 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-35",
       "Artículo 35. Adaptación de los compromisos por pensione"
+    ]
+  ],
+  "gasificadas": [
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ]
+  ],
+  "gasisticas": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
     ]
   ]
 };

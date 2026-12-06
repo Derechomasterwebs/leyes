@@ -16091,6 +16091,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Denominación social."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
     ]
   ],
   "alimentaria": [
@@ -17497,6 +17503,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Inicio de la ejecución."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "almacen": [
@@ -19589,6 +19601,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Habilitación a la imposición de nuevas obl"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-14",
+      "Artículo 14. Inspección y control."
     ]
   ],
   "aleatorio": [
@@ -23795,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title9",
+      "art-133",
+      "Artículo 133. De la responsabilidad patrimonial."
     ]
   ],
   "alternativa": [
@@ -27343,6 +27367,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-5",
+      "Artículo 5. Navegación sin seguro."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-111",
+      "Artículo 111. Requisitos."
     ]
   ],
   "alegada": [
@@ -28517,6 +28559,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-187",
+      "Artículo 187. Modificación y revisión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-67",
+      "Artículo 67. Disposiciones comunes a cualquier alteraci"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "alegarse": [
@@ -28699,6 +28777,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-33",
       "Artículo 33. Motivos de oposición y legitimación para o"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
     ]
   ],
   "alegacion": [
@@ -29687,6 +29777,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-30",
+      "Artículo 30. Programas oficiales de vigilancia, control"
     ]
   ],
   "alteren": [
@@ -30565,6 +30661,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-226",
+      "Artículo 226. Ocupaciones temporales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-219",
+      "Artículo 219. Alteración o defraudación objetiva del us"
     ]
   ],
   "alcanzados": [
@@ -32003,6 +32123,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Instalación y puesta en servicio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-171",
+      "Artículo 171. Situación legal de ruina."
     ]
   ],
   "alterara": [
@@ -33629,6 +33755,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de las distintas situaciones proces"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-202",
+      "Artículo 202. Consecuencias legales de las infracciones"
     ]
   ],
   "alzada": [
@@ -35283,6 +35427,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-293",
+      "Artículo 293. Lugar de realización del hecho imponible."
     ]
   ],
   "almacenaran": [
@@ -39297,6 +39459,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-13",
       "Artículo 13. Plan Nacional de descontaminación y elimin"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones sobre los usos del suelo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-72",
+      "Artículo 72. Obligaciones y movilización de recursos de"
     ]
   ],
   "alijen": [
@@ -43035,6 +43209,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación de la disposi"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "alcaldesa": [
@@ -44693,6 +44873,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56-bis",
+      "Artículo 56 bis."
     ]
   ],
   "alterado": [
@@ -45079,6 +45265,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-60",
       "Artículo 60. Régimen de habilitación."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
     ]
   ],
   "alentara": [
@@ -45415,6 +45607,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-24",
       "Artículo 24. Premios a la calidad e innovación en la ge"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-72",
+      "Artículo 72. Obligaciones y movilización de recursos de"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "alicuota": [
@@ -45675,6 +45879,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-6",
       "Artículo 6. Sistemas públicos de gestión."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-19",
+      "Artículo 19. Excepciones al cumplimiento de determinado"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "alternativamente": [
@@ -47109,6 +47331,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-63",
       "Artículo 63. Prueba de uso en las solicitudes de nulida"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "alusiones": [
@@ -48839,6 +49067,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-18",
       "Artículo 18. Cesión a las empresas distribuidoras de lo"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "alzado": [
@@ -49821,6 +50055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "alzando": [
@@ -50197,6 +50437,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-41",
       "Artículo 41. Acciones civiles que puede ejercitar el ti"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-8",
+      "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-321",
+      "Artículo 321. Tramitación del procedimiento simplificad"
     ]
   ],
   "alzara": [
@@ -50759,6 +51011,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "alimentario": [
@@ -51547,6 +51805,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines de la ley."
     ]
   ],
   "alquileres": [
@@ -51747,6 +52023,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Pólizas con recargo obligatorio a favor del"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-13",
+      "Artículo 13. Programa de intermediación pública para el"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-98",
+      "Artículo 98. Contención de precios en las zonas de merc"
     ]
   ],
   "alcanzasen": [
@@ -51949,6 +52243,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
     ]
   ],
   "alojada": [
@@ -53757,6 +54057,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-12",
+      "Artículo 12. Comunicación de participaciones significat"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-168",
+      "Artículo 168. Deber de conservación y rehabilitación."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "alojamiento": [
@@ -57367,6 +57685,42 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Aplicación y solicitud de la exención de l"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-30",
+      "Artículo 30. Protección del menor."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-25",
+      "Artículo 25. Protección del Menor."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "albumina": [
@@ -58785,6 +59139,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-140",
       "Artículo 140. Vacantes en los Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
     ]
   ],
   "aliviar": [
@@ -59667,6 +60027,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Adiestramiento."
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-quinto-regimen",
+      "Artículo quinto. Régimen."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
     ]
   ],
   "alimento": [
@@ -60137,6 +60521,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-55",
+      "Artículo 55. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-76",
+      "Artículo 76. Menciones obligatorias adicionales de cali"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "alhajas": [
@@ -64335,6 +64743,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-12",
+      "Artículo 12. Comunicación de participaciones significat"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-145",
+      "Artículo 145. Depósito previo."
     ]
   ],
   "alegasen": [
@@ -66145,6 +66565,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-133",
+      "Artículo 133. Comisiones locales de concentración parce"
     ]
   ],
   "alterados": [
@@ -66291,6 +66717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "alcaldias": [
@@ -67345,6 +67777,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Instalaciones de alumbrado exterior."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
     ]
   ],
   "alcantarillado": [
@@ -67713,6 +68175,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
     ]
   ],
   "alzar": [
@@ -71097,6 +71565,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los proyectos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "alegare": [
@@ -71611,6 +72085,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Restricciones a las medidas obligatorias."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "almagro": [
@@ -71837,6 +72317,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Resoluciones judiciales."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen excepcional."
     ]
   ],
   "aludidos": [
@@ -72091,6 +72577,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-5",
+      "Artículo 5. Resolución."
     ]
   ],
   "aludidas": [
@@ -72455,6 +72947,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-35",
       "Artículo 35. Medidas cautelares."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
     ]
   ],
   "alzo": [
@@ -73749,6 +74253,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-65",
       "Artículo 65. Impuesto sobre productos intermedios."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-5",
+      "Artículo 5. Información obligatoria del etiquetado"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
     ]
   ],
   "alquitranes": [
@@ -74699,6 +75227,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-39",
+      "Artículo 39. Enajenación de bienes muebles."
     ]
   ],
   "allanare": [
@@ -74897,6 +75431,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbanística municipal e instrum"
     ]
   ],
   "alienables": [
@@ -75271,6 +75811,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-77",
+      "Artículo 77. Auditorías energéticas en las administraci"
     ]
   ],
   "alquitran": [
@@ -75483,6 +76035,78 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Responsabilidades."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title4",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-5",
+      "Artículo 5. Información obligatoria del etiquetado"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-12",
+      "Artículo 12. Lote."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-13",
+      "Artículo 13. País de origen."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-422",
+      "Artículo 422. Hecho imponible."
     ]
   ],
   "albergar": [
@@ -75809,6 +76433,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-96",
+      "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-81",
+      "Artículo 81. Creación del Registro General de Viviendas"
     ]
   ],
   "alimentarias": [
@@ -76525,6 +77167,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-89",
+      "Artículo 89. Principios rectores en materia de promoció"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-289",
+      "Artículo 289. Tarifas."
     ]
   ],
   "alineacion": [
@@ -76623,6 +77277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas de prevención contra la electrocuci"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-14",
+      "Artículo 14. Herramientas para el análisis y la impleme"
     ]
   ],
   "aledanos": [
@@ -77903,6 +78563,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-79",
       "Artículo 79. Fondos de inversión cotizados y SICAV índi"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos de gobernanza."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "alternandola": [
@@ -79545,6 +80217,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-53",
+      "Artículo 53. Función y límites."
     ]
   ],
   "alfabeto": [
@@ -79879,6 +80569,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-13",
       "Artículo 13. Índice de profesionales."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
     ]
   ],
   "albacea": [
@@ -79983,6 +80679,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-187",
       "Artículo 187."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de las sustituciones y otras in"
     ]
   ],
   "alegorica": [
@@ -80409,6 +81111,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "almadraba": [
@@ -81729,6 +82437,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Sorteo para las reservas generales."
     ]
   ],
   "alojadas": [
@@ -81915,6 +82629,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-23",
       "Artículo 23. Separación voluntaria."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-76",
+      "Artículo 76. Inventario y huella de carbono."
     ]
   ],
   "alienacion": [
@@ -82089,6 +82809,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-12",
       "Artículo 12. Procedimiento de inspección y control."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "alfanumerica": [
@@ -83011,6 +83737,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Informes durante la ejecución."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-18",
+      "Artículo 18. Destrucción de grabaciones."
     ]
   ],
   "aladas": [
@@ -83719,6 +84451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Listas de votación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "alzamientos": [
@@ -83933,6 +84671,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-90",
       "Artículo 90. Participaciones sociales y acciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-116",
+      "Artículo 116. Adquisición a título oneroso de títulos r"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-117",
+      "Artículo 117. Enajenación a título oneroso de títulos r"
     ]
   ],
   "algoritmica": [
@@ -84287,6 +85037,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Laboratorios asociados y depositarios de pa"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "alternar": [
@@ -84347,6 +85103,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Oficinas para la evaluación de las tecnolog"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-40",
+      "Artículo 40. Eficiencia energética en la edificación."
     ]
   ],
   "alrededores": [
@@ -84801,6 +85563,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-46",
+      "Artículo 46. Efectos de la aprobación."
     ]
   ],
   "albergue": [
@@ -86873,6 +87641,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-34",
       "Artículo 34. Normativa aplicable y exacción del impuest"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-257",
+      "Artículo 257. Aprovechamientos forestales."
     ]
   ],
   "almidon": [
@@ -86947,6 +87721,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Prácticas prohibidas."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "almacenista": [
@@ -87039,6 +87819,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitudes, plazos y documentación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-139",
+      "Artículo 139. Tarifas."
     ]
   ],
   "aluminios": [
@@ -87487,6 +88279,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Determinación inicial de las pensiones no "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-14",
+      "Artículo 14. Programas para la juventud."
     ]
   ],
   "aleado": [
@@ -88255,6 +89053,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-25",
       "Artículo 25. Grupos y subgrupos en la clasificación de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "alimentaran": [
@@ -88563,6 +89367,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Publicidad de la calificación de las pelícu"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-14",
+      "Artículo 14. Programas para la juventud."
     ]
   ],
   "alineada": [
@@ -88613,6 +89423,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-57",
+      "Artículo 57. Mitigación en el sector residuos."
     ]
   ],
   "alentar": [
@@ -89251,6 +90067,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
     ]
   ],
   "alterarla": [
@@ -89759,6 +90581,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-80",
       "Artículo 80. Subvención para financiar prestaciones bás"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
     ]
   ],
   "alcedo": [
@@ -91461,6 +92289,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-16",
       "Artículo 16. Instalaciones interiores o receptoras."
+    ],
+    [
+      "BOE-A-1999-5161",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "alelado": [
@@ -91995,6 +92829,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
     ]
   ],
   "almanaque": [
@@ -93423,6 +94263,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Compensaciones por tala de arbolado."
     ]
   ],
   "alergizante": [
@@ -93621,6 +94467,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-13",
       "Artículo 13. Uso de los cementos."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "alquilaran": [
@@ -94383,6 +95235,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-11",
       "Artículo 11. Principios rectores y objetivos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-56",
+      "Artículo 56. Nutrición del suelo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "alinea": [
@@ -94515,6 +95379,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-283",
+      "Artículo 283. Incentivos económicos en montes."
     ]
   ],
   "allegada": [
@@ -94591,6 +95461,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-6-2",
       "Artículo 6. Condiciones de almacenamiento."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "alogenica": [
@@ -96091,6 +96967,22 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ]
+  ],
+  "alejaran": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ]
+  ],
+  "alcalinizacion": [
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-114",
+      "Artículo 114. Objetivos."
     ]
   ]
 };

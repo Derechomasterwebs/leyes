@@ -561,6 +561,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-58",
       "Artículo 58. Procedimientos operativos."
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-1",
+      "Artículo 1. Concurrencia del Reino de España al undécim"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-2",
+      "Artículo 2. Adhesión de España a los nuevos acuerdos pa"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-3",
+      "Artículo 3. Ratificación por el Reino de España de la c"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "girar": [
@@ -731,6 +755,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de las declaraciones respo"
     ]
   ],
   "giros": [
@@ -1167,6 +1197,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-17",
       "Artículo 17. Naturaleza, funciones y supervisión."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-394",
+      "Artículo 394. Tarifas."
     ]
   ],
   "girada": [
@@ -1187,6 +1223,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-169",
+      "Artículo 169. Devengo y pago."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-400",
+      "Artículo 400. Devengo y pago."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-545",
+      "Artículo 545. Devengo y pago."
     ]
   ],
   "girando": [

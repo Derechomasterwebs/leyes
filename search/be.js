@@ -5627,6 +5627,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-14",
       "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-3",
+      "Artículo 3. Área de influencia económica."
     ]
   ],
   "beneficioso": [
@@ -5719,6 +5731,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "bellas": [
@@ -6213,6 +6231,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-2",
+      "Artículo 2. Composición del Patronato."
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
     ]
   ],
   "beneficas": [
@@ -6545,6 +6575,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-325",
+      "Artículo 325. Destino de los productos sometidos a inmo"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-28",
+      "Artículo 28. Cuantía."
     ]
   ],
   "benefico": [
@@ -6739,6 +6781,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-9",
       "Artículo 9. Retribución."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-178",
+      "Artículo 178. Disposición de los bienes de los patrimon"
     ]
   ],
   "becas": [
@@ -8285,6 +8333,60 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación de la Ley 25/1998, de 13 de j"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-83",
+      "Artículo 83. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-8",
+      "Artículo 8. Concepto."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-13",
+      "Artículo 13. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-26",
+      "Artículo 26. Responsables subsidiarios."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-58",
+      "Artículo 58. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-109",
+      "Artículo 109. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-162",
+      "Artículo 162. Repercusión."
     ]
   ],
   "bebidas": [
@@ -9393,6 +9495,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de usuario de los servicios postal"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-19",
+      "Artículo 19. Definición."
     ]
   ],
   "beneficiarse": [
@@ -10813,6 +10921,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-14-bis",
       "Artículo 14 bis. Transmisión de los vehículos que se ha"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-149",
+      "Artículo 149. Bases provisionales."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
     ]
   ],
   "beneficencia": [
@@ -11267,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "belico": [
@@ -11767,6 +11893,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-32",
       "Artículo 32. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "benefician": [
@@ -12035,6 +12167,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos temporales."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "beber": [
@@ -12261,6 +12399,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas de apoyo en el ámbito de la partic"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-138",
+      "Artículo 138. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-105",
+      "Artículo 105. Sujetos pasivos."
     ]
   ],
   "beneficiadas": [
@@ -12359,6 +12509,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-22-1988-de-28-de-jul",
       "Artículo primero. Modificación de la Ley 22/1988, de 28"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-15",
+      "Artículo 15. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-196",
+      "Artículo 196. Sujetos pasivos."
     ]
   ],
   "benefactores": [
@@ -13677,6 +13839,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-27",
       "Artículo 27. Asistentes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-49",
+      "Artículo 49. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-41",
+      "Artículo 41. Sanciones."
     ]
   ],
   "beneficiosas": [
@@ -13823,6 +13997,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-8",
+      "Artículo 8. Prácticas beneficiosas para la agricultura "
     ]
   ],
   "belleza": [
@@ -14497,6 +14677,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "beneficiase": [
@@ -15353,6 +15539,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-11",
       "Artículo 11. Control y gestión de accesos y de ventas d"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "benissanet": [
@@ -15539,6 +15731,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "becerros": [

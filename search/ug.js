@@ -177,6 +177,18 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-32",
+      "Artículo 32. Prohibición del uso de combustibles fósile"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-523",
+      "Artículo 523. Tarifa."
     ]
   ],
   "ugms": [

@@ -211,6 +211,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-15",
+      "Artículo 15. Certámenes de ganado selecto."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-29",
+      "Artículo 29. Arrendamiento de bienes inmuebles."
     ]
   ],
   "ceuta": [
@@ -4379,6 +4391,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-112",
       "Artículo 112. Modificación de la Ley 3/2001, de 26 de m"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-89",
+      "Artículo 89. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-222",
+      "Artículo 222. Datos de población."
     ]
   ],
   "cesion": [
@@ -10669,6 +10699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-22",
       "Artículo 22. Dictamen de conciliación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "certificado": [
@@ -13285,6 +13321,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Régimen de contabilidad y control."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-5",
+      "Artículo 5. Infraestructuras de gestión centralizada."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistemas térmicos de los edificios de uso "
     ]
   ],
   "cerdas": [
@@ -18259,6 +18307,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
     ]
   ],
   "certificara": [
@@ -18765,6 +18825,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento para el ejercicio del derecho"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-330",
+      "Artículo 330. Tarifa."
     ]
   ],
   "certificar": [
@@ -25593,6 +25659,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 29/1987, de 18 de di"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-44",
+      "Artículo 44. Cesión gratuita de la propiedad de bienes "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-28",
+      "Artículo 28. Baremo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-541",
+      "Artículo 541. Hecho imponible."
     ]
   ],
   "celeridad": [
@@ -26273,6 +26357,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-16",
+      "Artículo 16. Instrumentos de aseguramiento de las renta"
     ]
   ],
   "cesionaria": [
@@ -26665,6 +26755,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-91",
       "Artículo 91. Entidades reaseguradoras domiciliadas en o"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-174",
+      "Artículo 174. Bienes integrantes de los patrimonios púb"
     ]
   ],
   "cedente": [
@@ -30541,6 +30637,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. Nombramiento y cese de sus miembros."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-30",
+      "Artículo 30. Coordinación, actas y acuerdos."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de la Junta de Gobierno."
     ]
   ],
   "cerradas": [
@@ -30963,6 +31077,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Deducción para el fomento del uso de las nu"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-42",
+      "Artículo 42. Presentación de candidaturas y proclamació"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-66",
+      "Artículo 66. Normativa aplicable."
     ]
   ],
   "cerrado": [
@@ -33201,6 +33327,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-10",
       "Artículo 10. Nombramiento y cese de sus miembros."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-70",
+      "Artículo 70. Inasistencia a las reuniones de los órgano"
     ]
   ],
   "cesado": [
@@ -34381,6 +34513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
     ]
   ],
   "cesionarias": [
@@ -35195,6 +35333,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "articulo-sexto-atribuciones-de-las-audiencias-provinciales",
       "Artículo sexto. Atribuciones de las Audiencias Provinci"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "celebra": [
@@ -38137,6 +38293,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Período de conservación de los datos."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-15",
+      "Artículo 15. Del cese."
     ]
   ],
   "cedido": [
@@ -39617,6 +39785,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
     ]
   ],
   "certificaran": [
@@ -42429,6 +42609,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Exposición y donación de los trabajos de l"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-96",
+      "Artículo 96. Cesión de la participación de la comunidad"
     ]
   ],
   "ceder": [
@@ -44331,6 +44517,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-20",
+      "Artículo 20. Censo de solicitantes de vivienda protegid"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-76",
+      "Artículo 76. Objetivos y fines."
     ]
   ],
   "centralizacion": [
@@ -45021,6 +45219,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición temporal y requisitos aplicables "
     ]
   ],
   "cedulas": [
@@ -45431,6 +45635,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-40",
       "Artículo 40. Entrega de las Reales Cédulas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-64",
+      "Artículo 64. Efectos de la entrada en vigor de los Plan"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-79",
+      "Artículo 79. Información de acceso público."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-393",
+      "Artículo 393. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-394",
+      "Artículo 394. Tarifas."
     ]
   ],
   "cedula": [
@@ -46129,6 +46363,60 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-13",
+      "Artículo 13. Programa de intermediación pública para el"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-78",
+      "Artículo 78. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-79",
+      "Artículo 79. Información de acceso público."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-392",
+      "Artículo 392. Hecho imponible."
     ]
   ],
   "cesen": [
@@ -46833,6 +47121,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Alcance de las actividades inspectoras."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-14",
+      "Artículo 14. Causas de incapacidad e inhabilitación."
     ]
   ],
   "cerramientos": [
@@ -47153,6 +47447,48 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-27",
+      "Artículo 27. Requisitos de la actividad ganadera."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-283",
+      "Artículo 283. Incentivos económicos en montes."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "cerveza": [
@@ -48983,6 +49319,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones relativas a los análisis quími"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-58",
+      "Artículo 58. Cálculo de la huella de carbono y planes d"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-312",
+      "Artículo 312. Tarifas."
     ]
   ],
   "cesionarios": [
@@ -49345,6 +49693,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitantes y condiciones de acceso a la "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title3",
+      "art-41",
+      "Artículo 41. Solicitantes y condiciones de acceso a la "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-44",
+      "Artículo 44. Cesión gratuita de la propiedad de bienes "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-45",
+      "Artículo 45. Cesiones gratuitas del uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-94",
+      "Artículo 94. Derecho de adquisición preferente."
     ]
   ],
   "cedan": [
@@ -49581,6 +49959,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Suministro de información por los sujetos o"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-174",
+      "Artículo 174. Bienes integrantes de los patrimonios púb"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-28",
+      "Artículo 28. Adjudicación y dación en pago de bienes y "
     ]
   ],
   "cero": [
@@ -51377,6 +51767,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales."
     ]
   ],
   "centesima": [
@@ -52461,6 +52857,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-51",
+      "Artículo 51. Elecciones para la constitución de Junta R"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-70",
+      "Artículo 70. Procedimiento de votación, escrutinio y pr"
     ]
   ],
   "censal": [
@@ -54899,6 +55313,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación de la Ley 39/1988, de 28 de d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
     ]
   ],
   "cesaren": [
@@ -55155,6 +55581,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-16",
+      "Artículo 16. Aplazamiento de la restitución."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-148",
+      "Artículo 148. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-150",
+      "Artículo 150. Procedimiento, aprobación y eficacia."
     ]
   ],
   "cesaron": [
@@ -55851,6 +56295,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Anotaciones provisionales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
     ]
   ],
   "censales": [
@@ -56417,6 +56867,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos de los trabajadores."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-33",
+      "Artículo 33. Composición de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title4",
+      "art-38",
+      "Artículo 38. Del cese."
     ]
   ],
   "centralizara": [
@@ -57469,6 +57931,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Solicitud del ejercicio del derecho de sufr"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-50",
+      "Artículo 50. Del contenido de los Convenios de colabora"
     ]
   ],
   "cerebrales": [
@@ -57859,6 +58333,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Contratos y compromisos de transformación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-96",
+      "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
     ]
   ],
   "cercanas": [
@@ -58709,6 +59207,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-47",
       "Artículo 47. Trabajos de extinción."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-350",
+      "Artículo 350. Infracciones."
     ]
   ],
   "centimetros": [
@@ -59179,6 +59683,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-14",
+      "Artículo 14. Pequeños envases."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-9",
+      "Artículo 9. Medidas fitosanitarias en las zonas que no "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "cervezas": [
@@ -59883,6 +60423,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitaciones en el uso de aparatos con PCB."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de la Junta de Gobierno."
     ]
   ],
   "cercarlo": [
@@ -60315,6 +60861,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Contraseñas de tipo."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
     ]
   ],
   "celestes": [
@@ -62283,6 +62835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Registros."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "cesadas": [
@@ -62735,6 +63293,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-22",
       "Artículo 22. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-13",
+      "Artículo 13. Reparación e indemnización de los daños."
     ]
   ],
   "cederlas": [
@@ -63433,6 +64003,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-3",
       "Artículo 3. Definiciones de plantas de vivero."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-267",
+      "Artículo 267. Modificación de la cubierta vegetal."
     ]
   ],
   "centra": [
@@ -64123,6 +64699,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Entrega de envíos postales en entornos esp"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
     ]
   ],
   "cerqueros": [
@@ -66645,6 +67227,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-47",
       "Artículo 47. Designación de Delegados."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "certificante": [
@@ -67055,6 +67649,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-80",
       "Artículo 80. Subvenciones a las Entidades locales por s"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-22",
+      "Artículo 22. Permanencia en el Censo."
     ]
   ],
   "cerradura": [
@@ -67469,6 +68075,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-226",
+      "Artículo 226. Ocupaciones temporales."
     ]
   ],
   "cenira": [
@@ -69095,6 +69707,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "cercioraran": [
@@ -69839,6 +70457,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-48",
       "Artículo 48. Confección y liquidación de presupuestos d"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-79",
+      "Artículo 79. Ejecución presupuestaria y control de cuen"
     ]
   ],
   "cecina": [
@@ -70615,6 +71239,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-39",
       "Artículo 39. Informe de las cuentas anuales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-65",
+      "Artículo 65. Censura."
     ]
   ],
   "cetareas": [
@@ -70771,6 +71401,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ],
   "cementado": [
@@ -72163,6 +72799,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "centilitros": [
@@ -72171,6 +72819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Inscripciones y marcado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "cetaceo": [
@@ -72601,6 +73255,40 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Facultades del grupo nacional de acompañam"
+    ]
+  ],
+  "celebrantes": [
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
+    ]
+  ],
+  "ceic": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-283",
+      "Artículo 283. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-284",
+      "Artículo 284. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-285",
+      "Artículo 285. Tarifas."
     ]
   ]
 };

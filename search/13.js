@@ -144,5 +144,13 @@ window.BOE_SEARCH_SHARDS["13"] = {
       "art-27",
       "Artículo 27. Paternidad, incapacidad temporal y extinci"
     ]
+  ],
+  "135cm": [
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-cuarto-superficie-maxima-y-tipos",
+      "Artículo cuarto. Superficie máxima y tipos."
+    ]
   ]
 };

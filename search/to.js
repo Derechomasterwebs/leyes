@@ -439,6 +439,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-16",
       "Artículo 16. Funciones de la Presidencia de la Entidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-67",
+      "Artículo 67. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-29",
+      "Artículo 29. Fijación o modificación de las cuantías."
     ]
   ],
   "totalidad": [
@@ -3573,6 +3585,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-105",
       "Artículo 105. Clases."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "totalmente": [
@@ -5871,6 +5895,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Morfotipo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
     ]
   ],
   "torax": [
@@ -6777,6 +6807,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-327",
+      "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "totalizara": [
@@ -13803,6 +13851,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-29",
       "Artículo 29. Creación de Escalas en el Instituto de Tox"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title4",
+      "art-4",
+      "Artículo 4. Condiciones previas para la producción y co"
     ]
   ],
   "toponimos": [
@@ -14761,6 +14815,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimientos para las exploraciones con r"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "toman": [
@@ -17249,6 +17309,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-17",
+      "Artículo 17. Prohibiciones de adquisición de acciones."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
     ]
   ],
   "tomen": [
@@ -17965,6 +18055,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Facultades del grupo de inspección de la O"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-26",
+      "Artículo 26. Constitución y funciones del Consejo Gener"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-153",
+      "Artículo 153. Toma de posesión."
     ]
   ],
   "toxicomanos": [
@@ -19773,6 +19875,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistema de información sanitaria."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title4",
+      "art-4",
+      "Artículo 4. Condiciones previas para la producción y co"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "toxicologicas": [
@@ -20665,6 +20779,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-206",
+      "Artículo 206. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "toponimia": [
@@ -20861,6 +20987,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-47",
+      "Artículo 47. Función de los planes parciales."
     ]
   ],
   "topograficas": [
@@ -20983,6 +21115,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-69",
+      "Artículo 69. Modificación de los Planes de Ordenación U"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-36",
+      "Artículo 36. Determinaciones."
     ]
   ],
   "torneo": [
@@ -21859,6 +22003,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title7",
+      "art-12",
+      "Artículo 12. Almacenamiento, transporte y venta."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "totalizacion": [
@@ -23061,6 +23229,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Actividades comerciales en la vía pública."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "tomarlo": [
@@ -23703,6 +23877,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "tolerancias": [
@@ -24275,6 +24455,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-35",
       "Artículo 35. Inscripción de bienes culturales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-212",
+      "Artículo 212. Deslinde."
     ]
   ],
   "tolerar": [
@@ -24337,6 +24523,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-36",
       "Artículo 36. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "torre": [
@@ -25311,6 +25503,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-56",
       "Artículo 56. Cantidades máximas permitidas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-48",
+      "Artículo 48. Responsables."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-34",
+      "Artículo 34. Responsables."
     ]
   ],
   "tomate": [
@@ -26131,6 +26335,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "totalizadas": [
@@ -26237,6 +26453,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-25",
       "Artículo 25. Normas generales en los actos militares."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
     ]
   ],
   "totalizado": [
@@ -26921,6 +27143,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-37",
       "Artículo 37. Otros tributos sobre el juego."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "torremolinos": [
@@ -27025,6 +27253,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-6",
+      "Artículo 6. Reconocimientos."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios de inspección."
     ]
   ],
   "torrelavega": [
@@ -28987,6 +29245,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "torilero": [
@@ -29971,6 +30247,28 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "tolerantes": [
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ]
+  ],
+  "torreta": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-119",
+      "Artículo 119. Tarifas."
     ]
   ]
 };

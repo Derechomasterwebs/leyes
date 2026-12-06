@@ -6389,6 +6389,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-33",
       "Artículo 33. Plazo para la decisión del Gobierno."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "tareas": [
@@ -7967,6 +7973,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
     ]
   ],
   "tarde": [
@@ -9309,6 +9321,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de autorización administrati"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-66",
+      "Artículo 66. Afectación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-68",
+      "Artículo 68. Afectación tácita."
     ]
   ],
   "tablon": [
@@ -10393,6 +10423,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación del Estatuto de los Trabajado"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-137",
+      "Artículo 137. Comunicación de actuaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-212",
+      "Artículo 212. Deslinde."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
     ]
   ],
   "tasacion": [
@@ -12489,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-48",
+      "Artículo 48. Transición al vehículo eléctrico o cero em"
     ]
   ],
   "tabaquica": [
@@ -17207,6 +17261,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 16/1979, de 2 de oct"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "tanques": [
@@ -19921,6 +19981,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Compensaciones por tala de arbolado."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-6-bis",
+      "Artículo 6 bis. Protección del arbolado afectado por ob"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "tampones": [
@@ -20573,6 +20669,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-4",
+      "Artículo 4. Competencias autonómicas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
     ]
   ],
   "tarjeta": [
@@ -22453,6 +22603,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-61",
       "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
     ]
   ],
   "tara": [
@@ -24301,6 +24463,144 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title5",
+      "art-24",
+      "Artículo 24. Derecho de tanteo y retracto sobre instala"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-231",
+      "Artículo 231. Competencias de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividad de intervención en el uso del sue"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-133",
+      "Artículo 133. Efectos de la delimitación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-175",
+      "Artículo 175. Reserva de terrenos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-182",
+      "Artículo 182. Bienes sujetos a derechos de tanteo y ret"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-183",
+      "Artículo 183. Registro administrativo de bienes sujetos"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-184",
+      "Artículo 184. Notificación al registro administrativo d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-185",
+      "Artículo 185. Caducidad de los efectos del ejercicio de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-186",
+      "Artículo 186. Tanteo y retracto ejercidos sobre transmi"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-187",
+      "Artículo 187. Destino de los bienes adquiridos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-189",
+      "Artículo 189. Observatorio de precios inmobiliarios."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido y documentos de las propuestas d"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-104",
+      "Artículo 104. Reestructuración del patrimonio empresari"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-6",
+      "Artículo 6. Plazo administrativo para la resolución de "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-45",
+      "Artículo 45. Comunicación de las transmisiones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-46",
+      "Artículo 46. Elevación a escritura Pública e inscripció"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-50",
+      "Artículo 50. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "tangible": [
@@ -24945,6 +25245,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title17",
       "art-2-13",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "taxi": [
@@ -25061,6 +25367,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-18",
       "Artículo 18. Utilización de vehículos particulares y ot"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-48",
+      "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-50",
+      "Artículo 50. Promoción de la movilidad eléctrica y cero"
     ]
   ],
   "tardia": [
@@ -25561,6 +25879,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos de revisión de la asignació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
     ]
   ],
   "taras": [
@@ -25697,6 +26021,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-9",
+      "Artículo 9. Superficie."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-18",
+      "Artículo 18. Requisitos específicos de acceso a viviend"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-27",
+      "Artículo 27. Tramos de renta."
     ]
   ],
   "tasan": [
@@ -26643,6 +27003,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-28",
       "Artículo 28. Régimen de las autorizaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-333",
+      "Artículo 333. Infracciones graves."
     ]
   ],
   "tarifados": [
@@ -26751,6 +27117,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-47",
       "Artículo 47. Almacenamiento de líquidos de la subclase "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title6",
+      "art-17",
+      "Artículo 17. Presentación de la información obligatoria"
     ]
   ],
   "taperes": [
@@ -27973,6 +28345,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-47",
+      "Artículo 47. Sistema de escrutinio."
     ]
   ],
   "talon": [
@@ -28469,6 +28847,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-53",
       "Artículo 53. Gerencia de Infraestructuras y Equipamient"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-segundo-vivienda-con-proteccion-publica",
+      "Artículo segundo. Vivienda con protección pública."
     ]
   ],
   "tarado": [
@@ -30769,6 +31153,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-24",
       "Artículo 24. Control de las exclusiones de los artículo"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-139",
+      "Artículo 139. Tarifas."
     ]
   ],
   "taludes": [
@@ -30837,6 +31227,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
     ]
   ],
   "tangil": [
@@ -31569,6 +31965,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-152",
+      "Artículo 152. Actos sometidos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-ter",
+      "Artículo 2 ter. Compensaciones por tala de arbolado."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "tablero": [
@@ -33339,6 +33759,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ]
+  ],
+  "tarjeas": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
+    ]
+  ],
+  "tarifar": [
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-sexies",
+      "Artículo 167 sexies. Obligaciones e incompatibilidades "
+    ]
+  ],
+  "tanteadas": [
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
     ]
   ]
 };

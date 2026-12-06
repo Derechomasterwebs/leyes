@@ -4999,6 +4999,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-11",
+      "Artículo 11. Derechos de los colegiados."
     ]
   ],
   "bolsa": [
@@ -5535,6 +5541,102 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-29",
       "Artículo 29. Suspensión de la ejecución de la operación"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-6",
+      "Artículo 6. Desembolso y representación del capital."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-9",
+      "Artículo 9. Cotización en Bolsas de Valores."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-14",
+      "Artículo 14. Participaciones significativas de sociedad"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-20",
+      "Artículo 20. Información periódica."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición temporal y requisitos aplicables "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-13",
+      "Artículo 13. Programa de intermediación pública para el"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-19",
+      "Artículo 19. Excepciones al cumplimiento de determinado"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-54",
+      "Artículo 54. Efectos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-87",
+      "Artículo 87. Servicio de mediación en materia de vivien"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-88",
+      "Artículo 88. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-74",
+      "Artículo 74. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-446",
+      "Artículo 446. Tarifas."
     ]
   ],
   "bolsas": [
@@ -6401,6 +6503,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-86",
       "Artículo 86. Compañías aéreas titulares de licencias de"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-9",
+      "Artículo 9. Cotización en Bolsas de Valores."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-444",
+      "Artículo 444. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-447",
+      "Artículo 447. Devengo."
     ]
   ],
   "bonificacion": [
@@ -8805,6 +8931,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-43-2003-de-21-de-novie",
       "Artículo único. Modificación de la Ley 43/2003, de 21 d"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
     ]
   ],
   "botanica": [
@@ -9301,6 +9439,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "borja": [
@@ -9511,6 +9661,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-53",
+      "Artículo 53. Competencias."
     ]
   ],
   "borrara": [
@@ -10575,6 +10731,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
     ]
   ],
   "bonald": [
@@ -10747,6 +10909,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-84",
       "Artículo 84. Oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "bocas": [
@@ -11569,6 +11737,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-11",
       "Artículo 11. Exigencias básicas de seguridad en caso de"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "borde": [
@@ -12761,6 +12941,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-12",
+      "Artículo 12. Requerimientos para el ejercicio profesion"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-30",
+      "Artículo 30. Energía hidroeléctrica."
     ]
   ],
   "bombeos": [
@@ -13425,6 +13623,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-133",
+      "Artículo 133. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-134",
+      "Artículo 134. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
     ]
   ],
   "bonn": [
@@ -14169,6 +14391,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-40",
       "Artículo 40. Examen técnico."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
     ]
   ],
   "botanicas": [
@@ -14601,6 +14829,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones de los planes de mejora."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-88",
+      "Artículo 88. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89",
+      "Artículo 89. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89-bis",
+      "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
     ]
   ],
   "bolonia": [
@@ -15659,6 +15905,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
     ]
   ],
   "bordillo": [
@@ -15759,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
     ]
   ],
   "bosque": [
@@ -16367,6 +16625,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-360",
+      "Artículo 360. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-361",
+      "Artículo 361. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-362",
+      "Artículo 362. Tarifa."
     ]
   ],
   "borrado": [
@@ -16441,6 +16717,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-21",
       "Artículo 21. Condiciones para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-18",
+      "Artículo 18. Destrucción de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-25",
+      "Artículo 25. Cancelación parcial de imágenes y sonidos."
     ]
   ],
   "bovinas": [
@@ -17495,6 +17783,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Efectos del coeficiente reductor."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-93",
+      "Artículo 93. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-95",
+      "Artículo 95. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-96",
+      "Artículo 96. Tarifas."
     ]
   ],
   "bompus": [
@@ -18161,6 +18473,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-22",
       "Artículo 22. Indemnización por daños y perjuicios."
+    ]
+  ],
+  "boscoso": [
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
     ]
   ]
 };

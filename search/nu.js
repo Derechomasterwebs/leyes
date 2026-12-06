@@ -7983,6 +7983,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-octavo-extincion-del-contrato-de-trabajo",
       "Artículo octavo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-63",
+      "Artículo 63. Revisión de actos nulos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-235",
+      "Artículo 235. Anulación del acto o actos administrativo"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-78",
+      "Artículo 78. Planes de actuación energética para la red"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones."
     ]
   ],
   "nula": [
@@ -8735,6 +8759,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "articulo-octavo-extincion-del-contrato-de-trabajo",
       "Artículo octavo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-17",
+      "Artículo 17. Prohibiciones de adquisición de acciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-145",
+      "Artículo 145. Actos de parcelación urbanística."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-86",
+      "Artículo 86. Uso común especial."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
     ]
   ],
   "nulas": [
@@ -9355,6 +9403,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-17",
       "Artículo 17. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-47",
+      "Artículo 47. Sistema de escrutinio."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-64",
+      "Artículo 64. Efectos de la entrada en vigor de los Plan"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-200",
+      "Artículo 200. Actos de edificación y uso del suelo en v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-243",
+      "Artículo 243. Concepto, alcance y naturaleza."
     ]
   ],
   "nulos": [
@@ -10835,6 +10919,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
     ]
   ],
   "nuclear": [
@@ -13343,6 +13433,54 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-9",
+      "Artículo 9. Superficie."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-16",
+      "Artículo 16. Ayudas a la adquisición de vivienda proteg"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-26",
+      "Artículo 26. Reservas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-29",
+      "Artículo 29. Reservas en alquiler."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-76",
+      "Artículo 76. Exenciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-172",
+      "Artículo 172. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-177",
+      "Artículo 177. Exenciones."
     ]
   ],
   "nucleo": [
@@ -14161,6 +14299,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas generales de circulación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-304",
+      "Artículo 304. Mesas electorales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
     ]
   ],
   "numerados": [
@@ -16183,6 +16345,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-34",
+      "Artículo 34. Entradas."
     ]
   ],
   "numericas": [
@@ -17077,6 +17245,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
     ]
   ],
   "nucleares": [
@@ -18191,6 +18365,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
     ]
   ],
   "num": [
@@ -18965,6 +19145,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Registro General de Agrupaciones de Product"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-160",
+      "Artículo 160. Constitución."
     ]
   ],
   "nuda": [
@@ -19057,6 +19243,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Participaciones en entidades."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho de retracto."
     ]
   ],
   "nudo": [
@@ -19401,6 +19605,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Participaciones en entidades."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
     ]
   ],
   "numeral": [
@@ -20749,6 +20959,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-56",
+      "Artículo 56. Nutrición del suelo."
     ]
   ],
   "numera": [
@@ -22263,6 +22485,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-45",
+      "Artículo 45. Ámbito."
     ]
   ],
   "nutritivas": [
@@ -22319,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Condiciones de uso."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
     ]
   ],
   "nutriran": [

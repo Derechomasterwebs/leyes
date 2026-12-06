@@ -12105,6 +12105,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen jurídico del convenio especial a su"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "solicitudes": [
@@ -36891,6 +36903,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-65",
       "Artículo 65. Concepto de puerto base."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-3",
+      "Artículo 3. Área de influencia económica."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-69",
+      "Artículo 69. Adaptación en materia de salud y sectores "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
     ]
   ],
   "solidarias": [
@@ -37483,6 +37519,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-6",
+      "Artículo 6. Seguridad e higiene."
     ]
   ],
   "solucion": [
@@ -43799,6 +43847,66 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-49",
       "Artículo 49. Conservación de documentos y justificantes"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-43",
+      "Artículo 43. Mesas electorales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-262",
+      "Artículo 262. Usos autorizables en los montes de domini"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-293",
+      "Artículo 293. Atribución de representantes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-301",
+      "Artículo 301. Organización del procedimiento electoral."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-86",
+      "Artículo 86. Uso común especial."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25",
+      "Artículo 25. Sistema de adjudicación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Sorteo para las reservas generales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-187",
+      "Artículo 187. Tarifas."
     ]
   ],
   "sobrantes": [
@@ -44221,6 +44329,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-55",
       "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title7",
+      "art-115",
+      "Artículo 115. De la extinción de los Organismos público"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-156",
+      "Artículo 156. Masa común."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-179",
+      "Artículo 179. Desafectación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
     ]
   ],
   "sola": [
@@ -45887,6 +46025,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-39",
+      "Artículo 39. Constitución de Comisiones Asesoras, Comis"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56-bis",
+      "Artículo 56 bis."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-92",
+      "Artículo 92. Devolución."
     ]
   ],
   "solucionado": [
@@ -46317,6 +46479,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-55",
+      "Artículo 55. Presupuesto anual."
     ]
   ],
   "sometan": [
@@ -47851,6 +48019,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de manipulación y almacenamien"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios de las compensaciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-156",
+      "Artículo 156. Contenido de las declaraciones responsabl"
     ]
   ],
   "soportes": [
@@ -49457,6 +49649,78 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-quinto-regimen",
+      "Artículo quinto. Régimen."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-47",
+      "Artículo 47. Planes de transporte sostenibles de las em"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-73",
+      "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
     ]
   ],
   "sobrevenidos": [
@@ -52415,6 +52679,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-44",
       "Artículo 44. Programa de fomento del empleo para el año"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
     ]
   ],
   "solicitarle": [
@@ -54259,6 +54529,60 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas excepcionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-46",
+      "Artículo 46. Obligaciones de los operadores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-94",
+      "Artículo 94. Declaración de interés general."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-112",
+      "Artículo 112. Declaración de interés de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-146",
+      "Artículo 146. Efectos del Decreto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-249",
+      "Artículo 249. Instrumentos de planificación forestal."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-58",
+      "Artículo 58. Cálculo de la huella de carbono y planes d"
     ]
   ],
   "sordera": [
@@ -54683,6 +55007,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-290",
+      "Artículo 290. Funciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-149",
+      "Artículo 149. Objeto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "sostenimiento": [
@@ -57211,6 +57559,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias de las Comisiones de Garantía"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "someterla": [
@@ -57989,6 +58349,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones de la exención en los supuestos"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-4",
+      "Artículo 4. Constitución."
     ]
   ],
   "societarias": [
@@ -58567,6 +58933,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-38",
       "Artículo 38. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-188",
+      "Artículo 188. Obligación de comunicación de precios de "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-103",
+      "Artículo 103. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-104",
+      "Artículo 104. Reestructuración del patrimonio empresari"
     ]
   ],
   "soportaran": [
@@ -58895,6 +59279,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "solida": [
@@ -59599,6 +59989,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-11",
       "Artículo 11. Bonificación de derechos arancelarios"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-219",
+      "Artículo 219. Modificaciones de trazado."
     ]
   ],
   "solicitarse": [
@@ -60917,6 +61319,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-74",
       "Artículo 74. Ayudas a los arrendatarios comprendidos en"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión y revocación de las autorizacio"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-octies",
+      "Artículo 167 octies. Cancelación de la inscripción en e"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-24",
+      "Artículo 24. Exclusión del Censo."
     ]
   ],
   "sobrevaloracion": [
@@ -62527,6 +62947,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sobrepasara": [
@@ -63479,6 +63905,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "soportado": [
@@ -64279,6 +64711,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84",
+      "Artículo 84. De la relación con la ciudadanía."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
     ]
   ],
   "solicitarlo": [
@@ -64875,6 +65319,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-14",
       "Artículo 14. Actuación profesional del registrador."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-307",
+      "Artículo 307. Electores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "societarios": [
@@ -66393,6 +66849,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-69",
       "Artículo 69. Prepago."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-3",
+      "Artículo 3. Cabinas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-4",
+      "Artículo 4. Papeletas y sobres."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-5",
+      "Artículo 5. Impresos electorales."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-46",
+      "Artículo 46. Actas de votación y escrutinio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "solicito": [
@@ -67213,6 +67711,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
     ]
   ],
   "solicitase": [
@@ -67757,6 +68279,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Procedimiento de consulta del censo elector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-decies",
+      "Artículo 167 decies. Sanciones de las entidades privada"
     ]
   ],
   "solar": [
@@ -68167,6 +68695,120 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos y deberes de los propietarios de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-19",
+      "Artículo 19. Régimen del suelo urbano consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen del suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-30",
+      "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-71",
+      "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-79",
+      "Artículo 79. Definición de la modalidad de gestión urba"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85-bis",
+      "Artículo 85 bis. Transferencias de aprovechamiento en s"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-98",
+      "Artículo 98. Disposiciones básicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-120",
+      "Artículo 120. Ejecución de la urbanización en el sistem"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistemas térmicos de los edificios de uso "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistemas fotovoltaicos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
     ]
   ],
   "sobrante": [
@@ -69235,6 +69877,156 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. Direcciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-6",
+      "Artículo 6. Actividad de ejecución del planeamiento urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen del suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-71",
+      "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-76",
+      "Artículo 76. Consorcios urbanísticos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-78",
+      "Artículo 78. Ordenación pormenorizada."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-81",
+      "Artículo 81. Legitimación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85-bis",
+      "Artículo 85 bis. Transferencias de aprovechamiento en s"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-128",
+      "Artículo 128. Ocupación y disposición de bienes y ejecu"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-129",
+      "Artículo 129. Liquidación de la actuación en el sistema"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-136",
+      "Artículo 136. Deber de conservación de las obras de urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-146",
+      "Artículo 146. Indivisibilidad de fincas, parcelas y sol"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-178",
+      "Artículo 178. Disposición de los bienes de los patrimon"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento y gestión de las energías renovabl"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistemas térmicos de los edificios de uso "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-69",
+      "Artículo 69. Tarifas."
     ]
   ],
   "sobrevuelen": [
@@ -69831,6 +70623,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de Marca."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title2",
+      "art-2",
+      "Artículo 2. Delimitación del ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-3",
+      "Artículo 3. Solicitud."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-18",
+      "Artículo 18. Destrucción de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-20",
+      "Artículo 20. Destrucción de grabaciones ilegales."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-24",
+      "Artículo 24. Régimen de cancelación de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-25",
+      "Artículo 25. Cancelación parcial de imágenes y sonidos."
     ]
   ],
   "solidarios": [
@@ -70373,6 +71201,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 37/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-48",
+      "Artículo 48. Responsables."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-34",
+      "Artículo 34. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-24",
+      "Artículo 24. Responsables del pago."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-25",
+      "Artículo 25. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-55",
+      "Artículo 55. Responsables solidarios."
     ]
   ],
   "soportarlo": [
@@ -70737,6 +71601,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado y marcado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-10",
+      "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "soporto": [
@@ -71063,6 +71939,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Derechos sociales."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-34",
+      "Artículo 34. Funciones de los cargos de la Junta de Gob"
     ]
   ],
   "sordos": [
@@ -71489,6 +72371,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
     ]
   ],
   "solicitare": [
@@ -72559,6 +73447,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-44",
       "Artículo 44. Aprobación y homologación de aparatos, ele"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-57",
+      "Artículo 57. Disolución del Colegio."
     ]
   ],
   "sostuvieren": [
@@ -73767,6 +74661,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-44",
       "Artículo 44. Responsabilidad financiera derivada de la "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-187",
+      "Artículo 187. Modificación y revisión."
     ]
   ],
   "socializacion": [
@@ -75163,6 +76063,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
     ]
   ],
   "sod": [
@@ -75413,6 +76325,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Función de las autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "sobrepresiones": [
@@ -77299,6 +78217,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Financiación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-144",
+      "Artículo 144. Aprobación del Decreto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "sobreexplotados": [
@@ -77779,6 +78709,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-79",
       "Artículo 79. Gestión financiera."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-15",
+      "Artículo 15. Pérdida de la condición de colegiado."
     ]
   ],
   "sobreviviente": [
@@ -79007,6 +79943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
     ]
   ],
   "sordociegas": [
@@ -79771,6 +80713,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-48",
+      "Artículo 48. Prohibición de sobreprecios."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "sobrepasare": [
@@ -80201,6 +81167,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "solapa": [
@@ -80313,6 +81285,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-80",
       "Artículo 80. Acciones de daños ejercitadas por demandan"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "soterradas": [
@@ -80845,6 +81823,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-25",
       "Artículo 25. Depósito y destrucción de los envíos posta"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-257",
+      "Artículo 257. Aprovechamientos forestales."
     ]
   ],
   "sospechas": [
@@ -81571,6 +82555,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-23",
       "Artículo 23. Trámites especiales en los supuestos extra"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-94",
+      "Artículo 94. Exenciones."
     ]
   ],
   "solemnidad": [
@@ -83083,6 +84073,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "sostenido": [
@@ -83331,6 +84327,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-115",
+      "Artículo 115. Características del sistema de cooperació"
     ]
   ],
   "solidamente": [
@@ -84043,6 +85045,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Comprobación del contenido de los envíos."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "solicitandole": [
@@ -84129,6 +85137,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Efectos de la negativa a constituir una com"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Suspensión del procedimiento sancionador e"
     ]
   ],
   "solapes": [
@@ -84311,6 +85325,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Condiciones generales de los demandantes de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-161",
+      "Artículo 161. Revocación de títulos habilitantes discon"
     ]
   ],
   "sobreendeudamiento": [
@@ -84601,6 +85621,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "soportarlos": [
@@ -85011,6 +86037,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-12",
       "Artículo 12. Bases para la utilización de cementos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "socimi": [
@@ -86187,6 +87219,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de inclusión de productos dietéti"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "soltas": [
@@ -86427,6 +87465,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-227",
+      "Artículo 227. Autorizaciones para el acondicionamiento,"
     ]
   ],
   "sobreinjertado": [
@@ -87051,6 +88095,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "sometiendolas": [
@@ -87095,6 +88145,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-58",
+      "Artículo 58. Del Tesorero."
     ]
   ],
   "soria": [
@@ -88191,6 +89247,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "sobrepoblacion": [
@@ -90303,6 +91371,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-4",
       "Artículo 4. Programas de actuación por objetivos y comi"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "sobreprecios": [
@@ -90311,6 +91391,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-81",
       "Art. 81."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-48",
+      "Artículo 48. Prohibición de sobreprecios."
     ]
   ],
   "sobreviviera": [
@@ -91795,6 +92881,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-23",
       "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-58",
+      "Artículo 58. Del Tesorero."
     ]
   ],
   "sobreviniesen": [
@@ -92629,6 +93721,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
     ]
   ],
   "sobrenombres": [
@@ -93575,6 +94673,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Reuniones de la Junta Interterritorial del"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
     ]
   ],
   "sostenibilididad": [
@@ -93995,6 +95099,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-19",
       "Artículo 19. Ámbito objetivo de las recompensas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "sobresaliendo": [
@@ -94059,6 +95175,68 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "sorbus": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "soladas": [
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ]
+  ],
+  "sobrecongestion": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ]
+  ],
+  "sociodemograficas": [
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
+    ]
+  ],
+  "sombreamientos": [
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
+    ]
+  ],
+  "socioespacial": [
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
+    ]
+  ],
+  "sonsaz": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-185",
+      "Artículo 185. Hecho imponible."
     ]
   ]
 };

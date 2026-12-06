@@ -139,6 +139,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-38-1992-de-28-de-dic",
       "Artículo tercero. Modificación de la Ley 38/1992, de 28"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-16",
+      "Artículo 16. Contenido y formalización documental del P"
     ]
   ],
   "olite": [
@@ -1109,6 +1115,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-77",
       "Artículo 77. Requisitos."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
     ]
   ],
   "olimpica": [
@@ -1423,6 +1435,18 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-10",
       "Artículo 10. Prescripciones de seguridad suplementarias"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "oleoducto": [

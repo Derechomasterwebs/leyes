@@ -14407,6 +14407,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Anotaciones provisionales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
     ]
   ],
   "anulacion": [
@@ -16191,6 +16197,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación del plan de reequilibrio."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-49",
+      "Artículo 49. Reuniones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-52",
+      "Artículo 52. Reuniones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "analizar": [
@@ -17317,6 +17347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-55",
+      "Artículo 55. Expropiación por supresión de barreras arq"
     ]
   ],
   "animo": [
@@ -19801,6 +19837,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-16",
       "Artículo 16. Modificación del plan de reequilibrio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-138",
+      "Artículo 138. Supuestos expropiatorios."
     ]
   ],
   "animales": [
@@ -22075,6 +22117,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Anotaciones provisionales."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
     ]
   ],
   "anomalias": [
@@ -22827,6 +22875,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-14",
       "Artículo 14. Programa de control de calidad del equipam"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-12",
+      "Artículo 12. Requerimientos para el ejercicio profesion"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-190",
+      "Artículo 190. Funciones de inspección."
     ]
   ],
   "anuncios": [
@@ -26645,6 +26705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Cancelación, sustitución y modificación de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-69-bis",
+      "Artículo 69 bis. Corrección de errores materiales."
     ]
   ],
   "aneca": [
@@ -31345,6 +31411,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-septimo-extincion-del-contrato-de-trabajo",
       "Artículo séptimo. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "anticipos": [
@@ -33985,6 +34057,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-43",
       "Artículo 43. Limitación del importe de la revalorizació"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-8",
+      "Artículo 8. Indicación cuantitativa de ciertos ingredie"
     ]
   ],
   "anulabilidad": [
@@ -34239,6 +34317,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para la práctica de los asie"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-62",
+      "Artículo 62. Nulidad y anulabilidad de los actos de los"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
     ]
   ],
   "aneja": [
@@ -34463,6 +34559,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-43",
       "Artículo 43. Régimen del Cuerpo único de Notarios."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-8",
+      "Artículo 8. Solicitud del voto por correo en caso de en"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-1",
+      "Artículo 1. Concurrencia del Reino de España al undécim"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-2",
+      "Artículo 2. Adhesión de España a los nuevos acuerdos pa"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-3",
+      "Artículo 3. Ratificación por el Reino de España de la c"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "analogica": [
@@ -34959,6 +35085,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificación del artículo 103 de la Ley 31"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title9",
+      "art-133",
+      "Artículo 133. De la responsabilidad patrimonial."
     ]
   ],
   "anualidades": [
@@ -42661,6 +42793,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-12",
+      "Artículo 12. Requerimientos para el ejercicio profesion"
     ]
   ],
   "antiguo": [
@@ -43395,6 +43539,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title4",
+      "art-14",
+      "Artículo 14. Régimen de suplencias."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-64",
+      "Artículo 64. Reprobación."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-65",
+      "Artículo 65. Censura."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-165",
+      "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-167",
+      "Artículo 167. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-168",
+      "Artículo 168. Exención."
     ]
   ],
   "analoga": [
@@ -45683,6 +45869,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-6",
       "Artículo 6. Emisión del billete aéreo."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-47",
+      "Artículo 47. Subrogación en la posición jurídica de la "
     ]
   ],
   "analogo": [
@@ -46689,6 +46881,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-61",
+      "Artículo 61. Adaptación al cambio climático."
     ]
   ],
   "anticipado": [
@@ -50481,6 +50679,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Anotaciones registrales ordinarias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
     ]
   ],
   "anejas": [
@@ -52477,6 +52681,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-10",
+      "Artículo 10. Ampliación del plazo de vigencia de los co"
     ]
   ],
   "anulables": [
@@ -52731,6 +52947,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-34",
       "Artículo 34. Comisión de Protección de Obtenciones Vege"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-62",
+      "Artículo 62. Nulidad y anulabilidad de los actos de los"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-63",
+      "Artículo 63. Revisión de actos nulos."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-96",
+      "Artículo 96. De la declaración de lesividad de actos an"
     ]
   ],
   "anormalmente": [
@@ -52853,6 +53093,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Cuantificación y procedimiento de asignació"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-ter",
+      "Artículo 42 ter. Indicios de no habitación."
     ]
   ],
   "anunciara": [
@@ -53323,6 +53569,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-213",
+      "Artículo 213. Amojonamiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "anadido": [
@@ -54745,6 +55003,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-38",
       "Artículo 38. Derecho de prioridad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-67",
+      "Artículo 67. Disposiciones comunes a cualquier alteraci"
     ]
   ],
   "anormales": [
@@ -55417,6 +55681,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "articulo-cuarto-modificacion-del-texto-refundido-de-la-ley-g",
       "Artículo cuarto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
     ]
   ],
   "anunciarse": [
@@ -55829,6 +56099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Elección."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
     ]
   ],
   "antecedente": [
@@ -56191,6 +56467,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-67",
       "Artículo 67. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-82",
+      "Artículo 82. Ejercicio de las funciones inspectoras."
     ]
   ],
   "anonimato": [
@@ -56935,6 +57217,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-28",
       "Artículo 28. Tramitación conjunta en el supuesto de act"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-190",
+      "Artículo 190. Proyectos de obras y evaluación de impact"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-18",
+      "Artículo 18. Adquisición a título oneroso de bienes inm"
     ]
   ],
   "antiguedades": [
@@ -58465,6 +58765,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3-bis",
       "Artículo 3 bis. Obligaciones generales de los poseedore"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "anadidos": [
@@ -60215,6 +60521,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado y marcado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-46",
+      "Artículo 46. Documentación."
     ]
   ],
   "anadirla": [
@@ -60813,6 +61125,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
     ]
   ],
   "angulo": [
@@ -62813,6 +63131,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del Título IV «Ordenación del "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title6",
+      "art-26",
+      "Artículo 26. Constitución y funciones del Consejo Gener"
     ]
   ],
   "andalucia": [
@@ -64271,6 +64595,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-31",
+      "Artículo 31. Horario."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-22",
+      "Artículo 22. Horario."
     ]
   ],
   "anuncie": [
@@ -64363,6 +64711,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-54",
       "Artículo 54. Renuncia a puestos de trabajo obtenidos po"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamientos."
     ]
   ],
   "anexion": [
@@ -64935,6 +65289,42 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14771",
+      "title1",
+      "art-5",
+      "Artículo 5. Adscripción de bienes y medios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-151",
+      "Artículo 151. Aprobación y contenido."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-216",
+      "Artículo 216. Destino de los terrenos desafectados."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "animacion": [
@@ -66039,6 +66429,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. El número de identificación personal."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-49",
+      "Artículo 49. Anulación de la elección."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-18",
+      "Artículo 18. Revocación de las sustituciones y otras in"
     ]
   ],
   "ancianidad": [
@@ -66939,6 +67347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-9",
       "Artículo 9. Dirección General de Organización, Procedim"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "anticipen": [
@@ -69163,6 +69577,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-355",
+      "Artículo 355. Hecho imponible."
     ]
   ],
   "ancianos": [
@@ -69761,6 +70181,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-248",
+      "Artículo 248. Publicidad."
     ]
   ],
   "anclados": [
@@ -70203,6 +70635,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-47",
+      "Artículo 47. Competencias."
     ]
   ],
   "andamios": [
@@ -70309,6 +70753,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-5",
+      "Artículo 5. Notificación de los proyectos de reglamento"
     ]
   ],
   "anadiendo": [
@@ -70587,6 +71037,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-20",
       "Artículo 20. Efectos de la resolución."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-9",
+      "Artículo 9. Superficie."
     ]
   ],
   "antieconomicos": [
@@ -71403,6 +71859,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-85",
       "Artículo 85. Información a suministrar por las Corporac"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title9",
+      "art-15",
+      "Artículo 15. Toma de muestras y método de análisis."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-291",
+      "Artículo 291. Objeto del tributo."
     ]
   ],
   "analcoholica": [
@@ -72329,6 +72797,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Deducción por inversiones en el Impuesto so"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
     ]
   ],
   "anteceden": [
@@ -72579,6 +73053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-34",
       "Artículo 34. Condiciones de elegibilidad y derecho al v"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-68",
+      "Artículo 68. Condiciones de elegibilidad."
     ]
   ],
   "anunciar": [
@@ -72773,6 +73253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "anunciadores": [
@@ -73141,6 +73627,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-36",
       "Artículo 36. Obras e instalaciones permitidas."
+    ],
+    [
+      "BOE-A-1999-2772",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "antivertido": [
@@ -73277,6 +73769,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Límite para la sustancia «BFDGE»."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "anhidro": [
@@ -74107,6 +74605,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-11-bis",
       "Artículo 11 bis. Obligaciones en materia de información"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-116",
+      "Artículo 116. Programa RECAREX."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-291",
+      "Artículo 291. Objeto del tributo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "anestesia": [
@@ -74537,6 +75053,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones relativas a los análisis quími"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
     ]
   ],
   "antropologico": [
@@ -75241,6 +75763,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-214",
       "Artículo 214. Control parlamentario."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
     ]
   ],
   "andaluzas": [
@@ -75961,6 +76489,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Presiones sobre las masas de agua subterrá"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-74",
+      "Artículo 74. Inventario navarro de emisiones y de sumid"
     ]
   ],
   "anunciadas": [
@@ -76113,6 +76647,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-46",
       "Artículo 46. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de espectadores y asistentes."
     ]
   ],
   "anada": [
@@ -76419,6 +76965,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-110",
+      "Artículo 110. Idoneidad de terrenos para el riego."
     ]
   ],
   "ana": [
@@ -76947,6 +77499,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-107",
       "Artículo 107."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-198",
+      "Artículo 198. Restablecimiento de la legalidad urbaníst"
     ]
   ],
   "anillo": [
@@ -77259,6 +77817,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-41-1995-de-22-de-dic",
       "Artículo tercero. Modificación de la Ley 41/1995, de 22"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title5",
+      "art-7",
+      "Artículo 7. Medidas de reducción de precios en los serv"
     ]
   ],
   "animadores": [
@@ -77469,6 +78033,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "anverso": [
@@ -77721,6 +78291,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-2",
       "Artículo 2. Accesos a los edificios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-216",
+      "Artículo 216. Destino de los terrenos desafectados."
     ]
   ],
   "anulandose": [
@@ -77943,6 +78519,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-50",
       "Art. 50."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-63",
+      "Artículo 63. Revisión de actos nulos."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "anualizadas": [
@@ -79475,6 +80063,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-66",
       "Artículo 66. Cuantificación de los coeficientes de la t"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title5",
+      "art-7",
+      "Artículo 7. Medidas de reducción de precios en los serv"
     ]
   ],
   "anticipe": [
@@ -79709,6 +80303,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-350",
+      "Artículo 350. Infracciones."
     ]
   ],
   "anualizada": [
@@ -79975,6 +80575,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title15",
       "art-13-10",
       "Artículo 13. Asignación de recursos para usos y demanda"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación profesional, universidades e inv"
     ]
   ],
   "antonio": [
@@ -80737,6 +81343,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos sociales."
     ]
   ],
   "anomala": [
@@ -81805,6 +82417,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title20",
       "art-2-16",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "anaerobias": [
@@ -82097,6 +82715,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-31",
       "Artículo 31. Honores y distinciones."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-73",
+      "Artículo 73. Del régimen jurídico de la delegación."
     ]
   ],
   "antijuricidad": [
@@ -82153,6 +82777,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-78",
       "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
     ]
   ],
   "anularen": [
@@ -82623,6 +83253,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-57",
+      "Artículo 57. Mitigación en el sector residuos."
     ]
   ],
   "anser": [
@@ -83925,6 +84561,46 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ]
+  ],
+  "anfotericos": [
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
+    ]
+  ],
+  "anionicos": [
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
+    ]
+  ],
+  "anticontaminante": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
+    ]
+  ],
+  "anclarse": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
+    ]
+  ],
+  "antinaturales": [
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ]
 };

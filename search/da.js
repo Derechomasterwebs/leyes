@@ -6847,6 +6847,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-38",
       "Artículo 38. Obligación de reponer, multas coercitivas "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-12",
+      "Artículo 12. Memoria económico-financiera."
     ]
   ],
   "dato": [
@@ -11087,6 +11105,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-65",
       "Artículo 65. Personas obligadas a presentar declaración"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-sexies",
+      "Artículo 42 sexies. Registro de Viviendas Deshabitadas."
     ]
   ],
   "dada": [
@@ -12303,6 +12327,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-16",
+      "Artículo 16. Licencia municipal de funcionamiento."
     ]
   ],
   "danoso": [
@@ -12371,6 +12401,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "danza": [
@@ -13045,6 +13081,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-19",
       "Artículo 19. Consejo Artístico de la ONE. Composición."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-173",
+      "Artículo 173. Tarifas."
     ]
   ],
   "darsele": [
@@ -14245,6 +14287,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-5",
       "Artículo 5. Declaración de posesión de aparatos sometid"
+    ],
+    [
+      "BOE-A-1999-14771",
+      "title1",
+      "art-7",
+      "Artículo 7. Financiación presupuestaria."
+    ],
+    [
+      "BOE-A-1999-2772",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-179",
+      "Artículo 179. Desafectación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "darles": [
@@ -14415,6 +14481,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-22",
       "Artículo 22. Responsabilidad de los operadores postales"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-118",
+      "Artículo 118. Obligación de regar."
     ]
   ],
   "dacion": [
@@ -14591,6 +14669,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-14",
       "Artículo 14. Personas sujetas a medidas de flexibilizac"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-28",
+      "Artículo 28. Adjudicación y dación en pago de bienes y "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición temporal y requisitos aplicables "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-88",
+      "Artículo 88. Obligación de ofrecimiento de alquiler bon"
     ]
   ],
   "danosa": [
@@ -16185,6 +16287,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-23",
       "Artículo 23. Del Tesorero."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-58",
+      "Artículo 58. Del Tesorero."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-40",
+      "Artículo 40. Incumplimiento de la ejecución y caducidad"
     ]
   ],
   "danen": [
@@ -16437,6 +16551,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-26",
       "Artículo 26. Aprobación del proyecto de reparación."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "damasquinados": [
@@ -17501,6 +17621,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-7",
       "Artículo 7. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-350",
+      "Artículo 350. Infracciones."
     ]
   ],
   "damnificado": [
@@ -18617,6 +18743,38 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ]
+  ],
+  "davidiana": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "danaran": [
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-8",
+      "Artículo 8. Características de los productos terminados"
+    ]
+  ],
+  "daninas": [
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-267",
+      "Artículo 267. Modificación de la cubierta vegetal."
+    ]
+  ],
+  "dasometricas": [
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-286",
+      "Artículo 286. Supuestos de rescisión de los contratos e"
     ]
   ]
 };

@@ -2893,6 +2893,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-14",
       "Artículo 14. Efectos sobre las garantías."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title7",
+      "art-118",
+      "Artículo 118. Del régimen jurídico."
     ]
   ],
   "gozar": [
@@ -3321,6 +3327,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-37",
       "Artículo 37. Modificación de la Ley 41/1980, de 5 de ju"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-68",
+      "Artículo 68. Pactos con transmisión actual."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-72",
+      "Artículo 72. Pactos con transmisión actual."
     ]
   ],
   "gobiernos": [
@@ -4007,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-43",
+      "Artículo 43. Competencia."
     ]
   ],
   "goce": [
@@ -4609,6 +4633,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-12",
+      "Artículo 12. Arrendamiento con opción de compra."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-209",
+      "Artículo 209. Liquidación y pago."
     ]
   ],
   "gozara": [
@@ -5445,6 +5481,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-3",
+      "Artículo 3. Transporte marítimo o aéreo con destino a l"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-4",
+      "Artículo 4. Transporte marítimo o aéreo interinsular."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-241",
+      "Artículo 241. Deslindes de interés especial."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-86",
+      "Artículo 86. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-181",
+      "Artículo 181. Beneficios."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de control previo aplicable a los e"
     ]
   ],
   "gozan": [
@@ -6041,6 +6119,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. De la naturaleza jurídica de los Colegios y"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
     ]
   ],
   "goza": [
@@ -6391,6 +6487,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-83",
+      "Artículo 83. Servicios públicos de inspección."
     ]
   ],
   "gocen": [
@@ -7131,6 +7233,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-68",
+      "Artículo 68. Condiciones de elegibilidad."
     ]
   ],
   "gob": [
@@ -9579,6 +9693,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades adicionales en los accesos com"
+    ],
+    [
+      "BOE-A-1999-8933",
+      "title1",
+      "art-1",
+      "Artículo 1. Subscripción de acciones."
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-1",
+      "Artículo 1. Concurrencia del Reino de España al undécim"
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-3",
+      "Artículo 3. Ratificación por el Reino de España de la c"
     ]
   ],
   "gorgojo": [
@@ -10415,6 +10547,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "gobiernan": [
@@ -10659,6 +10797,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-6",
       "Artículo 6. Uniforme profesional."
+    ]
+  ],
+  "govern": [
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión mixta."
     ]
   ]
 };

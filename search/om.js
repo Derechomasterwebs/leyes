@@ -2763,6 +2763,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligaciones informativas y de publicidad."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "omitido": [
@@ -3221,6 +3239,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-48",
       "Artículo 48. Examen y resolución de la solicitud."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51",
+      "Artículo 51. Procedimiento para el ejercicio del derech"
     ]
   ],
   "omitida": [
@@ -3307,6 +3331,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
     ]
   ],
   "omite": [
@@ -3785,6 +3815,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-77",
       "Artículo 77. Normas comunes al balance, la cuenta de pé"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-66",
+      "Artículo 66. De la iniciación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-68",
+      "Artículo 68. De la aprobación."
     ]
   ],
   "omfn": [
@@ -3963,6 +4005,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-78",
       "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
     ]
   ],
   "omc": [
@@ -4031,6 +4079,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-415",
       "Artículo 415. Seguro múltiple."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-184",
+      "Artículo 184. Notificación al registro administrativo d"
     ]
   ],
   "omitiesen": [
@@ -4045,6 +4099,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-69",
       "Artículo 69. Agotamiento de la vía administrativa previ"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "omitirlos": [

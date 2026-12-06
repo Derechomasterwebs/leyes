@@ -54,5 +54,13 @@ window.BOE_SEARCH_SHARDS["vm"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "vmu": [
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ]
   ]
 };

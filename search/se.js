@@ -6651,6 +6651,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-76",
       "Artículo 76. Insuficiencia de franqueo."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-22",
+      "Artículo 22. Ejercicio del derecho de retracto."
     ]
   ],
   "sector": [
@@ -32847,6 +32859,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Artículo 17. Duración de las actuaciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-11",
+      "Artículo 11. Etiquetado."
     ]
   ],
   "sexies": [
@@ -34195,6 +34213,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-bis",
+      "Artículo 167 bis. Registro de entidades privadas colabo"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-septies",
+      "Artículo 167 septies. Suspensión de la autorización de "
     ]
   ],
   "sexual": [
@@ -37645,6 +37675,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-19",
       "Artículo 19. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-9",
+      "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-73",
+      "Artículo 73. Del régimen jurídico de la delegación."
     ]
   ],
   "separar": [
@@ -38097,6 +38151,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitaciones en el uso de aparatos con PCB."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title2",
+      "art-13",
+      "Artículo 13. De las atribuciones como Presidente de la "
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title3",
+      "art-23",
+      "Artículo 23. De las atribuciones."
     ]
   ],
   "semana": [
@@ -46851,6 +46923,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-10",
       "Artículo 10. Dirección General del Instituto Geográfico"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-168",
+      "Artículo 168. Exención."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-356",
+      "Artículo 356. Exenciones y sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-544",
+      "Artículo 544. Exenciones y bonificaciones."
     ]
   ],
   "seguras": [
@@ -47533,6 +47629,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-99",
+      "Artículo 99. Plan de obras y plan coordinado de obras."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de suelo y categorías."
     ]
   ],
   "servidores": [
@@ -52297,6 +52411,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-8",
       "Artículo 8. Secretaría General Técnica."
+    ],
+    [
+      "BOE-A-1999-6231",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title7",
+      "art-98",
+      "Artículo 98. Competencia."
     ]
   ],
   "serie": [
@@ -59793,6 +59919,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Cuantía mínima del salario de los trabajado"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-13",
+      "Artículo 13. Jornada electoral."
     ]
   ],
   "senalar": [
@@ -62665,6 +62797,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-32",
+      "Artículo 32. Competencias."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-45",
+      "Artículo 45. De los textos articulados y refundidos."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
     ]
   ],
   "secreto": [
@@ -63953,6 +64103,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Distintivo indicativo de transporte de meno"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-153",
+      "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-237",
+      "Artículo 237. Inicio del cómputo de la prescripción de "
     ]
   ],
   "secretos": [
@@ -66571,6 +66739,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title14",
       "art-72",
       "Artículo 72. Forma de elección."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-69",
+      "Artículo 69. Electores."
     ]
   ],
   "senale": [
@@ -68183,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-86",
+      "Artículo 86. Uso común especial."
     ]
   ],
   "seguros": [
@@ -70565,6 +70745,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-79",
       "Artículo 79. Distribución de sellos u otros medios de f"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-12",
+      "Artículo 12. Envíos de propaganda electoral."
     ]
   ],
   "sello": [
@@ -75057,6 +75243,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-septimo-funciones-de-los-secretarios-en-las-seccion",
       "Artículo séptimo. Funciones de los Secretarios en las S"
+    ],
+    [
+      "BOE-A-1999-14771",
+      "title1",
+      "art-2",
+      "Artículo 2. Adscripción orgánica de los servicios perif"
+    ],
+    [
+      "BOE-A-1999-14771",
+      "title1",
+      "art-6",
+      "Artículo 6. Adscripción del personal."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "selectivas": [
@@ -78533,6 +78737,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-6",
       "Artículo 6. Inversiones prioritarias."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-150",
+      "Artículo 150. Procedimiento, aprobación y eficacia."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-45",
+      "Artículo 45. Procedimiento de aprobación de los Centros"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Sorteo para las reservas generales."
     ]
   ],
   "serle": [
@@ -82151,6 +82379,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Artes y aparejos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "senalizadas": [
@@ -82345,6 +82579,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Habilitación de zonas para fumar."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
     ]
   ],
   "senalizada": [
@@ -86273,6 +86513,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-2001-de-21-",
       "Artículo único. Modificación de la Ley Orgánica 6/2001,"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicidad de la información."
     ]
   ],
   "selectivos": [
@@ -89707,6 +89953,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
       "Artículo noveno. Modalidad procesal en materia de permi"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "secuelas": [
@@ -90141,6 +90399,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-83",
       "Artículo 83. Modificación de la Ley 25/1990, de 20 de d"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Conceptos relativos a las reservas."
     ]
   ],
   "sensorial": [
@@ -91093,6 +91357,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "senalaran": [
@@ -91449,6 +91725,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-7",
       "Artículo 7. Facultades de los inspectores de Trabajo y "
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "serian": [
@@ -91667,6 +91955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-13",
       "Artículo 13. Residencia y trabajo."
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
     ]
   ],
   "segregacion": [
@@ -93725,6 +94019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación del Reglamento del Dominio Púb"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-69",
+      "Artículo 69. Adaptación en materia de salud y sectores "
     ]
   ],
   "segregada": [
@@ -93841,6 +94141,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8. Sistemas colectivos de responsabilidad ampl"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-14",
+      "Artículo 14. Determinación del número de concejales y v"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-247",
+      "Artículo 247. Límite a la segregación de montes."
     ]
   ],
   "semestralmente": [
@@ -94617,6 +94929,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title3",
+      "art-18",
+      "Artículo 18. Información sobre la composición del accio"
     ]
   ],
   "sensibles": [
@@ -95417,6 +95735,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-20",
       "Artículo 20. Equipo de inspección nacional."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-5",
+      "Artículo 5. Confirmación oficial y actuaciones inmediat"
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-224",
+      "Artículo 224. Usos comunes complementarios."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "separables": [
@@ -95491,6 +95833,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-144",
       "Artículo 144. Divisibilidad de las concesiones otorgada"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen jurídico de los negocios patrimoni"
     ]
   ],
   "seleccionados": [
@@ -100211,6 +100559,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Efectos de las distintas situaciones proces"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-320",
+      "Artículo 320. Procedimiento administrativo sancionador."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-321",
+      "Artículo 321. Tramitación del procedimiento simplificad"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis. Acción popular."
     ]
   ],
   "serviran": [
@@ -101879,6 +102245,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-13",
+      "Artículo 13. Sistemas especiales de gestión."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de adjudicación."
     ]
   ],
   "segundas": [
@@ -102139,6 +102517,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-124",
+      "Artículo 124. Disposición anticipada de parcelas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-47",
+      "Artículo 47. Permuta de viviendas protegidas."
     ]
   ],
   "secuestro": [
@@ -102489,6 +102885,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Deber de colaboración de los prestadores d"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "servirles": [
@@ -105797,6 +106199,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-62",
       "Artículo 62. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "sensoriales": [
@@ -106069,6 +106477,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-35",
+      "Artículo 35. La rehabilitación de viviendas y edificios"
     ]
   ],
   "semovientes": [
@@ -107145,6 +107559,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "selladas": [
@@ -107443,6 +107863,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-8",
       "Artículo 8. El Director de la Academia."
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-7",
+      "Artículo 7. Información."
     ]
   ],
   "servi": [
@@ -107469,6 +107895,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-97",
       "Artículo 97. Aplicación de la garantía de financiación "
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigilancia."
     ]
   ],
   "septimo": [
@@ -108825,6 +109257,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "seminaristas": [
@@ -110689,6 +111127,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Acceso a la formación en especialidades de "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-57",
+      "Artículo 57. Mitigación en el sector residuos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "senalandose": [
@@ -111461,6 +111911,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-88",
       "Artículo 88. Entregas a cuenta de la participación de l"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-98",
+      "Artículo 98. Contención de precios en las zonas de merc"
     ]
   ],
   "seleccionaran": [
@@ -112335,6 +112791,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18-bis",
       "Artículo 18 bis. Segregación de fincas parcialmente afe"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-36",
+      "Artículo 36. Enajenación de bienes inmuebles y derechos"
     ]
   ],
   "segregarse": [
@@ -112447,6 +112909,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-85",
       "Artículo 85. Modificación de la Ley 53/2002, de 30 de d"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title4",
+      "art-18",
+      "Artículo 18. Ejecución."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "segregue": [
@@ -112943,6 +113417,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Otros derechos anteriores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-241",
+      "Artículo 241. Deslindes de interés especial."
     ]
   ],
   "sectorialmente": [
@@ -115551,6 +116031,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
     ]
   ],
   "securities": [
@@ -116253,6 +116745,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Gestión de las sequías."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "sequia": [
@@ -117137,6 +117641,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-27",
       "Artículo 27. Gestión de las sequías."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-123",
+      "Artículo 123. Normas excepcionales de utilización de re"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ],
   "sebastian": [
@@ -118435,6 +118957,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "secundariamente": [
@@ -118929,6 +119457,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Criterios para la adaptación de los reglame"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "sentenciar": [
@@ -119203,6 +119737,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "serias": [
@@ -121181,6 +121727,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-17",
       "Artículo 17. Funciones principales de seguridad."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "semiconductores": [
@@ -121737,6 +122289,156 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-17",
       "Art. 17."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-15",
+      "Artículo 15. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen del suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-25",
+      "Artículo 25. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones sobre los usos del suelo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-41",
+      "Artículo 41. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-44",
+      "Artículo 44. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-104",
+      "Artículo 104. Iniciativa para la aplicación y definició"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-145",
+      "Artículo 145. Actos de parcelación urbanística."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-147",
+      "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-149",
+      "Artículo 149. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-182",
+      "Artículo 182. Bienes sujetos a derechos de tanteo y ret"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-229",
+      "Artículo 229. Obras y usos realizados sin la cobertura "
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-34",
+      "Artículo 34. Función urbanística de ordenación."
     ]
   ],
   "sectorizados": [
@@ -121745,6 +122447,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Límite de edificación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
     ]
   ],
   "separaran": [
@@ -124343,6 +125063,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-73",
       "Artículo 73. Competencias sobre educación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-430",
+      "Artículo 430. Tarifas."
     ]
   ],
   "sentada": [
@@ -125007,6 +125733,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title20",
       "art-602",
       "Artículo 602."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
     ]
   ],
   "sentinel": [
@@ -125275,6 +126007,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Supervisión del cumplimiento de los códigos"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación y avances del planeamiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-155",
+      "Artículo 155. Actos sometidos a declaración responsable"
     ]
   ],
   "secuestros": [
@@ -125713,6 +126457,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-11",
+      "Artículo 11. La Oficina de cambio climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicidad de la información."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-61",
+      "Artículo 61. Adaptación al cambio climático."
     ]
   ],
   "senaletica": [
@@ -125879,6 +126641,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-25",
       "Artículo 25. Ordenación del tráfico."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-1",
+      "Artículo 1. Locales utilizables en los procesos elector"
     ]
   ],
   "semirremolque": [
@@ -126007,6 +126775,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Concurrencia de daños y causantes."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-79",
+      "Artículo 79. Puntos de recarga de vehículos eléctricos "
     ]
   ],
   "senalaren": [
@@ -126445,6 +127219,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-25",
       "Artículo 25. Agua."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-110",
+      "Artículo 110. Idoneidad de terrenos para el riego."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-141",
+      "Artículo 141. Iniciación a solicitud de los interesados"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-166",
+      "Artículo 166. Requisitos."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
     ]
   ],
   "sebo": [
@@ -127373,6 +128183,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-72",
       "Artículo 72."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-216",
+      "Artículo 216. Restantes parcelaciones."
     ]
   ],
   "segregara": [
@@ -128211,6 +129027,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Mobiliario urbano."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-3",
+      "Artículo 3. Prohibición de podas drásticas e indiscrimi"
     ]
   ],
   "senaladamente": [
@@ -128243,6 +129065,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-20",
       "Artículo 20. Subdirección General de Programas Internac"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-77",
+      "Artículo 77. Protección del origen o procedencia extrem"
     ]
   ],
   "serviciosmin": [
@@ -128893,6 +129721,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Áreas en las que pueden formarse atmósferas"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-197",
+      "Artículo 197. Accesos."
     ]
   ],
   "seminales": [
@@ -129685,6 +130519,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-15",
       "Artículo 15. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-214",
+      "Artículo 214. Señalización."
     ]
   ],
   "secaderos": [
@@ -130067,6 +130907,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-224",
+      "Artículo 224. Usos comunes complementarios."
     ]
   ],
   "senalandole": [
@@ -130081,6 +130927,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title20",
       "art-413",
       "Artículo 413."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "sena": [
@@ -130845,6 +131697,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-61",
       "Artículo 61. Cooperativas, empresas e industrias forest"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-282",
+      "Artículo 282. Registros de cooperativas, empresas e ind"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-195",
+      "Artículo 195. Hecho imponible."
     ]
   ],
   "semiconfinado": [
@@ -132107,6 +132977,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-12",
       "Artículo 12. Resultados de las inspecciones."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "semielaboradas": [
@@ -132153,6 +133029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. Calendario."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-15",
+      "Artículo 15. Certámenes de ganado selecto."
     ]
   ],
   "selectos": [
@@ -132463,6 +133345,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-de-los-impuestos-",
       "Artículo único. Modificación del Reglamento de los Impu"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos y deberes de los propietarios de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos y deberes de la propiedad en suel"
     ]
   ],
   "separandolos": [
@@ -132541,6 +133435,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2",
+      "Artículo 2. Prohibición de tala."
     ]
   ],
   "senadora": [
@@ -133313,6 +134213,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-65",
       "Artículo 65. Incentivos por las externalidades ambienta"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-262",
+      "Artículo 262. Usos autorizables en los montes de domini"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-269",
+      "Artículo 269. Conservación y mejora de los montes de do"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-271-bis",
+      "Artículo 271 bis. Conservación y mejora en los montes p"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-283",
+      "Artículo 283. Incentivos económicos en montes."
     ]
   ],
   "selecta": [
@@ -133975,6 +134905,126 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-12",
       "Artículo 12. Exigencias básicas de seguridad de utiliza"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-34",
+      "Artículo 34. Ordenación urbanística municipal e instrum"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-41",
+      "Artículo 41. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-44",
+      "Artículo 44. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-46",
+      "Artículo 46. Documentación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-47",
+      "Artículo 47. Función de los planes parciales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-58",
+      "Artículo 58. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-61",
+      "Artículo 61. Órganos competentes para la aprobación def"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-63",
+      "Artículo 63. Plazos máximos para las aprobaciones de lo"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-80",
+      "Artículo 80. Proyectos técnicos de ejecución material."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-106",
+      "Artículo 106. Formalización de la iniciativa."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-107",
+      "Artículo 107. Procedimiento para la aceptación de la in"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-145",
+      "Artículo 145. Actos de parcelación urbanística."
     ]
   ],
   "seleccionarla": [
@@ -135725,6 +136775,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-27",
       "Artículo 27. Papeletas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-4",
+      "Artículo 4. Papeletas y sobres."
     ]
   ],
   "sea030": [
@@ -135885,6 +136941,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Fabricación y puesta en el mercado de aceit"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-23",
+      "Artículo 23. Secciones colegiales."
     ]
   ],
   "semienterradas": [
@@ -136289,6 +137351,62 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "semielaborada": [
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ]
+  ],
+  "secunden": [
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del seguro."
+    ]
+  ],
+  "seraampliable": [
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-70",
+      "Artículo 70. Suspensión cautelar de los Planes de Orden"
+    ]
+  ],
+  "serala": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ]
+  ],
+  "serael": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ]
+  ],
+  "seguirlas": [
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ]
+  ],
+  "sensibilizaran": [
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicidad de la información."
     ]
   ]
 };

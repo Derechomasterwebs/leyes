@@ -6329,6 +6329,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-135",
+      "Artículo 135. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-17",
+      "Artículo 17. Adquisición por expropiación forzosa."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-88",
+      "Artículo 88. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89",
+      "Artículo 89. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89-bis",
+      "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
     ]
   ],
   "oficiales": [
@@ -12605,6 +12641,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Cobertura de operaciones en divisas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-38",
+      "Artículo 38. Superficie."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-87",
+      "Artículo 87. Servicio de mediación en materia de vivien"
     ]
   ],
   "ofertadas": [
@@ -14587,6 +14635,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-141",
+      "Artículo 141. Mutuo acuerdo: Bonificaciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-36",
+      "Artículo 36. Proyectos de generación renovable con part"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89",
+      "Artículo 89. Obligación de ofrecimiento de alquiler bon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-89-bis",
+      "Artículo 89 bis. Obligación de ofrecimiento de alquiler"
     ]
   ],
   "ofensas": [
@@ -14709,6 +14787,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
     ]
   ],
   "ofrezca": [
@@ -16273,6 +16357,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-27",
       "Artículo 27. Patrocinio de reuniones científicas."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-33",
+      "Artículo 33. Procedimiento de adjudicación por cambio d"
     ]
   ],
   "ofrecen": [
@@ -17923,6 +18025,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-84-bis",
+      "Artículo 84 bis. Oficinas de asistencia a la ciudadanía"
     ]
   ],
   "ofertado": [
@@ -18743,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-13",
       "Artículo 13. Becarios."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
     ]
   ],
   "ofreciera": [
@@ -18819,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ofrecidas": [
@@ -19493,6 +19613,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-246",
+      "Artículo 246. Convenios urbanísticos para la ejecución "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligaciones informativas y de publicidad."
     ]
   ],
   "oficinales": [
@@ -19759,6 +19891,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-364",
+      "Artículo 364. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-366",
+      "Artículo 366. Tarifa."
     ]
   ],
   "oferte": [
@@ -22477,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación profesional, universidades e inv"
     ]
   ],
   "ofertantes": [
@@ -22563,6 +22719,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-93-bis",
       "Artículo 93 bis. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
     ]
   ],
   "ofrecieran": [
@@ -23025,6 +23187,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-6",
       "Artículo 6. La actividad de intermediación en la adopci"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
     ]
   ],
   "ofrecerlos": [
@@ -23241,6 +23409,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
     ]
   ],
   "oftalmologo": [
@@ -23365,6 +23539,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-364",
+      "Artículo 364. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-366",
+      "Artículo 366. Tarifa."
     ]
   ],
   "ofenden": [
@@ -23879,6 +24065,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-45",
       "Artículo 45. Condecoración de la Medalla Militar Indivi"
+    ]
+  ],
+  "ofertarlas": [
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ]
 };

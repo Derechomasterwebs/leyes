@@ -457,6 +457,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-100",
+      "Artículo 100. Clasificación de las obras."
     ]
   ],
   "rias": [
@@ -3097,6 +3103,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-1",
+      "Artículo 1. Objeto del seguro."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-52",
+      "Artículo 52. Inscripción registral."
     ]
   ],
   "rinones": [
@@ -4381,6 +4399,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-24",
       "Artículo 24. Autonomía técnica y funcional de los inspe"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-139",
+      "Artículo 139. Contratación con empresas de asistencia t"
     ]
   ],
   "ritmo": [
@@ -4707,6 +4731,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3-ter",
       "Artículo 3 ter. Obligaciones específicas de los poseedo"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-99",
+      "Artículo 99. Plan de obras y plan coordinado de obras."
     ]
   ],
   "rigen": [
@@ -7191,6 +7221,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-23",
+      "Artículo 23. Adquisición de bienes y derechos por los O"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-43",
+      "Artículo 43. Enajenación de bienes y derechos por los O"
     ]
   ],
   "riego": [
@@ -8607,6 +8649,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-5",
       "Artículo 5. Ámbito registral."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-quater",
+      "Artículo 167 quater. Procedimiento para la inscripción "
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto, objeto y requisitos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title1",
+      "art-3",
+      "Artículo 3. Ley aplicable."
     ]
   ],
   "rite": [
@@ -9235,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-115",
+      "Artículo 115. Programa REDAREX Plus."
     ]
   ],
   "rigiendo": [
@@ -9931,6 +10003,60 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-277",
+      "Artículo 277. Agentes del Medio Natural."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-33",
+      "Artículo 33. Concepto, objeto y requisitos."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-44",
+      "Artículo 44. Determinaciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-76",
+      "Artículo 76. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-77",
+      "Artículo 77. Actuaciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-78",
+      "Artículo 78. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title8",
+      "art-81",
+      "Artículo 81. Creación del Registro General de Viviendas"
     ]
   ],
   "riadas": [
@@ -11209,6 +11335,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. Exenciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-188",
+      "Artículo 188. Bonificaciones."
     ]
   ],
   "rigurosos": [
@@ -11481,6 +11613,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-5",
       "Artículo 5. Precintado de la patata de siembra."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
     ]
   ],
   "rin": [
@@ -12555,6 +12693,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-37",
       "Artículo 37. Otros tributos sobre el juego."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "rinda": [
@@ -13741,6 +13885,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 6/1998, de 13 de abr"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
     ]
   ],
   "rioseco": [
@@ -14267,6 +14417,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-6",
       "Artículo 6. Pruebas relativas al grado de integración e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "ricas": [
@@ -15325,6 +15481,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ]
+  ],
+  "riostras": [
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-198",
+      "Artículo 198. Instalaciones subterráneas y aéreas."
     ]
   ]
 };

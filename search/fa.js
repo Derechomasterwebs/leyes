@@ -6297,6 +6297,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-73",
+      "Artículo 73. Sumideros de carbono."
     ]
   ],
   "favorables": [
@@ -8895,6 +8925,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-62",
       "Artículo 62. Facultades de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-17",
+      "Artículo 17. Competencia."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-190",
+      "Artículo 190. Funciones de inspección."
     ]
   ],
   "facultada": [
@@ -9509,6 +9557,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-76",
       "Artículo 76. Ejercicio de la acción por violación de ma"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-45",
+      "Artículo 45. De los textos articulados y refundidos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-155",
+      "Artículo 155. Fincas de titularidad desconocida."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-181",
+      "Artículo 181. Investigación, recuperación posesoria, de"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-195",
+      "Artículo 195. Prohibiciones."
     ]
   ],
   "facturar": [
@@ -13901,6 +13973,42 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-24",
+      "Artículo 24. Exclusión del Censo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-32",
+      "Artículo 32. Visado de los contratos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "facultado": [
@@ -22249,6 +22357,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios generales de los planes de estudi"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-252",
+      "Artículo 252. Instrucciones de ordenación y aprovechami"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-259",
+      "Artículo 259. Aprovechamientos forestales en los montes"
     ]
   ],
   "fase": [
@@ -32787,6 +32907,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-54",
       "Artículo 54. Del visado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-39",
+      "Artículo 39. Información a ofrecer en la venta de vivie"
     ]
   ],
   "facultadas": [
@@ -33191,6 +33323,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-51",
       "Artículo 51. Cuotas ordinarias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-51",
+      "Artículo 51. Consejos Reguladores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-193",
+      "Artículo 193. Ordenamiento jurídico."
     ]
   ],
   "fabricacion": [
@@ -35411,6 +35555,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-333",
+      "Artículo 333. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "falseados": [
@@ -42179,6 +42353,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "articulo-decimo-proteccion-de-la-maternidad",
       "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-31",
+      "Artículo 31. Determinaciones reglamentarias."
     ]
   ],
   "facilitarles": [
@@ -42385,6 +42565,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Facultades de los Subinspectores Laborales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-quinquies",
+      "Artículo 42 quinquies. Tramitación del procedimiento de"
     ]
   ],
   "favoreceran": [
@@ -42765,6 +42951,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "fabricas": [
@@ -44575,6 +44767,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-53",
       "Artículo 53. Servicio de giro postal."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-52",
+      "Artículo 52. Causas de expropiación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "falsee": [
@@ -47741,6 +47957,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Centro de Información y Red de Creación de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-240",
+      "Artículo 240. Jurado Territorial de Expropiación."
     ]
   ],
   "facilitadas": [
@@ -48211,6 +48433,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-3",
+      "Artículo 3. Cabinas."
     ]
   ],
   "favorecera": [
@@ -48465,6 +48699,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-23",
       "Artículo 23. Infraestructuras, equipamientos y servicio"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-63",
+      "Artículo 63. Adaptación al cambio climático en el medio"
     ]
   ],
   "fabriquen": [
@@ -48881,6 +49121,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-19",
       "Artículo 19. Inspección."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-231",
+      "Artículo 231. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-234",
+      "Artículo 234. Sujetos pasivos."
     ]
   ],
   "fabricado": [
@@ -49399,6 +49651,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado y marcado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "facturacion": [
@@ -51715,6 +51973,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-39",
+      "Artículo 39. Sistemas fotovoltaicos."
     ]
   ],
   "fachada": [
@@ -54887,6 +55151,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-34",
       "Artículo 34. Limitación a la participación en más de un"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
     ]
   ],
   "falsificacion": [
@@ -55231,6 +55507,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-329",
+      "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-330",
+      "Artículo 330. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "factico": [
@@ -56921,6 +57221,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-104",
       "Artículo 104. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-21",
+      "Artículo 21. Solicitud de inscripción."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-24",
+      "Artículo 24. Exclusión del Censo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-32",
+      "Artículo 32. Visado de los contratos."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "farmaceuticas": [
@@ -57529,6 +57859,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title7",
+      "art-9",
+      "Artículo 9. Margen de los almacenes farmacéuticos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-269",
+      "Artículo 269. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-366",
+      "Artículo 366. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-381",
+      "Artículo 381 Sujetos pasivos."
     ]
   ],
   "faltando": [
@@ -57651,6 +58005,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-63",
       "Artículo 63. Adquisición del buque."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
     ]
   ],
   "faltaran": [
@@ -60883,6 +61243,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Conceptos relativos a las reservas."
     ]
   ],
   "falsedades": [
@@ -62623,6 +62989,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Propuesta de resolución."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-20",
+      "Artículo 20. Información periódica."
     ]
   ],
   "facilitarlo": [
@@ -62667,6 +63039,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Pasaporte de ciudadanos españoles."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "fallecidas": [
@@ -62997,6 +63375,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
     ]
   ],
   "fajas": [
@@ -66243,6 +66627,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones y obligaciones exigidas a los "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-16",
+      "Artículo 16. Responsables."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-24",
+      "Artículo 24. Responsables del pago."
     ]
   ],
   "fallidos": [
@@ -66413,6 +66815,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-121",
       "Artículo 121. Fondo de apoyo a la acuicultura en Galici"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "falso": [
@@ -67001,6 +67409,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-139",
       "Artículo 139."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho de transmisión."
     ]
   ],
   "facultarse": [
@@ -68045,6 +68459,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimientos de autorización o de modific"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
     ]
   ],
   "facturara": [
@@ -68791,6 +69211,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6-ter",
       "Artículo 6 ter. Prescripciones de seguridad para las pe"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-18",
+      "Artículo 18. Información fitosanitaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-158",
+      "Artículo 158. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-153",
+      "Artículo 153. Régimen y alcance de las licencias urbaní"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
     ]
   ],
   "fabrique": [
@@ -69039,6 +69489,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones para la colocación del marcado "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
     ]
   ],
   "farmaceutico": [
@@ -70141,6 +70597,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
     ]
   ],
   "facturarse": [
@@ -71461,6 +71923,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-22",
       "Artículo 22. Colaboración entre autoridades y ejercicio"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
     ]
   ],
   "faltasen": [
@@ -71797,6 +72265,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Cursos de especialización."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title5",
+      "art-45",
+      "Artículo 45. De los textos articulados y refundidos."
     ]
   ],
   "facturaran": [
@@ -72791,6 +73265,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-40-bis",
       "Artículo 40 bis. Control de la pesca ilegal, no declara"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "faenar": [
@@ -72847,6 +73327,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de acceso al ejercicio de la act"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales."
     ]
   ],
   "faenan": [
@@ -72897,6 +73389,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-66",
       "Artículo 66. Establecimiento de puerto base."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones generales."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-4",
+      "Artículo 4. Disposiciones específicas, exenciones y equ"
     ]
   ],
   "faena": [
@@ -73321,6 +73825,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Servicios postales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-79",
+      "Artículo 79. Obligaciones de los operadores en inspecci"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-80",
+      "Artículo 80. Obligaciones de las agrupaciones de produc"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-81",
+      "Artículo 81. Obligaciones en inspecciones o controles a"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "facto": [
@@ -73353,6 +73881,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Causas de exclusión."
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "facultaran": [
@@ -73407,6 +73941,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-25",
       "Artículo 25. Normas generales para el reconocimiento de"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "faenando": [
@@ -73835,6 +74375,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-65",
       "Artículo 65. Impresiones de máquinas de franquear."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title3",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "faenas": [
@@ -74007,6 +74553,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
     ]
   ],
   "facultando": [
@@ -74525,6 +75077,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-6",
       "Artículo 6. Tramitación y requisitos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-329",
+      "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones leves."
     ]
   ],
   "falsificada": [
@@ -75013,6 +75577,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-49",
       "Artículo 49. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-58",
+      "Artículo 58. Actas de inspección."
     ]
   ],
   "factica": [
@@ -75581,6 +76151,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-101-bis",
       "Artículo 101 bis. Infracciones de productos sanitarios."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-329",
+      "Artículo 329. Infracciones muy graves."
     ]
   ],
   "facturae": [
@@ -76503,6 +77085,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
     ]
   ],
   "favorecieren": [
@@ -76591,6 +77179,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-78",
       "Artículo 78. Principios generales de la identificación."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
     ]
   ],
   "falsearen": [
@@ -77359,6 +77953,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "faenados": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-297",
+      "Artículo 297. Conceptos objeto de deducción."
+    ]
+  ],
+  "falcidia": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-12",
+      "Artículo 12. Sujetos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-23",
+      "Artículo 23. Efectos de la donación fallecido el donant"
+    ]
+  ],
+  "fallece": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-34",
+      "Artículo 34. Sucesión procesal."
     ]
   ]
 };

@@ -12321,6 +12321,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-92",
       "Artículo 92. Transferencias a Comunidades Autónomas cor"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
     ]
   ],
   "efectuara": [
@@ -23807,6 +23813,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-3",
       "Artículo 3. Elaboración y composición."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-30",
+      "Artículo 30. Inspecciones."
     ]
   ],
   "eficientes": [
@@ -24517,6 +24529,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza jurídica, adscripción, fines y d"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-251",
+      "Artículo 251. Planes de ordenación de los recursos fore"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "efectuando": [
@@ -25005,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title14",
       "art-82",
       "Artículo 82. Del Tesorero del Consejo General."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-59",
+      "Artículo 59. Procedimiento de aprobación de los Planes "
     ]
   ],
   "efectuarlas": [

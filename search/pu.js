@@ -21113,6 +21113,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-25",
+      "Artículo 25. Material vegetal de reproducción."
     ]
   ],
   "puro": [
@@ -21433,6 +21439,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Suministro de información por los sujetos o"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
     ]
   ],
   "publicitarias": [
@@ -21873,6 +21885,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-61",
       "Artículo 61. Sellos de correos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-199",
+      "Artículo 199. Señalización."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-233",
+      "Artículo 233. Hecho imponible."
     ]
   ],
   "publicara": [
@@ -28445,6 +28475,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ],
   "pura": [
@@ -28837,6 +28891,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. División de los libros genealógicos."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-46",
+      "Artículo 46. Cesiones gratuitas de bienes muebles y der"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-39",
+      "Artículo 39. Contenido."
     ]
   ],
   "puntual": [
@@ -29553,6 +29625,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos laborales."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-25",
+      "Artículo 25. Cancelación parcial de imágenes y sonidos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-171",
+      "Artículo 171. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-40",
+      "Artículo 40. Incumplimiento de la ejecución y caducidad"
     ]
   ],
   "puestas": [
@@ -30885,6 +30975,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-14",
       "Artículo 14. Especificaciones particulares y Proyectos "
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito de aplicación."
     ]
   ],
   "publicaciones": [
@@ -34235,6 +34331,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Fines."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "pueblo": [
@@ -35929,6 +36031,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-27",
       "Artículo 27. Disolución."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-285",
+      "Artículo 285. Supuestos de rescisión de los contratos e"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-286",
+      "Artículo 286. Supuestos de rescisión de los contratos e"
     ]
   ],
   "publicarlas": [
@@ -36209,6 +36323,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-91",
       "Artículo 91. Modificación de la Ley 54/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-186",
+      "Artículo 186. Carácter de utilidad pública."
     ]
   ],
   "publicarlo": [
@@ -37769,6 +37889,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-38",
       "Artículo 38. Determinación inicial y cuantía de las pen"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-56",
+      "Artículo 56. Medidas provisionales."
     ]
   ],
   "publicandolos": [
@@ -38363,6 +38495,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-176",
+      "Artículo 176. Alcance del dominio público."
     ]
   ],
   "publicitarios": [
@@ -38887,6 +39025,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-25",
       "Artículo 25. Publicidad y presentación de los productos"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-344",
+      "Artículo 344. Infracciones graves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-168",
+      "Artículo 168. Exención."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-356",
+      "Artículo 356. Exenciones y sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-399",
+      "Artículo 399. Devengo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-536",
+      "Artículo 536. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-544",
+      "Artículo 544. Exenciones y bonificaciones."
     ]
   ],
   "publicitario": [
@@ -39285,6 +39477,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-11",
       "Artículo 11. Carteles, rótulos y señalizaciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-119",
+      "Artículo 119. Tarifas."
     ]
   ],
   "puros": [
@@ -40161,6 +40359,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Etiquetado y marcado."
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title1",
+      "art-2",
+      "Artículo 2. Transporte marítimo o aéreo de mercancías c"
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistemas térmicos de los edificios de uso "
     ]
   ],
   "puntuales": [
@@ -40607,6 +40823,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-24",
       "Artículo 24. Los vocales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-69",
+      "Artículo 69. Modificación de los Planes de Ordenación U"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "punible": [
@@ -40849,6 +41089,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "pudiesen": [
@@ -41427,6 +41673,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-29",
       "Artículo 29. Derecho de rescate."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-144",
+      "Artículo 144. Aprobación del Decreto."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-341",
+      "Artículo 341. Vigilancia e inspección de las vías pecua"
     ]
   ],
   "pudiere": [
@@ -42149,6 +42413,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-55",
       "Artículo 55. Garantías y plazo para el pago."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
     ]
   ],
   "publiquen": [
@@ -43497,6 +43767,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-325",
+      "Artículo 325."
     ]
   ],
   "publicitadas": [
@@ -44311,6 +44599,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de los derechos de cobro y ob"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
     ]
   ],
   "publiciten": [
@@ -44459,6 +44753,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "publicandolas": [
@@ -45109,6 +45409,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-63",
       "Artículo 63. Deberes de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
     ]
   ],
   "puntuaciones": [
@@ -45435,6 +45741,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-49",
       "Artículo 49. Convocatoria de concursos específicos para"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-22",
+      "Artículo 22. Permanencia en el Censo."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-28",
+      "Artículo 28. Baremo."
     ]
   ],
   "pulverulentos": [
@@ -46173,6 +46491,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "pusieren": [
@@ -46299,6 +46629,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pugna": [
@@ -46593,6 +46929,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-29",
       "Artículo 29. Obligaciones de los expendedores."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-6",
+      "Artículo 6. Condiciones generales referentes al persona"
     ]
   ],
   "publi": [
@@ -47051,6 +47399,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
     ]
   ],
   "publicitarlos": [
@@ -48171,6 +48525,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Convocatoria y tramitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30",
+      "Artículo 30. Baremo para las reservas especiales."
     ]
   ],
   "puntuables": [
@@ -48961,6 +49321,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ]
+  ],
+  "purificar": [
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
+    ]
+  ],
+  "publicitariamente": [
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ]
+  ],
+  "punteros": [
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación profesional, universidades e inv"
     ]
   ]
 };

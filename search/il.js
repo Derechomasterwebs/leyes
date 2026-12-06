@@ -547,6 +547,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-9",
       "Artículo 9. Instalaciones de alumbrado exterior."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title5",
+      "art-5",
+      "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "ilicitas": [
@@ -849,6 +873,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-11",
       "Artículo 11. Excepciones."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
     ]
   ],
   "ilegal": [
@@ -2481,6 +2511,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-90",
+      "Artículo 90. Prescripción de las infracciones y sancion"
     ]
   ],
   "ilicito": [
@@ -3347,6 +3389,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-28",
       "Artículo 28. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-55",
+      "Artículo 55. Suspensión del procedimiento sancionador e"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "ilegalidad": [
@@ -3565,6 +3625,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-4",
       "Artículo 4. Tiempo de presentación de la solicitud."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-45",
+      "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-50",
+      "Artículo 50. Competencias."
     ]
   ],
   "ilimitada": [
@@ -3937,6 +4015,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-347",
+      "Artículo 347. Decomisos."
     ]
   ],
   "ilicitos": [
@@ -4377,6 +4461,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-10",
       "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-19",
+      "Artículo 19. Conservación de grabaciones."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-23",
+      "Artículo 23. Derecho de acceso a las grabaciones."
     ]
   ],
   "ilustrisima": [
@@ -5937,6 +6033,48 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-9",
       "Artículo 9. Cooperación con las Administraciones públic"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-20",
+      "Artículo 20. Destrucción de grabaciones ilegales."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-205",
+      "Artículo 205. Personas responsables."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-208",
+      "Artículo 208. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "ilegitimamente": [
@@ -6609,6 +6747,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-2",
       "Artículo 2. De las relaciones con la Administración del"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-5",
+      "Artículo 5. Tratamiento legal."
     ]
   ],
   "ilustrativa": [
@@ -6997,6 +7141,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-209",
+      "Artículo 209. Recuperación de oficio."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-54",
+      "Artículo 54. Deber general de colaboración en la defens"
     ]
   ],
   "ilmo": [
@@ -7201,6 +7357,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-15",
       "Artículo 15. Garantías en el ejercicio de las funciones"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-12",
+      "Artículo 12. Deberes generales de la propiedad del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-30",
+      "Artículo 30. Determinaciones legales."
     ]
   ],
   "ilegitimidad": [
@@ -7611,6 +7779,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-2",
       "Artículo 2. De las relaciones con la Administración del"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-5",
+      "Artículo 5. Tratamiento legal."
     ]
   ],
   "ilusoria": [
@@ -7873,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-7",
       "Artículo 7. Niveles de iluminación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "illana": [

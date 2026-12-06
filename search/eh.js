@@ -214,5 +214,13 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "ehrh": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
   ]
 };

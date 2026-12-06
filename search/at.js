@@ -2245,6 +2245,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-69",
       "Artículo 69. Puertos de desembarque de productos pesque"
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-9",
+      "Artículo 9. Voto por correo del personal embarcado."
     ]
   ],
   "atribuido": [
@@ -7159,6 +7165,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-58",
       "Artículo 58. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-39",
+      "Artículo 39. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
     ]
   ],
   "ateniendose": [
@@ -7437,6 +7461,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-21",
       "Artículo 21. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title4",
+      "art-12",
+      "Artículo 12. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencias de la Junta de Gobierno."
     ]
   ],
   "atribuciones": [
@@ -8461,6 +8497,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-208",
+      "Artículo 208. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-63",
+      "Artículo 63. Sanciones."
     ]
   ],
   "atender": [
@@ -13347,6 +13395,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Aplicación del recurso."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
     ]
   ],
   "atenuar": [
@@ -13715,6 +13769,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-3",
       "Artículo 3. Prevención de explosiones y protección cont"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-99",
+      "Artículo 99. Plan de obras y plan coordinado de obras."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-67",
+      "Artículo 67. Sanciones."
     ]
   ],
   "atribuir": [
@@ -14611,6 +14683,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-4",
       "Artículo 4. Condiciones generales."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title3",
+      "art-30",
+      "Artículo 30. De los Gabinetes."
     ]
   ],
   "atribuyendose": [
@@ -15059,6 +15137,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-26",
       "Artículo 26. Instrumentación de los compromisos por pen"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-84",
+      "Artículo 84. Autoridad competente."
     ]
   ],
   "atribuira": [
@@ -15715,6 +15799,36 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-293",
+      "Artículo 293. Atribución de representantes."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-53",
+      "Artículo 53. Competencias para el ejercicio de la potes"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-30-bis",
+      "Artículo 30 bis. Sorteo para las reservas generales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-57",
+      "Artículo 57. Actuación inspectora."
     ]
   ],
   "atribuyen": [
@@ -20699,6 +20813,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title5",
+      "art-16",
+      "Artículo 16. Autonomía profesional."
     ]
   ],
   "atmosferico": [
@@ -23083,6 +23203,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-37",
       "Artículo 37. Objetivos medioambientales menos rigurosos"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-299",
+      "Artículo 299. Declaración y autoliquidación."
     ]
   ],
   "atribuibles": [
@@ -24857,6 +24983,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-16",
       "Artículo 16. De la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-10",
+      "Artículo 10. Planificación estratégica en materia de ca"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "atraido": [
@@ -25909,6 +26053,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-45",
+      "Artículo 45. Planes de movilidad sostenible."
     ]
   ],
   "athos": [
@@ -27207,6 +27357,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-10",
       "Artículo 10. Tasa por expedición de títulos, certificac"
+    ],
+    [
+      "BOE-A-1999-9131",
+      "title1",
+      "art-6",
+      "Artículo 6. Normativa aplicable."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gestión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "atribuyese": [
@@ -28331,6 +28499,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-57",
       "Artículo 57. Servicios generales del Colegio."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-4",
+      "Artículo 4. Perspectiva de género en el cambio climátic"
     ]
   ],
   "atribuyendoles": [
@@ -28655,6 +28829,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-58",
       "Artículo 58. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title10",
+      "art-66",
+      "Artículo 66. Clasificación de las faltas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "atendran": [
@@ -29131,6 +29329,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-15",
       "Artículo 15. De los diferentes planes de estudios, segú"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-5",
+      "Artículo 5. Información obligatoria del etiquetado"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title7",
+      "art-12",
+      "Artículo 12. Almacenamiento, transporte y venta."
     ]
   ],
   "atenuando": [
@@ -29387,6 +29603,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-24",
+      "Artículo 24. Formación profesional, universidades e inv"
     ]
   ],
   "atlas": [
@@ -30639,6 +30861,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-unico-prototipo-racial-de-la-raza-bovina-de-lidia",
       "Artículo único. Prototipo racial de la raza bovina de l"
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-22",
+      "Artículo 22. Especialidades en la adquisición de bienes"
     ]
   ],
   "atentar": [
@@ -31479,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-205",
+      "Artículo 205. Vías pecuarias de especial interés."
     ]
   ],
   "atlantic": [
@@ -31805,6 +32045,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-5",
       "Artículo 5. Excepciones a las garantías que deben prese"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
     ]
   ],
   "atarjeas": [
@@ -32019,6 +32265,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-9655",
+      "title2",
+      "art-3",
+      "Artículo 3. Seguro de embarcaciones españolas."
     ]
   ],
   "atribuirla": [
@@ -33103,6 +33355,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
     ]
   ],
   "atenuacion": [
@@ -33927,6 +34185,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Reparto de la prima de emisión."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title4",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-74",
+      "Artículo 74. Gestión propia y en régimen de cooperación"
     ]
   ],
   "ataque": [
@@ -35239,6 +35509,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title5",
+      "art-19",
+      "Artículo 19. Conservación de grabaciones."
     ]
   ],
   "atraso": [
@@ -36055,6 +36331,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "atribuyo": [
@@ -36289,6 +36571,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title26",
       "art-15-6",
       "Artículo 15. Cimentaciones."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-9",
+      "Artículo 9. Envasado."
     ]
   ],
   "ategorrieta": [
@@ -36701,6 +36989,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-32",
       "Artículo 32. Prohibición de ingresos atípicos."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-9",
+      "Artículo 9. Libertad de pactos."
     ]
   ],
   "atentados": [
@@ -37831,6 +38125,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title9",
       "art-185",
       "Artículo 185."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-206",
+      "Artículo 206. Circunstancias modificativas de la respon"
     ]
   ],
   "ateneos": [
@@ -37859,6 +38159,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Aprovechamiento y explotación de los b"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-35",
+      "Artículo 35. Enajenación de bienes y derechos patrimoni"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title7",
+      "art-97",
+      "Artículo 97. Criterios de utilización de bienes patrimo"
     ]
   ],
   "atado": [
@@ -39843,6 +40155,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Del Presidente."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-55",
+      "Artículo 55. Del Presidente."
     ]
   ],
   "atemperar": [
@@ -40201,6 +40519,42 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-40",
       "Artículo 40. Faltas sancionables."
+    ]
+  ],
+  "atpc": [
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-48",
+      "Artículo 48. Transición al vehículo eléctrico o cero em"
+    ]
+  ],
+  "atribuyente": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-ter",
+      "Artículo 50 ter. Causas de ineficacia sobrevenida y sus"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
+    ]
+  ],
+  "atributario": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-ter",
+      "Artículo 50 ter. Causas de ineficacia sobrevenida y sus"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50-quater",
+      "Artículo 50 quater. Causas de revocación, ejercicio de "
     ]
   ]
 };

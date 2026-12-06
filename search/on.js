@@ -963,6 +963,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-24",
+      "Artículo 24. Herencias, legados y donaciones."
     ]
   ],
   "oneroso": [
@@ -2197,6 +2203,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-246",
+      "Artículo 246. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-182",
+      "Artículo 182. Bienes sujetos a derechos de tanteo y ret"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-184",
+      "Artículo 184. Notificación al registro administrativo d"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-31",
+      "Artículo 31. Contenido y documentos de las propuestas d"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-82",
+      "Artículo 82. Destino del dominio público."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-49",
+      "Artículo 49. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-51-bis",
+      "Artículo 51 bis. Ejercicio de los derechos de adquisici"
     ]
   ],
   "onzas": [
@@ -2549,6 +2597,30 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2. Incentivos a la reinversión en empresas de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-184",
+      "Artículo 184. Notificación al registro administrativo d"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-19",
+      "Artículo 19. Adquisición a título oneroso de bienes mue"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-94",
+      "Artículo 94. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-45",
+      "Artículo 45. Comunicación de las transmisiones."
     ]
   ],
   "onomastica": [
@@ -2607,6 +2679,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-91",
       "Artículo 91. Orden de prelación que se debe observar en"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
     ]
   ],
   "onda": [

@@ -211,6 +211,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-61",
       "Artículo 61. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-323",
+      "Artículo 323. Reparación de daños y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title3",
+      "art-12",
+      "Artículo 12. Memoria económico-financiera."
     ]
   ],
   "iran": [
@@ -3077,6 +3095,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title12",
       "art-63",
       "Artículo 63. Competencias."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-58",
+      "Artículo 58. Irrenunciabilidad de la competencia. Deleg"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias orgánicas."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-70",
+      "Artículo 70. De la competencia."
     ]
   ],
   "irretroactividad": [
@@ -3127,6 +3163,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-38",
       "Artículo 38. Principios inspiradores del procedimiento."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title8",
+      "art-130",
+      "Artículo 130. Del ejercicio de la potestad sancionadora"
     ]
   ],
   "irregulares": [
@@ -3375,6 +3417,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-10",
       "Artículo 10. Asientos registrales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "irregularidades": [
@@ -4363,6 +4411,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-13",
       "Artículo 13. Efectos sobre las órdenes de transferencia"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-74",
+      "Artículo 74. Concepto."
     ]
   ],
   "irrevocabilidad": [
@@ -4443,6 +4503,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-11",
       "Artículo 11. Firmeza de las órdenes de transferencia."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-28",
+      "Artículo 28. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
     ]
   ],
   "irregularidad": [
@@ -5057,6 +5129,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento en caso de divergencias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-87",
+      "Artículo 87. Personas responsables."
     ]
   ],
   "irrevocable": [
@@ -5461,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. Mejora de la previsión social voluntaria d"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-28",
+      "Artículo 28. Irrevocabilidad."
     ]
   ],
   "irse": [
@@ -5623,6 +5713,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-23",
       "Artículo 23. Recursos contra los actos del Servicio."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-101",
+      "Artículo 101. Del recurso de alzada."
     ]
   ],
   "irrelevante": [
@@ -5769,6 +5871,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-26",
       "Artículo 26. Requisitos para la validez en España de ad"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-86",
+      "Artículo 86. Uso común especial."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-355",
+      "Artículo 355. Hecho imponible."
     ]
   ],
   "irroguen": [
@@ -6007,6 +6127,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
     ]
   ],
   "irrecurribles": [
@@ -6451,6 +6577,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Irrenunciabilidad de los derechos reconoci"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-58",
+      "Artículo 58. Irrenunciabilidad de la competencia. Deleg"
     ]
   ],
   "irreducibles": [
@@ -6597,6 +6729,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-3",
       "Artículo 3. Condiciones psicofísicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-226",
+      "Artículo 226. Tala y derribo de árboles."
     ]
   ],
   "irrenunciables": [
@@ -7665,6 +7803,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
     ]
   ],
   "irav": [
@@ -7791,6 +7935,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Exenciones a los requisitos de etiquetado "
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title6",
+      "art-10",
+      "Artículo 10. Principios generales del etiquetado, la pr"
     ]
   ],
   "irrita": [
@@ -8535,6 +8685,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-184",
+      "Artículo 184. Planes Viarios."
     ]
   ]
 };

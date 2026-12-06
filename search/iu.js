@@ -56,5 +56,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-12",
       "Artículo 12. Insignia y logotipo."
     ]
+  ],
+  "iure": [
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

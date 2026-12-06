@@ -4115,6 +4115,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-10",
       "Artículo 10. Especialista en radiofísica hospitalaria."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-11",
+      "Artículo 11. Planes de Gestión."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de optimización de edificios admini"
     ]
   ],
   "operen": [
@@ -11591,6 +11609,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Calificación de los programas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "operadores": [
@@ -18231,6 +18261,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-24",
       "Artículo 24. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-324",
+      "Artículo 324. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
     ]
   ],
   "optar": [
@@ -30551,6 +30593,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias profesionales, personales y so"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de la política autonómica en mat"
     ]
   ],
   "optarse": [
@@ -32551,6 +32599,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Pago de la indemnización."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen económico."
     ]
   ],
   "optase": [
@@ -32993,6 +33053,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "optico": [
@@ -33973,6 +34039,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-8",
+      "Artículo 8. Estatutos sociales."
+    ],
+    [
+      "BOE-A-1999-6225",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "oponga": [
@@ -34797,6 +34875,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-58",
       "Artículo 58. Constitución de la «Sociedad Estatal Corre"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title1",
+      "art-1",
+      "Artículo 1. Colegios profesionales."
+    ],
+    [
+      "BOE-A-1999-6807",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-200",
+      "Artículo 200. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-64",
+      "Artículo 64. Compatibilidad entre sucesiones."
     ]
   ],
   "oponen": [
@@ -36365,6 +36467,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-55",
       "Artículo 55. Reembolsos del Estado al Instituto de Créd"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-54",
+      "Artículo 54. Plan de Gestión Forestal Sostenible para e"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-56",
+      "Artículo 56. Nutrición del suelo."
     ]
   ],
   "operatividad": [
@@ -36931,6 +37045,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-43",
+      "Artículo 43. Documentación."
     ]
   ],
   "optimicen": [
@@ -37157,6 +37283,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-54",
+      "Artículo 54. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-56",
+      "Artículo 56. Tarifas."
     ]
   ],
   "operadora": [
@@ -37519,6 +37657,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-38",
       "Artículo 38. Inspección y control de las transformacion"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-79",
+      "Artículo 79. Puntos de recarga de vehículos eléctricos "
     ]
   ],
   "optima": [
@@ -37951,6 +38095,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-3",
+      "Artículo 3. Información sobre normas y programas de nor"
     ]
   ],
   "operante": [
@@ -39629,6 +39779,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title8",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 16/1989, de 17 de j"
     ]
   ],
   "optare": [
@@ -40007,6 +40163,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de la señal óptica"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-251",
+      "Artículo 251. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-252",
+      "Artículo 252. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-253",
+      "Artículo 253. Tarifa."
     ]
   ],
   "opcionales": [
@@ -40111,6 +40291,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-18",
       "Artículo 18. Interoperabilidad en la política de firma "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos y deberes de la propiedad en suel"
     ]
   ],
   "opstetri": [
@@ -40623,6 +40809,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "operada": [
@@ -40727,6 +40919,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
     ]
   ],
   "operantes": [
@@ -41747,6 +41945,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Código de señales ópticas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-251",
+      "Artículo 251. Hecho imponible."
     ]
   ],
   "optimistas": [
@@ -42279,6 +42483,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-decimotercero-tasa-por-la-prestacion-de-servicios-d",
       "Artículo decimotercero. Tasa por la prestación de Servi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "optativamente": [
@@ -42305,6 +42515,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "opine": [
@@ -42571,6 +42787,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-61",
       "Artículo 61. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
     ]
   ],
   "opaq": [

@@ -355,6 +355,54 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-16",
       "Artículo 16. Enumeración."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-78",
+      "Artículo 78. Financiación."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-201",
+      "Artículo 201. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-225",
+      "Artículo 225. Infracción de normas higiénico-sanitarias"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-63",
+      "Artículo 63. Infracciones administrativas."
     ]
   ],
   "vulnerar": [
@@ -567,6 +615,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-25",
       "Artículo 25. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-88",
+      "Artículo 88. De los actos administrativos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-89",
+      "Artículo 89. De las disposiciones administrativas de ca"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-74",
+      "Artículo 74. Concepto."
     ]
   ],
   "vulnerado": [
@@ -1087,6 +1171,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-27",
+      "Artículo 27. Adquisición de bienes y derechos por trasp"
     ]
   ],
   "vulnera": [
@@ -1155,6 +1245,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-4",
       "Artículo 4. Elaboración y aprobación del Inventario Nac"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title3",
+      "art-4",
+      "Artículo 4. Informes."
     ]
   ],
   "vulneracion": [
@@ -3869,6 +3965,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-63",
       "Artículo 63. Modificación de la Ley 48/1960, de 21 de j"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-160",
+      "Artículo 160. Actos no sujetos a título habilitante urb"
     ]
   ],
   "vuelo": [
@@ -5399,6 +5501,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-20",
       "Artículo 20. Exclusiones en el transporte internacional"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-9",
+      "Artículo 9. Exenciones y dispensas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-70",
+      "Artículo 70. Procedimiento de votación, escrutinio y pr"
     ]
   ],
   "vulnerabilidad": [
@@ -6437,6 +6551,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-25",
       "Artículo 25. Excepciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-61",
+      "Artículo 61. Ejecución forzosa."
     ]
   ],
   "vulneradas": [
@@ -6641,6 +6761,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-34",
       "Artículo 34. Derechos conferidos por la marca."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-16",
+      "Artículo 16. Testamentos y codicilos."
     ]
   ],
   "vuelvan": [
@@ -6829,6 +6955,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-7",
       "Artículo 7. Comisiones derivadas de la asistencia a cur"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
     ]
   ],
   "vuelen": [
@@ -7427,6 +7559,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-70",
+      "Artículo 70. Adaptación en materia de turismo."
     ]
   ],
   "vui": [
@@ -7741,6 +7879,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-38",
       "Artículo 38. Graduación de la cuantía de las sanciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva climática en los presupuestos."
     ]
   ],
   "vuelven": [
@@ -7917,6 +8061,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-3",
+      "Artículo 3. Información sobre normas y programas de nor"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "vuelto": [
@@ -8019,6 +8175,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Información contenida en los registros del "
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-49",
+      "Artículo 49. Definición amplia y sucesión testamentaria"
     ]
   ],
   "vueltas": [

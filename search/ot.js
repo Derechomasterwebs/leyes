@@ -9929,6 +9929,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, régimen jurídico y relaciones c"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida del derecho de uso de las viviendas"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-358",
+      "Artículo 358. Devengo."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-47",
+      "Artículo 47. Definición y sucesión intestada."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-50",
+      "Artículo 50. Definición amplia y sucesión intestada."
     ]
   ],
   "otorgaron": [
@@ -9991,6 +10021,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-6",
       "Artículo 6. Condiciones del proyecto."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-63",
+      "Artículo 63. Novación."
     ]
   ],
   "otorgante": [
@@ -10377,6 +10419,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-10",
       "Artículo 10. Itinerario y paradas."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title6",
+      "art-89",
+      "Artículo 89. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-51",
+      "Artículo 51. Concepto."
     ]
   ],
   "otorgandole": [
@@ -10975,6 +11029,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-35",
       "Artículo 35. Aranceles notariales."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-56",
+      "Artículo 56. Contenido de los pactos sucesorios."
     ]
   ],
   "otorgaran": [
@@ -13185,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-69",
       "Artículo 69. Modificación de la Ley 24/1988, de 28 de j"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-7",
+      "Artículo 7. Ventajas de los fundadores."
     ]
   ],
   "otorgasen": [
@@ -13861,6 +13927,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de deporte de alto nivel, de dep"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-51",
+      "Artículo 51. Composición."
     ]
   ],
   "otc": [
@@ -14027,6 +14099,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-118",
       "Artículo 118. Forma, adquisición de la propiedad y efic"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-42",
+      "Artículo 42. Mutuo disenso."
     ]
   ],
   "otorgarsele": [
@@ -14239,6 +14317,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Otorgamiento de la garantía del Estado a la"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-58",
+      "Artículo 58. Potestad de desahucio administrativo."
     ]
   ],
   "otor": [
@@ -14349,6 +14433,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-22",
       "Artículo 22. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-6",
+      "Artículo 6. Medidas preventivas."
     ]
   ],
   "otonales": [
@@ -14381,6 +14477,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "otorgarian": [
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-153",
+      "Artículo 153. Régimen y alcance de las licencias urbaní"
     ]
   ]
 };

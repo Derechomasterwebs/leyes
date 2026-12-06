@@ -5545,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
     ]
   ],
   "urbano": [
@@ -9785,6 +9791,276 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title2",
+      "art-12",
+      "Artículo 12. Cambio a uso agrícola."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-119",
+      "Artículo 119. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-121",
+      "Artículo 121. Causas que permiten la exclusión."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-172",
+      "Artículo 172. Clasificación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-220",
+      "Artículo 220. Modificación de trazado como consecuencia"
+    ],
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-cuarto-superficie-maxima-y-tipos",
+      "Artículo cuarto. Superficie máxima y tipos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-13",
+      "Artículo 13. Clases de suelo y categorías."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-15",
+      "Artículo 15. Suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-23",
+      "Artículo 23. Régimen del suelo urbanizable."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-25",
+      "Artículo 25. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-28",
+      "Artículo 28. Derechos y deberes de la propiedad en suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-30",
+      "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones sobre los usos del suelo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-41",
+      "Artículo 41. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-44",
+      "Artículo 44. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-47",
+      "Artículo 47. Función de los planes parciales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-50",
+      "Artículo 50. Funciones de los planes especiales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-68",
+      "Artículo 68. Revisión de los Planes de Ordenación Urban"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-104",
+      "Artículo 104. Iniciativa para la aplicación y definició"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-145",
+      "Artículo 145. Actos de parcelación urbanística."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-147",
+      "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-149",
+      "Artículo 149. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-178",
+      "Artículo 178. Disposición de los bienes de los patrimon"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-182",
+      "Artículo 182. Bienes sujetos a derechos de tanteo y ret"
     ]
   ],
   "urbanisticos": [
@@ -10399,6 +10675,252 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-220",
+      "Artículo 220. Modificación de trazado como consecuencia"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-236",
+      "Artículo 236. Permutas y exclusión parcial en montes de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios generales del régimen urbanísti"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-31",
+      "Artículo 31. Determinaciones reglamentarias."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones sobre los usos del suelo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-39",
+      "Artículo 39. Determinaciones sobre las edificabilidades"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56-bis",
+      "Artículo 56 bis."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-61",
+      "Artículo 61. Órganos competentes para la aprobación def"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-74",
+      "Artículo 74. Gestión propia y en régimen de cooperación"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-76",
+      "Artículo 76. Consorcios urbanísticos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-84",
+      "Artículo 84. Concepto, delimitación y edificabilidades "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85-bis",
+      "Artículo 85 bis. Transferencias de aprovechamiento en s"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-92",
+      "Artículo 92. Ocupación directa para la obtención de ter"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-134",
+      "Artículo 134. Formas de actuación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-138",
+      "Artículo 138. Supuestos expropiatorios."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-164",
+      "Artículo 164. Colaboración de entidades privadas en el "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-174",
+      "Artículo 174. Bienes integrantes de los patrimonios púb"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-175",
+      "Artículo 175. Reserva de terrenos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-243",
+      "Artículo 243. Concepto, alcance y naturaleza."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-244",
+      "Artículo 244. Objeto."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-245",
+      "Artículo 245. Nulidad de los convenios urbanísticos de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-246",
+      "Artículo 246. Convenios urbanísticos para la ejecución "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-247",
+      "Artículo 247. Celebración y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-248",
+      "Artículo 248. Publicidad."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-14",
+      "Artículo 14. Instrumentos o Planes de la Ordenación del"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-ter",
+      "Artículo 18 ter. Contenido y documentación de los Plane"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title3",
+      "art-18-quinquies",
+      "Artículo 18 quinquies. Planes Estratégicos Municipales."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-25",
+      "Artículo 25. Concepto."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-29",
+      "Artículo 29. Instrumentos urbanísticos de ordenación y "
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-18",
+      "Artículo 18. Perspectiva climática en los instrumentos "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-33",
+      "Artículo 33. Energía Fotovoltaica."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-19",
+      "Artículo 19. Excepciones al cumplimiento de determinado"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-23",
+      "Artículo 23. Obligación de inscripción para la adjudica"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-26",
+      "Artículo 26. Reservas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-29",
+      "Artículo 29. Reservas en alquiler."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-85",
+      "Artículo 85. El Plan de Vivienda de Navarra."
     ]
   ],
   "urbana": [
@@ -11507,6 +12029,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-14",
+      "Artículo 14. Suelo urbano."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-96",
+      "Artículo 96. Cesión de la participación de la comunidad"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-50",
+      "Artículo 50. Incumplimiento de la ejecución. Consecuenc"
     ]
   ],
   "url": [
@@ -11877,6 +12423,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-9",
       "Artículo 9. Administración local."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "urbanas": [
@@ -12979,6 +13537,30 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-22",
       "Artículo 22. Del procedimiento electivo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title1",
+      "art-2",
+      "Artículo 2. Urnas."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-44",
+      "Artículo 44. Votación."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-46",
+      "Artículo 46. Actas de votación y escrutinio."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
     ]
   ],
   "urgencias": [
@@ -13535,6 +14117,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-36",
       "Artículo 36. Aranceles registrales."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-7",
+      "Artículo 7. Actividad de intervención en el uso del sue"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Régimen de las actuaciones de dotación"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-188",
+      "Artículo 188. Obligación de comunicación de precios de "
     ]
   ],
   "urbanizables": [
@@ -13597,6 +14209,54 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-5",
       "Artículo 5. Criterios para la definición de las categor"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-230",
+      "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-35",
+      "Artículo 35. Determinaciones estructurantes y determina"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-36",
+      "Artículo 36. Redes públicas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-41",
+      "Artículo 41. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-85",
+      "Artículo 85. Gestión por áreas de reparto en sectores d"
     ]
   ],
   "urbanisticamente": [
@@ -13617,6 +14277,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "urbanizadas": [
@@ -13717,6 +14389,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-90",
+      "Artículo 90. Condiciones generales respecto a la obtenc"
     ]
   ],
   "urbanizar": [
@@ -13821,6 +14499,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-64",
       "Artículo 64. Condiciones de las actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-95",
+      "Artículo 95. Ejecución de las redes públicas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-52",
+      "Artículo 52. Causas de expropiación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-85",
+      "Artículo 85. El Plan de Vivienda de Navarra."
     ]
   ],
   "urbanizador": [
@@ -13853,6 +14549,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-103",
+      "Artículo 103. Sustitución del sistema."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-122",
+      "Artículo 122. Liberación de la expropiación."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-176",
+      "Artículo 176. Destino de los bienes integrantes de los "
     ]
   ],
   "urbanizarse": [
@@ -13929,6 +14655,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-7",
       "Artículo 7. Actuaciones de transformación urbanística y"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-24",
+      "Artículo 24. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-128",
+      "Artículo 128. Ocupación y disposición de bienes y ejecu"
     ]
   ],
   "urgentemente": [
@@ -14125,6 +14869,42 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-25",
       "Artículo 25. Valoración en situación de suelo urbanizad"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-26",
+      "Artículo 26. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-37",
+      "Artículo 37. Determinaciones sobre la división del suel"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-44",
+      "Artículo 44. Función."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-45",
+      "Artículo 45. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-75",
+      "Artículo 75. Sociedades urbanísticas."
     ]
   ],
   "urgel": [
@@ -14529,6 +15309,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Distribución del Fondo Social Extraordinari"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-5",
+      "Artículo 5. Inventario municipal del arbolado urbano."
     ]
   ],
   "urbanismos": [

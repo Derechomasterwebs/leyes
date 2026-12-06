@@ -2063,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-43",
       "Artículo 43. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
     ]
   ],
   "uso": [
@@ -5155,6 +5161,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title6",
+      "art-81",
+      "Artículo 81. Control e inspección."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-2",
+      "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-13",
+      "Artículo 13. Programa de intermediación pública para el"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title6",
+      "art-42-bis",
+      "Artículo 42 bis. Definición de viviendas deshabitadas."
     ]
   ],
   "usados": [
@@ -7279,6 +7315,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-12",
+      "Artículo 12. Envíos de propaganda electoral."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones de espectadores y asistentes."
     ]
   ],
   "usando": [
@@ -8345,6 +8393,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-22",
       "Artículo 22. Direcciones generales."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-45",
+      "Artículo 45. Cesiones gratuitas del uso de bienes inmue"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación de la reserva de usufructo."
     ]
   ],
   "usualmente": [
@@ -8663,6 +8729,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-8-2",
       "Artículo 8. Equipos de protección individual."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-43",
+      "Artículo 43. Eficiencia energética en el alumbrado exte"
     ]
   ],
   "usuaria": [
@@ -9421,6 +9493,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-5",
       "Artículo 5. Comunicación de desplazamiento."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-2",
+      "Artículo 2. Disposiciones relativas a la celebración de"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones relativas a la celebración de"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de la empresa usuaria previas "
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de la empresa usuaria desde el"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-6",
+      "Artículo 6. Disposiciones relativas a la organización d"
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-7",
+      "Artículo 7. Documentación."
     ]
   ],
   "usen": [
@@ -10265,6 +10373,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 40/1998, de 9 de dic"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-17",
+      "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
     ]
   ],
   "usufructos": [
@@ -10811,6 +10937,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title4",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "usual": [
@@ -11023,6 +11155,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-54",
       "Artículo 54. Caducidad."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-73",
+      "Artículo 73. Del régimen jurídico de la delegación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-76",
+      "Artículo 76. De la delegación de firma."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-31",
+      "Artículo 31. Determinaciones reglamentarias."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-35",
+      "Artículo 35. Enajenación de bienes y derechos patrimoni"
     ]
   ],
   "usura": [
@@ -11613,6 +11769,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-10",
       "Artículo 10. Publicación de la edición electrónica."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-7",
+      "Artículo 7. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title4",
+      "art-34",
+      "Artículo 34. Condiciones técnicas de construcción y reh"
     ]
   ],
   "usada": [
@@ -11819,6 +11987,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-218",
       "Artículo 218. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "usarlas": [
@@ -12007,6 +12181,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Ayudas excepcionales en materia de vivienda"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos."
     ]
   ],
   "usufructuarias": [
@@ -12107,6 +12287,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-98",
+      "Artículo 98. Contención de precios en las zonas de merc"
     ]
   ],
   "usarlo": [
@@ -12219,6 +12405,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-48",
       "Artículo 48. Faltas."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title5",
+      "art-30",
+      "Artículo 30. Facultades de los cargos de la organizació"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-56",
+      "Artículo 56. Potestad de deslinde."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "usurpados": [
@@ -12253,6 +12457,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-19",
       "Artículo 19. Características jurídicas de los montes pa"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-14",
+      "Artículo 14. Modos de adquisición."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title2",
+      "art-26",
+      "Artículo 26. Adquisición por usucapión, accesión u ocup"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-69",
+      "Artículo 69. Afectación presunta."
     ]
   ],
   "usuj": [
@@ -12447,6 +12669,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-68",
       "Artículo 68. Ejercicio de la recuperación de la posesió"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "usucapir": [
@@ -12599,6 +12827,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "usurpen": [
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-61",
+      "Artículo 61. Responsabilidades."
     ]
   ]
 };

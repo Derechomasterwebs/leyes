@@ -101,6 +101,12 @@ window.BOE_SEARCH_SHARDS["nm"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la disposición transitoria"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 34/1998, de 7 de oct"
     ]
   ],
   "nmax": [

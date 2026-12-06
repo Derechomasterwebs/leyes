@@ -7631,6 +7631,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title23",
       "art-569",
       "Artículo 569."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-37",
+      "Artículo 37. Establecimiento de un derecho de superfici"
     ]
   ],
   "buscador": [
@@ -7781,6 +7787,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-34-1998-de-7-de-octubr",
       "Artículo único. Modificación de la Ley 34/1998, de 7 de"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "bulbos": [
@@ -9291,6 +9303,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-60",
       "Artículo 60. Aplicación del principio de especialidad a"
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-4",
+      "Artículo 4. Limitaciones en materia de normalización."
     ]
   ],
   "buscarla": [
@@ -9453,6 +9471,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-15",
       "Artículo 15. Deber general."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-40",
+      "Artículo 40. Sanciones."
     ]
   ],
   "buscando": [
@@ -11147,6 +11171,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Se modifica el Real Decreto 1369/2006, de "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-238",
+      "Artículo 238. Expedientes de doble demanialidad en los "
     ]
   ],
   "buhardilla": [
@@ -11429,6 +11459,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines de la Organización Colegial de la Odo"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
     ]
   ],
   "buscaren": [
@@ -12053,6 +12101,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "burril": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

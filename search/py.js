@@ -1254,5 +1254,21 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "art-298",
       "Artículo 298. Régimen de responsabilidad."
     ]
+  ],
+  "pyrus": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
+  ],
+  "pyracantha": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
   ]
 };

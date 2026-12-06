@@ -2513,6 +2513,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Valoración de las participaciones y determi"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-20",
+      "Artículo 20. Régimen del suelo urbano no consolidado."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
     ]
   ],
   "afectos": [
@@ -12207,6 +12219,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. De los fisioterapeutas."
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title2",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "afinidad": [
@@ -16007,6 +16025,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-49",
       "Artículo 49. Entidades aseguradoras autorizadas."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-309",
+      "Artículo 309. Censo."
     ]
   ],
   "afirmativo": [
@@ -16357,6 +16381,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-61",
       "Artículo 61. Examen de fondo de la solicitud de nulidad"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title10",
+      "art-93",
+      "Artículo 93. Asiento de inscripción."
     ]
   ],
   "afectarse": [
@@ -16467,6 +16497,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Organización del servicio penitenciario."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title5",
+      "art-73",
+      "Artículo 73. Mutación interadministrativa."
     ]
   ],
   "afiliados": [
@@ -17147,6 +17189,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos y órganos competentes para la au"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-292",
+      "Artículo 292. Requisitos de los representantes."
     ]
   ],
   "afectarles": [
@@ -17953,6 +18001,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-33",
       "Artículo 33. Régimen financiero y actuarial de los cont"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-87",
+      "Artículo 87. Criterios."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
     ]
   ],
   "afectaran": [
@@ -18621,6 +18681,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-20",
       "Artículo 20. Transmisión del derecho."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de Conservación."
     ]
   ],
   "afectiva": [
@@ -18707,6 +18773,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-45",
       "Artículo 45. Las comunicaciones orales, escritas o tele"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-sexies",
+      "Artículo 167 sexies. Obligaciones e incompatibilidades "
     ]
   ],
   "afloren": [
@@ -18861,6 +18933,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-191",
+      "Artículo 191. Deslinde y amojonamiento."
     ]
   ],
   "afectarlo": [
@@ -19209,6 +19287,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificaciones de los planes de mejora."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
     ]
   ],
   "afectividad": [
@@ -20365,6 +20449,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-9",
       "Artículo 9. Procedimiento de emergencia."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-23",
+      "Artículo 23. Horario general y apertura de establecimie"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-77",
+      "Artículo 77. Auditorías energéticas en las administraci"
     ]
   ],
   "afirmada": [
@@ -21061,6 +21157,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title12",
       "art-78",
       "Artículo 78. De la segregación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-87",
+      "Artículo 87. Servicio de mediación en materia de vivien"
     ]
   ],
   "afirmativos": [
@@ -21647,6 +21749,126 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-21",
       "Artículo 21. Infracciones de las personas organizadoras"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico de las declaraciones respo"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-9",
+      "Artículo 9. Régimen jurídico de autorizaciones y licenc"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad de declaraciones responsables, "
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de vigilancia y control de ac"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-24",
+      "Artículo 24. Registro de organizadores y establecimient"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos de espectadores y asistentes."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-45",
+      "Artículo 45. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title1",
+      "art-7",
+      "Artículo 7. Vigilancia."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencias de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-12",
+      "Artículo 12. Licencias de obras."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title3",
+      "art-24",
+      "Artículo 24. Protección del consumidor y del usuario."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-31",
+      "Artículo 31. Subsanación."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title4",
+      "art-38",
+      "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-127",
+      "Artículo 127. Tarifas."
     ]
   ],
   "aficiones": [
@@ -22291,6 +22513,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-220",
       "Artículo 220. Competencias de la Administración General"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos."
     ]
   ],
   "afecciones": [
@@ -23001,6 +23229,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-119",
+      "Artículo 119. Clasificación del suelo."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-182",
+      "Artículo 182. Coordinación y colaboración."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-30",
+      "Artículo 30. Determinaciones legales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-13",
+      "Artículo 13. Fondo climático de Navarra."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-17",
+      "Artículo 17. Perspectiva climática en los presupuestos."
     ]
   ],
   "afectarla": [
@@ -23325,6 +23583,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-90",
+      "Artículo 90. De los Decretos del Presidente, Decretos y"
     ]
   ],
   "afirmativas": [
@@ -24047,6 +24311,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones generales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-140",
+      "Artículo 140. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-244",
+      "Artículo 244. Objeto."
     ]
   ],
   "afianzar": [
@@ -25517,6 +25793,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-197",
+      "Artículo 197. Accesos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-97",
+      "Artículo 97. Obras y cargas de urbanización."
     ]
   ],
   "aforaran": [

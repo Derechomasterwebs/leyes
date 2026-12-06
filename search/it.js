@@ -3691,6 +3691,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-10",
       "Artículo 10. Documentación generada."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-86",
+      "Artículo 86. Devengo."
     ]
   ],
   "items": [
@@ -4145,6 +4151,14 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-89",
       "Artículo 89. Liquidación definitiva de la participación"
+    ]
+  ],
+  "itoiz": [
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-66",
+      "Artículo 66. Adaptación al cambio climático en materia "
     ]
   ]
 };

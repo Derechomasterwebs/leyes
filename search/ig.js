@@ -3951,6 +3951,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones empresariales."
     ]
   ],
   "iguale": [
@@ -4073,6 +4091,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Reparto de la prima de emisión."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-119",
+      "Artículo 119. Gestión del sistema de expropiación por c"
     ]
   ],
   "igualitario": [
@@ -4599,6 +4623,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Normas particulares de procedimiento."
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal de aplicación."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "ignorancia": [
@@ -4765,6 +4801,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios pedagógicos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-81",
+      "Artículo 81. De la organización."
     ]
   ],
   "igc": [
@@ -5263,6 +5305,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-hipotecaria-en-su-re",
       "Artículo primero. Modificación de la Ley Hipotecaria en"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-69",
+      "Artículo 69. Plazos de prescripción."
     ]
   ],
   "ignore": [
@@ -5415,6 +5463,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-29",
       "Artículo 29. Notificaciones."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "ignorarse": [
@@ -5637,6 +5691,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-23",
       "Artículo 23. De la prevención."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-61",
+      "Artículo 61. Adaptación al cambio climático."
     ]
   ],
   "igps": [
@@ -6093,6 +6153,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección."
     ]
   ],
   "igualase": [
@@ -6777,6 +6843,22 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ]
+  ],
+  "igualatorios": [
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias generales de la Organización C"
+    ]
+  ],
+  "igualas": [
+    [
+      "BOE-A-1999-1828",
+      "title4",
+      "art-23",
+      "Artículo 23. Secciones colegiales."
     ]
   ]
 };

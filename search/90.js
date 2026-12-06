@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["90"] = {
       "art-60-quater",
       "Artículo 60 quáter. Compraventas forzosas."
     ]
+  ],
+  "90cm": [
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-cuarto-superficie-maxima-y-tipos",
+      "Artículo cuarto. Superficie máxima y tipos."
+    ]
   ]
 };

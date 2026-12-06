@@ -6187,6 +6187,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-329",
+      "Artículo 329. Infracciones muy graves."
     ]
   ],
   "lotes": [
@@ -7573,6 +7579,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-51",
       "Artículo 51. Colores y emblemas institucionales."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-331",
+      "Artículo 331. Sanciones."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-59",
+      "Artículo 59. Registro de la huella de carbono de produc"
     ]
   ],
   "localizara": [
@@ -10493,6 +10511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-21",
       "Artículo 21. Facultades del equipo de inspección nacion"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-15",
+      "Artículo 15. Asamblea ciudadana navarra del cambio clim"
     ]
   ],
   "localizarse": [
@@ -10513,6 +10537,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-2002-de-1-de-juli",
       "Artículo primero. Modificación de la Ley 16/2002, de 1 "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-25",
+      "Artículo 25. Actuaciones en suelo urbanizable no sector"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29",
+      "Artículo 29. Régimen de las actuaciones en suelo no urb"
     ]
   ],
   "lonjas": [
@@ -11323,6 +11359,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-5",
+      "Artículo 5. Destino de las viviendas militares."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-121",
+      "Artículo 121. Reglas sobre el justiprecio y pago en esp"
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de Conservación."
     ]
   ],
   "logra": [
@@ -11525,6 +11585,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Pleno."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-186",
+      "Artículo 186. Carácter de utilidad pública."
     ]
   ],
   "logisticas": [
@@ -13437,6 +13503,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-135",
+      "Artículo 135. Recepción de las obras de urbanización."
     ]
   ],
   "lograre": [
@@ -13645,6 +13717,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Controversias."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-131",
+      "Artículo 131. Ayudas a la adquisición de tierras."
     ]
   ],
   "longitudinal": [
@@ -14227,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones de la Comisión Permanente."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "localizado": [
@@ -14457,6 +14541,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-48",
+      "Artículo 48. Ejecución."
     ]
   ],
   "longitud": [
@@ -15629,6 +15719,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-68",
       "Artículo 68. Requisitos para los cambios de base."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-42",
+      "Artículo 42. Contenido sustantivo."
     ]
   ],
   "losas": [
@@ -16091,6 +16187,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas obligatorias."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-38",
+      "Artículo 38. Determinaciones sobre los usos del suelo."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-64",
+      "Artículo 64. Adaptación al cambio climático en el medio"
     ]
   ],
   "lo3": [
@@ -16587,6 +16695,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Otros deberes de productores y distribuidor"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-127",
+      "Artículo 127. Contenido y efectos de la resolución por "
     ]
   ],
   "logo": [
@@ -16957,6 +17071,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Zonas vulnerables."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-91",
+      "Artículo 91. Obtención de los terrenos destinados para "
     ]
   ],
   "lonja": [
@@ -17157,6 +17277,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "logrono": [
@@ -18355,6 +18481,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-95",
       "Artículo 95. Localización de los paseos marítimos."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-48",
+      "Artículo 48. Contenido sustantivo."
     ]
   ],
   "logias": [

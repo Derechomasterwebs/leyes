@@ -385,6 +385,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-13",
       "Artículo 13. Obligaciones de la entidad organizadora de"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-8",
+      "Artículo 8. Obligaciones de las empresas navieras."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones generales."
     ]
   ],
   "rural": [
@@ -1907,6 +1925,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-24",
       "Artículo 24. Otras normas generales sobre traslados al "
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-218",
+      "Artículo 218. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-35",
+      "Artículo 35. Gases renovables y combustibles alternativ"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-72",
+      "Artículo 72. Obligaciones y movilización de recursos de"
     ]
   ],
   "ruct": [
@@ -2993,6 +3029,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "articulo-noveno-modalidad-procesal-en-materia-de-permisos-de",
       "Artículo noveno. Modalidad procesal en materia de permi"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-tercero-modificacion-de-secciones-de-la-ley-30-1992",
+      "Artículo tercero. Modificación de secciones de la Ley 3"
     ]
   ],
   "rurales": [
@@ -4011,6 +4053,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-19",
       "Artículo 19. Recintos de dominio público en suelo rústi"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprovechamiento de los grandes aparcamient"
     ]
   ],
   "ruina": [
@@ -4205,6 +4259,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-69",
       "Artículo 69. Modificación de la Ley 26/1999, de 9 de ju"
+    ],
+    [
+      "BOE-A-1999-15227",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución de contratos de las viviendas m"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-171",
+      "Artículo 171. Situación legal de ruina."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-172",
+      "Artículo 172. Ruina física inminente."
     ]
   ],
   "ruptura": [
@@ -4423,6 +4495,42 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-29",
       "Artículo 29. Programas generales de objetivos."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance de la adquisición o enajenación."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-5",
+      "Artículo 5. Condición temporal y requisitos aplicables "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-44",
+      "Artículo 44. Prohibiciones y limitaciones a la facultad"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación de la reserva de usufructo."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-62",
+      "Artículo 62. Irrevocabilidad y excepciones."
     ]
   ],
   "ruinosas": [
@@ -4901,6 +5009,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-1999-8584",
+      "title3",
+      "art-11",
+      "Artículo 11. Informe técnico de valoración."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-128",
+      "Artículo 128. Criterios de prioridad."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-144",
+      "Artículo 144. Actos de parcelación rústica."
     ]
   ],
   "rusticos": [
@@ -5419,6 +5545,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-74",
       "Artículo 74. Ayudas a los arrendatarios comprendidos en"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-69",
+      "Artículo 69. Tarifas."
     ]
   ],
   "ruedas": [
@@ -6087,6 +6219,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-514",
+      "Artículo 514. Tarifas."
     ]
   ],
   "rubi": [
@@ -7109,6 +7253,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores en materia de vivienda."
     ]
   ],
   "rumores": [
@@ -7431,6 +7587,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-52",
       "Artículo 52. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title5",
+      "art-98",
+      "Artículo 98. Plan General de Transformación."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-125",
+      "Artículo 125. Definición y fines."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-126",
+      "Artículo 126. Tipos de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-166",
+      "Artículo 166. Requisitos."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title3",
+      "art-37",
+      "Artículo 37. Formas de enajenación de bienes inmuebles "
     ]
   ],
   "ruinas": [
@@ -7657,6 +7843,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-70",
       "Artículo 70. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-48",
+      "Artículo 48. Competencias."
     ]
   ],
   "ruidos": [
@@ -7845,6 +8037,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-10",
       "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "rumania": [
@@ -8357,6 +8573,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-291",
+      "Artículo 291. Objeto del tributo."
     ]
   ],
   "rutinarios": [
@@ -8657,6 +8879,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-292",
+      "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "ruleta": [
@@ -8733,6 +8967,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-12",
       "Artículo 12. Clases de inspección."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ],
   "rubricadas": [
@@ -9217,6 +9457,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-24",
       "Artículo 24. Comercialización de carne de reses lidiada"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-320",
+      "Artículo 320. Hecho imponible."
     ]
   ],
   "rumasa": [

@@ -4113,6 +4113,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Delegación, avocación y encomienda de gest"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title9",
+      "art-58",
+      "Artículo 58. Irrenunciabilidad de la competencia. Deleg"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias orgánicas."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-74",
+      "Artículo 74. De la avocación."
     ]
   ],
   "avocado": [
@@ -4121,6 +4139,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-10",
       "Artículo 10. Avocación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-74",
+      "Artículo 74. De la avocación."
     ]
   ],
   "avocar": [
@@ -4249,6 +4273,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Delegación, avocación y encomienda de gest"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-74",
+      "Artículo 74. De la avocación."
     ]
   ],
   "avalada": [
@@ -7997,6 +8027,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-3",
+      "Artículo 3. Autoasistencia."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-4",
+      "Artículo 4. Asistencia a terceros."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-14",
+      "Artículo 14. Selección de los agentes de asistencia en "
+    ],
+    [
+      "BOE-A-1999-14614",
+      "title2",
+      "art-9",
+      "Artículo 9. Resolución."
     ]
   ],
   "aviacion": [
@@ -11399,6 +11459,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-25",
       "Artículo 25. Licencias obligatorias por dependencia."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-274",
+      "Artículo 274. Zonas de actuación urgente."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación y avances del planeamiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los Planes "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-70",
+      "Artículo 70. Suspensión cautelar de los Planes de Orden"
     ]
   ],
   "avanzados": [
@@ -11737,6 +11821,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-139",
+      "Artículo 139. Contratación con empresas de asistencia t"
     ]
   ],
   "avisar": [
@@ -13501,6 +13591,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-12",
       "Artículo 12. Puesta en práctica de estas medidas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-58",
+      "Artículo 58. Hecho imponible."
     ]
   ],
   "avisado": [
@@ -14449,6 +14545,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-70",
+      "Artículo 70. Adaptación en materia de turismo."
     ]
   ],
   "avisados": [
@@ -15803,6 +15905,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-50",
       "Artículo 50. Importe de los avales del Estado."
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-42",
+      "Artículo 42. Presentación de candidaturas y proclamació"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-68",
+      "Artículo 68. Condiciones de elegibilidad."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "avise": [
@@ -16959,6 +17079,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-2-bis",
+      "Artículo 2 bis. Excepciones a la prohibición de tala."
     ]
   ],
   "avd": [
@@ -18059,6 +18185,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Caracteres regionales."
+    ]
+  ],
+  "avestruz": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
     ]
   ]
 };

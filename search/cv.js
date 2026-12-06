@@ -46,5 +46,21 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "art-8",
       "Artículo 8. Obligaciones del coordinador de seguridad."
     ]
+  ],
+  "cvii": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ]
+  ],
+  "cviii": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
+    ]
   ]
 };

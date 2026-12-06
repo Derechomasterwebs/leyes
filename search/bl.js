@@ -2417,6 +2417,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-5",
       "Artículo 5. Utilización de lenguas cooficiales en mater"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-34",
+      "Artículo 34. Dendroenergía."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "bloqueada": [
@@ -3353,6 +3365,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-9",
       "Artículo 9. Comisión de Vigilancia de Actividades de Fi"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-25",
+      "Artículo 25. Cancelación parcial de imágenes y sonidos."
     ]
   ],
   "bloque": [
@@ -5167,6 +5185,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-6",
       "Artículo 6. Denominaciones del pan especial."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-28",
+      "Artículo 28. Inversiones de interés foral."
     ]
   ],
   "blanquet": [

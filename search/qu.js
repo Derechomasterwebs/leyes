@@ -8765,6 +8765,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de información sanitaria en materia"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-272",
+      "Artículo 272. Tarifa."
     ]
   ],
   "quinientos": [
@@ -9915,6 +9921,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-17",
       "Artículo 17. Reuniones de la Junta General."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-193",
+      "Artículo 193. Ordenamiento jurídico."
     ]
   ],
   "quejas": [
@@ -13579,6 +13597,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-4",
       "Artículo 4. Venta y suministro a través de máquinas exp"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-153",
+      "Artículo 153. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-197",
+      "Artículo 197. Tarifas."
     ]
   ],
   "quintas": [
@@ -15863,6 +15893,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-10",
       "Artículo 10. Plazo de validez."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-12",
+      "Artículo 12. Presupuestos de carbono."
     ]
   ],
   "quintos": [
@@ -16851,6 +16887,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-22",
       "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-50",
+      "Artículo 50. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-55",
+      "Artículo 55. Régimen jurídico."
     ]
   ],
   "quebrantos": [
@@ -17229,6 +17277,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del Reglamento del Impuesto so"
+    ],
+    [
+      "BOE-A-1999-17999",
+      "title1",
+      "art-8",
+      "Artículo 8. Devengo."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title2",
+      "art-6",
+      "Artículo 6. Gratificaciones e indemnizaciones al person"
     ]
   ],
   "quedado": [
@@ -18543,6 +18603,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "quirofano": [
@@ -19691,6 +19757,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-5",
+      "Artículo 5. Información obligatoria del etiquetado"
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "quinque": [
@@ -20717,6 +20795,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-21",
       "Artículo 21. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación de urgencia."
     ]
   ],
   "quaterdecies": [
@@ -25257,6 +25347,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-38",
       "Artículo 38. Entregas especiales de envíos postales."
+    ],
+    [
+      "BOE-A-1999-15529",
+      "title1",
+      "art-10",
+      "Artículo 10. Condiciones y obligaciones exigidas a los "
     ]
   ],
   "quieres": [
@@ -26785,6 +26881,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-41",
       "Artículo 41. Provisión de cargos vacantes."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-62",
+      "Artículo 62. Ocupación de cargos vacantes durante un ma"
     ]
   ],
   "quita": [
@@ -27633,6 +27735,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-147",
+      "Artículo 147. Obligaciones de los beneficiarios de la c"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-333",
+      "Artículo 333. Infracciones graves."
     ]
   ],
   "quebrante": [
@@ -28653,6 +28767,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-31",
       "Artículo 31. Disolución y liquidación de los Fondos de "
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-16",
+      "Artículo 16. Suelo no urbanizable de protección."
     ]
   ],
   "queso": [
@@ -28747,6 +28867,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Información."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-224",
+      "Artículo 224. Obras en edificios catalogados."
     ]
   ],
   "quitaran": [
@@ -28885,6 +29011,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title4",
+      "art-16",
+      "Artículo 16. Competencias de las Comisiones de Garantía"
     ]
   ],
   "quedarian": [
@@ -28931,6 +29063,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-74",
       "Artículo 74. Recursos contra sentencias y autos."
+    ],
+    [
+      "BOE-A-1999-16831",
+      "title1",
+      "art-8",
+      "Artículo 8. Aplazamientos."
     ]
   ],
   "quedaron": [
@@ -30011,6 +30149,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-1999-14521",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "queridos": [
@@ -30255,6 +30399,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-segundo",
       "Artículo segundo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-322",
+      "Artículo 322. Responsables."
     ]
   ],
   "quebrantase": [
@@ -30639,6 +30789,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6-ter",
       "Artículo 6 ter. Prescripciones de seguridad para las pe"
+    ]
+  ],
+  "quedaralegitimada": [
+    [
+      "BOE-A-2001-18984",
+      "title4",
+      "art-81",
+      "Artículo 81. Legitimación."
+    ]
+  ],
+  "quisquillas": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-296",
+      "Artículo 296. Cuotas tributarias de la tasa."
+    ]
+  ],
+  "quads": [
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-514",
+      "Artículo 514. Tarifas."
     ]
   ]
 };

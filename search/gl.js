@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title8",
+      "art-66",
+      "Artículo 66. Normativa aplicable."
     ]
   ],
   "globales": [
@@ -2649,6 +2655,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 38/1992, de 28 de di"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "globos": [
@@ -2949,6 +2961,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-7",
+      "Artículo 7. Lista de ingredientes."
     ]
   ],
   "glifosato": [

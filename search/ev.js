@@ -739,6 +739,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title2",
+      "art-29-bis",
+      "Artículo 29 bis. Régimen de ejecución de los actos prev"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-154",
+      "Artículo 154. Procedimiento de las licencias urbanístic"
     ]
   ],
   "evaluacion": [
@@ -7703,6 +7715,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Publicidad."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-6",
+      "Artículo 6. Registro de información."
     ]
   ],
   "evaluara": [
@@ -11223,6 +11241,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento especial sumario de retenció"
+    ],
+    [
+      "BOE-A-1999-7734",
+      "title8",
+      "art-41",
+      "Artículo 41. Plazo de convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-114",
+      "Artículo 114. Tarifa."
     ]
   ],
   "evaluado": [
@@ -13229,6 +13259,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Medidas en relación a su incorporación y p"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title9",
+      "art-133",
+      "Artículo 133. De la responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "evidencia": [
@@ -13987,6 +14029,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-64",
       "Artículo 64. Modalidades y formas de actuación de los t"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-8",
+      "Artículo 8. Justificación de la aplicación de subvencio"
     ]
   ],
   "evaluaran": [
@@ -16183,6 +16231,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Adopción de los acuerdos por la Comisión de"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
     ]
   ],
   "evaluada": [
@@ -17629,6 +17683,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title14",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title9",
+      "art-86",
+      "Artículo 86. Consejo de la Vivienda de Navarra."
     ]
   ],
   "evaluadas": [
@@ -18033,6 +18093,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-3",
       "Artículo 3. Condiciones psicofísicas."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan de Conservación."
     ]
   ],
   "evaluables": [
@@ -18517,6 +18583,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación de la Ley 25/1998, de 29 de j"
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-66",
+      "Artículo 66. De la iniciación."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-69",
+      "Artículo 69. Del procedimiento."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-150",
+      "Artículo 150. Procedimiento, aprobación y eficacia."
     ]
   ],
   "evacuara": [
@@ -19145,6 +19229,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Inspecciones y reconocimientos no programa"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-58",
+      "Artículo 58. Interpretación e integración."
     ]
   ],
   "evaporada": [
@@ -20927,6 +21023,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones en materia de seguridad ciudad"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title7",
+      "art-192",
+      "Artículo 192. Uso general."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-53",
+      "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title4",
+      "art-62",
+      "Artículo 62. Adaptación al cambio climático en el medio"
     ]
   ],
   "evitarse": [
@@ -21487,6 +21601,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-1999-6224",
+      "title1",
+      "art-1",
+      "Artículo 1. Asimilación a trabajadores por cuenta ajena"
     ]
   ],
   "evaluador": [
@@ -22651,6 +22771,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Empresas conservadoras."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la acción climática "
     ]
   ],
   "evolucionar": [
@@ -22775,6 +22901,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Validez del informe de participación volun"
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-19",
+      "Artículo 19. Prohibiciones a los colegiados."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
     ]
   ],
   "evasivas": [
@@ -23677,6 +23815,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-14",
       "Artículo 14. Personal docente."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-69",
+      "Artículo 69. Obligaciones."
     ]
   ],
   "evaluadores": [
@@ -24597,6 +24741,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-40",
       "Artículo 40. Actuaciones previas y expediente sancionad"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-163",
+      "Artículo 163. Actos no sujetos a título habilitantes de"
     ]
   ],
   "evitados": [
@@ -25717,6 +25867,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Trámite de audiencia."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-57",
+      "Artículo 57. Procedimiento de aprobación de los Planes "
     ]
   ],
   "evaluativa": [
@@ -25861,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-79",
       "Artículo 79. Cesión de cartera."
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title4",
+      "art-20",
+      "Artículo 20. Información periódica."
     ]
   ],
   "evidenciar": [
@@ -25929,6 +26091,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Sociedades asociadas."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
     ]
   ],
   "evidenciase": [
@@ -26079,6 +26247,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-136",
       "Artículo 136. Acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "evitada": [
@@ -26563,6 +26737,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Protección."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title4",
+      "art-57",
+      "Artículo 57. Restricciones de uso de los nombres regist"
     ]
   ],
   "evitables": [
@@ -26941,6 +27121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Declaración de zonas de mercado residencia"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title11",
+      "art-97",
+      "Artículo 97. Declaración de Zonas de Mercado Residencia"
     ]
   ],
   "evolutiva": [
@@ -27489,6 +27675,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-62",
       "Artículo 62. Responsabilidad del transmitente y del oto"
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-43",
+      "Artículo 43. Causas de revocación."
     ]
   ],
   "evidenciando": [
@@ -27943,6 +28135,22 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-31",
       "Artículo 31. Criterios de programación de servicios."
+    ]
+  ],
+  "evocar": [
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ]
+  ],
+  "evacuadores": [
+    [
+      "BOE-A-2022-6402",
+      "title2",
+      "art-12",
+      "Artículo 12. Presupuestos de carbono."
     ]
   ]
 };

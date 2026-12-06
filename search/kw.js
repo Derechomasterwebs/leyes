@@ -487,6 +487,18 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title1",
       "art-25",
       "Artículo 25. Derecho al cobro de la prima al consumo de"
+    ],
+    [
+      "BOE-A-1999-8577",
+      "title4",
+      "art-5",
+      "Artículo 5. Reducción de tarifas eléctricas de consumid"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title3",
+      "art-55",
+      "Artículo 55. Integración de las energías renovables en "
     ]
   ],
   "kwe": [

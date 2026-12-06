@@ -58,5 +58,13 @@ window.BOE_SEARCH_SHARDS["vp"] = {
       "art-16",
       "Artículo 16. Planes de inversión y autorización del vol"
     ]
+  ],
+  "vpo": [
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-10",
+      "Artículo 10. Precio máximo de venta y renta."
+    ]
   ]
 };

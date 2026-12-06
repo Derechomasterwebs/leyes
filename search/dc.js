@@ -176,5 +176,13 @@ window.BOE_SEARCH_SHARDS["dc"] = {
       "art-10-bis",
       "Artículo 10 bis. Filmoteca Española."
     ]
+  ],
+  "dcne": [
+    [
+      "BOE-A-1999-16747",
+      "title1",
+      "art-4",
+      "Artículo 4. Estudios sistemáticos."
+    ]
   ]
 };

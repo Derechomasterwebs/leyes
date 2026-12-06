@@ -597,6 +597,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-46",
       "Artículo 46. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligados principales al pago."
     ]
   ],
   "yacente": [
@@ -935,6 +941,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "yate": [
@@ -1015,6 +1027,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title5",
       "art-53",
       "Artículo 53. Personal de radiocomunicaciones."
+    ],
+    [
+      "BOE-A-1999-10807",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "yan": [

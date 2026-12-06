@@ -3929,6 +3929,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-20",
       "Artículo 20. Valoración de los derechos por servicios p"
+    ],
+    [
+      "BOE-A-1999-9653",
+      "title1",
+      "art-7",
+      "Artículo 7. Información."
+    ],
+    [
+      "BOE-A-1999-8648",
+      "title6",
+      "art-24",
+      "Artículo 24. Régimen de cancelación de grabaciones."
     ]
   ],
   "ajena": [
@@ -10905,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-10",
       "Artículo 10. Controversias."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "ajustandose": [
@@ -11621,6 +11639,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-19",
       "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-1995-18784",
+      "title4",
+      "art-29",
+      "Artículo 29. Instrumentos urbanísticos de ordenación y "
+    ],
+    [
+      "BOE-A-2006-3669",
+      "title3",
+      "art-11",
+      "Artículo 11. Infracciones."
     ]
   ],
   "ajusten": [
@@ -14267,6 +14297,30 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-10",
       "Artículo 10. Aplicación y solicitud de la franquicia de"
+    ],
+    [
+      "BOE-A-1999-15686",
+      "title1",
+      "art-3",
+      "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-158",
+      "Artículo 158. Plazos y caducidad de las licencias y las"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-194",
+      "Artículo 194. Legalización de actos de edificación o us"
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title4",
+      "art-57",
+      "Artículo 57. Potestad de recuperación posesoria."
     ]
   ],
   "ajeno": [
@@ -15109,6 +15163,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-22",
       "Artículo 22. Requisitos de las operaciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quater",
+      "Artículo 3 quáter. Sistema de deducciones fiscales para"
     ]
   ],
   "ajuar": [
@@ -15475,6 +15535,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-51",
       "Artículo 51. Criterios aplicables."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title5",
+      "art-40",
+      "Artículo 40. Información a ofrecer en el arrendamiento "
     ]
   ],
   "ajustarla": [

@@ -323,6 +323,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title2",
       "art-8",
       "Artículo 8. Cumplimiento de Normas de correcta fabricac"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ]
 };

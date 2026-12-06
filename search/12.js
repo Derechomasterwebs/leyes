@@ -80,5 +80,13 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
     ]
+  ],
+  "120cm": [
+    [
+      "BOE-A-2002-6235",
+      "title1",
+      "articulo-cuarto-superficie-maxima-y-tipos",
+      "Artículo cuarto. Superficie máxima y tipos."
+    ]
   ]
 };

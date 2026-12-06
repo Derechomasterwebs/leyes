@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xvi": [
@@ -441,6 +447,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title8",
+      "art-288",
+      "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "xviii": [
@@ -599,6 +617,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title2",
       "art-14",
       "Artículo 14. Permisos de circulación."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-32",
+      "Artículo 32."
     ]
   ]
 };

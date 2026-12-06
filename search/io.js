@@ -865,6 +865,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title2",
       "art-16",
       "Artículo 16. Enumeración."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-8",
+      "Artículo 8. Actividades y trabajos de especial peligros"
     ]
   ],
   "ion": [
@@ -1009,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-6",
+      "Artículo 6. Denominación de venta."
     ]
   ],
   "iones": [
@@ -1103,6 +1115,14 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-6",
       "Artículo 6. Envasado y etiquetado."
+    ]
+  ],
+  "ionicos": [
+    [
+      "BOE-A-1999-11049",
+      "title3",
+      "art-2",
+      "Artículo 2. Definiciones y denominación."
     ]
   ]
 };

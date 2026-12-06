@@ -5363,6 +5363,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "articulo-decimo-proteccion-de-la-maternidad",
       "Artículo décimo. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-1999-4525",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones de la empresa usuaria desde el"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title3",
+      "art-70",
+      "Artículo 70. Suspensión cautelar de los Planes de Orden"
     ]
   ],
   "necesario": [
@@ -11059,6 +11077,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-53",
       "Artículo 53. Faltas graves."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title7",
+      "art-38",
+      "Artículo 38. Faltas graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title5",
+      "art-167-2",
+      "Artículo 167 nonies. Infracciones de las entidades priv"
     ]
   ],
   "negarse": [
@@ -11679,6 +11709,36 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-19",
       "Artículo 19. Faltas."
+    ],
+    [
+      "BOE-A-1999-847",
+      "title1",
+      "articulo-primero-modificacion-del-articulado-de-la-ley-30-19",
+      "Artículo primero. Modificación del articulado de la Ley"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-329",
+      "Artículo 329. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title7",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "negra": [
@@ -12073,6 +12133,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-341",
+      "Artículo 341. Tarifa."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-346",
+      "Artículo 346. Tarifas."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-538",
+      "Artículo 538. Tarifas."
     ]
   ],
   "negociaciones": [
@@ -13593,6 +13671,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-7",
       "Artículo 7. Libertad de forma."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-7",
+      "Artículo 7. Declaraciones responsables, autorizaciones "
     ]
   ],
   "negociados": [
@@ -14471,6 +14555,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen jurídico de la contratación en el "
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-56",
+      "Artículo 56. De las clases de órganos administrativos."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-62",
+      "Artículo 62. De los servicios, secciones y negociados."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-247",
+      "Artículo 247. Celebración y perfeccionamiento."
+    ],
+    [
+      "BOE-A-2007-9893",
+      "title8",
+      "art-103",
+      "Artículo 103. Ámbito de aplicación."
     ]
   ],
   "negociadora": [
@@ -17925,6 +18033,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-primero-permisos-retribuidos",
       "Artículo primero. Permisos retribuidos."
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title10",
+      "art-328",
+      "Artículo 328. Infracciones graves."
     ]
   ],
   "negociar": [
@@ -22499,6 +22613,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Calidad del servicio."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title7",
+      "art-247",
+      "Artículo 247. Celebración y perfeccionamiento."
     ]
   ],
   "negociaran": [
@@ -23003,6 +23123,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-45",
       "Artículo 45. Actos de suscripción de acciones y de apor"
+    ],
+    [
+      "BOE-A-1999-11049",
+      "title8",
+      "art-13",
+      "Artículo 13. Exportación."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-16",
+      "Artículo 16. Licencia municipal de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-8",
+      "Artículo 8. Licencias de funcionamiento."
+    ],
+    [
+      "BOE-A-1998-9648",
+      "title2",
+      "art-18",
+      "Artículo 18. Locales con licencia."
     ]
   ],
   "negociadores": [
@@ -23339,6 +23483,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-10",
       "Artículo 10. Tipos de suministro."
+    ],
+    [
+      "BOE-A-2001-18984",
+      "title6",
+      "art-192",
+      "Artículo 192. Visitas y actas de inspección."
     ]
   ],
   "necesitados": [
@@ -26121,6 +26271,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-30",
       "Artículo 30. Depósito en buzones."
+    ],
+    [
+      "BOE-A-1999-1828",
+      "title3",
+      "art-17",
+      "Artículo 17. Derechos de los colegiados."
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias municipales."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
     ]
   ],
   "netos": [
@@ -28191,6 +28359,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title2",
+      "art-15",
+      "Artículo 15. Fomento de la rehabilitación."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title3",
+      "art-75",
+      "Artículo 75. Capacidad."
     ]
   ],
   "negase": [
@@ -30235,6 +30415,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-22",
       "Artículo 22. Aplicación de la tarifa de acceso del esca"
+    ],
+    [
+      "BOE-A-2011-7840",
+      "title5",
+      "art-46",
+      "Artículo 46. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -30647,6 +30833,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Duración de los programas de apoyo."
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-61",
+      "Artículo 61. Tarifas."
     ]
   ],
   "necesita": [
@@ -30925,6 +31117,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1999-8583",
+      "title3",
+      "art-11",
+      "Artículo 11. Procedimiento para posibilitar la gratuida"
     ]
   ],
   "negros": [
@@ -31235,6 +31433,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-14",
       "Artículo 14. Tasa por derechos de examen."
+    ],
+    [
+      "BOE-A-2002-7297",
+      "title6",
+      "art-86",
+      "Artículo 86. Del derecho de acceso a los archivos y reg"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title9",
+      "art-311",
+      "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-29",
+      "Artículo 29. Causas generales de revocación."
     ]
   ],
   "negrita": [
@@ -31751,6 +31967,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificaciones de la Ley 13/1982, de 7 de "
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-3-quinquies",
+      "Artículo 3 quinquies. Igualdad en el acceso y la ocupac"
     ]
   ],
   "neonatal": [
@@ -32501,6 +32723,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "necesitase": [
@@ -32539,6 +32767,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-8",
       "Artículo 8. Gastos de funcionamiento."
+    ],
+    [
+      "BOE-A-1999-8934",
+      "title1",
+      "art-4",
+      "Artículo 4. Atención a la necesidad de recursos adicion"
     ]
   ],
   "negarsele": [
@@ -32935,6 +33169,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-33",
       "Artículo 33. Modificación de las condiciones del contra"
+    ],
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-72",
+      "Artículo 72. Obligaciones y movilización de recursos de"
     ]
   ],
   "neutrales": [
@@ -33381,6 +33621,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación del Real Decreto 1619/2005, d"
+    ],
+    [
+      "BOE-A-2003-5183",
+      "title5",
+      "art-79",
+      "Artículo 79. Tarifas."
     ]
   ],
   "network": [
@@ -33627,6 +33873,54 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-13-ter",
       "Artículo 13 ter. Obligaciones vinculadas al Plan de Rec"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title1",
+      "art-2",
+      "Artículo 2. Proyectos Next Generation EU."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de control previo aplicable a los e"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos para la tramitación de subvencio"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-7",
+      "Artículo 7. Bases reguladoras y convocatoria de las sub"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-8",
+      "Artículo 8. Justificación de la aplicación de subvencio"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-9",
+      "Artículo 9. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-10",
+      "Artículo 10. Ampliación del plazo de vigencia de los co"
+    ],
+    [
+      "BOE-A-2021-9240",
+      "title2",
+      "art-11",
+      "Artículo 11. Encargos a entes instrumentales."
     ]
   ],
   "nep": [
@@ -34169,6 +34463,48 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-3",
+      "Artículo 3. Área de influencia económica."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de protección."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-7",
+      "Artículo 7. Patronato."
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-9",
+      "Artículo 9. Instrumentos de programación y planificació"
+    ],
+    [
+      "BOE-A-1999-782",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen sancionador."
     ]
   ],
   "neumatico": [
@@ -34469,6 +34805,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación individual de las víctimas a fi"
+    ],
+    [
+      "BOE-A-2015-4102",
+      "title6",
+      "art-141",
+      "Artículo 141. Iniciación a solicitud de los interesados"
+    ],
+    [
+      "BOE-A-2010-8618",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos legales."
     ]
   ],
   "nerja": [
@@ -34601,6 +34949,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de autenticidad y calidad de los "
+    ],
+    [
+      "BOE-A-1999-17996",
+      "title5",
+      "art-11",
+      "Artículo 11. Marcado de fechas."
     ]
   ],
   "neerlandes": [
@@ -35421,6 +35775,28 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Programa de garantía de calidad."
+    ]
+  ],
+  "neutras": [
+    [
+      "BOE-A-2022-6402",
+      "title5",
+      "art-80",
+      "Artículo 80. Uso de modos sostenibles y combustibles al"
+    ]
+  ],
+  "negociales": [
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-9",
+      "Artículo 9. Reglas interpretativas."
+    ],
+    [
+      "BOE-A-2022-20278",
+      "title2",
+      "art-24",
+      "Artículo 24. Novación de la donación universal."
     ]
   ]
 };
