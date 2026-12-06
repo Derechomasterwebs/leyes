@@ -18909,6 +18909,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-135",
       "Artículo 135. Grupo cooperativo."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración general d"
     ]
   ],
   "empleados": [
@@ -25267,6 +25273,96 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-46",
       "Artículo 46. Internacionalización del Sistema Aragonés "
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-7",
+      "Artículo 7. Entidades."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-11",
+      "Artículo 11. Portal Andaluz del Emprendimiento."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-18",
+      "Artículo 18. Microprogramas rurales para emprender."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de consolidación de la actividad e"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de incentivo del emprendimiento in"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title4",
+      "art-24",
+      "Artículo 24. Educación Secundaria y Formación Profesion"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title4",
+      "art-25",
+      "Artículo 25. Sistema universitario."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title4",
+      "art-26",
+      "Artículo 26. Reconocimiento social de la actividad empr"
     ]
   ],
   "emprendimiento": [
@@ -26651,6 +26747,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas contra la discriminación en el tra"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
     ]
   ],
   "empresarios": [
@@ -28335,6 +28437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "embutida": [
@@ -28849,6 +28957,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-35",
       "Artículo 35. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title11",
+      "art-39",
+      "Artículo 39. Tratamiento igualitario de la información "
     ]
   ],
   "empleen": [
@@ -33337,6 +33451,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-28",
       "Artículo 28. Exhibición de etiquetas."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "empleado": [
@@ -42463,6 +42583,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-18",
       "Artículo 18. Servicio de provisión inmediata de aliment"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-71",
+      "Artículo 71. Protección de la maternidad."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "embriaguez": [
@@ -47057,6 +47189,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title3",
+      "art-12",
+      "Artículo 12. Derechos de las personas cántabras en el e"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-14",
+      "Artículo 14. Competencias del Consejo de Casas de Canta"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-6",
+      "Artículo 6. Retorno."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-15",
+      "Artículo 15. Censo Virtual de Asturianos en el Exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "emitan": [
@@ -50571,6 +50733,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Incentivo a municipios emprendedores extrem"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "emprendedores": [
@@ -56999,6 +57185,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-71",
       "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-31",
+      "Artículo 31. Forma de concertación."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-35",
+      "Artículo 35. Concertación o reserva previa."
     ]
   ],
   "emisor": [
@@ -62309,6 +62507,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-40",
       "Artículo 40. Funciones de las agrupaciones de voluntari"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-38",
+      "Artículo 38. Juventud."
     ]
   ],
   "eminentemente": [
@@ -66119,6 +66323,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-26",
       "Artículo 26. Órganos de asesoramiento y comisiones de t"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "empezada": [
@@ -67165,6 +67375,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
     ]
   ],
   "empadronamiento": [
@@ -68213,6 +68435,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-44",
+      "Artículo 44. Iniciativa institucional para las consulta"
     ]
   ],
   "empadronados": [
@@ -68377,6 +68605,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-48",
+      "Artículo 48. Iniciativa para las consultas participativ"
     ]
   ],
   "emanar": [
@@ -69343,6 +69589,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "emblemas": [
@@ -69735,6 +69987,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-50",
       "Artículo 50. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "emblema": [
@@ -70073,6 +70331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-38",
       "Artículo 38. Clases y régimen."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "emprestito": [
@@ -72027,6 +72291,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embalsadas": [
@@ -75499,6 +75769,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-101",
       "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos personales."
     ]
   ],
   "emplazando": [
@@ -77329,6 +77605,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-48",
+      "Artículo 48. Iniciativa para las consultas participativ"
     ]
   ],
   "emprendidas": [
@@ -77559,6 +77847,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "empezaran": [
@@ -77741,6 +78035,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Comisión Promotora e inicio del procedimien"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-59",
+      "Artículo 59. Responsabilidad y prescripción de las infr"
     ]
   ],
   "embarazos": [
@@ -77905,6 +78205,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
     ]
   ],
   "emigracion": [
@@ -78471,6 +78783,90 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-108",
       "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestaciones a favor de las Casas de Canta"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-14",
+      "Artículo 14. Competencias del Consejo de Casas de Canta"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-18",
+      "Artículo 18. Atribuciones de la Presidencia, Vicepresid"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-15",
+      "Artículo 15. Censo Virtual de Asturianos en el Exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Comunidades Astur"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-22",
+      "Artículo 22. Plan Integral de Emigración."
     ]
   ],
   "ema": [
@@ -79119,6 +79515,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas menores de edad."
     ]
   ],
   "empatica": [
@@ -79437,6 +79839,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-58",
+      "Artículo 58. Conciliación en las empresas privadas."
     ]
   ],
   "emancipado": [
@@ -79839,6 +80253,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-29",
+      "Artículo 29. Trámite de información pública y consulta "
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución."
     ]
   ],
   "empaquetados": [
@@ -81805,6 +82231,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-36",
       "Artículo 36. Actuaciones en el ámbito de la cultura emp"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-7",
+      "Artículo 7. Entidades."
     ]
   ],
   "emeticos": [
@@ -82343,6 +82781,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "embaladas": [
@@ -82907,6 +83351,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-59",
       "Artículo 59. Finalidades y funciones."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
     ]
   ],
   "emprendida": [
@@ -83201,6 +83651,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-14",
+      "Artículo 14. Consentimiento informado y decisión compar"
     ]
   ],
   "emprenderse": [
@@ -84169,6 +84625,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "embar": [
@@ -85577,6 +86039,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4",
       "Artículo 4. Misión."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-3",
+      "Artículo 3. Destinatarios."
     ]
   ],
   "emplease": [
@@ -85767,6 +86235,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-52",
       "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "emsa": [
@@ -86705,6 +87179,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "empriu": [
@@ -86775,6 +87255,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
     ]
   ],
   "empoderador": [
@@ -87009,6 +87495,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Rol de persona cuidadora."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
     ]
   ],
   "emigran": [
@@ -87017,6 +87509,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones de las comunidades castellanas y"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
     ]
   ],
   "emisorista": [
@@ -87283,6 +87781,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-15",
+      "Artículo 15. Censo Virtual de Asturianos en el Exterior"
     ]
   ],
   "emanase": [
@@ -87349,6 +87859,26 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-56",
       "Artículo 56. Equipaje de mano."
+    ]
+  ],
+  "emigrado": [
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-15",
+      "Artículo 15. Censo Virtual de Asturianos en el Exterior"
     ]
   ]
 };

@@ -19209,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "solidos": [
@@ -33559,6 +33565,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-22",
       "Artículo 22. Fomento de las plataformas tecnológicas."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title6",
+      "art-65",
+      "Artículo 65. Sistema público de participación digital."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "soporta": [
@@ -38621,6 +38639,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-123",
       "Artículo 123. Funciones de los liquidadores."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-22",
+      "Artículo 22. Sujetos responsables."
     ]
   ],
   "solidez": [
@@ -48903,6 +48939,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Recursos de protección y de atención a nec"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-8",
+      "Artículo 8. Asistencia en el sistema educativo."
     ]
   ],
   "sometan": [
@@ -54599,6 +54641,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-13",
       "Artículo 13. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas menores de edad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "sobreseimiento": [
@@ -62927,6 +62981,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Servicios y prestaciones objeto de concerta"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-29",
+      "Artículo 29. Apoyo emocional durante el proceso del fin"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-31",
+      "Artículo 31. Observatorio de la Muerte Digna."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-6",
+      "Artículo 6. Características del sistema de apoyos."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
     ]
   ],
   "sonido": [
@@ -63649,6 +63739,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-9",
       "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "someterla": [
@@ -67137,6 +67233,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-25",
       "Artículo 25. Baja de personal retirado, o con la condic"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios objeto de concierto."
     ]
   ],
   "soportada": [
@@ -69119,6 +69221,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-34",
       "Artículo 34. Tarifas."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos para su titularidad."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
     ]
   ],
   "sobrevaloracion": [
@@ -73815,6 +73929,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-14",
       "Artículo 14. Derecho de cesación y rectificación."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-24",
+      "Artículo 24. Composición del Consell de la Joventut de "
     ]
   ],
   "societarios": [
@@ -74309,6 +74429,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-156",
       "Artículo 156. Régimen económico."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-15",
+      "Artículo 15. Resultados del ejercicio."
     ]
   ],
   "solucionar": [
@@ -74887,6 +75013,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas destina"
     ]
   ],
   "solicitarlos": [
@@ -78887,6 +79019,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-15",
       "Artículo 15. Procedimiento de la solicitud de cesación "
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-20",
+      "Artículo 20. Transparencia y acceso a la información."
     ]
   ],
   "solar": [
@@ -80517,6 +80655,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatutos."
     ]
   ],
   "soportaron": [
@@ -82353,6 +82497,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "solidarios": [
@@ -84495,6 +84645,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-47",
+      "Artículo 47. Fomento del empleo."
     ]
   ],
   "socioformativo": [
@@ -84947,6 +85109,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "solicitare": [
@@ -85931,6 +86099,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-53",
       "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "sometiendo": [
@@ -87571,6 +87745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-52",
+      "Artículo 52. Ayudas a la accesibilidad por razón de dis"
     ]
   ],
   "sobrevengan": [
@@ -88397,6 +88577,36 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso al entorno de los adiest"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "societario": [
@@ -88789,6 +88999,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones sociales de la microempresa co"
     ]
   ],
   "soberana": [
@@ -89153,6 +89369,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
     ]
   ],
   "soberanas": [
@@ -90181,6 +90403,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-45",
       "Artículo 45. El planeamiento municipal de instalaciones"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-67",
+      "Artículo 67. Igualdad de género y personas mayores."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
     ]
   ],
   "sod": [
@@ -93043,6 +93277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de una contingentación espe"
     ]
   ],
   "sobreexplotados": [
@@ -93653,6 +93893,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "sobrevenir": [
@@ -95783,6 +96029,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
     ]
   ],
   "sordociegas": [
@@ -96505,6 +96757,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-33",
+      "Artículo 33. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-45",
+      "Artículo 45. Infracciones leves."
     ]
   ],
   "sobrevenga": [
@@ -99557,6 +99821,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-11",
       "Artículo 11. Modificación de la Ley 1/2002, de 28 de fe"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
     ]
   ],
   "sobresaliente": [
@@ -99807,6 +100077,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-19",
       "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración con la Comunidad Autónoma de "
     ]
   ],
   "socioeducativo": [
@@ -100181,6 +100457,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-80",
+      "Artículo 80. Desarrollo rural."
     ]
   ],
   "socioprofesionales": [
@@ -100599,6 +100881,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Agentes."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sofia": [
@@ -101393,6 +101681,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades de intervención del Tercer Sect"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las Casas de Cantabria en el or"
     ]
   ],
   "socioeducativas": [
@@ -104159,6 +104453,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-63",
+      "Artículo 63. Investigación biomédica y sociosanitaria."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "sociosanitarias": [
@@ -105391,6 +105709,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-32",
+      "Artículo 32. Competencias municipales."
     ]
   ],
   "solicitandole": [
@@ -106489,6 +106813,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-20",
+      "Artículo 20. Incorporación de innovaciones tecnológicas"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
     ]
   ],
   "soportarlos": [
@@ -107455,6 +107803,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-43",
       "Artículo 43. Impulso y apoyo público a la I+D+i aragone"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a un trato digno."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito comunitario."
     ]
   ],
   "solados": [
@@ -108841,6 +109207,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-32",
+      "Artículo 32. Competencias municipales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "solventes": [
@@ -111913,6 +112297,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-11",
+      "Artículo 11. Socorrista Deportiva/Deportivo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-17",
+      "Artículo 17. Cualificación necesaria para el ejercicio "
     ]
   ],
   "sopas": [
@@ -112385,6 +112787,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbitos de actuación de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-3",
+      "Artículo 3. Servicios objeto de concierto."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "sobrepeso": [
@@ -114339,6 +114765,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-17",
+      "Artículo 17. Cualificación necesaria para el ejercicio "
     ]
   ],
   "someramente": [
@@ -114737,6 +115175,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 14/2010, de 16 de di"
     ]
   ],
   "sometiera": [
@@ -114885,6 +115329,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
     ]
   ],
   "soponizacion": [
@@ -116677,6 +117127,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-41",
       "Artículo 41. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title5",
+      "art-28",
+      "Artículo 28. Ayudas a entidades sin ánimo de lucro."
     ]
   ],
   "solia": [
@@ -116919,6 +117375,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "solistas": [
@@ -117493,6 +117955,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-22",
       "Artículo 22. El Centro Eurolatinoamericano de Juventud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "socialyala": [
@@ -119607,6 +120075,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-47",
       "Artículo 47. Sistemas de vigilancia móvil."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "solanar": [
@@ -121509,6 +121983,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "souvenirs": [
@@ -121705,6 +122185,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-63",
       "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-35",
+      "Artículo 35. Criterios comunes de evaluación de actuaci"
     ]
   ],
   "socioeductivas": [
@@ -122843,6 +123329,14 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ]
+  ],
+  "sociabilizada": [
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ]
 };

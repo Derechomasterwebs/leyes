@@ -5261,6 +5261,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
     ]
   ],
   "erronea": [
@@ -5599,6 +5611,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "eruptivos": [
@@ -6239,6 +6257,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-89",
       "Artículo 89. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "erasmus": [
@@ -6585,6 +6609,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-5",
       "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-31",
+      "Artículo 31. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
     ]
   ],
   "erige": [
@@ -9289,6 +9331,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-27",
       "Artículo 27. Acceso de las mujeres a las tecnologías de"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
     ]
   ],
   "eritrodiol": [

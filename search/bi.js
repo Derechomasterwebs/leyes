@@ -8755,6 +8755,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-37",
       "Artículo 37. Régimen de contratación y responsabilidad "
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "billetes": [
@@ -10403,6 +10409,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-190",
       "Artículo 190. Consejo Superior del Cooperativismo de Ex"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "biblioteca": [
@@ -16637,6 +16655,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "bisuteria": [
@@ -21529,6 +21553,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-41",
       "Artículo 41. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "bilateralmente": [
@@ -23885,6 +23915,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-63",
+      "Artículo 63. Investigación biomédica y sociosanitaria."
     ]
   ],
   "bilingue": [
@@ -24121,6 +24157,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "bilingues": [
@@ -25387,6 +25429,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title11",
       "art-136",
       "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
     ]
   ],
   "bianualmente": [
@@ -25571,6 +25619,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Composición de la Comisión."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-30",
+      "Artículo 30. Comités de Ética para la Atención Sanitari"
     ]
   ],
   "bioliquido": [
@@ -25811,6 +25865,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-33",
       "Artículo 33. Nombramiento y contratación de personal de"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-26",
+      "Artículo 26. Régimen de convocatorias."
     ]
   ],
   "bimestrales": [
@@ -27275,6 +27335,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-19",
       "Artículo 19. Calificación energética de edificios de la"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "biosfera": [
@@ -27589,6 +27655,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-104",
       "Artículo 104. Competencia."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "bilbao": [
@@ -28259,6 +28331,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-48",
       "Artículo 48. Depósitos bibliográficos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
     ]
   ],
   "bibliometria": [
@@ -29939,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title11",
       "art-135",
       "Artículo 135. Vías específicas para ciclistas."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "biosimilar": [
@@ -31353,6 +31437,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
     ]
   ],
   "binominal": [
@@ -33233,6 +33323,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-22",
       "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "bibliobus": [
@@ -33589,6 +33685,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Educación infantil."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "biosicosocial": [
@@ -33745,6 +33847,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "bipolaridad": [
@@ -34079,6 +34187,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-11",
       "Artículo 11. Categorías del patrimonio cultural inmater"
+    ]
+  ],
+  "bibliogra": [
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-36",
+      "Artículo 36. Promoción de una cultura inclusiva."
+    ]
+  ],
+  "bioantropologicas": [
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-12",
+      "Artículo 12. Traslado de restos y pruebas genéticas."
     ]
   ]
 };

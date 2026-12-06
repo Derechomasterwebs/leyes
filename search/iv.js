@@ -1522,5 +1522,79 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-6",
       "Artículo 6. Comisión técnica de inversiones."
     ]
+  ],
+  "ivaj": [
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-6",
+      "Artículo 6. Institut Valencià de la Joventut."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos directivos del Ivaj."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-15",
+      "Artículo 15. Actos que ponen fin a la vía administrativ"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-17",
+      "Artículo 17. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-34",
+      "Artículo 34. Evaluación del impacto de la Estrategia va"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos de apoyo de la Estrategia valenc"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-40",
+      "Artículo 40. Rendición de cuenta."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ]
   ]
 };

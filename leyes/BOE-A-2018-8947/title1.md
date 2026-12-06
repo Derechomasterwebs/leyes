@@ -1,0 +1,346 @@
+<!-- ART:art-1 -->
+# Artículo 1. Objeto de la ley.
+
+1. Es objeto de esta ley regular la publicidad institucional entendida como la actividad publicitaria promovida por las administraciones e instituciones públicas de la Generalitat, así como por las empresas y organismos que de ellas dependen, y definir y garantizar el uso de la publicidad institucional exclusivamente en beneficio de la ciudadanía, para que sea informada de sus derechos y de los servicios públicos concretos a los que puede acceder, bajo la concepción ciudadana colectiva y no partidista de las infraestructuras y servicios públicos. También es objeto de la ley que la publicidad institucional sirva para informar a la ciudadanía de sus responsabilidades legales, cívicas y sociales o para requerir un determinado comportamiento en función de un concreto bien jurídico a proteger.
+
+2. La presente ley tiene por objeto garantizar que la gestión comunicativa pública de la implantación de nuevos servicios o la puesta en marcha de nuevas infraestructuras públicas no esté al servicio de intereses personales o partidistas.
+
+3. La presente ley tiene por objeto garantizar la comunicación y la publicidad institucional como un derecho de la ciudadanía y un deber de las instituciones.
+
+4. La presente ley garantiza la transparencia, garantía de una mayor accesibilidad a la ciudadanía y la preservación de la lealtad institucional y la pluralidad de medios.
+
+5. La distribución de la publicidad institucional deberá efectuarse con criterios objetivos evitando la discrecionalidad y promoviendo el acceso de los medios de comunicación de proximidad, incluidos los medios comunitarios.
+
+<!-- ART:art-2 -->
+# Artículo 2. Definiciones.
+
+1. Es publicidad institucional la promovida por las administraciones públicas y realizada para:
+
+a) Promover valores y conductas que consoliden la democracia, la libertad, la convivencia, la igualdad y la solidaridad.
+
+b) Informar a la ciudadanía de sus derechos y sus obligaciones y de los servicios, las actividades y los programas de los que pueda hacer uso.
+
+c) Fomentar actitudes y comportamientos cívicos en la ciudadanía con relación a bienes o servicios públicos de carácter educativo, cultural, social, sanitario, de fomento del empleo y otros de naturaleza equivalente.
+
+d) Difundir información sobre los derechos y deberes de la ciudadanía y los servicios, actividades y programas de los que se puede beneficiar.
+
+e) Anunciar medidas de prevención de riesgos, de orden o seguridad pública o de evitación o reparación de daños que afecten a las personas, su salud o sus bienes, y al medio natural.
+
+f) Anunciar medidas en caso de situaciones de emergencia o catástrofe, así como las acciones a llevar a cabo por las personas afectadas para su protección.
+
+g) Difundir los procesos electorales.
+
+h) Difundir el contenido de aquellas disposiciones jurídicas que, por su novedad o repercusión social, aconsejan su conocimiento general.
+
+i) Difundir ofertas de empleo público.
+
+j) Difundir actitudes cívicas en beneficio de la colectividad y los valores de convivencia y solidaridad entre los ciudadanos y ciudadanas.
+
+k) Contribuir a la difusión y mejora de la Comunitat Valenciana y de su patrimonio histórico y cultural.
+
+l) La promoción de los propios valores, imagen o señas de identidad del territorio o la población de la administración anunciante.
+
+m) Apoyar a los sectores económicos valencianos, mediante la promoción de la comercialización de productos valencianos, especialmente en el exterior de la Comunitat Valenciana, y de acciones que impulsen a nuestra Comunitat como destino turístico.
+
+2. En todo caso, no se considera publicidad institucional la realizada en el trámite de cualquier expediente administrativo.
+
+3. Las campañas institucionales y las publicaciones institucionales se desarrollarán exclusivamente cuando concurran razones de interés ciudadano público y en el ejercicio de competencias propias.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2018-06-12 | redacción BOE-A-2018-8947)
+
+# Artículo 2. Definiciones.
+
+1. Es publicidad institucional la promovida por las administraciones públicas y realizada para:
+
+a) Promover valores y conductas que consoliden la democracia, la libertad, la convivencia, la igualdad y la solidaridad.
+
+b) Informar a la ciudadanía de sus derechos y sus obligaciones y de los servicios, las actividades y los programas de los que pueda hacer uso.
+
+c) Fomentar actitudes y comportamientos cívicos en la ciudadanía con relación a bienes o servicios públicos de carácter educativo, cultural, social, sanitario, de fomento del empleo y otros de naturaleza equivalente.
+
+d) Difundir información sobre los derechos y deberes de la ciudadanía y los servicios, actividades y programas de los que se puede beneficiar.
+
+e) Anunciar medidas de prevención de riesgos, de orden o seguridad pública o de evitación o reparación de daños que afecten a las personas, su salud o sus bienes, y al medio natural.
+
+f) Anunciar medidas en caso de situaciones de emergencia o catástrofe, así como las acciones a llevar a cabo por las personas afectadas para su protección.
+
+g) Difundir los procesos electorales y fomentar el ejercicio del derecho al voto.
+
+h) Difundir el contenido de aquellas disposiciones jurídicas que, por su novedad o repercusión social, aconsejan su conocimiento general.
+
+i) Difundir ofertas de empleo público.
+
+j) Difundir actitudes cívicas en beneficio de la colectividad y los valores de convivencia y solidaridad entre los ciudadanos y ciudadanas.
+
+k) Contribuir a la difusión y mejora de la Comunitat Valenciana y de su patrimonio histórico y cultural.
+
+l) La promoción de los propios valores, imagen o señas de identidad del territorio o la población de la administración anunciante.
+
+m) Apoyar a los sectores económicos valencianos, mediante la promoción de la comercialización de productos valencianos, especialmente en el exterior de la Comunitat Valenciana, y de acciones que impulsen a nuestra Comunitat como destino turístico.
+
+2. En todo caso, no se considera publicidad institucional la realizada en el trámite de cualquier expediente administrativo.
+
+3. Las campañas institucionales y las publicaciones institucionales se desarrollarán exclusivamente cuando concurran razones de interés ciudadano público y en el ejercicio de competencias propias.
+
+<!-- ART:art-3 -->
+# Artículo 3. Ámbito subjetivo.
+
+1. La presente ley obliga a:
+
+a) Las Corts Valencianes y al resto de instituciones previstas en el Estatuto de autonomía de la Comunitat Valenciana.
+
+b) La administración de la Generalitat, los organismos autónomos, instituciones, empresas y resto de entidades integrantes del sector público autonómico, de acuerdo con lo dispuesto en el artículo de la Ley 1/2015, de 6 de febrero, de la Generalitat, de hacienda pública, del sector público instrumental y de subvenciones.
+
+c) Las entidades autónomas de la Generalitat de carácter administrativo.
+
+d) Las entidades locales del ámbito territorial de la Comunitat Valenciana.
+
+e) Los organismos y entidades autónomas de carácter administrativo, dotadas de personalidad jurídica propia, dependientes de las entidades locales de la Comunitat Valenciana.
+
+f) Cualquier organismo, entidad, empresa, fundación o asociación que haya sido fundada, creada o constituida con fondos públicos total o mayoritariamente.
+
+2. Cualquier campaña de publicidad o publicación institucional sufragada, total o parcialmente, con dinero público y que no sea emitida por las personas jurídicas referidas en el punto primero del presente artículo también deberá cumplir con lo dispuesto en la presente ley.
+
+3. A los efectos de esta ley, tendrán consideración de personas con altos cargos y están afectadas por la misma, además de las personas con cargo electo por sufragio directo o indirecto, las siguientes personas:
+
+a) Las personas miembros del Consell, las personas titulares de las secretarías autonómicas, subsecretarías, direcciones generales y otros altos cargos que ostenten el rango de dirección general en el sector público, cargos de designación directa y el personal eventual.
+
+b) La persona titular de la presidencia, dirección general, gerencia o cargos asimilados, en organismos autónomos o entidades de derecho público que dependen de la Generalitat y de cualquier tipo de entidades creadas con más de un 30 por ciento de capital público.
+
+c) Las personas elegidas para ser miembros de las instituciones estatutarias.
+
+d) Las presidentas o los presidentes, consejeras delegadas o consejeros delegados de sociedades mercantiles en que el capital sea, total o parcialmente, de titularidad de la Generalitat, ya sean nombrados por el Consell o por los mismos órganos de gobierno de aquellas sociedades.
+
+e) Las directoras o los directores generales, gerentes o puestos asimilados de fundaciones del sector público de la Generalitat o en las que la Generalitat tenga participación.
+
+f) Asimismo, los titulares de cualquier otro puesto, sea cual sea su denominación, cuyo nombramiento se efectúe por el Consell.
+
+<!-- ART:art-4 -->
+# Artículo 4. Principios informadores.
+
+1. La publicidad institucional debe tener como finalidad dar a conocer los derechos y servicios a la ciudadanía, además de responsabilidades cívicas y obligaciones legales de la ciudadanía o alertas por emergencias, cumpliendo con el deber de información pública.
+
+2. Las campañas institucionales se ajustarán siempre a los principios de interés ciudadano, lealtad institucional, veracidad, transparencia, eficacia, responsabilidad y eficiencia.
+
+3. La publicidad institucional debe quedar claramente desmarcada de la propaganda de los partidos políticos, tanto en el fondo como en la estética utilizada.
+
+4. La publicidad institucional debe ser claramente identificable.
+
+5. Los anuncios institucionales deben ser claros y completos. La publicidad institucional no debe conducir a conclusiones erróneas, ni por ambigüedad, inexactitud, omisión u otras circunstancias. En caso de que la publicidad o publicación institucional utilice personas que realizan recomendaciones o dan testimonio, estos deben responder a la verdad, tanto respecto a la persona como al contenido, planteando por tanto casos reales o informando, en su caso, de que se trata de una dramatización.
+
+6. La publicidad institucional no debe incitar, directa o indirectamente, a la violencia ni a comportamientos antisociales, ni debe sugerir ventajas en las actitudes de violencia. Tampoco puede ofrecer argumentos que se aprovechen del miedo, el temor o las supersticiones de las personas destinatarias, ni promover prácticas peligrosas.
+
+7. La publicidad institucional debe respetar los derechos al honor, la intimidad y la propia imagen. En la publicidad institucional no debe denigrarse, implícita o explícitamente, a ninguna persona o colectivo social, religión, pensamiento o ideología democrática.
+
+8. Las campañas institucionales contribuirán a fomentar la igualdad entre mujeres y hombres y respetarán la diversidad social, cultural, étnica, de pensamiento, de identidad u orientación sexual presente en la sociedad.
+
+9. Las campañas institucionales contribuirán a la protección de la infancia y la adolescencia.
+
+10. La publicidad institucional destinada a segmentos de población especialmente sensibles como niños y adolescentes debe ser extremadamente cuidadosa. No debe explotarse la inseguridad o inmadurez de las personas, la credulidad natural de niños y niñas, ni tampoco debe abusarse de su sentido de lealtad.
+
+11. La publicidad institucional debe fomentar el respeto al medio ambiente y la sostenibilidad. Los medios y apoyos que utilizan las comunicaciones institucionales deben corresponderse con dicho criterio y deben servir de ejemplo para el conjunto de la población.
+
+12. Todos los datos difundidos en la publicidad institucional deben ser relevantes y comprobables y no pueden dar lugar a error. Todas las comparaciones deben ser objetivas y verificables. No puede crearse confusión ni mezcla de mensajes.
+
+13. Las campañas institucionales de comunicación y publicidad tendrán carácter inclusivo y no discriminatorio, respetando el derecho de todas las personas a ser destinatarias de las mismas. Con esta finalidad deberán garantizar medidas de accesibilidad audiovisual a la información suministrada.
+
+<!-- ART:art-5 -->
+# Artículo 5. Prohibiciones.
+
+1. Se prohíbe la comunicación publicitaria institucional partidista.
+
+2. Se prohíbe la utilización de la publicidad institucional como elemento de propaganda personal de personas con cargos públicos o grupos institucionales. En este sentido, se prohíben las comunicaciones financiadas, directa o indirectamente, con fondos públicos de los gobiernos institucionales.
+
+3. Se prohíben los actos públicos de entrega de llaves de bienes inmuebles o similares, por parte de personas con cargos electos o con altos cargos del gobierno. Estas entregas serán realizadas, en todo caso, por el personal funcionario competente y sin hacer de esa entrega una escenificación pública.
+
+4. Se prohíbe obligar a la ciudadanía a la asistencia de actos públicos para ser beneficiaria de cualquier entrega de bien, parcial o totalmente, financiado con dinero público o cualquier tipo de contrato, nombramiento, subvención o beca.
+
+5. Se prohíbe alcanzar acuerdos con medios de difusión para promocionar la imagen de los cargos y administraciones públicas.
+
+6. Se prohíbe la financiación de medios de difusión privados, directa o indirectamente, a través de la contratación del medio para su difusión o de inserción de publicidad institucional. La contratación de cualquier medio se realizará bajo los criterios establecidos en la presente ley y las leyes de contratación vigentes.
+
+7. Toda la publicidad institucional estará libre de identificación partidista alguna, quedando prohibidos los puntos de similitud con la publicidad que lleve a cabo cualquier partido político para la propia imagen o la captación de afiliación.
+
+8. Se prohíbe la organización de cualquier acto de inauguración, o similares, de obra acabada o servicio por parte de personas con cargos electos o altos cargos, financiados con fondos públicos parcial o totalmente, directa o indirectamente. Esta prohibición incluirá los viajes en cabina de conductor de cargos electos o altos cargos respecto de las infraestructuras de transporte público colectivo.
+
+9. Se prohíbe la organización de cualquier obra o acto de instalación de placa conmemorativa o similar que haga referencia a personas con cargos electos o a altos cargos que hayan participado en la decisión de su construcción o puesta en marcha.
+
+10. Se prohíben los actos de puestas de primeras piedras, de inauguración o similares, de inicio de construcción de obra financiada, total o parcialmente, con fondos públicos por parte de personas con cargos electos o altos cargos.
+
+11. Queda prohibida la confusión y coincidencia de las campañas institucionales con las campañas electorales autonómicas.
+
+12. Se prohíbe la publicidad institucional que tenga como finalidad destacar los éxitos en la gestión o los objetivos conseguidos por los sujetos sometidos a la ley.
+
+13. Se prohíbe la publicidad institucional que tenga como única finalidad la creación, difusión o mejora de la notoriedad e imagen de las instituciones gubernamentales y de las administraciones públicas, que no esté vinculada a un derecho, servicio o actividad concretos.
+
+14. Se prohíbe la publicidad institucional relacionada con competencias ajenas.
+
+15. Se prohíbe la publicidad subliminal, entendiendo por tal la que, mediante técnicas de producción de estímulos de intensidades rayanas con los umbrales de los sentidos o análogas, pueda actuar sobre el público destinatario sin ser conscientemente percibida.
+
+16. La publicidad institucional está sometida a las prohibiciones establecidas en la legislación estatal.
+
+<!-- ART:art-6 -->
+# Artículo 6. Determinación de los medios de difusión.
+
+1. La distribución de la publicidad institucional se ajustará a criterios objetivos; respetará los principios de eficacia, eficiencia, equidad y objetividad, y se realizará en medios de difusión y soportes que, siendo respetuosos con el medio ambiente, se estimen los más adecuados en cada momento para poder llegar al público objetivo destinatario del mensaje e información de la campaña o comunicación.
+
+2. En orden a la realización de los principios señalados en el apartado anterior, para la determinación de los medios de difusión se tendrán en cuenta como criterios prioritarios la audiencia, en primer lugar, y la implantación territorial y social, en segundo lugar. Además, se podrán valorar las características de los destinatarios de la publicidad, la lengua predominante del ámbito lingüístico y otros criterios análogos que contribuyan a la consecución óptima de los fines previstos en esta ley.
+
+3. Cuando la publicidad tenga carácter general y sea insertada en medios de comunicación de difusión general, se hará con proporcionalidad a las audiencias en el caso de los medios audiovisuales o personas lectoras en el caso de medios escritos, utilizando para su determinación criterios independientes y objetivos como el EGM, el CPM, el OJD, Comscore y demás medidores independientes.
+
+4. Las instituciones y administraciones públicas sujetos a esta ley no podrán abonar en ningún caso por las inserciones de publicidad institucional precios abusivos que no guarden relación con los precios de mercado.
+
+5. La inserción de publicidad institucional debe realizarse valorando el respeto de los medios por el entorno ambiental.
+
+6. Cuando la tipología del anuncio a difundir implique como destinatario un sector de la población específico, hay que aplicar los criterios de difusión más adecuados a su distribución con la correspondiente justificación.
+
+7. Queda prohibida la discriminación de medios de comunicación por su línea editorial o cualquier otra consideración.
+
+8. A todos los efectos, la contratación no puede realizarse de manera directa con el medio. Los contratos que incidan en la difusión internacional y nacional de la Comunitat Valenciana en los supuestos de publicidad institucional previstos en los apartados a), k) y m) del artículo 2.1, así como los referidos a la publicidad vinculada a fondo europeos, podrán realizarse directamente, previa elaboración de una memoria en la cual se expondrán las acciones e impactos previstos.
+
+9. Las redes sociales con perfiles oficiales serán, necesariamente, unos de los canales para difundir el mensaje institucional.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2022-04-23 — en vigor desde 2020-01-01 | redacción BOE-A-2020-1010 | Se modifican los apartados 1 y 8 por el art. 28 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010)
+
+# Artículo 6. Determinación de los medios de difusión.
+
+1. La distribución de la publicidad institucional se ajustará a criterios objetivos; respetará los principios de eficacia, eficiencia, equidad y objetividad, y se realizará en medios de difusión y soportes que, siendo respetuosos con el medio ambiente, se estimen los más adecuados en cada momento para poder llegar al público objetivo destinatario del mensaje e información de la campaña o comunicación.
+
+2. En orden a la realización de los principios señalados en el apartado anterior, para la determinación de los medios de difusión se tendrán en cuenta como criterios prioritarios la audiencia, en primer lugar, y la implantación territorial y social, en segundo lugar. Además, se podrán valorar las características de los destinatarios de la publicidad, la lengua predominante del ámbito lingüístico y otros criterios análogos que contribuyan a la consecución óptima de los fines previstos en esta ley.
+
+3. Cuando la publicidad tenga carácter general y sea insertada en medios de comunicación de difusión general, se hará con proporcionalidad a las audiencias en el caso de los medios audiovisuales o personas lectoras en el caso de medios escritos, utilizando para su determinación criterios independientes y objetivos como el EGM, el CPM, el OJD, Comscore y demás medidores independientes.
+
+4. Las instituciones y administraciones públicas sujetos a esta ley no podrán abonar en ningún caso por las inserciones de publicidad institucional precios abusivos que no guarden relación con los precios de mercado.
+
+5. La inserción de publicidad institucional debe realizarse valorando el respeto de los medios por el entorno ambiental.
+
+6. Cuando la tipología del anuncio a difundir implique como destinatario un sector de la población específico, hay que aplicar los criterios de difusión más adecuados a su distribución con la correspondiente justificación.
+
+7. Queda prohibida la discriminación de medios de comunicación por su línea editorial o cualquier otra consideración.
+
+8. Con carácter general, la contratación no podrá realizarse de manera directa con el medio.
+
+9. Las redes sociales con perfiles oficiales serán, necesariamente, unos de los canales para difundir el mensaje institucional.
+
+---
+
+### Anterior (vigente hasta el 2020-01-01 — en vigor desde 2018-06-12 | redacción BOE-A-2018-8947)
+
+# Artículo 6. Determinación de los medios de difusión.
+
+1. La distribución de la publicidad institucional se ajustará a criterios objetivos, respetará los principios de eficacia, eficiencia, equidad y objetividad y se realizará en medios de difusión con estructura interna y externa de medio de comunicación que, además, se caractericen por la elaboración de contenidos informativos con criterios periodísticos.
+
+2. En orden a la realización de los principios señalados en el apartado anterior, para la determinación de los medios de difusión se tendrán en cuenta como criterios prioritarios la audiencia, en primer lugar, y la implantación territorial y social, en segundo lugar. Además, se podrán valorar las características de los destinatarios de la publicidad, la lengua predominante del ámbito lingüístico y otros criterios análogos que contribuyan a la consecución óptima de los fines previstos en esta ley.
+
+3. Cuando la publicidad tenga carácter general y sea insertada en medios de comunicación de difusión general, se hará con proporcionalidad a las audiencias en el caso de los medios audiovisuales o personas lectoras en el caso de medios escritos, utilizando para su determinación criterios independientes y objetivos como el EGM, el CPM, el OJD, Comscore y demás medidores independientes.
+
+4. Las instituciones y administraciones públicas sujetos a esta ley no podrán abonar en ningún caso por las inserciones de publicidad institucional precios abusivos que no guarden relación con los precios de mercado.
+
+5. La inserción de publicidad institucional debe realizarse valorando el respeto de los medios por el entorno ambiental.
+
+6. Cuando la tipología del anuncio a difundir implique como destinatario un sector de la población específico, hay que aplicar los criterios de difusión más adecuados a su distribución con la correspondiente justificación.
+
+7. Queda prohibida la discriminación de medios de comunicación por su línea editorial o cualquier otra consideración.
+
+8. En todo caso y al margen de la cuantía del contrato, la contratación nunca podrá realizarse de manera directa.
+
+9. Las redes sociales con perfiles oficiales serán, necesariamente, unos de los canales para difundir el mensaje institucional.
+
+<!-- ART:art-7 -->
+# Artículo 7. Limitación de la publicidad mediante patrocinio.
+
+No podrá realizarse publicidad institucional mediante la modalidad de patrocinio cuando el patrocinado, la actividad patrocinada u otros patrocinadores de la misma actividad vulneren los principios informadores del artículo 4 del presente texto legal o cualquier otra norma prevista en la presente ley.
+
+<!-- ART:art-8 -->
+# Artículo 8. Lengua.
+
+1. Los textos de la publicidad institucional utilizarán preferentemente el valenciano, de acuerdo con los principios de la normativa sobre el uso y enseñanza del valenciano y el Estatuto de autonomía de la Comunitat Valenciana, excepto en los ámbitos de predominio lingüístico castellano, en los que se hará preferentemente en castellano.
+
+2. La publicidad institucional podrá llevarse a cabo en otras lenguas no oficiales cuando así lo requiera su objeto.
+
+<!-- ART:art-9 -->
+# Artículo 9. Contratación.
+
+1. Los contratos relativos a la publicidad institucional se rigen por la legislación de contratos del sector público, y se adjudicarán mediante cualquiera de los procedimientos y de acuerdo con los principios previstos en ésta, y por el resto de disposiciones que les sean de aplicación.
+
+2. Queda prohibido el pago en paraísos fiscales y la contratación de empresas que hagan uso de estos.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2018-06-12 | redacción BOE-A-2018-8947)
+
+# Artículo 9. Contratación.
+
+1. Los contratos relativos a la publicidad institucional se rigen por la legislación de contratos del sector público y por el resto de disposiciones que les sean de aplicación, respetando los principios de igualdad, libre concurrencia, publicidad, objetividad, eficacia y eficiencia.
+
+2. Queda prohibido el pago en paraísos fiscales y la contratación de empresas que hagan uso de estos.
+
+<!-- ART:art-10 -->
+# Artículo 10. Temporalidad.
+
+1. La publicidad institucional no podrá llevarse a cabo hasta que no esté finalizada la obra o el servicio publicitado no esté en funcionamiento. La publicidad tendrá mero carácter informativo del servicio que se preste o del uso de la obra, los derechos de personas usuarias, horarios, normas de convivencia o cualquier información imprescindible para dar a conocer a la ciudadanía su existencia y normas de uso.
+
+2. Las obras licitadas con cargo a los presupuestos públicos contarán durante la realización de la obra con una única valla informativa donde se relatará sucintamente qué se está construyendo, el coste de la obra, la empresa adjudicataria, la fecha de inicio y fecha de finalización.
+
+Una vez finalizada la obra o se esté prestando el servicio, la valla será retirada de manera inmediata.
+
+3. No está permitido colocar anuncios de obras futuras ni antes del comienzo de la obra.
+
+4. Caso de que la obra fuera paralizada, el servicio se dejara de prestar o se retirara la financiación, la publicidad será inmediatamente retirada informando previamente del motivo por el que se deja de prestar el servicio.
+
+<!-- ART:art-11 -->
+# Artículo 11. Período electoral.
+
+1. La realización de publicidad institucional en el período electoral se ajustará a lo dispuesto por la legislación electoral.
+
+2. Con el objetivo de no influir en la intención de voto de la ciudadanía, la publicidad objeto de la presente ley no puede llevarse a cabo en el período comprendido entre el día en que se publica en el DOGV el decreto del President de disolución de les Corts y convocatoria de las elecciones autonómicas y el día en que se celebren las mismas.
+
+3. Lo dispuesto en el punto 2 no es aplicable a las actividades publicitarias relacionadas con la difusión del proceso electoral, ni las que afecten a la actividad ordinaria de la administración de acuerdo con lo establecido en la normativa electoral, ni a las actividades publicitarias imprescindibles para anunciar medidas de prevención de riesgo, de orden o de seguridad públicos o de evitación o reparación de daños que afecten a las personas, su salud o sus bienes, y al medio natural.
+
+4. En las campañas institucionales para informar sobre las elecciones autonómicas, no pueden utilizarse eslóganes, simbología o elementos publicitarios claramente identificables con un partido político, federaciones de partidos políticos, coaliciones y agrupaciones de electores. Lo dispuesto en este apartado también será aplicable en el caso de que la Generalitat realice una campaña institucional para informar sobre las elecciones municipales o a entes locales supramunicipales.
+
+Asimismo, las entidades políticas concurrentes a las elecciones tampoco pueden utilizar durante la campaña electoral eslóganes, simbología o elementos publicitarios identificables con las campañas institucionales.
+
+5. Lo dispuesto en el punto 2 no es aplicable al artículo 2.1.m) de la presente ley.
+
+<!-- HISTORIAL_BOE -->
+
+## 📜 Historial de redacciones anteriores
+
+### Anterior (vigente hasta el 2021-01-01 — en vigor desde 2020-01-01 | redacción BOE-A-2020-1010 | Se añade el apartado 5 por el art. 29 de la Ley 9/2019, de 23 de diciembre. Ref. BOE-A-2020-1010)
+
+# Artículo 11. Período electoral.
+
+1. Con el objetivo de no influir en la intención de voto de la ciudadanía, la publicidad objeto de la presente ley no puede llevarse a cabo en el período comprendido entre el día en el que se hace pública oficialmente la fecha de convocatoria de las elecciones autonómicas y el día en el que se celebren las mismas.
+
+2. Lo dispuesto en el punto 1 no es aplicable a las actividades publicitarias relacionadas con la difusión del proceso electoral y el fomento del ejercicio del derecho a voto, tampoco a las actividades publicitarias imprescindibles para anunciar medidas de prevención de riesgo, de orden o de seguridad públicos o de evitación o reparación de daños que afecten a las personas, su salud o sus bienes, y al medio natural.
+
+3. En las campañas institucionales para promover la participación en las elecciones autonómicas, no pueden utilizarse eslóganes, simbología o elementos publicitarios claramente identificables con un partido político. Asimismo, los partidos políticos tampoco pueden utilizar durante la campaña electoral eslóganes, simbología o elementos publicitarios identificables con las campañas institucionales.
+
+4. El apartado anterior también será aplicable en el caso de que la Generalitat realice una campaña institucional para promover la participación o informar sobre las elecciones municipales o entes locales supramunicipales.
+
+5. Lo dispuesto en el punto 1 no es aplicable al artículo 2.1.m de la presente ley.
+
+---
+
+### Anterior (vigente hasta el 2020-01-01 — en vigor desde 2018-06-12 | redacción BOE-A-2018-8947)
+
+# Artículo 11. Período electoral.
+
+1. Con el objetivo de no influir en la intención de voto de la ciudadanía, la publicidad objeto de la presente ley no puede llevarse a cabo en el período comprendido entre el día en el que se hace pública oficialmente la fecha de convocatoria de las elecciones autonómicas y el día en el que se celebren las mismas.
+
+2. Lo dispuesto en el punto 1 no es aplicable a las actividades publicitarias relacionadas con la difusión del proceso electoral y el fomento del ejercicio del derecho a voto, tampoco a las actividades publicitarias imprescindibles para anunciar medidas de prevención de riesgo, de orden o de seguridad públicos o de evitación o reparación de daños que afecten a las personas, su salud o sus bienes, y al medio natural.
+
+3. En las campañas institucionales para promover la participación en las elecciones autonómicas, no pueden utilizarse eslóganes, simbología o elementos publicitarios claramente identificables con un partido político. Asimismo, los partidos políticos tampoco pueden utilizar durante la campaña electoral eslóganes, simbología o elementos publicitarios identificables con las campañas institucionales.
+
+4. El apartado anterior también será aplicable en el caso de que la Generalitat realice una campaña institucional para promover la participación o informar sobre las elecciones municipales o entes locales supramunicipales.

@@ -5981,6 +5981,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-34",
+      "Artículo 34. Distribución competencial."
     ]
   ],
   "episiotomia": [
@@ -6305,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "epidemiologia": [
@@ -8297,6 +8309,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "epsar": [
@@ -8595,6 +8619,14 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-30",
       "Artículo 30. Sistema de Información de Atención Tempran"
+    ]
+  ],
+  "epica": [
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ]
 };

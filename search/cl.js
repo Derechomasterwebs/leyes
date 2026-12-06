@@ -757,6 +757,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-18",
+      "Artículo 18. Deber de confidencialidad y respeto al der"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento para la clasificación."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-37",
+      "Artículo 37. Enclaves tecnológicos."
     ]
   ],
   "clasificacion": [
@@ -19935,6 +19953,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-12",
       "Artículo 12. Mesa del Diálogo Civil del Tercer Sector S"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y objeto del sistema."
     ]
   ],
   "clave": [
@@ -25637,6 +25661,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "claro": [
@@ -33405,6 +33435,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-7",
       "Artículo 7. Asistencia jurídica y psicológica."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title3",
+      "art-8",
+      "Artículo 8. Gestión del sistema de préstamo."
     ]
   ],
   "clasico": [
@@ -34323,6 +34359,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-48",
       "Artículo 48. De la deuda pública."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "clasifique": [
@@ -36025,6 +36067,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-13",
       "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "clarificar": [
@@ -36693,6 +36741,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "clasificando": [
@@ -36927,6 +36981,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-30",
       "Artículo 30. Departamento competente en I+D+i."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de consolidación de la actividad e"
     ]
   ],
   "clinometrico": [
@@ -37249,6 +37309,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
     ]
   ],
   "clausurar": [
@@ -40283,6 +40349,22 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ]
+  ],
+  "clasificamos": [
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ]
+  ],
+  "claudicacion": [
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
     ]
   ]
 };

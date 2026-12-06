@@ -3501,6 +3501,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-54",
       "Artículo 54. Los espacios deportivos para el deporte en"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
     ]
   ],
   "optimizacion": [
@@ -12053,6 +12065,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-55",
       "Artículo 55. Tarifas."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-28",
+      "Artículo 28. Objeto de los servicios."
     ]
   ],
   "operadores": [
@@ -19209,6 +19227,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-35",
       "Artículo 35. Subcontratación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-27",
+      "Artículo 27. Prestaciones en materia de vivienda."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-23",
+      "Artículo 23. Órganos de la cooperativa rural."
     ]
   ],
   "optar": [
@@ -33163,6 +33193,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-18",
       "Artículo 18. Suplencia del presidente o presidenta."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "opcionalmente": [
@@ -40889,6 +40925,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-25",
       "Artículo 25. Actividad objeto de compensación financier"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title5",
+      "art-59",
+      "Artículo 59. Creación del registro y obligación de la i"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "operadora": [
@@ -42555,6 +42615,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title7",
+      "art-32",
+      "Artículo 32. Divulgación, educación y formación."
     ]
   ],
   "oponible": [
@@ -43761,6 +43839,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de sostenibilidad."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencias de la Administración de la Ju"
     ]
   ],
   "opusieron": [
@@ -45429,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-15",
       "Artículo 15. Reconocimiento colectivo."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
     ]
   ],
   "optica": [
@@ -46811,6 +46913,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorizaciones."
     ]
   ],
   "operantes": [
@@ -47335,6 +47443,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "opuestos": [
@@ -49203,6 +49323,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-113",
       "Artículo 113. Tecnologías de la información y comunicac"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal y des"
     ]
   ],
   "oponentes": [
@@ -49407,6 +49533,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
     ]
   ],
   "operatoria": [

@@ -8911,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-21",
       "Artículo 21. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
     ]
   ],
   "luminica": [
@@ -9171,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
     ]
   ],
   "lucrativamente": [
@@ -9917,6 +9929,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-45",
+      "Artículo 45. Infracciones leves."
     ]
   ],
   "luminiscencia": [
@@ -10359,6 +10383,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-56",
       "Artículo 56. Federación Aragonesa de Deportes Tradicion"
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación del número de licencias de ta"
     ]
   ],
   "lujo": [
@@ -11359,6 +11395,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
     ]
   ],
   "ludico": [
@@ -11685,6 +11727,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las Casas de Cantabria en el or"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ],
   "lumbreras": [
@@ -13371,6 +13431,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ]
+  ],
+  "ludoteca": [
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ]
 };

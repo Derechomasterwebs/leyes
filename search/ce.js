@@ -463,6 +463,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Artes escénicas y música."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ceuta": [
@@ -16261,6 +16285,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "censo": [
@@ -19995,6 +20025,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-37",
       "Artículo 37. Certificación de la calidad diferenciada p"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización."
     ]
   ],
   "certificar": [
@@ -21637,6 +21673,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
     ]
   ],
   "cedidas": [
@@ -30257,6 +30305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-155",
       "Artículo 155. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "cesionario": [
@@ -33505,6 +33559,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad y registro."
     ]
   ],
   "cerradas": [
@@ -36687,6 +36747,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-43",
       "Artículo 43. Colaboración con la Oficina de Buen Gobier"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-10",
+      "Artículo 10. Nombramiento."
     ]
   ],
   "cesado": [
@@ -55385,6 +55451,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-37",
+      "Artículo 37. Dignificación de las fosas comunes."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-32",
+      "Artículo 32. Competencias municipales."
     ]
   ],
   "centralicen": [
@@ -57441,6 +57519,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-154",
       "Artículo 154. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficientes de participación y régimen de"
     ]
   ],
   "cero": [
@@ -58567,6 +58651,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
     ]
   ],
   "certifiquen": [
@@ -63449,6 +63539,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "cesaren": [
@@ -65487,6 +65583,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-11",
       "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-12",
+      "Artículo 12. Traslado de restos y pruebas genéticas."
     ]
   ],
   "cesan": [
@@ -66725,6 +66827,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios e infraestructuras de transporte "
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-33",
+      "Artículo 33. Concertación en la vía pública."
     ]
   ],
   "cef": [
@@ -66945,6 +67053,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-26",
       "Artículo 26. De la Dirección Gerencia."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-51",
+      "Artículo 51. La Dirección General."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-11",
+      "Artículo 11. Dirección General."
     ]
   ],
   "centraran": [
@@ -67655,6 +67775,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Utilización de energía procedente de fuent"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "cederse": [
@@ -68221,6 +68353,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title3",
+      "art-7",
+      "Artículo 7. Publicidad y cesión de datos."
     ]
   ],
   "cercanas": [
@@ -71679,6 +71817,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-23",
       "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
     ]
   ],
   "celestes": [
@@ -72399,6 +72543,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. La calidad de los servicios."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "cercanos": [
@@ -72791,6 +72941,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-36",
       "Artículo 36. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "cerramiento": [
@@ -74349,6 +74505,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "certificable": [
@@ -77597,6 +77765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-114",
       "Artículo 114. Cargas de la urbanización."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
     ]
   ],
   "celula": [
@@ -79189,6 +79363,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "ceguera": [
@@ -81089,6 +81269,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "censado": [
@@ -86451,6 +86637,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-14",
       "Artículo 14. Dirección General para Iberoamérica y el C"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
     ]
   ],
   "celebrasen": [
@@ -90785,6 +90977,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de dirección política y"
+    ]
+  ],
+  "cederian": [
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
     ]
   ]
 };

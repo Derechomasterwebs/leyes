@@ -1945,6 +1945,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-22",
       "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-19",
+      "Artículo 19. Prohibición de vertidos."
     ]
   ],
   "flote": [
@@ -8757,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-11",
+      "Artículo 11. Socorrista Deportiva/Deportivo."
     ]
   ],
   "fletamento": [
@@ -10783,6 +10795,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes y programas de tecnificación deport"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-59",
+      "Artículo 59. Conciliación en la función pública."
     ]
   ],
   "flexibles": [
@@ -11361,6 +11379,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "fluye": [
@@ -12135,6 +12159,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
     ]
   ],
   "flexibilizarse": [
@@ -13365,6 +13395,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-14",
       "Artículo 14. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-33",
+      "Artículo 33. Concertación en la vía pública."
     ]
   ],
   "flamenco": [
@@ -13865,6 +13901,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title11",
       "art-113",
       "Artículo 113. Registro de personas foráneas con interes"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencias de la Administración de la Ju"
     ]
   ],
   "flexibilizada": [
@@ -16245,6 +16287,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-52",
       "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-58",
+      "Artículo 58. Conciliación en las empresas privadas."
     ]
   ],
   "flix": [
@@ -16443,6 +16491,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "fluctuar": [
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-6",
+      "Artículo 6. Características del sistema de apoyos."
     ]
   ]
 };

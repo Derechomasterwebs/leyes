@@ -7151,6 +7151,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Plan Integral de la Juventud del Principado"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-50",
+      "Artículo 50. Salud laboral."
     ]
   ],
   "elaboracion": [
@@ -43159,6 +43165,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión de Dirección."
     ]
   ],
   "elegible": [
@@ -46331,6 +46349,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-142",
       "Artículo 142. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-25",
+      "Artículo 25. La presidencia de la entidad."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
     ]
   ],
   "electivos": [
@@ -47095,6 +47125,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-68",
       "Artículo 68. Organización interna y territorial."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-49",
+      "Artículo 49. El Consejo Rector."
     ]
   ],
   "elaborarlo": [
@@ -47569,6 +47605,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-39",
       "Artículo 39. Titularidad de la Administración y prestac"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "electrica": [
@@ -52277,6 +52319,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-62",
       "Artículo 62. Administradores únicos, solidarios y manco"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-12",
+      "Artículo 12. Órgano de administración."
     ]
   ],
   "electas": [
@@ -52887,6 +52935,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-19",
       "Artículo 19. Junta de portavoces."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de los entes locales de Aragón."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "eliminatorias": [
@@ -55685,6 +55745,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Mujeres con discapacidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-31",
+      "Artículo 31. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-71",
+      "Artículo 71. Protección de la maternidad."
     ]
   ],
   "eliminando": [
@@ -56209,6 +56281,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
     ]
   ],
   "elegibilidad": [
@@ -59741,6 +59831,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
     ]
   ],
   "eliminado": [
@@ -60731,6 +60827,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-73",
       "Artículo 73. Carácter eliminatorio del curso de formaci"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "elaborandose": [
@@ -65281,6 +65383,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-48",
       "Artículo 48. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
     ]
   ],
   "eludirlo": [
@@ -66257,6 +66365,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-29",
+      "Artículo 29. Principios de igualdad en educación."
     ]
   ],
   "ela": [

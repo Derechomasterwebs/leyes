@@ -442,5 +442,13 @@ window.BOE_SEARCH_SHARDS["cp"] = {
       "art-7",
       "Artículo 7. Sujetos de la acción exterior gallega."
     ]
+  ],
+  "cpm": [
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
+    ]
   ]
 };

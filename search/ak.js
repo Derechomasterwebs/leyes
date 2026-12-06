@@ -36,5 +36,13 @@ window.BOE_SEARCH_SHARDS["ak"] = {
       "art-16",
       "Artículo 16. Red Vasca de Desarrollo Rural."
     ]
+  ],
+  "akita": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
   ]
 };

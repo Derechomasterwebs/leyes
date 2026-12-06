@@ -26525,6 +26525,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-21",
       "Artículo 21. Régimen presupuestario y de gestión económ"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
     ]
   ],
   "matricula": [
@@ -28567,6 +28579,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-82",
       "Artículo 82. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
     ]
   ],
   "manifiesto": [
@@ -45339,6 +45357,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-31",
+      "Artículo 31. Comercio, ferias y mercados."
     ]
   ],
   "mantendran": [
@@ -46539,6 +46563,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-19",
       "Artículo 19. Promoción por las Administraciones pública"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-54",
+      "Artículo 54. Marca de Excelencia en Igualdad."
     ]
   ],
   "manifestar": [
@@ -54961,6 +54991,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-66",
       "Artículo 66. Transportes a la demanda."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-5",
+      "Artículo 5. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
     ]
   ],
   "marcados": [
@@ -61341,6 +61419,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-175",
       "Artículo 175. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "mandatarios": [
@@ -73115,6 +73205,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Presupuestos participativos de las entidad"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de presupuestos participativos de"
     ]
   ],
   "magistrados": [
@@ -77509,6 +77605,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-12",
       "Artículo 12. Protección de la salud humana y del medio "
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas usuarias, per"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "madres": [
@@ -89877,6 +90003,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title4",
+      "art-40",
+      "Artículo 40. Régimen de incentivos a la inversión."
     ]
   ],
   "marcan": [
@@ -90963,6 +91095,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones esenciales del Sistema de Salud P"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "maestranzas": [
@@ -92487,6 +92625,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-62",
       "Artículo 62. Administradores únicos, solidarios y manco"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-12",
+      "Artículo 12. Órgano de administración."
     ]
   ],
   "manifestados": [
@@ -105245,6 +105395,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-49",
       "Artículo 49. Fondo de financiación de las corporaciones"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos de urbanización."
     ]
   ],
   "magistrado": [
@@ -107959,6 +108115,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-52",
       "Artículo 52. Contenido."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "mantenida": [
@@ -112219,6 +112381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-62",
       "Artículo 62. Equipamiento y actuaciones para el tratami"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "magnetico": [
@@ -112497,6 +112665,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "mareografos": [
@@ -112585,6 +112759,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "masculinos": [
@@ -112641,6 +112821,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "machismo": [
@@ -113141,6 +113327,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-98",
       "Artículo 98. Condiciones de accesibilidad en la Adminis"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-49",
+      "Artículo 49. Condiciones de accesibilidad en la Adminis"
     ]
   ],
   "macroprudencial": [
@@ -114071,6 +114269,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "mayoracion": [
@@ -117255,6 +117465,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "mantuviera": [
@@ -119657,6 +119873,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "malta": [
@@ -127151,6 +127373,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-141",
       "Artículo 141. Socios, actividad cooperativizada y objet"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
     ]
   ],
   "marquista": [
@@ -127909,6 +128137,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Mecanismos para la participación ciudadana "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-41",
+      "Artículo 41. Profesionales de juventud."
     ]
   ],
   "marginales": [
@@ -130239,6 +130473,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-28",
       "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-26",
+      "Artículo 26. Colonias felinas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title4",
+      "art-28",
+      "Artículo 28. Aves de presa en cautividad."
     ]
   ],
   "maltrato": [
@@ -131985,6 +132243,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-45",
       "Artículo 45. Conservación del patrimonio bibliográfico "
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso a los Cuerpos de policía local."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "manuscritos": [
@@ -135973,6 +136255,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-63",
       "Artículo 63. Citaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
     ]
   ],
   "macroprudenciales": [
@@ -138837,6 +139125,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "marroqui": [
@@ -140409,6 +140703,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "marcacion": [
@@ -142209,6 +142509,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "manteniendolos": [
@@ -142489,6 +142801,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "mataro": [
@@ -142935,6 +143253,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-32",
       "Artículo 32. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "maltratarlos": [
@@ -145297,6 +145621,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "marques": [
@@ -146239,6 +146569,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos y acciones."
     ]
   ],
   "matricularan": [
@@ -147255,6 +147591,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Espectáculos públicos y actividades recreat"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
     ]
   ],
   "manipularse": [
@@ -150831,6 +151173,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de la juventud."
     ]
   ],
   "mantequilla": [
@@ -151491,6 +151845,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "materializando": [
@@ -153689,6 +154049,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Situaciones de riesgo de exclusión o espec"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "maximum": [
@@ -154843,6 +155209,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "maderable": [
@@ -155625,6 +156003,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "masters": [
@@ -155885,6 +156269,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-39",
       "Artículo 39. Imposición de las condecoraciones de la Me"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title3",
+      "art-19",
+      "Artículo 19. La Cámara de Cuentas de Aragón."
     ]
   ],
   "malpica": [
@@ -157245,6 +157635,102 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Servicio Madrileño de Sa"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de Dirección."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Dirección Gerencia y de la"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal directivo dependiente de la Direc"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-20",
+      "Artículo 20. Transparencia y acceso a la información."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas sobre trasparencia, ética y buen g"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-23",
+      "Artículo 23. Autonomía de gestión."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-25",
+      "Artículo 25. Capacidad de innovación."
     ]
   ],
   "masculinizadas": [
@@ -157259,6 +157745,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación de mujeres rurales."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
     ]
   ],
   "maudes": [
@@ -157281,6 +157773,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-24",
       "Artículo 24. Agentes baleares de cooperación para la tr"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "mancomunar": [
@@ -157849,6 +158347,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-73",
+      "Artículo 73. Tráfico y explotación sexual."
     ]
   ],
   "matanzas": [
@@ -158609,6 +159113,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. De la vigilancia y seguimiento de la salud "
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
     ]
   ],
   "machacar": [
@@ -158861,6 +159377,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
     ]
   ],
   "manaria": [
@@ -158957,6 +159485,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación del profesorado."
     ]
   ],
   "maltratador": [
@@ -159535,6 +160075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "mandados": [
@@ -159775,6 +160321,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "malversar": [
@@ -159805,6 +160369,14 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-41",
       "Artículo 41. Convenios de colaboración."
+    ]
+  ],
+  "mastin": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

@@ -4293,6 +4293,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/2014, de 21 de no"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos de urbanización."
     ]
   ],
   "ubicaciones": [
@@ -4739,6 +4745,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-84",
       "Artículo 84. Establecimiento de estaciones de transport"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
     ]
   ],
   "ubiquen": [
@@ -7731,6 +7749,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-28",
       "Artículo 28. Sujeción a autorización."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "ubicado": [
@@ -9369,6 +9393,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro de bebidas alcohólicas en máqui"
     ]
   ],
   "ubicara": [

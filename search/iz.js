@@ -725,6 +725,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "izada": [

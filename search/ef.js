@@ -23871,6 +23871,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-48",
       "Artículo 48. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
     ]
   ],
   "eficazmente": [
@@ -24677,6 +24683,36 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades de igualdad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title3",
+      "art-20",
+      "Artículo 20. Presupuesto y medios."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "eficientes": [
@@ -26509,6 +26545,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-1",
       "Artículo 1. Impuesto sobre la renta de las personas fís"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos de los miembros del Consejo de Ca"
     ]
   ],
   "efectuo": [
@@ -27177,6 +27219,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-125",
       "Artículo 125. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos de los miembros del Consejo de Ca"
     ]
   ],
   "efluente": [

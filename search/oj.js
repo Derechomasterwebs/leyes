@@ -428,5 +428,13 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "art-7",
       "Artículo 7. Sobre la Fundación Orquesta Sinfónica de la"
     ]
+  ],
+  "ojd": [
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
+    ]
   ]
 };

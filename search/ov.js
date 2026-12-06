@@ -1499,6 +1499,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-4",
       "Artículo 4. Costes de personal de la Universidad de Ovi"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "overa": [

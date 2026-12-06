@@ -5056,5 +5056,19 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "art-1",
       "Artículo 1. Establecimiento de una deducción de carácte"
     ]
+  ],
+  "cheros": [
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ]
   ]
 };

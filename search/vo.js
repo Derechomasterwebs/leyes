@@ -12833,6 +12833,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-30",
       "Artículo 30. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-47",
+      "Artículo 47. Prescripción."
     ]
   ],
   "votado": [
@@ -16771,6 +16777,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-20",
+      "Artículo 20. Fòrum Jove."
     ]
   ],
   "volcanicas": [
@@ -17606,6 +17618,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
     ],
     [
       "BOE-A-2018-15241",
+      "title3",
+      "art-6",
+      "Artículo 6. Voluntariedad e incompatibilidad del sistem"
+    ],
+    [
+      "BOE-A-2018-8849",
       "title3",
       "art-6",
       "Artículo 6. Voluntariedad e incompatibilidad del sistem"
@@ -18467,6 +18485,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-116",
       "Artículo 116. Prescripción."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-101",
+      "Artículo 101. Régimen de prescripción."
     ]
   ],
   "voluntarios": [
@@ -20363,6 +20387,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-45",
       "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title3",
+      "art-10",
+      "Artículo 10. Ejercicio de la participación instituciona"
     ]
   ],
   "votarse": [
@@ -20747,6 +20777,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento de la asamblea."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea de ratificación."
     ]
   ],
   "votaron": [
@@ -27085,6 +27121,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
     ]
   ],
   "voltreg": [

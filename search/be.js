@@ -5947,6 +5947,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-113",
       "Artículo 113. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "bellas": [
@@ -12145,6 +12151,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-68",
       "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de graduación de sanciones."
     ]
   ],
   "beneficencia": [
@@ -12785,6 +12797,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso al entorno en los lugare"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-14",
+      "Artículo 14. Prohibición de consumo y suministro de beb"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "belico": [
@@ -13639,6 +13681,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "benefician": [
@@ -14155,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "beneficiados": [
@@ -14767,6 +14827,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-131",
       "Artículo 131. Rentas exentas."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de recogida y refugio. Actuaciones"
     ]
   ],
   "benevolos": [
@@ -15773,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-17",
       "Artículo 17. Personas de Euskadi que participan en actu"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "becarios": [
@@ -16179,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-56",
       "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "belicismo": [
@@ -16797,6 +16875,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-52",
       "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -19349,6 +19439,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "beneficiarlos": [
@@ -19759,6 +19855,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "beps": [
@@ -19941,6 +20043,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-42",
       "Artículo 42. Cooperación para el desarrollo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "bethencourt": [
@@ -21073,6 +21181,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-9",
       "Artículo 9. Justificación y pago de las subvenciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "bed": [

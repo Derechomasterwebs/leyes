@@ -4955,6 +4955,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-56",
       "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones de otorgamiento."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-50",
+      "Artículo 50. Condiciones de otorgamiento de autorizacio"
     ]
   ],
   "bancarios": [
@@ -5761,6 +5779,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-8",
+      "Artículo 8. Competencias de organización académica."
     ]
   ],
   "baja": [
@@ -8319,6 +8343,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "balizadas": [
@@ -15731,6 +15761,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "basica": [
@@ -19697,6 +19733,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bajas": [
@@ -23087,6 +23129,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "bancaria": [
@@ -31931,6 +32003,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-60",
       "Artículo 60. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
     ]
   ],
   "bastantes": [
@@ -33667,6 +33745,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-14",
       "Artículo 14. Igualdad."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-16",
+      "Artículo 16. De las entidades de voluntariado."
     ]
   ],
   "bandas": [
@@ -39819,6 +39903,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-10",
       "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-60",
+      "Artículo 60. Participación de la Diputación Provincial "
     ]
   ],
   "barrio": [
@@ -40055,6 +40151,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
     ]
   ],
   "balear": [
@@ -41181,6 +41283,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
     ]
   ],
   "bastar": [
@@ -42283,6 +42397,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-60",
       "Artículo 60. Extinción de los contratos de gestión de s"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "baile": [
@@ -42525,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
     ]
   ],
   "bajos": [
@@ -43425,6 +43557,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "barracas": [
@@ -45447,6 +45585,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. Modificación de la Ley 11/2013, de 26 de d"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "basilea": [
@@ -45799,6 +45943,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
     ]
   ],
   "basando": [
@@ -46025,6 +46181,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-32",
+      "Artículo 32. Comisiones de evaluación."
     ]
   ],
   "barrera": [
@@ -47003,6 +47165,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "ballenera": [
@@ -49705,6 +49873,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-76",
       "Artículo 76. Selecciones canarias."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title2",
+      "art-10",
+      "Artículo 10. La bandera de Aragón."
     ]
   ],
   "balancin": [
@@ -50405,6 +50579,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "bajeles": [
@@ -56711,6 +56891,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "batzarres": [

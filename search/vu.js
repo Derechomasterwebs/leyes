@@ -9299,6 +9299,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho de acceso de las personas usuarias"
     ]
   ],
   "vuelvan": [
@@ -10679,6 +10691,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-40",
+      "Artículo 40. Inspección."
     ]
   ],
   "vulnerabilidades": [
@@ -11427,6 +11445,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-8",
       "Artículo 8. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-19",
+      "Artículo 19. Responsabilidad personal."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "vuelto": [

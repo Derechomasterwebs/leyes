@@ -625,6 +625,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-88",
       "Artículo 88. Concepto y finalidad."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de asistencia y rendimientos."
     ]
   ],
   "razon": [
@@ -7037,6 +7043,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. El Consejo Agroalimentario del Principado d"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-19",
+      "Artículo 19. Tipología."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "raza": [
@@ -8055,6 +8079,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas en el ámbito de la seguridad, la p"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "rastrear": [
@@ -13955,6 +13985,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de inscripción."
     ]
   ],
   "racionalizacion": [
@@ -19987,6 +20023,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea de ratificación."
     ]
   ],
   "ratificar": [
@@ -20655,6 +20697,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones de la asamblea general."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "rastrojeras": [
@@ -27137,6 +27191,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Comisiones de Trabajo."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de inspección y control de las a"
     ]
   ],
   "ratificase": [
@@ -28971,6 +29031,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-118",
       "Artículo 118. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglamento de organización y funcionamient"
     ]
   ],
   "ratio": [
@@ -30403,6 +30475,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-8",
+      "Artículo 8. Determinación del número de licencias de ta"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-15",
+      "Artículo 15. Extinción de licencias."
     ]
   ],
   "rangos": [
@@ -31475,6 +31559,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen comunitario de ayudas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
     ]
   ],
   "racionalizar": [
@@ -32074,6 +32164,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
     ],
     [
       "BOE-A-2018-15241",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2017-13986",
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
@@ -42677,6 +42779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
     ]
   ],
   "ratificando": [
@@ -44459,6 +44567,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "radiactivos": [
@@ -47891,6 +48005,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title8",
       "art-44",
       "Artículo 44. Espacios públicos urbanizados y edificacio"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "radios": [
@@ -48225,6 +48351,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "radiofarmaceuticas": [
@@ -52461,6 +52599,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-44",
+      "Artículo 44. Telecomunicaciones."
     ]
   ],
   "radiocomunicaciones": [
@@ -55861,6 +56005,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-25",
       "Artículo 25. Medidas cautelares o provisionales."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-23",
+      "Artículo 23. Elección de la junta directiva."
     ]
   ],
   "rac": [
@@ -59155,6 +59305,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "radiooperador": [
@@ -59573,6 +59729,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-14",
       "Artículo 14. Contenido y tramitación del informe técnic"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-7",
+      "Artículo 7. Los ayuntamientos."
     ]
   ],
   "rafting": [
@@ -61101,6 +61263,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-201",
       "Artículo 201. Cuota."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones del Servicio Madrileño de Sa"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de Dirección."
     ]
   ],
   "razonaran": [
@@ -63737,6 +63917,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-48",
       "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-34",
+      "Artículo 34. Concertación mediante la utilización de me"
     ]
   ],
   "rametas": [
@@ -64217,6 +64403,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ]
+  ],
+  "rayanas": [
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ]
 };

@@ -727,6 +727,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-28",
       "Artículo 28. Transmisión y gravamen."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-45",
+      "Artículo 45. Actos de disposición o de gravamen de las "
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-53",
+      "Artículo 53. Caducidad de la concesión o autorización."
     ]
   ],
   "historico": [
@@ -11059,6 +11071,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title3",
+      "art-14",
+      "Artículo 14. Instituciones forales históricas."
     ]
   ],
   "hidraulicos": [
@@ -28587,6 +28605,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "hicieren": [
@@ -29485,6 +29509,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-59",
+      "Artículo 59. Responsabilidad y prescripción de las infr"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-37",
+      "Artículo 37. Responsabilidad administrativa."
     ]
   ],
   "hitos": [
@@ -31489,6 +31525,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes e inicio de la"
     ]
   ],
   "hipocarbonicos": [
@@ -32691,6 +32733,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hidrologico": [
@@ -35334,6 +35406,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
     ],
     [
       "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
@@ -39105,6 +39183,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-79",
       "Artículo 79. Cría en cautividad de especies de la fauna"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hibridaciones": [
@@ -40073,6 +40163,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-9",
       "Artículo 9. Uso de mascarillas."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-16",
+      "Artículo 16. Recogida y eliminación."
     ]
   ],
   "hidrogeno": [
@@ -41057,6 +41153,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-177",
       "Artículo 177. Acción administrativa e interés público."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "hito": [
@@ -43763,6 +43865,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "hipoclorito": [
@@ -43947,6 +44055,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-39",
       "Artículo 39. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-33",
+      "Artículo 33. De la enseñanza."
     ]
   ],
   "historiograficas": [

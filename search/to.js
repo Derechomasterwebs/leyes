@@ -6767,6 +6767,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "toracico": [
@@ -9225,6 +9231,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-18",
       "Artículo 18. Debate parlamentario."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "tomo": [
@@ -21195,6 +21207,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "toga": [
@@ -25995,6 +26013,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "tomarlo": [
@@ -29835,6 +29859,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "tortugas": [
@@ -32641,6 +32677,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-212",
       "Artículo 212. Modificación de la Ley 38/1991 (Instalaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-41",
+      "Artículo 41. Privación de ayudas y subvenciones pública"
     ]
   ],
   "tos": [
@@ -34367,6 +34409,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "toreo": [
@@ -34983,6 +35031,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "tonnage": [
@@ -35065,6 +35119,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 2/1981, de 25 de mar"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "tonales": [
@@ -35501,6 +35561,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "torica": [
@@ -36247,6 +36319,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-5",
       "Artículo 5. Medidas complementarias en materia de contr"
+    ]
+  ],
+  "tosa": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

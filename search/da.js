@@ -7201,6 +7201,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-13",
       "Artículo 13. Límite de las ayudas."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido y titulares de las indemnizacione"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisito y límite de las indemnizaciones y"
     ]
   ],
   "dato": [
@@ -13077,6 +13089,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-33",
       "Artículo 33. Denuncias."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-23",
+      "Artículo 23. Abandono de animales domésticos."
     ]
   ],
   "danoso": [
@@ -14579,6 +14597,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "dados": [
@@ -18263,6 +18299,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-52",
       "Artículo 52. Objetivos de la política de suelos."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "dandoseles": [
@@ -20307,6 +20349,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-66",
       "Artículo 66. Planes de recuperación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-13",
+      "Artículo 13. Ayudas crediticias."
     ]
   ],
   "dactilologico": [
@@ -22471,6 +22519,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-66",
       "Artículo 66. Gestión de la accesibilidad universal y de"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal y des"
     ]
   ],
   "dadoras": [

@@ -583,6 +583,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley 2/2016, de 10 de fe"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-67",
+      "Artículo 67. Prescripción de infracciones."
     ]
   ],
   "iran": [
@@ -7447,6 +7453,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "irrelevante": [
@@ -8817,6 +8841,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
     ]
   ],
   "irrogarian": [
@@ -8963,6 +9011,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-39",
       "Artículo 39. Criterios de intervención en bienes cultur"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-15",
+      "Artículo 15. Eutanasia."
     ]
   ],
   "irrogar": [
@@ -10411,6 +10471,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "irrecuperable": [
@@ -11743,6 +11815,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-16",
+      "Artículo 16. Destino de los fondos y reservas."
     ]
   ],
   "irreemplazable": [
@@ -12219,6 +12297,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "iridotomia": [
@@ -12383,6 +12467,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "iriaf": [

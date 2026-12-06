@@ -1791,6 +1791,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-83",
       "Artículo 83. Microplataformas de logística."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal directivo dependiente de la Direc"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
     ]
   ],
   "lograr": [
@@ -11825,6 +11837,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-2-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-44",
+      "Artículo 44. Promoción de festivales."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-45",
+      "Artículo 45. Municipio logístico estratégico."
     ]
   ],
   "localizarse": [
@@ -12013,6 +12037,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-6",
+      "Artículo 6. Mapas de localización."
     ]
   ],
   "lonjas": [
@@ -14323,6 +14353,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-40",
+      "Artículo 40. Prioridad de las infraestructuras en áreas"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-45",
+      "Artículo 45. Municipio logístico estratégico."
     ]
   ],
   "logren": [
@@ -14481,6 +14535,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-16",
       "Artículo 16. Ejemplaridad energética de la Administraci"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "loterias": [
@@ -16533,6 +16593,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-37",
       "Artículo 37. Funciones del Consejo de Cámaras Oficiales"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-6",
+      "Artículo 6. Mapas de localización."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-7",
+      "Artículo 7. Localización, exhumación e identificación."
     ]
   ],
   "lograre": [
@@ -16879,6 +16951,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-52",
       "Artículo 52. Funcionamiento."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "longitudinal": [
@@ -17567,6 +17645,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-74",
+      "Artículo 74. Actividad física y deportes."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-29",
+      "Artículo 29. Investigación en la formación profesional."
     ]
   ],
   "locomocion": [
@@ -20357,6 +20447,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-9",
+      "Artículo 9. Protocolos de actuación para las localizaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de puesta en conocimientopor ind"
     ]
   ],
   "lo3": [
@@ -20409,6 +20511,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso y utilización de los bienes y servi"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "longevidad": [
@@ -23733,6 +23841,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-113",
       "Artículo 113. Entregas voluntarias para la adopción."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y prestación de los servicios de as"
     ]
   ],
   "lonas": [
@@ -23821,6 +23935,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "logias": [
@@ -23871,6 +23991,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "localizase": [
@@ -24109,6 +24235,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-22",
+      "Artículo 22. Accesos al interior de los edificios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "lobon": [

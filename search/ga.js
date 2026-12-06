@@ -6483,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-19",
+      "Artículo 19. Prohibición de vertidos."
     ]
   ],
   "garantizan": [
@@ -22409,6 +22415,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-20",
       "Artículo 20. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de la participación juvenil."
     ]
   ],
   "gases": [
@@ -26883,6 +26895,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-10",
       "Artículo 10. Derecho de participación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title5",
+      "art-87",
+      "Artículo 87. Institución garante."
     ]
   ],
   "garantes": [
@@ -28883,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-30",
+      "Artículo 30. Reserva de viviendas accesibles."
     ]
   ],
   "galvanicos": [
@@ -30271,6 +30295,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-80",
       "Artículo 80. Definición y clasificación de las estacion"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "gaseosas": [
@@ -33499,6 +33529,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title4",
+      "art-41",
+      "Artículo 41. Medidas de promoción para facilitar la imp"
     ]
   ],
   "gallegas": [
@@ -38443,6 +38479,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-41",
       "Artículo 41. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "garantizaba": [
@@ -42051,6 +42093,60 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-17",
       "Artículo 17. Colonias felinas."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-26",
+      "Artículo 26. Colonias felinas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento de la condición de perro de"
     ]
   ],
   "gala": [

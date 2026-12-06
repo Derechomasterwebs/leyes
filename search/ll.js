@@ -10805,6 +10805,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-56",
       "Artículo 56. Extinción."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
     ]
   ],
   "llegue": [
@@ -14227,6 +14233,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento de la condición de perro de"
     ]
   ],
   "llegasen": [
@@ -18053,6 +18065,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-88",
       "Artículo 88. Suspensión provisional de funciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimientos de pública concurrencia."
     ]
   ],
   "llengua": [
@@ -18459,6 +18477,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Los programas de acción voluntaria."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. De los programas de voluntariado."
     ]
   ],
   "llamada": [
@@ -22769,6 +22793,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-70",
       "Artículo 70. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
     ]
   ],
   "llevare": [
@@ -23321,6 +23351,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-45",
+      "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "llenado": [
@@ -24505,6 +24553,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-120",
       "Artículo 120. Medidas restauradoras."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsables."
     ]
   ],
   "llano": [
@@ -25131,6 +25185,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "llevo": [
@@ -28405,6 +28465,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-19",
       "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-19",
+      "Artículo 19. Responsabilidad personal."
     ]
   ],
   "llamativos": [
@@ -29037,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Instituciones consultivas."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "lluera": [

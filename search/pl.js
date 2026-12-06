@@ -17451,6 +17451,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-100",
       "Artículo 100. Desarrollo de la audiencia pública ciudad"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "planteadas": [
@@ -20633,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-46",
       "Artículo 46. Internacionalización del Sistema Aragonés "
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido material del Servicio."
     ]
   ],
   "planteara": [
@@ -21567,6 +21579,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-56",
       "Artículo 56. Contenido de los planes de movilidad soste"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos."
     ]
   ],
   "plantearse": [
@@ -22427,6 +22445,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-125",
       "Artículo 125. Mediación y arbitraje."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title4",
+      "art-50",
+      "Artículo 50. Consejo para la promoción de la Accesibili"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-11",
+      "Artículo 11. Consolidación del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-37",
+      "Artículo 37. Asuntos objeto de consulta participativa."
     ]
   ],
   "planteamiento": [
@@ -24081,6 +24117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
     ]
   ],
   "pluralidad": [
@@ -26123,6 +26165,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-64",
       "Artículo 64. Comité de igualdad."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "plenipotenciario": [
@@ -27049,6 +27097,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-150",
       "Artículo 150. Suspensión y excedencia."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "plenaria": [
@@ -27795,6 +27849,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Acuerdo de celebración."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-48",
+      "Artículo 48. Aprobación de ordenanzas y Reglamentos mun"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-49",
+      "Artículo 49. Aprobación de ordenanzas fiscales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-51",
+      "Artículo 51. Formas de gestión de los servicios público"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "plenas": [
@@ -28337,6 +28415,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "pluralismo": [
@@ -29053,6 +29143,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-25",
       "Artículo 25. Competencias de las administraciones públi"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones de las Administraciones públicas"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "plen": [
@@ -42471,6 +42579,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "pluripatologias": [
@@ -45465,6 +45585,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Medio rural."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-29",
+      "Artículo 29. Instituto de Formación Integral en Segurid"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "plenario": [
@@ -46043,6 +46175,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Encomienda de gestión o delegación de comp"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-48",
+      "Artículo 48. Iniciativa para las consultas participativ"
     ]
   ],
   "plural": [
@@ -46801,6 +46939,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso integrador y no sexista del lenguaje y"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-47",
+      "Artículo 47. Creación de la Red Cultural de Salas de Ci"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title3",
+      "art-7",
+      "Artículo 7. Seguimiento del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-23",
+      "Artículo 23. Órganos de la cooperativa rural."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title3",
+      "art-7",
+      "Artículo 7. Seguimiento del sistema de préstamo."
     ]
   ],
   "plenarias": [
@@ -47175,6 +47373,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-16",
+      "Artículo 16. Las comisiones."
     ]
   ],
   "plenarios": [
@@ -49111,6 +49315,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title7",
+      "art-29",
+      "Artículo 29. De la promoción del voluntariado desde las"
     ]
   ],
   "pluviales": [
@@ -49761,6 +49971,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-32",
+      "Artículo 32. Área industrial consolidada."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "planificaciones": [
@@ -52467,6 +52689,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-58",
       "Artículo 58. Funciones de la inspección de consumo."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-52",
+      "Artículo 52. Programas de formación para la ciudadanía."
     ]
   ],
   "plurinacionales": [
@@ -52953,6 +53181,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-35",
       "Artículo 35. Consejo aragonés de aprendizaje a lo largo"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-8",
+      "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
     ]
   ],
   "plenipotenciarios": [
@@ -54333,6 +54573,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de supervisión del rendimiento"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "pliegue": [
@@ -55661,6 +55913,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-77-bis",
       "Artículo 77 bis. Usos, actividades e intervenciones com"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de incentivo del emprendimiento in"
     ]
   ],
   "plumas": [
@@ -56179,6 +56437,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-42",
+      "Artículo 42. Movilidad."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
     ]
   ],
   "plasencia": [
@@ -57567,6 +57837,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-30",
       "Artículo 30. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
     ]
   ],
   "placentas": [
@@ -57987,6 +58263,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-21",
       "Artículo 21. Requisitos de acreditación."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title2",
+      "art-4",
+      "Artículo 4. Acreditación."
     ]
   ],
   "plurilingue": [
@@ -58091,6 +58373,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios generales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "planificadoras": [
@@ -58245,6 +58533,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "plurilinguismo": [
@@ -58313,6 +58607,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-74",
       "Artículo 74. Uso ambiental del euskera y responsabilida"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-28",
+      "Artículo 28. El plurilingüismo en los procesos de forma"
     ]
   ],
   "plateada": [
@@ -58645,6 +58945,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-77",
+      "Artículo 77. Planeamiento urbanístico y vivienda."
     ]
   ],
   "plantearen": [
@@ -59259,6 +59565,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "plasme": [
@@ -60393,6 +60705,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-41",
       "Artículo 41. Cultura y estrategia para una educación in"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
     ]
   ],
   "pladiga": [

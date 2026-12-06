@@ -1504,5 +1504,21 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
     ]
+  ],
+  "stafforshire": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "staffordshire": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
   ]
 };

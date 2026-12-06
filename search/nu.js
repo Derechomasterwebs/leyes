@@ -4637,6 +4637,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-10",
       "Artículo 10. La responsabilidad social y la cooperación"
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
     ]
   ],
   "numeracion": [
@@ -26049,6 +26061,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-21",
       "Artículo 21. Informes y conclusiones."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "numeraciones": [

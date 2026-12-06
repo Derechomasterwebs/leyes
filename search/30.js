@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["30"] = {
       "art-7",
       "Artículo 7. Determinación de la participación en el áre"
     ]
+  ],
+  "30n": [
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ]
   ]
 };

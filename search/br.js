@@ -8115,6 +8115,54 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento, promoción y participación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-29",
+      "Artículo 29. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-38",
+      "Artículo 38. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-42",
+      "Artículo 42. Condiciones de accesibilidad en los servic"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-49",
+      "Artículo 49. Condiciones de accesibilidad en la Adminis"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title5",
+      "art-54",
+      "Artículo 54. Mediación."
     ]
   ],
   "brea": [
@@ -8715,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "bromofenol": [
@@ -9055,6 +9109,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "brucella": [
@@ -10659,6 +10719,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "brta": [
@@ -10785,6 +10851,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "bravo": [
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ]
 };

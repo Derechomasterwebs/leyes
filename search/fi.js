@@ -41245,6 +41245,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Deberes."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title8",
+      "art-39",
+      "Artículo 39. De las tarifas."
     ]
   ],
   "firmeza": [
@@ -46237,6 +46243,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. De las competencias de la Consejería compet"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "fiel": [
@@ -53165,6 +53177,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-31",
       "Artículo 31. Información."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
     ]
   ],
   "fijo": [
@@ -56287,6 +56311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-2",
       "Artículo 2. Cierre y limitaciones de determinados estab"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "finalizara": [
@@ -58447,6 +58483,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-21",
       "Artículo 21. Información de las obras públicas."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "finalizadas": [
@@ -60777,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-30",
       "Artículo 30. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-47",
+      "Artículo 47. Prescripción."
     ]
   ],
   "firmas": [
@@ -66245,6 +66293,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-66",
       "Artículo 66. Las funciones de las federaciones deportiv"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "financieramente": [
@@ -70363,6 +70417,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-17",
       "Artículo 17. Información, formación y concienciación ci"
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-17",
+      "Artículo 17. Formalización y registro."
     ]
   ],
   "fiscalizador": [
@@ -71003,6 +71063,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-45",
       "Artículo 45. Obligaciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de la Comisión de Coordinación d"
     ]
   ],
   "filosoficas": [
@@ -71083,6 +71149,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes en relación con el respeto de los "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes con respecto a la asistencia sanit"
     ]
   ],
   "fiscalidad": [
@@ -71517,6 +71589,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-28",
+      "Artículo 28. Residuos domésticos y comerciales."
     ]
   ],
   "figuras": [
@@ -83287,6 +83365,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-53",
       "Artículo 53. Código de conducta."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-20",
+      "Artículo 20. Transparencia y acceso a la información."
     ]
   ],
   "fisicamente": [
@@ -84009,6 +84093,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-68",
       "Artículo 68. Del suelo para urbanizar."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-37",
+      "Artículo 37. Enclaves tecnológicos."
     ]
   ],
   "financien": [
@@ -98573,6 +98663,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "fisicoquimicas": [
@@ -101559,6 +101655,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienestar animal en el medio audiovisual."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "filmaciones": [
@@ -103125,6 +103239,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-21",
       "Artículo 21. Divulgación y formación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title7",
+      "art-32",
+      "Artículo 32. Divulgación, educación y formación."
     ]
   ],
   "fitogeneticos": [
@@ -104349,6 +104523,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title1",
+      "art-6",
+      "Artículo 6. Financiación de los servicios de asesoramie"
     ]
   ],
   "fisionables": [
@@ -109317,6 +109497,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-28",
+      "Artículo 28. Filmoteca de Andalucía."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "filetes": [
@@ -111613,6 +111805,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "fiiapp": [

@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-7153 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-7153"] = {
+  "idBoe": "BOE-A-2018-7153",
+  "titulo": "Ley 3/2018, de 19 de abril, de creación del Colegio Profesional de Periodistas de Aragón.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20180419",
+  "fechaPublicacion": "20180530",
+  "fechaVigencia": "20180501",
+  "fechaActualizacionBoe": "20251220T105232Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ar/l/2018/04/19/3",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación y naturaleza jurídica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ejercicio profesional y colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Normativa reguladora.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-7153/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -1503,6 +1503,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "psicologica": [
@@ -2527,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
     ]
   ],
   "psiquica": [
@@ -3635,6 +3647,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación psicopedagógica."
     ]
   ],
   "psicologico": [
@@ -5175,6 +5193,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso físico a la cultura."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "psiquicamente": [
@@ -5689,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
     ]
   ],
   "psiquicas": [
@@ -6501,6 +6543,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title12",
       "art-32",
       "Artículo 32. Comisionado del Gobierno de la Comunidad d"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-47",
+      "Artículo 47. Segunda actividad."
     ]
   ],
   "psiquicos": [
@@ -7109,6 +7163,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title11",
       "art-31",
       "Artículo 31. Resolución y pago."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido y titulares de las indemnizacione"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-8",
+      "Artículo 8. Requisito y límite de las indemnizaciones y"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnizaciones por daños físicos o psíquic"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "psicotecnicas": [
@@ -7745,6 +7835,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-17",
       "Artículo 17. Asistencia psicopedagógica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases de prestaciones asistenciales."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -9647,6 +9749,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
     ]
   ],
   "psicosocial": [
@@ -10465,6 +10579,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-49",
+      "Artículo 49. Acoso sexual y acoso por razón de género."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "psicofisico": [
@@ -10623,6 +10749,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-41",
       "Artículo 41. Fomento del desarrollo personal y pleno."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-50",
+      "Artículo 50. Salud laboral."
     ]
   ],
   "psicoactivas": [
@@ -11505,6 +11637,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-19",
       "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title12",
+      "art-41",
+      "Artículo 41. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-26",
+      "Artículo 26. Prestación en materia de empleo."
     ]
   ],
   "psicopedagogia": [
@@ -12581,6 +12755,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
     ]
   ],
   "psicopedagogico": [
@@ -12679,6 +12859,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-33",
       "Artículo 33. Deber de intervención."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-24",
+      "Artículo 24. Prestación en el ámbito de la enseñanza."
     ]
   ],
   "psicoterapia": [
@@ -12787,6 +12979,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "psics": [
@@ -13699,6 +13903,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-35",
       "Artículo 35. Ingreso en la categoría de policía."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "psicometrico": [
@@ -14441,6 +14651,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-21",
+      "Artículo 21. Prestación psicológica inmediata y por sec"
     ]
   ],
   "psicopedagogos": [
@@ -14449,6 +14665,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-16",
       "Artículo 16. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación psicopedagógica."
     ]
   ],
   "psicofisiologico": [

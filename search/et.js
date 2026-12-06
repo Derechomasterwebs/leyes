@@ -9691,6 +9691,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-29",
+      "Artículo 29. Principios de igualdad en educación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "etilico": [
@@ -10385,6 +10415,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-36",
       "Artículo 36. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "etias": [
@@ -11893,6 +11935,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "etnicidad": [
@@ -13093,6 +13141,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Acceso a la cultura."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-69",
+      "Artículo 69. Igualdad de género y mujer gitana."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
     ]
   ],
   "etnicos": [
@@ -13209,6 +13287,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-112",
       "Artículo 112. Principios de actuación en materia de ado"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-31",
+      "Artículo 31. Materiales curriculares y libros de texto."
     ]
   ],
   "etarias": [
@@ -13447,6 +13531,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
     ]
   ],
   "ett": [
@@ -14099,6 +14189,90 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title8",
       "art-21",
       "Artículo 21. Divulgación y formación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title7",
+      "art-32",
+      "Artículo 32. Divulgación, educación y formación."
     ]
   ],
   "etologia": [
@@ -14131,6 +14305,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "etnograficos": [
@@ -15077,6 +15257,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos adicionales para perros, gatos "
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas usuarias, per"
     ]
   ],
   "etologica": [
@@ -15113,6 +15299,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-57",
       "Artículo 57. Expediente de aptitud psicofísica."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones en el ámbito sanitario."
     ]
   ],
   "etimues": [
@@ -15763,6 +15955,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos y deberes de las Casas de Ca"
     ]
   ],
   "etilicas": [
@@ -15837,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "etiquetamiento": [

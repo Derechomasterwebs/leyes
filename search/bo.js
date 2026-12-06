@@ -12031,6 +12031,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-39",
       "Artículo 39. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-41",
+      "Artículo 41. Privación de ayudas y subvenciones pública"
     ]
   ],
   "bombeo": [
@@ -13341,6 +13347,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de carácter específico a adoptar p"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-32",
+      "Artículo 32. Área industrial consolidada."
     ]
   ],
   "bonificada": [
@@ -17495,6 +17507,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
     ]
   ],
   "bombilla": [
@@ -18847,6 +18865,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "bomboneria": [
@@ -22359,6 +22383,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-38",
       "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-8",
+      "Artículo 8. Circulación por espacios públicos."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "bolera": [
@@ -22379,6 +22421,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "bonobo": [
@@ -24069,6 +24117,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "boc": [
@@ -24409,6 +24463,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-13",
+      "Artículo 13. Tramitación y efectos de la delimitación d"
     ]
   ],
   "bottom": [

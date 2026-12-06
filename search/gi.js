@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "giro": [
@@ -741,6 +747,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. Forma de pago y régimen de fiscalización."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-27",
+      "Artículo 27. El órgano de administración de las seccion"
     ]
   ],
   "girar": [
@@ -977,6 +989,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "giros": [
@@ -1287,6 +1305,48 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-29",
+      "Artículo 29. Principios de igualdad en educación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-69",
+      "Artículo 69. Igualdad de género y mujer gitana."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
     ]
   ],
   "gire": [
@@ -2747,6 +2807,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-151",
       "Artículo 151. Criterios de temporalidad de las cargas e"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-53",
+      "Artículo 53. Caducidad de la concesión o autorización."
     ]
   ],
   "girona": [
@@ -3787,6 +3853,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-35",
       "Artículo 35. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de los servicios deportivos."
     ]
   ],
   "gimnasia": [
@@ -4115,6 +4187,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "girados": [

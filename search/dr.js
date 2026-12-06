@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-71",
       "Artículo 71. Obras de dragado."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-21",
+      "Artículo 21. Autorizaciones de dragado."
     ]
   ],
   "drogas": [
@@ -2527,6 +2533,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-13",
       "Artículo 13. Creación del Consejo Asesor de la Música d"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
     ]
   ],
   "drenajes": [
@@ -3467,6 +3479,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-45",
       "Artículo 45. Protección de las personas menores de edad"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-36",
+      "Artículo 36. Acción social en materia de drogodependenc"
     ]
   ],
   "drogodependientes": [
@@ -4225,6 +4243,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-36",
+      "Artículo 36. Acción social en materia de drogodependenc"
     ]
   ],
   "drogadiccion": [
@@ -4823,6 +4853,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ]
 };

@@ -8269,6 +8269,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-32",
       "Artículo 32. Órganos de selección."
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad en el ámbito"
     ]
   ],
   "ostentaban": [
@@ -9043,6 +9049,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-11",
       "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-12",
+      "Artículo 12. Traslado de restos y pruebas genéticas."
     ]
   ],
   "oscuras": [

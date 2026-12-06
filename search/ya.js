@@ -1263,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title1",
       "art-36",
       "Artículo 36. Socios colaboradores."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
     ]
   ],
   "yacente": [

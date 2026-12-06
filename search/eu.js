@@ -5163,6 +5163,66 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas en materia de bienestar animal en "
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-13",
+      "Artículo 13. Controles sanitarios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de recogida y refugio. Actuaciones"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-32",
+      "Artículo 32. Competencias municipales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-15",
+      "Artículo 15. Eutanasia."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "euro": [
@@ -10817,6 +10877,66 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-27",
+      "Artículo 27. Organización."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-28",
+      "Artículo 28. El personal."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-29",
+      "Artículo 29. Los recursos económicos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-30",
+      "Artículo 30. Presupuesto."
     ]
   ],
   "eucalyptus": [

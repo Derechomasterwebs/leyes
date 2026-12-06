@@ -22819,6 +22819,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-29",
       "Artículo 29. Los Servicios de Inspección."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-7",
+      "Artículo 7. Agentes auxiliares."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-30",
+      "Artículo 30. Documentación."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación de los perros de asistencia"
     ]
   ],
   "posibilidades": [
@@ -30189,6 +30213,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
     ]
   ],
   "potenciales": [
@@ -41835,6 +41877,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. La Coordinación."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de consulta popular."
     ]
   ],
   "positiva": [
@@ -42991,6 +43039,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-35",
+      "Artículo 35. Igualdad de oportunidades en la enseñanza "
     ]
   ],
   "porcentajes": [
@@ -48815,6 +48869,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-16",
+      "Artículo 16. La Junta de Portavoces."
     ]
   ],
   "ponderandose": [
@@ -49395,6 +49455,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-38",
       "Artículo 38. Comisionado de la Red."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-23",
+      "Artículo 23. Plan Andaluz del Voluntariado."
     ]
   ],
   "polizas": [
@@ -56407,6 +56473,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad política."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title3",
+      "art-17",
+      "Artículo 17. La Presidencia de Aragón."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title3",
+      "art-18",
+      "Artículo 18. La Diputación General de Aragón."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización."
     ]
   ],
   "policias": [
@@ -62881,6 +62965,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-23",
       "Artículo 23. Modalidades."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-6",
+      "Artículo 6. Características del sistema de apoyos."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "potestativa": [
@@ -64037,6 +64133,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento para el desarrollo de activid"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para actividades de localizac"
     ]
   ],
   "ponerse": [
@@ -79189,6 +79297,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-129",
       "Artículo 129. Principios de buena regulación."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro Andaluz de Empr"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title7",
+      "art-24",
+      "Artículo 24. La internacionalización del sistema vasco "
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos."
     ]
   ],
   "porcentuales": [
@@ -80561,6 +80687,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-66",
       "Artículo 66. Transportes a la demanda."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "postor": [
@@ -81947,6 +82079,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones de las personas profesionales"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas contra la discriminación."
     ]
   ],
   "ponencia": [
@@ -85579,6 +85717,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "portes": [
@@ -88323,6 +88467,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-60",
       "Artículo 60. Instalaciones deportivas en centros docent"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "policial": [
@@ -91227,6 +91377,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-15",
       "Artículo 15. De la promoción y formación del empleo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de espacios, horarios y creac"
     ]
   ],
   "potencialmente": [
@@ -92445,6 +92601,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-15",
       "Artículo 15. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-46",
+      "Artículo 46. Derecho a la educación."
     ]
   ],
   "pospuesta": [
@@ -96661,6 +96823,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-20",
+      "Artículo 20. Segmentos de valor añadido."
     ]
   ],
   "potenciacion": [
@@ -99527,6 +99695,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-7",
       "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-32",
+      "Artículo 32. Deporte."
     ]
   ],
   "potencialidades": [
@@ -100883,6 +101057,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-54",
       "Artículo 54. Determinación de puntos de parada y utiliz"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrucción."
     ]
   ],
   "potenciados": [
@@ -102805,6 +102985,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-62",
       "Artículo 62. Clasificación y funciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "poblados": [
@@ -104681,6 +104867,54 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-17",
+      "Artículo 17. Licencia municipal y obligación de inscrip"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción de los animales domésticos abando"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title7",
+      "art-32",
+      "Artículo 32. Divulgación, educación y formación."
     ]
   ],
   "poseedora": [
@@ -104977,6 +105211,48 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-63",
       "Artículo 63. Sujetos responsables de la descontaminació"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de recogida y refugio. Actuaciones"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-23",
+      "Artículo 23. Abandono de animales domésticos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title4",
+      "art-27",
+      "Artículo 27. Normas generales."
     ]
   ],
   "poderse": [
@@ -106893,6 +107169,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-85",
       "Artículo 85. Procedimiento de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-62",
+      "Artículo 62. Recuperación posesoria y desahucio adminis"
     ]
   ],
   "poseyera": [
@@ -111159,6 +111441,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-8",
       "Artículo 8. Grupos políticos y grupo mixto local."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-15",
+      "Artículo 15. Los grupos municipales."
     ]
   ],
   "potencialidad": [
@@ -111679,6 +111967,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "postgrados": [
@@ -113267,6 +113561,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "posidonia": [
@@ -114237,6 +114537,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Publicidad, promoción y patrocinio de bebi"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
     ]
   ],
   "posei": [
@@ -115633,6 +115939,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-17",
+      "Artículo 17. Zonas rurales y grupos poblacionales."
     ]
   ],
   "postergara": [
@@ -118799,6 +119117,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "porteadora": [
@@ -124515,6 +124839,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Jornada de trabajo."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "poniendola": [
@@ -124855,6 +125185,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-6",
       "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro de bebidas alcohólicas en máqui"
     ]
   ],
   "potabilizadoras": [
@@ -125757,6 +126093,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-21",
       "Artículo 21. Armamento y medios técnicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
     ]
   ],
   "poseyesen": [
@@ -127941,6 +128289,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-77",
       "Artículo 77. Biodiversidad y sector forestal."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "postadoptivas": [
@@ -131127,6 +131481,68 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ]
+  ],
+  "portuak": [
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-27",
+      "Artículo 27. Organización."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-28",
+      "Artículo 28. El personal."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-29",
+      "Artículo 29. Los recursos económicos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-30",
+      "Artículo 30. Presupuesto."
     ]
   ]
 };

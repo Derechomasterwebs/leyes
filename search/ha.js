@@ -13265,6 +13265,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-9",
+      "Artículo 9. Protocolos de actuación para las localizaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de puesta en conocimientopor ind"
     ]
   ],
   "halle": [
@@ -15491,6 +15503,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-17",
+      "Artículo 17. Dedicación profesional."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "hacerlo": [
@@ -32641,6 +32665,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Habilitación excepcional de las juntas dire"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-7",
+      "Artículo 7. Títulos habilitantes."
     ]
   ],
   "habilita": [
@@ -44941,6 +44977,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-54",
       "Artículo 54. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos."
     ]
   ],
   "habitaciones": [
@@ -54389,6 +54431,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-121",
       "Artículo 121. Declaración de vivienda desocupada."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hayanse": [
@@ -58783,6 +58837,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1-bis",
       "Artículo 1 bis. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "habilitando": [
@@ -59079,6 +59139,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-92",
+      "Artículo 92. Inspección."
     ]
   ],
   "habilitaran": [
@@ -61251,6 +61317,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-24",
       "Artículo 24. Obligaciones de los inspeccionados."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-28",
+      "Artículo 28. Disolución."
     ]
   ],
   "habilitarlos": [
@@ -62611,6 +62683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hacerla": [
@@ -63393,6 +63471,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "hablantes": [
@@ -63973,6 +64063,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho de la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "haberlas": [
@@ -66649,6 +66751,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestaciones a favor de las Casas de Canta"
     ]
   ],
   "hallazgo": [
@@ -67263,6 +67371,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-12",
+      "Artículo 12. Traslado de restos y pruebas genéticas."
     ]
   ],
   "hablen": [
@@ -68565,6 +68679,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Funcionamiento del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "habilitarla": [
@@ -69939,6 +70059,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
     ]
   ],
   "halar": [
@@ -70575,6 +70719,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
     ]
   ],
   "hacinamiento": [
@@ -72185,6 +72341,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-14",
       "Artículo 14. Requisitos."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-30",
+      "Artículo 30. Patrimonio lingüístico."
     ]
   ],
   "haberseles": [
@@ -72475,6 +72637,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-41",
       "Artículo 41. Competencias municipales."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal y des"
     ]
   ],
   "hangares": [
@@ -72869,6 +73037,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title14",
       "art-189",
       "Artículo 189. Funciones del Instituto Vasco de Administ"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "harremanen": [

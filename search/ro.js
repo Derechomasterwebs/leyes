@@ -2907,6 +2907,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estadísticas, estudios e in"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-40",
+      "Artículo 40. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
     ]
   ],
   "rodeado": [
@@ -4479,6 +4527,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-18",
       "Artículo 18. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "ropas": [
@@ -5435,6 +5489,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-19",
+      "Artículo 19. Imagen de los vehículos."
     ]
   ],
   "roca": [
@@ -6209,6 +6269,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-51",
+      "Artículo 51. Rodaje de obras cinematográficas y audiovi"
     ]
   ],
   "rogado": [
@@ -8841,6 +8913,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-17",
+      "Artículo 17. Salas X."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
     ]
   ],
   "rotaciones": [
@@ -9175,6 +9265,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
     ]
   ],
   "rodea": [
@@ -10011,6 +10107,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-66",
       "Artículo 66. Gestión de la accesibilidad universal y de"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-7",
+      "Artículo 7. Gestión de la accesibilidad universal y des"
     ]
   ],
   "rom": [
@@ -10455,6 +10557,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-28",
+      "Artículo 28. El plurilingüismo en los procesos de forma"
     ]
   ],
   "rombica": [
@@ -11295,6 +11409,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-54",
       "Artículo 54. Dispensación de medicamentos veterinarios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "rodenticida": [
@@ -12251,6 +12371,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-68",
       "Artículo 68. Promoción y dinamización cultural."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de información y seguimiento de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-51",
+      "Artículo 51. Rodaje de obras cinematográficas y audiovi"
     ]
   ],
   "roce": [
@@ -14491,6 +14629,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "rompido": [
@@ -14555,6 +14699,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-32",
+      "Artículo 32. Área industrial consolidada."
     ]
   ],
   "roberto": [
@@ -14627,6 +14777,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Personal de nivel/grupo E. Encuadramiento e"
+    ]
+  ],
+  "rottweiler": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

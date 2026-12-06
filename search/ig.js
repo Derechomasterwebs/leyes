@@ -4591,6 +4591,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title11",
+      "art-39",
+      "Artículo 39. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -6019,6 +6043,72 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso integrador y no sexista del lenguaje y"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios de actuación en la conciliación"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title5",
+      "art-90",
+      "Artículo 90. Acciones frente a la publicidad ilícita."
     ]
   ],
   "igc": [
@@ -7045,6 +7135,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-39",
       "Artículo 39. Contratación administrativa y subvenciones"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title13",
+      "art-42",
+      "Artículo 42. Contratación administrativa y subvenciones"
     ]
   ],
   "igualen": [
@@ -7273,6 +7375,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-59",
       "Artículo 59. Educación no formal."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "igualitarias": [
@@ -7455,6 +7563,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-111",
       "Artículo 111. Perspectiva e igualdad de género y respet"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "igps": [
@@ -8975,6 +9089,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-21",
       "Artículo 21. Medio rural."
+    ]
+  ],
+  "igualdades": [
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ]
 };

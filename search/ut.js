@@ -5725,6 +5725,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-10",
       "Artículo 10. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "utiles": [
@@ -11525,6 +11531,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "utilizada": [
@@ -16061,6 +16073,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-6",
       "Artículo 6. Clasificación de los transportes por carret"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "utensilios": [
@@ -16543,6 +16561,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones de las personas profesionales"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-19",
+      "Artículo 19. Tipología."
     ]
   ],
   "utilizo": [
@@ -17201,6 +17225,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-69",
       "Artículo 69. Código de buen gobierno."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "utiliza": [
@@ -18443,6 +18473,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-18",
       "Artículo 18. Mención de añada y variedad en vinos sin d"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "utilidades": [
@@ -19607,6 +19643,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
     ]
   ],
   "utillaje": [
@@ -19941,6 +19983,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones administrativas respecto de o"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "utillajes": [
@@ -20059,6 +20113,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-21",
       "Artículo 21. Coparticipación en las medidas de reparaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
     ]
   ],
   "utcuts": [

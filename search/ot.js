@@ -10691,6 +10691,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
     ]
   ],
   "otorgaron": [
@@ -11499,6 +11505,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Efectos generales de la Calificación de Gra"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a otorgar instrucciones previas."
     ]
   ],
   "otorgandole": [
@@ -15409,6 +15427,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-23",
       "Artículo 23. Competiciones deportivas no oficiales."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "otorgaren": [
@@ -15677,6 +15701,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-24",
       "Artículo 24. Calificación de entidad valenciana socialm"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-35",
+      "Artículo 35. Informe del órgano autonómico competente e"
     ]
   ],
   "otorgandose": [

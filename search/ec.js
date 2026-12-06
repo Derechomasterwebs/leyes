@@ -7097,6 +7097,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-16",
       "Artículo 16. Microcredenciales."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-41",
+      "Artículo 41. Promoción interna."
     ]
   ],
   "ecologia": [
@@ -7183,6 +7195,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-35",
       "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title4",
+      "art-24",
+      "Artículo 24. Educación Secundaria y Formación Profesion"
     ]
   ],
   "ecosistemas": [
@@ -12813,6 +12831,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ecosistemicos": [
@@ -15375,6 +15405,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title8",
       "art-69",
       "Artículo 69. Plan de Promoción Turística."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "ecirpfm": [
@@ -17064,6 +17100,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
     ],
     [
       "BOE-A-2021-6052",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones profesionales de los miembros de "
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-12950",
       "title1",
       "art-4",
       "Artículo 4. Funciones profesionales de los miembros de "
@@ -19043,6 +19091,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-10",
       "Artículo 10. Entidades Colaboradoras de la Administraci"
+    ]
+  ],
+  "ecoturisticos": [
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
     ]
   ]
 };

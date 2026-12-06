@@ -23319,6 +23319,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-19",
       "Artículo 19. Orientación y apoyo para el empleo."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades de orientación y apoyo."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido material del Servicio."
     ]
   ],
   "ordenadora": [
@@ -28037,6 +28049,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "ordenara": [
@@ -32325,6 +32343,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-43",
       "Artículo 43. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-14",
+      "Artículo 14. Eventos con animales de compañía."
     ]
   ],
   "organizarse": [
@@ -38923,6 +38947,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de espacios, horarios y creac"
     ]
   ],
   "originado": [
@@ -42117,6 +42147,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Avocación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito territorial de actuación."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-28",
+      "Artículo 28. Objeto de los servicios."
     ]
   ],
   "ordenarle": [
@@ -46631,6 +46673,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-75",
       "Artículo 75. Las federaciones canarias de deportes y ju"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesiones reguladas en el ámbito del depo"
     ]
   ],
   "organizaran": [
@@ -53543,6 +53591,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "oralmente": [
@@ -57249,6 +57309,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-44",
       "Artículo 44. Espacio Participativo Propio."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "originar": [
@@ -61681,6 +61747,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ],
   "ordenandose": [
@@ -65355,6 +65433,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones de otorgamiento."
     ]
   ],
   "ornamental": [
@@ -72419,6 +72503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de acceso a las competiciones,"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-37",
+      "Artículo 37. Responsabilidad administrativa."
     ]
   ],
   "organizadora": [
@@ -72985,6 +73075,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-55",
       "Artículo 55. Cobertura de riesgos de instalaciones y eq"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-14",
+      "Artículo 14. Eventos con animales de compañía."
     ]
   ],
   "organizada": [
@@ -74787,6 +74889,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentos de la memoria democrática valen"
     ]
   ],
   "originaron": [
@@ -75215,6 +75323,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-39",
       "Artículo 39. Reconocimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "ordeno": [
@@ -77801,6 +77915,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-58",
+      "Artículo 58. Conciliación en las empresas privadas."
     ]
   ],
   "originando": [
@@ -79965,6 +80085,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "orientarse": [
@@ -80309,6 +80435,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración con la Administración General "
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de la I+D+i en el ámbito del ahorr"
     ]
   ],
   "ortogonal": [
@@ -81685,6 +81829,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Diseño."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ],
   "orientadora": [
@@ -82097,6 +82247,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. El sistema bibliotecario de Canarias."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal directivo dependiente de la Direc"
     ]
   ],
   "orquestas": [
@@ -84715,6 +84871,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Prestaciones ortoprotésicas."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria."
     ]
   ],
   "originarse": [
@@ -85871,6 +86033,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-71",
       "Artículo 71. Naturaleza de los consejos de la juventud "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-27",
+      "Artículo 27. Consejos locales de juventud y consejos te"
     ]
   ],
   "orines": [
@@ -87491,6 +87659,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
     ]
   ],
   "orgegia": [

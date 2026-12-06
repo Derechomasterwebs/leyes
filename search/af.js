@@ -17323,6 +17323,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-37",
       "Artículo 37. Sistema de alerta temprana en garantía de "
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "afectarse": [
@@ -18583,6 +18589,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-67",
       "Artículo 67. Principios generales."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ],
   "afronta": [
@@ -20969,6 +20981,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-38",
       "Artículo 38. Documentación."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "afloren": [
@@ -21689,6 +21707,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "aforamiento": [
@@ -23509,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title11",
       "art-134",
       "Artículo 134. Paneles informativos e iluminación de tún"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "afirmada": [
@@ -28109,6 +28139,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Reconocimiento, apoyo institucional y conci"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "afianzamiento": [
@@ -32433,6 +32469,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "afrontando": [
@@ -32887,6 +32929,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. El plan estratégico."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title4",
+      "art-40",
+      "Artículo 40. Régimen de incentivos a la inversión."
     ]
   ],
   "afrontados": [
@@ -33965,6 +34025,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades de intervención social del Terc"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "afec": [

@@ -2173,6 +2173,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "icjce": [
@@ -3253,6 +3259,20 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "icio": [
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-38",
+      "Artículo 38. Promoción de los enclaves tecnológicos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción exterior de las áreas industrial"
     ]
   ]
 };

@@ -4603,6 +4603,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-26",
       "Artículo 26. Obligaciones de las personas usuarias de l"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title5",
+      "art-31",
+      "Artículo 31. Criterios de graduación de las sanciones."
     ]
   ],
   "guardadoras": [
@@ -6119,6 +6125,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-18",
       "Artículo 18. Destinatarios, prestación y procedimiento."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-14",
+      "Artículo 14. Consentimiento informado y decisión compar"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsables."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-41",
+      "Artículo 41. Sustitución de las sanciones."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-22",
+      "Artículo 22. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-24",
+      "Artículo 24. Prestación en el ámbito de la enseñanza."
     ]
   ],
   "guardador": [
@@ -12117,6 +12171,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
     ]
   ],
   "guion": [
@@ -15775,6 +15835,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-16",
       "Artículo 16. Plan de Movilidad Sostenible del Área Metr"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "guardas": [
@@ -17965,6 +18037,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "guardado": [
@@ -18931,6 +19009,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del plan personal de futuro."
     ]
   ],
   "guerrilla": [
@@ -18981,6 +19065,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "guerrillera": [
@@ -19473,6 +19563,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-50",
+      "Artículo 50. Salud laboral."
     ]
   ],
   "guardada": [
@@ -20071,6 +20167,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-51",
       "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "guirnaldas": [
@@ -20549,6 +20651,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "guaguas": [
@@ -20635,6 +20743,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "guenes": [
@@ -20847,6 +20961,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "gurar": [
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
+    ]
+  ],
+  "guarecido": [
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ]
 };

@@ -24295,6 +24295,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-37",
       "Artículo 37. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "fundamento": [
@@ -26645,6 +26651,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-109",
       "Artículo 109. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-57",
+      "Artículo 57. Convenio bilateral económico-financiero en"
     ]
   ],
   "funcionalmente": [
@@ -30925,6 +30937,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "fusionarse": [
@@ -33881,6 +33899,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title6",
+      "art-65",
+      "Artículo 65. Sistema público de participación digital."
     ]
   ],
   "funcionar": [
@@ -34777,6 +34801,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-174",
       "Artículo 174. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-17",
+      "Artículo 17. Salas X."
     ]
   ],
   "fumando": [
@@ -35677,6 +35707,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-42",
       "Artículo 42. Obligaciones de las personas titulares de "
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
     ]
   ],
   "funiculares": [
@@ -38411,6 +38447,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "funciona": [
@@ -40013,6 +40055,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
     ]
   ],
   "funcionaria": [
@@ -43637,6 +43685,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-61",
       "Artículo 61. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
     ]
   ],
   "fundacionales": [
@@ -47695,6 +47749,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-30",
+      "Artículo 30. Patrimonio lingüístico."
     ]
   ],
   "fundamentos": [
@@ -48827,6 +48887,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos generales."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-17",
+      "Artículo 17. Consejos Territoriales de Salud."
     ]
   ],
   "fundamentaran": [
@@ -48955,6 +49021,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Derecho a la protección social."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
     ]
   ],
   "fundamenten": [
@@ -49353,6 +49425,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-27",
       "Artículo 27. Composición de la Comisión de Valoración, "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "fundamentadas": [
@@ -49703,6 +49781,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-38",
       "Artículo 38. Clases y régimen."
+    ],
+    [
+      "BOE-A-2018-8793",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
     ]
   ],
   "fundamentarlo": [
@@ -55311,6 +55395,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-21",
       "Artículo 21. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-92",
+      "Artículo 92. Inspección."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-93",
+      "Artículo 93. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-24",
+      "Artículo 24. Composición de la Comisión Regional de Coo"
     ]
   ],
   "fundo": [
@@ -55561,6 +55663,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-46",
       "Artículo 46. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title13",
+      "art-47",
+      "Artículo 47. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -58571,6 +58679,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-9",
+      "Artículo 9. Financiación."
     ]
   ],
   "fumadoras": [
@@ -60655,6 +60769,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-96",
       "Artículo 96. El acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
     ]
   ],
   "funcione": [
@@ -62485,6 +62605,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
     ]
   ],
   "fundan": [
@@ -63607,6 +63733,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fuencarral": [

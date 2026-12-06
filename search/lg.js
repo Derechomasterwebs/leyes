@@ -1960,5 +1960,13 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-97",
       "Artículo 97. Infracciones y sanciones."
     ]
+  ],
+  "lgtbiq": [
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ]
   ]
 };

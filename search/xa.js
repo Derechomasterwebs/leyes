@@ -51,6 +51,54 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "title8",
       "art-41-bis",
       "Artículo 41 bis. Xarxa d'Àrees de Lleure a la Natura."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos de apoyo de la Estrategia valenc"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-39",
+      "Artículo 39. Xarxa Jove."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-43",
+      "Artículo 43. Xarxa Valenciana d’Informació i Animació J"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
     ]
   ],
   "xantocromia": [

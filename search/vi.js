@@ -7373,6 +7373,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-24",
       "Artículo 24. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
     ]
   ],
   "viaria": [
@@ -12341,6 +12347,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-42",
       "Artículo 42. Red de Recursos."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "vinculado": [
@@ -25535,6 +25547,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Planeamiento urbanístico."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
     ]
   ],
   "virtuales": [
@@ -26335,6 +26353,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-17",
       "Artículo 17. Actividades de divulgación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-31",
+      "Artículo 31. Edificios de valor histórico-artístico."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title12",
+      "art-41",
+      "Artículo 41. Protocolo de atención policial a la identi"
     ]
   ],
   "viabilidad": [
@@ -28777,6 +28807,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-26",
+      "Artículo 26. Colonias felinas."
     ]
   ],
   "viceversa": [
@@ -38957,6 +39005,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-21",
+      "Artículo 21. Tipos de reuniones del Consejo de Casas de"
     ]
   ],
   "visto": [
@@ -43883,6 +43937,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-20",
       "Artículo 20. Inspecciones y otros actos de comprobación"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-11",
+      "Artículo 11. Descubrimiento de restos."
     ]
   ],
   "vinieran": [
@@ -44761,6 +44821,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-28",
+      "Artículo 28. Funciones de la Comisión."
     ]
   ],
   "videoconferencia": [
@@ -46599,6 +46671,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-61",
       "Artículo 61. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-17",
+      "Artículo 17. Salas X."
     ]
   ],
   "viene": [
@@ -51695,6 +51773,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "vicepresidencia": [
@@ -58575,6 +58659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-48",
+      "Artículo 48. Resolución del procedimiento sancionador."
     ]
   ],
   "viables": [
@@ -63363,6 +63453,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-17",
       "Artículo 17. Formación."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de incentivo del emprendimiento in"
     ]
   ],
   "vivas": [
@@ -66511,6 +66607,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-56",
       "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "vinos": [
@@ -67371,6 +67473,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
     ]
   ],
   "vino": [
@@ -69933,6 +70041,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Museos y colecciones museográficas permane"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-29",
+      "Artículo 29. Información, señalización y seguridad."
     ]
   ],
   "vistos": [
@@ -70707,6 +70821,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
     ]
   ],
   "videomagneticos": [
@@ -73539,6 +73659,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-28",
+      "Artículo 28. Residuos domésticos y comerciales."
     ]
   ],
   "viajen": [
@@ -73703,6 +73829,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "viajado": [
@@ -74181,6 +74313,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-26",
       "Artículo 26. Condiciones de acceso a las competiciones,"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "viven": [
@@ -75937,6 +76075,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "vizcaya": [
@@ -80021,6 +80177,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-55",
       "Artículo 55. Derecho a la participación de niños, niñas"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "violentos": [
@@ -80695,6 +80857,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-111",
       "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "virus": [
@@ -85245,6 +85413,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Recursos de protección y de atención a nec"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-55",
+      "Artículo 55. Principios de actuación en la conciliación"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
     ]
   ],
   "videos": [
@@ -86347,6 +86533,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-52",
       "Artículo 52. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-5",
+      "Artículo 5. No discriminación por motivos de identidad "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
     ]
   ],
   "visibilizando": [
@@ -86391,6 +86601,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
     ]
   ],
   "violaciones": [
@@ -86963,6 +87191,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-44",
       "Artículo 44. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title13",
+      "art-45",
+      "Artículo 45. Medidas de remoción y cese e indemnización"
     ]
   ],
   "viera": [
@@ -88177,6 +88411,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Permanente."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-25",
+      "Artículo 25. La presidencia de la entidad."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-16",
+      "Artículo 16. El Pleno."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-12",
+      "Artículo 12. Órgano de administración."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-23",
+      "Artículo 23. Órganos de la cooperativa rural."
     ]
   ],
   "vicerrectoras": [
@@ -88689,6 +88947,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley 12/2010, de 18 de n"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
     ]
   ],
   "vitalicio": [
@@ -90273,6 +90537,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Competencia para alterar la calificación de"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-24",
+      "Artículo 24. Organización de las actividades."
     ]
   ],
   "viudo": [
@@ -95925,6 +96195,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-22",
       "Artículo 22. Proyecciones cinematográficas realizadas p"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-25",
+      "Artículo 25. Proyecciones públicas."
     ]
   ],
   "vivencia": [
@@ -96041,6 +96317,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-16",
       "Artículo 16. Universidades."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "vih": [
@@ -97527,6 +97815,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-28",
       "Artículo 28. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-38",
+      "Artículo 38. Visibilización del trabajo doméstico."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-36",
+      "Artículo 36. Promoción de una cultura inclusiva."
     ]
   ],
   "viesen": [
@@ -101191,6 +101503,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de los Planes de Movilidad Urban"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
     ]
   ],
   "vitoria": [
@@ -102255,6 +102573,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-33",
       "Artículo 33. Composición, competencias, organización y "
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-24",
+      "Artículo 24. Composición de la Comisión Regional de Coo"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title5",
+      "art-63",
+      "Artículo 63. Unidades de participación ciudadana."
     ]
   ],
   "visceras": [
@@ -104287,6 +104617,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
     ]
   ],
   "videollamadas": [
@@ -104633,6 +104969,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-31",
       "Artículo 31. Medidas generales de protección física en "
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "visionados": [
@@ -104731,6 +105073,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-2",
       "Artículo 2. Delimitación del ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
     ]
   ],
   "visionarios": [
@@ -105537,6 +105885,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Tesorería."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
     ]
   ],
   "viso": [
@@ -107673,6 +108027,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "violando": [
@@ -111459,6 +111831,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Composición de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-25",
+      "Artículo 25. La presidencia de la entidad."
     ]
   ],
   "virtualidad": [
@@ -115633,6 +116011,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "villegas": [
@@ -116061,6 +116445,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Coordinación y promoción de acciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-67",
+      "Artículo 67. Igualdad de género y personas mayores."
     ]
   ],
   "visibilizaran": [
@@ -117013,6 +117403,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title5",
+      "art-61",
+      "Artículo 61. Coordinación administrativa general."
     ]
   ],
   "viceconsejeros": [
@@ -117135,6 +117531,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-27",
       "Artículo 27. Altos cargos del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title5",
+      "art-61",
+      "Artículo 61. Coordinación administrativa general."
     ]
   ],
   "viajera": [
@@ -117427,6 +117829,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-75",
       "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "videodiscos": [
@@ -117661,6 +118069,22 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-20",
       "Artículo 20. Red de territorios socialmente responsable"
+    ]
+  ],
+  "vivimos": [
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ]
+  ],
+  "vicealcalde": [
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de gobierno y administración."
     ]
   ]
 };

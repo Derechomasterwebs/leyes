@@ -24,5 +24,13 @@ window.BOE_SEARCH_SHARDS["d2"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "d22": [
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 7/2013, de 21 de no"
+    ]
   ]
 };

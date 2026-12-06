@@ -2215,6 +2215,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ]
 };

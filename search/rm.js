@@ -94,5 +94,13 @@ window.BOE_SEARCH_SHARDS["rm"] = {
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
     ]
+  ],
+  "rme": [
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-49",
+      "Artículo 49. Concurrencia de sanciones."
+    ]
   ]
 };

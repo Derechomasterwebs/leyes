@@ -601,6 +601,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-58",
       "Artículo 58. La dirección general."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "lecho": [
@@ -14349,6 +14361,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-44",
       "Artículo 44. Funcionamiento de la asamblea."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title8",
+      "art-35",
+      "Artículo 35. Inspecciones."
     ]
   ],
   "lenguaje": [
@@ -16137,6 +16155,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-41",
+      "Artículo 41. Promoción interna."
     ]
   ],
   "legitimada": [
@@ -20657,6 +20681,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
     ]
   ],
   "legitimacion": [
@@ -25969,6 +25999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la confidencialidad."
     ]
   ],
   "lesiones": [
@@ -28719,6 +28755,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-138",
       "Artículo 138. Especialidades de las empresas públicas í"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
     ]
   ],
   "lenguas": [
@@ -31125,6 +31167,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-67",
       "Artículo 67. Pleno."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Bila"
     ]
   ],
   "legitimos": [
@@ -32751,6 +32799,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "leve": [
@@ -35625,6 +35679,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-15",
       "Artículo 15. Medida provisional de inmovilización de lo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
     ]
   ],
   "levantandose": [
@@ -38423,6 +38489,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-17",
       "Artículo 17. Clausulado de los contratos."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
     ]
   ],
   "lectora": [
@@ -43943,6 +44015,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-61",
       "Artículo 61. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-4",
+      "Artículo 4. Legitimación procesal."
     ]
   ],
   "legitime": [
@@ -45605,6 +45683,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de la Actividad Física y el Deporte e"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
     ]
   ],
   "lesionan": [
@@ -46515,6 +46605,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-70",
       "Artículo 70. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title5",
+      "art-27",
+      "Artículo 27. Definición y procedimiento."
     ]
   ],
   "legalizada": [
@@ -47461,6 +47557,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-47",
+      "Artículo 47. Incoación de procedimiento."
     ]
   ],
   "legatarios": [
@@ -51119,6 +51221,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Derechos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-22",
+      "Artículo 22. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "lento": [
@@ -51671,6 +51785,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-11",
+      "Artículo 11. Reparación por daños en las viviendas habi"
     ]
   ],
   "legitiman": [
@@ -52149,6 +52269,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "legatario": [
@@ -52835,6 +52961,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-53",
       "Artículo 53. Reembolso de las aportaciones y responsabi"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-14",
+      "Artículo 14. Transmisión de títulos habilitantes."
     ]
   ],
   "leidas": [
@@ -54065,6 +54197,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "lenosas": [
@@ -54821,6 +54959,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-21",
       "Artículo 21. Libertad de creación artística y literaria"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas para la accesibilidad."
     ]
   ],
   "lecto": [
@@ -55475,6 +55643,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes con respecto a la adecuación del e"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes con respecto a la asistencia sanit"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "leidos": [
@@ -59651,6 +59837,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-92",
       "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-44",
+      "Artículo 44. Calidad en el empleo y el autoempleo."
     ]
   ],
   "leonardo": [
@@ -60103,6 +60295,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-178",
       "Artículo 178. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-62",
+      "Artículo 62. Recuperación posesoria y desahucio adminis"
     ]
   ],
   "legionaria": [
@@ -60435,6 +60633,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-54",
       "Artículo 54. Creación."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
     ]
   ],
   "levantarlos": [
@@ -60551,6 +60755,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "levedad": [
@@ -62687,6 +62897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "leb": [
@@ -63351,6 +63567,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-66",
       "Artículo 66. Fomento de la actividad físico-deportiva y"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas urgentes."
     ]
   ],
   "leoneses": [
@@ -64319,6 +64541,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "legislen": [
@@ -65027,6 +65255,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Departamento competente en materia de segur"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title5",
+      "art-19",
+      "Artículo 19. El órgano de dirección del sistema integra"
     ]
   ],
   "legem": [
@@ -65167,6 +65401,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "lentejuela": [
@@ -65437,6 +65677,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-22",
       "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "leonado": [

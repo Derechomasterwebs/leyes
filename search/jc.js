@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["jc"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-1",
+      "Artículo 1. Práctica de las notificaciones por medios e"
     ]
   ],
   "jcyl": [

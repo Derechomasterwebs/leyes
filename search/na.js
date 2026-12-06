@@ -2645,6 +2645,48 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-12",
+      "Artículo 12. La delimitación de los espacios y usos por"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-15",
+      "Artículo 15. Requisitos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-34",
+      "Artículo 34. Régimen de utilización de la zona de servi"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "nacional": [
@@ -7411,6 +7453,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
     ]
   ],
   "navales": [
@@ -9591,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
     ]
   ],
   "nacionalidad": [
@@ -12711,6 +12765,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "naufragados": [
@@ -19973,6 +20033,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-11",
+      "Artículo 11. Mandato y cese."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-17",
+      "Artículo 17. El presidente."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-49",
+      "Artículo 49. El Consejo Rector."
     ]
   ],
   "nauticos": [
@@ -24851,6 +24941,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Convenio regulador entre ayuntamiento y Com"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "navegado": [
@@ -26497,6 +26593,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "nacionalizado": [
@@ -29619,6 +29727,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-82",
       "Artículo 82. Condiciones de los centros de transporte y"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-27",
+      "Artículo 27. Recursos económicos de las entidades de ge"
     ]
   ],
   "nazantini": [
@@ -31123,6 +31243,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "naufragada": [
@@ -33107,6 +33233,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-50",
       "Artículo 50. Informes."
+    ]
+  ],
+  "napolitano": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

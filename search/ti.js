@@ -15677,6 +15677,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesiones reguladas en el ámbito del depo"
     ]
   ],
   "tipificacion": [
@@ -17901,6 +17907,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "tiendas": [
@@ -19087,6 +19099,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-15",
       "Artículo 15. De la promoción y formación del empleo."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ticu": [
@@ -21343,6 +21373,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-32",
       "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "tipicos": [
@@ -22007,6 +22043,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-15",
       "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-57",
+      "Artículo 57. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title6",
+      "art-65",
+      "Artículo 65. Sistema público de participación digital."
     ]
   ],
   "tipifique": [
@@ -28805,6 +28877,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-52",
       "Artículo 52. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "titularidades": [
@@ -30421,6 +30517,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
     ]
   ],
   "titeres": [
@@ -30473,6 +30575,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "tipicamente": [
@@ -31185,6 +31293,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-22",
       "Artículo 22. Criterios sobre publicidad, promoción y pa"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibiciones y limitaciones generales."
     ]
   ],
   "tirachinas": [
@@ -33497,6 +33611,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ]
+  ],
+  "tipi": [
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-48",
+      "Artículo 48. Responsabilidad."
+    ]
+  ],
+  "tibet": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

@@ -4481,6 +4481,66 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-6",
+      "Artículo 6. Institut Valencià de la Joventut."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-20",
+      "Artículo 20. Fòrum Jove."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos de apoyo de la Estrategia valenc"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-39",
+      "Artículo 39. Xarxa Jove."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
     ]
   ],
   "jocs": [
@@ -4527,6 +4587,174 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-6",
+      "Artículo 6. Institut Valencià de la Joventut."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos directivos del Ivaj."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-9",
+      "Artículo 9. Presidencia."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-11",
+      "Artículo 11. Dirección General."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal al servicio del Institut Valencià"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-15",
+      "Artículo 15. Actos que ponen fin a la vía administrativ"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-22",
+      "Artículo 22. Consell de la Joventut de la Comunitat Val"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-24",
+      "Artículo 24. Composición del Consell de la Joventut de "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-25",
+      "Artículo 25. Financiación del Consell de la Joventut de"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-27",
+      "Artículo 27. Consejos locales de juventud y consejos te"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-43",
+      "Artículo 43. Xarxa Valenciana d’Informació i Animació J"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-46",
+      "Artículo 46. Escuelas de animación juvenil."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-48",
+      "Artículo 48. Servicio de Asesoramiento y Recursos Técni"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-50",
+      "Artículo 50. Habilitación de inspectores."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
     ]
   ],
   "jomada": [

@@ -9025,6 +9025,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación y contenido de la solicitud de"
     ]
   ],
   "quality": [
@@ -9407,6 +9413,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de la Comisión de Coordinación d"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "quinientos": [
@@ -14581,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "quintas": [
@@ -24781,6 +24805,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-21",
       "Artículo 21. Asesoramiento y apoyo en la recuperación d"
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido material del Servicio."
     ]
   ],
   "quebrantamiento": [
@@ -25545,6 +25575,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-111",
       "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "quebrantado": [
@@ -29521,6 +29563,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria."
     ]
   ],
   "quirurgicas": [
@@ -29901,6 +29961,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-20",
+      "Artículo 20. Prestación sanitaria."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "queriendo": [
@@ -30437,6 +30515,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "quedare": [
@@ -30847,6 +30931,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "qualifications": [
@@ -31425,6 +31515,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-82",
       "Artículo 82. Cierre de la mesa de consulta."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación y contenido de la solicitud de"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos."
     ]
   ],
   "quemador": [
@@ -31751,6 +31853,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "quedaria": [
@@ -35937,6 +36051,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "quarta": [
@@ -36311,6 +36431,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "queridas": [

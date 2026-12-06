@@ -5405,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Naturaleza, titularidad y uso de los nombr"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "situadas": [
@@ -17223,6 +17229,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos de urbanización."
     ]
   ],
   "significar": [
@@ -17375,6 +17393,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación del sistema de transporte púb"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
     ]
   ],
   "simulacion": [
@@ -17935,6 +17959,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-28",
       "Artículo 28. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienestar animal en el medio audiovisual."
     ]
   ],
   "signos": [
@@ -21005,6 +21035,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-48",
       "Artículo 48. Autorizaciones y concesiones del dominio p"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title8",
+      "art-39",
+      "Artículo 39. De las tarifas."
     ]
   ],
   "sitio": [
@@ -34903,6 +34939,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-43",
       "Artículo 43. Criterios específicos de intervención en l"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "similar": [
@@ -41679,6 +41727,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de Cuerpos de policía local."
     ]
   ],
   "significativas": [
@@ -47749,6 +47803,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre los servicios y procedim"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-7",
+      "Artículo 7. Los ayuntamientos."
     ]
   ],
   "situa": [
@@ -53129,6 +53189,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-13",
+      "Artículo 13. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-22",
+      "Artículo 22. Memoria de las víctimas."
     ]
   ],
   "simple": [
@@ -55079,6 +55151,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-40",
       "Artículo 40. Plan de Memoria Histórica y Democrática de"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-25",
+      "Artículo 25. Proyecciones públicas."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-35",
+      "Artículo 35. Derecho a la memoria."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
     ]
   ],
   "siglos": [
@@ -55117,6 +55213,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-29",
+      "Artículo 29. Patrimonio histórico."
     ]
   ],
   "silvicolas": [
@@ -56165,6 +56267,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso y seguimiento de los informes y re"
     ]
   ],
   "sindica": [
@@ -69821,6 +69929,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-16",
       "Artículo 16. Plan de Impulso y Promoción de las Entidad"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. De los programas de voluntariado."
     ]
   ],
   "sintetizarse": [
@@ -70167,6 +70281,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de denominaciones."
     ]
   ],
   "siembra": [
@@ -71355,6 +71481,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de acción positiva en el transport"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-36",
+      "Artículo 36. Taxis adaptados."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-37",
+      "Artículo 37. Inicio de los servicios interurbanos de ta"
     ]
   ],
   "sintetizar": [
@@ -72163,6 +72331,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
     ]
   ],
   "simbologia": [
@@ -72333,6 +72507,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-13",
+      "Artículo 13. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-11",
+      "Artículo 11. Período electoral."
     ]
   ],
   "signo": [
@@ -74089,6 +74275,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "singularizados": [
@@ -75187,6 +75379,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. De la vigilancia y seguimiento de la salud "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades de igualdad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-16",
+      "Artículo 16. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estadísticas, estudios e in"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "situen": [
@@ -75807,6 +76023,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-55",
       "Artículo 55. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "simplificada": [
@@ -78007,6 +78229,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficientes de participación y régimen de"
     ]
   ],
   "significa": [
@@ -78189,6 +78417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "sintomas": [
@@ -78899,6 +79133,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-22",
       "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "sistemica": [
@@ -81025,6 +81295,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienestar animal en el medio audiovisual."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "simular": [
@@ -84701,6 +84983,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-51",
       "Artículo 51. El Censo de Instalaciones Deportivas de Ca"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y objeto del sistema."
     ]
   ],
   "sirviendo": [
@@ -85075,6 +85363,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Estructura y composición."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-26",
+      "Artículo 26. Asamblea de las personas y entidades socia"
     ]
   ],
   "simulaciones": [
@@ -87225,6 +87519,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "siguieran": [
@@ -87409,6 +87709,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Daños en sedes de partidos políticos, sind"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-14",
+      "Artículo 14. Reparación por daños en sedes de partidos "
     ]
   ],
   "simientes": [
@@ -88015,6 +88321,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-68",
       "Artículo 68. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-13",
+      "Artículo 13. Símbolo Internacional de Accesibilidad."
     ]
   ],
   "singapur": [
@@ -88297,6 +88609,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "sic": [
@@ -88823,6 +89141,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-19",
       "Artículo 19. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-15",
+      "Artículo 15. Reparación por daños en vehículos."
     ]
   ],
   "sialp": [
@@ -89471,6 +89795,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-85",
       "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "sistematizar": [
@@ -89869,6 +90199,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "sistematicidad": [
@@ -91191,6 +91527,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-37",
       "Artículo 37. Concepto de venta directa."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones de las Administraciones públicas"
     ]
   ],
   "sit": [
@@ -92091,6 +92433,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
     ]
   ],
   "simbolicos": [
@@ -92207,6 +92555,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Procedimiento de declaración e inscripción."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-22",
+      "Artículo 22. Procedimiento de inscripción."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen general de protección y conservaci"
     ]
   ],
   "siose": [
@@ -94793,6 +95153,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-63",
       "Artículo 63. Requisitos para el establecimiento de gran"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
     ]
   ],
   "sintomatico": [
@@ -94807,6 +95179,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-237",
       "Artículo 237."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "sigrid": [
@@ -94877,6 +95255,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-125",
       "Artículo 125. Balance final de la liquidación."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de la Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "silenciadores": [

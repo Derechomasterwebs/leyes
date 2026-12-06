@@ -6027,6 +6027,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligaciones en materia de publicidad activ"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayudas a salas de cine."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-29",
+      "Artículo 29. Apoyo emocional durante el proceso del fin"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y ámbito."
     ]
   ],
   "ayude": [
@@ -6275,6 +6293,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del derecho a la educación."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ],
   "ayudara": [

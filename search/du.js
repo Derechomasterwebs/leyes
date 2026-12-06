@@ -1715,6 +1715,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de formación para el empleo."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title3",
+      "art-11",
+      "Artículo 11. La Red Vasca de Centros Especializados en "
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-15",
+      "Artículo 15. Fomento de la formación profesional dual."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-16",
+      "Artículo 16. Acciones de fomento de la formación profes"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title6",
+      "art-22",
+      "Artículo 22. El Marco Vasco de Cualificaciones y Especi"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title7",
+      "art-25",
+      "Artículo 25. La oferta de actividades formativas del si"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title10",
+      "art-34",
+      "Artículo 34. La evaluación del desarrollo del modelo co"
     ]
   ],
   "duelo": [
@@ -1789,6 +1837,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-39",
       "Artículo 39. La Comisión de la Memoria."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "dure": [
@@ -3745,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Cláusula general de competencias municipal"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración con la Administración General "
     ]
   ],
   "duplicidades": [
@@ -4581,6 +4647,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Servicio de distribución coordinada de ali"
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title2",
+      "art-8",
+      "Artículo 8. Relaciones con otros órganos de carácter so"
     ]
   ],
   "duplo": [
@@ -8781,6 +8853,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-130",
       "Artículo 130. Objeto."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "duren": [
@@ -16119,6 +16197,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "duques": [
@@ -16345,6 +16429,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-335",
       "Artículo 335 (1)."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-23",
+      "Artículo 23. Abandono de animales domésticos."
     ]
   ],
   "duplicandose": [

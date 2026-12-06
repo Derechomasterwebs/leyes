@@ -4547,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-4",
       "Artículo 4. Información empresarial."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "ondas": [

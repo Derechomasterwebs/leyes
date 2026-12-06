@@ -1461,6 +1461,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-39",
       "Artículo 39. Voluntariado en el ámbito de protección ci"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "ilegal": [
@@ -8934,6 +8946,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
     ],
     [
       "BOE-A-2021-6052",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-12950",
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."

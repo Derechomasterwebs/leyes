@@ -24977,6 +24977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2009, de 14 de ma"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-9",
+      "Artículo 9. Establecimiento de una contingentación espe"
     ]
   ],
   "ciclica": [
@@ -29641,6 +29647,120 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Andaluz para el Cine."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión de seguimiento de la Estrategia."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro Andaluz de Empr"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-20",
+      "Artículo 20. Normas generales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de derechos de terceros."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-25",
+      "Artículo 25. Proyecciones públicas."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-37",
+      "Artículo 37. Incentivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-39",
+      "Artículo 39. Incentivos a las asociaciones del sector d"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas para la organización de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción del cine joven y jóvenes talento"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-44",
+      "Artículo 44. Promoción de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-45",
+      "Artículo 45. Ayudas a los festivales andaluces."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayudas a salas de cine."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-47",
+      "Artículo 47. Creación de la Red Cultural de Salas de Ci"
     ]
   ],
   "cigarritos": [
@@ -32111,6 +32231,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Del fomento del consumo de productos y serv"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-35",
+      "Artículo 35. Voluntariado cívico."
     ]
   ],
   "civica": [
@@ -32455,6 +32587,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes en materia de protección civil."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "cinegeticos": [
@@ -34043,6 +34193,210 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Andaluz para el Cine."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de información y seguimiento de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración con la Administración General "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración con otras Administraciones púb"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro Andaluz de Empr"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-16",
+      "Artículo 16. Calificación de obras audiovisuales y su p"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-18",
+      "Artículo 18. Certificado de nacionalidad española de la"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-19",
+      "Artículo 19. Coproducción internacional."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de asistencia y rendimientos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de derechos de terceros."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-24",
+      "Artículo 24. Defensa de la competencia."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la financiación privada."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-35",
+      "Artículo 35. Criterios comunes de evaluación de actuaci"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-36",
+      "Artículo 36. Cartera de recursos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayudas a salas de cine."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-47",
+      "Artículo 47. Creación de la Red Cultural de Salas de Ci"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-48",
+      "Artículo 48. Teatros como salas de exhibición cinematog"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-49",
+      "Artículo 49 Promoción de nuevos públicos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción honorífica de la Junta de Andalucía"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-54",
+      "Artículo 54. Promoción de la marca «Cine andaluz»."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-55",
+      "Artículo 55. Fomento de la competitividad del sector de"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-57",
+      "Artículo 57. Función inspectora."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-59",
+      "Artículo 59. Responsabilidad y prescripción de las infr"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
     ]
   ],
   "circo": [
@@ -38989,6 +39343,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title3",
+      "art-11",
+      "Artículo 11. La Red Vasca de Centros Especializados en "
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "cinematograficas": [
@@ -40975,6 +41347,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25. Difusión."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "cigarrillos": [
@@ -44509,6 +44887,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "ciclomotores": [
@@ -46363,6 +46753,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
     ]
   ],
   "cif": [
@@ -47065,6 +47467,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbitos de actuación de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "circuito": [
@@ -47841,6 +48249,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-44",
       "Artículo 44. Advertencia previa."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-37",
+      "Artículo 37. Inicio de los servicios interurbanos de ta"
     ]
   ],
   "circunstanciada": [
@@ -50211,6 +50625,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-36",
+      "Artículo 36. Cartera de recursos."
     ]
   ],
   "circunscriban": [
@@ -52185,6 +52623,54 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Andaluz para el Cine."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "cisternas": [
@@ -57357,6 +57843,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. Atención Primaria."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-63",
+      "Artículo 63. Investigación biomédica y sociosanitaria."
     ]
   ],
   "cin": [
@@ -57961,6 +58453,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "cinta": [
@@ -59793,6 +60291,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-52",
+      "Artículo 52. Estructura del Instituto Valenciano de la "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructura organizativa."
     ]
   ],
   "ciomc": [
@@ -60155,6 +60671,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-168",
       "Artículo 168. Sociedades cooperativas de iniciativa soc"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "ciclistas": [
@@ -60643,6 +61177,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-135",
       "Artículo 135. Vías específicas para ciclistas."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
     ]
   ],
   "circunstanciales": [
@@ -62075,6 +62615,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-17",
+      "Artículo 17. Salas X."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-25",
+      "Artículo 25. Proyecciones públicas."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-27",
+      "Artículo 27. Documentos cinematográficos y audiovisuale"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-28",
+      "Artículo 28. Filmoteca de Andalucía."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas para la organización de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-51",
+      "Artículo 51. Rodaje de obras cinematográficas y audiovi"
     ]
   ],
   "circunscritos": [
@@ -63017,6 +63611,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho a participar."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "ciprian": [
@@ -63275,6 +63881,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-52",
       "Artículo 52. Derecho a participar."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la participación ciudadana."
     ]
   ],
   "cinturones": [
@@ -63373,6 +63991,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-23",
       "Artículo 23. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-36",
+      "Artículo 36. Taxis adaptados."
     ]
   ],
   "circulara": [
@@ -66731,6 +67355,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-130",
       "Artículo 130. Cuentadantes."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "ciclicos": [
@@ -68869,6 +69499,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones de las Administraciones públicas"
     ]
   ],
   "ciberamenaza": [
@@ -70131,6 +70767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "circunscribiendo": [
@@ -70235,6 +70877,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-98",
       "Artículo 98. Procedimiento de concertación de operacio­"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación de los profesionales sanitarios."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "ciante": [
@@ -70643,6 +71297,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-108",
       "Artículo 108. De las operaciones de endeudamiento de lo"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "cieras": [
@@ -71067,6 +71727,28 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-21",
       "Artículo 21. Coordinación de la intervención."
+    ]
+  ],
+  "cineastas": [
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-39",
+      "Artículo 39. Incentivos a las asociaciones del sector d"
+    ]
+  ],
+  "ciarias": [
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ]
 };

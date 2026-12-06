@@ -17919,6 +17919,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "obstaculizar": [
@@ -28997,6 +29009,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-76",
       "Artículo 76. Formación de los técnicos deportivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema de información y seguimiento de la "
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de zonas prioritarias."
     ]
   ],
   "obran": [
@@ -29257,6 +29281,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-42",
       "Artículo 42. Acceso a los Registros."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
     ]
   ],
   "obstaculos": [
@@ -33011,6 +33041,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
     ]
   ],
   "obrantes": [
@@ -48735,6 +48771,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-55",
       "Artículo 55. Conflicto de intereses."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "objeciones": [
@@ -51009,6 +51051,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Propuesta y elección."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-41",
+      "Artículo 41. Sanciones pecuniarias."
     ]
   ],
   "obtenerla": [
@@ -51719,6 +51767,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Compromiso de acción voluntaria."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "obtuviese": [
@@ -51943,6 +52003,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-37",
       "Artículo 37. Farmacéuticos adjudicatarios titulares de "
+    ],
+    [
+      "BOE-A-2018-8793",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de organización."
     ]
   ],
   "obtiene": [
@@ -54809,6 +54875,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-18",
       "Artículo 18. Escritura pública de constitución."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los conciertos."
     ]
   ],
   "observen": [
@@ -59053,6 +59125,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title13",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
     ]
   ],
   "obrase": [
@@ -59141,6 +59219,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "obtuvieron": [
@@ -60907,6 +60991,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-106",
       "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "observaren": [
@@ -61945,6 +62041,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. La responsabilidad social y el compromiso c"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y reutilización. Finali"
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo. Finalidad y principios"
     ]
   ],
   "obliterados": [
@@ -62701,6 +62809,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "obstaculicen": [
@@ -62997,6 +63117,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "obtuvo": [
@@ -63383,6 +63509,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-42",
+      "Artículo 42. Movilidad."
     ]
   ],
   "obteniendo": [
@@ -64241,6 +64373,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-25",
       "Artículo 25. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-22",
+      "Artículo 22. Sujetos responsables."
     ]
   ],
   "obtuviere": [
@@ -64429,6 +64573,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a los terrenos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los espacios y terrenos."
     ]
   ],
   "obtuvieren": [
@@ -66297,6 +66447,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-4",
       "Artículo 4. Tratamiento de las Administraciones pública"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-5",
+      "Artículo 5. No discriminación por motivos de identidad "
     ]
   ],
   "objetivables": [
@@ -66981,6 +67137,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio de competencias."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones y régimen de funcionamiento de l"
     ]
   ],
   "obtienen": [
@@ -68371,6 +68539,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-11",
       "Artículo 11. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title5",
+      "art-29",
+      "Artículo 29. Normas generales."
     ]
   ],
   "objetivadas": [
@@ -68585,6 +68759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-10",
       "Artículo 10. Asamblea General."
+    ],
+    [
+      "BOE-A-2018-8793",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "obste": [
@@ -70183,6 +70363,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
     ]
   ],
   "obligarle": [
@@ -72597,6 +72783,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Condiciones complementarias de implantación"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "observandose": [
@@ -72947,6 +73139,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title8",
+      "art-35",
+      "Artículo 35. Inspecciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "obtenerlo": [
@@ -74319,6 +74523,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-5",
       "Artículo 5. Miembros observadores."
+    ],
+    [
+      "BOE-A-2018-8793",
+      "title1",
+      "art-3",
+      "Artículo 3. Composición."
     ]
   ],
   "obligatario": [
@@ -75031,6 +75241,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "obligadamente": [
@@ -76811,6 +77033,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes con respecto a la adecuación del e"
     ]
   ],
   "obte": [
@@ -77049,6 +77283,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Sujetos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-35",
+      "Artículo 35. Participación en las consultas participati"
     ]
   ],
   "obturarla": [

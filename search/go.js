@@ -8347,6 +8347,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-33",
       "Artículo 33. La Comisión de Garantías de la Autonomía L"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-2",
+      "Artículo 2. Personalidad jurídica, capacidad de obrar y"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-26",
+      "Artículo 26. Asamblea de las personas y entidades socia"
     ]
   ],
   "gocen": [
@@ -13755,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "gorda": [
@@ -14153,6 +14177,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "goldenberg": [

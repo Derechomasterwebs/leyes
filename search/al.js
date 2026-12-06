@@ -13061,6 +13061,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Requisitos."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-15",
+      "Artículo 15. Fomento de la formación profesional dual."
     ]
   ],
   "alcanzar": [
@@ -14987,6 +14993,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "albaranes": [
@@ -17433,6 +17445,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
     ]
   ],
   "alimenticias": [
@@ -23147,6 +23171,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Complemento de carrera profesional."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para poder ser adjudicatarias de"
     ]
   ],
   "altas": [
@@ -30963,6 +30993,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-77",
       "Artículo 77. Voto presencial anticipado."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "alertas": [
@@ -31799,6 +31835,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "alteren": [
@@ -35101,6 +35143,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-54",
       "Artículo 54. Extinción y liquidación de organismos públ"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
     ]
   ],
   "alegar": [
@@ -38655,6 +38703,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-5",
       "Artículo 5. Obligaciones generales de los centros, serv"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
     ]
   ],
   "almacenaran": [
@@ -50725,6 +50779,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Bienes Catalogados Inmateriales."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-46",
+      "Artículo 46. Revisión de las concesiones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorizaciones."
     ]
   ],
   "alentara": [
@@ -51077,6 +51143,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Informe final."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-22",
+      "Artículo 22. Desarrollo del proceso de deliberación par"
     ]
   ],
   "alineados": [
@@ -51283,6 +51355,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-32",
+      "Artículo 32. Estructuras para la innovación y mejora co"
     ]
   ],
   "alicuota": [
@@ -53283,6 +53361,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-51",
       "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-38",
+      "Artículo 38. Acceso a los Cuerpos de policía local."
     ]
   ],
   "alusiones": [
@@ -55367,6 +55451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimientos de pública concurrencia."
     ]
   ],
   "alzado": [
@@ -56499,6 +56589,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para poder ser adjudicatarias de"
     ]
   ],
   "alzando": [
@@ -59491,6 +59593,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-6",
       "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-16",
+      "Artículo 16. Eficacia de los procesos de participación "
     ]
   ],
   "alojada": [
@@ -60251,6 +60359,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Los bienes y derechos de dominio público o "
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "alojados": [
@@ -60565,6 +60685,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-13",
       "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "aland": [
@@ -65237,6 +65375,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-14",
+      "Artículo 14. Prohibición de consumo y suministro de beb"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "alcoholicas": [
@@ -67955,6 +68117,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. De la actividad complementaria ante las en"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
     ]
   ],
   "alcantarillados": [
@@ -70327,6 +70501,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-44",
+      "Artículo 44. Instituto Valenciano de la Memoria Democrá"
     ]
   ],
   "alcanzable": [
@@ -71617,6 +71797,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "alumno": [
@@ -74127,6 +74319,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title10",
+      "art-34",
+      "Artículo 34. La evaluación del desarrollo del modelo co"
     ]
   ],
   "alegasen": [
@@ -76181,6 +76379,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-20",
       "Artículo 20. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes con respecto al documento de instr"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-8",
+      "Artículo 8. Servicios de asesoramiento y apoyo a las pe"
     ]
   ],
   "alcaldes": [
@@ -77017,6 +77227,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-17",
+      "Artículo 17. Consejos Territoriales de Salud."
     ]
   ],
   "alterados": [
@@ -77391,6 +77619,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-61",
       "Artículo 61. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-74",
+      "Artículo 74. Multas coercitivas."
     ]
   ],
   "alcaldias": [
@@ -77603,6 +77837,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Conferencia de titulares de Alcaldías y Pre"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-30",
+      "Artículo 30. Actuación fuera del término municipal."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-43",
+      "Artículo 43. Permuta."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de las administraciones en mat"
     ]
   ],
   "aldeas": [
@@ -83441,6 +83693,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al alivio del sufrimiento."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho al alivio del sufrimiento."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
     ]
   ],
   "almacenada": [
@@ -84663,6 +84933,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Contenido de la memoria."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-32",
+      "Artículo 32. Estructuras para la innovación y mejora co"
     ]
   ],
   "alveo": [
@@ -85693,6 +85969,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "almagro": [
@@ -87787,6 +88069,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "aljibes": [
@@ -88119,6 +88413,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
     ]
   ],
   "almacenarse": [
@@ -92057,6 +92357,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-52",
       "Artículo 52. Vehículos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-34",
+      "Artículo 34. Régimen de utilización de la zona de servi"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-20",
+      "Artículo 20. Instalaciones."
     ]
   ],
   "alimentarias": [
@@ -95661,6 +95979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-46",
+      "Artículo 46. Derecho a la educación."
     ]
   ],
   "alumnas": [
@@ -96719,6 +97043,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-86",
       "Artículo 86. Turismo."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-30",
+      "Artículo 30. Impulso de la innovación y de la mejora co"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "alternadores": [
@@ -97217,6 +97553,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Programas e itinerarios."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-44",
+      "Artículo 44. Promoción de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-52",
+      "Artículo 52. Ayudas a la accesibilidad por razón de dis"
     ]
   ],
   "alternando": [
@@ -105281,6 +105647,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alcoholemia": [
@@ -105657,6 +106029,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "algeciras": [
@@ -109643,6 +110021,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alimentarlos": [
@@ -111007,6 +111391,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-39",
       "Artículo 39. Fondos a los emprendimientos culturales y "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios de "
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-41",
+      "Artículo 41. Privación de ayudas y subvenciones pública"
     ]
   ],
   "alcazar": [
@@ -111045,6 +111441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "almazaras": [
@@ -111225,6 +111627,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "alevosia": [
@@ -112311,6 +112725,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
     ]
   ],
   "aliento": [
@@ -114477,6 +114897,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Bienes muebles de interés cultural."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alelicas": [
@@ -116523,6 +116949,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title22",
       "art-22-25",
       "Artículo 22.3-8 Documento de formalización de la cesión"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-22",
+      "Artículo 22. Residencias."
     ]
   ],
   "alardes": [
@@ -117823,6 +118255,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "aluviales": [
@@ -119059,6 +119503,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-27",
       "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alcorisa": [
@@ -119261,6 +119711,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "almoharin": [
@@ -120175,6 +120631,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Composición."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-46",
+      "Artículo 46. Competencia sancionadora."
     ]
   ],
   "altipuertos": [
@@ -120931,6 +121393,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "alberguismo": [
@@ -121009,6 +121477,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al alivio del sufrimiento."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
     ]
   ],
   "alud": [
@@ -121175,6 +121649,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-84",
       "Artículo 84. Centros de procesamiento de datos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
     ]
   ],
   "aliciente": [
@@ -121479,6 +121959,20 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificaciones de trazado."
+    ]
+  ],
+  "albergs": [
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
     ]
   ]
 };

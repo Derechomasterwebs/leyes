@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2018-8852 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2018-8852"] = {
+  "idBoe": "BOE-A-2018-8852",
+  "titulo": "Ley 5/2018, de 28 de mayo, de creación del Colegio Profesional de Criminología de la Región de Murcia.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20180528",
+  "fechaPublicacion": "20180628",
+  "fechaVigencia": "20180601",
+  "fechaActualizacionBoe": "20251220T105238Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-mc/l/2018/05/28/5",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Denominación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Colegiación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2018-8852/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

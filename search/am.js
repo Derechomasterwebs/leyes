@@ -969,6 +969,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
     ]
   ],
   "amarre": [
@@ -1499,6 +1505,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-36",
+      "Artículo 36. Autorizaciones y concesiones demaniales."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorizaciones."
     ]
   ],
   "ambiente": [
@@ -13403,6 +13421,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito del aprendizaje en emprendimiento."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "amistad": [
@@ -13741,6 +13771,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de acción voluntaria."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de voluntariado."
     ]
   ],
   "ampliables": [
@@ -16989,6 +17025,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-40",
+      "Artículo 40. Igualdad de oportunidades en el acceso al "
     ]
   ],
   "amarillo": [
@@ -17923,6 +17965,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "ampliarse": [
@@ -21663,6 +21711,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-12",
       "Artículo 12. Medidas extraordinarias de carácter presup"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "amortizaciones": [
@@ -25731,6 +25785,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-53",
       "Artículo 53. Garantías para la participación y colabora"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad y registro."
     ]
   ],
   "amortizada": [
@@ -27307,6 +27367,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-84",
       "Artículo 84. Contenido mínimo de la normativa disciplin"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
     ]
   ],
   "amparara": [
@@ -28005,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-29",
       "Artículo 29. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "ampararan": [
@@ -28977,6 +29049,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-39",
       "Artículo 39. Participación de la Comisión de Garantías "
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de supervisión de las activida"
     ]
   ],
   "amenazados": [
@@ -29949,6 +30027,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "ambulante": [
@@ -31389,6 +31473,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-54",
       "Artículo 54. Funciones del Consejo de la Memoria Democr"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-6",
+      "Artículo 6. Mapas de localización."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-7",
+      "Artículo 7. Localización, exhumación e identificación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentos de la memoria democrática valen"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
     ]
   ],
   "amparen": [
@@ -35875,6 +35989,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-72",
       "Artículo 72. Condiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "amparar": [
@@ -39317,6 +39437,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
     ]
   ],
   "amperios": [
@@ -39859,6 +39985,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-32",
+      "Artículo 32. Área industrial consolidada."
     ]
   ],
   "amistosas": [
@@ -42717,6 +42849,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "amplificacion": [
@@ -44833,6 +44971,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "amonedadas": [
@@ -45381,6 +45525,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "amc": [
@@ -45581,6 +45731,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. Condiciones especiales para la declaración"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
     ]
   ],
   "amputaciones": [
@@ -47761,6 +47917,46 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-89",
       "Artículo 89. Concurrencia de sanciones y relaciones con"
+    ]
+  ],
+  "ambientologos": [
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ]
+  ],
+  "ambientologo": [
+    [
+      "BOE-A-2018-8851",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ]
 };

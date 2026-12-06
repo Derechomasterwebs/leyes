@@ -2591,6 +2591,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-10",
       "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2017-13988",
+      "title3",
+      "art-4",
+      "Artículo 4. Políticas de vivienda con protección públic"
     ]
   ],
   "bloqueada": [
@@ -3749,6 +3755,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria de personas trans menor"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "bloque": [

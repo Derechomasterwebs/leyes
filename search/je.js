@@ -6921,6 +6921,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-51",
+      "Artículo 51. Interdicción de la huelga."
     ]
   ],
   "jefa": [
@@ -7329,6 +7347,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
     ]
   ],
   "jeep": [
@@ -8221,6 +8245,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-16",
       "Artículo 16. Suplencia."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-43",
+      "Artículo 43. Permuta."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de la Junta Técnica Asistencial."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-46",
+      "Artículo 46. Competencia sancionadora."
     ]
   ],
   "jerez": [

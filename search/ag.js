@@ -3783,6 +3783,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-64",
       "Artículo 64. Plan de explotación de los contratos zonal"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-32",
+      "Artículo 32. Estructuras para la innovación y mejora co"
     ]
   ],
   "agente": [
@@ -17481,6 +17487,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-195",
       "Artículo 195. Confederaciones de sociedades cooperativa"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-24",
+      "Artículo 24. Composición de la Comisión Regional de Coo"
     ]
   ],
   "agilidad": [
@@ -19267,6 +19279,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-195",
       "Artículo 195. Confederaciones de sociedades cooperativa"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title4",
+      "art-50",
+      "Artículo 50. Consejo para la promoción de la Accesibili"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "agoten": [
@@ -24249,6 +24273,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Información institucional, organizativa y d"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la participación ciudadana."
     ]
   ],
   "agregada": [
@@ -28369,6 +28399,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title6",
+      "art-52",
+      "Artículo 52. Participación ciudadana."
     ]
   ],
   "agrupa": [
@@ -33853,6 +33889,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-11",
       "Artículo 11. Controles de salud pública."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-73",
+      "Artículo 73. Tráfico y explotación sexual."
     ]
   ],
   "agresiones": [
@@ -34635,6 +34677,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-37",
       "Artículo 37. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title12",
+      "art-41",
+      "Artículo 41. Protocolo de atención policial a la identi"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-19",
+      "Artículo 19. Esterilización de animales potencialmente "
     ]
   ],
   "agotaren": [
@@ -37631,6 +37715,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-108",
       "Artículo 108. Disciplina deportiva y estatutos y reglam"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "agilizar": [
@@ -39551,6 +39641,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-46",
       "Artículo 46. Programas de Colaboración Económica Munici"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-49",
+      "Artículo 49. Acoso sexual y acoso por razón de género."
     ]
   ],
   "agotamiento": [
@@ -42017,6 +42113,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-15",
       "Artículo 15. Recursos."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico-administrativo."
     ]
   ],
   "agruparan": [
@@ -42765,6 +42867,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-114",
       "Artículo 114. Circunstancias modificativas o extintivas"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-62",
+      "Artículo 62. Agravación de la calificación."
     ]
   ],
   "agotar": [
@@ -44815,6 +44923,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-47",
       "Artículo 47. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración con empresas, agentes sociales"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-10",
+      "Artículo 10. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-37",
+      "Artículo 37. Enclaves tecnológicos."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "agraviada": [
@@ -45659,6 +45791,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-8",
+      "Artículo 8. Circulación por espacios públicos."
     ]
   ],
   "agilizarlos": [
@@ -50373,6 +50511,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-17",
       "Artículo 17. Fomento de la afiliación de las mujeres ag"
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-6",
+      "Artículo 6. Áreas y líneas de actuación para la promoci"
     ]
   ],
   "agregara": [
@@ -50845,6 +50989,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Beneficios fiscales aplicables a las tasas "
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
     ]
   ],
   "agotando": [
@@ -51091,6 +51241,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-95",
       "Artículo 95. Ayudas y subvenciones públicas."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos y acciones."
     ]
   ],
   "agruparlos": [
@@ -52611,6 +52767,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "agresividad": [
@@ -53103,6 +53265,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-125-bis",
       "Artículo 125 bis. Medidas de formación y capacitación e"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
     ]
   ],
   "aguacero": [
@@ -55849,6 +56017,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "agency": [
@@ -55901,6 +56075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Unidades administrativas de carácter provi"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-19",
+      "Artículo 19. Funciones de las Administraciones públicas"
     ]
   ],
   "agrupables": [
@@ -57663,6 +57843,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "agave": [
@@ -57887,6 +58085,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
     ]
   ],
   "aglo": [
@@ -58425,6 +58653,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la violencia de género y ámbi"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "aglutinen": [

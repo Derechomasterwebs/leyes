@@ -413,6 +413,36 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title5",
       "art-74",
       "Artículo 74. Estatutos."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatutos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad y registro."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-29",
+      "Artículo 29. Foro consultivo de participación."
     ]
   ],
   "egaex": [

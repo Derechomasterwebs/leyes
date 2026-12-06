@@ -865,6 +865,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-17",
       "Artículo 17. De la provisión de alimentación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-28",
+      "Artículo 28. Funciones de la Comisión."
     ]
   ],
   "horizonte": [
@@ -2153,6 +2165,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-28",
       "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
     ]
   ],
   "homologacion": [
@@ -8317,6 +8335,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-3",
       "Artículo 3. La Coordinación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
     ]
   ],
   "homogeneidad": [
@@ -18127,6 +18151,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-60",
       "Artículo 60. Derechos específicos en la atención sanita"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la intimidad personal y familiar"
     ]
   ],
   "hospitalizados": [
@@ -22233,6 +22263,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "hostales": [
@@ -31151,6 +31199,42 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-26",
       "Artículo 26. Confidencialidad y protección de datos."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-36",
+      "Artículo 36. Día de recuerdo y homenaje a las víctimas "
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-40",
+      "Artículo 40. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-22",
+      "Artículo 22. Memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-23",
+      "Artículo 23. Día de recuerdo a las víctimas."
     ]
   ],
   "hoteleras": [
@@ -34783,6 +34867,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitación horaria."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
     ]
   ],
   "honorifica": [
@@ -34977,6 +35073,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-43",
       "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción honorífica de la Junta de Andalucía"
     ]
   ],
   "honradez": [
@@ -38023,6 +38125,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "homologo": [
@@ -38803,6 +38911,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-60",
       "Artículo 60. Las escuelas de animación y tiempo libre j"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-29",
+      "Artículo 29. Instituto de Formación Integral en Segurid"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-41",
+      "Artículo 41. Promoción interna."
     ]
   ],
   "homologarse": [
@@ -39695,6 +39821,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title9",
       "art-24",
       "Artículo 24. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-20",
+      "Artículo 20. Distinciones honoríficas."
     ]
   ],
   "honorifico": [
@@ -40619,6 +40751,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "hostiles": [
@@ -40887,6 +41031,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "horticola": [
@@ -41887,6 +42043,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "homogeneizados": [
@@ -43001,6 +43163,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "hongos": [
@@ -44955,6 +45135,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-19",
       "Artículo 19. Igualdad de género y de identidad sexual e"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-51",
+      "Artículo 51. Interdicción de la huelga."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
     ]
   ],
   "hostilizar": [
@@ -45593,6 +45797,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "honorificamente": [
@@ -45829,6 +46051,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 13/2015, de 30 de m"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "horticultor": [
@@ -46031,6 +46259,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "hoyas": [
@@ -46241,6 +46475,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-22",
       "Artículo 22. Protocolo de prevención de comportamientos"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "homonimos": [
@@ -46363,6 +46603,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "honra": [
@@ -46733,6 +46979,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
     ]
   ],
   "horreos": [

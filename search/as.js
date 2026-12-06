@@ -15527,6 +15527,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-94",
       "Artículo 94. Proyecto común de fusión."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción exterior de las áreas industrial"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "asegurar": [
@@ -29919,6 +29949,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-79",
       "Artículo 79. Los edificios administrativos compartidos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title5",
+      "art-63",
+      "Artículo 63. Unidades de participación ciudadana."
     ]
   ],
   "aspecto": [
@@ -57579,6 +57615,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-21",
       "Artículo 21. Los servicios operativos de intervención y"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-42",
+      "Artículo 42. Reconocimiento como municipio industrial e"
     ]
   ],
   "asistenciales": [
@@ -64569,6 +64611,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "asesorara": [
@@ -65033,6 +65087,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes de movilidad sostenible a los centr"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title5",
+      "art-20",
+      "Artículo 20. El Consejo Vasco de Formación Profesional."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-11",
+      "Artículo 11. Consolidación del sistema de préstamo."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-34",
+      "Artículo 34. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-35",
+      "Artículo 35. Voluntariado cívico."
     ]
   ],
   "asesoria": [
@@ -66279,6 +66369,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-78",
       "Artículo 78. Acceso por promoción interna."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-42",
+      "Artículo 42. Movilidad."
     ]
   ],
   "asignen": [
@@ -72419,6 +72515,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-193",
       "Artículo 193. Uniones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-31",
+      "Artículo 31. Colaboración entre municipios."
     ]
   ],
   "asume": [
@@ -80807,6 +80909,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-58",
       "Artículo 58. Puestos de segunda actividad."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "aseguradores": [
@@ -85533,6 +85641,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "ascendera": [
@@ -87455,6 +87569,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-53",
       "Artículo 53. Gallegas y gallegos del exterior."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de la Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos y deberes de las Casas de Ca"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-17",
+      "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
     ]
   ],
   "asta": [
@@ -88439,6 +88583,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Medio rural."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-5",
+      "Artículo 5. La consejería competente en materia de vivi"
     ]
   ],
   "asilo": [
@@ -89299,6 +89449,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-34",
       "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
     ]
   ],
   "ascendiente": [
@@ -89991,6 +90153,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentación."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información asistencial."
     ]
   ],
   "asegurarles": [
@@ -90129,6 +90297,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-53",
       "Artículo 53. Garantías para la participación y colabora"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-39",
+      "Artículo 39. Vinculación de la consulta participativa."
     ]
   ],
   "asturias": [
@@ -91921,6 +92095,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-20",
       "Artículo 20. Pleno de la Cámara provincial y local."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "asistieren": [
@@ -93131,6 +93311,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-4",
+      "Artículo 4. Porcentaje de reducción de las sanciones en"
     ]
   ],
   "asciendan": [
@@ -95309,6 +95495,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14",
       "Artículo 14. Cláusula general de competencias municipal"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-23",
+      "Artículo 23. Elaboración de estadísticas, estudios e in"
     ]
   ],
   "asumiendolas": [
@@ -99027,6 +99219,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-30",
       "Artículo 30. Implantación de los planes."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la confidencialidad."
     ]
   ],
   "asegurandose": [
@@ -100567,6 +100765,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-23",
+      "Artículo 23. Excedencias."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-16",
+      "Artículo 16. De las entidades de voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos para poder ser adjudicatarias de"
     ]
   ],
   "aseguraba": [
@@ -101015,6 +101249,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-60",
       "Artículo 60. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-30",
+      "Artículo 30. Reserva de viviendas accesibles."
     ]
   ],
   "asignandoseles": [
@@ -101663,6 +101903,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-63",
       "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-25",
+      "Artículo 25. Aseos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "asesoras": [
@@ -102993,6 +103245,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-194",
       "Artículo 194. Federaciones de sociedades cooperativas."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibiciones y limitaciones generales."
     ]
   ],
   "asociase": [
@@ -106027,6 +106285,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación del precio de referencia."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "asalariada": [
@@ -106943,6 +107213,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-41",
       "Artículo 41. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-38",
+      "Artículo 38. Áreas territoriales de prestación conjunta"
     ]
   ],
   "asimetria": [
@@ -107333,6 +107609,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "astm": [
@@ -107761,6 +108043,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-82",
       "Artículo 82. Condiciones de los centros de transporte y"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "aspiradoras": [
@@ -108993,6 +109281,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-65",
       "Artículo 65. Las federaciones deportivas canarias."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-66",
+      "Artículo 66. Igualdad de género y discapacidad."
     ]
   ],
   "aspiracion": [
@@ -110685,6 +110979,48 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-67",
       "Artículo 67. Pleno."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los asturianos en el exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "asturianos": [
@@ -110933,6 +111269,102 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-17",
       "Artículo 17. Planes de Movilidad Urbana Sostenible."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de asturianos en el exterior."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los asturianos en el exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-6",
+      "Artículo 6. Retorno."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a las comunidades asturia"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-12",
+      "Artículo 12. Federación Internacional de Centros Asturi"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-15",
+      "Artículo 15. Censo Virtual de Asturianos en el Exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Comunidades Astur"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-21",
+      "Artículo 21. Escuela de Asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-22",
+      "Artículo 22. Plan Integral de Emigración."
     ]
   ],
   "asturianas": [
@@ -111349,6 +111781,96 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-83",
       "Artículo 83. Microplataformas de logística."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los asturianos en el exterior"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-10",
+      "Artículo 10. Revocación del reconocimiento de asturianí"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a las comunidades asturia"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Comunidades Astur"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-19",
+      "Artículo 19. Funcionamiento del Consejo de Comunidades "
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-20",
+      "Artículo 20. Congreso Mundial de Asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-21",
+      "Artículo 21. Escuela de Asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-22",
+      "Artículo 22. Plan Integral de Emigración."
     ]
   ],
   "asturiania": [
@@ -111357,6 +111879,96 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-10",
+      "Artículo 10. Revocación del reconocimiento de asturianí"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de apoyo a las comunidades asturia"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-12",
+      "Artículo 12. Federación Internacional de Centros Asturi"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title4",
+      "art-13",
+      "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición y naturaleza."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-17",
+      "Artículo 17. Funciones del Consejo de Comunidades Astur"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-20",
+      "Artículo 20. Congreso Mundial de Asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-21",
+      "Artículo 21. Escuela de Asturianía."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title6",
+      "art-22",
+      "Artículo 22. Plan Integral de Emigración."
     ]
   ],
   "asturiano": [
@@ -112827,6 +113439,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-25",
+      "Artículo 25. La presidencia de la entidad."
     ]
   ],
   "asocian": [
@@ -113995,6 +114613,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "ascension": [
@@ -114123,6 +114747,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-80",
       "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y ámbito."
     ]
   ],
   "aserraderos": [
@@ -114425,6 +115055,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "associacio": [
@@ -114697,6 +115333,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-149",
       "Artículo 149. Régimen de trabajo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
     ]
   ],
   "asiente": [
@@ -114801,6 +115449,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-36",
+      "Artículo 36. Compromiso de no repetición."
     ]
   ],
   "aseverara": [
@@ -115423,6 +116077,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-tercero",
       "Artículo tercero."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "asumiese": [
@@ -117081,6 +117741,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "assesor": [
@@ -117427,6 +118093,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-28",
       "Artículo 28. Clases de asambleas."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
     ]
   ],
   "asignase": [

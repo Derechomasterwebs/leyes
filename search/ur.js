@@ -12509,6 +12509,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-13",
       "Artículo 13. Revocación por caducidad de la Calificació"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "url": [
@@ -13395,6 +13401,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de acceso a lugares y espacios priv"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "urbanas": [
@@ -15441,6 +15453,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-78",
       "Artículo 78. Los transportes sanitarios."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-33",
+      "Artículo 33. Servicios sociales."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title3",
+      "art-15",
+      "Artículo 15. Conservación de los datos generados por la"
     ]
   ],
   "urbanizado": [

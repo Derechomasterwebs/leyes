@@ -22593,6 +22593,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-13",
       "Artículo 13. Informe y evaluación anual de publicidad y"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-11",
+      "Artículo 11. Período electoral."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-11",
+      "Artículo 11. Actuaciones de comunicación."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "publicara": [
@@ -26343,6 +26379,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-17",
       "Artículo 17. Planes de Movilidad Urbana Sostenible."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
     ]
   ],
   "publicado": [
@@ -29831,6 +29873,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-15",
       "Artículo 15. Procedimiento de la solicitud de cesación "
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-38",
+      "Artículo 38. Responsables."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-31",
+      "Artículo 31. Medios de comunicación."
     ]
   ],
   "pura": [
@@ -32955,6 +33027,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrucción."
     ]
   ],
   "publicaciones": [
@@ -36857,6 +36935,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Bienes de Interés Cultural Inmaterial Comp"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "pueblo": [
@@ -39411,6 +39495,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-10",
+      "Artículo 10. Temporalidad."
     ]
   ],
   "puja": [
@@ -41607,6 +41697,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-12",
       "Artículo 12. Coordinación de competencias y cooperación"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-16",
+      "Artículo 16. Cualificación necesaria para el ejercicio "
     ]
   ],
   "puentes": [
@@ -43731,6 +43833,48 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-53",
+      "Artículo 53. Actuaciones de responsabilidad social de l"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-34",
+      "Artículo 34. Obras excluidas."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbitos prioritarios de prevención."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "puros": [
@@ -48523,6 +48667,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-49",
       "Artículo 49. Difusión de los resultados de la I+D+i ara"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso integrador y no sexista del lenguaje y"
     ]
   ],
   "pudo": [
@@ -49773,6 +49923,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-89",
       "Artículo 89. Sanciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
     ]
   ],
   "publicitadas": [
@@ -49993,6 +50149,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-41",
+      "Artículo 41. Promoción interna."
     ]
   ],
   "puntales": [
@@ -52303,6 +52477,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-51",
       "Artículo 51. Calendario, expediciones y horarios."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "puntuaciones": [
@@ -53637,6 +53817,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-13",
+      "Artículo 13. Ayudas crediticias."
     ]
   ],
   "pusieren": [
@@ -54549,6 +54735,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "puntuadas": [
@@ -54657,6 +54849,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria de personas trans menor"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "purines": [
@@ -55723,6 +55921,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "publicitarse": [
@@ -55943,6 +56147,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-21",
       "Artículo 21. Acción protectora en materia de vivienda."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "pupilo": [
@@ -55971,6 +56181,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title25",
       "art-960",
       "Artículo 960."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a un trato digno."
     ]
   ],
   "purifica": [
@@ -56041,6 +56257,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "pulsacion": [
@@ -57385,6 +57607,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-37",
       "Artículo 37. Estructura."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "pulgada": [
@@ -57575,6 +57803,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "puntue": [

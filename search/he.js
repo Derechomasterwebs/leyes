@@ -7755,6 +7755,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-59",
       "Artículo 59. Aprendizaje en la formación no reglada."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-7",
+      "Artículo 7. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title5",
+      "art-27",
+      "Artículo 27. Políticas de fomento de la igualdad y no d"
     ]
   ],
   "hechas": [
@@ -10923,6 +10935,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-19",
       "Artículo 19. Medidas en el ámbito del empleo."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "herbicidas": [
@@ -12041,6 +12077,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "hemofilia": [
@@ -17917,6 +17959,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "heladas": [
@@ -19345,6 +19405,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos generales."
     ]
   ],
   "helio": [
@@ -19811,6 +19877,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "herrerias": [
@@ -23439,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-136",
       "Artículo 136. Ascensos honoríficos."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "hesperides": [

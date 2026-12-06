@@ -9147,6 +9147,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-97",
       "Artículo 97. Condiciones de accesibilidad en los servic"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-42",
+      "Artículo 42. Condiciones de accesibilidad en los servic"
     ]
   ],
   "usaran": [
@@ -11721,6 +11727,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
     ]
   ],
   "usado": [

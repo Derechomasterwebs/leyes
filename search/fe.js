@@ -259,6 +259,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "ferroviarias": [
@@ -4397,6 +4421,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-67",
+      "Artículo 67. Igualdad de género y personas mayores."
     ]
   ],
   "fermentacion": [
@@ -8833,6 +8863,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Árbitros y jueces en la actividad deportiv"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-18",
+      "Artículo 18. Diplomas de Federaciones Deportivas."
     ]
   ],
   "federacion": [
@@ -14663,6 +14699,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Previsiones en materia económica."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-31",
+      "Artículo 31. Comercio, ferias y mercados."
     ]
   ],
   "feria": [
@@ -17337,6 +17379,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-47",
       "Artículo 47. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
     ]
   ],
   "fedatario": [
@@ -21271,6 +21331,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Igualdad de género y de identidad sexual e"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-74",
+      "Artículo 74. Actividad física y deportes."
     ]
   ],
   "federativa": [
@@ -23297,6 +23363,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-61",
       "Artículo 61. Los grupos de recreación físico-deportiva."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "federados": [
@@ -23685,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-18",
       "Artículo 18. Limites en la concesión de avales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "femenino": [
@@ -24389,6 +24467,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-45",
       "Artículo 45. Funciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de los entes locales de Aragón."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-74",
+      "Artículo 74. Actividad física y deportes."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-80",
+      "Artículo 80. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-41",
+      "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-26",
+      "Artículo 26. Prohibición de la promoción del consumo de"
     ]
   ],
   "fehacientes": [
@@ -24667,6 +24787,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-51",
       "Artículo 51. Procedimiento para la realización de acuer"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-13",
+      "Artículo 13. Publicidad y registro."
     ]
   ],
   "festivo": [
@@ -26055,6 +26181,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-130",
       "Artículo 130. Economía sumergida en actividades feminiz"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-38",
+      "Artículo 38. Visibilización del trabajo doméstico."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
     ]
   ],
   "fernando": [
@@ -26941,6 +27079,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "fetales": [
@@ -30555,6 +30699,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-25",
       "Artículo 25. Las Administraciones Públicas y el fomento"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas para la organización de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-44",
+      "Artículo 44. Promoción de festivales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-45",
+      "Artículo 45. Ayudas a los festivales andaluces."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "fechando": [
@@ -30751,6 +30931,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "felinas": [
@@ -30867,6 +31059,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-22",
       "Artículo 22. Competencias y controles."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-26",
+      "Artículo 26. Colonias felinas."
     ]
   ],
   "feriados": [
@@ -31045,6 +31249,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-93",
       "Artículo 93. Retribuciones."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-17",
+      "Artículo 17. Entidades juveniles."
     ]
   ],
   "festividad": [
@@ -31483,6 +31693,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de los entes locales de Aragón."
     ]
   ],
   "fenosa": [
@@ -32701,6 +32917,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Estadísticas, estudios y proyectos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
     ]
   ],
   "fenecido": [
@@ -33155,6 +33377,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title2",
+      "art-12",
+      "Artículo 12. Día de Aragón."
     ]
   ],
   "festejo": [
@@ -33301,6 +33529,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-12",
       "Artículo 12. Venta en festejos."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 9/2012, de 29 de no"
     ]
   ],
   "fertilizadas": [
@@ -34169,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-46",
       "Artículo 46. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-46",
+      "Artículo 46. Presencia equilibrada en los órganos direc"
     ]
   ],
   "feminicidios": [
@@ -34747,6 +34987,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "fepc": [
@@ -34919,6 +35165,20 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ]
+  ],
+  "ferales": [
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
     ]
   ]
 };

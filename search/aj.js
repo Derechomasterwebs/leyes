@@ -4247,6 +4247,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-48",
       "Artículo 48. Adjudicación e inauguración del servicio."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-33",
+      "Artículo 33. Fomento de la financiación privada."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-18",
+      "Artículo 18. Microprogramas rurales para emprender."
     ]
   ],
   "ajena": [
@@ -16555,6 +16567,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-49",
       "Artículo 49. Formación para el empleo."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
     ]
   ],
   "ajustarla": [
@@ -17143,6 +17161,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-11",
       "Artículo 11. Atribuciones de la Administración local."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-15",
+      "Artículo 15. Fomento de la formación profesional dual."
     ]
   ],
   "ajus": [

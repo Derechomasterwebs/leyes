@@ -11293,6 +11293,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-27",
       "Artículo 27. Altos cargos del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de inspección y control de las a"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-9",
+      "Artículo 9. Órganos directivos unipersonales. Director "
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-17",
+      "Artículo 17. Consejos Territoriales de Salud."
     ]
   ],
   "geograficos": [
@@ -19991,6 +20021,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes y contenidos educativos."
     ]
   ],
   "genetico": [
@@ -25209,6 +25251,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-16",
+      "Artículo 16. Las comisiones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "gestionado": [
@@ -29465,6 +29519,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-62",
       "Artículo 62. Derechos relacionados con la prestación de"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan Autonómico de Prevención y Sensibiliza"
     ]
   ],
   "generalizada": [
@@ -32005,6 +32071,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas públicas a la creación, desarrollo "
     ]
   ],
   "geotermicos": [
@@ -37575,6 +37647,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-7",
+      "Artículo 7. Los ayuntamientos."
     ]
   ],
   "generadora": [
@@ -46877,6 +46955,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-49",
       "Artículo 49. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "gestiona": [
@@ -48461,6 +48545,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "genocidio": [
@@ -49979,6 +50081,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-141",
       "Artículo 141. Régimen contable."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "gestionaran": [
@@ -50707,6 +50827,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Calificación de Gran Instalación de Ocio."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "gestoria": [
@@ -51947,6 +52073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Irrenunciabilidad y atribución de la compe"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-16",
+      "Artículo 16. El Pleno."
     ]
   ],
   "geoportal": [
@@ -55887,6 +56019,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-43",
       "Artículo 43. Régimen presupuestario y contable y contro"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
     ]
   ],
   "generarse": [
@@ -58765,6 +58903,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Atención sanitaria y reproductiva."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-16",
+      "Artículo 16. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "generalistas": [
@@ -59249,6 +59393,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos y deberes de las Casas de Ca"
     ]
   ],
   "generalizaran": [
@@ -60001,6 +60151,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-11",
       "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-12",
+      "Artículo 12. Traslado de restos y pruebas genéticas."
     ]
   ],
   "gerontologica": [
@@ -60057,6 +60213,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-49",
       "Artículo 49. Protección de las personas trans e interse"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de las personas trans mayores, "
     ]
   ],
   "geriatrica": [
@@ -64091,6 +64253,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
     ]
   ],
   "geoparques": [
@@ -64153,6 +64321,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-64",
       "Artículo 64. Geoparques."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "georeferenciar": [
@@ -67479,6 +67653,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-27",
       "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
     ]
   ],
   "generalizara": [
@@ -69073,6 +69259,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-29",
       "Artículo 29. Presentación de solicitudes de autorizació"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-29",
+      "Artículo 29. Excedentes e imputación de pérdidas en las"
     ]
   ],
   "generandose": [
@@ -69109,6 +69301,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "gerocultor": [
@@ -69411,6 +69609,14 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Protección del patrimonio musical de la Re"
+    ]
+  ],
+  "gestas": [
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-33",
+      "Artículo 33. De la enseñanza."
     ]
   ]
 };

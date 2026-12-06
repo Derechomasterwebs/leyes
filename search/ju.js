@@ -38825,6 +38825,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-45",
       "Artículo 45. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos para su titularidad."
     ]
   ],
   "jueces": [
@@ -52535,6 +52541,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-23",
       "Artículo 23. Modalidades de los premios."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción honorífica de la Junta de Andalucía"
     ]
   ],
   "justifica": [
@@ -56151,6 +56163,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-60",
       "Artículo 60. Representación en los órganos de gobierno."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
     ]
   ],
   "juezas": [
@@ -59329,6 +59347,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-114",
       "Artículo 114. Constitución del acogimiento."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "juzgar": [
@@ -60193,6 +60217,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-71",
       "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
     ]
   ],
   "juzguen": [
@@ -61193,6 +61223,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-23",
       "Artículo 23. Modalidades."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas para eliminar desigualdades y prom"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-45",
+      "Artículo 45. Ayudas a los festivales andaluces."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "juan": [
@@ -61345,6 +61411,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "jubilaciones": [
@@ -61527,6 +61599,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-45",
+      "Artículo 45. Registro."
     ]
   ],
   "juzgada": [
@@ -63697,6 +63775,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "jugo": [
@@ -64225,6 +64309,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "jugados": [
@@ -65803,6 +65893,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-65",
       "Artículo 65. Excepciones a las normas de seguridad."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-45",
+      "Artículo 45. Municipio logístico estratégico."
     ]
   ],
   "jugando": [
@@ -66731,6 +66827,20 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-18",
       "Artículo 18. Proceso de recogida de firmas."
+    ]
+  ],
+  "juvenils": [
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
     ]
   ]
 };

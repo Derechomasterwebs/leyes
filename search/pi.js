@@ -4127,6 +4127,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-11",
+      "Artículo 11. Mandato y cese."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
     ]
   ],
   "piden": [
@@ -5387,6 +5399,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-9",
       "Artículo 9. Apoyo y protección a colectivos vulnerables"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de las personas trans mayores, "
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "pignoraticios": [
@@ -6769,6 +6799,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "pinacotecas": [
@@ -8113,6 +8155,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "pinos": [
@@ -8821,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-51",
       "Artículo 51. Límites personales, materiales y temporale"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-18",
+      "Artículo 18. La asamblea general."
     ]
   ],
   "pidieren": [
@@ -9865,6 +9919,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8",
       "Artículo 8. Departamento de Desarrollo Rural, Medio Amb"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusión."
     ]
   ],
   "piedra": [
@@ -10995,6 +11055,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-11",
+      "Artículo 11. Socorrista Deportiva/Deportivo."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-10",
+      "Artículo 10. Acceso a los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "pivat": [
@@ -14005,6 +14089,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
     ]
   ],
   "pide": [
@@ -15779,6 +15875,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-84",
       "Artículo 84. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-29",
+      "Artículo 29. Información, señalización y seguridad."
     ]
   ],
   "pictograma": [
@@ -16297,6 +16411,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-24",
       "Artículo 24. Los recursos turísticos."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
     ]
   ],
   "pistas": [
@@ -20903,6 +21023,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "piezometrica": [
@@ -23745,6 +23871,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "pigmentacion": [
@@ -25101,6 +25233,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "pichon": [
@@ -25913,6 +26051,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y personas responsable"
+    ]
+  ],
+  "pit": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

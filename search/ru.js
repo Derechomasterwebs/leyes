@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title10",
       "art-122",
       "Artículo 122. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "rural": [
@@ -3303,6 +3309,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-15",
       "Artículo 15. Facultades y funciones de los miembros del"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-19",
+      "Artículo 19. Derechos de los miembros del Consejo de Ca"
     ]
   ],
   "rubrica": [
@@ -7405,6 +7417,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos de retención y formación."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "ruinosas": [
@@ -15529,6 +15547,20 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "rum": [
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-20",
+      "Artículo 20. Fòrum Jove."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-46",
+      "Artículo 46. Escuelas de animación juvenil."
     ]
   ]
 };

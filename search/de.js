@@ -4961,6 +4961,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-6",
       "Artículo 6. Publicidad institucional."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-18",
+      "Artículo 18. Definición y ámbito."
     ]
   ],
   "desatraque": [
@@ -5065,6 +5071,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desarrollo": [
@@ -9829,6 +9841,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "destinados": [
@@ -41907,6 +41925,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-27",
       "Artículo 27. Modificación de la disposición adicional o"
+    ],
+    [
+      "BOE-A-2017-13988",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "desarrollada": [
@@ -63089,6 +63113,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-26",
       "Artículo 26. Autorización de carácter extraordinario."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-29",
+      "Artículo 29. Patrimonio histórico."
     ]
   ],
   "delimitar": [
@@ -70457,6 +70487,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Servicios bibliotecarios básicos."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "deberes": [
@@ -82991,6 +83027,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-138",
       "Artículo 138. Libertad de objeto."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "denominarse": [
@@ -83575,6 +83617,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-195",
       "Artículo 195. Confederaciones de sociedades cooperativa"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-7",
+      "Artículo 7. Agentes auxiliares."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-6",
+      "Artículo 6. Institut Valencià de la Joventut."
     ]
   ],
   "defender": [
@@ -85241,6 +85295,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-4",
       "Artículo 4. Profesión de Monitor Deportivo o Monitora D"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "determinados": [
@@ -86571,6 +86631,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. Elementos fundamentales."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "desarrollarlas": [
@@ -93821,6 +93887,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Procedimientos excepcionales de adjudicació"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-20",
+      "Artículo 20. Prestación sanitaria."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title7",
+      "art-30",
+      "Artículo 30. Divulgación."
     ]
   ],
   "definicion": [
@@ -97713,6 +97791,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
     ]
   ],
   "descargada": [
@@ -104347,6 +104431,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "detencion": [
@@ -110441,6 +110537,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-13",
       "Artículo 13. Jerarquía de residuos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-18",
+      "Artículo 18. Protección ambiental."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-19",
+      "Artículo 19. Prohibición de vertidos."
     ]
   ],
   "desempene": [
@@ -115253,6 +115361,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Infracciones en materia de publicidad acti"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "deliberacion": [
@@ -117563,6 +117683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-69",
       "Artículo 69. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-67",
+      "Artículo 67. Prescripción de infracciones."
     ]
   ],
   "declarados": [
@@ -126451,6 +126577,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-29",
       "Artículo 29. Caracterización y delimitación de la compe"
+    ],
+    [
+      "BOE-A-2018-987",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "desean": [
@@ -127937,6 +128069,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos y definiciones."
     ]
   ],
   "desarrollados": [
@@ -136117,6 +136255,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-66",
       "Artículo 66. Información sobre discapacidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-64",
+      "Artículo 64. Igualdad de género en las políticas de ser"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-78",
+      "Artículo 78. Movilidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
     ]
   ],
   "devolucion": [
@@ -140911,6 +141085,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-75",
       "Artículo 75. Excepciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-31",
+      "Artículo 31. Materiales curriculares y libros de texto."
     ]
   ],
   "deficit": [
@@ -149835,6 +150015,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-56",
       "Artículo 56. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "define": [
@@ -151503,6 +151689,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
     ]
   ],
   "dejara": [
@@ -170661,6 +170853,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-61",
       "Artículo 61. Declaración de suelos contaminados."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-8",
+      "Artículo 8. La zona de servicio de los puertos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-11",
+      "Artículo 11. Descubrimiento de restos."
     ]
   ],
   "descrita": [
@@ -172673,6 +172883,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-88",
       "Artículo 88. Prevención y lucha contra la contaminación"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-19",
+      "Artículo 19. Prohibición de vertidos."
     ]
   ],
   "deshabilitar": [
@@ -177181,6 +177397,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-56",
       "Artículo 56. Delegación de facultades."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción exterior de las áreas industrial"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
     ]
   ],
   "definitivo": [
@@ -190037,6 +190277,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación y contenido de la solicitud de"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-28",
+      "Artículo 28. Presentación de solicitudes e inicio de la"
     ]
   ],
   "desestimada": [
@@ -207843,6 +208095,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-71",
       "Artículo 71. Servicios con licencia."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-27",
+      "Artículo 27. Inicio y organización de los servicios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "desistimiento": [
@@ -219997,6 +220267,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-178",
       "Artículo 178. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-62",
+      "Artículo 62. Recuperación posesoria y desahucio adminis"
     ]
   ],
   "deniegue": [
@@ -222271,6 +222547,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de Punto de Encuentro Familiar."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-62",
+      "Artículo 62. Recuperación posesoria y desahucio adminis"
     ]
   ],
   "desplazamientos": [
@@ -227279,6 +227561,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Resolución de las solicitudes."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las Casas de Cantabria."
     ]
   ],
   "desaparezca": [
@@ -227647,6 +227935,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-35",
       "Artículo 35. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
     ]
   ],
   "definitivamente": [
@@ -231245,6 +231539,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title5",
+      "art-29",
+      "Artículo 29. Infracciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "devengados": [
@@ -236047,6 +236353,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "depositandose": [
@@ -236885,6 +237203,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de calificación de los proyec"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-35",
+      "Artículo 35. Informe del órgano autonómico competente e"
     ]
   ],
   "denegaciones": [
@@ -237951,6 +238281,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-83",
       "Artículo 83. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "decaeran": [
@@ -238849,6 +239185,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Calificación de Gran Instalación de Ocio."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-19",
+      "Artículo 19. Memoria explicativa de igualdad."
     ]
   ],
   "desaparicion": [
@@ -241009,6 +241351,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-120",
       "Artículo 120. Órganos competentes en materia sancionado"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de gobierno y administración."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-52",
+      "Artículo 52. Estructura del Instituto Valenciano de la "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructura organizativa."
     ]
   ],
   "descentralizacion": [
@@ -245179,6 +245539,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Encomienda de gestión o delegación de comp"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-58",
+      "Artículo 58. Las competencias delegadas y su financiaci"
     ]
   ],
   "delegarse": [
@@ -256381,6 +256747,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-129",
       "Artículo 129. Adscripción de los registros."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title6",
+      "art-52",
+      "Artículo 52. Participación ciudadana."
     ]
   ],
   "desintegracion": [
@@ -258661,6 +259033,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de creación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-35",
+      "Artículo 35. Derecho a la memoria."
     ]
   ],
   "determinando": [
@@ -261261,6 +261639,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-34",
       "Artículo 34. Sistema de alerta para la detección tempra"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-19",
+      "Artículo 19. Funcionamiento del Consejo de Comunidades "
     ]
   ],
   "destinos": [
@@ -262705,6 +263089,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos específicos de la ate"
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de zonas prioritarias."
     ]
   ],
   "determinan": [
@@ -266471,6 +266861,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen de control, inspección y sanción."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes con respecto a la adecuación del e"
     ]
   ],
   "derivaren": [
@@ -269701,6 +270097,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "definida": [
@@ -272937,6 +273339,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-45",
       "Artículo 45. Obtención de copias."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "delictivas": [
@@ -273967,6 +274375,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-40",
+      "Artículo 40. Accesibilidad en los sitios web y aplicaci"
     ]
   ],
   "descritos": [
@@ -275273,6 +275693,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-141",
       "Artículo 141. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-7",
+      "Artículo 7. Contenido y titulares de las indemnizacione"
     ]
   ],
   "degradantes": [
@@ -276647,6 +277073,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Refuerzo del Tribunal Administrativo de Co"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación de los profesionales sanitarios."
     ]
   ],
   "degusten": [
@@ -282209,6 +282641,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-49",
+      "Artículo 49. Procedimiento sancionador."
     ]
   ],
   "deberia": [
@@ -284459,6 +284897,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-90",
       "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "detenidos": [
@@ -285067,6 +285511,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-16",
+      "Artículo 16. Tratamiento de los detenidos."
     ]
   ],
   "debatidos": [
@@ -286813,6 +287263,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-175",
       "Artículo 175. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
     ]
   ],
   "derogados": [
@@ -290663,6 +291125,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-69",
       "Artículo 69. Oficina de Buen Gobierno y Lucha contra la"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "demarcaciones": [
@@ -294247,6 +294727,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-37",
       "Artículo 37. Funciones del Consejo de Cámaras Oficiales"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-51",
+      "Artículo 51. La Dirección General."
     ]
   ],
   "delegando": [
@@ -297821,6 +298307,42 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
     ]
   ],
   "deriva": [
@@ -300387,6 +300909,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-33",
+      "Artículo 33. De la enseñanza."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-49",
+      "Artículo 49. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-27",
+      "Artículo 27. Consejos locales de juventud y consejos te"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de la participación juvenil."
     ]
   ],
   "defuncion": [
@@ -301919,6 +302483,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de distribución del Fondo extraor"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-39",
+      "Artículo 39. Xarxa Jove."
     ]
   ],
   "democratico": [
@@ -311463,6 +312033,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-8",
       "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-5",
+      "Artículo 5. Instrumentos y acciones."
     ]
   ],
   "demostrable": [
@@ -312193,6 +312775,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-6",
       "Artículo 6. Mejora de la calidad y la comprensibilidad "
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones y régimen de funcionamiento de l"
     ]
   ],
   "desestimar": [
@@ -317747,6 +318341,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-154",
       "Artículo 154. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title2",
+      "art-6",
+      "Artículo 6. El derecho a la participación ciudadana."
     ]
   ],
   "determinandose": [
@@ -320575,6 +321175,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-175",
       "Artículo 175. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-13",
+      "Artículo 13. Capital social."
     ]
   ],
   "descontaran": [
@@ -328121,6 +328733,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Servicio de provisión inmediata de aliment"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title6",
+      "art-28",
+      "Artículo 28. Atención en el servicio 012."
     ]
   ],
   "desviacion": [
@@ -333931,6 +334549,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-160",
       "Artículo 160. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-43",
+      "Artículo 43. Procedimiento de declaración."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-45",
+      "Artículo 45. Municipio logístico estratégico."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencias de la Administración de la Ju"
     ]
   ],
   "desglosados": [
@@ -334485,6 +335121,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-22",
       "Artículo 22. Presupuesto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
     ]
   ],
   "destinatario": [
@@ -335707,6 +336349,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Delegación interorgánica de competencias."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
     ]
   ],
   "delimitador": [
@@ -339793,6 +340441,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-44",
       "Artículo 44. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-47",
+      "Artículo 47. Competencia sancionadora."
     ]
   ],
   "designando": [
@@ -341827,6 +342481,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-47",
       "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción exterior de las áreas industrial"
     ]
   ],
   "detectara": [
@@ -344059,6 +344719,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-131",
       "Artículo 131. Socios."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
     ]
   ],
   "dejando": [
@@ -349295,6 +349961,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-146",
       "Artículo 146. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-25",
+      "Artículo 25. Patrimonio cultural."
     ]
   ],
   "desconcentrar": [
@@ -349483,6 +350155,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-120",
       "Artículo 120. Órganos competentes en materia sancionado"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-7",
+      "Artículo 7. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "desierto": [
@@ -350079,6 +350769,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimientos de pública concurrencia."
     ]
   ],
   "dejado": [
@@ -351697,6 +352393,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-16",
       "Artículo 16. Procedimientos de imposición de penalidade"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "detallados": [
@@ -354265,6 +354973,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-13",
       "Artículo 13. Auditorías energéticas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-48",
+      "Artículo 48. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los conciertos."
     ]
   ],
   "desglosara": [
@@ -355201,6 +355921,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-42",
       "Artículo 42. Medidas contra la corrupción en la contrat"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-21",
+      "Artículo 21. Accesibilidad en los edificios de uso públ"
     ]
   ],
   "desajustes": [
@@ -356755,6 +357481,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-58",
+      "Artículo 58. Garantía de explotación."
     ]
   ],
   "depositarse": [
@@ -362925,6 +363657,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-30",
       "Artículo 30. Fomento de la contratación de trabajadores"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "decreciente": [
@@ -366433,6 +367171,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-32",
       "Artículo 32. Comisionado del Gobierno de la Comunidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title10",
+      "art-38",
+      "Artículo 38. Cooperación internacional al desarrollo."
     ]
   ],
   "desarrollos": [
@@ -367787,6 +368531,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones específicas del titular de la"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "desproporcionadas": [
@@ -368095,6 +368851,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "debatirse": [
@@ -371009,6 +371771,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-13",
       "Artículo 13. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-51",
+      "Artículo 51. Extinción de las concesiones y autorizacio"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-26",
+      "Artículo 26. Régimen general de protección y conservaci"
     ]
   ],
   "demolicion": [
@@ -379877,6 +380651,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Condiciones de expedición de licencias dep"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-40",
+      "Artículo 40. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "devastacion": [
@@ -387355,6 +388141,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-25",
+      "Artículo 25. Colonias felinas"
     ]
   ],
   "despegue": [
@@ -389385,6 +390177,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-52",
       "Artículo 52. Régimen del personal adscrito a la Policía"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-21",
+      "Artículo 21. Coordinación de políticas de seguridad."
     ]
   ],
   "derruidas": [
@@ -395175,6 +395973,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones sociales de la microempresa co"
     ]
   ],
   "desperdicios": [
@@ -396903,6 +397707,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Participación por sorteo."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-20",
+      "Artículo 20. Competencias de la Administración de la Ju"
     ]
   ],
   "debian": [
@@ -402691,6 +403501,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-58",
+      "Artículo 58. Garantía de explotación."
     ]
   ],
   "descuente": [
@@ -405129,6 +405945,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos."
     ]
   ],
   "decir": [
@@ -407493,6 +408321,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "desempenaba": [
@@ -409041,6 +409875,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-66",
       "Artículo 66. Transportes a la demanda."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de supervisión de las activida"
     ]
   ],
   "dejarlos": [
@@ -410379,6 +411219,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificación de la Ley 8/2007, de 23 de ab"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-12",
+      "Artículo 12. Federación Internacional de Centros Asturi"
     ]
   ],
   "debatir": [
@@ -411209,6 +412055,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-27",
       "Artículo 27. Derecho de información."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de consulta popular."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "defenderlas": [
@@ -411629,6 +412487,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Junta de Portavoces."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-23",
+      "Artículo 23. Comisión Regional de Coordinación de las P"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-16",
+      "Artículo 16. Definición y naturaleza."
     ]
   ],
   "deprimidas": [
@@ -412929,6 +413799,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes de movilidad sostenible a los centr"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-42",
+      "Artículo 42. Condiciones de accesibilidad en los servic"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "desplegarse": [
@@ -417915,6 +418803,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
     ]
   ],
   "descontado": [
@@ -419265,6 +420159,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-3",
+      "Artículo 3. Definición de asturianos en el exterior."
     ]
   ],
   "desplace": [
@@ -429625,6 +430525,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-28",
       "Artículo 28. Elementos de consumo energético."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "deducida": [
@@ -437259,6 +438171,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones básicas de accesibilidad y no d"
     ]
   ],
   "decaidos": [
@@ -439435,6 +440359,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title12",
       "art-149",
       "Artículo 149. Infracciones en el transporte marítimo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "debieren": [
@@ -439835,6 +440765,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title14",
       "art-144",
       "Artículo 144. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-45",
+      "Artículo 45. Infracciones leves."
     ]
   ],
   "desiertas": [
@@ -440555,6 +441491,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Documentación e inventario del patrimonio c"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-40",
+      "Artículo 40. Ámbito territorial."
     ]
   ],
   "deberian": [
@@ -441413,6 +442355,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
     ]
   ],
   "desaparecida": [
@@ -442071,6 +443025,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-18",
+      "Artículo 18. Suspensión de la condición de perro de asi"
     ]
   ],
   "declararla": [
@@ -442187,6 +443147,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Cese."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "defienda": [
@@ -442625,6 +443591,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-42",
       "Artículo 42. Red de Agrupaciones de Voluntariado de Pro"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro Andaluz de Empr"
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title3",
+      "art-6",
+      "Artículo 6. Inscripción."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title5",
+      "art-18",
+      "Artículo 18. El Registro General de Entidades de Volunt"
     ]
   ],
   "decididos": [
@@ -443021,6 +444005,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-25-bis",
       "Artículo 25 bis. Acción popular."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-40",
+      "Artículo 40. Actos públicos contrarios a la memoria dem"
     ]
   ],
   "descuido": [
@@ -444203,6 +445193,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-32",
       "Artículo 32. Plan de Prevención de la Corrupción."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes de ahorro y eficiencia energética: c"
     ]
   ],
   "desestimatorio": [
@@ -444817,6 +445813,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 7/2013, de 21 de no"
     ]
   ],
   "deja": [
@@ -447381,6 +448383,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "degradante": [
@@ -447869,6 +448877,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas destina"
     ]
   ],
   "desconcentrados": [
@@ -449983,6 +451021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-21",
       "Artículo 21. Sesiones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "demaniales": [
@@ -452633,6 +453677,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-61",
       "Artículo 61. Acciones de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-12",
+      "Artículo 12. Órgano de administración."
     ]
   ],
   "descentralizarse": [
@@ -453977,6 +455027,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
     ]
   ],
   "dependieran": [
@@ -458895,6 +459957,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-11",
       "Artículo 11. Obligaciones y derechos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-11",
+      "Artículo 11. Descubrimiento de restos."
     ]
   ],
   "devuelva": [
@@ -461495,6 +462563,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-39",
       "Artículo 39. El concurso."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title6",
+      "art-23",
+      "Artículo 23. Aprobación, reconocimiento y acreditación "
     ]
   ],
   "descarbonizacion": [
@@ -464411,6 +465485,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-51",
       "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "dediquen": [
@@ -466669,6 +467749,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Creación y finalidad."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración general d"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-35",
+      "Artículo 35. Utilización del dominio público portuario."
     ]
   ],
   "delimite": [
@@ -467279,6 +468371,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title7",
+      "art-27",
+      "Artículo 27. Medidas de fomento del voluntariado."
     ]
   ],
   "desembolsarse": [
@@ -467885,6 +468983,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-25",
       "Artículo 25. Actuaciones de la administración educativa"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
     ]
   ],
   "decoro": [
@@ -468283,6 +469387,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-111",
       "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-29",
+      "Artículo 29. Patrimonio histórico."
     ]
   ],
   "desatendiendo": [
@@ -468351,6 +469461,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-85",
       "Artículo 85. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "descenso": [
@@ -468677,6 +469793,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de zonas prioritarias."
     ]
   ],
   "desaparecieran": [
@@ -470769,6 +471891,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Comisión Promotora e inicio del procedimien"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-31",
+      "Artículo 31. Requisitos de las personas y entidades ben"
     ]
   ],
   "demostrables": [
@@ -472463,6 +473591,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-50",
+      "Artículo 50. Empleo en el sector público aragonés."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-31",
+      "Artículo 31. Formación del profesorado."
     ]
   ],
   "destacar": [
@@ -472753,6 +473893,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "desinversion": [
@@ -473659,6 +474805,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria de personas trans menor"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "demorar": [
@@ -476025,6 +477189,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
     ]
   ],
   "democratizar": [
@@ -477481,6 +478651,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-46",
       "Artículo 46. Red sísmica."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title3",
+      "art-12",
+      "Artículo 12. La ordenación de la Red Vasca de Centros E"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en el ámbito familiar."
     ]
   ],
   "decano": [
@@ -483425,6 +484607,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
     ]
   ],
   "demanio": [
@@ -483901,6 +485089,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "departamentales": [
@@ -485791,6 +486985,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para actividades de localizac"
     ]
   ],
   "desconocian": [
@@ -487443,6 +488643,48 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-6",
+      "Artículo 6. Mapas de localización."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-7",
+      "Artículo 7. Localización, exhumación e identificación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-9",
+      "Artículo 9. Protocolos de actuación para las localizaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-11",
+      "Artículo 11. Descubrimiento de restos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "decimonovena": [
@@ -489095,6 +490337,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-22",
       "Artículo 22. Abono."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-15",
+      "Artículo 15. Resultados del ejercicio."
     ]
   ],
   "descontandose": [
@@ -490137,6 +491391,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Gestión de otras poblaciones urbanas de an"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-19",
+      "Artículo 19. Tipología."
     ]
   ],
   "desinfectacion": [
@@ -490249,6 +491509,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-238",
       "Artículo 238. Infracciones en materia de medio ambiente"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-25",
+      "Artículo 25. Patrimonio cultural."
     ]
   ],
   "devengarse": [
@@ -493189,6 +494455,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "definiendose": [
@@ -493459,6 +494731,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-33",
       "Artículo 33. Modificación de la Ley 6/1995, de 28 de ju"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones y régimen de funcionamiento de l"
     ]
   ],
   "desnaturalizacion": [
@@ -496283,6 +497561,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-6",
       "Artículo 6. Corresponsabilidad y colaboración ciudadana"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "descubriere": [
@@ -496613,6 +497903,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-131",
       "Artículo 131. Facultades de la inspección de los tribut"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
     ]
   ],
   "desechables": [
@@ -497861,6 +499157,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "deducibilidad": [
@@ -499411,6 +500713,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-87",
       "Artículo 87. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-49",
+      "Artículo 49. Acoso sexual y acoso por razón de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección frente al acoso sexual y al aco"
     ]
   ],
   "denuncie": [
@@ -500303,6 +501617,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "debatidas": [
@@ -503113,6 +504433,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-147",
       "Artículo 147. Definición de convenio."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-34",
+      "Artículo 34. Procedimiento para la clasificación."
     ]
   ],
   "despachara": [
@@ -508209,6 +509535,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-49",
       "Artículo 49. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-49",
+      "Artículo 49. Competencias de inspección."
     ]
   ],
   "deseo": [
@@ -509415,6 +510747,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-9",
       "Artículo 9. Reparación de los daños."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los sujetos integrantes de"
     ]
   ],
   "desalojarlo": [
@@ -510235,6 +511573,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
     ]
   ],
   "defendidas": [
@@ -513431,6 +514775,24 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title11",
+      "art-40",
+      "Artículo 40. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title4",
+      "art-24",
+      "Artículo 24. Educación Secundaria y Formación Profesion"
     ]
   ],
   "departamental": [
@@ -516527,6 +517889,30 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-9",
+      "Artículo 9. Plan de apoyo a la cooperación y la concent"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas y objetivos de emprendimiento en e"
     ]
   ],
   "deslizamientos": [
@@ -517619,6 +519005,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title10",
       "art-152",
       "Artículo 152. Sanciones."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "descargador": [
@@ -520061,6 +521453,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Memoria Anual."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades de igualdad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-63",
+      "Artículo 63. Investigación biomédica y sociosanitaria."
     ]
   ],
   "desechados": [
@@ -520769,6 +522173,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-29",
       "Artículo 29. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "desiste": [
@@ -521895,6 +523305,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-31",
       "Artículo 31. Deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title1",
+      "art-5",
+      "Artículo 5. Gestión y prestación de los servicios de as"
     ]
   ],
   "desabastecimiento": [
@@ -523873,6 +525289,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "destituidos": [
@@ -528143,6 +529565,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-55",
+      "Artículo 55. Recursos económicos."
     ]
   ],
   "desfavorecida": [
@@ -529947,6 +531375,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-21",
       "Artículo 21. Régimen contable y presupuestario. Auditor"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-28",
+      "Artículo 28. Contabilidad y documentación."
     ]
   ],
   "deseada": [
@@ -530195,6 +531629,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "desease": [
@@ -531081,6 +532521,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "delacion": [
@@ -531889,6 +533335,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-15",
       "Artículo 15. Régimen de participación y colaboración."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
     ]
   ],
   "deforestacion": [
@@ -536487,6 +537963,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-120",
       "Artículo 120. Órganos competentes en materia sancionado"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-40",
+      "Artículo 40. Ámbito territorial."
     ]
   ],
   "decimosegunda": [
@@ -538047,6 +539529,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "dema": [
@@ -539493,6 +540981,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-32",
       "Artículo 32. Concursos y juegos de conocimiento, estrat"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "desconocia": [
@@ -541189,6 +542683,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "depilar": [
@@ -541455,6 +542955,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Compromiso de acción voluntaria."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de planificación y desarrollo "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-15",
+      "Artículo 15. Relación entre las personas voluntarias y "
     ]
   ],
   "desarrollase": [
@@ -541925,6 +543437,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-101",
       "Artículo 101. Clases y requisitos."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-14",
+      "Artículo 14. Participaciones obligatorias para las nuev"
     ]
   ],
   "detracciones": [
@@ -543389,6 +544907,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "dela": [
@@ -546669,6 +548193,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "deficientes": [
@@ -547485,6 +549021,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-30",
       "Artículo 30. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "desigual": [
@@ -547571,6 +549113,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-20",
       "Artículo 20. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "descongestion": [
@@ -549701,6 +551255,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-11",
       "Artículo 11. Inventario."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-77",
+      "Artículo 77. Planeamiento urbanístico y vivienda."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-12",
+      "Artículo 12. Profesora/Profesor de Educación Física."
     ]
   ],
   "desalentar": [
@@ -550621,6 +552187,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-169",
       "Artículo 169. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-33",
+      "Artículo 33. De la enseñanza."
     ]
   ],
   "decisivamente": [
@@ -551439,6 +553011,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "deposita": [
@@ -552299,6 +553877,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-46",
       "Artículo 46. Gestión a través de la administración comp"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-35",
+      "Artículo 35. Voluntariado cívico."
     ]
   ],
   "desembarcarse": [
@@ -552927,6 +554511,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios."
     ]
   ],
   "desvinculadas": [
@@ -556065,6 +557655,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho de realojamiento de titulares de vi"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de inspección y control de las a"
     ]
   ],
   "defectuosas": [
@@ -557663,6 +559259,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "deusto": [
@@ -559573,6 +561175,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title6",
       "art-43",
       "Artículo 43. Medidas y actuaciones en el ámbito laboral"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito del aprendizaje en innovación aplica"
     ]
   ],
   "desprotegidos": [
@@ -559617,6 +561225,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-21",
       "Artículo 21. Política integral de retorno."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-6",
+      "Artículo 6. Retorno."
     ]
   ],
   "desprofesionalizacion": [
@@ -561547,6 +563161,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "deter": [
@@ -562563,6 +564183,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-12",
+      "Artículo 12. Acceso a vivienda."
     ]
   ],
   "desencadenar": [
@@ -564065,6 +565691,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-17",
       "Artículo 17. Normas especiales para las cooperativas ti"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "detectando": [
@@ -566497,6 +568135,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Características del censo de víctimas y per"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "decadas": [
@@ -568491,6 +570135,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-46",
       "Artículo 46. Contratación con autorizaciones interurban"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-31",
+      "Artículo 31. Forma de concertación."
     ]
   ],
   "deberse": [
@@ -569637,6 +571287,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
     ]
   ],
   "dermatologia": [
@@ -571651,6 +573307,36 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-25",
       "Artículo 25. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-23",
+      "Artículo 23. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-24",
+      "Artículo 24. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de acción positiva en el transport"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "desembarcarlos": [
@@ -572125,6 +573811,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-72",
       "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title7",
+      "art-26",
+      "Artículo 26. Innovación en voluntariado."
     ]
   ],
   "desobedecer": [
@@ -573625,6 +575317,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title4",
+      "art-25",
+      "Artículo 25. Fomento del movimiento asociativo y fundac"
     ]
   ],
   "desincentive": [
@@ -574735,6 +576433,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-75",
       "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
     ]
   ],
   "deslizante": [
@@ -579637,6 +581341,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "detritus": [
@@ -580803,6 +582513,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-24",
       "Artículo 24. Condiciones relativas a los sistemas de ac"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección frente al acoso sexual y al aco"
     ]
   ],
   "deontologica": [
@@ -583397,6 +585113,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title7",
       "art-101",
       "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "devenir": [
@@ -583447,6 +585169,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "degradada": [
@@ -585461,6 +587189,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-37",
       "Artículo 37. Promoción de la acción voluntaria corporat"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
     ]
   ],
   "derogue": [
@@ -587701,6 +589435,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de carácter general."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title5",
+      "art-33",
+      "Artículo 33. El conocimiento del Derecho y servicio púb"
     ]
   ],
   "descatalogar": [
@@ -588209,6 +589949,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "desaparecera": [
@@ -589761,6 +591513,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-37",
       "Artículo 37. Instrucción."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrucción."
     ]
   ],
   "detentaciones": [
@@ -590141,6 +591899,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "definirlos": [
@@ -592759,6 +594523,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-71",
       "Artículo 71. Actividad de ejecución: Contenido y formas"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
     ]
   ],
   "deberaincluirse": [
@@ -594965,6 +596735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "desparasitado": [
@@ -595071,6 +596847,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-88",
       "Artículo 88. Vigilantes municipales."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-7",
+      "Artículo 7. Agentes auxiliares."
     ]
   ],
   "denticion": [
@@ -595623,6 +597405,18 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción de los animales domésticos abando"
     ]
   ],
   "delfinarios": [
@@ -596389,6 +598183,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "desagregracion": [
@@ -596899,6 +598699,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
     ]
   ],
   "desgarramiento": [
@@ -596929,6 +598735,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title3",
       "art-19",
       "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-16",
+      "Artículo 16. Tratamiento de los detenidos."
     ]
   ],
   "descampados": [
@@ -596937,6 +598749,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title8",
       "art-115",
       "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "demencias": [
@@ -598885,6 +600703,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title5",
       "art-40",
       "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-29",
+      "Artículo 29. Medidas para la inserción social de las pe"
     ]
   ],
   "deambulatoria": [
@@ -599027,6 +600851,12 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title2",
       "art-23",
       "Artículo 23. Modalidades."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de consulta popular."
     ]
   ],
   "detectare": [
@@ -599075,6 +600905,68 @@ window.BOE_SEARCH_SHARDS["de"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ]
+  ],
+  "desmarcada": [
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ]
+  ],
+  "dencialidad": [
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ]
+  ],
+  "denotar": [
+    [
+      "BOE-A-2018-7154",
+      "title12",
+      "art-41",
+      "Artículo 41. Protocolo de atención policial a la identi"
+    ]
+  ],
+  "desparasitarlos": [
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de Animales de Compañía de la Reg"
+    ]
+  ],
+  "derivandolo": [
+    [
+      "BOE-A-2017-15289",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento de realización del Servicio."
+    ]
+  ],
+  "demarcar": [
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ]
+  ],
+  "deheson": [
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 4/2015, de 26 de mar"
     ]
   ]
 };

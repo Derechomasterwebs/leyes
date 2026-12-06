@@ -11843,6 +11843,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-34",
       "Artículo 34. Estrategias en I+D+i."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los conciertos."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "buscaran": [
@@ -12013,6 +12031,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-46",
       "Artículo 46. Principios."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de la participación juvenil."
     ]
   ],
   "burunduky": [
@@ -12437,6 +12461,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "burgos": [
@@ -12673,6 +12703,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "burlon": [
@@ -13175,6 +13217,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "burocraticos": [
@@ -13437,6 +13485,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-98",
       "Artículo 98. Condiciones de accesibilidad en la Adminis"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-49",
+      "Artículo 49. Condiciones de accesibilidad en la Adminis"
     ]
   ],
   "buscara": [
@@ -13655,6 +13715,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Redacción del Plan Integral de la Juventud "
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-43",
+      "Artículo 43. Promoción y apoyo a la presencia en mercad"
     ]
   ],
   "buzon": [
@@ -15009,6 +15075,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-21",
       "Artículo 21. Buzones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "bubalus": [
@@ -15167,6 +15239,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "buk": [
@@ -15471,6 +15549,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-14",
+      "Artículo 14. Inscripción en el Registro Andaluz de Empr"
     ]
   ],
   "bulimia": [
@@ -15697,6 +15781,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "bufes": [
@@ -15841,6 +15931,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
     ]
   ],
   "buggy": [
@@ -15919,6 +16015,38 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-77",
       "Artículo 77. El Registro de Entidades Deportivas de Can"
+    ]
+  ],
+  "buzoneo": [
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
+    ]
+  ],
+  "bull": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "burdeos": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "bullmastif": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

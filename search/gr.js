@@ -6301,6 +6301,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-24",
       "Artículo 24. Derecho de información y grabación."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-23",
+      "Artículo 23. Protección de derechos de terceros."
     ]
   ],
   "gravemente": [
@@ -16855,6 +16861,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-80",
       "Artículo 80. Condiciones del contrato de venta en subas"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "gratificaciones": [
@@ -19455,6 +19473,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "graduaciones": [
@@ -19703,6 +19727,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-101",
       "Artículo 101. Graduación y especificación de infraccion"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-32",
+      "Artículo 32. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-36",
+      "Artículo 36. Régimen sancionador."
     ]
   ],
   "gravedad": [
@@ -21081,6 +21117,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-68",
       "Artículo 68. Concurrencia de procedimientos."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-42",
+      "Artículo 42. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -21785,6 +21833,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-186",
       "Artículo 186. Sanciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-68",
+      "Artículo 68. Sanciones."
     ]
   ],
   "grandes": [
@@ -23577,6 +23631,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso y seguimiento de los informes y re"
     ]
   ],
   "gravamen": [
@@ -24685,6 +24745,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-85",
       "Artículo 85. Llamadas al Centro de Emergencias de Aragó"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title3",
+      "art-15",
+      "Artículo 15. Conservación de los datos generados por la"
     ]
   ],
   "gracias": [
@@ -36707,6 +36773,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-86",
       "Artículo 86. Determinación de la cuantía de las sancion"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -38391,6 +38463,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-14",
+      "Artículo 14. Accesibilidad en los espacios urbanos de u"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-39",
+      "Artículo 39. Medios de comunicación social."
     ]
   ],
   "granjas": [
@@ -39613,6 +39697,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "gravosas": [
@@ -39819,6 +39909,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos de la entidad gestora."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-77",
+      "Artículo 77. Planeamiento urbanístico y vivienda."
     ]
   ],
   "graficas": [
@@ -44905,6 +45001,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-34",
       "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-62",
+      "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "grabo": [
@@ -45151,6 +45259,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-73",
       "Artículo 73. Preparador Físico."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "grupaje": [
@@ -46341,6 +46467,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Contratación pública de productos clave."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "gradas": [

@@ -459,6 +459,12 @@ window.BOE_SEARCH_SHARDS["ui"] = {
       "title4",
       "art-36",
       "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidad de identidad de género."
     ]
   ],
   "uib": [

@@ -13003,6 +13003,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-40",
       "Artículo 40. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "criticos": [
@@ -22299,6 +22305,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-33",
       "Artículo 33. La Administración de la Comunidad Foral de"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-13",
+      "Artículo 13. Creación y objeto."
     ]
   ],
   "crueldad": [
@@ -22457,6 +22469,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-28",
       "Artículo 28. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienestar animal en el medio audiovisual."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-49",
+      "Artículo 49. Publicidad de las sanciones."
     ]
   ],
   "creencias": [
@@ -25617,6 +25677,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-112",
       "Artículo 112. Cooperativas financieras: de crédito y de"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-13",
+      "Artículo 13. Ayudas crediticias."
     ]
   ],
   "criticas": [
@@ -26827,6 +26893,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crudos": [
@@ -28551,6 +28623,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-31",
       "Artículo 31. Naturaleza, plazo, duración del escrutinio"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title8",
+      "art-35",
+      "Artículo 35. Inspecciones."
     ]
   ],
   "crmf": [
@@ -29189,6 +29267,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "crucen": [
@@ -29771,6 +29855,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-12",
       "Artículo 12. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-3",
+      "Artículo 3. Creación de Cuerpos de policía local."
     ]
   ],
   "credenciales": [
@@ -30259,6 +30349,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-20",
       "Artículo 20. De las escuelas de música y su régimen de "
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-51",
+      "Artículo 51. Facultades de inspección."
     ]
   ],
   "creaciones": [
@@ -30597,6 +30705,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-21",
       "Artículo 21. Libertad de creación artística y literaria"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-9",
+      "Artículo 9. Otros derechos y deberes de las Casas de Ca"
     ]
   ],
   "creibles": [
@@ -31505,6 +31619,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
     ]
   ],
   "cruzadas": [
@@ -33871,6 +33991,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "creosota": [
@@ -34135,6 +34267,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria de personas trans menor"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "crucetas": [
@@ -34383,6 +34521,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "criar": [
@@ -34481,6 +34625,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-16",
       "Artículo 16. Adopción de animales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "croacia": [
@@ -35799,6 +35949,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2018-8793",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y objeto del sistema."
     ]
   ],
   "creativa": [
@@ -36011,6 +36185,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-35",
+      "Artículo 35. Criterios comunes de evaluación de actuaci"
     ]
   ],
   "criticamente": [
@@ -36795,6 +36981,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Ecosistema cultural y creativo."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito del aprendizaje en emprendimiento."
     ]
   ],
   "cruzamientos": [
@@ -37553,6 +37751,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-69",
       "Artículo 69. Parentalidad positiva."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-29",
+      "Artículo 29. Principios de igualdad en educación."
     ]
   ],
   "credo": [
@@ -38989,6 +39193,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. El Consejo Agroalimentario del Principado d"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
     ]
   ],
   "criadoras": [
@@ -39003,6 +39219,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
     ]
   ],
   "crustaceos": [
@@ -39287,6 +39509,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "cruciales": [
@@ -40191,6 +40419,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Calificación de Gran Instalación de Ocio."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-7",
+      "Artículo 7. Legitimación y contenido de la solicitud de"
     ]
   ],
   "creador": [
@@ -40539,6 +40773,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "crien": [
@@ -40733,6 +40973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-35",
       "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -40915,6 +41161,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-33",
       "Artículo 33. La Administración de la Comunidad Foral de"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
     ]
   ],
   "cristalizacion": [
@@ -41657,6 +41909,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "creencia": [
@@ -41899,6 +42157,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de juven"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "criador": [
@@ -42841,6 +43105,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Protocolo sobre localización e identificac"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "crearla": [
@@ -45335,6 +45605,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22-bis",
       "Artículo 22 bis. Escala facultativa técnica."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
     ]
   ],
   "criteria": [
@@ -45515,6 +45815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Equipo de Observación y Tratamiento."
+    ],
+    [
+      "BOE-A-2018-8852",
+      "title1",
+      "art-5",
+      "Artículo 5. Colegiación."
     ]
   ],
   "cro": [

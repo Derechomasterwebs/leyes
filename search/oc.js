@@ -15367,6 +15367,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité Permanente."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-49",
+      "Artículo 49. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-11",
+      "Artículo 11. Dirección General."
     ]
   ],
   "ocupe": [
@@ -27177,6 +27189,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-28",
       "Artículo 28. Medidas en la prestación de servicios soci"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-47",
+      "Artículo 47. Fomento del empleo."
     ]
   ],
   "occitano": [
@@ -27781,6 +27799,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-11",
       "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones de los sujetos integrantes de"
     ]
   ],
   "ocde": [
@@ -28627,6 +28651,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de la igualdad efectiva y preven"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
     ]
   ],
   "ocultos": [
@@ -29369,6 +29405,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-115",
       "Artículo 115. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-19",
+      "Artículo 19. Reglamento de organización y funcionamient"
     ]
   ],
   "octiesdecies": [
@@ -30233,6 +30275,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-19",
       "Artículo 19. Uniformidad."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-18",
+      "Artículo 18. La asamblea general."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración con la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "ocasionan": [
@@ -30967,6 +31033,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-11",
       "Artículo 11. Medios personales asociados a la delegació"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-39",
+      "Artículo 39. Responsabilidad."
     ]
   ],
   "ocuparen": [
@@ -34527,6 +34599,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-55",
       "Artículo 55. Cobertura de riesgos de instalaciones y eq"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-10",
+      "Artículo 10. Requisitos para su titularidad."
     ]
   ],
   "ocupaba": [
@@ -36011,6 +36089,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
     ]
   ],
   "ocasionara": [
@@ -38509,6 +38605,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-7",
       "Artículo 7. Censo de memoria democrática de Aragón."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
     ]
   ],
   "octogesima": [
@@ -40185,6 +40287,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "ocupables": [
@@ -40631,6 +40745,20 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ]
+  ],
+  "oci": [
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ]
 };

@@ -4135,6 +4135,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-18",
+      "Artículo 18. Tramitación de las solicitudes."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusión."
     ]
   ],
   "rinones": [
@@ -5641,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-6",
       "Artículo 6. Mejora de la calidad y la comprensibilidad "
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "ritmo": [
@@ -9835,6 +9859,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-40",
       "Artículo 40. Equipo directivo."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rija": [
@@ -11675,6 +11705,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-108",
       "Artículo 108. Finalidad de la Investigación y la Innova"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "riqueza": [
@@ -13197,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
     ]
   ],
   "rio": [
@@ -15259,6 +15301,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-18",
+      "Artículo 18. Secreto profesional."
     ]
   ],
   "ritmos": [
@@ -19363,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-48",
       "Artículo 48. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-36",
+      "Artículo 36. Compromiso de no repetición."
     ]
   ],
   "riojanas": [
@@ -20159,6 +20213,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-43",
       "Artículo 43. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title2",
+      "art-6",
+      "Artículo 6. Información específica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-31",
+      "Artículo 31. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-32",
+      "Artículo 32. Campañas de sensibilización y formación co"
     ]
   ],
   "riojano": [
@@ -20941,6 +21013,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Consejo Riojano para el Mecenazgo."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-20",
+      "Artículo 20. Prestación sanitaria."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-21",
+      "Artículo 21. Prestación psicológica inmediata y por sec"
     ]
   ],
   "rivadedeva": [
@@ -21255,6 +21339,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-39",
       "Artículo 39. El director o la directora de centros educ"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
     ]
   ],
   "rigidizadas": [
@@ -22001,6 +22091,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-34",
       "Artículo 34. Disolución."
+    ]
+  ],
+  "risga": [
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación: alcance y procedimiento."
     ]
   ]
 };

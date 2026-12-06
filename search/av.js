@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avituallamiento": [
@@ -345,6 +351,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-104",
       "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-12",
+      "Artículo 12. La delimitación de los espacios y usos por"
     ]
   ],
   "avales": [
@@ -6721,6 +6733,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-116",
       "Artículo 116. Regulación de los procesos asistenciales "
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title6",
+      "art-22",
+      "Artículo 22. El Marco Vasco de Cualificaciones y Especi"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-29",
+      "Artículo 29. Investigación en la formación profesional."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción exterior de las áreas industrial"
     ]
   ],
   "avalista": [
@@ -11007,6 +11043,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 5/2013, de 8 de juli"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "avanzar": [
@@ -14521,6 +14563,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-43",
       "Artículo 43. Medidas en materia de formación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-79",
+      "Artículo 79. Sociedad de la información y del conocimie"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito del aprendizaje en innovación aplica"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-29",
+      "Artículo 29. Investigación en la formación profesional."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-31",
+      "Artículo 31. Formación del profesorado."
     ]
   ],
   "avisar": [
@@ -14751,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "avenencia": [
@@ -17043,6 +17115,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
     ]
   ],
   "averia": [
@@ -22215,6 +22293,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
     ]
   ],
   "avestruces": [

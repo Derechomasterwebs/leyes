@@ -4335,6 +4335,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-77",
       "Artículo 77. Los transportes turísticos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de los servicios deportivos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
     ]
   ],
   "ofrecer": [
@@ -14123,6 +14141,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-23",
+      "Artículo 23. Prohibición de utilización de imágenes y v"
     ]
   ],
   "ofertadas": [
@@ -15381,6 +15411,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de recomendaciones."
     ]
   ],
   "ofertar": [
@@ -16043,6 +16079,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias municipales y prestación de se"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los asturianos en el exterior"
     ]
   ],
   "ofrecido": [
@@ -17181,6 +17223,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-87",
       "Artículo 87. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -22355,6 +22403,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Bienes del Patrimonio Cultural de Navarra."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la información asis"
     ]
   ],
   "ofreciera": [
@@ -22503,6 +22557,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-30",
       "Artículo 30. Inventario de activos de información."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes con respecto a la adecuación del e"
     ]
   ],
   "ofrecidas": [
@@ -24577,6 +24637,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a la intimidad personal y familiar"
     ]
   ],
   "ofendido": [
@@ -24965,6 +25031,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "ofertarse": [
@@ -25941,6 +26013,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura organizativa y funcional."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-37",
+      "Artículo 37. Adscripción de personal de apoyo."
     ]
   ],
   "ofimaticos": [
@@ -26733,6 +26829,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-74",
       "Artículo 74. Órgano competente y procedimiento."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title3",
+      "art-14",
+      "Artículo 14. Programas de desarrollo de las actividades"
     ]
   ],
   "ofreciese": [
@@ -27441,6 +27543,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-21",
       "Artículo 21. Servicio integral de apoyo a familias y pe"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-6",
+      "Artículo 6. Retorno."
     ]
   ],
   "ofrecerla": [
@@ -28337,6 +28457,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-111",
       "Artículo 111. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "off": [

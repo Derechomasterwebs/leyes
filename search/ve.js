@@ -3211,6 +3211,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-28",
       "Artículo 28. Funciones del Consejo Valenciano de Respon"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "velar": [
@@ -22627,6 +22633,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-24",
       "Artículo 24. Calificación de entidad valenciana socialm"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-12",
+      "Artículo 12. Autorización de la constitución y firma de"
     ]
   ],
   "velaran": [
@@ -31285,6 +31297,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. El Pleno."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-60",
+      "Artículo 60. Participación de la Diputación Provincial "
     ]
   ],
   "veintidos": [
@@ -34509,6 +34527,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-28",
+      "Artículo 28. El plurilingüismo en los procesos de forma"
     ]
   ],
   "veintiuno": [
@@ -37985,6 +38009,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-25",
       "Artículo 25. Medidas en materia de bienestar animal en "
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones leves."
     ]
   ],
   "veintisiete": [
@@ -41765,6 +41795,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-60",
       "Artículo 60. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-28",
+      "Artículo 28. El plurilingüismo en los procesos de forma"
     ]
   ],
   "veraz": [
@@ -46447,6 +46489,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "verificable": [
@@ -57899,6 +57947,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-22",
       "Artículo 22. Situaciones excepcionales de necesidad."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-18",
+      "Artículo 18. Ayudas extraordinarias."
     ]
   ],
   "verifiquen": [
@@ -60543,6 +60603,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title13",
+      "art-42",
+      "Artículo 42. Contratación administrativa y subvenciones"
     ]
   ],
   "verbal": [
@@ -63135,6 +63201,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-22",
+      "Artículo 22. Impugnación de los acuerdos de la asamblea"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-59",
+      "Artículo 59. Procedimiento de pago y compensación de de"
     ]
   ],
   "venzan": [
@@ -63463,6 +63547,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "vegetales": [
@@ -64835,6 +64925,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-53",
       "Artículo 53. Recompensas y honores."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-7",
+      "Artículo 7. Agentes auxiliares."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "venda": [
@@ -65161,6 +65269,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-46",
       "Artículo 46. Concepto y obligaciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
     ]
   ],
   "vendidos": [
@@ -68089,6 +68203,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-43",
       "Artículo 43. Condiciones urbanísticas aplicables."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro de bebidas alcohólicas en máqui"
     ]
   ],
   "verano": [
@@ -68929,6 +69049,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-49",
+      "Artículo 49. Derechos."
     ]
   ],
   "verificarlos": [
@@ -72855,6 +72987,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-34",
+      "Artículo 34. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso y seguimiento de los informes y re"
     ]
   ],
   "versaran": [
@@ -77741,6 +77903,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Principios informadores de las relaciones "
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento del asociacionismo juvenil."
     ]
   ],
   "velando": [
@@ -81537,6 +81723,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-55",
       "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de las personas destina"
     ]
   ],
   "vestirse": [
@@ -82225,6 +82417,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de las personas trans mayores, "
     ]
   ],
   "veda": [
@@ -84449,6 +84647,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-68",
       "Artículo 68. Colaboraciones específicas en materia de t"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
     ]
   ],
   "vertida": [
@@ -85007,6 +85211,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "verticalmente": [
@@ -85515,6 +85725,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "verdes": [
@@ -88123,6 +88339,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-33",
       "Artículo 33. Semillas y material de reproducción vegeta"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes con respecto a la adecuación del e"
     ]
   ],
   "vegetativa": [
@@ -91073,6 +91295,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-54",
       "Artículo 54. Expediente de huella en la actuación públi"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y contenidos de los programas."
     ]
   ],
   "vetar": [
@@ -92607,6 +92835,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-28",
+      "Artículo 28. De las competencias de la Administración l"
     ]
   ],
   "vertices": [
@@ -93113,6 +93347,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-24",
       "Artículo 24. Garantía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "venceran": [
@@ -94883,6 +95129,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-63",
       "Artículo 63. Requisitos de las estaciones de transporte"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
     ]
   ],
   "velocipedos": [
@@ -95661,6 +95913,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso integrador y no sexista del lenguaje y"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-22",
+      "Artículo 22. Memoria de las víctimas."
     ]
   ],
   "vector": [
@@ -96271,6 +96535,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-16",
+      "Artículo 16. Recogida y eliminación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "vertebrado": [
@@ -97213,6 +97489,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "vertebrar": [
@@ -99601,6 +99901,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Ámbitos de actuación de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "vejar": [
@@ -100197,6 +100503,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "vehiculadas": [
@@ -100597,6 +100915,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "verteran": [
@@ -101083,6 +101407,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-19",
+      "Artículo 19. Consumo de bebidas alcohólicas en vías y z"
     ]
   ],
   "vehicule": [

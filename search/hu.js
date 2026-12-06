@@ -4775,6 +4775,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-73",
+      "Artículo 73. Medidas cautelares."
     ]
   ],
   "hundido": [
@@ -4819,6 +4831,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-74",
       "Artículo 74. Medidas para garantizar la seguridad en lo"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
     ]
   ],
   "hundidos": [
@@ -10349,6 +10367,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-20",
+      "Artículo 20. Instalaciones."
     ]
   ],
   "humanistico": [
@@ -11289,6 +11331,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-55",
       "Artículo 55. Interdicción de la huelga."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-51",
+      "Artículo 51. Interdicción de la huelga."
     ]
   ],
   "huespedes": [
@@ -13539,6 +13587,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-17",
       "Artículo 17. Iniciación e instrucción."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "huevos": [
@@ -15673,6 +15727,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-30",
+      "Artículo 30. Patrimonio lingüístico."
     ]
   ],
   "humillen": [
@@ -15881,6 +15947,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "humedales": [
@@ -17279,6 +17351,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-66",
       "Artículo 66. Observatorio de Garantía de Derechos y Deb"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-12",
+      "Artículo 12. Comisión de Dirección."
     ]
   ],
   "humanisticos": [
@@ -17565,6 +17643,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones del cuerpo facultativo técnico y"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de planificación y desarrollo "
     ]
   ],
   "humedas": [
@@ -19229,6 +19313,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-47",
       "Artículo 47. Adecuación del ordenamiento urbanístico, t"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "hungria": [
@@ -21027,6 +21117,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "huertas": [
@@ -21639,6 +21735,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento de la unidad de vinculación"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento de la condición de perro de"
     ]
   ],
   "huron": [
@@ -21949,6 +22075,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title9",
       "art-25-bis",
       "Artículo 25 bis. Acción popular."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-40",
+      "Artículo 40. Actos públicos contrarios a la memoria dem"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-22",
+      "Artículo 22. Memoria de las víctimas."
     ]
   ],
   "huerfana": [
@@ -23691,6 +23829,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "hubbard": [

@@ -2073,6 +2073,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos de urbanización."
     ]
   ],
   "jaen": [

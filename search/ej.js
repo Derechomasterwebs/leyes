@@ -9731,6 +9731,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-30",
       "Artículo 30. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title5",
+      "art-59",
+      "Artículo 59. Responsabilidad y prescripción de las infr"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-54",
+      "Artículo 54. Prescripción."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-43",
+      "Artículo 43. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-47",
+      "Artículo 47. Prescripción de las infracciones y sancion"
     ]
   ],
   "ejercitar": [
@@ -14297,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-93",
       "Artículo 93. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen jurídico-administrativo."
     ]
   ],
   "ejes": [
@@ -31963,6 +31993,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-40",
       "Artículo 40. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "ejecutoriedad": [
@@ -38809,6 +38857,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones de otorgamiento."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones de la Dirección Gerencia y de la"
     ]
   ],
   "ejecute": [
@@ -43533,6 +43593,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-67",
       "Artículo 67. Municipios sin Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-5",
+      "Artículo 5. Integrantes obligatorias de las entidades d"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-7",
+      "Artículo 7. Agentes auxiliares."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "ejemplaridad": [
@@ -43823,6 +43901,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-16",
       "Artículo 16. Ejemplaridad energética de la Administraci"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-49",
+      "Artículo 49. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -45499,6 +45583,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
     ]
   ],
   "ejercitarlo": [
@@ -47381,6 +47471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "ejecutare": [
@@ -48003,6 +48099,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-33",
       "Artículo 33. La Administración de la Comunidad Foral de"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "ejecutorio": [
@@ -48473,6 +48575,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-22",
       "Artículo 22. Principios generales."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "ejecutor": [
@@ -51561,6 +51669,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "ejecutandose": [

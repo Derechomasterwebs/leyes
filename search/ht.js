@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title2",
       "art-7",
       "Artículo 7. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-1",
+      "Artículo 1. Práctica de las notificaciones por medios e"
     ]
   ],
   "http": [

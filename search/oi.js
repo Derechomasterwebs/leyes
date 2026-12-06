@@ -4477,6 +4477,18 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title3",
       "art-21",
       "Artículo 21. Deportistas de alto rendimiento y practica"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-10",
+      "Artículo 10. Evaluación de los conciertos."
     ]
   ],
   "oiran": [

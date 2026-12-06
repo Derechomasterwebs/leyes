@@ -14313,6 +14313,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las Casas de Cantabria en el or"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
     ]
   ],
   "editor": [
@@ -16007,6 +16025,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-4",
+      "Artículo 4. Elección y vigencia de los libros de texto."
     ]
   ],
   "edictal": [
@@ -17503,6 +17539,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-17",
       "Artículo 17. Apoyo a la edición y promoción de la indus"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
     ]
   ],
   "editara": [
@@ -19437,6 +19479,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
     ]
   ],
   "edafologicas": [
@@ -19923,6 +19971,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
     ]
   ],
   "educadores": [
@@ -21163,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-99",
       "Artículo 99. Notificaciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
     ]
   ],
   "edim": [
@@ -22631,6 +22697,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "edu": [
@@ -23673,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-44",
       "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "edifact": [
@@ -24389,6 +24479,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edi": [
@@ -24481,6 +24583,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Reconocimiento institucional."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ],
   "edipsa": [
@@ -24745,6 +24853,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
     ]
   ],
   "edulcorado": [
@@ -25447,6 +25561,28 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina Dental Comunitaria en el Servicio "
+    ]
+  ],
+  "educara": [
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-11",
+      "Artículo 11. Consolidación del sistema de préstamo."
+    ]
+  ],
+  "educatiu": [
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-42",
+      "Artículo 42. Recursos y servicios para la juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
     ]
   ]
 };

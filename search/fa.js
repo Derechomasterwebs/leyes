@@ -23551,6 +23551,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-48",
       "Artículo 48. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title3",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
     ]
   ],
   "fase": [
@@ -27977,6 +27983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "factores": [
@@ -33811,6 +33823,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-16",
+      "Artículo 16. Eficacia del plan personal de futuro."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-43",
+      "Artículo 43. Permuta."
     ]
   ],
   "facultativa": [
@@ -37053,6 +37083,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas para la accesibilidad."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "falsa": [
@@ -45727,6 +45775,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title11",
       "art-27",
       "Artículo 27. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title5",
+      "art-22",
+      "Artículo 22. Convenios y acuerdos de cooperación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "favoreceran": [
@@ -46605,6 +46665,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-14",
       "Artículo 14. De la gestión responsable de los recursos "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-42",
+      "Artículo 42. Fomento de la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-7",
+      "Artículo 7. Los ayuntamientos."
     ]
   ],
   "fabricas": [
@@ -48991,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-149",
       "Artículo 149. Infracciones en el transporte marítimo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -52439,6 +52523,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-29",
       "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title4",
+      "art-12",
+      "Artículo 12. Contenido material del Servicio."
     ]
   ],
   "facilitadas": [
@@ -59197,6 +59287,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-155",
       "Artículo 155. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-11",
+      "Artículo 11. Mandato y cese."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title3",
+      "art-14",
+      "Artículo 14. Contenido del plan personal de futuro."
     ]
   ],
   "facture": [
@@ -65051,6 +65153,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-26",
+      "Artículo 26. Publicidad de los servicios deportivos."
     ]
   ],
   "farmaceuticas": [
@@ -70697,6 +70805,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-61",
       "Artículo 61. Coordinación de paradas."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-58",
+      "Artículo 58. Las competencias delegadas y su financiaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
     ]
   ],
   "facilitan": [
@@ -71409,6 +71529,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-29",
       "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "falseando": [
@@ -71791,6 +71917,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-29",
       "Artículo 29. Mediador de emprendimiento."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "facticos": [
@@ -72389,6 +72521,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-20",
+      "Artículo 20. Reconocimiento de las cualificaciones prof"
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "farmacologicos": [
@@ -72805,6 +72949,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-86",
       "Artículo 86. Listado de sustancias, grupos farmacológic"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "falseen": [
@@ -73177,6 +73327,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-64",
       "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-43",
+      "Artículo 43. Informe anual de seguimiento."
     ]
   ],
   "facilitarlo": [
@@ -73263,6 +73419,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-146",
       "Artículo 146. Consulta urbanística."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
     ]
   ],
   "fallecidas": [
@@ -84935,6 +85097,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. De las personas beneficiarias."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "facilitadores": [
@@ -85369,6 +85537,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-75",
       "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-20",
+      "Artículo 20. Señalización e información accesibles."
     ]
   ],
   "farmacos": [
@@ -85557,6 +85731,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-54",
       "Artículo 54. Atención farmacéutica."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "favorecedora": [
@@ -86725,6 +86917,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-45",
       "Artículo 45. Derecho de voto."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes con respecto a la información asis"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
     ]
   ],
   "facilitarlos": [
@@ -88123,6 +88327,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición y objeto del sistema."
     ]
   ],
   "facto": [
@@ -89431,6 +89641,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición de funciones o facultades."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-13",
+      "Artículo 13. Actuaciones en el ámbito de las administra"
     ]
   ],
   "fallecieran": [
@@ -89615,6 +89831,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "factibilidad": [
@@ -89713,6 +89935,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "farmacologica": [
@@ -90029,6 +90257,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Garantías de tiempo para la atención a la "
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "fasciculo": [
@@ -90503,6 +90737,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
     ]
   ],
   "falleciera": [
@@ -91081,6 +91321,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-41",
       "Artículo 41. Reducción y prórroga de plazos."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-30",
+      "Artículo 30. Funciones de inspección y control de las a"
     ]
   ],
   "factica": [
@@ -91749,6 +91995,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito del aprendizaje en innovación aplica"
     ]
   ],
   "farmacologos": [
@@ -92175,6 +92427,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-14",
       "Artículo 14. Ayudas en casos de suspensión de actividad"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "farmacoterapeuticos": [
@@ -95091,6 +95355,22 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-20",
       "Artículo 20. Cooperación interadministrativa con las en"
+    ]
+  ],
+  "faltarle": [
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-42",
+      "Artículo 42. Movilidad."
+    ]
+  ],
+  "falconiformes": [
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

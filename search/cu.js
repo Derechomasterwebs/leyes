@@ -10139,6 +10139,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificación de la Ley 4/2015, de 17 de ju"
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-33",
+      "Artículo 33. Trámite conjunto de información pública y "
     ]
   ],
   "cuenten": [
@@ -46477,6 +46483,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
     ]
   ],
   "cuentan": [
@@ -53289,6 +53307,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-9",
       "Artículo 9. Financiación y aplicación de las posibles d"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo y reutilización. Finali"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title4",
+      "art-9",
+      "Artículo 9. Financiación y aplicación de las posibles d"
     ]
   ],
   "cumplimentaran": [
@@ -56473,6 +56515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-142",
       "Artículo 142. Documentos de control."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrucción."
     ]
   ],
   "cuantificables": [
@@ -58387,6 +58435,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-39",
       "Artículo 39. Premios."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de graduación de sanciones."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de adjudicación."
     ]
   ],
   "cumpliran": [
@@ -64203,6 +64263,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-67",
       "Artículo 67. Aportaciones de socios de nuevo ingreso."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-14",
+      "Artículo 14. Responsabilidad de las personas usuarias."
     ]
   ],
   "cualificados": [
@@ -81665,6 +81731,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-regimen-excepcional-del-fondo-canario-de-fina",
       "Artículo único. Régimen excepcional del Fondo Canario d"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "cumplimentarse": [
@@ -86501,6 +86573,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de las entidades promotoras de l"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-40",
+      "Artículo 40. Rendición de cuenta."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "cumplirlos": [
@@ -92129,6 +92219,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
     ]
   ],
   "cuidar": [
@@ -96021,6 +96117,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-31",
       "Artículo 31. Expulsión."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-4",
+      "Artículo 4. Definición de zonas prioritarias."
     ]
   ],
   "cuadernos": [
@@ -100079,6 +100181,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-10",
+      "Artículo 10. Reparación por daños materiales."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-14",
+      "Artículo 14. Reparación por daños en sedes de partidos "
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "cumplidamente": [
@@ -102019,6 +102139,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
     ]
   ],
   "custodiaran": [
@@ -103061,6 +103187,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
     ]
   ],
   "cuarteles": [
@@ -105481,6 +105613,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-34",
       "Artículo 34. Los municipios."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title7",
+      "art-25",
+      "Artículo 25. La oferta de actividades formativas del si"
     ]
   ],
   "cuidando": [
@@ -107923,6 +108061,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Impuesto sobre transmisiones patrimoniales "
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-44",
+      "Artículo 44. Medidas provisionales."
     ]
   ],
   "cumplirla": [
@@ -109425,6 +109569,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-42",
+      "Artículo 42. Plan estratégico de memoria democrática de"
     ]
   ],
   "cuadriciclos": [
@@ -109579,6 +109729,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-103",
       "Artículo 103. Hecho imponible."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "cuestiona": [
@@ -110203,6 +110359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-38",
+      "Artículo 38. Asuntos excluidos de la consulta participa"
     ]
   ],
   "cuestionadas": [
@@ -111037,6 +111199,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-14",
       "Artículo 14. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "cuanticas": [
@@ -111753,6 +111921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "cuali": [
@@ -112879,6 +113053,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-58",
       "Artículo 58. Promoción de técnicas y tecnologías para e"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-41",
+      "Artículo 41. Sanciones pecuniarias."
     ]
   ],
   "cualitativamente": [
@@ -114729,6 +114909,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Delimitaciones terminológicas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "custodian": [
@@ -115439,6 +115625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito del aprendizaje en emprendimiento."
     ]
   ],
   "cursa": [
@@ -117259,6 +117451,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-14",
       "Artículo 14. Recursos de atención con acceso prioritari"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "cundo": [
@@ -120497,6 +120695,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
     ]
   ],
   "cuartil": [
@@ -120861,6 +121065,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Criterios de reducción de plazos de ejecuci"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title4",
+      "art-50",
+      "Artículo 50. Consejo para la promoción de la Accesibili"
     ]
   ],
   "cuatrocientos": [
@@ -121585,6 +121795,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-10",
       "Artículo 10. Controles de sanidad animal."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-13",
+      "Artículo 13. Controles sanitarios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-32",
+      "Artículo 32. Competencias municipales."
     ]
   ],
   "cuidarlas": [
@@ -121943,6 +122177,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-68",
+      "Artículo 68. Igualdad de género y dependencia."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-27",
+      "Artículo 27. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-33",
+      "Artículo 33. Servicios sociales."
     ]
   ],
   "cuasi": [
@@ -122989,6 +123241,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "cubrirlas": [
@@ -126891,6 +127149,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-104",
       "Artículo 104. Régimen de las personas socias en las coo"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-21",
+      "Artículo 21. Enfoque de género en el presupuesto."
     ]
   ],
   "cuanti": [
@@ -127929,6 +128193,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "curaduria": [
@@ -128039,6 +128309,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-41",
       "Artículo 41. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "cuerna": [

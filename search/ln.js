@@ -135,6 +135,12 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title2",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-34",
+      "Artículo 34. Protección de los jóvenes."
     ]
   ],
   "lnr": [
@@ -309,6 +315,14 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de prevención del juego problemátic"
+    ]
+  ],
+  "lntersexualidad": [
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ]
 };

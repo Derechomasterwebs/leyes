@@ -13259,6 +13259,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-81",
       "Artículo 81. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones graves."
     ]
   ],
   "salido": [
@@ -38803,6 +38809,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-48",
       "Artículo 48. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-49",
+      "Artículo 49. Concurrencia de sanciones."
     ]
   ],
   "satisfactoria": [
@@ -41621,6 +41633,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-101",
       "Artículo 101. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos generales."
     ]
   ],
   "sanitario": [
@@ -44035,6 +44053,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-42",
       "Artículo 42. Acceso a los Registros."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "satisfacerla": [
@@ -44819,6 +44855,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de la juventud."
     ]
   ],
   "saldos": [
@@ -47263,6 +47311,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimiento de sustitución de sanciones."
     ]
   ],
   "satisface": [
@@ -49861,6 +49915,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-55",
       "Artículo 55. Acceso en igualdad a la cultura."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
     ]
   ],
   "salgan": [
@@ -51071,6 +51131,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-52",
       "Artículo 52. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "sabia": [
@@ -56317,6 +56389,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-24",
       "Artículo 24. Funcionamiento de los órganos de gobierno "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "salvaguardia": [
@@ -58635,6 +58713,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-68",
+      "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-42",
+      "Artículo 42. Infracciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "salvado": [
@@ -59003,6 +59099,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-22",
+      "Artículo 22. Impugnación de los acuerdos de la asamblea"
     ]
   ],
   "saneen": [
@@ -61859,6 +61961,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-55",
       "Artículo 55. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección frente al acoso sexual y al aco"
     ]
   ],
   "sad": [
@@ -63205,6 +63313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-18",
       "Artículo 18. Limites en la concesión de avales."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-13",
+      "Artículo 13. Definición, régimen jurídico y naturaleza."
     ]
   ],
   "santidad": [
@@ -64293,6 +64407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-66",
       "Artículo 66. Actuaciones u omisiones infractoras."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-42",
+      "Artículo 42. Sanciones accesorias."
     ]
   ],
   "sabe": [
@@ -66355,6 +66475,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
     ]
   ],
   "salvaguarde": [
@@ -74393,6 +74519,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "saqueo": [
@@ -74999,6 +75131,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "sacrifico": [
@@ -75669,6 +75807,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-29",
       "Artículo 29. Salones de juego."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1998, de 24 de jun"
     ]
   ],
   "sazonadores": [
@@ -76725,6 +76869,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "sanchez": [
@@ -77025,6 +77175,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-54",
       "Artículo 54. Deberes específicos."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-48",
+      "Artículo 48. Deberes específicos."
     ]
   ],
   "sarraceno": [
@@ -78977,6 +79133,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-89",
       "Artículo 89. Interrupción de los plazos de prescripción"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
     ]
   ],
   "satisfacerles": [
@@ -79289,6 +79451,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y exclusión."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de recogida y refugio. Actuaciones"
     ]
   ],
   "sabina": [
@@ -80301,6 +80475,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-81",
       "Artículo 81. Aplicación de excedentes y beneficios."
+    ]
+  ],
+  "sacue": [
+    [
+      "BOE-A-2017-11784",
+      "title3",
+      "art-15",
+      "Artículo 15. Conservación de los datos generados por la"
     ]
   ]
 };

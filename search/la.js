@@ -11823,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "lagunas": [
@@ -12341,6 +12347,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-27",
       "Artículo 27. Planificación de la conectividad ecológica"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen supletorio."
     ]
   ],
   "laboratorio": [
@@ -13849,6 +13861,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ],
   "lana": [
@@ -15263,6 +15281,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-19",
       "Artículo 19. Hacinamiento."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de la Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "lamina": [
@@ -17773,6 +17809,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "laminada": [
@@ -20663,6 +20705,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lacustres": [
@@ -23747,6 +23795,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lasanas": [
@@ -26657,6 +26711,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-99",
       "Artículo 99. Personal."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-4",
+      "Artículo 4. Colaboración con empresas, agentes sociales"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-16",
+      "Artículo 16. Acciones de fomento de la formación profes"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-27",
+      "Artículo 27. Lenguas oficiales en los procesos de forma"
     ]
   ],
   "lapuebla": [
@@ -27125,6 +27209,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-62",
       "Artículo 62. Derechos relacionados con la prestación de"
+    ]
+  ],
+  "lanzara": [
+    [
+      "BOE-A-2018-1751",
+      "title2",
+      "art-12",
+      "Artículo 12. Sensibilización social: orientación."
     ]
   ]
 };

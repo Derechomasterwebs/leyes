@@ -15421,6 +15421,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-23",
       "Artículo 23. Prestación económica frente a situaciones "
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-24",
+      "Artículo 24. Prestación en el ámbito de la enseñanza."
     ]
   ],
   "validaciones": [
@@ -36463,6 +36469,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-46",
       "Artículo 46. Procedimientos de adjudicación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title7",
+      "art-32",
+      "Artículo 32. Promoción del voluntariado en los medios d"
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios de adjudicación."
     ]
   ],
   "variaran": [
@@ -43053,6 +43077,66 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. La responsabilidad social y el compromiso c"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-35",
+      "Artículo 35. Actualización de los servicios para su cat"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentos de la memoria democrática valen"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-43",
+      "Artículo 43. Informe anual de seguimiento."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-46",
+      "Artículo 46. Funciones del Instituto Valenciano de la M"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
     ]
   ],
   "valencianidad": [
@@ -44373,6 +44457,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Procedimiento de calificación de los proyec"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "valldigna": [
@@ -45645,6 +45735,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "vacacional": [
@@ -46641,6 +46737,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-31",
+      "Artículo 31. Observatorio de la Muerte Digna."
     ]
   ],
   "valuable": [
@@ -54377,6 +54479,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-14",
       "Artículo 14. Establecimientos de venta y de cría con fi"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-13",
+      "Artículo 13. Controles sanitarios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-15",
+      "Artículo 15. Registro de Animales de Compañía de la Reg"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variados": [
@@ -55083,6 +55203,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-93",
       "Artículo 93. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de asistencia y rendimientos."
     ]
   ],
   "vales": [
@@ -55867,6 +55993,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-13",
+      "Artículo 13. Controles sanitarios."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "varsovia": [
@@ -57377,6 +57521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-23",
       "Artículo 23. Modalidades."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-26",
+      "Artículo 26. Instrumentos de consulta popular."
     ]
   ],
   "varada": [
@@ -57607,6 +57757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-63",
       "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "validen": [
@@ -57917,6 +58073,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, denominación y sede."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "valoran": [
@@ -58543,6 +58711,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-51",
+      "Artículo 51. Rodaje de obras cinematográficas y audiovi"
     ]
   ],
   "varia": [
@@ -59465,6 +59639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "valverde": [
@@ -60497,6 +60677,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-182",
       "Artículo 182. Consejo de Infancia y Adolescencia de la "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "vab": [
@@ -60537,6 +60723,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "valorables": [
@@ -60995,6 +61187,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
     ]
   ],
   "vaga": [
@@ -61921,6 +62119,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-43",
       "Artículo 43. Medidas para atender a las mujeres inmigra"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "vasca": [
@@ -64269,6 +64473,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-555-8",
       "Artículo 555-8. Medianería de vallado."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-10",
+      "Artículo 10. Temporalidad."
     ]
   ],
   "valdecanas": [
@@ -64799,6 +65009,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción de los animales domésticos abando"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "vacunado": [
@@ -65277,6 +65499,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title6",
+      "art-25",
+      "Artículo 25. Órganos de participación del voluntariado."
     ]
   ],
   "valorem": [
@@ -65387,6 +65615,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "vaciando": [
@@ -66751,6 +67009,132 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-6",
+      "Artículo 6. Institut Valencià de la Joventut."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos directivos del Ivaj."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-9",
+      "Artículo 9. Presidencia."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Rector."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-11",
+      "Artículo 11. Dirección General."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-12",
+      "Artículo 12. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-13",
+      "Artículo 13. Personal al servicio del Institut Valencià"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-15",
+      "Artículo 15. Actos que ponen fin a la vía administrativ"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-33",
+      "Artículo 33. Elaboración, ejecución y seguimiento de la"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-43",
+      "Artículo 43. Xarxa Valenciana d’Informació i Animació J"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-44",
+      "Artículo 44. Xarxa Valenciana d’Oci Educatiu."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-45",
+      "Artículo 45. Xarxa Valenciana d’Albergs Juvenils."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-46",
+      "Artículo 46. Escuelas de animación juvenil."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-48",
+      "Artículo 48. Servicio de Asesoramiento y Recursos Técni"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-50",
+      "Artículo 50. Habilitación de inspectores."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-54",
+      "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-59",
+      "Artículo 59. Competencias sancionadoras."
     ]
   ],
   "valorizaran": [
@@ -67801,6 +68185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "valladas": [
@@ -67925,6 +68315,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
     ]
   ],
   "varadura": [

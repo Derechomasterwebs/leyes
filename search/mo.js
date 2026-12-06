@@ -12087,6 +12087,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-59",
       "Artículo 59. Informes y dictámenes preceptivos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-48",
+      "Artículo 48. Iniciativa para las consultas participativ"
     ]
   ],
   "motivo": [
@@ -21761,6 +21767,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. De los principios informadores."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-31",
+      "Artículo 31. Observatorio de la Muerte Digna."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
     ]
   ],
   "monitorizacion": [
@@ -30971,6 +30989,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-92-bis",
       "Artículo 92 bis. El control previo de determinadas oper"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title5",
+      "art-24",
+      "Artículo 24. Contrato Programa de las organizaciones de"
     ]
   ],
   "motivaron": [
@@ -33983,6 +34007,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Acceso al Registro y obtención de certific"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "motivadoras": [
@@ -36947,6 +36977,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de la Presidencia."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-18",
+      "Artículo 18. Atribuciones de la Presidencia, Vicepresid"
     ]
   ],
   "motivar": [
@@ -39491,6 +39527,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-149",
       "Artículo 149. Infracciones en el transporte marítimo."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-45",
+      "Artículo 45. Infracciones leves."
     ]
   ],
   "montante": [
@@ -42179,6 +42227,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "motivarlo": [
@@ -44947,6 +45001,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-97",
       "Artículo 97. Generalidades."
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones del Pleno de los Consejos Territ"
     ]
   ],
   "monumental": [
@@ -45249,6 +45315,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido de la declaración."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-25",
+      "Artículo 25. Patrimonio cultural."
     ]
   ],
   "montana": [
@@ -50807,6 +50879,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
     ]
   ],
   "modifiquen": [
@@ -54447,6 +54525,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-11",
       "Artículo 11. Publicidad de los contratos públicos de la"
+    ],
+    [
+      "BOE-A-2018-10581",
+      "title2",
+      "art-12",
+      "Artículo 12. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-14",
+      "Artículo 14. Accesibilidad en los espacios urbanos de u"
     ]
   ],
   "movilizarlo": [
@@ -56473,6 +56563,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación de la responsabilidad social. L"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-93",
+      "Artículo 93. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-51",
+      "Artículo 51. Facultades de inspección."
     ]
   ],
   "montadas": [
@@ -64797,6 +64899,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-35",
       "Artículo 35. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "modificase": [
@@ -66285,6 +66393,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-42",
       "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title3",
+      "art-20",
+      "Artículo 20. Distinciones honoríficas."
     ]
   ],
   "monitores": [
@@ -66521,6 +66635,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-14",
+      "Artículo 14. Definición y contenidos de los programas."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-46",
+      "Artículo 46. Escuelas de animación juvenil."
     ]
   ],
   "monitor": [
@@ -66925,6 +67069,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-77",
       "Artículo 77. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-18",
+      "Artículo 18. Diplomas de Federaciones Deportivas."
     ]
   ],
   "monitoras": [
@@ -67017,6 +67191,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-27",
       "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-34",
+      "Artículo 34. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-41",
+      "Artículo 41. Profesionales de juventud."
     ]
   ],
   "monitora": [
@@ -67181,6 +67373,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Declaración responsable y protección de me"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-5",
+      "Artículo 5. Profesiones reguladas en el ámbito del depo"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-6",
+      "Artículo 6. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-7",
+      "Artículo 7. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-18",
+      "Artículo 18. Diplomas de Federaciones Deportivas."
     ]
   ],
   "montreal": [
@@ -67991,6 +68213,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-40",
       "Artículo 40. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "motivaciones": [
@@ -68281,6 +68509,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Colectivos de atención específica."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-18",
+      "Artículo 18. Definición y ámbito."
     ]
   ],
   "mojones": [
@@ -69037,6 +69271,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de ayudas, medidas y reconocimientos"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "motivaba": [
@@ -71417,6 +71657,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-6",
+      "Artículo 6. Características del sistema de apoyos."
     ]
   ],
   "modernizar": [
@@ -73279,6 +73525,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen tarifario del transporte público."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-49",
+      "Artículo 49 Promoción de nuevos públicos."
     ]
   ],
   "morbilidad": [
@@ -81665,6 +81923,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-75",
       "Artículo 75. Funciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones."
     ]
   ],
   "modelizacion": [
@@ -83253,6 +83517,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes con respecto a la asistencia sanit"
     ]
   ],
   "modifico": [
@@ -84007,6 +84277,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "molido": [
@@ -84301,6 +84577,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-32",
       "Artículo 32. Sistema de vigilancia."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-46",
+      "Artículo 46. Revisión de las concesiones."
     ]
   ],
   "motivare": [
@@ -84717,6 +84999,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "morro": [
@@ -84791,6 +85079,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "montados": [
@@ -86317,6 +86611,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-131",
       "Artículo 131. Elección del sistema."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "modicos": [
@@ -87635,6 +87935,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
     ]
   ],
   "monomarental": [
@@ -89525,6 +89831,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-30",
       "Artículo 30. Superficie útil de exposición y venta al p"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "motorizado": [
@@ -90289,6 +90601,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-46-bis",
       "Artículo 46 bis. Prestación económica a los hijos e hij"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
     ]
   ],
   "molturan": [
@@ -92573,6 +92891,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-16",
+      "Artículo 16. Eficacia de los procesos de participación "
     ]
   ],
   "molturar": [
@@ -95010,6 +95334,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
@@ -97525,6 +97855,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "movilizan": [
@@ -97675,6 +98011,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
     ]
   ],
   "monometildiclorodifenilmetano": [
@@ -97987,6 +98329,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito del aprendizaje en emprendimiento."
     ]
   ],
   "mortajas": [
@@ -98035,6 +98383,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-17",
+      "Artículo 17. Condiciones higiénico-sanitarias de los pe"
     ]
   ],
   "monetarizadas": [
@@ -98635,6 +98989,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el empleo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-39",
+      "Artículo 39. La igualdad laboral en el sector privado y"
     ]
   ],
   "mostrencos": [
@@ -98867,6 +99227,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad y obligaciones de las pers"
     ]
   ],
   "motobomba": [
@@ -98883,6 +99249,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-56",
       "Artículo 56. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-49",
+      "Artículo 49. Publicidad de las sanciones."
     ]
   ],
   "molestando": [
@@ -99131,6 +99503,14 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. De la provisión de alimentación."
+    ]
+  ],
+  "montaneses": [
+    [
+      "BOE-A-2018-7515",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

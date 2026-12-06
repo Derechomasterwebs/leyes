@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["pn"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas beneficiarias y devengo."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación: alcance y procedimiento."
     ]
   ]
 };

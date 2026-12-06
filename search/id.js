@@ -15111,6 +15111,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Derechos derivados del reconocimiento de as"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "identificarse": [
@@ -19567,6 +19579,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-43",
       "Artículo 43. Deberes de las personas voluntarias."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title5",
+      "art-22",
+      "Artículo 22. Titular y conductor."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title4",
+      "art-27",
+      "Artículo 27. Normas generales."
     ]
   ],
   "idoneo": [
@@ -20699,6 +20729,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-5",
+      "Artículo 5. Derecho a un trato digno."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title2",
+      "art-9",
+      "Artículo 9. Las personas destinatarias de la acción vol"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos y deberes de las entidades de vol"
     ]
   ],
   "idae": [
@@ -23767,6 +23821,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-17",
       "Artículo 17. Protección del derecho al trabajo."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "idiomas": [
@@ -24947,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de sensibilización, información, "
     ]
   ],
   "identidades": [
@@ -25381,6 +25447,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-9",
       "Artículo 9. Enfoque de derechos en la intervención del "
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes y contenidos educativos."
     ]
   ],
   "identificadores": [
@@ -26465,6 +26543,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-12",
+      "Artículo 12. Identificación de los animales de compañía"
     ]
   ],
   "identificables": [
@@ -27067,6 +27163,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-9",
       "Artículo 9. Procesos electorales, consultas y referéndu"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-11",
+      "Artículo 11. Período electoral."
     ]
   ],
   "ida": [
@@ -29277,6 +29379,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "identificandose": [
@@ -30225,6 +30339,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-58",
       "Artículo 58. Instalaciones deportivas de interés autonó"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title4",
+      "art-16",
+      "Artículo 16. Acciones de fomento de la formación profes"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
     ]
   ],
   "ideales": [
@@ -30275,6 +30401,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-74",
       "Artículo 74. Procedimiento negociado."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-3",
+      "Artículo 3. Características de la Casas de Cantabria."
     ]
   ],
   "identifican": [
@@ -30877,6 +31009,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-92",
       "Artículo 92. Objetivos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-25",
+      "Artículo 25. Obligaciones derivadas de la inscripción."
     ]
   ],
   "identification": [
@@ -31369,6 +31507,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-33",
       "Artículo 33. Las personas destinatarias de la acción vo"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title2",
+      "art-9",
+      "Artículo 9. Las personas destinatarias de la acción vol"
     ]
   ],
   "ideologia": [
@@ -32025,6 +32169,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-53",
+      "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-13",
+      "Artículo 13. Derechos."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes."
     ]
   ],
   "identificarlas": [
@@ -32605,6 +32773,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-9",
+      "Artículo 9. Protocolos de actuación para las localizaci"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title3",
+      "art-13",
+      "Artículo 13. Protocolo de puesta en conocimientopor ind"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-16",
+      "Artículo 16. Identificación de los perros de asistencia"
     ]
   ],
   "idem": [
@@ -32679,6 +32871,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-67",
       "Artículo 67. Non bis in idem."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-48",
+      "Artículo 48. Caducidad del procedimiento sancionador."
     ]
   ],
   "ido": [
@@ -32909,6 +33107,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-19",
       "Artículo 19. Destinatarios de reparación y reconocimien"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "ideduero": [
@@ -33085,6 +33289,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento del asociacionismo juvenil."
     ]
   ],
   "idiosincrasia": [
@@ -33159,6 +33369,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "identificaron": [
@@ -33459,6 +33675,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-67",
       "Artículo 67. Garantías de uso para todas las personas."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
     ]
   ],
   "identifi": [
@@ -33711,6 +33933,38 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-20",
       "Artículo 20. Planes y contenidos educativos."
+    ]
+  ],
+  "identi": [
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-9",
+      "Artículo 9. Confidencialidad y respeto a la privacidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-23",
+      "Artículo 23. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ]
 };

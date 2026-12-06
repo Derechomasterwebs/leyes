@@ -6849,6 +6849,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-47",
       "Artículo 47. Recursos económicos."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-14",
+      "Artículo 14. Deberes."
     ]
   ],
   "sector": [
@@ -39151,6 +39157,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimientos negociados."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-7",
+      "Artículo 7. Reconocimiento de asturianía."
     ]
   ],
   "separar": [
@@ -39969,6 +39981,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-124",
       "Artículo 124. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización."
     ]
   ],
   "semana": [
@@ -48133,6 +48151,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-104",
       "Artículo 104. Planes de formación."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
     ]
   ],
   "series": [
@@ -49643,6 +49667,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
     ]
   ],
   "secundarias": [
@@ -53601,6 +53631,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-23",
       "Artículo 23. Oferta del sistema integrado de aprendizaj"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-29",
+      "Artículo 29. Instituto de Formación Integral en Segurid"
     ]
   ],
   "sexta": [
@@ -61733,6 +61769,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades de igualdad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-16",
+      "Artículo 16. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-35",
+      "Artículo 35. Igualdad de oportunidades en la enseñanza "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad en el trabajo."
     ]
   ],
   "separadamente": [
@@ -75173,6 +75233,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Incorporación de cláusulas de responsabili"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title2",
+      "art-11",
+      "Artículo 11. El escudo de Aragón."
     ]
   ],
   "sello": [
@@ -85801,6 +85867,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-19",
       "Artículo 19. Los derechos y deberes de las personas dep"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
     ]
   ],
   "separase": [
@@ -86015,6 +86087,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-2",
       "Artículo 2. El presidente o presidenta de Canarias."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "servido": [
@@ -87613,6 +87691,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-71",
       "Artículo 71. Aparcamientos."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-16",
+      "Artículo 16. Aparcamientos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ],
   "senalizada": [
@@ -92327,6 +92417,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-43",
       "Artículo 43. Contratación, características y conducción"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de la actuación de los"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-6",
+      "Artículo 6. La Administración de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de los entes locales de Aragón."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso integrador y no sexista del lenguaje y"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
     ]
   ],
   "selectivos": [
@@ -96855,6 +96981,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-16",
       "Artículo 16. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-21",
+      "Artículo 21. Prestación psicológica inmediata y por sec"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-4",
+      "Artículo 4. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestaciones sociales."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-11",
+      "Artículo 11. Acceso a instalaciones juveniles."
     ]
   ],
   "sensorial": [
@@ -98485,6 +98635,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-84",
       "Artículo 84. Fondo de Educación y Promoción."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "senalaran": [
@@ -99207,6 +99375,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-155",
       "Artículo 155. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-32",
+      "Artículo 32. Paradas."
     ]
   ],
   "serian": [
@@ -101699,6 +101873,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-38",
       "Artículo 38. Trenes y autobuses turísticos."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimiento."
     ]
   ],
   "segregada": [
@@ -105487,6 +105667,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-63",
       "Artículo 63. Funciones y composición."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización."
     ]
   ],
   "senalamiento": [
@@ -108061,6 +108247,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-42",
+      "Artículo 42. Procedimientos de pública concurrencia."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "seleccionara": [
@@ -112905,6 +113103,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title3",
+      "art-9",
+      "Artículo 9. Indemnizaciones por daños físicos o psíquic"
     ]
   ],
   "servirles": [
@@ -118767,6 +118971,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-13",
       "Artículo 13. Documento justificativo de la contratación"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "selladas": [
@@ -124149,6 +124359,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-135",
       "Artículo 135. Vías específicas para ciclistas."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-29",
+      "Artículo 29. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-8",
+      "Artículo 8. Circulación por espacios públicos."
     ]
   ],
   "sendos": [
@@ -126383,6 +126611,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-85",
       "Artículo 85. Definición y ubicación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "senorios": [
@@ -128177,6 +128411,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-10",
+      "Artículo 10. Aplicación de las posibles diferencias ent"
     ]
   ],
   "selvicultura": [
@@ -129931,6 +130171,72 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-10",
       "Artículo 10. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-31",
+      "Artículo 31. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-35",
+      "Artículo 35. Igualdad de oportunidades en la enseñanza "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-40",
+      "Artículo 40. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-74",
+      "Artículo 74. Actividad física y deportes."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-34",
+      "Artículo 34. Obras excluidas."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "selecciones": [
@@ -130447,6 +130753,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
     ]
   ],
   "sedentarismo": [
@@ -131151,6 +131463,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-36",
       "Artículo 36. Acceso y disfrute de la naturaleza y de la"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
     ]
   ],
   "securities": [
@@ -131545,6 +131863,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-20",
+      "Artículo 20. Segmentos de valor añadido."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title5",
+      "art-28",
+      "Artículo 28. Estructura."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title5",
+      "art-31",
+      "Artículo 31. Producción estadística."
     ]
   ],
   "sepa": [
@@ -134731,6 +135073,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
     ]
   ],
   "secundariamente": [
@@ -135949,6 +136297,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title9",
       "art-51",
       "Artículo 51. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "serias": [
@@ -137919,6 +138273,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-14",
+      "Artículo 14. Finalidad: consecuencias y efectos."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación: alcance y procedimiento."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimientos de comunicación."
     ]
   ],
   "severo": [
@@ -138203,6 +138575,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación: alcance y procedimiento."
     ]
   ],
   "semiconductores": [
@@ -140337,6 +140715,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-12",
       "Artículo 12. Sacrificio y eutanasia."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-17",
+      "Artículo 17. Eutanasia de los animales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-15",
+      "Artículo 15. Eutanasia."
     ]
   ],
   "sestra": [
@@ -140563,6 +140971,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "seleccionador": [
@@ -141503,6 +141917,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sepe": [
@@ -141901,6 +142321,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "seriado": [
@@ -143097,6 +143523,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-23",
+      "Artículo 23. Fines y funciones del Consell de la Jovent"
     ]
   ],
   "semipresenciales": [
@@ -143813,6 +144251,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-52",
       "Artículo 52. Principios generales de la presencia del s"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-11",
+      "Artículo 11. Estrategia andaluza para el impulso de la "
     ]
   ],
   "semiperiodos": [
@@ -144091,6 +144535,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-38",
       "Artículo 38. Documentación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-26",
+      "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title9",
+      "art-37",
+      "Artículo 37. Deporte, ocio y tiempo libre."
     ]
   ],
   "separaciones": [
@@ -146453,6 +146921,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-69",
       "Artículo 69. Funciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-17",
+      "Artículo 17. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-11",
+      "Artículo 11. Funciones."
     ]
   ],
   "semirremolque": [
@@ -147425,6 +147905,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-24",
       "Artículo 24. Bien inmueble inventariado."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "septimos": [
@@ -149187,6 +149673,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
     ]
   ],
   "sestao": [
@@ -149427,6 +149919,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
     ]
   ],
   "senaladamente": [
@@ -149941,6 +150439,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-63",
       "Artículo 63. Deberes de los centros y profesionales san"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
     ]
   ],
   "secuenciacion": [
@@ -150267,6 +150771,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-13",
       "Artículo 13. Modificaciones de trazado."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-26",
+      "Artículo 26. Reserva de espacios."
     ]
   ],
   "semen": [
@@ -151063,6 +151573,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-67",
       "Artículo 67. Rampas para el acceso diario de embarcacio"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-35",
+      "Artículo 35. Medidas de acción positiva en el transport"
     ]
   ],
   "semiautomatico": [
@@ -151561,6 +152077,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-68",
       "Artículo 68. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-13",
+      "Artículo 13. Símbolo Internacional de Accesibilidad."
     ]
   ],
   "secaderos": [
@@ -153935,6 +154457,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-10",
+      "Artículo 10. Definición."
     ]
   ],
   "sesgada": [
@@ -154159,6 +154687,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "secuenciacio": [
@@ -155421,6 +155955,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-13",
+      "Artículo 13. Cualificación necesaria para el ejercicio "
     ]
   ],
   "semiequipadas": [
@@ -157357,6 +157897,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "sensorica": [
@@ -157557,6 +158103,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-74",
       "Artículo 74. Procedimiento negociado."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-8",
+      "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
     ]
   ],
   "selectoras": [
@@ -161075,6 +161627,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la acción pública en materia"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-22",
+      "Artículo 22. Actuaciones en materia de transexualidad e"
     ]
   ],
   "sesiores": [
@@ -161379,6 +161937,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-162",
       "Artículo 162. Principios que rigen en la ejecución de l"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-5",
+      "Artículo 5. Valores y principios de la acción voluntari"
     ]
   ],
   "senia": [
@@ -161741,6 +162305,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-37",
       "Artículo 37. Documentación en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación de la Ley 14/2010, de 16 de di"
     ]
   ],
   "separarla": [
@@ -162365,6 +162935,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-33",
       "Artículo 33. Limitaciones a la publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibiciones y limitaciones generales."
     ]
   ],
   "semimoviles": [
@@ -162897,6 +163473,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-9",
+      "Artículo 9. Órganos directivos unipersonales. Director "
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal directivo dependiente de la Direc"
     ]
   ],
   "sexteo": [
@@ -163783,6 +164371,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-22",
       "Artículo 22. Presupuestos participativos de las entidad"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de presupuestos participativos de"
     ]
   ],
   "separandolo": [
@@ -164531,6 +165125,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Pliegos de recogida de firmas."
+    ]
+  ],
+  "sensacionalismo": [
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-83",
+      "Artículo 83. Imagen de las mujeres y hombres."
+    ]
+  ],
+  "seeway": [
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ]
 };

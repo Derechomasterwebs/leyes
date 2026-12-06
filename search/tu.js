@@ -6633,6 +6633,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-172",
       "Artículo 172. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento del emprendimiento."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-29",
+      "Artículo 29. Instituto de Formación Integral en Segurid"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-5",
+      "Artículo 5. Servicios de apoyo y consolidación del empr"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-6",
+      "Artículo 6. Instrumentos."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-7",
+      "Artículo 7. Entidades."
     ]
   ],
   "tutorizado": [
@@ -7429,6 +7459,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-172",
       "Artículo 172. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "tutora": [
@@ -16703,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la identidad."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-58",
+      "Artículo 58. Procedimiento."
     ]
   ],
   "tudela": [
@@ -17355,6 +17397,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-35",
+      "Artículo 35. Protección de las personas trans mayores, "
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido material del Servicio."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 3/2016, de 5 de may"
     ]
   ],
   "turistico": [
@@ -20935,6 +21001,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title10",
       "art-61",
       "Artículo 61. Apoyo en el proceso de toma de decisiones."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades de orientación y apoyo."
     ]
   ],
   "tuteladas": [
@@ -23601,6 +23673,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title12",
       "art-138",
       "Artículo 138. Régimen sancionador en el transporte por "
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "turba": [
@@ -24083,6 +24161,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-49",
       "Artículo 49. Modificación de las condiciones de prestac"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "tutelante": [
@@ -25183,6 +25267,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-35",
       "Artículo 35. Principio de coeducación, planes y conteni"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title4",
+      "art-11",
+      "Artículo 11. Consolidación del sistema de préstamo."
     ]
   ],
   "tutoras": [
@@ -25965,6 +26055,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-18",
+      "Artículo 18. Limitaciones al acceso de la infancia y ad"
     ]
   ],
   "turbinacion": [
@@ -28537,6 +28645,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-22",
       "Artículo 22. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "tutoriales": [
@@ -29143,6 +29257,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "tumores": [
@@ -29169,6 +29289,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-106",
       "Artículo 106. Reducciones y adaptaciones de la jornada "
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
     ]
   ],
   "tubular": [
@@ -29309,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-27",
       "Artículo 27. Fase de información."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title4",
+      "art-8",
+      "Artículo 8. Acogimiento familiar de menores."
     ]
   ],
   "tui": [

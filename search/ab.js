@@ -337,6 +337,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "abanderamiento": [
@@ -7757,6 +7763,42 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-24",
+      "Artículo 24. Animales abandonados y extraviados."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-23",
+      "Artículo 23. Abandono de animales domésticos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-24",
+      "Artículo 24. Adopción de los animales domésticos abando"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-25",
+      "Artículo 25. Acogida temporal de animales domésticos."
     ]
   ],
   "abandono": [
@@ -9291,6 +9333,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ],
   "abusiva": [
@@ -10109,6 +10157,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-48",
       "Artículo 48. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-15",
+      "Artículo 15. Relaciones con la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas trans menores de edad."
     ]
   ],
   "abono": [
@@ -14179,6 +14251,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-10",
       "Artículo 10. Objetivos y prioridades."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos."
     ]
   ],
   "abandona": [
@@ -22613,6 +22691,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-69",
       "Artículo 69. Libertad de contratación, servicios mínimo"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-33",
+      "Artículo 33. Servicios sociales."
     ]
   ],
   "abarca": [
@@ -23497,6 +23581,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Alcance cronológico del término memoria his"
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-25",
+      "Artículo 25. Prestación en el ámbito de la formación as"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-17",
+      "Artículo 17. Documentos de la memoria democrática valen"
     ]
   ],
   "abstenerse": [
@@ -26007,6 +26109,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-34",
       "Artículo 34. Sistema de alerta para la detección tempra"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
     ]
   ],
   "abonada": [
@@ -28263,6 +28371,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-9",
       "Artículo 9. Denominación social."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación social."
     ]
   ],
   "absorbido": [
@@ -30449,6 +30563,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-197",
       "Artículo 197. Normas comunes a las uniones, federacione"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
     ]
   ],
   "abiotica": [
@@ -34801,6 +34921,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-66",
       "Artículo 66. Transportes a la demanda."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title6",
+      "art-30",
+      "Artículo 30. Apoyo y protección en situación de especia"
     ]
   ],
   "absorbidas": [
@@ -38047,6 +38179,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-73",
       "Artículo 73. Liquidación y reembolso de las aportacione"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-46",
+      "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title3",
+      "art-17",
+      "Artículo 17. Procedimientos de comunicación."
     ]
   ],
   "abstractas": [
@@ -39747,6 +39891,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-47",
       "Artículo 47. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-26",
+      "Artículo 26. Asamblea de las personas y entidades socia"
     ]
   ],
   "abandonados": [
@@ -42717,6 +42867,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-70",
       "Artículo 70. Código ético."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
     ]
   ],
   "absolucion": [
@@ -46857,6 +47019,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-31",
+      "Artículo 31. Comercio, ferias y mercados."
     ]
   ],
   "abona": [
@@ -48291,6 +48459,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Los programas de acción voluntaria."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-8",
+      "Artículo 8. De los programas de voluntariado."
     ]
   ],
   "abreviados": [
@@ -50545,6 +50719,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "abastecimientos": [
@@ -51469,6 +51649,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-19",
+      "Artículo 19. Clases de prestaciones asistenciales."
     ]
   ],
   "abogadas": [
@@ -52821,6 +53007,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-23",
       "Artículo 23. La nulidad de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-18",
+      "Artículo 18. Definición y ámbito."
     ]
   ],
   "abastecerse": [
@@ -54255,6 +54447,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title8",
       "art-63",
       "Artículo 63. Deberes en el acceso y uso de los servicio"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
     ]
   ],
   "abanico": [
@@ -55629,6 +55827,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-62",
+      "Artículo 62. Políticas de salud."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-34",
+      "Artículo 34. Igualdad de género y protección de la muje"
     ]
   ],
   "abriran": [
@@ -55903,6 +56113,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-21",
       "Artículo 21. La Comisión de Ordenación de los Recursos "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-33",
+      "Artículo 33. Administración regional."
     ]
   ],
   "aborden": [
@@ -56235,6 +56457,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-29",
       "Artículo 29. Participación de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-20",
+      "Artículo 20. Guías de recomendaciones."
     ]
   ],
   "abastecer": [
@@ -58929,6 +59163,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-125",
       "Artículo 125. Captación y apoyo a familias acogedoras."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-27",
+      "Artículo 27. Centros de recogida y refugio. Actuaciones"
     ]
   ],
   "abanderen": [
@@ -59989,6 +60229,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "abordado": [
@@ -60077,6 +60323,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "abstracto": [
@@ -62869,6 +63121,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "absorberse": [
@@ -63851,6 +64109,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-11",
+      "Artículo 11. Transporte de los animales de compañía."
     ]
   ],
   "abribuidas": [
@@ -64229,6 +64499,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-36",
       "Artículo 36. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de sensibilización, información, "
     ]
   ],
   "abades": [
@@ -64245,6 +64521,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ]
 };

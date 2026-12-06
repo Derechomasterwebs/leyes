@@ -6359,6 +6359,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "documentos": [
@@ -15669,6 +15675,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-136",
       "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2018-1751",
+      "title2",
+      "art-9",
+      "Artículo 9. Planes de ahorro y eficiencia energética: f"
     ]
   ],
   "doctorado": [
@@ -25119,6 +25131,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-7",
+      "Artículo 7. Tenencia y transporte. Condiciones de biene"
     ]
   ],
   "dotados": [
@@ -28747,6 +28765,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al tratamiento del dolor y cualqui"
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title3",
+      "art-16",
+      "Artículo 16 Comisiones Técnicas Consultivas."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "domestico": [
@@ -32135,6 +32201,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-81",
       "Artículo 81. Aplicación de excedentes y beneficios."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-7",
+      "Artículo 7. Potestad de autoorganización."
     ]
   ],
   "documentar": [
@@ -35067,6 +35139,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-20",
+      "Artículo 20. Limitación horaria."
     ]
   ],
   "domiciliada": [
@@ -35903,6 +35981,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-48",
       "Artículo 48. Contratación previa y supuestos especiales"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-10",
+      "Artículo 10. Prestaciones a favor de las Casas de Canta"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-37",
+      "Artículo 37. Inicio de los servicios interurbanos de ta"
     ]
   ],
   "documentaran": [
@@ -41421,6 +41511,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
     ]
   ],
   "dolosa": [
@@ -42191,6 +42287,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dotandola": [
@@ -43273,6 +43375,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-49",
       "Artículo 49. Régimen Económico del Consejo de Cámaras O"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-25",
+      "Artículo 25. Financiación del Consell de la Joventut de"
     ]
   ],
   "documenten": [
@@ -46407,6 +46515,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-10",
       "Artículo 10. Concepto."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title3",
+      "art-11",
+      "Artículo 11. De las personas voluntarias."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "domicilios": [
@@ -50043,6 +50163,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-95",
       "Artículo 95. Innovación y tecnología en el medio rural "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-35",
+      "Artículo 35. Igualdad de oportunidades en la enseñanza "
     ]
   ],
   "doctores": [
@@ -54289,6 +54415,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-65",
       "Artículo 65. Infracciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-37",
+      "Artículo 37. Infracciones muy graves."
     ]
   ],
   "documentandose": [
@@ -56453,6 +56585,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10. Sensibilización."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-56",
+      "Artículo 56. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-59",
+      "Artículo 59. Conciliación en la función pública."
     ]
   ],
   "donantes": [
@@ -58971,6 +59121,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-5",
+      "Artículo 5. Integrantes obligatorias de las entidades d"
     ]
   ],
   "doctoradas": [
@@ -59173,6 +59335,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-16",
+      "Artículo 16. Destino de los fondos y reservas."
     ]
   ],
   "dotacional": [
@@ -63047,6 +63215,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
     ]
   ],
   "dozava": [
@@ -63807,6 +63981,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-45",
       "Artículo 45. Autorizaciones interurbanas sin licencia u"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-7",
+      "Artículo 7. Títulos habilitantes."
     ]
   ],
   "dobladas": [
@@ -63877,6 +64057,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title14",
       "art-142",
       "Artículo 142. Conservación y mejora del hábitat."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "doblada": [
@@ -64127,6 +64319,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-33",
       "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-49",
+      "Artículo 49. Autorizaciones."
     ]
   ],
   "dolores": [
@@ -64271,6 +64469,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Deberes."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title4",
+      "art-17",
+      "Artículo 17. Derechos y deberes de las entidades de vol"
     ]
   ],
   "domiciliarla": [
@@ -68153,6 +68357,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "dose": [
@@ -68219,6 +68429,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title11",
       "art-186",
       "Artículo 186. Mesas de negociación."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-11",
+      "Artículo 11. Período electoral."
     ]
   ],
   "domiciliara": [
@@ -68413,6 +68629,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-22",
       "Artículo 22. Extinción de la unidad de vinculación form"
+    ]
+  ],
+  "dogo": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "dobermann": [
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ]
 };

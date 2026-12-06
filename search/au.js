@@ -22393,6 +22393,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Encomienda de gestión o delegación de comp"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-7",
+      "Artículo 7. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title5",
+      "art-64",
+      "Artículo 64. Participación ciudadana en las Administrac"
     ]
   ],
   "autoempleo": [
@@ -23157,6 +23169,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Iniciativas innovadoras de carácter socioe"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-40",
+      "Artículo 40. Igualdad de oportunidades en el acceso al "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-43",
+      "Artículo 43. Fomento del emprendimiento."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-44",
+      "Artículo 44. Calidad en el empleo y el autoempleo."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-26",
+      "Artículo 26. Prestación en materia de empleo."
+    ],
+    [
+      "BOE-A-2018-987",
+      "title2",
+      "art-6",
+      "Artículo 6. Áreas y líneas de actuación para la promoci"
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-13",
+      "Artículo 13. Acceso al empleo."
     ]
   ],
   "autonomicos": [
@@ -29105,6 +29153,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-4",
+      "Artículo 4. Reconocimiento de las Casas de Cantabria."
     ]
   ],
   "autos": [
@@ -34567,6 +34621,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-28",
       "Artículo 28. Contratos de tracto continuado."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-18",
+      "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-20",
+      "Artículo 20. Incorporación de innovaciones tecnológicas"
     ]
   ],
   "audiovisual": [
@@ -36185,6 +36251,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Autenticación de las firmas."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title6",
+      "art-65",
+      "Artículo 65. Sistema público de participación digital."
     ]
   ],
   "aulas": [
@@ -38237,6 +38309,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-21",
       "Artículo 21. Acciones de formación, divulgación, inform"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-31",
+      "Artículo 31. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones de sensibilización, información, "
     ]
   ],
   "automaticas": [
@@ -38701,6 +38785,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-48",
       "Artículo 48. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-17",
+      "Artículo 17. Suministro de bebidas alcohólicas en máqui"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "auxiliar": [
@@ -40205,6 +40307,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Indemnizaciones por gastos y sanciones por"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea de ratificación."
     ]
   ],
   "ausentarse": [
@@ -41331,6 +41439,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-50",
       "Artículo 50. Racionalización de los procedimientos."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title3",
+      "art-15",
+      "Artículo 15. Conservación de los datos generados por la"
     ]
   ],
   "automaticamente": [
@@ -47211,6 +47325,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-149",
       "Artículo 149. Especialidades de la inspección en patrim"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-21",
+      "Artículo 21. Control de asistencia y rendimientos."
     ]
   ],
   "autobuses": [
@@ -47999,6 +48119,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title11",
       "art-136",
       "Artículo 136. Estacionamiento de bicicletas."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho de acceso en los tran"
     ]
   ],
   "autentico": [
@@ -48325,6 +48457,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-52",
       "Artículo 52. Publicidad de las normas."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "autentican": [
@@ -49751,6 +49895,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title3",
+      "art-16",
+      "Artículo 16. El Justicia de Aragón."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-49",
+      "Artículo 49. El Consejo Rector."
     ]
   ],
   "auditors": [
@@ -54163,6 +54319,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-185",
       "Artículo 185. Infracciones."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-17",
+      "Artículo 17. Depósito y auditoría de las cuentas anuale"
     ]
   ],
   "automoviles": [
@@ -57033,6 +57195,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-27",
       "Artículo 27. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-100",
+      "Artículo 100. Graduación de las sanciones."
     ]
   ],
   "autores": [
@@ -60541,6 +60709,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-15",
       "Artículo 15. Grabación de Plenos."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-21",
+      "Artículo 21. Tipos de reuniones del Consejo de Casas de"
     ]
   ],
   "autoliquidaciones": [
@@ -61701,6 +61875,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-40",
       "Artículo 40. Régimen jurídico de las licencias de autot"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los transportes públicos."
     ]
   ],
   "auditorios": [
@@ -61913,6 +62099,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Acceso físico a la cultura."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "aumenten": [
@@ -62401,6 +62593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-20",
       "Artículo 20. Conducción automatizada."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-47",
+      "Artículo 47. Carnet Jove y otras credenciales."
     ]
   ],
   "autorizarla": [
@@ -64897,6 +65095,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Servicios e infraestructuras de transporte "
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "autotutela": [
@@ -68303,6 +68507,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Grandes instalaciones de ocio."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-16",
+      "Artículo 16. Animales potencialmente peligrosos."
     ]
   ],
   "autorizan": [
@@ -70073,6 +70289,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y ámbito."
     ]
   ],
   "autoliquidaran": [
@@ -71593,6 +71815,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-52",
       "Artículo 52. Accesibilidad en la comunicación, sociedad"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de accesibilidad."
     ]
   ],
   "auditora": [
@@ -76215,6 +76443,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Derechos de autor."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-75",
+      "Artículo 75. Cultura."
     ]
   ],
   "autoliquidada": [
@@ -76495,6 +76729,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-68",
       "Artículo 68. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de graduación de sanciones."
     ]
   ],
   "ausentes": [
@@ -77061,6 +77301,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-39",
       "Artículo 39. Concepto y competencias."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-21",
+      "Artículo 21. Coeficientes de participación y régimen de"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-24",
+      "Artículo 24. Funciones y régimen de funcionamiento de l"
     ]
   ],
   "autoproductores": [
@@ -78075,6 +78327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
     ]
   ],
   "austria": [
@@ -80335,6 +80593,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas contra la transfobia."
     ]
   ],
   "autoaprendizaje": [
@@ -81773,6 +82037,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-84",
+      "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-85",
+      "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-16",
+      "Artículo 16. Calificación de obras audiovisuales y su p"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title11",
+      "art-40",
+      "Artículo 40. Códigos deontológicos."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title6",
+      "art-31",
+      "Artículo 31. Medios de comunicación."
     ]
   ],
   "autoctonos": [
@@ -82189,6 +82483,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Del fomento del consumo de productos y serv"
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
     ]
   ],
   "automocion": [
@@ -82750,6 +83050,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
     ],
     [
       "BOE-A-2018-15241",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2017-13986",
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
@@ -85393,6 +85699,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación de los perros de asistencia."
     ]
   ],
   "aumentados": [
@@ -86429,6 +86747,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-94",
       "Artículo 94. Accesibilidad en los medios de comunicació"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-52",
+      "Artículo 52. Ayudas a la accesibilidad por razón de dis"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-39",
+      "Artículo 39. Medios de comunicación social."
     ]
   ],
   "audiodescritos": [
@@ -86781,6 +87111,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-56",
       "Artículo 56. Federación Aragonesa de Deportes Tradicion"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "auricular": [
@@ -87295,6 +87631,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Homenaje a la bandera de Navarra y fomento "
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "autodeterminacion": [
@@ -87609,6 +87951,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Diversidad sexual e inclusión en el deporte"
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-13",
+      "Artículo 13. Atención sanitaria a personas trans."
     ]
   ],
   "autocuidado": [
@@ -91433,6 +91787,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "autonomicamente": [
@@ -91863,6 +92223,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos culturales."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-72",
+      "Artículo 72. Responsabilidad."
     ]
   ],
   "autosostenida": [
@@ -92379,6 +92745,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-15",
+      "Artículo 15. Lugares en los que se restringe el consumo"
     ]
   ],
   "autodesplegables": [
@@ -92615,6 +92987,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title32",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
     ]
   ],
   "aunico": [
@@ -94443,6 +94821,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-18",
       "Artículo 18. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
     ]
   ],
   "autoadhesivas": [
@@ -94859,6 +95243,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-94",
       "Artículo 94. Accesibilidad en los medios de comunicació"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-39",
+      "Artículo 39. Medios de comunicación social."
     ]
   ],
   "autoayuda": [
@@ -95201,6 +95591,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "autodefinicion": [
@@ -95424,6 +95820,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
   "autoconclusiva": [
     [
       "BOE-A-2010-12709",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10996",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -95737,6 +96139,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas trans menores de edad."
     ]
   ],
   "autoapoyo": [
@@ -96433,6 +96841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-76",
       "Artículo 76. Estructuras para la innovación y mejora co"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title9",
+      "art-32",
+      "Artículo 32. Estructuras para la innovación y mejora co"
     ]
   ],
   "auroras": [
@@ -96503,6 +96917,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-86",
       "Artículo 86. Edificios de valor histórico-artístico."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-31",
+      "Artículo 31. Edificios de valor histórico-artístico."
     ]
   ],
   "auroros": [
@@ -96615,6 +97035,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "autode": [
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ]
+  ],
+  "autorreglamentacion": [
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de presupuestos participativos de"
     ]
   ]
 };

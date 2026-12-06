@@ -11365,6 +11365,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "negarse": [
@@ -24139,6 +24157,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-17",
       "Artículo 17. Audiencia e información pública y negociac"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-52",
+      "Artículo 52. Protección frente al acoso sexual y al aco"
     ]
   ],
   "negociador": [
@@ -33179,6 +33203,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
     ]
   ],
   "negar": [
@@ -33709,6 +33739,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-4",
+      "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -35415,6 +35457,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la infancia y adolescencia."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-6",
+      "Artículo 6. Personas trans menores de edad."
     ]
   ],
   "negado": [
@@ -36019,6 +36073,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-34",
       "Artículo 34. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title10",
+      "art-38",
+      "Artículo 38. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -36323,6 +36383,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title1",
+      "art-1",
+      "Artículo 1. Definiciones"
     ]
   ],
   "nervio": [
@@ -36671,6 +36737,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -38085,6 +38157,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-41",
       "Artículo 41. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-18",
+      "Artículo 18. Evaluación del impacto de género."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-67",
+      "Artículo 67. Igualdad de género y personas mayores."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-69",
+      "Artículo 69. Igualdad de género y mujer gitana."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title13",
+      "art-44",
+      "Artículo 44. Evaluación de impacto normativo sobre la i"
     ]
   ],
   "negandoles": [
@@ -42733,6 +42829,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-53",
       "Artículo 53. Apoyos a la comunicación y comprensión de "
+    ]
+  ],
+  "negarles": [
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ]
 };

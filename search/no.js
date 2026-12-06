@@ -8287,6 +8287,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-42",
       "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title3",
+      "art-13",
+      "Artículo 13. Los nodos de red especializados en la Red "
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
     ]
   ],
   "nombrara": [
@@ -13983,6 +13995,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-49",
       "Artículo 49. Infracciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "normalidad": [
@@ -14777,6 +14801,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Código deontológico."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title8",
+      "art-28",
+      "Artículo 28. El plurilingüismo en los procesos de forma"
     ]
   ],
   "notificado": [
@@ -39777,6 +39807,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-9",
+      "Artículo 9. Preparadora Física/Preparador Físico."
     ]
   ],
   "normativos": [
@@ -54553,6 +54589,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title4",
+      "art-13",
+      "Artículo 13. Subvenciones por el ejercicio de la partic"
     ]
   ],
   "notoria": [
@@ -58571,6 +58613,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-6",
       "Artículo 6. Comisión técnica de inversiones."
+    ],
+    [
+      "BOE-A-2018-1610",
+      "title4",
+      "art-22",
+      "Artículo 22. Compromisos del Código de Transparencia, É"
     ]
   ],
   "notorios": [
@@ -59897,6 +59945,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-32",
       "Artículo 32. Órganos de selección."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-40",
+      "Artículo 40. Convocatorias de pruebas selectivas."
     ]
   ],
   "nomenclator": [
@@ -60247,6 +60301,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
     ]
   ],
   "notificando": [
@@ -62499,6 +62559,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-32",
       "Artículo 32. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración general d"
     ]
   ],
   "notificante": [
@@ -63947,6 +64013,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
     ]
   ],
   "nobiliarios": [
@@ -66951,6 +67023,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los profesionales en el ej"
     ]
   ],
   "novedad": [
@@ -67250,6 +67328,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
     ],
     [
       "BOE-A-2019-366",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -68995,6 +69079,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-47",
       "Artículo 47. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-23",
+      "Artículo 23. Elección de la junta directiva."
     ]
   ],
   "novedosa": [
@@ -71031,6 +71121,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "nominado": [
@@ -71319,6 +71415,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-67",
       "Artículo 67. Non bis in idem."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-48",
+      "Artículo 48. Caducidad del procedimiento sancionador."
     ]
   ],
   "notificandolas": [
@@ -72787,6 +72889,22 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-35",
       "Artículo 35. Estructura y funcionamiento de la Comisión"
+    ]
+  ],
+  "novel": [
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "noti": [
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-51",
+      "Artículo 51. Reincidencia."
     ]
   ]
 };

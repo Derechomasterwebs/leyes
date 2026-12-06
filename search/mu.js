@@ -9675,6 +9675,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-82",
       "Artículo 82. Taxidermia."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title5",
+      "art-26",
+      "Artículo 26. Servicio de captura y recogida."
     ]
   ],
   "muladares": [
@@ -10177,6 +10183,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-8",
       "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-16",
+      "Artículo 16. Recogida y eliminación."
     ]
   ],
   "muestreo": [
@@ -13537,6 +13549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Profesión de Director Deportivo o Directora"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
     ]
   ],
   "mundial": [
@@ -27749,6 +27767,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Funciones inspectoras."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-31",
+      "Artículo 31. Principio de colaboración."
     ]
   ],
   "mutua": [
@@ -35225,6 +35249,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-49",
       "Artículo 49. Derecho a la salud y a la atención sanitar"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-18",
+      "Artículo 18. Esterilización y mutilación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "mutualismo": [
@@ -37413,6 +37449,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-212",
       "Artículo 212. Consorcios."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
     ]
   ],
   "muestra": [
@@ -40941,6 +40983,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title9",
+      "art-38",
+      "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "muface": [
@@ -47585,6 +47645,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "multiculturales": [
@@ -47639,6 +47705,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-304",
       "Artículo 304. Técnicas de cooperación territorial y loc"
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-8",
+      "Artículo 8. Ámbito del aprendizaje en emprendimiento."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
     ]
   ],
   "multilinguismo": [
@@ -53037,6 +53115,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-9",
+      "Artículo 9. Armamento y medios materiales."
     ]
   ],
   "multipunto": [
@@ -54959,6 +55043,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-8",
       "Artículo 8. Modificación de la Ley 2/2008, de 16 de jun"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
     ]
   ],
   "musicas": [
@@ -57647,6 +57737,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de actuación."
     ]
   ],
   "multirriesgo": [
@@ -58733,6 +58829,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
     ]
   ],
   "multilingue": [
@@ -59333,6 +59435,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones preventivas dentro del ámbito "
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones en el ámbito familiar."
     ]
   ],
   "musealizacio": [
@@ -60209,6 +60317,14 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ]
+  ],
+  "multifactoriales": [
+    [
+      "BOE-A-2018-10580",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones ."
     ]
   ]
 };

@@ -567,6 +567,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-12",
       "Artículo 12. Del Programa de Comunicación y Participaci"
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title7",
+      "art-32",
+      "Artículo 32. Promoción del voluntariado en los medios d"
     ]
   ],
   "rtk": [

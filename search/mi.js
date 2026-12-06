@@ -13123,6 +13123,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-37",
       "Artículo 37. Modificación de la Ley 5/2017, de 19 de oc"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title5",
+      "art-42",
+      "Artículo 42. Reconocimiento como municipio industrial e"
     ]
   ],
   "mientras": [
@@ -15981,6 +15987,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido material del Servicio."
+    ],
+    [
+      "BOE-A-2017-15289",
+      "title2",
+      "art-8",
+      "Artículo 8. Realización del Servicio."
     ]
   ],
   "migratoria": [
@@ -16259,6 +16277,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-62",
       "Artículo 62. Vigilancia y seguimiento."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title5",
+      "art-18",
+      "Artículo 18. Composición del Consejo de Comunidades Ast"
     ]
   ],
   "migratorios": [
@@ -16549,6 +16579,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "micromodulos": [
@@ -34811,6 +34847,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-29",
+      "Artículo 29. Principios de igualdad en educación."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-5",
+      "Artículo 5. Medidas encaminadas a garantizar la igualda"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
     ]
   ],
   "microfilmes": [
@@ -35509,6 +35587,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-39",
       "Artículo 39. Proyectos de gasto de subvenciones nominat"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-50",
+      "Artículo 50. Aprobación del presupuesto municipal."
     ]
   ],
   "milesimas": [
@@ -42969,6 +43053,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15. Empresas y agrupaciones empresariales inno"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-8",
+      "Artículo 8. Contratación de personas trabajadoras no so"
     ]
   ],
   "miento": [
@@ -44443,6 +44563,102 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación social."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-5",
+      "Artículo 5. Constitución."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-6",
+      "Artículo 6. Socias y socios."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones sociales de la microempresa co"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-8",
+      "Artículo 8. Contratación de personas trabajadoras no so"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-9",
+      "Artículo 9. Transmisión de la condición de persona soci"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-10",
+      "Artículo 10. Órganos de la microempresa cooperativa."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-12",
+      "Artículo 12. Órgano de administración."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-13",
+      "Artículo 13. Capital social."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-15",
+      "Artículo 15. Resultados del ejercicio."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-16",
+      "Artículo 16. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-17",
+      "Artículo 17. Depósito y auditoría de las cuentas anuale"
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-18",
+      "Artículo 18. Disolución."
     ]
   ],
   "minimizacion": [
@@ -46365,6 +46581,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-113",
       "Artículo 113. Cooperativas de consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-24",
+      "Artículo 24. Participación y representación equilibrada"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "minorando": [
@@ -49317,6 +49545,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mililitro": [
@@ -50875,6 +51109,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios Generales."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "minimice": [
@@ -52763,6 +53009,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y libertades."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
     ]
   ],
   "minimizaran": [
@@ -54209,6 +54467,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-14",
       "Artículo 14. Libro y bibliotecas."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-17",
+      "Artículo 17. Desarrollo del principio de interseccional"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-72",
+      "Artículo 72. Interculturalidad."
     ]
   ],
   "mitos": [
@@ -55727,6 +55997,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-37",
       "Artículo 37. Iniciativas innovadoras de carácter socioe"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-23",
+      "Artículo 23. Medidas de incentivo del emprendimiento in"
     ]
   ],
   "midan": [
@@ -58633,6 +58915,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Identificación."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title4",
+      "art-27",
+      "Artículo 27. Normas generales."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title4",
+      "art-28",
+      "Artículo 28. Aves de presa en cautividad."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title3",
+      "art-15",
+      "Artículo 15. Reconocimiento de la condición de perro de"
     ]
   ],
   "mimos": [
@@ -61043,6 +61349,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Ocupación y función pública."
+    ],
+    [
+      "BOE-A-2017-15290",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones de los conciertos."
     ]
   ],
   "microfilmacion": [
@@ -61827,6 +62139,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Consentimiento informado y protección de lo"
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title4",
+      "art-40",
+      "Artículo 40. Criterios de graduación de sanciones."
     ]
   ],
   "mincotur": [
@@ -64465,6 +64783,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-160",
       "Artículo 160. Denominación."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-4",
+      "Artículo 4. Denominación social."
     ]
   ],
   "minyons": [
@@ -64661,6 +64985,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-83",
       "Artículo 83. Microplataformas de logística."
+    ]
+  ],
+  "microcredito": [
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-8",
+      "Artículo 8. Apoyo al acceso a la financiación."
+    ]
+  ],
+  "microprogramas": [
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-18",
+      "Artículo 18. Microprogramas rurales para emprender."
     ]
   ]
 };

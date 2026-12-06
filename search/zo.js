@@ -2537,6 +2537,66 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-6",
       "Artículo 6. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-20",
+      "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-34",
+      "Artículo 34. Distribución competencial."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-13",
+      "Artículo 13. Cría y venta de animales de compañía."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-22",
+      "Artículo 22. Recogida y acogida de los animales vagabun"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos competentes."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title1",
+      "art-5",
+      "Artículo 5. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares y espacios a l"
     ]
   ],
   "zoologia": [
@@ -4535,6 +4595,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-20",
       "Artículo 20. Actuaciones de salud pública."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-33",
+      "Artículo 33. Administración regional."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-34",
+      "Artículo 34. Distribución competencial."
     ]
   ],
   "zootecnica": [
@@ -6217,6 +6295,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title8",
       "art-79",
       "Artículo 79. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
     ]
   ],
   "zoologico": [
@@ -6495,6 +6579,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-21",
       "Artículo 21. Entidades de adiestramiento."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title4",
+      "art-21",
+      "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "zoo": [
@@ -6957,6 +7053,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones aplicables a los residuos de d"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-34",
+      "Artículo 34. Distribución competencial."
     ]
   ],
   "zoonotico": [
@@ -6983,6 +7085,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title8",
+      "art-34",
+      "Artículo 34. Distribución competencial."
     ]
   ],
   "zorita": [
@@ -7213,6 +7321,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-20",
       "Artículo 20. Núcleos zoológicos."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y aplicación supletoria."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones específicas de las personas p"
     ]
   ],
   "zonificaciones": [
@@ -7445,6 +7577,20 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas de salud pública."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title3",
+      "art-13",
+      "Artículo 13. Controles sanitarios."
+    ]
+  ],
+  "zoologica": [
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

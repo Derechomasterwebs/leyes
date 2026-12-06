@@ -3043,6 +3043,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "media": [
@@ -26745,6 +26751,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-18",
       "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-36",
+      "Artículo 36. Mapa de áreas industriales de la Comunitat"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "mencion": [
@@ -43839,6 +43857,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a las garantías de no repetición."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-33",
+      "Artículo 33. De la enseñanza."
     ]
   ],
   "memorias": [
@@ -57585,6 +57609,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-75",
       "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-29",
+      "Artículo 29. Prestación de los servicios."
     ]
   ],
   "medicion": [
@@ -65487,6 +65517,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas propietarias y"
     ]
   ],
   "meteorologia": [
@@ -70951,6 +70987,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-23",
       "Artículo 23. Secretaría general y dirección gerente de "
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "meramente": [
@@ -76741,6 +76795,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-55",
+      "Artículo 55. Sanciones."
     ]
   ],
   "mencionar": [
@@ -84655,6 +84715,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
     ]
   ],
   "mezclados": [
@@ -86595,6 +86661,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-22",
       "Artículo 22. Atención profesional a la persona con enfe"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de los derechos de los pacientes"
     ]
   ],
   "mensaje": [
@@ -87221,6 +87293,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-25",
       "Artículo 25. Actuaciones en memoria de las víctimas."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
     ]
   ],
   "mencione": [
@@ -88773,6 +88851,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-68",
       "Artículo 68. Especies Silvestres en Régimen de Protecci"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title3",
+      "art-24",
+      "Artículo 24. Defensa de la competencia."
     ]
   ],
   "mensualidad": [
@@ -95371,6 +95455,36 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Mejora de la gestión y modernización de las"
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-80",
+      "Artículo 80. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2018-11066",
+      "title2",
+      "art-6",
+      "Artículo 6. Ámbito de la formación profesional integrad"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title1",
+      "art-7",
+      "Artículo 7. Los ayuntamientos."
     ]
   ],
   "mejoraran": [
@@ -95921,6 +96035,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-90",
       "Artículo 90. Concepto."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-23",
+      "Artículo 23. Ordenación del territorio."
     ]
   ],
   "metas": [
@@ -96577,6 +96697,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-13",
       "Artículo 13. Definición de funciones o facultades."
+    ],
+    [
+      "BOE-A-2018-9415",
+      "title2",
+      "art-6",
+      "Artículo 6. Características del sistema de apoyos."
     ]
   ],
   "mediatica": [
@@ -96747,6 +96873,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-52",
+      "Artículo 52. Ayudas a la accesibilidad por razón de dis"
     ]
   ],
   "medallistas": [
@@ -97676,6 +97826,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
     ],
     [
       "BOE-A-2019-5580",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2018-6939",
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
@@ -100575,6 +100731,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Prohibición de la mutilación y modificació"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la administración de la sedación"
     ]
   ],
   "mediato": [
@@ -105723,6 +105885,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Mejora de la gestión y modernización de las"
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
     ]
   ],
   "mezclaran": [
@@ -108471,6 +108639,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-136",
       "Artículo 136. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "metrologica": [
@@ -110939,6 +111113,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-90",
       "Artículo 90. La iniciativa emblemática «Espacios produc"
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-21",
+      "Artículo 21. Medidas de consolidación de la actividad e"
     ]
   ],
   "merced": [
@@ -111979,6 +112159,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-34",
       "Artículo 34. Potestad sancionadora de los entes locales"
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-6",
+      "Artículo 6. Determinación de los medios de difusión."
     ]
   ],
   "mejoramiento": [
@@ -113865,6 +114051,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-25-bis",
       "Artículo 25 bis. Acción popular."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title14",
+      "art-50",
+      "Artículo 50. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-40",
+      "Artículo 40. Actos públicos contrarios a la memoria dem"
     ]
   ],
   "mercadotecnia": [
@@ -114303,6 +114501,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-32",
       "Artículo 32. Profesionalización de los sectores cultura"
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-34",
+      "Artículo 34. Protección de los jóvenes."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-12",
+      "Artículo 12. Actuaciones en el ámbito comunitario."
     ]
   ],
   "mecanicamente": [
@@ -116103,6 +116313,72 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-17",
       "Artículo 17. Actividades de divulgación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-3",
+      "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para actividades de localizac"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-28",
+      "Artículo 28. Difusión e interpretación de lo acaecido."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-29",
+      "Artículo 29. Reconocimiento del movimiento memorialista"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-30",
+      "Artículo 30. Registro de entidades memorialistas de la "
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-31",
+      "Artículo 31. Fomento de la actividad de las entidades m"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-32",
+      "Artículo 32. De la investigación."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-39",
+      "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title6",
+      "art-50",
+      "Artículo 50. El Consejo Valenciano de la Memoria Democr"
     ]
   ],
   "memoriales": [
@@ -119995,6 +120271,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "mendaz": [
@@ -120101,6 +120395,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-29",
+      "Artículo 29. Reconocimiento del movimiento memorialista"
     ]
   ],
   "meritaran": [
@@ -122723,6 +123023,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-10",
       "Artículo 10. Uso público del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title2",
+      "art-11",
+      "Artículo 11. El escudo de Aragón."
     ]
   ],
   "mercan": [
@@ -123181,6 +123487,22 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "metacognitivas": [
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de la igualdad de género en los "
+    ]
+  ],
+  "megacamiones": [
+    [
+      "BOE-A-2018-8949",
+      "title3",
+      "art-33",
+      "Artículo 33. Área industrial avanzada."
     ]
   ]
 };

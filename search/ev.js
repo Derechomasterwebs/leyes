@@ -8255,6 +8255,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-7",
       "Artículo 7. Criterios de contratación de la publicidad "
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title3",
+      "art-25",
+      "Artículo 25. Contratación pública."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title3",
+      "art-15",
+      "Artículo 15. Atención sanitaria a personas intersexuale"
     ]
   ],
   "evaluara": [
@@ -14165,6 +14177,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Deporte de alto rendimiento."
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho de acceso al entorno."
     ]
   ],
   "evidencia": [
@@ -18703,6 +18721,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-10",
       "Artículo 10. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2017-11508",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "evaluen": [
@@ -21137,6 +21161,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Plan Estratégico de Voluntariado."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2017-12358",
+      "title2",
+      "art-18",
+      "Artículo 18. Ayudas extraordinarias."
     ]
   ],
   "evacuados": [
@@ -21541,6 +21577,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-38",
+      "Artículo 38. Infracciones leves."
     ]
   ],
   "evacuara": [
@@ -22505,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la Ley 8/1999, de 26 de may"
     ]
   ],
   "evaporada": [
@@ -23703,6 +23751,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "eviten": [
@@ -27959,6 +28013,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8947",
+      "title1",
+      "art-11",
+      "Artículo 11. Período electoral."
     ]
   ],
   "evacuen": [
@@ -29617,6 +29683,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos y obligaciones."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title2",
+      "art-13",
+      "Artículo 13. Unidades de igualdad de género."
     ]
   ],
   "evacue": [
@@ -31215,6 +31287,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Principios generales."
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title5",
+      "art-32",
+      "Artículo 32. Principios de interpretación del Derecho a"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-14",
+      "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-40",
+      "Artículo 40. Actos públicos contrarios a la memoria dem"
     ]
   ],
   "eventualidad": [
@@ -31385,6 +31475,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-15",
       "Artículo 15. Agilización y simplificación en el procedi"
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-24",
+      "Artículo 24. Garantías de los derechos de los pacientes"
     ]
   ],
   "evacuarse": [
@@ -31543,6 +31639,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-19",
       "Artículo 19. Informe potestativo previo de cumplimiento"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-41",
+      "Artículo 41. Instrucción."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-35",
+      "Artículo 35. Informe del órgano autonómico competente e"
     ]
   ],
   "evaluativa": [
@@ -32591,6 +32705,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Consejo aragonés de aprendizaje a lo largo"
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title2",
+      "art-8",
+      "Artículo 8. Entrenadora Deportiva/Entrenador Deportivo."
     ]
   ],
   "evisceracion": [
@@ -33009,6 +33129,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-32",
       "Artículo 32. El Plan de Salud."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evacuo": [
@@ -33105,6 +33231,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-15",
+      "Artículo 15. Eutanasia."
     ]
   ],
   "evaluan": [
@@ -34079,6 +34223,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes con respecto a la adecuación del e"
     ]
   ],
   "evaporaciones": [
@@ -35287,6 +35437,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Prestación psicológica."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-21",
+      "Artículo 21. Prestación psicológica inmediata y por sec"
     ]
   ],
   "evocar": [
@@ -35439,6 +35595,46 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Centros y enseñanzas de la Universidad de l"
+    ]
+  ],
+  "evj": [
+    [
+      "BOE-A-2017-15372",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones del Institut Valencià de la Joven"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-32",
+      "Artículo 32. Estrategia valenciana de juventud."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-34",
+      "Artículo 34. Evaluación del impacto de la Estrategia va"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-35",
+      "Artículo 35. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title4",
+      "art-36",
+      "Artículo 36. Elementos de apoyo de la Estrategia valenc"
+    ]
+  ],
+  "evitandoles": [
+    [
+      "BOE-A-2017-15288",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ]
 };

@@ -4002,5 +4002,67 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "art-119",
       "Artículo 119. Hecho imponible."
     ]
+  ],
+  "kirol": [
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-23",
+      "Artículo 23. Creación."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-24",
+      "Artículo 24. Objeto."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-26",
+      "Artículo 26. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-27",
+      "Artículo 27. Organización."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-28",
+      "Artículo 28. El personal."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-29",
+      "Artículo 29. Los recursos económicos."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title3",
+      "art-30",
+      "Artículo 30. Presupuesto."
+    ]
   ]
 };

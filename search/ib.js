@@ -1665,6 +1665,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-21",
       "Artículo 21. La Comisión Técnica de Instituciones Museí"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas para la organización de festivales."
     ]
   ],
   "iberoamerica": [
@@ -2015,6 +2021,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-45",
       "Artículo 45. Fomento de la actividad científica y cultu"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-5",
+      "Artículo 5. Corresponsabilidad de las administraciones "
     ]
   ],
   "iberoamericana": [
@@ -2265,6 +2277,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title13",
       "art-244",
       "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-46",
+      "Artículo 46. Ayudas a salas de cine."
     ]
   ],
   "iberoamericanos": [

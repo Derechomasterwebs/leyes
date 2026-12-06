@@ -8907,6 +8907,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos Generales."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-54",
+      "Artículo 54. Marca de Excelencia en Igualdad."
     ]
   ],
   "equivalentes": [
@@ -11013,6 +11019,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-129",
       "Artículo 129. Clasificación en cuanto a su finalidad."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title4",
+      "art-32",
+      "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-28",
+      "Artículo 28. Objeto de los servicios."
     ]
   ],
   "equipamiento": [
@@ -15407,6 +15425,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title6",
+      "art-12",
+      "Artículo 12. Beneficios respecto a la función pública."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title6",
+      "art-13",
+      "Artículo 13. Régimen de prestaciones sociales."
     ]
   ],
   "equipararse": [
@@ -16701,6 +16731,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-41",
       "Artículo 41. Modificación de la Ley 5/2016, de 4 de may"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
     ]
   ],
   "equiparable": [
@@ -19011,6 +19047,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-27",
       "Artículo 27. Altos cargos del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title3",
+      "art-14",
+      "Artículo 14. Cualificación necesaria para el ejercicio "
     ]
   ],
   "equiparadas": [
@@ -19739,6 +19781,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-56",
       "Artículo 56. Equipaje de mano."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title2",
+      "art-6",
+      "Artículo 6. Deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-17",
+      "Artículo 17. Capacidad de los vehículos."
     ]
   ],
   "equipan": [
@@ -20115,6 +20175,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-167",
       "Artículo 167. Socios de naturaleza o de utilidad públic"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
     ]
   ],
   "equipar": [
@@ -20201,6 +20267,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-32",
+      "Artículo 32. Deporte."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-38",
+      "Artículo 38. Juventud."
     ]
   ],
   "equivaler": [
@@ -21835,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-136",
       "Artículo 136. Derechos de las personas menores resident"
+    ],
+    [
+      "BOE-A-2018-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Obligaciones derivadas del reconocimiento d"
     ]
   ],
   "equivalen": [
@@ -23147,6 +23231,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y aplicación supletoria."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-10",
+      "Artículo 10. Clasificación y registro de los núcleos zo"
     ]
   ],
   "equidistribucion": [

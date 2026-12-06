@@ -9047,6 +9047,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-32",
+      "Artículo 32. Condiciones de accesibilidad en el transpo"
+    ],
+    [
+      "BOE-A-2017-12951",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
     ]
   ],
   "tarde": [
@@ -10761,6 +10773,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Prórroga del Convenio."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "tablon": [
@@ -14457,6 +14475,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-75",
       "Artículo 75. Transportes públicos discrecionales de via"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-32",
+      "Artículo 32. Paradas."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-33",
+      "Artículo 33. Concertación en la vía pública."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-36",
+      "Artículo 36. Taxis adaptados."
     ]
   ],
   "tabaquica": [
@@ -17672,6 +17714,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
     ],
     [
       "BOE-A-2018-15241",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema de préstamo. Finalidad y principios"
+    ],
+    [
+      "BOE-A-2017-13986",
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo. Finalidad y principios"
@@ -29293,6 +29341,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación del texto refundido de la Ley"
     ]
   ],
   "taxativo": [
@@ -29985,6 +30039,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-34",
+      "Artículo 34. Concertación mediante la utilización de me"
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-44",
+      "Artículo 44. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -31695,6 +31773,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title9",
+      "art-39",
+      "Artículo 39. Infracciones graves."
     ]
   ],
   "tasado": [
@@ -32967,6 +33051,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades taurinas."
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "tapa": [
@@ -36283,6 +36373,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-60",
       "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "tacos": [
@@ -36473,6 +36569,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Embarque, transporte y desembarque."
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones y aplicación supletoria."
     ]
   ],
   "tampon": [
@@ -37843,6 +37945,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title11",
       "art-157",
       "Artículo 157. Unidades electorales."
+    ],
+    [
+      "BOE-A-2017-11784",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
     ]
   ],
   "tablestacados": [
@@ -39001,6 +39109,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title5",
+      "art-54",
+      "Artículo 54. Mediación."
     ]
   ],
   "tactica": [
@@ -39149,6 +39263,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes y programas de tecnificación deport"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción del cine joven y jóvenes talento"
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-50",
+      "Artículo 50. Alfabetización y formación mediática y cin"
     ]
   ],
   "tacticas": [
@@ -39935,6 +40061,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-29",
+      "Artículo 29. Información, señalización y seguridad."
     ]
   ],
   "tanatopraxis": [
@@ -40589,6 +40721,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2018-3000",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "talada": [
@@ -42733,6 +42883,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-60",
       "Artículo 60. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title3",
+      "art-14",
+      "Artículo 14. Transmisión de títulos habilitantes."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-28",
+      "Artículo 28. Objeto de los servicios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title7",
+      "art-35",
+      "Artículo 35. Concertación o reserva previa."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title9",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "talarse": [
@@ -43093,6 +43267,26 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2017-13986",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto y material curri"
+    ]
+  ],
+  "tablets": [
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-3",
+      "Artículo 3. Concepto de libro de texto."
     ]
   ]
 };

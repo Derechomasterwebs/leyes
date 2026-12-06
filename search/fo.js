@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-67",
       "Artículo 67. Rampas para el acceso diario de embarcacio"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title2",
+      "art-12",
+      "Artículo 12. La delimitación de los espacios y usos por"
     ]
   ],
   "fondeados": [
@@ -819,6 +825,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title6",
+      "art-61",
+      "Artículo 61. Preservación de la actividad de los puerto"
     ]
   ],
   "forma": [
@@ -28127,6 +28139,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Red y Registro de Senderos Señalizados."
+    ],
+    [
+      "BOE-A-2018-6941",
+      "title3",
+      "art-24",
+      "Artículo 24. Prohibición de publicidad directa, indirec"
     ]
   ],
   "formados": [
@@ -28993,6 +29011,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-18",
       "Artículo 18. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title4",
+      "art-20",
+      "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-18",
+      "Artículo 18. Grupos de jóvenes."
     ]
   ],
   "foro": [
@@ -51379,6 +51415,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-11932",
+      "title4",
+      "art-86",
+      "Artículo 86. Igualdad de género en la publicidad."
+    ],
+    [
+      "BOE-A-2018-8850",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios de "
+    ],
+    [
+      "BOE-A-2018-6939",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de actuación del voluntariado."
     ]
   ],
   "formalizados": [
@@ -55421,6 +55475,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-58",
       "Artículo 58. Aprendizaje en la enseñanza reglada."
+    ],
+    [
+      "BOE-A-2018-10996",
+      "title4",
+      "art-52",
+      "Artículo 52. Ayudas a la accesibilidad por razón de dis"
     ]
   ],
   "forense": [
@@ -61757,6 +61817,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-36",
       "Artículo 36. Reglas de procedimiento y de competencia."
+    ],
+    [
+      "BOE-A-2017-12949",
+      "title3",
+      "art-30",
+      "Artículo 30. Resolución."
     ]
   ],
   "fotografias": [
@@ -63713,6 +63779,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Institutos de investigación."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title6",
+      "art-29",
+      "Artículo 29. Entidades de protección de los animales."
     ]
   ],
   "fortuitas": [
@@ -65425,6 +65497,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-13",
       "Artículo 13. Consulta."
+    ],
+    [
+      "BOE-A-2017-15288",
+      "title2",
+      "art-12",
+      "Artículo 12. Bienestar animal en el medio audiovisual."
     ]
   ],
   "formaba": [
@@ -66187,6 +66265,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Información económica, presupuestaria y est"
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title2",
+      "art-4",
+      "Artículo 4. Acreditación."
+    ],
+    [
+      "BOE-A-2018-10759",
+      "title5",
+      "art-9",
+      "Artículo 9. Causas de extinción."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title5",
+      "art-51",
+      "Artículo 51. Facultades de inspección."
     ]
   ],
   "forzoso": [
@@ -68517,6 +68613,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title2",
+      "art-5",
+      "Artículo 5. Censo de víctimas."
     ]
   ],
   "fotografia": [
@@ -69929,6 +70031,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-9",
       "Artículo 9. Banco de ADN."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35-bis",
+      "Artículo 35 bis. Declaración de reconocimiento y repara"
     ]
   ],
   "forenses": [
@@ -71447,6 +71555,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-29",
       "Artículo 29. Depósitos forzosos."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas y actuaciones dirigidas a las vícti"
     ]
   ],
   "formalizando": [
@@ -78227,6 +78341,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-12",
       "Artículo 12. Publicaciones en la página web corporativa"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "forjado": [
@@ -79387,6 +79507,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-37",
+      "Artículo 37. Dignificación de las fosas comunes."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title7",
+      "art-61",
+      "Artículo 61. Infracciones."
     ]
   ],
   "fomentandose": [
@@ -80969,6 +81101,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-27",
       "Artículo 27. Protección de jóvenes LGTBI."
+    ],
+    [
+      "BOE-A-2018-7154",
+      "title8",
+      "art-34",
+      "Artículo 34. Protección de los jóvenes."
     ]
   ],
   "focos": [
@@ -82055,6 +82193,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title3",
+      "art-16",
+      "Artículo 16. Medidas y objetivos de emprendimiento en e"
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title4",
+      "art-55",
+      "Artículo 55. Medidas de fomento en los centros educativ"
     ]
   ],
   "formarles": [
@@ -85283,6 +85433,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-50",
       "Artículo 50. Procedimiento para el otorgamiento directo"
+    ],
+    [
+      "BOE-A-2017-12357",
+      "title2",
+      "art-9",
+      "Artículo 9. Prohibiciones genéricas."
     ]
   ],
   "forros": [
@@ -85737,6 +85893,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Lugares de la memoria histórica de Navarra."
+    ],
+    [
+      "BOE-A-2017-15371",
+      "title5",
+      "art-35",
+      "Artículo 35. Actuaciones y medidas de reparación y reco"
     ]
   ],
   "fotografica": [
@@ -86477,6 +86639,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-11064",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fosfuro": [
@@ -89123,6 +89291,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-109",
       "Artículo 109. Centros de protección de menores."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title3",
+      "art-19",
+      "Artículo 19. Objeto y ámbito."
     ]
   ],
   "focas": [

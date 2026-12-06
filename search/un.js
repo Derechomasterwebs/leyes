@@ -3061,6 +3061,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
+    ],
+    [
+      "BOE-A-2018-6220",
+      "title4",
+      "art-23",
+      "Artículo 23. Prestación social."
     ]
   ],
   "unicamente": [
@@ -16375,6 +16393,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-89",
       "Artículo 89. Contenido de los convenios."
+    ],
+    [
+      "BOE-A-2018-8949",
+      "title2",
+      "art-8",
+      "Artículo 8. Estatutos."
     ]
   ],
   "uniendose": [
@@ -16533,6 +16557,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-27",
       "Artículo 27. Actas."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title4",
+      "art-20",
+      "Artículo 20. Convocatorias y sesiones del Consejo de Ca"
     ]
   ],
   "uniones": [
@@ -18761,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, régimen y naturaleza jurídica."
     ]
   ],
   "unanimidad": [
@@ -19567,6 +19603,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-95",
       "Artículo 95. Información sobre la fusión."
+    ],
+    [
+      "BOE-A-2018-5002",
+      "title2",
+      "art-7",
+      "Artículo 7. Órganos de la Mesa."
+    ],
+    [
+      "BOE-A-2018-986",
+      "title2",
+      "art-11",
+      "Artículo 11. Asamblea general."
     ]
   ],
   "unidas": [
@@ -22087,6 +22135,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-1548",
+      "title3",
+      "art-24",
+      "Artículo 24. Procesos de presupuestos participativos de"
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores y directrices de las po"
     ]
   ],
   "unificacion": [
@@ -22947,6 +23019,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-58",
       "Artículo 58. Unificación o segregación de los contratos"
+    ],
+    [
+      "BOE-A-2017-12950",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones profesionales de los miembros de "
     ]
   ],
   "unitario": [
@@ -24289,6 +24367,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-11",
       "Artículo 11. Patrimonio inmaterial."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
     ]
   ],
   "univocamente": [
@@ -31231,6 +31315,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2018-8951",
+      "title3",
+      "art-28",
+      "Artículo 28. Accesibilidad en edificios de titularidad "
     ]
   ],
   "unir": [
@@ -36483,6 +36573,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-24",
       "Artículo 24. Marco Europeo para las Categorías de Inves"
+    ],
+    [
+      "BOE-A-2018-8849",
+      "title2",
+      "art-5",
+      "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title2",
+      "art-20",
+      "Artículo 20. Coordinación."
     ]
   ],
   "unira": [
@@ -38265,6 +38367,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-26",
       "Artículo 26. Obligaciones de depósito."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title3",
+      "art-39",
+      "Artículo 39. Bases de selección."
     ]
   ],
   "unipersonal": [
@@ -39351,6 +39459,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenio."
+    ],
+    [
+      "BOE-A-2018-7515",
+      "title2",
+      "art-6",
+      "Artículo 6. Fusión entre Casas de Cantabria."
     ]
   ],
   "unificadora": [
@@ -39579,6 +39693,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-81",
       "Artículo 81. Condiciones de las estaciones de viajeros."
+    ],
+    [
+      "BOE-A-2018-6938",
+      "title2",
+      "art-11",
+      "Artículo 11. Portal Andaluz del Emprendimiento."
     ]
   ],
   "unitarias": [
@@ -40973,6 +41093,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-62",
       "Artículo 62. Plan Director de Instalaciones Deportivas "
+    ],
+    [
+      "BOE-A-2018-10580",
+      "title4",
+      "art-26",
+      "Artículo 26. Atención profesional a la persona en el pr"
     ]
   ],
   "uns": [
@@ -41653,6 +41779,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-16",
       "Artículo 16. Tesorería."
+    ],
+    [
+      "BOE-A-2018-7516",
+      "title1",
+      "art-8",
+      "Artículo 8. Uniformidad, equipamiento y acreditación pr"
     ]
   ],
   "unguiculata": [
@@ -41707,6 +41839,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-116",
       "Artículo 116. Valoración de las propuestas o los proyec"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title4",
+      "art-27",
+      "Artículo 27. Archivo del Reino de Aragón."
     ]
   ],
   "unipersonalidad": [
@@ -42375,6 +42513,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-60",
       "Artículo 60. Miembros."
+    ],
+    [
+      "BOE-A-2017-15372",
+      "title3",
+      "art-26",
+      "Artículo 26. Órganos del Consell de la Joventut de la C"
     ]
   ],
   "unidisciplinar": [

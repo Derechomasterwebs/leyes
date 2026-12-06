@@ -567,6 +567,360 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title3",
       "art-32",
       "Artículo 32. Consejo Asesor de Investigación y Desarrol"
+    ],
+    [
+      "BOE-A-2018-11933",
+      "title2",
+      "art-13",
+      "Artículo 13. Capitalidad."
+    ],
+    [
+      "BOE-A-2018-7155",
+      "title4",
+      "art-21",
+      "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-2",
+      "Artículo 2. Personalidad jurídica, capacidad de obrar y"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-3",
+      "Artículo 3. El término municipal y su alteración."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-4",
+      "Artículo 4. Legitimación procesal."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-5",
+      "Artículo 5. Promoción de actividades de interés común."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title1",
+      "art-6",
+      "Artículo 6. Títulos honoríficos de la ciudad de Zaragoz"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-7",
+      "Artículo 7. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-8",
+      "Artículo 8. Órganos de gobierno y administración."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-11",
+      "Artículo 11. Atribuciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-12",
+      "Artículo 12. El Alcalde."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-13",
+      "Artículo 13. Organización."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-14",
+      "Artículo 14. Atribuciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-17",
+      "Artículo 17. Consejo Jurídico Municipal."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisiones específicas de asesoramiento."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title3",
+      "art-19",
+      "Artículo 19. Actuaciones en el marco de intercambio de "
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title3",
+      "art-20",
+      "Artículo 20. Consejo Bilateral de Capitalidad."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de funcionamiento del Consejo Bila"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones del Consejo Bilateral de Capital"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-23",
+      "Artículo 23. Ordenación del territorio."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-24",
+      "Artículo 24. Urbanismo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-25",
+      "Artículo 25. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-26",
+      "Artículo 26. Vivienda."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-27",
+      "Artículo 27. Medio ambiente y cambio climático."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-28",
+      "Artículo 28. Residuos domésticos y comerciales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-29",
+      "Artículo 29. Protección civil."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-30",
+      "Artículo 30. Transportes."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-31",
+      "Artículo 31. Comercio, ferias y mercados."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-32",
+      "Artículo 32. Deporte."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-33",
+      "Artículo 33. Servicios sociales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-34",
+      "Artículo 34. Igualdad de género y protección de la muje"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-35",
+      "Artículo 35. Voluntariado cívico."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-36",
+      "Artículo 36. Acción social en materia de drogodependenc"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-37",
+      "Artículo 37. Infancia y adolescencia."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-38",
+      "Artículo 38. Juventud."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-40",
+      "Artículo 40. Espectáculos públicos y actividades recrea"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-41",
+      "Artículo 41. Turismo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-42",
+      "Artículo 42. Consumo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-43",
+      "Artículo 43. Energía."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-44",
+      "Artículo 44. Telecomunicaciones."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-45",
+      "Artículo 45. Industria."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-46",
+      "Artículo 46. Solidaridad y cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title4",
+      "art-47",
+      "Artículo 47. Fomento del empleo."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-48",
+      "Artículo 48. Aprobación de ordenanzas y Reglamentos mun"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-49",
+      "Artículo 49. Aprobación de ordenanzas fiscales."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-50",
+      "Artículo 50. Aprobación del presupuesto municipal."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title5",
+      "art-51",
+      "Artículo 51. Formas de gestión de los servicios público"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title6",
+      "art-52",
+      "Artículo 52. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title6",
+      "art-53",
+      "Artículo 53. Información municipal."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-54",
+      "Artículo 54. Régimen de financiación."
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-55",
+      "Artículo 55. Participación de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-56",
+      "Artículo 56. Asignaciones derivadas de la aplicación de"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-57",
+      "Artículo 57. Convenio bilateral económico-financiero en"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-58",
+      "Artículo 58. Las competencias delegadas y su financiaci"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-59",
+      "Artículo 59. Procedimiento de pago y compensación de de"
+    ],
+    [
+      "BOE-A-2018-1683",
+      "title7",
+      "art-60",
+      "Artículo 60. Participación de la Diputación Provincial "
     ]
   ],
   "zanjas": [
