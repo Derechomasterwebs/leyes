@@ -75,6 +75,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias de la ayuda."
     ]
   ],
   "tshrh": [
@@ -157,6 +163,20 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title1",
       "art-13",
       "Artículo 13. Cuantía y compatibilidad."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-19",
+      "Artículo 19. Normativa aplicable."
+    ]
+  ],
+  "tss": [
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-1",
+      "Artículo 1. Complemento de productividad extraordinario"
     ]
   ]
 };

@@ -6003,6 +6003,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-111",
       "Artículo 111. Perspectiva e igualdad de género y respet"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ],
   "ayude": [
@@ -6437,6 +6443,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-75",
       "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "ayamonte": [

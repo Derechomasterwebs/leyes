@@ -8389,6 +8389,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-97",
       "Artículo 97. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-103",
+      "Artículo 103. Cese en el puesto."
     ]
   ],
   "historica": [
@@ -11005,6 +11011,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-113",
       "Artículo 113. Registro de personas foráneas con interes"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "hidraulicos": [
@@ -12287,6 +12299,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-16",
       "Artículo 16. Declaración de zonas de protección agraria"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "higiene": [
@@ -13563,6 +13581,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-1",
+      "Artículo 1. Símbolos de la Comunidad Foral de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso de los símbolos de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-11",
+      "Artículo 11. Himno de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-12",
+      "Artículo 12. Interpretación en actos oficiales."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-13",
+      "Artículo 13. Prohibición de uso en versiones no oficial"
     ]
   ],
   "historia": [
@@ -31309,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-12",
       "Artículo 12. Subsanación de la solicitud."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "hipocarbonicos": [
@@ -32445,6 +32499,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Priorización de la prevención y protección "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-22",
+      "Artículo 22. Deberes."
     ]
   ],
   "hidrologico": [
@@ -35079,6 +35139,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-30",
       "Artículo 30. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "hidrogeologicas": [
@@ -41271,6 +41337,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "hidromorfologicas": [
@@ -47809,6 +47881,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-24",
       "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "hidroalcoholico": [

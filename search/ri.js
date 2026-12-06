@@ -661,6 +661,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
     ]
   ],
   "rias": [
@@ -4045,6 +4063,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-62",
+      "Artículo 62. Agentes de movilidad."
     ]
   ],
   "rinones": [
@@ -6057,6 +6087,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-50",
+      "Artículo 50. Organización."
     ]
   ],
   "rigen": [
@@ -10419,6 +10455,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-14",
       "Artículo 14. Del presupuesto de las universidades públi"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-24",
+      "Artículo 24. Información sobre concesión de servicios p"
     ]
   ],
   "rite": [
@@ -10721,6 +10763,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo de las actuaciones edificatorias."
     ]
   ],
   "riegos": [
@@ -15237,6 +15291,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "rindan": [
@@ -18725,6 +18785,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "riparios": [
@@ -18969,6 +19035,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-14",
       "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "rigio": [

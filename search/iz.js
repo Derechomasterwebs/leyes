@@ -645,6 +645,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "izado": [

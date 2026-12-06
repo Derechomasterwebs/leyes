@@ -2737,6 +2737,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-74",
       "Artículo 74. Medidas para garantizar la seguridad en lo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "atribuido": [
@@ -7813,6 +7819,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-95",
       "Artículo 95. Control financiero de subvenciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-27",
+      "Artículo 27. Asistencia psicológica."
     ]
   ],
   "ateniendose": [
@@ -9541,6 +9559,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-141",
+      "Artículo 141. Criterios de graduación."
     ]
   ],
   "atender": [
@@ -17675,6 +17699,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-13",
       "Artículo 13. Comisión Regional de Ciencia y Tecnología."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-120",
+      "Artículo 120. Elecciones a representantes del personal."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-122",
+      "Artículo 122. Delegados y delegadas sindicales."
     ]
   ],
   "atribuira": [
@@ -24833,6 +24869,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "atmosfera": [
@@ -31095,6 +31143,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-13",
       "Artículo 13. Endeudamiento a corto plazo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-41",
+      "Artículo 41. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en relación a los cré"
     ]
   ],
   "atribuyendola": [
@@ -39293,6 +39353,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-13",
+      "Artículo 13. Las personas voluntarias."
     ]
   ],
   "atane": [
@@ -41541,6 +41607,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-14",
       "Artículo 14. Servicios de interés general."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "atrasadas": [
@@ -43275,6 +43353,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-6",
       "Artículo 6. Niveles y modalidades de intervención."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "atenderlas": [
@@ -43445,6 +43535,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-41",
       "Artículo 41. Incumplimiento de resoluciones."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
     ]
   ],
   "atraiga": [
@@ -48515,6 +48611,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Policía local."
     ]
   ],
   "atenuara": [
@@ -48585,6 +48687,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-10",
       "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluación de los planes, programas y proy"
     ]
   ],
   "atrezo": [
@@ -53281,6 +53389,34 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ]
+  ],
+  "aterrazado": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ]
+  ],
+  "atajando": [
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-11",
+      "Artículo 11. Cauces de intervención en la actuación del"
     ]
   ]
 };

@@ -8743,6 +8743,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-6",
       "Artículo 6. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de la resolución."
     ]
   ],
   "nietos": [
@@ -11351,6 +11357,114 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-28",
+      "Artículo 28. Nuevos cultivos o regadíos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-31",
+      "Artículo 31. Necesidad de contar con derecho de aprovec"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-48",
+      "Artículo 48. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación de estiércol y purines con valo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "nieve": [
@@ -13399,6 +13513,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-14",
       "Artículo 14. Prohibición del uso de fertilizantes de so"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "nivel3": [
@@ -13631,6 +13757,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "nitrosilo": [
@@ -13931,6 +14063,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-73",
       "Artículo 73. Régimen de los controles periódicos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "nitrogenadas": [

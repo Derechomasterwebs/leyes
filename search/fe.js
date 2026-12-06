@@ -4373,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "fermentacion": [
@@ -14489,6 +14495,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-24",
       "Artículo 24. Zonas de apuestas en recintos deportivos o"
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-6",
+      "Artículo 6. Previsiones en materia económica."
     ]
   ],
   "feria": [
@@ -14749,6 +14761,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-6",
+      "Artículo 6. Previsiones en materia económica."
     ]
   ],
   "ferroviarios": [
@@ -18571,6 +18589,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "fermentada": [
@@ -19195,6 +19243,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-41",
       "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "fermentadas": [
@@ -20227,6 +20293,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-14",
       "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-16",
+      "Artículo 16. Seguimiento y publicidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ],
   "federativas": [
@@ -21845,6 +21923,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title10",
       "art-124",
       "Artículo 124. Ámbito competencial y procedimientos."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "federada": [
@@ -22167,6 +22251,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "federado": [
@@ -23429,6 +23519,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title4",
+      "art-11",
+      "Artículo 11. Medidas de promoción del tercer sector soc"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5-bis",
+      "Artículo 5 bis. Declaración de interés social deportivo"
     ]
   ],
   "fehacientes": [
@@ -24111,6 +24213,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-6",
       "Artículo 6. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-6",
+      "Artículo 6. Compensación económica por trabajo en día f"
     ]
   ],
   "ferreas": [
@@ -24899,6 +25007,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación de estiércol y purines con valo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
     ]
   ],
   "fechado": [
@@ -28395,6 +28527,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-48",
+      "Artículo 48. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-52",
+      "Artículo 52. Limitaciones adicionales relativas a la fe"
     ]
   ],
   "ferreteria": [
@@ -28829,6 +28991,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de las energías renovables en los "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "fechara": [
@@ -28941,6 +29109,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Designación de las personas titulares de la"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación y composición."
     ]
   ],
   "fecyt": [

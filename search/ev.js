@@ -8201,6 +8201,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "evaluara": [
@@ -19915,6 +19939,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-31",
       "Artículo 31. Régimen de control de los expedientes de g"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
     ]
   ],
   "evaluadas": [
@@ -20921,6 +20957,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas extraordinarias."
     ]
   ],
   "evacuados": [
@@ -22277,6 +22319,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "evaporada": [
@@ -25605,6 +25653,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-92",
+      "Artículo 92. Reingreso a servicio activo o segunda acti"
     ]
   ],
   "evitable": [
@@ -30855,6 +30915,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-51",
       "Artículo 51. Paisaje natural protegido."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-24",
+      "Artículo 24. Neutralidad, imparcialidad e integridad."
     ]
   ],
   "eventualidad": [
@@ -33141,6 +33207,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-97",
       "Artículo 97. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "evolucionen": [
@@ -33319,6 +33391,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Asistencia sanitaria y psicológica."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-27",
+      "Artículo 27. Asistencia psicológica."
     ]
   ],
   "evolutiva": [

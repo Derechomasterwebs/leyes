@@ -22439,6 +22439,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-134",
+      "Artículo 134. Reconocimiento a la labor policial por da"
     ]
   ],
   "heniles": [
@@ -23167,6 +23173,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ]
+  ],
+  "heroica": [
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-136",
+      "Artículo 136. Ascensos honoríficos."
     ]
   ]
 };

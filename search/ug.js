@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "ugms": [

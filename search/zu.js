@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "zumo": [

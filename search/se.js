@@ -49529,6 +49529,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-58",
       "Artículo 58. Derecho al juego, descanso, esparcimiento "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-129",
+      "Artículo 129. Obligaciones del personal."
     ]
   ],
   "secundarias": [
@@ -50143,6 +50149,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Escalas preferentes y escalas secundarias."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "servidores": [
@@ -59549,6 +59561,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias."
     ]
   ],
   "semestral": [
@@ -61143,6 +61167,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación y funciones."
     ]
   ],
   "sesgos": [
@@ -74939,6 +74969,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-10",
+      "Artículo 10. Uso público del escudo de Navarra."
     ]
   ],
   "sello": [
@@ -92027,6 +92063,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
     ]
   ],
   "selectivos": [
@@ -96513,6 +96567,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-41",
       "Artículo 41. Atención a víctimas de violencia por trans"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-27",
+      "Artículo 27. Asistencia psicológica."
     ]
   ],
   "sensorial": [
@@ -98835,6 +98895,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-28",
       "Artículo 28. Procedimiento de extinción del Servicio de"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de participación "
     ]
   ],
   "serian": [
@@ -107641,6 +107707,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-157",
       "Artículo 157. Delegación de guarda para estancias, sali"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "seleccionara": [
@@ -109951,6 +110023,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-69",
       "Artículo 69. Procedimiento de adjudicación en régimen d"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title5",
+      "art-35",
+      "Artículo 35. Unidades de participación."
     ]
   ],
   "secuencia": [
@@ -116599,6 +116677,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
     ]
   ],
   "semovientes": [
@@ -118191,6 +118281,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "selladas": [
@@ -120509,6 +120605,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre los servicios y procedim"
     ]
   ],
   "sentaran": [
@@ -121169,6 +121271,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-18",
       "Artículo 18. Ejecución del servicio de forma combinada "
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de los consumidores."
     ]
   ],
   "secretariado": [
@@ -124977,6 +125085,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-49",
       "Artículo 49. Trámites previos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones."
     ]
   ],
   "segregarse": [
@@ -133211,6 +133325,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "seco": [
@@ -138275,6 +138395,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-111",
       "Artículo 111. Mantenimiento y restauración del carácter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "separaran": [
@@ -138847,6 +138973,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "separarlos": [
@@ -143281,6 +143413,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-53",
+      "Artículo 53. Limitaciones adicionales relativas al rieg"
     ]
   ],
   "seta": [
@@ -145331,6 +145475,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Policía local."
     ]
   ],
   "semirremolque": [
@@ -146077,6 +146227,60 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de las energías renovables en los "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistemas de cultivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-28",
+      "Artículo 28. Nuevos cultivos o regadíos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-31",
+      "Artículo 31. Necesidad de contar con derecho de aprovec"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "sebo": [
@@ -149809,6 +150013,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-28",
       "Artículo 28. Colonias felinas urbanas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-67",
+      "Artículo 67. Rampas para el acceso diario de embarcacio"
     ]
   ],
   "semiautomatico": [
@@ -150005,6 +150215,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18",
       "Artículo 18. Regla especial de determinación del consum"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-24",
+      "Artículo 24. Implantación de redes separativas."
     ]
   ],
   "selector": [
@@ -150569,6 +150791,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "seminatural": [
@@ -151135,6 +151363,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-8",
+      "Artículo 8. Mecanismos para la participación ciudadana "
     ]
   ],
   "secuela": [
@@ -151695,6 +151929,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia asistencial."
     ]
   ],
   "serrania": [
@@ -154667,6 +154907,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title10",
       "art-147",
       "Artículo 147. Normas generales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "segado": [
@@ -154841,6 +155087,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "segria": [
@@ -155417,6 +155669,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "serial": [
@@ -157877,6 +158141,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-54",
       "Artículo 54. Transporte marítimo y puertos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "sexdecies": [
@@ -159659,6 +159929,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-18-ter",
       "Artículo 18 ter. Contenido y documentación de los Plane"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "sensibilizaran": [
@@ -162305,6 +162581,14 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-35",
       "Artículo 35. Activación de la demanda."
+    ]
+  ],
+  "sestablecera": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
     ]
   ]
 };

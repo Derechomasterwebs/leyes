@@ -4287,6 +4287,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "ofrecer": [
@@ -15923,6 +15929,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-6",
+      "Artículo 6. Listas de contratación de personal temporal"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-6",
+      "Artículo 6. Listas de contratación de personal temporal"
     ]
   ],
   "ofrecido": [
@@ -30221,6 +30245,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-17",
       "Artículo 17. Formación de las personas facilitadoras de"
+    ]
+  ],
+  "ofuscado": [
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de la resolución."
     ]
   ]
 };

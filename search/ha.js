@@ -32587,6 +32587,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-27",
       "Artículo 27. Ejercicio de la pesca marítima recreativa."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-78",
+      "Artículo 78. Acceso por promoción interna."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-3",
+      "Artículo 3. Habilitación excepcional de las juntas dire"
     ]
   ],
   "habilita": [
@@ -36447,6 +36459,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Formación y periodo de prácticas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-74",
+      "Artículo 74. Funcionarios o funcionarias en prácticas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-82",
+      "Artículo 82. Pérdida."
     ]
   ],
   "habituales": [
@@ -40305,6 +40329,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-6",
+      "Artículo 6. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones formales de los obligados trib"
     ]
   ],
   "habitantes": [
@@ -44791,6 +44827,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicios esenciales digitales."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-54",
+      "Artículo 54. Suspensión y disolución de los órganos de "
     ]
   ],
   "habitaciones": [
@@ -54173,6 +54215,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-30",
       "Artículo 30. Obligaciones de las empresas beneficiarias"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
     ]
   ],
   "hayanse": [
@@ -54453,6 +54501,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido de la medida."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo de las actuaciones edificatorias."
     ]
   ],
   "harinas": [
@@ -55135,6 +55189,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-18",
       "Artículo 18. Cambio temporal de actividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "habiendolos": [
@@ -57159,6 +57219,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-47",
       "Artículo 47. Infracción tributaria por la no atención d"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-18",
+      "Artículo 18. Información económico-financiera."
     ]
   ],
   "hallada": [
@@ -58749,6 +58815,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title4",
+      "art-13",
+      "Artículo 13. Cooperación con el tercer sector social."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
     ]
   ],
   "habilitaran": [
@@ -60897,6 +60975,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-51",
       "Artículo 51. Ámbito de aplicación y régimen de prestaci"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-85",
+      "Artículo 85. Situaciones administrativas."
     ]
   ],
   "habilitarlos": [
@@ -62991,6 +63075,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de control."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones formales de los obligados trib"
     ]
   ],
   "hablantes": [
@@ -63783,6 +63879,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-39",
       "Artículo 39. Negativa a colaborar."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-41",
+      "Artículo 41. Convalidación."
     ]
   ],
   "habilito": [
@@ -67093,6 +67195,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-44",
       "Artículo 44. Líneas de intervención."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "habitada": [
@@ -67965,6 +68073,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-68",
+      "Artículo 68. Contenido del Registro de Transparencia."
     ]
   ],
   "habilitarla": [
@@ -70693,6 +70807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "haciendoselo": [
@@ -71773,6 +71893,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-40",
       "Artículo 40. De la difusión y comunicación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-11",
+      "Artículo 11. Cauces de intervención en la actuación del"
     ]
   ],
   "hangares": [

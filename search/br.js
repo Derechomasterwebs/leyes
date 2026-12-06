@@ -1131,6 +1131,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen comunitario de ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "brazos": [
@@ -1313,6 +1325,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "brecha": [
@@ -9509,6 +9527,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "brix": [
@@ -10639,6 +10663,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "brota": [
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

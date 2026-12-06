@@ -8681,6 +8681,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-61",
+      "Artículo 61. Embarcaciones de pesca profesional."
     ]
   ],
   "armador": [
@@ -13537,6 +13543,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Mutaciones demaniales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
     ]
   ],
   "articule": [
@@ -13743,6 +13755,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-17",
       "Artículo 17. Implantación en suelo rústico."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas excepcionales en materia de subvenc"
     ]
   ],
   "arbolada": [
@@ -15549,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-9",
+      "Artículo 9. Adecuación del entorno exterior de los cent"
     ]
   ],
   "area": [
@@ -17559,6 +17583,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-15",
+      "Artículo 15. Información en materia de económica."
     ]
   ],
   "articularan": [
@@ -26639,6 +26669,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrumentos de colaboración."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-107",
+      "Artículo 107. Sistemas de desarrollo profesional."
     ]
   ],
   "aras": [
@@ -30397,6 +30433,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-7",
+      "Artículo 7. Formación y especialización."
     ]
   ],
   "arquitectonico": [
@@ -34985,6 +35033,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "archiveros": [
@@ -36395,6 +36455,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Naturaleza jurídica y competencia."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas excepcionales en materia de subvenc"
     ]
   ],
   "aranceles": [
@@ -37041,6 +37107,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-64",
       "Artículo 64. Vinculación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-15",
+      "Artículo 15. Métodos alternativos de resolución."
     ]
   ],
   "arbitrara": [
@@ -37415,6 +37487,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Régimen de propiedad y uso."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-39",
+      "Artículo 39. Garantía de fondos de solidaridad."
     ]
   ],
   "armonizadas": [
@@ -41777,6 +41855,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-56",
+      "Artículo 56. Uniformidad, armamento y equipamiento."
     ]
   ],
   "aritmetico": [
@@ -42561,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-67",
       "Artículo 67. Administración electrónica de la Comunidad"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-133",
+      "Artículo 133. Protección social."
     ]
   ],
   "arquitectura": [
@@ -45045,6 +45141,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-8",
+      "Artículo 8. Objeto de la subvención."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "arte": [
@@ -46363,6 +46471,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "arruina": [
@@ -46913,6 +47027,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-14",
       "Artículo 14. Variables a utilizar en el cálculo de los "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "arriendo": [
@@ -49989,6 +50109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Incentivo fiscal para fomentar la rebaja de"
+    ],
+    [
+      "BOE-A-2020-5650",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de fianzas en contratos "
     ]
   ],
   "arrendados": [
@@ -50459,6 +50585,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Requisitos generales de las inversiones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-19",
+      "Artículo 19. Información del patrimonio."
     ]
   ],
   "arquitectonicas": [
@@ -55467,6 +55599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "arancelarios": [
@@ -56871,6 +57009,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "arco": [
@@ -57413,6 +57557,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Secretaría de la Comisión."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-128",
+      "Artículo 128. Servicio de prevención para la Ertzaintza"
     ]
   ],
   "archivarse": [
@@ -58449,6 +58599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
     ]
   ],
   "archivado": [
@@ -58715,6 +58871,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-17",
+      "Artículo 17. Relación de las personas voluntarias con l"
     ]
   ],
   "arbitrariedad": [
@@ -59525,6 +59687,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "artesanas": [
@@ -72791,6 +72959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Reembolso de cantidades percibidas en exce"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-21",
+      "Artículo 21. Transmisión."
     ]
   ],
   "artificiosos": [
@@ -81683,6 +81857,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-68",
       "Artículo 68. Titulaciones deportivas y derecho a la seg"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-58",
+      "Artículo 58. Jefatura del Cuerpo."
     ]
   ],
   "arrendar": [
@@ -82951,6 +83137,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-98",
       "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "armino": [
@@ -84685,6 +84877,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-21",
       "Artículo 21. Procedimiento para la declaración de la Ad"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-15",
+      "Artículo 15. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-12",
+      "Artículo 12. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-11",
+      "Artículo 11. Subvenciones a inquilinos de viviendas pro"
     ]
   ],
   "archivistas": [
@@ -85413,6 +85623,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "armazon": [
@@ -87857,6 +88079,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo y fomento para la prevenc"
     ]
   ],
   "arreglistas": [
@@ -88705,6 +88933,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-15",
       "Artículo 15. Limitación extraordinaria de la actualizac"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-12",
+      "Artículo 12. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-11",
+      "Artículo 11. Subvenciones a inquilinos de viviendas pro"
     ]
   ],
   "arti": [
@@ -89053,6 +89293,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-24",
+      "Artículo 24. Neutralidad, imparcialidad e integridad."
     ]
   ],
   "articulo102": [
@@ -90741,6 +90987,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-47",
       "Artículo 47. Derecho de la persona menor a ser oída y e"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-65",
+      "Artículo 65. Registro de Transparencia."
     ]
   ],
   "armoniosa": [
@@ -92247,6 +92499,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "aromaticos": [
@@ -93037,6 +93295,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "arboreas": [
@@ -99791,6 +100055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-97",
       "Artículo 97. Dirección y equipo de la actividad arqueol"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "artelan": [
@@ -100081,6 +100351,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-74",
       "Artículo 74. Presentación de documentación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas en el ámbito de la vivienda."
     ]
   ],
   "arcangel": [
@@ -100251,6 +100527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. De los documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "arip": [

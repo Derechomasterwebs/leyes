@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "rol": [
@@ -1541,6 +1547,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimiento de niveles de alerta."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-4",
+      "Artículo 4. Descripción de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "rotacion": [
@@ -2173,6 +2191,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de prestación de servicios."
     ]
   ],
   "roles": [
@@ -4359,6 +4389,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-25",
       "Artículo 25. Salud laboral."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud en el trabajo."
     ]
   ],
   "ropas": [
@@ -4609,6 +4645,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title5",
+      "art-76",
+      "Artículo 76. Presidente del Consejo de Transparencia y "
     ]
   ],
   "rompa": [
@@ -8789,6 +8831,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2020-6428",
+      "title2",
+      "art-2",
+      "Artículo 2. Del personal residente."
     ]
   ],
   "romper": [
@@ -13163,6 +13217,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
     ]
   ],
   "roscas": [

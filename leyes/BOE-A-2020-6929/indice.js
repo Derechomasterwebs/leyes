@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-6929 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-6929"] = {
+  "idBoe": "BOE-A-2020-6929",
+  "titulo": "Decreto-ley Foral 5/2020, de 20 de mayo, por el que se aprueban medidas urgentes para responder al impacto generado por la crisis sanitaria del coronavirus (COVID-19).",
+  "rango": "Decreto-ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20200520",
+  "fechaPublicacion": "20200701",
+  "fechaVigencia": "20200525",
+  "fechaActualizacionBoe": "20251220T114159Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/dlf/2020/05/20/5",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 3,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-6929/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO PRELIMINAR — Disposiciones generales",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Vigencia de las cédulas de habitabilidad.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2020-6929/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas extraordinarias en materia de vivienda",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Derecho subjetivo a la vivienda.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2020-6929/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas extraordinarias en materia de vivienda",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Subvenciones a inquilinos de viviendas protegidas.",
+      "bloque": "title2",
+      "archivo": "leyes/BOE-A-2020-6929/title2.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO I — Medidas extraordinarias en materia de vivienda",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Medidas complementarias en materia de contratación pública.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2020-6929/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Medidas extraordinarias en el ámbito de la contratación pública",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Contratos públicos de interpretación artística y de espectáculos suspendidos o resueltos.",
+      "bloque": "title3",
+      "archivo": "leyes/BOE-A-2020-6929/title3.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "TÍTULO II — Medidas extraordinarias en el ámbito de la contratación pública",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

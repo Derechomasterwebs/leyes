@@ -6573,6 +6573,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "beneficas": [
@@ -12079,6 +12091,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-19",
       "Artículo 19. Selección y priorización de solicitudes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -12683,6 +12701,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-6",
       "Artículo 6. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-2",
+      "Artículo 2. Sustituto del contribuyente."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones formales de los obligados trib"
     ]
   ],
   "belico": [
@@ -13513,6 +13555,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-44",
       "Artículo 44. Selección de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos de las Cámaras."
     ]
   ],
   "benefician": [
@@ -20891,6 +20939,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-8",
       "Artículo 8. Aplicación presupuestaria y financiación."
+    ]
+  ],
+  "benefactoras": [
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ]
 };

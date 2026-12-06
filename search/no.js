@@ -13971,6 +13971,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-59",
       "Artículo 59. Infracciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "normalidad": [
@@ -29851,6 +29857,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-2",
       "Artículo 2. Cierre y limitaciones de determinados estab"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-7",
+      "Artículo 7. Compensación económica por trabajo en horar"
     ]
   ],
   "noche": [
@@ -54337,6 +54361,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-39",
       "Artículo 39. Proyectos de gasto de subvenciones nominat"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación."
     ]
   ],
   "notoria": [
@@ -60845,6 +60875,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-40",
       "Artículo 40. Investigación de conductas individuales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución."
     ]
   ],
   "nocivos": [
@@ -68381,6 +68417,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Miembros de honor."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ],
   "notificarselos": [
@@ -69585,6 +69627,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "notificadores": [
@@ -72273,6 +72321,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ]
+  ],
+  "no3": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ]
 };

@@ -253,6 +253,12 @@ window.BOE_SEARCH_SHARDS["st"] = {
       "title11",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "status": [

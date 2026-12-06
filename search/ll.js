@@ -10799,6 +10799,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-3",
       "Artículo 3. Llamamiento."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-56",
+      "Artículo 56. Extinción."
     ]
   ],
   "llegue": [
@@ -18011,6 +18017,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-88",
+      "Artículo 88. Suspensión provisional de funciones."
     ]
   ],
   "llengua": [
@@ -18393,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación conjunta de proyectos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-26",
+      "Artículo 26. De los programas de voluntariado."
     ]
   ],
   "llamada": [
@@ -23213,6 +23231,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-48",
       "Artículo 48. Planificación y programación de la actuaci"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-53",
+      "Artículo 53. Relaciones camerales."
     ]
   ],
   "llenado": [
@@ -25587,6 +25611,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-66",
       "Artículo 66. Resolución."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-41",
+      "Artículo 41. Remisión de la solicitud al órgano compete"
     ]
   ],
   "llegarse": [
@@ -25921,6 +25951,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-64",
       "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "llubi": [
@@ -26215,6 +26251,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "llego": [
@@ -27379,6 +27433,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-41",
+      "Artículo 41. Recogida de agua de los invernaderos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "llevandolas": [
@@ -27745,6 +27823,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-15",
       "Artículo 15. Pruebas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-41",
+      "Artículo 41. Recogida de agua de los invernaderos."
     ]
   ],
   "llamas": [

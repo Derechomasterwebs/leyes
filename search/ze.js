@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-58",
       "Artículo 58. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "zec": [
@@ -365,6 +371,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-58",
       "Artículo 58. Procedimiento de designación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "zee": [
@@ -399,6 +411,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos de la RAMPE."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "zea": [

@@ -3669,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-68",
       "Artículo 68. Adscripción provisional de personal funcio"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-109",
+      "Artículo 109. Perdida del nivel de desarrollo profesion"
     ]
   ],
   "pierdan": [
@@ -5339,6 +5345,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-6",
+      "Artículo 6. Tiempos máximos de estancia en los distinto"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-6",
+      "Artículo 6. Tiempos máximos de estancia en los distinto"
     ]
   ],
   "pignoraticios": [
@@ -5513,6 +5531,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "pignoraticio": [
@@ -6353,6 +6395,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-24",
       "Artículo 24. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de entidad de volu"
     ]
   ],
   "pignoracion": [
@@ -6905,6 +6953,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "pinturas": [
@@ -9727,6 +9781,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "piedra": [
@@ -9891,6 +9951,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "piezometros": [
@@ -10267,6 +10333,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-18",
       "Artículo 18. Información sobre endeudamiento."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-18",
+      "Artículo 18. Información económico-financiera."
     ]
   ],
   "piscinas": [
@@ -10785,6 +10857,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones higiénico-sanitarias de las in"
     ]
   ],
   "pivat": [
@@ -19817,6 +19901,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación del precio de referencia."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
     ]
   ],
   "pigmentos": [
@@ -20205,6 +20301,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "piezometricos": [
@@ -20297,6 +20405,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-78",
       "Artículo 78. Contenidos y elaboración del estudio gener"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistemas de cultivos."
     ]
   ],
   "pinilla": [
@@ -23431,6 +23545,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "piramidal": [
@@ -25349,6 +25469,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5. Consumo cultural."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "pirotecnias": [

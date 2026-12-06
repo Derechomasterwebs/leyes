@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2019-15311 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2019-15311"] = {
+  "idBoe": "BOE-A-2019-15311",
+  "titulo": "Decreto ley 13/2019, de 10 de septiembre, de aprobación de las reglas necesarias para la autoliquidación del impuesto sobre bebidas azucaradas envasadas.",
+  "rango": "Decreto-ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20190910",
+  "fechaPublicacion": "20191025",
+  "fechaVigencia": "20190914",
+  "fechaActualizacionBoe": "20251220T112123Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ct/dl/2019/09/10/13",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Hecho imponible.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Sustituto del contribuyente.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Determinación de la cuota.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Periodo de liquidación, plazo y forma de presentación e ingreso de la autoliquidación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Obligaciones formales de los obligados tributarios.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Órgano competente para la gestión, recaudación e inspección.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2019-15311/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

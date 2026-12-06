@@ -6271,6 +6271,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-49",
       "Artículo 49. Catálogo Colectivo del Patrimonio Bibliogr"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "gravemente": [
@@ -12015,6 +12021,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-89",
       "Artículo 89. Consejo Gallego de Cooperación para el Des"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de prestación de servicios."
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen de prestación de servicios."
     ]
   ],
   "grafica": [
@@ -19285,6 +19303,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
     ]
   ],
   "grabarse": [
@@ -20931,6 +20955,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-89",
       "Artículo 89. Concurrencia de sanciones y relaciones con"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-141",
+      "Artículo 141. Criterios de graduación."
     ]
   ],
   "graduaran": [
@@ -26529,6 +26559,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-54",
       "Artículo 54. Tasas propias y otros ingresos de derecho "
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "gratuitas": [
@@ -27883,6 +27919,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-27",
       "Artículo 27. Juego del bingo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido del acuerdo de inicio y document"
     ]
   ],
   "gratuitos": [
@@ -28749,6 +28791,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-81",
       "Artículo 81. Medios públicos de comunicación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "gramos": [
@@ -32047,6 +32095,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "grano": [
@@ -33059,6 +33119,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-9",
       "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-21",
+      "Artículo 21. Transmisión."
     ]
   ],
   "gravado": [
@@ -38031,6 +38097,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-69",
       "Artículo 69. Accesibilidad en los espacios urbanos de u"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "granjas": [
@@ -39229,6 +39301,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Potestad de inspección."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso a la información."
     ]
   ],
   "gravosas": [
@@ -40721,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "granada": [
@@ -42515,6 +42599,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-66",
       "Artículo 66. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro electrónico de movimientos de dey"
     ]
   ],
   "graciosa": [
@@ -45401,6 +45491,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-51",
+      "Artículo 51. Administración y disposición del patrimoni"
     ]
   ],
   "gravare": [
@@ -45569,6 +45665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "gramatical": [
@@ -50405,6 +50507,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "grosa": [
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ]
 };

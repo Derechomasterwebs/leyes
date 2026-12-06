@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Definición y funciones de las colecciones m"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-102",
+      "Artículo 102. Adscripción."
     ]
   ],
   "gozar": [
@@ -8305,6 +8311,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-14",
       "Artículo 14. Bienes y derechos."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen económico, financiero y patrimonial"
     ]
   ],
   "gocen": [
@@ -10757,6 +10769,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gomera": [
@@ -12761,6 +12779,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title19",
       "art-17-3",
       "Artículo 17. Generalidades."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "goteo": [
@@ -13185,6 +13209,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-124",
       "Artículo 124. Tipos de expedientes de autorización de o"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-53",
+      "Artículo 53. Limitaciones adicionales relativas al rieg"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "gozaren": [
@@ -14141,6 +14177,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "gobex": [

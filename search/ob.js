@@ -29185,6 +29185,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-56",
       "Artículo 56. Espacio personal de relación electrónica c"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos y obligaciones."
     ]
   ],
   "obstaculos": [
@@ -46021,6 +46027,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-20",
+      "Artículo 20. Efectos del Programa Anual de Participació"
     ]
   ],
   "observado": [
@@ -55309,6 +55321,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-39",
       "Artículo 39. Fundamentos de la acción exterior gallega "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-85",
+      "Artículo 85. Restablecimiento de la legalidad."
     ]
   ],
   "obre": [
@@ -59769,6 +59787,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-62",
       "Artículo 62. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-64",
+      "Artículo 64. Informe de participación y colaboración."
     ]
   ],
   "obstaculizada": [
@@ -60957,6 +60981,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-70",
+      "Artículo 70. Código ético."
     ]
   ],
   "obligandose": [
@@ -62365,6 +62395,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
     ]
   ],
   "obstaculicen": [
@@ -63023,6 +63059,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-53",
       "Artículo 53. Requisitos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-97",
+      "Artículo 97. Irrenunciabilidad y límites a la participa"
     ]
   ],
   "obteniendo": [
@@ -63857,6 +63899,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-26",
+      "Artículo 26. Jerarquía, autoridad y subordinación."
     ]
   ],
   "obtuviere": [
@@ -68961,6 +69009,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-21",
       "Artículo 21. Establecimientos o centros de recogida de "
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "obtendria": [
@@ -72425,6 +72491,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-35",
       "Artículo 35. De la actuación inspectora."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
     ]
   ],
   "obtenerlo": [
@@ -72825,6 +72897,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-22",
       "Artículo 22. Selección del personal directivo público p"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-7",
+      "Artículo 7. Consejo del Mar Menor."
     ]
   ],
   "obro": [
@@ -73749,6 +73827,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "obligatario": [
@@ -76391,6 +76475,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-12",
       "Artículo 12. Documentación a acompañar a la solicitud."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-23",
+      "Artículo 23. Elección y funciones de la Vicepresidencia"
     ]
   ],
   "obstruccionistas": [

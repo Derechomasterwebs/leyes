@@ -13877,6 +13877,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-31",
       "Artículo 31. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-45",
+      "Artículo 45. Liquidación del presupuesto, balance anual"
     ]
   ],
   "racionalizacion": [
@@ -27011,6 +27017,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-3",
+      "Artículo 3. Habilitación excepcional de las juntas dire"
     ]
   ],
   "ratificase": [
@@ -30241,6 +30253,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "rangos": [
@@ -31873,6 +31891,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
     ]
   ],
   "ramos": [
@@ -42335,6 +42359,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-56",
+      "Artículo 56. Uniformidad, armamento y equipamiento."
     ]
   ],
   "ratificando": [
@@ -47513,6 +47549,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-67",
+      "Artículo 67. Rampas para el acceso diario de embarcacio"
     ]
   ],
   "radios": [
@@ -57109,6 +57151,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Protección de los hábitats y otros element"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "radicular": [
@@ -57117,6 +57165,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title22",
       "art-39-3",
       "Artículo 39. Limitaciones para aprovechamientos mineros"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "ranurados": [
@@ -59487,6 +59547,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-8",
+      "Artículo 8. Representación de las mujeres en el ámbito "
     ]
   ],
   "raro": [
@@ -63661,6 +63727,28 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "radiculares": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
+    ]
+  ],
+  "radiotoxico": [
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre las estancias en establecimi"
     ]
   ]
 };

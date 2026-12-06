@@ -845,6 +845,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia asistencial."
     ]
   ],
   "ncov": [

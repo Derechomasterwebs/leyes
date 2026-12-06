@@ -29719,6 +29719,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ],
   "cubierto": [
@@ -37511,6 +37517,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para obtener la condición de ben"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "cuarta": [
@@ -64035,6 +64047,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-43",
       "Artículo 43. Licencia para la extracción de algas y arg"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-12",
+      "Artículo 12. Cese."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-121",
+      "Artículo 121. Mandato y cese de las personas representa"
     ]
   ],
   "cualificados": [
@@ -66537,6 +66567,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-42",
       "Artículo 42. La desafectación: efectos y forma."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-84",
+      "Artículo 84. Rehabilitación."
     ]
   ],
   "culpa": [
@@ -86255,6 +86291,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-19",
       "Artículo 19. Del personal de las entidades del Tercer S"
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de tramitación y concesión."
     ]
   ],
   "cumplirlos": [
@@ -88709,6 +88751,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-43",
       "Artículo 43. Fondos de compensación interterritorial."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "cualitativas": [
@@ -89747,6 +89795,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-40",
       "Artículo 40. Derecho a la educación inclusiva."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-8",
+      "Artículo 8. Régimen de personal."
     ]
   ],
   "cumpliria": [
@@ -90141,6 +90201,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-52",
       "Artículo 52. Principios."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
     ]
   ],
   "cuidara": [
@@ -93423,6 +93489,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-105",
       "Artículo 105. Medidas e instrumentos para el seguimient"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-108",
+      "Artículo 108. Reconocimiento de nivel de desarrollo pro"
     ]
   ],
   "cuantificandolos": [
@@ -95595,6 +95667,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-53",
       "Artículo 53. Separación estructural de actividades y si"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title4",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "cuadernos": [
@@ -96103,6 +96181,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-113",
       "Artículo 113. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "cuarter": [
@@ -98877,6 +98961,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal Cuidador adscrito al Departamento "
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
     ]
   ],
   "culto": [
@@ -99605,6 +99701,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-17",
+      "Artículo 17. Daños en sedes de partidos políticos, sind"
     ]
   ],
   "cumplidamente": [
@@ -104161,6 +104263,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-38",
       "Artículo 38. Compromisos para la adhesión."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "curativas": [
@@ -104447,6 +104573,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "culturas": [
@@ -104875,6 +105013,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-109",
       "Artículo 109. Centros de protección de menores."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "cuidando": [
@@ -105201,6 +105345,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a ser oídas y escuchadas y a la li"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-31",
+      "Artículo 31. Personas bajo custodia."
     ]
   ],
   "cuantificado": [
@@ -107409,6 +107559,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-6",
       "Artículo 6. Obligación personal de confinamiento."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
     ]
   ],
   "cubrirla": [
@@ -108759,6 +108915,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-87",
       "Artículo 87. Consejo de la Xunta de Galicia y consejera"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title3",
+      "art-9",
+      "Artículo 9. Financiación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de inicio del aprovechamiento y plan"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones leves."
     ]
   ],
   "cuadriciclos": [
@@ -109519,6 +109693,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Modificaciones con motivo de la tramit"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-54",
+      "Artículo 54. Asuntos excluidos de la participación y co"
     ]
   ],
   "cuestionadas": [
@@ -112991,6 +113171,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Entrega de las participaciones en el Fondo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
     ]
   ],
   "cunicultura": [
@@ -116413,6 +116599,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
     ]
   ],
   "cundo": [
@@ -119579,6 +119777,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-161",
       "Artículo 161. Obligatoriedad de la inscripción."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en relación a los cré"
     ]
   ],
   "cuartil": [
@@ -124587,6 +124791,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-2",
       "Artículo 2. Restricciones sobre las especies exóticas i"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-44",
+      "Artículo 44. Abandono de cultivos."
     ]
   ],
   "cuantificaciones": [
@@ -124997,6 +125207,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-56",
       "Artículo 56. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "cupula": [

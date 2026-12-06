@@ -7303,6 +7303,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-124",
       "Artículo 124. Funcionamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
     ]
   ],
   "nulo": [
@@ -20527,6 +20533,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-32",
       "Artículo 32. Actividades en materia de residuos e insta"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen comunitario de las ayudas."
     ]
   ],
   "nutren": [
@@ -23485,6 +23503,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-43",
       "Artículo 43. Informe estadístico."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas en materia de subvenciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "nube": [
@@ -24265,6 +24301,102 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-26",
       "Artículo 26. Cadena de valor del agua."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones exigibles en función de la zo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistemas de cultivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-48",
+      "Artículo 48. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "numera": [
@@ -26881,6 +27013,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-29",
       "Artículo 29. El suelo como función natural."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "nuliparas": [

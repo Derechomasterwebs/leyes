@@ -35581,6 +35581,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-71",
       "Artículo 71. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "gananciales": [
@@ -36269,6 +36275,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "ganados": [
@@ -36849,6 +36861,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-42",
       "Artículo 42. Proximidad a la ciudadanía."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
     ]
   ],
   "gasolina": [
@@ -44665,6 +44683,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-115",
       "Artículo 115. Premios deportivos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-40",
+      "Artículo 40. Incentivos al voluntariado."
     ]
   ],
   "gays": [

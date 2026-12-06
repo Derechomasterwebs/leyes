@@ -24065,6 +24065,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-104",
       "Artículo 104. Nombramiento de liquidadores."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación."
     ]
   ],
   "querella": [
@@ -25365,6 +25371,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-141",
+      "Artículo 141. Criterios de graduación."
     ]
   ],
   "quebrantado": [
@@ -29679,6 +29691,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia sanitaria."
     ]
   ],
   "queriendo": [
@@ -31305,6 +31323,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-requisitos-para-poder-solicitar-el-reconoci",
       "Artículo primero. Requisitos para poder solicitar el re"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-145",
+      "Artículo 145. Ejecutividad."
     ]
   ],
   "quirurgico": [

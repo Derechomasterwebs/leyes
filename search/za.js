@@ -1456,5 +1456,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-72",
       "Artículo 72. Modalidades de caza."
     ]
+  ],
+  "zanahoria": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
   ]
 };

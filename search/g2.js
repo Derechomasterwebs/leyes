@@ -38,5 +38,21 @@ window.BOE_SEARCH_SHARDS["g2"] = {
       "art-16",
       "Artículo 16. Seguimiento del Plan de Recuperación, Tran"
     ]
+  ],
+  "g2000": [
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-4",
+      "Artículo 4. Donaciones para apoyo frente al COVID-19."
+    ]
+  ],
+  "g20000": [
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-4",
+      "Artículo 4. Donaciones para apoyo frente al COVID-19."
+    ]
   ]
 };

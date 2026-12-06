@@ -18007,6 +18007,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Concurso de infracciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
     ]
   ],
   "impuesta": [
@@ -35081,6 +35087,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-26",
       "Artículo 26. Programas de fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-68",
+      "Artículo 68. Turismo sostenible."
     ]
   ],
   "impidan": [
@@ -36879,6 +36891,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Profesión de profesor o profesora de Educac"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-41",
+      "Artículo 41. Convalidación."
     ]
   ],
   "impartidos": [
@@ -43233,6 +43251,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-40",
       "Artículo 40. Clasificación de los polígonos de activida"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "implementarse": [
@@ -43723,6 +43747,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-54",
+      "Artículo 54. Suspensión y disolución de los órganos de "
     ]
   ],
   "impulsado": [
@@ -46535,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-18",
       "Artículo 18. Financiación institucional de las actuacio"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia de Economía Circular de Castilla"
     ]
   ],
   "impugnado": [
@@ -50991,6 +51033,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-23",
+      "Artículo 23. Elección y funciones de la Vicepresidencia"
     ]
   ],
   "impugnarla": [
@@ -54609,6 +54657,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-15",
       "Artículo 15. Avocación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-40",
+      "Artículo 40. Inadmisión de solicitudes."
     ]
   ],
   "impugnar": [
@@ -60759,6 +60813,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones del Comité Ejecutivo."
     ]
   ],
   "imponerse": [
@@ -65869,6 +65929,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-41",
+      "Artículo 41. Convalidación."
     ]
   ],
   "impulsara": [
@@ -76541,6 +76607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-79",
       "Artículo 79. Sujetos responsables de las infracciones a"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización del crédito fiscal."
     ]
   ],
   "imposible": [
@@ -82647,6 +82719,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "impersonal": [
@@ -86643,6 +86721,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-32",
       "Artículo 32. Suspensión y continuidad de actuaciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitudes imprecisas."
     ]
   ],
   "imposibilitado": [
@@ -90587,6 +90671,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-27",
       "Artículo 27. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
     ]
   ],
   "imponen": [
@@ -91315,6 +91405,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de los juegos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title4",
+      "art-15",
+      "Artículo 15. Sanciones."
     ]
   ],
   "impresa": [
@@ -102475,6 +102577,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-50",
       "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-9",
+      "Artículo 9. Conciliación y corresponsabilidad."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-10",
+      "Artículo 10. División sexual del trabajo y oportunidade"
     ]
   ],
   "implicitamente": [
@@ -103781,6 +103901,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "imperio": [
@@ -105099,6 +105243,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Reducción de plazos y simplificación de trá"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "imputa": [
@@ -106987,6 +107137,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-6",
+      "Artículo 6. Formación y capacitación en igualdad."
     ]
   ],
   "imponerla": [
@@ -107831,6 +107987,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-55",
       "Artículo 55. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
     ]
   ],
   "impugnarlo": [
@@ -108141,6 +108303,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "imprescriptibles": [
@@ -110581,6 +110749,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "impulsados": [
@@ -111495,6 +111681,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-13",
+      "Artículo 13. Mecanismos de control."
     ]
   ],
   "impulsadas": [
@@ -113281,6 +113473,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Justificación de las distintas formas de me"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
     ]
   ],
   "imputara": [
@@ -118209,6 +118407,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones de las entidades colaboradora"
     ]
   ],
   "imposibilitar": [
@@ -119465,6 +119675,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-13",
+      "Artículo 13. Mecanismos de control."
     ]
   ],
   "imparte": [
@@ -120091,6 +120307,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-15",
       "Artículo 15. Fraccionamiento, suspensión, reducción o s"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "impidiesen": [
@@ -120459,6 +120687,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Circunstancias impeditivas para la obtenci"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-73",
+      "Artículo 73. Carácter eliminatorio del curso de formaci"
     ]
   ],
   "importadoras": [
@@ -120717,6 +120951,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Venta automática."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "impulsores": [
@@ -121257,6 +121497,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-89",
       "Artículo 89. Fomento del ocio responsable."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
     ]
   ],
   "imposibilidades": [
@@ -121743,6 +121989,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-12",
       "Artículo 12. Exención del pago del canon del agua y del"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title2",
+      "art-20",
+      "Artículo 20. Tratamiento de importes de canon del agua "
     ]
   ],
   "impulsivo": [
@@ -123469,6 +123721,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de reposición y de indemnizac"
     ]
   ],
   "imposibilitante": [
@@ -124981,6 +125245,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-15",
       "Artículo 15. Impulso del reconocimiento del Tercer Sect"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-44",
+      "Artículo 44. Abandono de cultivos."
     ]
   ],
   "impermeabilizaciones": [
@@ -125171,6 +125447,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "imposibilitara": [
@@ -126161,6 +126443,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-36",
       "Artículo 36. Conservación del firme de los caminos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
     ]
   ],
   "implicandose": [
@@ -126241,6 +126541,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de buenas prácticas a desempeñar p"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
     ]
   ],
   "impermeable": [
@@ -126417,6 +126723,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-111",
       "Artículo 111. Parámetros y condiciones de las edificaci"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-41",
+      "Artículo 41. Recogida de agua de los invernaderos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "impulsion": [
@@ -126855,6 +127173,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-23",
       "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-133",
+      "Artículo 133. Protección social."
     ]
   ],
   "impedirle": [
@@ -128809,6 +129133,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de buenas prácticas para el sector"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
     ]
   ],
   "imperfectos": [
@@ -129367,6 +129697,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-10",
       "Artículo 10. Solicitudes incompletas o imprecisas."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitudes imprecisas."
     ]
   ],
   "impresor": [
@@ -129523,6 +129859,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas especiales de información y agilid"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas especiales de información y agilid"
     ]
   ],
   "imprimirlas": [

@@ -21351,6 +21351,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
     ]
   ],
   "clasificaciones": [
@@ -24675,6 +24681,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-20",
       "Artículo 20. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-34",
+      "Artículo 34. Censo electoral."
     ]
   ],
   "claros": [
@@ -33757,6 +33769,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-35",
+      "Artículo 35. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
     ]
   ],
   "clasifiquen": [
@@ -36937,6 +36961,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-12",
       "Artículo 12. Personas voluntarias."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-13",
+      "Artículo 13. Las personas voluntarias."
     ]
   ],
   "clausurar": [
@@ -39545,6 +39575,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-42",
       "Artículo 42. Proximidad a la ciudadanía."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-115",
+      "Artículo 115. Retribuciones complementarias en la Ertza"
     ]
   ],
   "cl2008m": [
@@ -39869,6 +39905,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "clm": [
+    [
+      "BOE-A-2020-1533",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación y composición."
     ]
   ]
 };

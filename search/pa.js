@@ -21617,6 +21617,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación y funciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-9",
+      "Artículo 9. Incentivos económicos."
     ]
   ],
   "paisajisticos": [
@@ -25699,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-41",
       "Artículo 41. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-7",
+      "Artículo 7. Compatibilidades."
     ]
   ],
   "paises": [
@@ -29863,6 +29881,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de delimitación de las áreas"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title3",
+      "art-25",
+      "Artículo 25. El Consejo del Diálogo Social de Castilla-"
     ]
   ],
   "partidas": [
@@ -49005,6 +49035,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Gastos generales y de servicios individuale"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "parientes": [
@@ -71215,6 +71257,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Ejercicio 2020."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title2",
+      "art-2",
+      "Artículo 2. Impuesto sobre las emisiones de dióxido de "
     ]
   ],
   "participando": [
@@ -81105,6 +81153,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "parques": [
@@ -92115,6 +92169,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Enfoque de género."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones sindicales y empresariales m"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title3",
+      "art-23",
+      "Artículo 23. Criterios de representatividad."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Regional de Mecenazgo Cultural y D"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación para la igualdad de oportunid"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "paisajistico": [
@@ -95959,6 +96043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
     ]
   ],
   "pasan": [
@@ -98583,6 +98673,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ],
   "pasado": [
@@ -108109,6 +108205,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-9",
+      "Artículo 9. Adecuación del entorno exterior de los cent"
     ]
   ],
   "pandemia": [
@@ -108723,6 +108825,66 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Gastos subvencionables e intensidad de la a"
+    ],
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-1",
+      "Artículo 1. Complemento de productividad extraordinario"
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-3",
+      "Artículo 3. Objeto."
+    ],
+    [
+      "BOE-A-2020-5650",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia asistencial."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-2",
+      "Artículo 2. Previsiones en materia presupuestaria."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-3",
+      "Artículo 3. Previsiones en materia financiera."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-5",
+      "Artículo 5. Previsiones en materia de contratación."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-6",
+      "Artículo 6. Previsiones en materia económica."
+    ],
+    [
+      "BOE-A-2020-4559",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración entre órganos de contratación."
     ]
   ],
   "parir": [
@@ -110257,6 +110419,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-56-bis",
       "Artículo 56 bis. Procedimiento de anticipo de caja fija"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-25",
+      "Artículo 25. Información de las ayudas y subvenciones."
     ]
   ],
   "participaba": [
@@ -117603,6 +117771,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Consejería competente en investigación, de"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-37",
+      "Artículo 37. Acceso a la cultura y al deporte."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "paternofiliales": [
@@ -119759,6 +119939,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "pareceres": [
@@ -121383,6 +121569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title14",
       "art-202",
       "Artículo 202. Prescripción."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-18",
+      "Artículo 18. Caducidad del título habilitante."
     ]
   ],
   "palma": [
@@ -124893,6 +125085,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-15",
+      "Artículo 15. Titularidad compartida de las explotacione"
     ]
   ],
   "padezcan": [
@@ -125195,6 +125399,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-63",
       "Artículo 63. Contenido y finalidad del derecho."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-20",
+      "Artículo 20. Instalación de elementos de seguridad."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo público."
     ]
   ],
   "padecido": [
@@ -125987,6 +126203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-58",
       "Artículo 58. Moción de censura y cuestión de confianza."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-65",
+      "Artículo 65. Pruebas específicas."
     ]
   ],
   "parque": [
@@ -132801,6 +133023,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Comité de Expertos Multidisciplinar."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-133",
+      "Artículo 133. Protección social."
     ]
   ],
   "pandemias": [
@@ -133803,6 +134031,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la participación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los titulares del derecho a la "
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-13",
+      "Artículo 13. Inicio de los procedimientos de participac"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido del acuerdo de inicio y document"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-17",
+      "Artículo 17. Terminación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-21",
+      "Artículo 21. Especialidades de los procedimientos de pa"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho a participar."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-53",
+      "Artículo 53. Garantías para la participación y colabora"
     ]
   ],
   "paralimpicos": [
@@ -136291,6 +136585,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-127",
       "Artículo 127. Enajenación de bienes embargados."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento de liquidación."
     ]
   ],
   "patronal": [
@@ -138895,6 +139195,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "pala": [
@@ -146455,6 +146761,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. Evaluación del sistema de I+D+i de Castill"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de participación "
     ]
   ],
   "patines": [
@@ -149737,6 +150049,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title2",
+      "art-3",
+      "Artículo 3. Misión."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-40",
+      "Artículo 40. Fomento del movimiento asociativo."
     ]
   ],
   "pacificamente": [
@@ -156055,6 +156379,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección contra ruidos y vibraciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
     ]
   ],
   "parece": [
@@ -156857,6 +157187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "pax": [
@@ -157743,6 +158079,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Sede de la Presidencia."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras en la gestión de la"
     ]
   ],
   "palinurus": [
@@ -159337,6 +159679,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-3-45",
       "Artículo 3.10-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "palanca": [
@@ -160643,6 +160991,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "pastar": [
@@ -164663,6 +165017,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "padecerla": [
@@ -165431,6 +165791,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "pantano": [
@@ -170541,6 +170907,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas en el ámbito de la vivienda."
     ]
   ],
   "patogenica": [
@@ -173815,6 +174187,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "patriarcal": [

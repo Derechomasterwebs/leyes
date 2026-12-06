@@ -1635,6 +1635,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-3",
+      "Artículo 3. Valoraciones y auditorías energéticas de ac"
     ]
   ],
   "apoyado": [
@@ -21133,6 +21139,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-39",
       "Artículo 39. Delegación y apoderamientos."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
     ]
   ],
   "aprobara": [
@@ -27989,6 +28001,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-97",
       "Artículo 97. Medidas en materia de juventud."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-53",
+      "Artículo 53. Relaciones camerales."
     ]
   ],
   "aprendizaje": [
@@ -38231,6 +38249,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-25",
       "Artículo 25. Declaración de carga contaminante."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-25",
+      "Artículo 25. Programa de control y mejora de las redes "
     ]
   ],
   "aportados": [
@@ -47987,6 +48011,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Desarrollo y ejecución de la Estrategia ga"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "aprendizajes": [
@@ -48697,6 +48745,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-39",
+      "Artículo 39. Plan de formación anual para la actividad "
     ]
   ],
   "aplicando": [
@@ -59149,6 +59215,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "aplicarse": [
@@ -60689,6 +60761,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-76",
       "Artículo 76. Promoción de servicios sanitarios hacia el"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "aprobatorio": [
@@ -79055,6 +79133,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-103",
       "Artículo 103. Pago del precio por parte de los adquiren"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-14",
+      "Artículo 14. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-13",
+      "Artículo 13. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "apreciaran": [
@@ -80855,6 +80951,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-33",
       "Artículo 33. Resolución."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-44",
+      "Artículo 44. Incumplimiento de los principios presupues"
     ]
   ],
   "aparicion": [
@@ -82797,6 +82899,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-82",
       "Artículo 82. Consultas ciudadanas abiertas de carácter "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-53",
+      "Artículo 53. Garantías para la participación y colabora"
     ]
   ],
   "apoderamientos": [
@@ -85179,6 +85287,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-77",
       "Artículo 77. Defensa de los intereses del sector del ma"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-3",
+      "Artículo 3. Abono del precio en los procedimientos de c"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
     ]
   ],
   "aperitivos": [
@@ -89847,6 +89973,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apatrida": [
@@ -94055,6 +94187,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-31",
       "Artículo 31. Retribuciones de los funcionarios de la Ge"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
     ]
   ],
   "apartandose": [
@@ -94655,6 +94793,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-50",
+      "Artículo 50. Informes."
     ]
   ],
   "apareciere": [
@@ -99999,6 +100143,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-40",
+      "Artículo 40. Fomento del movimiento asociativo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "aporofobia": [
@@ -100961,6 +101117,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-13",
       "Artículo 13. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "aplazarse": [
@@ -101269,6 +101431,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-14",
+      "Artículo 14. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-13",
+      "Artículo 13. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "aportarsele": [
@@ -101993,6 +102167,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Aplazamiento excepcional de deudas tributar"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-14",
+      "Artículo 14. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-13",
+      "Artículo 13. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "aplicabilidad": [
@@ -103493,6 +103697,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-40",
       "Artículo 40. Personas y entidades beneficiarias del mec"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "apostolico": [
@@ -109295,6 +109505,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-40",
       "Artículo 40. Listas de empleo subsidiarias."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-48",
+      "Artículo 48. Forma, plazo y presentación de la reclamac"
     ]
   ],
   "aparente": [
@@ -113277,6 +113493,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-15",
       "Artículo 15. Aplazamiento o fraccionamiento de las cant"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
     ]
   ],
   "aprobatoria": [
@@ -113847,6 +114069,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-83",
       "Artículo 83. Usos admitidos de la biomasa."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "aparejos": [
@@ -114299,6 +114533,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "aproximar": [
@@ -119547,6 +119787,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-97",
       "Artículo 97. Detención de un vehículo en paso a nivel, "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "aproveche": [
@@ -120029,6 +120275,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-38",
       "Artículo 38. El Presidente."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "apilarse": [
@@ -120453,6 +120705,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de actuación."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title4",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "apostar": [
@@ -120485,6 +120749,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistemas de cultivos."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "apariencias": [
@@ -121423,6 +121699,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-10",
       "Artículo 10. Apertura al tráfico de los aeródromos de u"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "apnea": [
@@ -123165,6 +123447,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Formas de presentación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "aplicandoles": [
@@ -123773,6 +124061,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "aprehenderan": [
@@ -125101,6 +125395,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-8",
       "Artículo 8. Estatutos de la entidad gestora."
+    ]
+  ],
+  "aparejarse": [
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ]
 };

@@ -3055,6 +3055,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "localizada": [
@@ -6715,6 +6721,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-13",
       "Artículo 13. Información y publicidad."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso de los símbolos de Navarra."
     ]
   ],
   "lotes": [
@@ -8323,6 +8335,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso de los símbolos de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-10",
+      "Artículo 10. Uso público del escudo de Navarra."
     ]
   ],
   "localizara": [
@@ -12357,6 +12387,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "localizados": [
@@ -13395,6 +13431,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluación de los planes, programas y proy"
     ]
   ],
   "lograrse": [
@@ -17697,6 +17739,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "longitud": [
@@ -19109,6 +19157,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-86",
+      "Artículo 86. Registro de Expedientes Sancionadores en m"
     ]
   ],
   "losas": [
@@ -19651,6 +19705,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-32",
       "Artículo 32. Actividades en materia de residuos e insta"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "logran": [
@@ -20793,6 +20865,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-14",
       "Artículo 14. Ocupación de terrenos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "logo": [
@@ -23141,6 +23219,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "locutorios": [
@@ -23961,6 +24045,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-90",
       "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-4",
+      "Artículo 4. Obligaciones de los poderes públicos y de l"
     ]
   ],
   "localizaron": [

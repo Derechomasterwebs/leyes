@@ -22527,6 +22527,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-18",
+      "Artículo 18. Información económico-financiera."
     ]
   ],
   "publicara": [
@@ -38987,6 +38993,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-51",
       "Artículo 51. Procedimiento para la realización de acuer"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "publicarlo": [
@@ -39049,6 +39061,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-31",
       "Artículo 31. Concesión de subvenciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-69",
+      "Artículo 69. Obligaciones y derechos de las personas y "
     ]
   ],
   "publicitado": [
@@ -39147,6 +39165,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-55",
       "Artículo 55. Información sobre gestión pública."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "puja": [
@@ -40925,6 +40949,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Medidas provisionales durante la instrucci"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "publicandolos": [
@@ -51239,6 +51287,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de las modalidades de mecenazgo."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-13",
+      "Artículo 13. Requisitos de las donaciones."
     ]
   ],
   "puntualmente": [
@@ -52347,6 +52401,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-8",
       "Artículo 8. Complemento de puesto de trabajo."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-16",
+      "Artículo 16. Determinación del importe de las subvencio"
     ]
   ],
   "pulverulentos": [
@@ -54425,6 +54485,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-52",
+      "Artículo 52. Limitaciones adicionales relativas a la fe"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación de estiércol y purines con valo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "publicitarlos": [
@@ -55649,6 +55739,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro electrónico de movimientos de dey"
     ]
   ],
   "pupilar": [
@@ -57441,6 +57543,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "puerro": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ]
 };

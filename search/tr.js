@@ -42505,6 +42505,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-75",
       "Artículo 75. Retorno y permanencia del talento en zonas"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-111",
+      "Artículo 111. Derechos."
+    ],
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-3",
+      "Artículo 3. Disposiciones comunes."
     ]
   ],
   "tripartito": [
@@ -42663,6 +42675,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. El Consejo Rector de Salud Laboral. Natura"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo del Diálogo Social de Cataluña."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title3",
+      "art-25",
+      "Artículo 25. El Consejo del Diálogo Social de Castilla-"
     ]
   ],
   "trazabilidad": [
@@ -52663,6 +52687,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title2",
+      "art-2",
+      "Artículo 2. Tributos sobre el juego."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-15",
+      "Artículo 15. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-3",
+      "Artículo 3. Bonificación de la tasa fiscal sobre los ju"
     ]
   ],
   "trimestralmente": [
@@ -55839,6 +55887,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de inclusión."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "transcurridos": [
@@ -72187,6 +72241,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
     ]
   ],
   "trabajasen": [
@@ -73985,6 +74045,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-40",
       "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "transitar": [
@@ -77451,6 +77517,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tramitado": [
@@ -85729,6 +85801,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-50",
       "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-43",
+      "Artículo 43. Manejo de restos de cultivo."
     ]
   ],
   "transmitidos": [
@@ -93997,6 +94075,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-75",
       "Artículo 75. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-31",
+      "Artículo 31. Personas bajo custodia."
     ]
   ],
   "transborden": [
@@ -94697,6 +94781,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-11",
       "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-140",
+      "Artículo 140. Sanciones."
     ]
   ],
   "tratados": [
@@ -101261,6 +101351,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "transversalidad": [
@@ -102139,6 +102235,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación para la igualdad de oportunid"
     ]
   ],
   "tramiten": [
@@ -127281,6 +127395,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "transportaron": [
@@ -128321,6 +128447,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "transeuntes": [
@@ -138783,6 +138915,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y funciones de los museos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "tramitadas": [
@@ -140601,6 +140745,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-66",
       "Artículo 66. Documentación precisa para la solicitud de"
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de tramitación y concesión."
     ]
   ],
   "trabajando": [
@@ -140969,6 +141119,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-43",
       "Artículo 43. Derechos y obligaciones de las Organizacio"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades de iniciativa"
     ]
   ],
   "trasnacional": [
@@ -141909,6 +142065,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "trae": [
@@ -143775,6 +143937,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-108",
       "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-21",
+      "Artículo 21. Transmisión."
     ]
   ],
   "transcribirse": [
@@ -146233,6 +146401,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-67",
       "Artículo 67. Admisión a trámite de solicitudes de autor"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento de concesión."
     ]
   ],
   "trienio": [
@@ -147693,6 +147867,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-96",
       "Artículo 96. Guarda."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación transitoria excepcional sin dest"
     ]
   ],
   "trebep": [
@@ -154047,6 +154233,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-52",
       "Artículo 52. Pago."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "traspasarle": [
@@ -155379,6 +155571,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-6",
       "Artículo 6. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
     ]
   ],
   "transmitentes": [
@@ -156037,6 +156235,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. Planificación de actuaciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-104",
+      "Artículo 104. Adscripción provisional tras el cese."
     ]
   ],
   "tributara": [
@@ -157921,6 +158125,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "tropa": [
@@ -162869,6 +163091,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-24",
       "Artículo 24. Las patronas y los patronos."
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
     ]
   ],
   "transcurren": [
@@ -165991,6 +166219,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-segundo-modificacion-del-real-decreto-1955-2000-de-",
       "Artículo segundo. Modificación del Real Decreto 1955/20"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
     ]
   ],
   "transportable": [
@@ -166455,6 +166689,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-54",
+      "Artículo 54. Suspensión y disolución de los órganos de "
     ]
   ],
   "trazados": [
@@ -168131,6 +168371,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "traduzca": [
@@ -170691,6 +170937,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-123",
+      "Artículo 123. Garantías y derechos."
     ]
   ],
   "trasversal": [
@@ -172037,6 +172289,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "tramitaban": [
@@ -173983,6 +174241,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-47",
       "Artículo 47. Financiación."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-6",
+      "Artículo 6. Abono de las Ayudas de Emergencia de las En"
     ]
   ],
   "transportadora": [
@@ -176371,6 +176635,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Cooperación en compromisos internacionales."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "transbordar": [
@@ -177689,6 +177959,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "trepar": [
@@ -179559,6 +179835,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-6",
       "Artículo 6. Actividades de voluntariado."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimientos de participación ciudadana."
     ]
   ],
   "transfirio": [
@@ -181299,6 +181581,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-7",
       "Artículo 7. Delimitación."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
     ]
   ],
   "traducen": [
@@ -181319,6 +181607,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "triangular": [
@@ -183279,6 +183573,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-23",
       "Artículo 23. Permiso de inicio."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-59",
+      "Artículo 59. Necesidades eventuales."
     ]
   ],
   "tractor": [
@@ -188607,6 +188907,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Transparencia en el ciclo urbano del agua."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "traficantes": [
@@ -190345,6 +190651,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-14",
       "Artículo 14. Procedimiento para la modificación del ámb"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan Cameral de Andalucía."
     ]
   ],
   "transgenicas": [

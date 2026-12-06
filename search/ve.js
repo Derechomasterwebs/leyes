@@ -3133,6 +3133,54 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-41",
+      "Artículo 41. Recogida de agua de los invernaderos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-72",
+      "Artículo 72. Actividades deportivas y recreativas en el"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-6",
+      "Artículo 6. Dimensión."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "velar": [
@@ -22507,6 +22555,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Pérdida de la condición de entidad de econo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
     ]
   ],
   "velaran": [
@@ -27027,6 +27081,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios aplicables a la creación y trans"
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
     ]
   ],
   "versar": [
@@ -27605,6 +27665,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades Colaboradoras de la Administraci"
     ]
   ],
   "vendra": [
@@ -31093,6 +31159,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-24",
       "Artículo 24. Investigación a instancia de parte."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "veintidos": [
@@ -34293,6 +34365,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "veintiuno": [
@@ -43323,6 +43401,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-11",
       "Artículo 11. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo del Diálogo Social de Cataluña."
     ]
   ],
   "version": [
@@ -49421,6 +49505,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-13",
       "Artículo 13. Endeudamiento a corto plazo."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "veran": [
@@ -49891,6 +49993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Moratoria de la emisión de liquidaciones de"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-3",
+      "Artículo 3. Reclasificación de suelo urbanizable."
     ]
   ],
   "venido": [
@@ -57473,6 +57581,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-38",
+      "Artículo 38. Ayudas extraordinarias."
     ]
   ],
   "verifiquen": [
@@ -58737,6 +58851,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-20",
       "Artículo 20. Medidas extraordinarias de movilidad de lo"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
     ]
   ],
   "velarse": [
@@ -64283,6 +64409,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-61",
+      "Artículo 61. Auxiliares de policía."
     ]
   ],
   "venda": [
@@ -72189,6 +72321,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
     ]
   ],
   "versaran": [
@@ -72419,6 +72557,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-126",
+      "Artículo 126. Pactos y acuerdos."
     ]
   ],
   "versado": [
@@ -79179,6 +79323,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "venderse": [
@@ -82865,6 +83015,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. Diagnóstico y adopción de iniciativas."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "verazmente": [
@@ -84015,6 +84177,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-30",
       "Artículo 30. Venta a domicilio."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-2",
+      "Artículo 2. Sustituto del contribuyente."
     ]
   ],
   "ventanillas": [
@@ -88671,6 +88839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-20",
       "Artículo 20. Directrices generales de la transición ene"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-43",
+      "Artículo 43. Manejo de restos de cultivo."
     ]
   ],
   "venciese": [
@@ -89223,6 +89397,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-67",
       "Artículo 67. Limitaciones de la facultad de disponer."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-4",
+      "Artículo 4. Periodo de liquidación, plazo y forma de pr"
     ]
   ],
   "venteada": [
@@ -90107,6 +90293,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-77",
       "Artículo 77. Lengua de las disposiciones y comunicacion"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-13",
+      "Artículo 13. Prohibición de uso en versiones no oficial"
     ]
   ],
   "vetar": [
@@ -90929,6 +91121,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "vestigios": [
@@ -94593,6 +94791,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "vector": [
@@ -95449,6 +95653,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-22",
       "Artículo 22. Medidas en el ámbito de los medios de comu"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "vendedoras": [
@@ -95651,6 +95861,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "vestira": [
@@ -95861,6 +96077,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-15",
       "Artículo 15. Las bibliotecas de los centros públicos de"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las entidades de iniciativa soc"
     ]
   ],
   "vestigio": [
@@ -97881,6 +98103,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-53",
       "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-5",
+      "Artículo 5. Ampliación del plazo para publicar la lista"
     ]
   ],
   "vem": [

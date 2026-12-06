@@ -8047,6 +8047,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. El Espacio Digital del Gobierno Abierto."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "busingen": [
@@ -11645,6 +11657,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-70",
       "Artículo 70. Internacionalización del Sistema universit"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa anual de formación en gestión ener"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "buscaran": [
@@ -15517,6 +15541,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "burnout": [
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ]
 };

@@ -8609,6 +8609,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-9",
       "Artículo 9. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-11",
+      "Artículo 11. Transparencia y control de las acciones de"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-22",
+      "Artículo 22. Importe de los créditos fiscales."
     ]
   ],
   "donaciones": [
@@ -25011,6 +25029,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes, procedimiento de concesión y d"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación presupuestaria y financiación."
     ]
   ],
   "dotados": [
@@ -31961,6 +31991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-18",
       "Artículo 18. Órganos."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación y coordinación territorial."
     ]
   ],
   "documentar": [
@@ -41959,6 +41995,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-15",
       "Artículo 15. Ordenación, instrucción y resolución de co"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-39",
+      "Artículo 39. Plan de formación anual para la actividad "
     ]
   ],
   "documentarios": [
@@ -42925,6 +42967,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos de las modalidades de mecenazgo."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos de las Cámaras."
     ]
   ],
   "documenten": [
@@ -45993,6 +46053,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-132",
       "Artículo 132. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-13",
+      "Artículo 13. Las personas voluntarias."
     ]
   ],
   "domicilios": [
@@ -52243,6 +52309,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
     ]
   ],
   "donataria": [
@@ -52389,6 +52461,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-6",
       "Artículo 6. Justificación de las distintas formas de me"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
     ]
   ],
   "doblemente": [
@@ -56707,6 +56785,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-80",
       "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-22",
+      "Artículo 22. Importe de los créditos fiscales."
     ]
   ],
   "dote": [
@@ -57429,6 +57513,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación de los recursos humanos en los "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-40",
+      "Artículo 40. Formación permanente."
     ]
   ],
   "dor": [
@@ -60833,6 +60923,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-11",
       "Artículo 11. Incentivos fiscales de las donaciones y de"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-11",
+      "Artículo 11. Transparencia y control de las acciones de"
     ]
   ],
   "domain": [
@@ -61111,6 +61207,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen comunitario de las ayudas."
     ]
   ],
   "doras": [
@@ -62835,6 +62937,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-67",
       "Artículo 67. Constitución de las entidades deportivas."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "donasen": [

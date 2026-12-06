@@ -6549,6 +6549,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-22",
+      "Artículo 22. Deberes."
     ]
   ],
   "erige": [
@@ -7753,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-22",
       "Artículo 22. Estudio geológico-geotécnico del emplazami"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
     ]
   ],
   "ertzaintza": [
@@ -8031,6 +8043,246 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-93",
       "Artículo 93. Personal inspector."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-6",
+      "Artículo 6. Departamento competente en materia de segur"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-9",
+      "Artículo 9. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación y funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-35",
+      "Artículo 35. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-36",
+      "Artículo 36. Funciones por escalas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-39",
+      "Artículo 39. Aprobación de las relaciones de puestos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-42",
+      "Artículo 42. Capacitación lingüística."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones de la Ertzaintza."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-50",
+      "Artículo 50. Organización."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-52",
+      "Artículo 52. Régimen del personal adscrito a la Policía"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-53",
+      "Artículo 53. Participación en foros."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-59",
+      "Artículo 59. Necesidades eventuales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-69",
+      "Artículo 69. Reglas de ingreso en policías locales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-80",
+      "Artículo 80. Acceso a la Escala de Facultativos y Técni"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-83",
+      "Artículo 83. Jubilación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-89",
+      "Artículo 89. Servicio activo modulado por la edad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-104",
+      "Artículo 104. Adscripción provisional tras el cese."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-106",
+      "Artículo 106. Movilidad entre cuerpos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-113",
+      "Artículo 113. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-114",
+      "Artículo 114. Estructura y régimen retributivo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-115",
+      "Artículo 115. Retribuciones complementarias en la Ertza"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-116",
+      "Artículo 116. Gratificaciones por servicios extraordina"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-118",
+      "Artículo 118. Libertad sindical."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-120",
+      "Artículo 120. Elecciones a representantes del personal."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-123",
+      "Artículo 123. Garantías y derechos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-125",
+      "Artículo 125. Negociación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-128",
+      "Artículo 128. Servicio de prevención para la Ertzaintza"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-131",
+      "Artículo 131. Delegados y delegadas de prevención en la"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-132",
+      "Artículo 132. Comité de Seguridad y Salud de la Ertzain"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-133",
+      "Artículo 133. Protección social."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ],
   "eresma": [
@@ -8237,6 +8489,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "erosiva": [
@@ -8371,6 +8629,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para el sostenimiento del empleo y "
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho subjetivo a la vivienda."
     ]
   ],
   "eras": [
@@ -8677,6 +8947,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-107",
       "Artículo 107. Integración del principio de igualdad en "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "ero": [

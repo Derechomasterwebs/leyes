@@ -6227,6 +6227,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-15",
       "Artículo 15. Inversión y justificación de fondos europe"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
     ]
   ],
   "lugano": [
@@ -9081,6 +9093,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-21",
       "Artículo 21. Contenido del Plan director."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "lucrativamente": [
@@ -10239,6 +10257,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-58",
       "Artículo 58. Derecho al juego, descanso, esparcimiento "
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "lujo": [
@@ -10675,6 +10699,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Compatibilidad de aprovechamientos terapéu"
     ]
   ],
   "lusitania": [
@@ -11349,6 +11397,144 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas generales contra la transfobia e i"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de declaración de aguas terma"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Título habilitante."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de inicio del aprovechamiento y plan"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos administrativos del título habilit"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaración de utilidad pública del aprove"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-18",
+      "Artículo 18. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-21",
+      "Artículo 21. Transmisión."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones higiénico-sanitarias de las in"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad y seguridad d"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Compatibilidad de aprovechamientos terapéu"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-28",
+      "Artículo 28. Inspección."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "lumbreras": [
@@ -11465,6 +11651,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-43",
       "Artículo 43. Honores fúnebres al Heredero de la Corona."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
     ]
   ],
   "ludopatia": [

@@ -3373,6 +3373,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-15",
+      "Artículo 15. Daños en viviendas."
     ]
   ],
   "entendiendo": [
@@ -51975,6 +51981,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-54",
       "Artículo 54. Información sobre los procedimientos y ser"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "entenderan": [
@@ -56175,6 +56193,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Complemento de puesto directivo de Jefatura"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-107",
+      "Artículo 107. Sistemas de desarrollo profesional."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-108",
+      "Artículo 108. Reconocimiento de nivel de desarrollo pro"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-110",
+      "Artículo 110. Evaluación anual del desempeño y efectos "
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesto de trabajo de Conductor, número de p"
     ]
   ],
   "encargarse": [
@@ -59937,6 +59991,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-88",
+      "Artículo 88. Suspensión provisional de funciones."
     ]
   ],
   "entregado": [
@@ -62515,6 +62575,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-17",
       "Artículo 17. Requisitos formales de la encomienda de ge"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-23",
+      "Artículo 23. Información de los convenios, encomiendas "
     ]
   ],
   "encontrarse": [
@@ -69963,6 +70029,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2020-7441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 11/2018, de 21 de di"
     ]
   ],
   "entrado": [
@@ -81071,6 +81143,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-76",
       "Artículo 76. Laudo arbitral."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen de control."
     ]
   ],
   "engloben": [
@@ -83277,6 +83355,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-98",
       "Artículo 98. Cese de la tutela y guarda."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "enumeren": [
@@ -89541,6 +89631,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-107",
       "Artículo 107. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
     ]
   ],
   "encuadradas": [
@@ -102221,6 +102317,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "ensilado": [
@@ -103161,6 +103263,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-109",
       "Artículo 109. Enajenación de inmuebles litigiosos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-42",
+      "Artículo 42. Aprobación del presupuesto."
     ]
   ],
   "envejecimiento": [
@@ -105789,6 +105897,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-45",
+      "Artículo 45. El Consejo Extremeño del Voluntariado."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-56",
+      "Artículo 56. Instrumentos específicos de participación "
     ]
   ],
   "encomendaran": [
@@ -111217,6 +111337,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title10",
       "art-109",
       "Artículo 109. Establecimiento de oficinas autonómicas t"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-9",
+      "Artículo 9. Incentivos económicos."
     ]
   ],
   "entenderlo": [
@@ -112099,6 +112225,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-26",
+      "Artículo 26. Jerarquía, autoridad y subordinación."
     ]
   ],
   "encontraren": [
@@ -114141,6 +114273,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia sanitaria."
     ]
   ],
   "enfrentamientos": [
@@ -115157,6 +115295,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-59",
       "Artículo 59. Ocupación de edificios y otros inmuebles p"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-123",
+      "Artículo 123. Garantías y derechos."
     ]
   ],
   "entrevistas": [
@@ -115999,6 +116143,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-38",
       "Artículo 38. Acceso a dependencias, archivos y registro"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-96",
+      "Artículo 96. Libre designación."
     ]
   ],
   "encubrieren": [
@@ -119661,6 +119817,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-28",
       "Artículo 28. Elementos de consumo energético."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "enajenarse": [
@@ -123137,6 +123299,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-42",
+      "Artículo 42. Competencias y funciones de la Junta de Ex"
     ]
   ],
   "entrenador": [
@@ -124233,6 +124413,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-145",
       "Artículo 145. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-51",
+      "Artículo 51. Administración y disposición del patrimoni"
     ]
   ],
   "engano": [
@@ -128931,6 +129117,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Personal Cuidador adscrito al Departamento "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-110",
+      "Artículo 110. Evaluación anual del desempeño y efectos "
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesto de trabajo de Conductor, número de p"
     ]
   ],
   "entable": [
@@ -132123,6 +132321,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-16",
       "Artículo 16. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "enervador": [
@@ -136399,6 +136603,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "entrevias": [
@@ -137359,6 +137569,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "envasar": [
@@ -142825,6 +143041,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title9",
       "art-25",
       "Artículo 25. Cuotas fijas de la tasa fiscal sobre los j"
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-3",
+      "Artículo 3. Bonificación de la tasa fiscal sobre los ju"
     ]
   ],
   "enmarcaran": [
@@ -144527,6 +144749,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-21",
       "Artículo 21. Resguardo de depósito."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-16",
+      "Artículo 16. Justificación de las cesiones de uso o con"
     ]
   ],
   "engendrar": [
@@ -146179,6 +146407,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-34",
       "Artículo 34. Comunicación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "enarbola": [
@@ -148973,6 +149207,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-110",
       "Artículo 110. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-138",
+      "Artículo 138. Responsabilidad."
     ]
   ],
   "enjaular": [
@@ -149541,6 +149781,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Tarifas y recargo."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre las estancias en establecimi"
     ]
   ],
   "encendido": [
@@ -151331,6 +151577,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-65",
+      "Artículo 65. Registro de Transparencia."
     ]
   ],
   "encarnados": [
@@ -152423,6 +152675,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title12",
       "art-185",
       "Artículo 185. Infracciones en materia de estiércol."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "entretener": [
@@ -153319,6 +153583,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-7",
       "Artículo 7. Supuestos de autorización expresa para el d"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "enrolada": [
@@ -155581,6 +155851,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "enfriadas": [
@@ -157717,6 +157993,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "enrasadas": [
@@ -157911,6 +158193,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan de acción voluntaria."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación presupuestaria y financiación."
     ]
   ],
   "enlazaran": [
@@ -163197,6 +163491,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-132",
       "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "enriquecida": [
@@ -166231,6 +166531,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-154",
       "Artículo 154. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "enocultura": [
@@ -166323,6 +166629,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-242",
       "Artículo 242. Delimitación de zonas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "envueltas": [
@@ -166853,6 +167165,28 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ]
+  ],
+  "eneldo": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "encanizadas": [
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ]
 };

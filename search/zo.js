@@ -4681,6 +4681,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-61",
       "Artículo 61. Distancias de explotaciones ganaderas porc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "zootecnico": [
@@ -6409,6 +6415,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-14",
       "Artículo 14. Preservación de recursos genéticos."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "zocalo": [

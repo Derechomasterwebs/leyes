@@ -148,5 +148,13 @@ window.BOE_SEARCH_SHARDS["tc"] = {
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
     ]
+  ],
+  "tcai": [
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-1",
+      "Artículo 1. Complemento de productividad extraordinario"
+    ]
   ]
 };

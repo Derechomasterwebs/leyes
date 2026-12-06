@@ -7175,6 +7175,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-132",
+      "Artículo 132. Comité de Seguridad y Salud de la Ertzain"
     ]
   ],
   "jergas": [
@@ -7281,6 +7293,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-9",
       "Artículo 9. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
     ]
   ],
   "jeep": [
@@ -8137,6 +8155,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5. Complemento de puesto directivo de Jefatura"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-96",
+      "Artículo 96. Libre designación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ],
   "jerez": [
@@ -8861,6 +8891,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "jero": [

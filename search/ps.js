@@ -1479,6 +1479,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-128",
       "Artículo 128. Atención psicoterapéutica."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-128",
+      "Artículo 128. Servicio de prevención para la Ertzaintza"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-27",
+      "Artículo 27. Asistencia psicológica."
     ]
   ],
   "psicologica": [
@@ -5103,6 +5115,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-47",
       "Artículo 47. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación de los puestos de trabajo."
     ]
   ],
   "psiquicamente": [
@@ -5599,6 +5617,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-66",
       "Artículo 66. Protección frente a adicciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "psiquicas": [
@@ -6327,6 +6351,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-33",
       "Artículo 33. Valoración."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
     ]
   ],
   "psiquicos": [
@@ -6887,6 +6929,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-5",
+      "Artículo 5. Ayudas y medidas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-11",
+      "Artículo 11. Indemnizaciones por daños físicos o psíqui"
     ]
   ],
   "psicotecnicas": [
@@ -10165,6 +10225,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-42",
       "Artículo 42. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-27",
+      "Artículo 27. Asistencia psicológica."
     ]
   ],
   "psicofisico": [
@@ -11151,6 +11217,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de actuación en materia sanitaria."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asistencia en materia de empleo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo público."
     ]
   ],
   "psicopedagogia": [
@@ -11811,6 +11895,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "psicofarmacos": [
@@ -13361,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-26",
       "Artículo 26. Proceso de selección."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
     ]
   ],
   "psap": [

@@ -96,5 +96,13 @@ window.BOE_SEARCH_SHARDS["ud"] = {
       "art-16",
       "Artículo 16. Del dispositivo asistencial."
     ]
+  ],
+  "udaltzaingoa": [
+    [
+      "BOE-A-2020-9740",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
   ]
 };

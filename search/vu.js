@@ -10307,6 +10307,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-2",
       "Artículo 2. Priorización de la prevención y protección "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-48",
+      "Artículo 48. Aplicación obligatoria del programa de act"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "vui": [
@@ -10969,6 +10993,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-307",
       "Artículo 307. Foro de la Infancia y la Adolescencia."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación y funciones."
     ]
   ],
   "vulnerando": [
@@ -11193,6 +11223,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-32",
+      "Artículo 32. Responsabilidad y defensa jurídica."
     ]
   ],
   "vuelto": [

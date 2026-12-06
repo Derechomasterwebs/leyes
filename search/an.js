@@ -14605,6 +14605,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Expedientes con repercusión presupuestaria"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "anulacion": [
@@ -17893,6 +17899,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-36",
       "Artículo 36. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia de Economía Circular de Castilla"
     ]
   ],
   "animo": [
@@ -22969,6 +22981,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-82",
       "Artículo 82. Registro de Licitadores de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "anomalias": [
@@ -26145,6 +26163,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-53",
       "Artículo 53. Principios registrales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
     ]
   ],
   "anotadas": [
@@ -27681,6 +27705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Procedimientos selectivos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "anulados": [
@@ -48389,6 +48419,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas especiales de información y agilid"
     ]
   ],
   "analogo": [
@@ -49491,6 +49527,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-11",
+      "Artículo 11. Cauces de intervención en la actuación del"
     ]
   ],
   "anticipado": [
@@ -55745,6 +55787,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-61",
+      "Artículo 61. Derecho a proponer iniciativas reglamentar"
     ]
   ],
   "antieconomica": [
@@ -58415,6 +58463,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Umbral de ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "antigua": [
@@ -62323,6 +62377,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-17",
       "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud en el trabajo."
     ]
   ],
   "antiguedades": [
@@ -65121,6 +65187,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Fondo de reserva para la mejora de premios."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "anticonceptivos": [
@@ -70103,6 +70175,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "andalucia": [
@@ -71193,6 +71271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-21",
       "Artículo 21. Control de admisión."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de datos de carácter personal."
     ]
   ],
   "anularse": [
@@ -72003,6 +72087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-9",
       "Artículo 9. Integración y extinción de cámaras."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "antedichas": [
@@ -72119,6 +72209,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-35",
       "Artículo 35. Integración del Cuerpo de Maestros de Tall"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-109",
+      "Artículo 109. Perdida del nivel de desarrollo profesion"
     ]
   ],
   "anteiglesias": [
@@ -75777,6 +75873,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-11",
+      "Artículo 11. Cauces de intervención en la actuación del"
     ]
   ],
   "anticipen": [
@@ -77929,6 +78031,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "antropicas": [
@@ -79133,6 +79241,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-31",
       "Artículo 31. Elaboración de estudios, recogida de datos"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso parcial."
     ]
   ],
   "analizados": [
@@ -79423,6 +79537,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "anticipaciones": [
@@ -80625,6 +80745,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-25",
       "Artículo 25. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "andamios": [
@@ -83313,6 +83439,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-4",
+      "Artículo 4. Descripción de la bandera de Navarra."
     ]
   ],
   "anclajes": [
@@ -86425,6 +86557,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "anestesia": [
@@ -89255,6 +89399,48 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-17",
       "Artículo 17. Comunidades andaluzas en el exterior."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-3",
+      "Artículo 3. Valoraciones y auditorías energéticas de ac"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-6",
+      "Artículo 6. Programa anual de formación en gestión ener"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-9",
+      "Artículo 9. Adecuación del entorno exterior de los cent"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación de la comunidad educativa en"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-6",
+      "Artículo 6. Asunción de funciones de Consejo Andaluz de"
     ]
   ],
   "andaluza": [
@@ -93287,6 +93473,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
     ]
   ],
   "anchoa": [
@@ -95397,6 +95589,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-62",
       "Artículo 62. Coordinación catastral."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title5",
+      "art-9",
+      "Artículo 9. Medidas excepcionales en relación al pago d"
     ]
   ],
   "analogias": [
@@ -97437,6 +97635,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "anticlinal": [
@@ -98603,6 +98807,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
     ]
   ],
   "anclara": [
@@ -98713,6 +98923,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Información de relevancia jurídica."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de las obras públicas."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "antisocial": [
@@ -103005,6 +103227,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "antenupciales": [
@@ -103787,6 +104015,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title29",
       "art-29-7",
       "Artículo 29.1-7 Cuota íntegra por procesos hospitalario"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
     ]
   ],
   "angina": [
@@ -104839,6 +105073,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ]
+  ],
+  "anonimizando": [
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-35",
+      "Artículo 35. Protección de datos personales."
     ]
   ]
 };

@@ -571,6 +571,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12. Confidencialidad y protección de datos per"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-129",
+      "Artículo 129. Obligaciones del personal."
     ]
   ],
   "lecho": [
@@ -14301,6 +14307,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-6",
       "Artículo 6. Suspensión de la tramitación de procedimien"
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title3",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "lenguaje": [
@@ -20573,6 +20585,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-17",
+      "Artículo 17. Creación y funciones."
     ]
   ],
   "legitimacion": [
@@ -25781,6 +25799,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-89",
       "Artículo 89. La Comisión delegada del Gobierno para la "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-16",
+      "Artículo 16. Información en materia normativa."
     ]
   ],
   "legislador": [
@@ -30891,6 +30915,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Plan de Simplificación Normativa anejo al P"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-12",
+      "Artículo 12. Información relativa a altos cargos y pers"
     ]
   ],
   "legitimos": [
@@ -34909,6 +34939,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-34",
       "Artículo 34. Confinamiento por ministerio de la ley."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
     ]
   ],
   "levantarse": [
@@ -45191,6 +45227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "lesionan": [
@@ -47005,6 +47047,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-32",
       "Artículo 32. Clases de actas."
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title3",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "legatarios": [
@@ -48301,6 +48349,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "lechos": [
@@ -50633,6 +50687,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-64",
       "Artículo 64. Comunicaciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos."
     ]
   ],
   "lento": [
@@ -51143,6 +51203,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-43",
       "Artículo 43. Régimen presupuestario y contable y contro"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-13",
+      "Artículo 13. Límite de las ayudas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-15",
+      "Artículo 15. Daños en viviendas."
     ]
   ],
   "legitiman": [
@@ -53587,6 +53665,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-80",
       "Artículo 80. Plantaciones de cultivos agrícolas de espe"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "legibles": [
@@ -54167,6 +54251,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas para la accesibilidad."
     ]
   ],
   "lecto": [
@@ -57065,6 +57161,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-139",
       "Artículo 139. Funciones del registro."
+    ],
+    [
+      "BOE-A-2020-6428",
+      "title3",
+      "art-6",
+      "Artículo 6. Medida en relación con la legalización de l"
     ]
   ],
   "lejona": [
@@ -58361,6 +58463,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-72",
       "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "lejias": [
@@ -58577,6 +58685,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "legitimar": [
@@ -58753,6 +58867,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-3",
+      "Artículo 3. Reclasificación de suelo urbanizable."
     ]
   ],
   "legitimando": [
@@ -62169,6 +62295,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-8",
+      "Artículo 8. Levantamiento de la suspensión de la posibi"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-8",
+      "Artículo 8. Levantamiento de la suspensión de la posibi"
     ]
   ],
   "letizia": [
@@ -63899,6 +64037,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-30",
       "Artículo 30. Elementos contrarios a la memoria históric"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "leco": [
@@ -64085,6 +64229,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-25",
       "Artículo 25. Delegación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-6",
+      "Artículo 6. Departamento competente en materia de segur"
     ]
   ],
   "legem": [
@@ -64491,6 +64641,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "legio": [
+    [
+      "BOE-A-2020-7441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 7/2018, de 2 de agos"
     ]
   ]
 };

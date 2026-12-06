@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["sb"] = {
       "title8",
       "art-128",
       "Artículo 128. Contenidos generales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
     ]
   ]
 };

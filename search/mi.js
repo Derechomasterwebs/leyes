@@ -30437,6 +30437,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Deducción autonómica por inversión en vivie"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "minusvalias": [
@@ -34733,6 +34739,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "microfilmes": [
@@ -35087,6 +35099,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-52",
+      "Artículo 52. Limitaciones adicionales relativas a la fe"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "minoraciones": [
@@ -40849,6 +40891,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-8",
       "Artículo 8. Sanciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "miras": [
@@ -42729,6 +42777,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo y fomento para la prevenc"
     ]
   ],
   "miento": [
@@ -47123,6 +47189,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Fondo de loterías para la prosperidad y coh"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "microbuses": [
@@ -50787,6 +50859,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-22",
       "Artículo 22. Directrices de eficiencia energética."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "minuto": [
@@ -52203,6 +52287,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "minoritarias": [
@@ -52779,6 +52869,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "mimeticas": [
@@ -53155,6 +53257,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Consejo Asesor de la Ciencia, la Tecnologí"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
     ]
   ],
   "milimetro": [
@@ -53729,6 +53837,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-8",
+      "Artículo 8. Objeto de la subvención."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "mitos": [
@@ -55199,6 +55319,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía económica de la ayuda."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "midan": [
@@ -55261,6 +55405,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-41",
       "Artículo 41. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "microeconomicos": [
@@ -56345,6 +56495,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-6",
+      "Artículo 6. Régimen comunitario de las ayudas."
     ]
   ],
   "mibgas": [
@@ -56889,6 +57045,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-77",
       "Artículo 77. Protección de especies en relación con la "
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "minos": [
@@ -57389,6 +57551,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-71",
       "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "migas": [
@@ -57645,6 +57813,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-235",
       "Artículo 235. De las operaciones de entrada en la zona "
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "millar": [
@@ -57883,6 +58057,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-28",
       "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-8",
+      "Artículo 8. Objeto de la subvención."
     ]
   ],
   "mintur": [
@@ -58547,6 +58727,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "mineromedicinales": [
@@ -58567,6 +58753,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de declaración de aguas terma"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de inicio del aprovechamiento y plan"
     ]
   ],
   "microorganismo": [
@@ -59863,6 +60067,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
     ]
   ],
   "microbiologicamente": [
@@ -59889,6 +60099,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minutaran": [
@@ -60149,6 +60365,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones de la Ertzaintza."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-49",
+      "Artículo 49. Dependencia de las instituciones forales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ],
   "mitigue": [
@@ -60659,6 +60917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-60",
       "Artículo 60. Dotaciones públicas esenciales para el aba"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-2",
+      "Artículo 2. Economía circular y ámbito de aplicación."
     ]
   ],
   "mitma": [
@@ -61517,6 +61781,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-52",
       "Artículo 52. Objetivos de la política de suelos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
     ]
   ],
   "minimizarlos": [
@@ -63825,6 +64095,64 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "microbioma": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
+    ]
+  ],
+  "mikeletes": [
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones de la Ertzaintza."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-49",
+      "Artículo 49. Dependencia de las instituciones forales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ]
 };

@@ -4821,6 +4821,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-81",
       "Artículo 81. Primera venta."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades de iniciativa"
     ]
   ],
   "frontera": [
@@ -8657,6 +8663,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-61",
+      "Artículo 61. Naturaleza."
     ]
   ],
   "francas": [
@@ -11063,6 +11081,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-75",
       "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas especiales de información y agilid"
     ]
   ],
   "fraccionadas": [
@@ -11233,6 +11257,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación excepcional de las fechas de ven"
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
     ]
   ],
   "fraccionarse": [
@@ -12071,6 +12101,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-22",
       "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "francesa": [
@@ -12931,6 +12973,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-158",
       "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "frio": [
@@ -21329,6 +21377,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-15",
+      "Artículo 15. Precios públicos y tasas municipales."
     ]
   ],
   "franjas": [
@@ -23739,6 +23799,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Avales de la Generalidad."
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-4",
+      "Artículo 4. Exención de garantías en aplazamientos y fr"
     ]
   ],
   "fraudulento": [
@@ -24035,6 +24101,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-13",
       "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-35",
+      "Artículo 35. Derecho de sufragio activo y pasivo."
     ]
   ],
   "fracaso": [
@@ -25205,6 +25277,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-33",
       "Artículo 33. Efectos."
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
     ]
   ],
   "frutales": [
@@ -25369,6 +25447,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "fructificaciones": [
@@ -29109,6 +29193,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos vinculados a actividades comerci"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "freir": [
@@ -30827,6 +30917,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-4-2",
       "Artículo 4.1-2 Exenciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-76",
+      "Artículo 76. Preferencia en la tramitación."
     ]
   ],
   "fresno": [

@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-48",
       "Artículo 48. Estabilidad costera."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
     ]
   ],
   "oligoelementos": [
@@ -3397,6 +3403,20 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-8",
       "Artículo 8. Del Consejo de Gobierno."
+    ]
+  ],
+  "olsen": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ]
 };

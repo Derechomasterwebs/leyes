@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2020-5247 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2020-5247"] = {
+  "idBoe": "BOE-A-2020-5247",
+  "titulo": "Decreto-ley 6/2020, de 12 de marzo, de medidas urgentes en materia asistencial, presupuestaria, financiera, fiscal y de contratación pública, con el fin de paliar los efectos de la pandemia generada por el coronavirus SARS-CoV-2.",
+  "rango": "Decreto-ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20200312",
+  "fechaPublicacion": "20200523",
+  "fechaVigencia": "20200313",
+  "fechaActualizacionBoe": "20251220T114153Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ct/dl/2020/03/12/6",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Previsiones en materia asistencial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Previsiones en materia presupuestaria.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Previsiones en materia financiera.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Previsiones en materia fiscal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Previsiones en materia de contratación.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Previsiones en materia económica.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2020-5247/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -11271,6 +11271,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-87",
       "Artículo 87. La formación del sector profesional."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "naval": [
@@ -12385,6 +12391,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "nacida": [
@@ -20413,6 +20425,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorización autonómica para usos en la zo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-73",
+      "Artículo 73. Promoción y divulgación de los valores amb"
     ]
   ],
   "naciones": [
@@ -26987,6 +27005,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-30",
       "Artículo 30. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nacionalizacion": [
@@ -28761,6 +28785,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-77",
       "Artículo 77. Distrito único universitario."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-64",
+      "Artículo 64. Composición del Pleno."
     ]
   ],
   "nasas": [
@@ -30955,6 +30985,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "napas": [
@@ -32725,6 +32761,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-43",
       "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesto de trabajo de Conductor, número de p"
     ]
   ],
   "narren": [
@@ -32855,6 +32897,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "naturalistas": [
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
+    ]
+  ],
+  "naturalista": [
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
+    ]
+  ],
+  "nautas": [
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-50",
+      "Artículo 50. Informes."
     ]
   ]
 };

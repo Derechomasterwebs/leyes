@@ -12745,6 +12745,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
     ]
   ],
   "negociaciones": [
@@ -16027,6 +16033,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-58",
       "Artículo 58. Negociación, programación y gestión de los"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos y deberes en el ejercicio de la pa"
     ]
   ],
   "negociadoras": [
@@ -25709,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-77",
       "Artículo 77. Responsabilidad de las entidades deportiva"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades de iniciativa"
     ]
   ],
   "neutral": [
@@ -33035,6 +33053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-131",
       "Artículo 131. Niños, niñas y adolescentes migrantes no "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-55",
+      "Artículo 55. Concepto."
     ]
   ],
   "negar": [
@@ -37391,6 +37415,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-48",
       "Artículo 48. De la deuda pública."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "necesitase": [
@@ -38301,6 +38331,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-63",
       "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "necesitado": [
@@ -40835,6 +40871,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-128",
       "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
     ]
   ],
   "nextgenerationeu": [
@@ -41717,6 +41759,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "negociales": [

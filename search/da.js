@@ -7177,6 +7177,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-159",
       "Artículo 159. Alcance de la reparación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-9",
+      "Artículo 9. Límite de las indemnizaciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-13",
+      "Artículo 13. Límite de las ayudas."
     ]
   ],
   "dato": [
@@ -12999,6 +13011,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-36",
       "Artículo 36. Servicios de carácter básico de interés ge"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-41",
+      "Artículo 41. Remisión de la solicitud al órgano compete"
     ]
   ],
   "danoso": [
@@ -18501,6 +18525,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-25",
       "Artículo 25. Procedimiento de cambio de denominación o "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitudes imprecisas."
     ]
   ],
   "danen": [
@@ -18751,6 +18781,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-10",
       "Artículo 10. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-16",
+      "Artículo 16. Alojamiento provisional."
     ]
   ],
   "danado": [
@@ -20507,6 +20543,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-18",
       "Artículo 18. Salud en el trabajo."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud en el trabajo."
     ]
   ],
   "damnificado": [
@@ -21751,6 +21793,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-7",
       "Artículo 7. Condiciones generales de puesta a disposici"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ],
   "dast": [

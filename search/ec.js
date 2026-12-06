@@ -8363,6 +8363,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-10",
       "Artículo 10. Actuación de Asistencia técnica."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "eco": [
@@ -8677,6 +8689,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-23",
       "Artículo 23. Justificación y verificación."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "ecologicas": [
@@ -9477,6 +9495,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-24",
       "Artículo 24. Recursos económicos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "ecologicos": [
@@ -12155,6 +12179,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
     ]
   ],
   "ecodiseno": [
@@ -13031,6 +13061,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-90",
       "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "ecoinnovacion": [
@@ -13229,6 +13277,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-7",
       "Artículo 7. Enfoque ecosistémico."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "ecu": [
@@ -15061,6 +15115,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-11",
       "Artículo 11. Confidencialidad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro electrónico de movimientos de dey"
     ]
   ],
   "ecosistemica": [
@@ -15243,6 +15303,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title9",
       "art-92",
       "Artículo 92. Personal voluntario en el ámbito de la coo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "ecirpfm": [
@@ -16337,6 +16403,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección general."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-71",
+      "Artículo 71. Programa formativo para los agentes turíst"
     ]
   ],
   "ecosocial": [
@@ -18095,6 +18167,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-10",
       "Artículo 10. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
     ]
   ],
   "eclipsados": [
@@ -18809,6 +18887,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-8",
       "Artículo 8. Usos permitidos."
+    ]
+  ],
+  "ecosostenible": [
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ]
+  ],
+  "ecopunto": [
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
+    ]
+  ],
+  "ecaec": [
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades Colaboradoras de la Administraci"
     ]
   ]
 };

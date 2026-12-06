@@ -14213,6 +14213,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-62",
       "Artículo 62. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-145",
+      "Artículo 145. Ejecutividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
     ]
   ],
   "ejes": [
@@ -37157,6 +37169,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-98",
       "Artículo 98. Expediente administrativo, custodia y acce"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
     ]
   ],
   "ejecutando": [
@@ -37429,6 +37447,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-53",
       "Artículo 53. Gestión de los espacios naturales protegid"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-38",
+      "Artículo 38. Órganos de gobierno en funciones."
     ]
   ],
   "ejecutase": [
@@ -42449,6 +42473,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-8",
       "Artículo 8. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "ejecutables": [
@@ -43293,6 +43323,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-35",
       "Artículo 35. Liquidaciones periódicas del impuesto."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
     ]
   ],
   "ejemplaridad": [
@@ -43565,6 +43601,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-137",
       "Artículo 137. Deberes. Código de conducta."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ],
   "ejercientes": [
@@ -47649,6 +47691,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-22",
       "Artículo 22. Derechos y obligaciones de los/las artista"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-6",
+      "Artículo 6. Sectores culturales, creativos y deportivos"
     ]
   ],
   "ejecutorio": [
@@ -51495,6 +51543,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-36",
       "Artículo 36. Definición y criterios para la planificaci"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-58",
+      "Artículo 58. Derechos de participación y colaboración e"
     ]
   ],
   "ejercitan": [

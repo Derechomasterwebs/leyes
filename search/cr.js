@@ -10321,6 +10321,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Acreditación del cumplimiento del requisit"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cruces": [
@@ -21773,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-31",
+      "Artículo 31. Personas bajo custodia."
     ]
   ],
   "criminalmente": [
@@ -22191,6 +22203,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53. Derecho a la cultura."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-6",
+      "Artículo 6. Sectores culturales, creativos y deportivos"
     ]
   ],
   "crueldad": [
@@ -24057,6 +24081,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "crimen": [
@@ -28967,6 +28997,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-35",
       "Artículo 35. Exenciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
     ]
   ],
   "crucen": [
@@ -30903,6 +30939,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-37",
       "Artículo 37. Instrumentos para el tratamiento de los fo"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
     ]
   ],
   "creciente": [
@@ -35439,6 +35481,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "creativa": [
@@ -35633,6 +35681,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "criticamente": [
@@ -37141,6 +37195,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Acciones y medidas para la reparación y el "
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "creyentes": [
@@ -39981,6 +40041,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-6",
+      "Artículo 6. Sectores culturales, creativos y deportivos"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "crien": [
@@ -42579,6 +42651,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-73",
+      "Artículo 73. Promoción y divulgación de los valores amb"
     ]
   ],
   "cretacico": [
@@ -43109,6 +43187,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-14",
       "Artículo 14. Sistemas personalizados de dosificación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "cristianas": [
@@ -45907,6 +45991,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-40",
       "Artículo 40. Participación en redes europeas de coopera"
+    ]
+  ],
+  "crespon": [
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
     ]
   ]
 };

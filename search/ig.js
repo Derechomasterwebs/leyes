@@ -5941,6 +5941,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-8",
       "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbitos de intervención social."
     ]
   ],
   "igc": [
@@ -7171,6 +7177,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-48",
       "Artículo 48. Formación juvenil no formal."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación para la igualdad de oportunid"
     ]
   ],
   "igualitarias": [

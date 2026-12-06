@@ -1939,6 +1939,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-99",
       "Artículo 99. Funciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
     ]
   ],
   "flote": [
@@ -7187,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-108",
       "Artículo 108. Infracciones de caza, pesca y montes."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "flujo": [
@@ -10651,6 +10663,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-31",
       "Artículo 31. Aplicación general de la fase 1 del proces"
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-5",
+      "Artículo 5. Flexibilización del régimen de incompatibil"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-5",
+      "Artículo 5. Flexibilización del régimen de incompatibil"
     ]
   ],
   "flexibles": [
@@ -12017,6 +12059,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-14",
       "Artículo 14. Escolarización en centros ordinarios."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
     ]
   ],
   "fluorados": [

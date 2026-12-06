@@ -477,6 +477,18 @@ window.BOE_SEARCH_SHARDS["sn"] = {
       "title2",
       "art-31",
       "Artículo 31. Aplicación general de la fase 1 del proces"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de reincorporación de profesionales"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de reincorporación de profesionales"
     ]
   ],
   "snoll": [

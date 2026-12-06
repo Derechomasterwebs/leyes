@@ -5137,6 +5137,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-118",
       "Artículo 118. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
     ]
   ],
   "ilicitos": [
@@ -5829,6 +5835,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-31",
       "Artículo 31. Impulso y tramitación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-134",
+      "Artículo 134. Reconocimiento a la labor policial por da"
     ]
   ],
   "ilustrisima": [
@@ -9159,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-85",
       "Artículo 85. Comunicación previa."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "iluminadores": [

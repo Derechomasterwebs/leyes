@@ -10215,6 +10215,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-53",
+      "Artículo 53. Limitaciones adicionales relativas al rieg"
     ]
   ],
   "huida": [
@@ -12997,6 +13009,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "humanitarias": [
@@ -15131,6 +15149,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentalización de la subvención median"
     ]
   ],
   "humanidad": [
@@ -16309,6 +16333,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "huerfanos": [
@@ -20645,6 +20681,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "hundimientos": [
@@ -22039,6 +22081,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-63",
       "Artículo 63. Reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "hubie": [

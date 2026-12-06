@@ -847,6 +847,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "rural": [
@@ -7291,6 +7297,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-50",
       "Artículo 50. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-10",
+      "Artículo 10. División sexual del trabajo y oportunidade"
     ]
   ],
   "ruinosas": [
@@ -11997,6 +12009,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación y coordinación territorial."
     ]
   ],
   "ruinas": [
@@ -12987,6 +13011,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-99",
       "Artículo 99. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "rumania": [

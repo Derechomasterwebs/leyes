@@ -26727,6 +26727,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "mencion": [
@@ -36925,6 +36931,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-48",
       "Artículo 48. Acceso a servicios de empleo."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción y mejora de la figura de la Titu"
     ]
   ],
   "mencionan": [
@@ -43189,6 +43201,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "metodologicas": [
@@ -43755,6 +43773,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-42",
       "Artículo 42. Medidas en materia de educación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title5",
+      "art-36",
+      "Artículo 36. Consejería competente en materia de partic"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-26",
+      "Artículo 26. Información en materia de ordenación del t"
     ]
   ],
   "memorias": [
@@ -53117,6 +53147,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-62",
       "Artículo 62. Rehabilitación de la condición del persona"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-83",
+      "Artículo 83. Jubilación."
     ]
   ],
   "medie": [
@@ -56679,6 +56715,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-58",
       "Artículo 58. Duración."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-45",
+      "Artículo 45. Liquidación del presupuesto, balance anual"
     ]
   ],
   "meras": [
@@ -57447,6 +57495,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
     ]
   ],
   "medicion": [
@@ -70753,6 +70807,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-22",
       "Artículo 22. Servicio de Diversidad de Género."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-70",
+      "Artículo 70. Personal."
     ]
   ],
   "meramente": [
@@ -82315,6 +82387,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-81",
       "Artículo 81. Licencias deportivas y títulos habilitante"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-16",
+      "Artículo 16. Seguimiento y publicidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
     ]
   ],
   "mecenazgo": [
@@ -83843,6 +83933,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-24",
       "Artículo 24. Agrupación Europea de Cooperación Territor"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-133",
+      "Artículo 133. Protección social."
     ]
   ],
   "mentales": [
@@ -85585,6 +85681,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Programas Anuales de Estadística."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
     ]
   ],
   "medias": [
@@ -86867,6 +86969,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-7",
       "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "mencione": [
@@ -92291,6 +92399,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-13",
+      "Artículo 13. Prohibición de uso en versiones no oficial"
     ]
   ],
   "medioambiente": [
@@ -100533,6 +100647,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
     ]
   ],
   "metilico": [
@@ -103119,6 +103239,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-73",
       "Artículo 73. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-42",
+      "Artículo 42. Aprobación del presupuesto."
     ]
   ],
   "meros": [
@@ -109539,6 +109665,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-84",
+      "Artículo 84. Rehabilitación."
     ]
   ],
   "mede": [
@@ -110641,6 +110773,42 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-32",
       "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-6",
+      "Artículo 6. Coordinación entre Administraciones pública"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-59",
+      "Artículo 59. Protección ambiental y actividad pesquera."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-72",
+      "Artículo 72. Actividades deportivas y recreativas en el"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "medallones": [
@@ -114027,6 +114195,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Evitación del despilfarro alimentario."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las empresas del sector de "
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title4",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "mediodia": [
@@ -115679,6 +115859,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-44",
       "Artículo 44. Selección de personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-15",
+      "Artículo 15. Métodos alternativos de resolución."
     ]
   ],
   "mediatico": [
@@ -116421,6 +116607,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Jóvenes y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "mecanografia": [
@@ -117817,6 +118009,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "mecanograficos": [
@@ -120943,6 +121141,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-14",
       "Artículo 14. Consejo Riojano para el Mecenazgo."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Regional de Mecenazgo Cultural y D"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-11",
+      "Artículo 11. Transparencia y control de las acciones de"
     ]
   ],
   "meroja": [
@@ -121643,6 +121859,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-10",
+      "Artículo 10. Uso público del escudo de Navarra."
     ]
   ],
   "mercan": [

@@ -55,6 +55,18 @@ window.BOE_SEARCH_SHARDS["32"] = {
       "title2",
       "art-20",
       "Artículo 20. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ]
 };

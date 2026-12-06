@@ -3237,6 +3237,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "educacion": [
@@ -14271,6 +14277,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "editor": [
@@ -14665,6 +14677,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-54-bis",
       "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "edicion": [
@@ -15935,6 +15953,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "edictal": [
@@ -19677,6 +19707,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-6",
       "Artículo 6. Personal con puestos de trabajo de Educador"
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-2",
+      "Artículo 2. Personal Educador Infantil. Incremento del "
     ]
   ],
   "educadores": [
@@ -20739,6 +20775,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-45",
       "Artículo 45. Objetivos de ordenación del área de reorde"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "editen": [
@@ -22845,6 +22887,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo de las actuaciones edificatorias."
     ]
   ],
   "edafologia": [
@@ -23069,6 +23117,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title15",
       "art-15-5",
       "Artículo 15.1-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-25",
+      "Artículo 25. Programa de control y mejora de las redes "
     ]
   ],
   "edars": [
@@ -23879,6 +23933,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-18",
       "Artículo 18. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "edic": [
@@ -23933,6 +23993,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-6",
+      "Artículo 6. Dimensión."
     ]
   ],
   "edi": [

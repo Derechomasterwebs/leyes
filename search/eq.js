@@ -13805,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones y requisitos de la familia mono"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
     ]
   ],
   "equipararan": [
@@ -18099,6 +18105,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-14",
       "Artículo 14. Transferencias o aportaciones a determinad"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
     ]
   ],
   "equitativos": [
@@ -18263,6 +18275,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
     ]
   ],
   "equiparara": [
@@ -22229,6 +22247,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-61",
+      "Artículo 61. Embarcaciones de pesca profesional."
     ]
   ],
   "equiparse": [

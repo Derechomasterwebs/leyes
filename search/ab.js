@@ -9249,6 +9249,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
     ]
   ],
   "abusiva": [
@@ -10013,6 +10019,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-25",
       "Artículo 25. Protección de la infancia y adolescencia."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-24",
+      "Artículo 24. Neutralidad, imparcialidad e integridad."
     ]
   ],
   "abono": [
@@ -20315,6 +20327,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
     ]
   ],
   "abandonar": [
@@ -23341,6 +23359,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-84",
       "Artículo 84. Modalidades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-34",
+      "Artículo 34. Asistencia en el ámbito de la formación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-2",
+      "Artículo 2. Economía circular y ámbito de aplicación."
     ]
   ],
   "abstenerse": [
@@ -25791,6 +25827,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-26",
+      "Artículo 26. Jerarquía, autoridad y subordinación."
     ]
   ],
   "abonada": [
@@ -28675,6 +28717,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-100",
       "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "abiertas": [
@@ -34417,6 +34465,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-40",
       "Artículo 40. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-118",
+      "Artículo 118. Libertad sindical."
     ]
   ],
   "absorbidas": [
@@ -34689,6 +34743,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-17",
       "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "abonos": [
@@ -36803,6 +36863,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Apoyo a la innovación de las entidades de "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-86",
+      "Artículo 86. Registro de Expedientes Sancionadores en m"
     ]
   ],
   "abone": [
@@ -37579,6 +37645,36 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-16",
       "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-6",
+      "Artículo 6. Contratos públicos de interpretación artíst"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "abstractas": [
@@ -40415,6 +40511,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-39",
       "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "abaratar": [
@@ -42177,6 +42291,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-30",
       "Artículo 30. Admisión a trámite."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-70",
+      "Artículo 70. Código ético."
     ]
   ],
   "absolucion": [
@@ -45723,6 +45843,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-142",
+      "Artículo 142. Procedimiento disciplinario."
     ]
   ],
   "absteniendose": [
@@ -47685,6 +47811,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title6",
       "art-53",
       "Artículo 53. Canon de saneamiento."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-26",
+      "Artículo 26. De los programas de voluntariado."
     ]
   ],
   "abreviados": [
@@ -48157,6 +48289,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-76",
       "Artículo 76. Clases de escisión."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "abreviaturas": [
@@ -49519,6 +49657,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "abonasen": [
@@ -50785,6 +50929,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-43",
       "Artículo 43. Régimen presupuestario y contable y contro"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-5",
+      "Artículo 5. Ayudas y medidas."
     ]
   ],
   "abogadas": [
@@ -51395,6 +51545,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-21",
       "Artículo 21. Finalidades del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
     ]
   ],
   "abusividad": [
@@ -56853,6 +57009,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Entrega de los envíos postales. Normas gen"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "abriendose": [

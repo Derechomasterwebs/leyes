@@ -1691,6 +1691,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "duelo": [
@@ -3691,6 +3697,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-38",
       "Artículo 38. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-83",
+      "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-53",
+      "Artículo 53. Relaciones camerales."
     ]
   ],
   "duplicidades": [
@@ -11987,6 +12005,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-12",
       "Artículo 12. Funcionarización de personal laboral."
+    ],
+    [
+      "BOE-A-2020-7441",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 11/2018, de 21 de di"
     ]
   ],
   "duplicadas": [
@@ -12683,6 +12707,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-108",
       "Artículo 108. Cese de la guarda."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "dudar": [
@@ -13041,6 +13071,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "duchas": [
@@ -15183,6 +15219,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios de las normas de diseño y calida"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "duraderos": [

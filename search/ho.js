@@ -18345,6 +18345,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "hospitalaria": [
@@ -29967,6 +29973,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27. Retribuciones del personal en régimen admi"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "homologada": [
@@ -30585,6 +30597,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Huertos familiares."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-53",
+      "Artículo 53. Limitaciones adicionales relativas al rieg"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "homenaje": [
@@ -30845,6 +30881,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Día de la Memoria Histórica y Democrática "
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-8",
+      "Artículo 8. Homenaje a la bandera de Navarra y fomento "
     ]
   ],
   "hoteleras": [
@@ -31811,6 +31865,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Registro de personas que ejercen actividad"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "hospedaje": [
@@ -33599,6 +33659,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
     ]
   ],
   "horarias": [
@@ -37633,6 +37699,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-139",
       "Artículo 139. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-136",
+      "Artículo 136. Ascensos honoríficos."
     ]
   ],
   "homologo": [
@@ -37715,6 +37787,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-30",
       "Artículo 30. Funciones del operador del sistema."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-116",
+      "Artículo 116. Gratificaciones por servicios extraordina"
     ]
   ],
   "horizontes": [
@@ -39251,6 +39329,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-12",
       "Artículo 12. Acciones de ordenación y fomento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-135",
+      "Artículo 135. Condecoraciones honoríficas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
     ]
   ],
   "honorifico": [
@@ -39565,6 +39655,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Reconocimientos a la colaboración privada "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-136",
+      "Artículo 136. Ascensos honoríficos."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-9",
+      "Artículo 9. Reconocimientos a la colaboración privada e"
     ]
   ],
   "horquillas": [
@@ -40937,6 +41045,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-70",
+      "Artículo 70. Código ético."
     ]
   ],
   "hollin": [
@@ -41317,6 +41431,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "homogeneizados": [
@@ -41641,6 +41767,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-59",
       "Artículo 59. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
     ]
   ],
   "homonimas": [
@@ -42007,6 +42139,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "hormona": [
@@ -42067,6 +42205,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-7",
       "Artículo 7. Modalidades e instrumentos de la política d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "hogareno": [
@@ -43293,6 +43437,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21. Zona de servicios generales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-16",
+      "Artículo 16. Alojamiento provisional."
     ]
   ],
   "hormigonado": [
@@ -45237,6 +45387,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-96",
       "Artículo 96. Uniformidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-61",
+      "Artículo 61. Auxiliares de policía."
     ]
   ],
   "holograma": [
@@ -46087,6 +46243,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Consejo Riojano para el Mecenazgo."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Regional de Mecenazgo Cultural y D"
     ]
   ],
   "homogeneizarse": [
@@ -46111,6 +46273,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "hormigas": [
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ]
 };

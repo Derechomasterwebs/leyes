@@ -2541,6 +2541,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "jable": [
@@ -2715,6 +2721,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "jabon": [

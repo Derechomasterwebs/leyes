@@ -1358,5 +1358,13 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "oxigenar": [
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ]
   ]
 };

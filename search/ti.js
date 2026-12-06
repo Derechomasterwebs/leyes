@@ -18991,6 +18991,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Policía local."
     ]
   ],
   "ticu": [
@@ -21893,6 +21905,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-40",
       "Artículo 40. De la difusión y comunicación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos."
     ]
   ],
   "tipifique": [
@@ -24347,6 +24371,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-95",
       "Artículo 95. Tramitación de los planes parciales."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-25",
+      "Artículo 25. De la Secretaría General."
     ]
   ],
   "tiradas": [
@@ -29341,6 +29371,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligaciones formales de los obligados trib"
     ]
   ],
   "tickets": [
@@ -32257,6 +32293,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-39",
       "Artículo 39. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-5",
+      "Artículo 5. Declaración responsable."
     ]
   ],
   "tirfaa": [

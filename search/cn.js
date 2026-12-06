@@ -745,6 +745,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title2",
       "art-2",
       "Artículo 2. Beneficiarios."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
     ]
   ],
   "cnig": [

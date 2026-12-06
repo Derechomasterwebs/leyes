@@ -8137,6 +8137,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-52",
       "Artículo 52. Adscripciones compartidas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "administrativas": [
@@ -28789,6 +28795,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-49",
       "Artículo 49. La adscripción de bienes y derechos patrim"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-59",
+      "Artículo 59. Procedimiento de extinción."
     ]
   ],
   "adscriba": [
@@ -29397,6 +29415,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-40",
       "Artículo 40. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title5",
+      "art-37",
+      "Artículo 37. La Comisión Interdepartamental de Particip"
     ]
   ],
   "adscritos": [
@@ -44517,6 +44541,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Atención a personas trans."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "admisible": [
@@ -53295,6 +53325,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-43",
       "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen económico, financiero y patrimonial"
     ]
   ],
   "adquiridos": [
@@ -60565,6 +60601,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-17",
       "Artículo 17. Fusión de Fundaciones."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-8",
+      "Artículo 8. La asamblea constituyente."
     ]
   ],
   "adquiriran": [
@@ -70897,6 +70939,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title11",
       "art-110",
       "Artículo 110. Medidas de seguridad y de protección de l"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asistencia en materia de empleo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo público."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción y fomento del acceso de las muje"
     ]
   ],
   "adjudicara": [
@@ -71661,6 +71721,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo y banco de libros. Fina"
+    ],
+    [
+      "BOE-A-2020-5650",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas en materia de inmuebles propiedad d"
     ]
   ],
   "adjudicacion": [
@@ -73881,6 +73947,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "adaptarlos": [
@@ -82821,6 +82893,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-54",
       "Artículo 54. Incorporación por supresión del organismo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-102",
+      "Artículo 102. Adscripción."
     ]
   ],
   "aduaneras": [
@@ -84219,6 +84297,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-91",
       "Artículo 91. Adquisiciones sometidas a legislación espe"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-68",
+      "Artículo 68. Actuación de los tribunales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-69",
+      "Artículo 69. Reglas de ingreso en policías locales."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
     ]
   ],
   "aduana": [
@@ -90553,6 +90649,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-75",
       "Artículo 75. Contenido de las normas organizativas."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-13",
+      "Artículo 13. Normas comunes para los procedimientos de "
     ]
   ],
   "adopta": [
@@ -97823,6 +97925,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación de las diputaciones provincia"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-123",
+      "Artículo 123. Garantías y derechos."
     ]
   ],
   "adecue": [
@@ -98245,6 +98353,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "administran": [
@@ -100655,6 +100769,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-15",
       "Artículo 15. Agentes del sistema de I+D+i de Castilla-L"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-50",
+      "Artículo 50. Organización."
     ]
   ],
   "admitirse": [
@@ -108829,6 +108955,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de las obras públicas."
     ]
   ],
   "adjudiquen": [
@@ -123299,6 +123437,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrimonio natural y cambio climático."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
     ]
   ],
   "adaptadores": [
@@ -128467,6 +128611,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-80",
+      "Artículo 80. Función de control."
     ]
   ],
   "adultas": [
@@ -131005,6 +131155,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y exclusiones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-13",
+      "Artículo 13. Inicio de los procedimientos de participac"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-42",
+      "Artículo 42. Aprobación del presupuesto."
     ]
   ],
   "adjuntado": [
@@ -134787,6 +134949,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-44",
+      "Artículo 44. Incumplimiento de los principios presupues"
     ]
   ],
   "adhieren": [
@@ -137551,6 +137719,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-16",
       "Artículo 16. Atribución temporal de funciones."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "adoptarla": [
@@ -137875,6 +138049,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-133",
       "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-51",
+      "Artículo 51. Administración y disposición del patrimoni"
     ]
   ],
   "adjuntas": [
@@ -146793,6 +146973,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-76",
       "Artículo 76. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "adquirirla": [
@@ -148063,6 +148249,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-37",
       "Artículo 37. Presentación de contabilidad electoral."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-12",
+      "Artículo 12. Informe anual al Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-5",
+      "Artículo 5. Pago y compatibilidad."
     ]
   ],
   "adjudicare": [
@@ -148679,6 +148877,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-27",
       "Artículo 27. Presupuesto."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-45",
+      "Artículo 45. Liquidación del presupuesto, balance anual"
     ]
   ],
   "aditivo": [
@@ -150571,6 +150775,42 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Justificación mediante cuenta justificativ"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-15",
+      "Artículo 15. Titularidad compartida de las explotacione"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-56",
+      "Artículo 56. Extinción."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-57",
+      "Artículo 57. Determinación del inventario de activos y "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento de liquidación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-59",
+      "Artículo 59. Procedimiento de extinción."
     ]
   ],
   "adjudicada": [
@@ -156013,6 +156253,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-150",
       "Artículo 150. Autorización y firma."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas excepcionales en materia de subvenc"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-23",
+      "Artículo 23. Información de los convenios, encomiendas "
     ]
   ],
   "adopciones": [
@@ -159991,6 +160243,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-145",
       "Artículo 145. Reajuste del gasto plurianual."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-58",
+      "Artículo 58. Procedimiento de liquidación."
     ]
   ],
   "adic": [
@@ -161001,6 +161259,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-18",
       "Artículo 18. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo de las actuaciones edificatorias."
     ]
   ],
   "adsorber": [
@@ -161935,6 +162199,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-39",
       "Artículo 39. Forma de la afectación."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-9",
+      "Artículo 9. Importe del indicador Suficiencia Adquisiti"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-8",
+      "Artículo 8. Importe del indicador Suficiencia Adquisiti"
     ]
   ],
   "adscribieron": [
@@ -163207,6 +163483,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-73",
       "Artículo 73. Sumideros de carbono."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "adams": [
@@ -163995,6 +164277,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-17",
       "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-36",
+      "Artículo 36. Ayudas para el gasto farmacéutico."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "adhesivas": [

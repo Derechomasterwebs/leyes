@@ -27877,6 +27877,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-136",
+      "Artículo 136. Ascensos honoríficos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de reincorporación de funcionarios"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de reincorporación de funcionarios"
     ]
   ],
   "justifique": [
@@ -48767,6 +48791,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-14",
       "Artículo 14. Justificación de las ayudas recibidas en v"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-16",
+      "Artículo 16. Justificación de las cesiones de uso o con"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-18",
+      "Artículo 18. Justificación de las ayudas recibidas en v"
     ]
   ],
   "justificante": [
@@ -58477,6 +58519,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Identificaciones y acreditaciones."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de reincorporación de profesionales"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-9",
+      "Artículo 9. Medidas de reincorporación de profesionales"
     ]
   ],
   "jurista": [
@@ -59313,6 +59367,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-33",
       "Artículo 33. Convocatorias."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "jurisprudencial": [
@@ -59935,6 +59995,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "juzguen": [
@@ -62893,6 +62959,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-46",
       "Artículo 46. Programas de capacitación y sensibilizació"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-51",
+      "Artículo 51. Formación."
     ]
   ],
   "justificable": [
@@ -64851,6 +64923,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Propuesta y autorización de asistentes reli"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "jueves": [
@@ -66205,6 +66283,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-21",
+      "Artículo 21. Información y publicidad."
     ]
   ],
   "junoniae": [

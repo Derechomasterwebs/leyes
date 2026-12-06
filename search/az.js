@@ -387,6 +387,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas dirigidas a la producción y su des"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "azar": [
@@ -3529,6 +3535,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-1",
       "Artículo 1. Tarifas y recargo."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-1",
+      "Artículo 1. Impuesto sobre las estancias en establecimi"
     ]
   ],
   "azucarar": [

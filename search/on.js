@@ -5043,6 +5043,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
     ]
   ],
   "ong": [
@@ -6115,6 +6121,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "ondear": [
@@ -6123,6 +6141,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "ondeasen": [

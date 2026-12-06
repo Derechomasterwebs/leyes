@@ -18347,6 +18347,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-57",
       "Artículo 57. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "voluntarios": [

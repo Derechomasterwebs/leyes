@@ -25053,6 +25053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-34",
       "Artículo 34. Competencias de los municipios y demás ent"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "sanitaria": [
@@ -47095,6 +47101,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Documento Fundacional o d"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-6",
+      "Artículo 6. Formación y capacitación en igualdad."
     ]
   ],
   "satisface": [
@@ -52997,6 +53009,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Área de Influencia Socioeconómica."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras en la gestión de la"
     ]
   ],
   "salvoconductos": [
@@ -62173,6 +62191,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
     ]
   ],
   "saturacion": [
@@ -66081,6 +66111,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-64",
       "Artículo 64. Participación de la familia en la comunida"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
     ]
   ],
   "satisfactorias": [
@@ -71503,6 +71539,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "saturados": [
@@ -71937,6 +71979,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "salmo": [
@@ -72747,6 +72795,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-9",
+      "Artículo 9. Importe del indicador Suficiencia Adquisiti"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-8",
+      "Artículo 8. Importe del indicador Suficiencia Adquisiti"
     ]
   ],
   "salina": [
@@ -74255,6 +74315,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-12",
       "Artículo 12. Realización de pruebas diagnósticas."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-5",
+      "Artículo 5. Previsiones en materia de contratación."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-6",
+      "Artículo 6. Previsiones en materia económica."
     ]
   ],
   "salvarlos": [
@@ -77175,6 +77247,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-17",
       "Artículo 17. Desechos de origen animal y residuos sanit"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-57",
+      "Artículo 57. Aplicación de estiércol y purines con valo"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro electrónico de movimientos de dey"
     ]
   ],
   "salchicherias": [
@@ -78409,6 +78499,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "sardo": [
@@ -79717,6 +79813,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "saucedilla": [

@@ -1023,6 +1023,12 @@ window.BOE_SEARCH_SHARDS["ht"] = {
       "title3",
       "art-20",
       "Artículo 20. Procedimiento de inscripción en el Registr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-21",
+      "Artículo 21. Información y publicidad."
     ]
   ],
   "htm": [

@@ -25923,6 +25923,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-118",
+      "Artículo 118. Libertad sindical."
     ]
   ],
   "afrontarse": [
@@ -28811,6 +28817,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "afianzar": [
@@ -31037,6 +31049,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "afectaria": [
@@ -32691,6 +32709,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades de intervención social del Terc"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbitos de intervención social."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "afd614": [

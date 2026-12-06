@@ -8025,6 +8025,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de las actuaciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "usufructo": [
@@ -15253,6 +15265,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-8",
       "Artículo 8. De los voluntarios."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-22",
+      "Artículo 22. Deberes."
     ]
   ],
   "ustorio": [

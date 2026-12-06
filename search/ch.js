@@ -1015,6 +1015,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "champinon": [
@@ -4881,6 +4887,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-5",
       "Artículo 5. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "chabolistas": [

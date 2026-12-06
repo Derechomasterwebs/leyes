@@ -3069,6 +3069,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "omitido": [
@@ -3761,6 +3767,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-43",
       "Artículo 43. Utilidad pública y derecho de tanteo y ret"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-141",
+      "Artículo 141. Criterios de graduación."
     ]
   ],
   "omitida": [
@@ -4571,6 +4583,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-80",
       "Artículo 80. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-60",
+      "Artículo 60. Derecho de participación en la elaboración"
     ]
   ],
   "omfn": [
@@ -5211,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-10",
       "Artículo 10. Confidencialidad de la documentación y pub"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-86",
+      "Artículo 86. Registro de Expedientes Sancionadores en m"
     ]
   ],
   "omitiese": [

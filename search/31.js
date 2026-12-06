@@ -170,5 +170,13 @@ window.BOE_SEARCH_SHARDS["31"] = {
       "art-19",
       "Artículo 19. Ampliaciones de crédito: supuestos específ"
     ]
+  ],
+  "316f": [
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación presupuestaria y financiación."
+    ]
   ]
 };

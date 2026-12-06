@@ -1299,6 +1299,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
     ]
   ],
   "ipeem": [
@@ -1791,6 +1797,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-60",
       "Artículo 60. Tasas del régimen de autorización ambienta"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "ip05": [

@@ -377,6 +377,12 @@ window.BOE_SEARCH_SHARDS["pv"] = {
       "title2",
       "art-29",
       "Artículo 29. Información de los precios."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayuda y su cuantía."
     ]
   ],
   "pvb": [

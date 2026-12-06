@@ -5387,6 +5387,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Datos de los entes locales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "situadas": [
@@ -17327,6 +17333,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Justificación del cumplimiento de la final"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-24",
+      "Artículo 24. Neutralidad, imparcialidad e integridad."
     ]
   ],
   "simulacion": [
@@ -33377,6 +33389,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Solicitudes de declaración de proyecto prio"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "simultaneidad": [
@@ -36197,6 +36215,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-3",
+      "Artículo 3. Valoraciones y auditorías energéticas de ac"
     ]
   ],
   "sindicato": [
@@ -36979,6 +37003,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-46",
       "Artículo 46. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-14",
+      "Artículo 14. Información en materia de empleo en el sec"
     ]
   ],
   "sindicacion": [
@@ -38275,6 +38305,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-69",
       "Artículo 69. Simultaneidad de procedimientos de resoluc"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-72",
+      "Artículo 72. Formación y prácticas."
     ]
   ],
   "singularmente": [
@@ -47545,6 +47581,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-77",
+      "Artículo 77. Acceso por turno libre."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-83",
+      "Artículo 83. Jubilación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-19",
+      "Artículo 19. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-17",
+      "Artículo 17. Información sobre los servicios y procedim"
     ]
   ],
   "situa": [
@@ -52865,6 +52925,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Contenido de las papeletas electorales."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso de los símbolos de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "simple": [
@@ -67333,6 +67405,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-87",
       "Artículo 87. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-103",
+      "Artículo 103. Cese en el puesto."
     ]
   ],
   "siga": [
@@ -69005,6 +69083,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Instrumentos de colaboración."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "signifiquen": [
@@ -70397,6 +70481,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-39",
+      "Artículo 39. Limitación de los ciclos de cultivo."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "sillas": [
@@ -71665,6 +71773,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-12",
+      "Artículo 12. Interpretación en actos oficiales."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title4",
+      "art-13",
+      "Artículo 13. Prohibición de uso en versiones no oficial"
     ]
   ],
   "simbologia": [
@@ -73899,6 +74019,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-36",
       "Artículo 36. Concepto."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-101",
+      "Artículo 101. Puestos singularizados y no singularizado"
     ]
   ],
   "singularizada": [
@@ -76781,6 +76907,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "siendoles": [
@@ -77535,6 +77667,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al disfrute de una vivienda digna y"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "sintomas": [
@@ -82111,6 +82249,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-10",
       "Artículo 10. Inventario de Fuentes de Información Admin"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "sips": [
@@ -82759,6 +82903,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia de Economía Circular de Castilla"
     ]
   ],
   "significara": [
@@ -83815,6 +83965,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de vivienda colaborativa."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "sincrona": [
@@ -84259,6 +84415,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-70",
       "Artículo 70. La Federación de Cofradías de Pescadores d"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "simulaciones": [
@@ -85695,6 +85857,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-75-bis",
       "Artículo 75 bis. Sincronización del procedimiento simpl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "sincronas": [
@@ -86539,6 +86707,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Daños en sedes de entidades privadas sin á"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-17",
+      "Artículo 17. Daños en sedes de partidos políticos, sind"
     ]
   ],
   "simientes": [
@@ -86883,6 +87057,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Contenido de las papeletas electorales."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso de los símbolos de Navarra."
     ]
   ],
   "sicc": [
@@ -87917,6 +88097,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-19",
+      "Artículo 19. Daños en vehículos."
     ]
   ],
   "sialp": [
@@ -89637,6 +89823,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-108",
       "Artículo 108. Adecuación a los principios rectores de l"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
     ]
   ],
   "simuladas": [
@@ -91757,6 +91949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Valores y finalidad."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
     ]
   ],
   "silicotico": [
@@ -93897,6 +94095,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-66",
       "Artículo 66. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "sirviendoles": [

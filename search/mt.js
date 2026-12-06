@@ -181,6 +181,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "mtds": [
@@ -243,6 +249,12 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro de Mejores Técnicas Disponibles ("
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "mtow": [

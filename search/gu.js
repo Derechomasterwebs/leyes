@@ -5307,6 +5307,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Responsables."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "guardadores": [
@@ -6083,6 +6089,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Responsables."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "guardador": [
@@ -7013,6 +7025,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-144",
       "Artículo 144. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-1",
+      "Artículo 1. Complemento de productividad extraordinario"
     ]
   ],
   "guardar": [
@@ -9961,6 +9979,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deslocalización empresarial."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-49",
+      "Artículo 49. Composición, organización y régimen de fun"
     ]
   ],
   "guie": [
@@ -18745,6 +18769,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. El apoyo para la activación del proyecto de"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "guerrilla": [
@@ -19113,6 +19143,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-16",
       "Artículo 16. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "guarnecer": [

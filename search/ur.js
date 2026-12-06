@@ -12473,6 +12473,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-2",
+      "Artículo 2. Determinaciones sobre suelo urbano con urba"
     ]
   ],
   "url": [
@@ -15267,6 +15273,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-24",
       "Artículo 24. Reglamentación."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-6",
+      "Artículo 6. Tiempos máximos de estancia en los distinto"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-6",
+      "Artículo 6. Tiempos máximos de estancia en los distinto"
     ]
   ],
   "urbanizado": [
@@ -16573,6 +16591,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-59",
       "Artículo 59. Planeamiento urbanístico y patrimonio cult"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title2",
+      "art-3",
+      "Artículo 3. Reclasificación de suelo urbanizable."
     ]
   ],
   "urbanisticamente": [
@@ -19855,6 +19885,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-14",
       "Artículo 14. Prohibición del uso de fertilizantes de so"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "urbes": [
@@ -20417,6 +20459,28 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de limitación a la densidad ganader"
+    ]
+  ],
+  "uri": [
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
+    ]
+  ],
+  "ureica": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ]
 };

@@ -23521,6 +23521,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-129",
       "Artículo 129. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "fase": [
@@ -35267,6 +35273,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-3",
+      "Artículo 3. Habilitación excepcional de las juntas dire"
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
     ]
   ],
   "fabricacion": [
@@ -36939,6 +36957,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-38",
       "Artículo 38. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas para la accesibilidad."
     ]
   ],
   "falsa": [
@@ -45553,6 +45583,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-48",
+      "Artículo 48. Objetivos del centro."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
     ]
   ],
   "favoreceran": [
@@ -52759,6 +52801,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Técnicas de justicia restaurativa."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-13",
+      "Artículo 13. Límite de las ayudas."
     ]
   ],
   "favorecera": [
@@ -66439,6 +66487,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-9",
       "Artículo 9. Reposición de marras."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "facilitados": [
@@ -70235,6 +70295,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-8",
       "Artículo 8. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de reposición y de indemnizac"
     ]
   ],
   "facilitan": [
@@ -70917,6 +70983,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-69",
       "Artículo 69. Objeto."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "falseando": [
@@ -72253,6 +72325,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "falseen": [
@@ -73367,6 +73445,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-40",
       "Artículo 40. Usos permitidos en el área de mejora ambie"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "farmacias": [
@@ -74087,6 +74183,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-134",
+      "Artículo 134. Reconocimiento a la labor policial por da"
     ]
   ],
   "fallecido": [
@@ -92951,6 +93053,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-51",
       "Artículo 51. Junta Arbitral."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "fallecen": [

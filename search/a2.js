@@ -60,5 +60,21 @@ window.BOE_SEARCH_SHARDS["a2"] = {
       "art-21",
       "Artículo 21. Comunicación de instalaciones"
     ]
+  ],
+  "a2000": [
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-4",
+      "Artículo 4. Donaciones para apoyo frente al COVID-19."
+    ]
+  ],
+  "a20000": [
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-4",
+      "Artículo 4. Donaciones para apoyo frente al COVID-19."
+    ]
   ]
 };

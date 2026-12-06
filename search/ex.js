@@ -8081,6 +8081,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
     ]
   ],
   "exclusivamente": [
@@ -45277,6 +45283,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-113",
       "Artículo 113. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "existira": [
@@ -82717,6 +82729,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
     ]
   ],
   "extremos": [
@@ -116161,6 +116179,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-12",
       "Artículo 12. Convenio."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title5",
+      "art-9",
+      "Artículo 9. Medidas excepcionales en relación al pago d"
     ]
   ],
   "excedencias": [
@@ -116487,6 +116511,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-52",
       "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo público."
     ]
   ],
   "externalizaciones": [
@@ -122987,6 +123017,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-120",
+      "Artículo 120. Elecciones a representantes del personal."
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title3",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "expondra": [
@@ -153183,6 +153225,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-7383",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación del régimen de las fianzas de "
     ]
   ],
   "expropiaciones": [
@@ -158635,6 +158683,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-61",
       "Artículo 61. Descatalogación de espacios de la Red Natu"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
     ]
   ],
   "extrajudicialmente": [
@@ -162105,6 +162165,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-5",
       "Artículo 5. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "extinguida": [
@@ -171269,6 +171335,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-62",
       "Artículo 62. Revocación de actos administrativos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title5",
+      "art-77",
+      "Artículo 77. Funciones."
     ]
   ],
   "extremaran": [
@@ -173805,6 +173877,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación del precio de referencia."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "eximan": [
@@ -180737,6 +180815,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-16",
       "Artículo 16. Informe provisional."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
     ]
   ],
   "exceptuarse": [
@@ -181287,6 +181371,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-158",
       "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-79",
+      "Artículo 79. Pruebas selectivas en promoción interna."
     ]
   ],
   "expide": [
@@ -184239,6 +184329,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de los servicios de los ecosistema"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la Ley."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "excluirla": [
@@ -186189,6 +186297,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-8",
+      "Artículo 8. Plan Cameral de Andalucía."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-17",
+      "Artículo 17. Relación de las personas voluntarias con l"
     ]
   ],
   "excluyan": [
@@ -187359,6 +187479,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-31",
       "Artículo 31. Protección jurídica de los resultados de l"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ],
   "extraordinariamente": [
@@ -194129,6 +194255,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "exportador": [
@@ -208295,6 +208427,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "expulsada": [
@@ -210293,6 +210437,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-63",
       "Artículo 63. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-142",
+      "Artículo 142. Procedimiento disciplinario."
     ]
   ],
   "existido": [
@@ -218383,6 +218533,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-114",
       "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-79",
+      "Artículo 79. Pruebas selectivas en promoción interna."
     ]
   ],
   "exigiendo": [
@@ -218763,6 +218919,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-63",
       "Artículo 63. Requisitos para el establecimiento de gran"
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
     ]
   ],
   "extendida": [
@@ -220799,6 +220961,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-47",
       "Artículo 47. Títulos de intervención administrativa."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-14",
+      "Artículo 14. Efectos administrativos del título habilit"
     ]
   ],
   "explicitarse": [
@@ -224847,6 +225015,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "extinguiendose": [
@@ -224945,6 +225119,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-47",
       "Artículo 47. Suspensión de licencias."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones del Pleno."
     ]
   ],
   "expresan": [
@@ -235227,6 +235407,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Instrumentos de planificación estratégica p"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
     ]
   ],
   "expongan": [
@@ -237223,6 +237409,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-24",
       "Artículo 24. Prescripción de los derechos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-51",
+      "Artículo 51. Administración y disposición del patrimoni"
     ]
   ],
   "examinada": [
@@ -239347,6 +239539,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-16",
       "Artículo 16. Exoneración del pago de la renta de vivien"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title5",
+      "art-9",
+      "Artículo 9. Medidas excepcionales en relación al pago d"
     ]
   ],
   "excesivo": [
@@ -242945,6 +243143,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
     ]
   ],
   "extremadamente": [
@@ -244075,6 +244279,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas en el ámbito de la vivienda."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title2",
+      "art-4",
+      "Artículo 4. Medidas excepcionales en la función interve"
     ]
   ],
   "excederse": [
@@ -244953,6 +245175,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "expropiatorio": [
@@ -246497,6 +246725,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Garantía de la integridad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "explorar": [
@@ -246607,6 +246841,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Actividad."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo y fomento para la prevenc"
     ]
   ],
   "expidio": [
@@ -247261,6 +247501,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "exigente": [
@@ -250437,6 +250683,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-57-bis",
       "Artículo 57 bis. Cuota íntegra del Impuesto sobre el de"
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
     ]
   ],
   "exponen": [
@@ -251085,6 +251337,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos relacionados con el acompañamiento"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos y obligaciones."
     ]
   ],
   "exp": [
@@ -256743,6 +257001,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-100",
       "Artículo 100. Criterios de gradación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso a la información."
     ]
   ],
   "excursion": [
@@ -257043,6 +257307,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-24",
       "Artículo 24. Responsabilidad extracontractual de las en"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-31",
+      "Artículo 31. Responsabilidad extracontractual frente a "
     ]
   ],
   "exonerarse": [
@@ -258107,6 +258377,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title11",
       "art-41",
       "Artículo 41. Entidad matriz última sujeta a un régimen "
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
     ]
   ],
   "extensibles": [
@@ -262199,6 +262475,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "extrayendose": [
@@ -265271,6 +265553,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-102",
       "Artículo 102. Declaración de idoneidad para el acogimie"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "extrapresupuestaria": [
@@ -265973,6 +266261,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas urgentes."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-40",
+      "Artículo 40. Incentivos al voluntariado."
     ]
   ],
   "extraterritoriales": [
@@ -266307,6 +266613,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-22",
       "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "extremeno": [
@@ -267029,6 +267353,108 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-14",
       "Artículo 14. Planificación de actuaciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-28",
+      "Artículo 28. Asistencia en el ámbito de la promoción de"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asistencia en materia de empleo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-34",
+      "Artículo 34. Asistencia en el ámbito de la formación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-47",
+      "Artículo 47. Creación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-48",
+      "Artículo 48. Objetivos del centro."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-49",
+      "Artículo 49. Composición, organización y régimen de fun"
+    ],
+    [
+      "BOE-A-2020-4559",
+      "title1",
+      "art-3",
+      "Artículo 3. Colaboración entre órganos de contratación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-20",
+      "Artículo 20. Pérdida de la condición de entidad de volu"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-28",
+      "Artículo 28. La formación continua para las personas vo"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-37",
+      "Artículo 37. De la promoción del voluntariado desde las"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-39",
+      "Artículo 39. Plan de formación anual para la actividad "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-45",
+      "Artículo 45. El Consejo Extremeño del Voluntariado."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-46",
+      "Artículo 46. El Observatorio Extremeño del Voluntariado"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-48",
+      "Artículo 48. Escuela de Administración Pública de Extre"
     ]
   ],
   "extremena": [
@@ -267547,6 +267973,72 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentalización de la subvención median"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-7441",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 7/2018, de 2 de agos"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-42",
+      "Artículo 42. Competencias y funciones de la Junta de Ex"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-49",
+      "Artículo 49. Red extremeña para las actividades volunta"
     ]
   ],
   "extrafiscales": [
@@ -268943,6 +269435,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-72",
       "Artículo 72. Catálogo Vasco de Especies Exóticas Invaso"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "excrementos": [
@@ -271065,6 +271563,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-30",
       "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "exterminio": [
@@ -273399,6 +273903,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-10",
       "Artículo 10. Provisión de recursos humanos en las unida"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-97",
+      "Artículo 97. Irrenunciabilidad y límites a la participa"
     ]
   ],
   "exigirian": [
@@ -279291,6 +279801,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-145",
       "Artículo 145. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-138",
+      "Artículo 138. Responsabilidad."
     ]
   ],
   "extenderla": [
@@ -279489,6 +280005,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-42",
       "Artículo 42. Definiciones."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-4",
+      "Artículo 4. Órganos de gobierno y estatutos de la Agenc"
     ]
   ],
   "exhibidora": [
@@ -280113,6 +280635,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-90",
       "Artículo 90. Excepciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-100",
+      "Artículo 100. Convocatorias."
     ]
   ],
   "extramota": [
@@ -280363,6 +280891,78 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones subvencionables."
+    ]
+  ],
+  "explotare": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
+    ]
+  ],
+  "expirando": [
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-121",
+      "Artículo 121. Mandato y cese de las personas representa"
+    ]
+  ],
+  "extraval": [
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-2",
+      "Artículo 2. Instrumentalización de la subvención median"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuantía económica de la ayuda."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ]
+  ],
+  "expresarles": [
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "excepcionando": [
+    [
+      "BOE-A-2020-4691",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en relación con la se"
+    ]
+  ],
+  "expiraren": [
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
     ]
   ]
 };

@@ -1101,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title5",
       "art-73",
       "Artículo 73. Instrumentos de cooperación para el impuls"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "western": [

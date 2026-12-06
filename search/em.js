@@ -16311,6 +16311,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Personal directivo profesional."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "emanadas": [
@@ -25081,6 +25087,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Diversificación de la actividad económica "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "emprendimiento": [
@@ -28131,6 +28143,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-51",
       "Artículo 51. Procedimiento para la realización de acuer"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "embutida": [
@@ -32747,6 +32777,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
     ]
   ],
   "emplean": [
@@ -41561,6 +41609,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-16",
       "Artículo 16. Promoción por las Administraciones pública"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la subvención."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-6",
+      "Artículo 6. Solicitudes, procedimiento de concesión y d"
     ]
   ],
   "embarazadas": [
@@ -50939,6 +51005,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4691",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas excepcionales en la ejecución de de"
     ]
   ],
   "embalaje": [
@@ -59899,6 +59971,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-17",
       "Artículo 17. Asistencia personal y oficina de vida inde"
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-7",
+      "Artículo 7. Obligaciones de las personas beneficiarias "
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-4",
+      "Artículo 4. Importe de la subvención y limitación de co"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-5",
+      "Artículo 5. Pago y compatibilidad."
     ]
   ],
   "empatado": [
@@ -61685,6 +61781,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-48",
+      "Artículo 48. Funciones."
     ]
   ],
   "eminentemente": [
@@ -67517,6 +67619,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-93",
       "Artículo 93. Gestión en el consumo del agua."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-15",
+      "Artículo 15. Daños en viviendas."
     ]
   ],
   "empadronados": [
@@ -68629,6 +68737,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-128",
       "Artículo 128. Atención psicoterapéutica."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "emblemas": [
@@ -69323,6 +69437,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-13",
       "Artículo 13. Información y publicidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-61",
+      "Artículo 61. Auxiliares de policía."
     ]
   ],
   "emprestito": [
@@ -71089,6 +71209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "embarcaderos": [
@@ -72257,6 +72383,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Personas beneficiarias y requisitos."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-6",
+      "Artículo 6. Personas beneficiarias y requisitos."
     ]
   ],
   "embotellado": [
@@ -75051,6 +75183,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
     ]
   ],
   "empoderamiento": [
@@ -75923,6 +76061,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-4",
+      "Artículo 4. Planificación para la igualdad de oportunid"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-7",
+      "Artículo 7. Formación y especialización."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-10",
+      "Artículo 10. División sexual del trabajo y oportunidade"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "empadronadas": [
@@ -76375,6 +76537,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-28",
       "Artículo 28. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title2",
+      "art-3",
+      "Artículo 3. Derecho subjetivo a la vivienda."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-11",
+      "Artículo 11. Derecho subjetivo a la vivienda."
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-10",
+      "Artículo 10. Derecho subjetivo a la vivienda."
     ]
   ],
   "emprendidas": [
@@ -78037,6 +78229,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "emocionalmente": [
@@ -78435,6 +78633,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-54",
       "Artículo 54. Coordinación y control."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emancipado": [
@@ -79005,6 +79209,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-82",
       "Artículo 82. Petición de informes."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-50",
+      "Artículo 50. Informes."
     ]
   ],
   "embarcado": [
@@ -83243,6 +83453,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "empleare": [
@@ -83913,6 +84129,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-40",
       "Artículo 40. Sistema de información sobre el consumo de"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title5",
+      "art-36",
+      "Artículo 36. Consejería competente en materia de partic"
     ]
   ],
   "emir": [
@@ -84717,6 +84939,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaración de utilidad pública del aprove"
     ]
   ],
   "embrionaria": [
@@ -84937,6 +85165,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "emission": [
@@ -86183,6 +86417,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia asistencial."
     ]
   ],
   "empreses": [

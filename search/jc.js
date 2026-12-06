@@ -13,6 +13,12 @@ window.BOE_SEARCH_SHARDS["jc"] = {
       "title2",
       "art-7",
       "Artículo 7. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ]
 };

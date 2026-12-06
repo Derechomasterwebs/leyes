@@ -7135,6 +7135,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-27",
       "Artículo 27. Juego del bingo."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "otorgue": [
@@ -15313,6 +15319,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-39",
       "Artículo 39. Cooperación internacional para el desarrol"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "otorgaren": [
@@ -16569,6 +16581,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "otonales": [

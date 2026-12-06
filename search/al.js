@@ -18947,6 +18947,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18",
       "Artículo 18. Bases de datos de la administración de la "
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "aleatoriedad": [
@@ -34391,6 +34397,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title5",
+      "art-76",
+      "Artículo 76. Presidente del Consejo de Transparencia y "
     ]
   ],
   "alterara": [
@@ -42765,6 +42777,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de actuación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-20",
+      "Artículo 20. Información de la planificación y programa"
     ]
   ],
   "alijen": [
@@ -47387,6 +47405,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. La Junta Gestora."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Policía local."
     ]
   ],
   "alcalde": [
@@ -49655,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Acreditación y registro."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
     ]
   ],
   "alterado": [
@@ -55049,6 +55079,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-45",
       "Artículo 45. Actualización de las tasas con tipo de cua"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "alzado": [
@@ -56767,6 +56803,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
     ]
   ],
   "alzara": [
@@ -58797,6 +58839,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para la declaración de áreas con"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-3",
+      "Artículo 3. Medidas en materia de subvenciones públicas"
     ]
   ],
   "alcanzasen": [
@@ -67541,6 +67607,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-21",
+      "Artículo 21. De la actividad complementaria ante las en"
     ]
   ],
   "alcantarillados": [
@@ -69089,6 +69167,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "alhajas": [
@@ -70005,6 +70089,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-20",
       "Artículo 20. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-70",
+      "Artículo 70. Sistemas y fases de selección."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
     ]
   ],
   "alarma": [
@@ -74085,6 +74181,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Administración general."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
     ]
   ],
   "aldaia": [
@@ -78099,6 +78207,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-56",
+      "Artículo 56. Uniformidad, armamento y equipamiento."
     ]
   ],
   "aldea": [
@@ -80891,6 +81005,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Comunicación de datos identificativos y de "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "alquilen": [
@@ -83961,6 +84081,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-82",
       "Artículo 82. Criterios de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-28",
+      "Artículo 28. La formación continua para las personas vo"
     ]
   ],
   "alveo": [
@@ -84243,6 +84369,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "alegare": [
@@ -84967,6 +85099,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
     ]
   ],
   "almagro": [
@@ -85857,6 +85995,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "alzadas": [
@@ -93081,6 +93225,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-37",
+      "Artículo 37. Voto por correo postal o electrónico."
     ]
   ],
   "alteradores": [
@@ -94791,6 +94941,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-16",
+      "Artículo 16. Determinación del importe de las subvencio"
     ]
   ],
   "alumnas": [
@@ -96329,6 +96485,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-34",
       "Artículo 34. Medidas de fomento en los medios de comuni"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "alternando": [
@@ -102437,6 +102605,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
     ]
   ],
   "alfabeticamente": [
@@ -106939,6 +107113,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-22",
+      "Artículo 22. Organización y principios del procedimient"
     ]
   ],
   "alfanumericos": [
@@ -108257,6 +108437,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "alicatados": [
@@ -108997,6 +109183,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-61",
+      "Artículo 61. Naturaleza."
     ]
   ],
   "alternan": [
@@ -109583,6 +109787,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-10",
       "Artículo 10. Tratamiento administrativo de la identidad"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "alterarse": [
@@ -110497,6 +110707,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-57-sexies",
       "Artículo 57 sexies. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "almussafes": [
@@ -111751,6 +111979,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "alamo": [
@@ -111777,6 +112011,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "almanzora": [
@@ -113007,6 +113247,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-92",
       "Artículo 92. Personal voluntario en el ámbito de la coo"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-17",
+      "Artículo 17. Relación de las personas voluntarias con l"
     ]
   ],
   "altruistas": [
@@ -116625,6 +116877,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "aludir": [
@@ -120011,6 +120269,22 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ]
+  ],
+  "alcachofa": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ]
+  ],
+  "albahaca": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ]
 };

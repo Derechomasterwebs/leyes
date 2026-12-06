@@ -697,6 +697,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-67",
+      "Artículo 67. Rampas para el acceso diario de embarcacio"
     ]
   ],
   "fondeados": [
@@ -49417,6 +49423,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "formularan": [
@@ -51241,6 +51253,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-5",
+      "Artículo 5. Participación y coordinación territorial."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de la Administración pública."
     ]
   ],
   "formalizados": [
@@ -65965,6 +65989,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-75",
       "Artículo 75. Servicios de vigilancia e inspección de la"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-4",
+      "Artículo 4. Modalidades de las ayudas."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-12",
+      "Artículo 12. Plazo de formalización de las operaciones "
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo y forma de presentación de las solic"
     ]
   ],
   "forzoso": [
@@ -68915,6 +68963,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-29",
+      "Artículo 29. Acreditación identificativa de la persona "
     ]
   ],
   "formulase": [
@@ -75255,6 +75321,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-26",
       "Artículo 26. Personas jóvenes."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "fotogrametria": [
@@ -76433,6 +76505,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. Repotenciación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "fotovoltaico": [
@@ -76931,6 +77009,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "formaliza": [
@@ -77813,6 +77909,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Derechos y obligaciones de los usuarios de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "forjado": [
@@ -80459,6 +80561,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-48",
       "Artículo 48. Protección de las personas jóvenes."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "focos": [
@@ -81555,6 +81663,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-83",
       "Artículo 83. Fomento de la actividad investigadora del "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-111",
+      "Artículo 111. Derechos."
     ]
   ],
   "fonetica": [
@@ -81817,6 +81931,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-34",
       "Artículo 34. Medios de ejecución forzosa."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
     ]
   ],
   "foliado": [
@@ -82635,6 +82755,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo y banco de libros. Fina"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-2",
+      "Artículo 2. Economía circular y ámbito de aplicación."
     ]
   ],
   "forestadas": [
@@ -83707,6 +83833,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "fonograficas": [
@@ -83769,6 +83925,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "fortalezcan": [
@@ -83825,6 +83993,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-18",
       "Artículo 18. Fomento del trabajo en red."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "folklore": [
@@ -84711,6 +84885,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-12",
+      "Artículo 12. Cese."
     ]
   ],
   "fonia": [
@@ -84959,6 +85139,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fotografiarse": [
@@ -86377,6 +86563,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-22",
       "Artículo 22. Función de control."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-80",
+      "Artículo 80. Función de control."
     ]
   ],
   "fosfato": [
@@ -87007,6 +87199,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "formalizaciones": [
@@ -87379,6 +87577,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Del acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "forppa": [

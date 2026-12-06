@@ -31065,6 +31065,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-100",
       "Artículo 100. Fusión de organismos públicos."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-6",
+      "Artículo 6. Entidades deportivas en fase de liquidación"
     ]
   ],
   "futuros": [
@@ -33767,6 +33773,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-21",
       "Artículo 21. Modelos de pliegos de contratación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto, características y finalidades."
     ]
   ],
   "funcionar": [
@@ -42415,6 +42427,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "fundadamente": [
@@ -43415,6 +43433,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-123",
       "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación de los puestos de trabajo."
     ]
   ],
   "fundacionales": [
@@ -44403,6 +44427,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8",
       "Artículo 8. Cómputo del volumen anual de operaciones y "
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-4",
+      "Artículo 4. Fusión de entidades deportivas de Cataluña."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "fundados": [
@@ -54721,6 +54757,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-32",
       "Artículo 32. Fomento de la economía social en el medio "
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-4",
+      "Artículo 4. Fusión de entidades deportivas de Cataluña."
     ]
   ],
   "funcionariado": [
@@ -54957,6 +54999,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Paga adicional o equivalente del personal "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-117",
+      "Artículo 117. Indemnizaciones por razón del servicio."
     ]
   ],
   "fundo": [
@@ -56891,6 +56945,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios funerarios."
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title2",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "fuertes": [
@@ -57825,6 +57885,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-17",
       "Artículo 17. Reglas especiales para los supuestos de co"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
     ]
   ],
   "fungible": [
@@ -62969,6 +63047,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-52",
       "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-4",
+      "Artículo 4. Fusión de entidades deportivas de Cataluña."
     ]
   ],
   "fundido": [

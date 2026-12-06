@@ -5827,6 +5827,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-110",
+      "Artículo 110. Evaluación anual del desempeño y efectos "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-115",
+      "Artículo 115. Retribuciones complementarias en la Ertza"
     ]
   ],
   "libremente": [
@@ -17789,6 +17807,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-8",
       "Artículo 8. Visitas y salidas de las personas residente"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de la resolución."
     ]
   ],
   "libertades": [
@@ -19209,6 +19239,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Garantías."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas excepcionales en materia de contrat"
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title4",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de la contratación pú"
     ]
   ],
   "listado": [
@@ -22355,6 +22403,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title9",
       "art-80",
       "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-10",
+      "Artículo 10. División sexual del trabajo y oportunidade"
     ]
   ],
   "ligados": [
@@ -38335,6 +38389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-38",
+      "Artículo 38. Ordenación de los puestos de trabajo."
     ]
   ],
   "linguistica": [
@@ -40091,6 +40151,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-75",
       "Artículo 75. Proyección de la imagen internacional de G"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-42",
+      "Artículo 42. Capacitación lingüística."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-64",
+      "Artículo 64. Competencia lingüística."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "libres": [
@@ -41601,6 +41685,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "litoral": [
@@ -42871,6 +42961,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "licuados": [
@@ -51505,6 +51607,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-43",
       "Artículo 43. Régimen presupuestario y contable y contro"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas obligadas a suministrar informació"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "licitadores": [
@@ -53457,6 +53571,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Garantía de la integridad."
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
     ]
   ],
   "licite": [
@@ -54643,6 +54763,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. Enajenación con el precio como único crite"
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
     ]
   ],
   "liberatorios": [
@@ -56013,6 +56139,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Alcance del derecho de acceso en entornos d"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-14",
+      "Artículo 14. Adscripción a las Cámaras."
     ]
   ],
   "libranzas": [
@@ -62049,6 +62181,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-98",
       "Artículo 98. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-15",
+      "Artículo 15. Precios públicos y tasas municipales."
     ]
   ],
   "literatura": [
@@ -63287,6 +63425,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-66",
       "Artículo 66. Participación de clubes y agrupaciones en "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones."
     ]
   ],
   "limitados": [
@@ -69809,6 +69959,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-5",
       "Artículo 5. Garantías."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-7",
+      "Artículo 7. Medidas excepcionales en materia de contrat"
     ]
   ],
   "librados": [
@@ -71905,6 +72061,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-38",
       "Artículo 38. Régimen jurídico de los puntos limpios."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "ligas": [
@@ -73213,6 +73375,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-95",
       "Artículo 95. Personal eventual."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-25",
+      "Artículo 25. De la Secretaría General."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-26",
+      "Artículo 26. De la Dirección Gerencia."
     ]
   ],
   "liquidan": [
@@ -73679,6 +73853,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-107",
       "Artículo 107. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de reposición y de indemnizac"
     ]
   ],
   "liquidable": [
@@ -76587,6 +76767,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. El registro vitícola de Castilla-La Mancha"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "limitativos": [
@@ -78311,6 +78497,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-97",
       "Artículo 97. Medidas previas."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-14",
+      "Artículo 14. Información en materia de empleo en el sec"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-18",
+      "Artículo 18. Información económico-financiera."
     ]
   ],
   "limito": [
@@ -83387,6 +83585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas que deben reunir las ex"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "limitarla": [
@@ -87413,6 +87617,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-54",
       "Artículo 54. Valorización en antiguas canteras sin plan"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipos de cultivo admisibles en la Zona 1."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "lias": [
@@ -90513,6 +90747,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de los residuos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "lixiviabilidad": [
@@ -95527,6 +95767,14 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ]
+  ],
+  "limitaria": [
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ]
 };

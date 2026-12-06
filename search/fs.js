@@ -71,6 +71,18 @@ window.BOE_SEARCH_SHARDS["fs"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación presupuestaria y financiación."
     ]
   ],
   "fss": [

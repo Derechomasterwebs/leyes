@@ -1373,6 +1373,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-91-2",
       "Artículo 91 cuarto. Devengo."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-15",
+      "Artículo 15. Precios públicos y tasas municipales."
     ]
   ],
   "girarse": [
@@ -3421,6 +3427,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-12",
       "Artículo 12. Administración general."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
     ]
   ],
   "giese": [

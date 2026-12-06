@@ -10053,6 +10053,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-75",
       "Artículo 75. Excepciones."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "botanica": [
@@ -11995,6 +12001,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-3",
+      "Artículo 3. Bonificación de la tasa fiscal sobre los ju"
     ]
   ],
   "bombeo": [
@@ -12579,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-14",
       "Artículo 14. Determinación del consumo en los supuestos"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bonald": [
@@ -18377,6 +18395,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "bonifica": [
@@ -22829,6 +22853,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Personal con puestos de trabajo de Servicio"
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-3",
+      "Artículo 3. Personal con puesto de trabajo de Servicios"
     ]
   ],
   "bompus": [
@@ -23827,6 +23857,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "boracion": [
@@ -24019,6 +24055,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Se modifica la Ley 6/2009, de 9 de octubre,"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title9",
+      "art-75",
+      "Artículo 75. Identificación de instalaciones de residuo"
     ]
   ],
   "boligrafos": [

@@ -3031,6 +3031,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-47",
       "Artículo 47. Red de espacios protegidos del patrimonio "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title5",
+      "art-77",
+      "Artículo 77. Funciones."
     ]
   ],
   "unicamente": [
@@ -14867,6 +14873,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-33",
       "Artículo 33. Contabilidad."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-47",
+      "Artículo 47. Transparencia."
     ]
   ],
   "unilateral": [
@@ -19465,6 +19477,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-19",
       "Artículo 19. Asamblea general."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo del Diálogo Social de Cataluña."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
     ]
   ],
   "unidas": [
@@ -21943,6 +21967,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "unificacion": [
@@ -26505,6 +26535,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Única persona responsable de la unidad fami"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-15",
+      "Artículo 15. Titularidad compartida de las explotacione"
     ]
   ],
   "unido": [
@@ -27191,6 +27233,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-9",
+      "Artículo 9. Enfoque de derechos en la intervención del "
     ]
   ],
   "unipersonales": [
@@ -29899,6 +29947,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-17",
       "Artículo 17. Derechos específicos de las personas trans"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
     ]
   ],
   "univoca": [
@@ -29991,6 +30051,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-91",
       "Artículo 91. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ],
   "undecimo": [
@@ -41391,6 +41457,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
     ]
   ],
   "unado": [
@@ -41925,6 +41997,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "uniform": [
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ]
 };

@@ -685,6 +685,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title2",
       "art-30",
       "Artículo 30. Prevención de generación de residuos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
     ]
   ],
   "rcds": [

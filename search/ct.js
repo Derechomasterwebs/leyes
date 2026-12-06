@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title2",
       "art-6",
       "Artículo 6. Exigencias básicas de funcionalidad."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
     ]
   ],
   "cts": [

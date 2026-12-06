@@ -6549,6 +6549,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-50",
       "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
     ]
   ],
   "elaborando": [
@@ -7133,6 +7139,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-24",
       "Artículo 24. Incorporación al centro de desarrollo infa"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-45",
+      "Artículo 45. Liquidación del presupuesto, balance anual"
     ]
   ],
   "elaboracion": [
@@ -28929,6 +28941,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-23",
       "Artículo 23. Composición del Patronato."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-119",
+      "Artículo 119. Representantes del personal."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "electorales": [
@@ -37855,6 +37879,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-135",
       "Artículo 135. Constitución."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-88",
+      "Artículo 88. Suspensión provisional de funciones."
     ]
   ],
   "eluda": [
@@ -38715,6 +38745,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-19",
       "Artículo 19. Propuesta de concesión y resolución."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-40",
+      "Artículo 40. Inadmisión de solicitudes."
     ]
   ],
   "elevada": [
@@ -43701,6 +43743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-63",
       "Artículo 63. Elección de las personas miembros del cons"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-35",
+      "Artículo 35. Derecho de sufragio activo y pasivo."
     ]
   ],
   "elevaran": [
@@ -45615,6 +45663,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-16",
       "Artículo 16. Los vicepresidentes y/o las vicepresidenta"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-23",
+      "Artículo 23. Elección y funciones de la Vicepresidencia"
     ]
   ],
   "elija": [
@@ -46079,6 +46133,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-76",
       "Artículo 76. Lenguas de servicio, relación y trabajo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-142",
+      "Artículo 142. Procedimiento disciplinario."
     ]
   ],
   "electivos": [
@@ -50785,6 +50851,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y vigencia de los libros de texto."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "elevados": [
@@ -51591,6 +51663,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-88",
       "Artículo 88. Órgano de dirección de la Administración a"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo del Diálogo Social de Cataluña."
     ]
   ],
   "elevando": [
@@ -55057,6 +55135,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. De la Comisión de Valoración, Selección y "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-43",
+      "Artículo 43. Manejo de restos de cultivo."
     ]
   ],
   "elevaciones": [
@@ -57349,6 +57433,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-16",
       "Artículo 16. Servicio de Vigilancia e Inspección."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-19",
+      "Artículo 19. Tramitación del Programa Anual de Particip"
     ]
   ],
   "eliminarse": [
@@ -59835,6 +59931,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "electromecanicos": [
@@ -60257,6 +60359,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-26",
       "Artículo 26. Selección."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-73",
+      "Artículo 73. Carácter eliminatorio del curso de formaci"
     ]
   ],
   "elaborandose": [
@@ -64019,6 +64127,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-119",
+      "Artículo 119. Representantes del personal."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos de las Cámaras."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-49",
+      "Artículo 49. Recursos y quejas."
     ]
   ],
   "elisa": [
@@ -64471,6 +64603,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-3",
       "Artículo 3. Modificación de la Ley 8/2023, de 20 de abr"
+    ],
+    [
+      "BOE-A-2020-9795",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "eligio": [
@@ -64759,6 +64897,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9795",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "elevadora": [
@@ -65279,6 +65423,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
     ]
   ],
   "elevador": [
@@ -66073,6 +66223,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Subvenciones electorales."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title5",
+      "art-35",
+      "Artículo 35. Derecho de sufragio activo y pasivo."
     ]
   ],
   "elaboraren": [
@@ -67115,6 +67271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Implementación obligatoria de un sistema d"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
     ]
   ],
   "eliminarle": [

@@ -751,6 +751,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title1",
       "art-17",
       "Artículo 17. Justificación de la subvención. Documentac"
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-5",
+      "Artículo 5. Publicación de la resolución."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-29",
+      "Artículo 29. Acreditación identificativa de la persona "
     ]
   ],
   "dnsh": [

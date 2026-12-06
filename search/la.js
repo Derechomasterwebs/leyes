@@ -15427,6 +15427,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
     ]
   ],
   "lateral": [
@@ -18665,6 +18671,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-74",
       "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "lacteos": [
@@ -19329,6 +19341,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-78",
       "Artículo 78. Comunicación horizontal y vertical."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "latentes": [
@@ -22923,6 +22941,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
     ]
   ],
   "lavables": [
@@ -26683,6 +26707,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-43",
       "Artículo 43. Políticas de empleo."
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-5",
+      "Artículo 5. Puesto de trabajo de Conductor, número de p"
     ]
   ],
   "lanzadas": [
@@ -26941,6 +26971,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ]
+  ],
+  "labrarse": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ]
 };

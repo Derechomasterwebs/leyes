@@ -4787,6 +4787,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición del consejo de administración."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-101",
+      "Artículo 101. Puestos singularizados y no singularizado"
     ]
   ],
   "ostenta": [
@@ -8197,6 +8203,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-50",
       "Artículo 50. Composición."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
     ]
   ],
   "ostentaban": [
@@ -8813,6 +8825,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-18",
       "Artículo 18. Incentivos por implantación, sustitución y"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-47",
+      "Artículo 47. Creación."
     ]
   ],
   "oscuridad": [
@@ -9317,6 +9335,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-159",
       "Artículo 159. Responsabilidad por representación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "osce": [
@@ -10085,6 +10109,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-12",
       "Artículo 12. Horas extraordinarias."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-4",
+      "Artículo 4. Donaciones para apoyo frente al COVID-19."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal facultativo exento de turnos de g"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-11",
+      "Artículo 11. Personal facultativo exento de turnos de g"
     ]
   ],
   "oseas": [

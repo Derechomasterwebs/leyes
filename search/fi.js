@@ -53135,6 +53135,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Sistema alternativo de financiación y ejec"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "fijo": [
@@ -58405,6 +58411,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Áreas de promoción económica urbana."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-11",
+      "Artículo 11. Información en materia organizativa."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de las obras públicas."
     ]
   ],
   "finalizadas": [
@@ -62293,6 +62311,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-12",
+      "Artículo 12. Periodo de ejecución."
     ]
   ],
   "fijando": [
@@ -69479,6 +69509,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-32",
       "Artículo 32. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-13",
+      "Artículo 13. Cuantía máxima subvencionable."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-27",
+      "Artículo 27. Evaluación de los planes, programas y proy"
     ]
   ],
   "firmara": [
@@ -74069,6 +74111,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Calificación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "finanzas": [
@@ -77415,6 +77463,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. De la Abogacía General de la Junta de Extre"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "fiabilidad": [
@@ -83005,6 +83059,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-25",
       "Artículo 25. Aceptación y renuncia."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-69",
+      "Artículo 69. Obligaciones y derechos de las personas y "
     ]
   ],
   "fisicamente": [
@@ -99721,6 +99781,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación del plazo para solicitar la prór"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "figuraron": [
@@ -100407,6 +100479,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-12",
       "Artículo 12. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
     ]
   ],
   "fibras": [
@@ -101727,6 +101811,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "figurativos": [
@@ -103115,6 +103205,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-127",
       "Artículo 127. Acceso y utilización de los recursos gené"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "fitopatologia": [
@@ -103881,6 +103977,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. De las modificaciones presupuestarias en e"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-39",
+      "Artículo 39. Recursos de las Cámaras."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-71",
+      "Artículo 71. Régimen económico del Consejo Andaluz de C"
     ]
   ],
   "fisionables": [
@@ -115961,6 +116069,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "filantropia": [
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ]
 };

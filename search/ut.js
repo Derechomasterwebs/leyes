@@ -5701,6 +5701,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-21",
       "Artículo 21. Finalidad de la Carpeta ciudadana de la Xu"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
     ]
   ],
   "utiles": [
@@ -15989,6 +15995,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-48",
       "Artículo 48. Igualdad de acceso a los servicios público"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad y seguridad d"
     ]
   ],
   "utensilios": [
@@ -18311,6 +18323,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-33",
       "Artículo 33. Medidas de impulso relacionadas con la cap"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-77",
+      "Artículo 77. Acceso por turno libre."
     ]
   ],
   "utilidades": [
@@ -20361,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "uts": [

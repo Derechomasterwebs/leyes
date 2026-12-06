@@ -9637,6 +9637,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "etilico": [
@@ -10319,6 +10325,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Senda de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "etias": [
@@ -12161,6 +12173,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-72",
       "Artículo 72. Catálogo Vasco de Especies Exóticas Invaso"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "etanol": [
@@ -12931,6 +12949,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-60",
       "Artículo 60. Deberes relativos al ámbito familiar, educ"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "etnicos": [

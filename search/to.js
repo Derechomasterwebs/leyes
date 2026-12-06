@@ -3103,6 +3103,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-4",
       "Artículo 4. Tramitación de emergencia."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayuda y su cuantía."
     ]
   ],
   "toxicas": [
@@ -9177,6 +9183,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-81",
       "Artículo 81. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
     ]
   ],
   "tomo": [
@@ -14309,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-23",
       "Artículo 23. Aplicación del derecho internacional."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-31",
+      "Artículo 31. Personas bajo custodia."
     ]
   ],
   "totalitarismos": [
@@ -16245,6 +16263,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo del Diálogo Social de Cataluña."
     ]
   ],
   "tomadora": [
@@ -25117,6 +25141,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-7",
+      "Artículo 7. Procedimiento de gestión de la ayuda."
     ]
   ],
   "toxicidad": [
@@ -26757,6 +26787,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-8",
       "Artículo 8. Personal."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-80",
+      "Artículo 80. Función de control."
     ]
   ],
   "tolerancias": [
@@ -27877,6 +27913,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-31",
+      "Artículo 31. Personas bajo custodia."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-16",
+      "Artículo 16. Organización."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title8",
+      "art-61",
+      "Artículo 61. Naturaleza."
     ]
   ],
   "torre": [
@@ -28131,6 +28185,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "tomarlos": [
@@ -29121,6 +29181,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Responsables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-138",
+      "Artículo 138. Responsabilidad."
     ]
   ],
   "tomate": [
@@ -29219,6 +29285,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Subumbrales de tomates."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "toxicomanias": [
@@ -35927,6 +35999,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ]
+  ],
+  "tornado": [
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
     ]
   ]
 };

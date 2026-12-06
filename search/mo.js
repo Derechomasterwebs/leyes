@@ -12069,6 +12069,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-23",
       "Artículo 23. Tramitación de urgencia de los procedimien"
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title4",
+      "art-5",
+      "Artículo 5. Medidas concretas aplicables a las cooperat"
     ]
   ],
   "motivo": [
@@ -22489,6 +22495,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "modulos": [
@@ -33293,6 +33317,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-12",
+      "Artículo 12. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-11",
+      "Artículo 11. Subvenciones a inquilinos de viviendas pro"
     ]
   ],
   "motivaran": [
@@ -34203,6 +34239,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-21",
       "Artículo 21. Finalidades del sistema integrado de forma"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "monoparentalidad": [
@@ -41933,6 +41975,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-114",
       "Artículo 114. Extinción y reversión."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación e instrucción."
     ]
   ],
   "motivarlo": [
@@ -42001,6 +42049,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones de los Equipos Interdisciplinare"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-17",
+      "Artículo 17. Terminación."
     ]
   ],
   "montego": [
@@ -44665,6 +44719,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-60",
       "Artículo 60. Preguntas, mociones e interpelaciones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
     ]
   ],
   "monumental": [
@@ -50501,6 +50561,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "modifiquen": [
@@ -57943,6 +58015,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-149",
       "Artículo 149. Contenido de los convenios."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-65",
+      "Artículo 65. Pruebas específicas."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los titulares del derecho a la "
     ]
   ],
   "motivando": [
@@ -58269,6 +58353,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de la autorización administrativa."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-19",
+      "Artículo 19. Tramitación del Programa Anual de Particip"
     ]
   ],
   "monte": [
@@ -65781,6 +65877,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
     ]
   ],
   "monitores": [
@@ -67645,6 +67747,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-25",
+      "Artículo 25. Información de las ayudas y subvenciones."
     ]
   ],
   "mojones": [
@@ -71721,6 +71829,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-14",
       "Artículo 14. Distribución."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-8",
+      "Artículo 8. Levantamiento de la suspensión de la posibi"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-8",
+      "Artículo 8. Levantamiento de la suspensión de la posibi"
     ]
   ],
   "modificandola": [
@@ -79301,6 +79421,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-156",
       "Artículo 156. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-55",
+      "Artículo 55. Plan de viabilidad y disolución por inviab"
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-1",
+      "Artículo 1. Hecho imponible."
     ]
   ],
   "modal": [
@@ -79697,6 +79829,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-14",
       "Artículo 14. Educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "moleculas": [
@@ -81167,6 +81305,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-33",
       "Artículo 33. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-89",
+      "Artículo 89. Servicio activo modulado por la edad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "moralidad": [
@@ -81895,6 +82045,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-21",
       "Artículo 21. Identificación y señalización de las ofici"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "morales": [
@@ -84841,6 +84997,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-27",
       "Artículo 27. Atención sanitaria a las personas intersex"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "modificarlas": [
@@ -85771,6 +85933,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-22",
       "Artículo 22. Abono."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de reincorporación de funcionarios"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-10",
+      "Artículo 10. Medidas de reincorporación de funcionarios"
     ]
   ],
   "monofonicos": [
@@ -88575,6 +88749,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-87",
       "Artículo 87. Seguridad de la infraestructura digital."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "mov": [
@@ -88935,6 +89115,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-57",
       "Artículo 57. Financiación de centros concertados."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "montado": [
@@ -90645,6 +90831,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "modelaciones": [
@@ -91319,6 +91511,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-7",
       "Artículo 7. Tramitación del DUE para el cese de activid"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
     ]
   ],
   "molturar": [
@@ -91527,6 +91725,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title9",
       "art-102",
       "Artículo 102. Libre designación como sistema de provisi"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicio en municipios sin Cuerpo creado."
     ]
   ],
   "mofa": [
@@ -94249,6 +94453,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-5",
       "Artículo 5. Definición de potencia instalada a efectos "
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-16",
+      "Artículo 16. Determinación del importe de las subvencio"
     ]
   ],
   "modificadora": [
@@ -97047,6 +97257,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas en materia de Renta Básica Extremeñ"
     ]
   ],
   "mordisco": [
@@ -97395,6 +97611,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-89",
+      "Artículo 89. Servicio activo modulado por la edad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación transitoria excepcional sin dest"
     ]
   ],
   "motivaban": [

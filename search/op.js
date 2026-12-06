@@ -3471,6 +3471,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Artículo 17. Digitalización."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades de iniciativa"
     ]
   ],
   "optimizacion": [
@@ -31931,6 +31937,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
     ]
   ],
   "optarse": [
@@ -32131,6 +32143,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-38",
       "Artículo 38. Solvencias de los licitadores."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-142",
+      "Artículo 142. Procedimiento disciplinario."
     ]
   ],
   "opera": [
@@ -43485,6 +43503,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-116",
       "Artículo 116. Selección de personas declaradas idóneas "
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-47",
+      "Artículo 47. Creación."
     ]
   ],
   "opusieron": [
@@ -46329,6 +46353,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "operada": [
@@ -46463,6 +46493,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-78",
       "Artículo 78. Pérdida de la adscripción a los puestos de"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "operantes": [
@@ -47489,6 +47525,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-2",
+      "Artículo 2. Economía circular y ámbito de aplicación."
     ]
   ],
   "operario": [

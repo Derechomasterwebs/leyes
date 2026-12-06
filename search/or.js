@@ -23295,6 +23295,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-74",
       "Artículo 74. Turismo foráneo."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title2",
+      "art-4",
+      "Artículo 4. Orientación."
     ]
   ],
   "ordenadora": [
@@ -32241,6 +32247,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones de las empresas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-79",
+      "Artículo 79. Órganos competentes."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-37",
+      "Artículo 37. Acceso a la cultura y al deporte."
     ]
   ],
   "organizarse": [
@@ -52147,6 +52165,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-14",
       "Artículo 14. Tratamiento de los distinguidos y límites "
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "originen": [
@@ -62975,6 +62999,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-16",
+      "Artículo 16. Determinación del importe de las subvencio"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-7",
+      "Artículo 7. Planes de Mecenazgo Cultural y Deportivo de"
     ]
   ],
   "ornamentacion": [
@@ -78239,6 +78275,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-21",
       "Artículo 21. Gastos afectados a ingresos finalistas y a"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-17",
+      "Artículo 17. Suspensión de la actividad."
     ]
   ],
   "orientativo": [
@@ -81497,6 +81539,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-32",
       "Artículo 32. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-11",
+      "Artículo 11. Información en materia organizativa."
     ]
   ],
   "orquestas": [
@@ -83689,6 +83737,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-45",
       "Artículo 45. Nomenclátor geográfico valenciano."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "originaren": [
@@ -85161,6 +85215,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "organizativamente": [
@@ -86633,6 +86693,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-55",
       "Artículo 55. Prestaciones ortoprotésicas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-26",
+      "Artículo 26. Asistencia sanitaria."
     ]
   ],
   "ortopedicos": [

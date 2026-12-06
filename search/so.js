@@ -33505,6 +33505,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-36",
       "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de la Administración de la Jun"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto, características y finalidades."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "soporta": [
@@ -35379,6 +35397,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Criterios de cálculo de la compensación fi"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "solvencia": [
@@ -46381,6 +46411,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo y banco de libros. Fina"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-120",
+      "Artículo 120. Elecciones a representantes del personal."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-122",
+      "Artículo 122. Delegados y delegadas sindicales."
     ]
   ],
   "sola": [
@@ -48735,6 +48777,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "sometan": [
@@ -62657,6 +62705,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-10",
       "Artículo 10. Cribados con PCR en grupos específicos."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-4",
+      "Artículo 4. Centros sociosanitarios provisionales."
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-4",
+      "Artículo 4. Centros sociosanitarios provisionales."
     ]
   ],
   "sonido": [
@@ -70699,6 +70759,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-96",
       "Artículo 96. Notificación y decisiones de protección du"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-146",
+      "Artículo 146. Cumplimiento de la sanción."
     ]
   ],
   "sobrepasara": [
@@ -73937,6 +74003,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-155",
       "Artículo 155. Continuidad."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
     ]
   ],
   "solucionar": [
@@ -74461,6 +74533,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-54",
+      "Artículo 54. Suspensión y disolución de los órganos de "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-55",
+      "Artículo 55. Plan de viabilidad y disolución por inviab"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title5",
+      "art-34",
+      "Artículo 34. Derechos."
     ]
   ],
   "solicitarlos": [
@@ -77569,6 +77659,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen jurídico de las obras e infraestru"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
     ]
   ],
   "solicitase": [
@@ -77997,6 +78099,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-59",
       "Artículo 59. Impugnación de acuerdos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-41",
+      "Artículo 41. Convalidación."
     ]
   ],
   "solicitarla": [
@@ -78371,6 +78479,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-60",
       "Artículo 60. Salida de documentos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas especiales de información y agilid"
     ]
   ],
   "solar": [
@@ -84323,6 +84437,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "solicitare": [
@@ -86345,6 +86465,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "sordas": [
@@ -90809,6 +90935,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación de la renta inicial del alqui"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-9",
+      "Artículo 9. Límite de las indemnizaciones."
     ]
   ],
   "sospechosa": [
@@ -93801,6 +93933,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "solemnidades": [
@@ -94895,6 +95033,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. De la planificación autonómica."
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title3",
+      "art-11",
+      "Artículo 11. Justificación y control de las subvencione"
     ]
   ],
   "sordociegas": [
@@ -99137,6 +99281,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title4",
+      "art-13",
+      "Artículo 13. Cooperación con el tercer sector social."
     ]
   ],
   "socioprofesionales": [
@@ -102363,6 +102513,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-2",
       "Artículo 2. Requisitos para la declaración de áreas con"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-7",
+      "Artículo 7. Formación y especialización."
     ]
   ],
   "sociosanitaria": [
@@ -102989,6 +103145,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Actuación de Acogida y acompañamiento a la "
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-1",
+      "Artículo 1. Medidas en materia de subvenciones."
     ]
   ],
   "sociosanitarias": [
@@ -106159,6 +106321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos subvencionables."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title8",
+      "art-48",
+      "Artículo 48. Objetivos del centro."
     ]
   ],
   "solados": [
@@ -107497,6 +107665,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-16",
+      "Artículo 16. Información en materia normativa."
     ]
   ],
   "solventes": [
@@ -107781,6 +107955,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidad Valenciana de la Concordia."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "solteria": [
@@ -109293,6 +109473,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-324",
       "Artículo 324."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "sobra": [
@@ -110463,6 +110649,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-20",
       "Artículo 20. Otras obligaciones específicas."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbitos de intervención social."
     ]
   ],
   "sofritos": [
@@ -110927,6 +111119,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-17",
       "Artículo 17. Órganos competentes para sancionar."
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title4",
+      "art-13",
+      "Artículo 13. Cooperación con el tercer sector social."
     ]
   ],
   "sobrepeso": [
@@ -112019,6 +112223,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2019-15311",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de la cuota."
     ]
   ],
   "solicitaciones": [
@@ -115081,6 +115291,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26. Ayudas a entidades sin ánimo de lucro de v"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-41",
+      "Artículo 41. Subvenciones a entidades sin ánimo de lucr"
     ]
   ],
   "solia": [
@@ -119563,6 +119779,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "sosteniblemente": [
@@ -120149,6 +120377,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-38",
       "Artículo 38. Solvencias de los licitadores."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación."
     ]
   ],
   "socioecologico": [
@@ -120157,6 +120397,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-13",
+      "Artículo 13. Estrategia de Gestión Integrada de Zonas C"
     ]
   ],
   "solanas": [

@@ -18333,6 +18333,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-77",
+      "Artículo 77. Acceso por turno libre."
     ]
   ],
   "posibilidad": [
@@ -22735,6 +22741,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-54",
       "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-62",
+      "Artículo 62. Agentes de movilidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-77",
+      "Artículo 77. Acceso por turno libre."
     ]
   ],
   "posibilidades": [
@@ -36391,6 +36409,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-61",
       "Artículo 61. Distancias de explotaciones ganaderas porc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-55",
+      "Artículo 55. Restricción de nuevas explotaciones porcin"
     ]
   ],
   "potestativo": [
@@ -42811,6 +42835,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-29",
       "Artículo 29. Estrategia de formación."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
     ]
   ],
   "porcentajes": [
@@ -47919,6 +47949,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-90",
       "Artículo 90. Actuaciones de urgencia en situaciones de "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-46",
+      "Artículo 46. El Observatorio Extremeño del Voluntariado"
     ]
   ],
   "portavoces": [
@@ -50541,6 +50577,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title4",
+      "art-14",
+      "Artículo 14. Infracciones."
     ]
   ],
   "porte": [
@@ -51425,6 +51467,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de las empresas del sector de "
     ]
   ],
   "portador": [
@@ -52093,6 +52141,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-11",
       "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "potenciara": [
@@ -58693,6 +58747,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación para el impulso de "
     ]
   ],
   "pobladas": [
@@ -63021,6 +63087,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-108",
       "Artículo 108. Adjudicación directa."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-43",
+      "Artículo 43. Resolución."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-48",
+      "Artículo 48. Forma, plazo y presentación de la reclamac"
     ]
   ],
   "ponderara": [
@@ -67293,6 +67371,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-108",
       "Artículo 108. Cese de la guarda."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "posee": [
@@ -81219,6 +81303,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento para la declaración de áreas "
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-29",
+      "Artículo 29. Portal de Transparencia."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-31",
+      "Artículo 31. Registro de solicitudes de acceso y reclam"
     ]
   ],
   "ponerla": [
@@ -82377,6 +82485,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-48",
       "Artículo 48. Itinerarios de inclusión."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "pospongan": [
@@ -90531,6 +90645,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-68",
       "Artículo 68. Brecha digital."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-7",
+      "Artículo 7. Formación y especialización."
     ]
   ],
   "potencialmente": [
@@ -95891,6 +96011,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Formación en las universidades."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "polos": [
@@ -100079,6 +100205,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas excepcionales en materia de subvenc"
     ]
   ],
   "potenciados": [
@@ -101487,6 +101619,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-69",
       "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "portamerica": [
@@ -109071,6 +109209,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
     ]
   ],
   "postsecundarios": [
@@ -120353,6 +120497,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-63",
       "Artículo 63. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2020-6428",
+      "title3",
+      "art-3",
+      "Artículo 3. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "poseyendolos": [
@@ -120677,6 +120827,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-53",
       "Artículo 53. Caza con fines científicos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "pobre": [
@@ -122263,6 +122419,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-5-bis",
       "Artículo 5 Bis. Bono-Libro/Cheque-Libro."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "podologo": [
@@ -122453,6 +122621,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-27",
       "Artículo 27. Uniformes, distintivos, armas y credencial"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-56",
+      "Artículo 56. Uniformidad, armamento y equipamiento."
     ]
   ],
   "potasico": [
@@ -122541,6 +122721,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "postmortem": [
@@ -123869,6 +124055,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-102",
       "Artículo 102. Programas de transición a la vida adulta."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "porto": [
@@ -126029,6 +126221,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-62",
+      "Artículo 62. Derecho a formular propuestas o actuacione"
     ]
   ],
   "poderlo": [
@@ -129377,6 +129575,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen específico de los núcleos rurales."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "posibilitadas": [
@@ -129565,6 +129769,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-9",
       "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "postural": [

@@ -14513,6 +14513,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "valorada": [
@@ -15373,6 +15379,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-23",
       "Artículo 23. Centros de trabajo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "validaciones": [
@@ -15899,6 +15911,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "valores": [
@@ -29607,6 +29625,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-31",
+      "Artículo 31. Empleo público."
     ]
   ],
   "vasco": [
@@ -30871,6 +30895,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de delimitación de las áreas"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-58",
+      "Artículo 58. Registro electrónico de movimientos de dey"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "valorado": [
@@ -33025,6 +33061,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-89",
       "Artículo 89. Cese de la declaración de la situación de "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos."
     ]
   ],
   "valorativas": [
@@ -45417,6 +45459,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-54",
       "Artículo 54. Tasas propias y otros ingresos de derecho "
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title2",
+      "art-7",
+      "Artículo 7. Comisión de Seguimiento del Consejo del Diá"
     ]
   ],
   "vacacional": [
@@ -46015,6 +46063,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-52",
       "Artículo 52. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-5",
+      "Artículo 5. Régimen para el segundo abono a las entidad"
     ]
   ],
   "variabilidad": [
@@ -47967,6 +48027,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación del Documento Fundacional o d"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "variedades": [
@@ -49435,6 +49501,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "variante": [
@@ -49865,6 +49937,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-461-15",
       "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-50",
+      "Artículo 50. Informes."
     ]
   ],
   "variadas": [
@@ -51455,6 +51533,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-44",
       "Artículo 44. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "varian": [
@@ -52385,6 +52469,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-28",
       "Artículo 28. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "valoricen": [
@@ -56927,6 +57017,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-107",
       "Artículo 107. Cooperativas de explotación comunitaria."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
     ]
   ],
   "varada": [
@@ -57151,6 +57247,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "validen": [
@@ -59687,6 +59789,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-63",
       "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "vanos": [
@@ -60743,6 +60851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-48",
       "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-9",
+      "Artículo 9. Instrucción."
     ]
   ],
   "variada": [
@@ -61341,6 +61455,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-71",
       "Artículo 71. Especies autóctonas extinguidas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-69",
+      "Artículo 69. Reglas de ingreso en policías locales."
     ]
   ],
   "valija": [
@@ -64561,6 +64681,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-240-bis",
       "Artículo 240 bis. Inventario de cauces públicos y lagos"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "vatio": [

@@ -47595,6 +47595,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-73",
       "Artículo 73. Los servicios."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-19",
+      "Artículo 19. El Comité Ejecutivo."
     ]
   ],
   "peculiaridades": [
@@ -52919,6 +52925,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "periodicamente": [
@@ -64815,6 +64827,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-98",
       "Artículo 98. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "permanentes": [
@@ -83105,6 +83123,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-39",
+      "Artículo 39. Solicitudes imprecisas."
     ]
   ],
   "permaneceran": [
@@ -101393,6 +101417,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-51",
       "Artículo 51. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "perseguiran": [
@@ -101781,6 +101811,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47",
       "Artículo 47. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "permaneciendo": [
@@ -102299,6 +102335,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-41",
       "Artículo 41. Modificación del Decreto-ley 9/2020, de 8 "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-74",
+      "Artículo 74. Funcionarios o funcionarias en prácticas."
     ]
   ],
   "permanecen": [
@@ -115331,6 +115373,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-53",
       "Artículo 53. Reestructuración del sector público de la "
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-3",
+      "Artículo 3. Personas y entidades beneficiarias del mece"
     ]
   ],
   "pedida": [
@@ -121963,6 +122011,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-94",
       "Artículo 94. Financiación y control."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-44",
+      "Artículo 44. Planes de igualdad y de promoción de la pr"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "perjudiquen": [
@@ -124309,6 +124381,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. Competencias de las administraciones públic"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-116",
+      "Artículo 116. Gratificaciones por servicios extraordina"
     ]
   ],
   "penalizaciones": [
@@ -130589,6 +130667,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Retrasos en los plazos de ejecución por fal"
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas complementarias en materia de contr"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-22",
+      "Artículo 22. Información de los contratos."
     ]
   ],
   "personificados": [
@@ -131835,6 +131937,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-53",
       "Artículo 53. Incorporación por innecesariedad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-111",
+      "Artículo 111. Derechos."
     ]
   ],
   "penultimo": [
@@ -132151,6 +132259,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-104",
       "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos."
     ]
   ],
   "pedido": [
@@ -138541,6 +138661,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-117",
       "Artículo 117. Adjudicación."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "personandose": [
@@ -139837,6 +139963,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "perfumes": [
@@ -145639,6 +145771,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-41",
       "Artículo 41. Retribuciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-115",
+      "Artículo 115. Retribuciones complementarias en la Ertza"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-116",
+      "Artículo 116. Gratificaciones por servicios extraordina"
     ]
   ],
   "persisten": [
@@ -146285,6 +146429,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas frente al daño moral por discrimin"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-117",
+      "Artículo 117. Indemnizaciones por razón del servicio."
     ]
   ],
   "permanencias": [
@@ -150583,6 +150733,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Del Cuerpo Superior de Letrados de la Junt"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-78",
+      "Artículo 78. Acceso por promoción interna."
     ]
   ],
   "perturbaren": [
@@ -157197,6 +157353,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-119",
       "Artículo 119. Requisitos."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas en el ámbito de la vivienda."
     ]
   ],
   "pertenecieran": [
@@ -163977,6 +164139,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-69",
       "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
     ]
   ],
   "perturbadoras": [
@@ -164395,6 +164563,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-71",
       "Artículo 71. Devolución del bien y otros efectos de la "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-53",
+      "Artículo 53. Garantías para la participación y colabora"
     ]
   ],
   "periodistas": [
@@ -164867,6 +165041,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-35",
       "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-134",
+      "Artículo 134. Reconocimiento a la labor policial por da"
     ]
   ],
   "perfecta": [
@@ -167015,6 +167195,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-20",
       "Artículo 20. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "perturbe": [
@@ -168757,6 +168943,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
     ]
   ],
   "perimetro": [
@@ -179231,6 +179423,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-15",
       "Artículo 15. Convocatoria extraordinaria."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-9",
+      "Artículo 9. Adecuación del entorno exterior de los cent"
     ]
   ],
   "perpendicularmente": [
@@ -181091,6 +181289,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Usos permitidos."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "pedagogia": [
@@ -182517,6 +182721,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-46",
       "Artículo 46. Las mutaciones demaniales subjetivas."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-15",
+      "Artículo 15. Daños en viviendas."
     ]
   ],
   "perfecto": [
@@ -183103,6 +183313,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-69",
       "Artículo 69. Tasa por la dirección y tasación de obras."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-14",
+      "Artículo 14. Peritación de los daños materiales ."
     ]
   ],
   "personalista": [
@@ -185963,6 +186179,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-86",
       "Artículo 86. Información al consumidor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "peritajes": [
@@ -186997,6 +187219,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-30",
+      "Artículo 30. Inscripción en el Registro de Explotacione"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title3",
+      "art-6",
+      "Artículo 6. Abono de las Ayudas de Emergencia de las En"
     ]
   ],
   "pecuniarios": [
@@ -187293,6 +187527,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-102",
       "Artículo 102. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-91",
+      "Artículo 91. Situación transitoria excepcional sin dest"
     ]
   ],
   "perfecciono": [
@@ -188665,6 +188905,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-61",
       "Artículo 61. Técnicas de drenaje sostenibles."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
     ]
   ],
   "periurbanos": [
@@ -189261,6 +189507,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
     ]
   ],
   "penetrar": [
@@ -191269,6 +191527,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-67",
       "Artículo 67. Objetivos y obligaciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "pelagico": [
@@ -198255,6 +198519,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-2",
       "Artículo 2. Retribuciones básicas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "persuadan": [
@@ -199825,6 +200095,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-52",
       "Artículo 52. Adecuación de las estructuras del empleo y"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
     ]
   ],
   "pensamientos": [
@@ -200993,6 +201275,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "perpetuo": [
@@ -204055,6 +204349,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "pepita": [
@@ -205883,6 +206183,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-11",
       "Artículo 11. Actuación en España de entidades de dinero"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-11",
+      "Artículo 11. Indemnizaciones por daños físicos o psíqui"
     ]
   ],
   "perpetrarlo": [
@@ -206641,6 +206947,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones mínimas de las explotaciones po"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "perjudicaria": [
@@ -207827,6 +208139,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones, subregiones y demarcaciones marin"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "perten": [
@@ -208095,6 +208413,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "pedroche": [
@@ -209443,6 +209767,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2020-4691",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas excepcionales en la ejecución de de"
     ]
   ],
   "perdones": [
@@ -209471,6 +209801,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-43",
       "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
     ]
   ],
   "penalizando": [
@@ -210971,6 +211307,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos para su concesión."
     ]
   ],
   "peon": [
@@ -210991,6 +211339,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Personal con puestos de trabajo de Servicio"
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-3",
+      "Artículo 3. Personal con puesto de trabajo de Servicios"
     ]
   ],
   "perfluorocarbonos": [

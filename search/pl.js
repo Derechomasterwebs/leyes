@@ -17433,6 +17433,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Derecho a un entorno seguro."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-6",
+      "Artículo 6. Dimensión."
     ]
   ],
   "planteadas": [
@@ -20591,6 +20597,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Incoación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
     ]
   ],
   "planteara": [
@@ -26923,6 +26935,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-88",
+      "Artículo 88. Suspensión provisional de funciones."
     ]
   ],
   "plenaria": [
@@ -34651,6 +34669,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-45",
+      "Artículo 45. Gestión agrícola de restos plásticos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "plasma": [
@@ -42153,6 +42189,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Solicitudes de subvención, forma y plazo d"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "pluripatologias": [
@@ -46387,6 +46429,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-83",
       "Artículo 83. Planificación de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores de la actividad voluntaria."
     ]
   ],
   "plenarias": [
@@ -46975,6 +47023,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-36",
       "Artículo 36. Principios relativos a la estabilidad pres"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-41",
+      "Artículo 41. Elaboración del presupuesto."
     ]
   ],
   "plagas": [
@@ -48107,6 +48161,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación normativa y adaptación de la no"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-64",
+      "Artículo 64. Informe de participación y colaboración."
     ]
   ],
   "planificadas": [
@@ -49203,6 +49263,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-24",
+      "Artículo 24. Implantación de redes separativas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-25",
+      "Artículo 25. Programa de control y mejora de las redes "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-76",
+      "Artículo 76. Preferencia en la tramitación."
     ]
   ],
   "planificaciones": [
@@ -51013,6 +51109,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. Licencias de pesca recreativa."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "plastica": [
@@ -51153,6 +51255,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-41",
+      "Artículo 41. Recogida de agua de los invernaderos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-56",
+      "Artículo 56. Obligaciones de impermeabilización de los "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "plantar": [
@@ -51867,6 +51987,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-132",
       "Artículo 132. Preparación para la vida independiente."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-27",
+      "Artículo 27. Programas de formación para la ciudadanía."
     ]
   ],
   "plurinacionales": [
@@ -55495,6 +55621,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Vigencia de las medidas en materia de trans"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-20",
+      "Artículo 20. Información de la planificación y programa"
     ]
   ],
   "plasencia": [
@@ -55829,6 +55961,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-54",
       "Artículo 54. Internacionalización del SACI."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "plaguicida": [
@@ -56651,6 +56789,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-40",
+      "Artículo 40. Formación permanente."
     ]
   ],
   "plasticidad": [
@@ -57163,6 +57307,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-259-bis",
       "Artículo 259 bis. Vertidos en cauces con régimen interm"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "planifico": [
@@ -57883,6 +58033,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-55",
       "Artículo 55. Derecho a un entorno seguro."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "plantearen": [
@@ -58321,6 +58477,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-22",
       "Artículo 22. Financiación de las entidades representati"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title3",
+      "art-10",
+      "Artículo 10. Tribunal Laboral de Cataluña."
     ]
   ],
   "planteasen": [
@@ -59685,6 +59847,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "plasman": [
@@ -59713,6 +59881,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Inclusión en las estrategias."
+    ]
+  ],
+  "planicie": [
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-19",
+      "Artículo 19. Planes y proyectos de restauración hidroló"
     ]
   ]
 };

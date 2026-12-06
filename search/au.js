@@ -19723,6 +19723,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencia en primeros auxilios."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-128",
+      "Artículo 128. Servicio de prevención para la Ertzaintza"
     ]
   ],
   "autonomo": [
@@ -22983,6 +22989,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-76",
       "Artículo 76. Emprendimiento."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-30",
+      "Artículo 30. Asistencia en materia de empleo."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-10",
+      "Artículo 10. División sexual del trabajo y oportunidade"
     ]
   ],
   "autonomicos": [
@@ -34255,6 +34279,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-25",
       "Artículo 25. Cuotas fijas de la tasa fiscal sobre los j"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-69",
+      "Artículo 69. Obligaciones y derechos de las personas y "
     ]
   ],
   "audiovisual": [
@@ -47779,6 +47809,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Justificación de las distintas formas de me"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-16",
+      "Artículo 16. Justificación de las cesiones de uso o con"
     ]
   ],
   "autentican": [
@@ -59681,6 +59723,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-19",
+      "Artículo 19. Daños en vehículos."
     ]
   ],
   "audio": [
@@ -59905,6 +59953,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-45",
       "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "autoliquidaciones": [
@@ -61717,6 +61771,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. De las ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-53",
+      "Artículo 53. Relaciones camerales."
     ]
   ],
   "autorizarla": [
@@ -67511,6 +67571,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-71",
       "Artículo 71. Especies autóctonas extinguidas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "autorizan": [
@@ -73159,6 +73225,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Pagos fraccionados a cuenta del Impuesto so"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "aumentarse": [
@@ -74423,6 +74501,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-83",
       "Artículo 83. Acuerdo de transformación."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-55",
+      "Artículo 55. Plan de viabilidad y disolución por inviab"
     ]
   ],
   "autoconsumidos": [
@@ -75237,6 +75321,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "autoliquidada": [
@@ -76549,6 +76639,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-55",
+      "Artículo 55. Plan de viabilidad y disolución por inviab"
     ]
   ],
   "autoseguimiento": [
@@ -80977,6 +81073,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "automocion": [
@@ -83781,6 +83889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "automatismo": [
@@ -85903,6 +86017,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-8",
+      "Artículo 8. Homenaje a la bandera de Navarra y fomento "
     ]
   ],
   "autodeterminacion": [
@@ -88739,6 +88859,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-16",
       "Artículo 16. Ordenación del ejercicio profesional."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-25",
+      "Artículo 25. De la Secretaría General."
     ]
   ],
   "automotrices": [
@@ -92895,6 +93021,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Efectos de la demanda de transporte."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorizaciones excepcionales."
     ]
   ],
   "autoadhesivas": [
@@ -94975,6 +95113,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "auxiliandoles": [
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ]
 };

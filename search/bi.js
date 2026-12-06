@@ -10337,6 +10337,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-14",
       "Artículo 14. Plan estratégico de impulso y promoción de"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-21",
+      "Artículo 21. Transparencia de la Comisión."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-6",
+      "Artículo 6. Contrato programa."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title3",
+      "art-12",
+      "Artículo 12. Plan estratégico de prevención de las pérd"
     ]
   ],
   "biblioteca": [
@@ -16385,6 +16409,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Establecimientos de salones recreativos, ci"
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
     ]
   ],
   "bisuteria": [
@@ -20493,6 +20523,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-11",
+      "Artículo 11. Jerarquía de prioridades de los agentes."
     ]
   ],
   "biodegradable": [
@@ -20633,6 +20669,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "biocarburante": [
@@ -21389,6 +21431,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "biodegradables": [
@@ -21759,6 +21807,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-35",
       "Artículo 35. Actividades sujetas a comunicación."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
     ]
   ],
   "bisfenol": [
@@ -23611,6 +23665,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-24",
       "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "bilingues": [
@@ -24105,6 +24165,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "biopsicosocial": [
@@ -24329,6 +24401,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-30",
       "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de apoyo y fomento para la prevenc"
     ]
   ],
   "bicicleta": [
@@ -27699,6 +27777,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12",
       "Artículo 12. Administración general."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-34",
+      "Artículo 34. Cuerpos de la Policía del País Vasco."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
     ]
   ],
   "biologos": [
@@ -29431,6 +29521,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "biometrico": [
@@ -30137,6 +30233,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-66",
       "Artículo 66. Principios generales."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-3",
+      "Artículo 3. Valoraciones y auditorías energéticas de ac"
     ]
   ],
   "bies": [
@@ -30227,6 +30335,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "bigamia": [
@@ -30813,6 +30927,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title3",
+      "art-10",
+      "Artículo 10. Participación de la comunidad educativa en"
     ]
   ],
   "bigote": [
@@ -32013,6 +32139,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-34",
       "Artículo 34. Contratación pública sostenible para la re"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-3",
+      "Artículo 3. Valoraciones y auditorías energéticas de ac"
     ]
   ],
   "bioconstruccion": [
@@ -33003,6 +33135,22 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ]
+  ],
+  "biorreactores": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ]
+  ],
+  "bioclimatizacion": [
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
     ]
   ]
 };

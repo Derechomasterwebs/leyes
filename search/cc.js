@@ -584,5 +584,19 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
     ]
+  ],
+  "cci2014es05sfop007": [
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-7",
+      "Artículo 7. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación presupuestaria y financiación."
+    ]
   ]
 };

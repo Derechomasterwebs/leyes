@@ -8301,6 +8301,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "balizadas": [
@@ -26589,6 +26595,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-54",
       "Artículo 54. Acciones prioritarias."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-61",
+      "Artículo 61. Embarcaciones de pesca profesional."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "basa": [
@@ -33577,6 +33595,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-61",
       "Artículo 61. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-13",
+      "Artículo 13. Mecanismos de control."
     ]
   ],
   "bandas": [
@@ -36407,6 +36431,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-55",
       "Artículo 55. Empresas y establecimientos turísticos."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación."
     ]
   ],
   "bachiller": [
@@ -41067,6 +41097,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-89",
       "Artículo 89. Funciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-55",
+      "Artículo 55. Funciones de la Policía local."
     ]
   ],
   "bastar": [
@@ -41741,6 +41777,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Otros elementos de mobiliario urbano."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "basicamente": [
@@ -42797,6 +42839,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "bateas": [
@@ -43197,6 +43245,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de declaración de aguas terma"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de inicio del aprovechamiento y plan"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-35",
+      "Artículo 35. Graduación de las sanciones."
     ]
   ],
   "barracas": [
@@ -45737,6 +45827,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-57",
       "Artículo 57. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-9",
+      "Artículo 9. Incentivos económicos."
     ]
   ],
   "barrera": [
@@ -46075,6 +46171,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-20",
       "Artículo 20. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "basar": [
@@ -48805,6 +48907,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-29",
       "Artículo 29. Requisitos de las entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "ballesteros": [
@@ -49327,6 +49435,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-7",
+      "Artículo 7. Orden de colocación de las banderas."
     ]
   ],
   "balancin": [
@@ -53643,6 +53763,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "barbara": [

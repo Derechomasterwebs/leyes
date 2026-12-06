@@ -703,6 +703,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title1",
       "art-152",
       "Artículo 152. Objeto de las cooperativas de segundo gra"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "pymes": [

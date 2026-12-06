@@ -1525,6 +1525,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-21",
+      "Artículo 21. Crédito fiscal."
     ]
   ],
   "eot": [

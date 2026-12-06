@@ -5919,6 +5919,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-50",
       "Artículo 50. De los avales."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
     ]
   ],
   "avalar": [
@@ -6643,6 +6649,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-41",
       "Artículo 41. Financiación."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title1",
+      "art-1",
+      "Artículo 1. Subvención a la Sociedad de Garantía Recípr"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-18",
+      "Artículo 18. Financiación de las ayudas."
     ]
   ],
   "avalista": [
@@ -12541,6 +12559,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-13",
       "Artículo 13. Procedimiento abreviado especial."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-50",
+      "Artículo 50. Organización."
     ]
   ],
   "avenidas": [
@@ -19271,6 +19295,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-84",
       "Artículo 84. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
     ]
   ],
   "avise": [
@@ -22769,6 +22799,28 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-22",
       "Artículo 22. Procedimiento de reintegro."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ]
+  ],
+  "avalis": [
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-3",
+      "Artículo 3. Previsiones en materia financiera."
+    ]
+  ],
+  "averiguarlo": [
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-41",
+      "Artículo 41. Remisión de la solicitud al órgano compete"
     ]
   ]
 };

@@ -11901,6 +11901,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-1",
+      "Artículo 1. Previsiones en materia asistencial."
     ]
   ],
   "director": [
@@ -32109,6 +32121,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-76",
       "Artículo 76. Formalización y subrogación."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "directivo": [
@@ -34059,6 +34077,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-126",
       "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones de la Presidencia."
     ]
   ],
   "dicte": [
@@ -72089,6 +72113,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de datos de carácter personal."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-35",
+      "Artículo 35. Protección de datos personales."
     ]
   ],
   "dictada": [
@@ -79561,6 +79597,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-81",
       "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas para la accesibilidad."
     ]
   ],
   "disciplina": [
@@ -83449,6 +83491,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-26",
       "Artículo 26. Servicios sociales."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "diferenciar": [
@@ -83991,6 +84039,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-78",
       "Artículo 78. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "diferenciando": [
@@ -84647,6 +84701,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-21",
+      "Artículo 21. Información de las obras públicas."
     ]
   ],
   "diploma": [
@@ -89383,6 +89443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-42",
       "Artículo 42. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-123",
+      "Artículo 123. Garantías y derechos."
     ]
   ],
   "diligencia": [
@@ -93731,6 +93797,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-118",
       "Artículo 118. Fomento de la mejora de la calidad del em"
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-6",
+      "Artículo 6. Personas beneficiarias y requisitos."
     ]
   ],
   "diera": [
@@ -96637,6 +96709,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Otorgamiento, pago y compatibilidad."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-6",
+      "Artículo 6. Personas beneficiarias y requisitos."
     ]
   ],
   "diaria": [
@@ -128569,6 +128647,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Actividades de intervención social del Terc"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "dirigirla": [
@@ -134397,6 +134487,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-10",
+      "Artículo 10. Sistema de comunicación e información del "
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de la Administración pública."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
     ]
   ],
   "directorios": [
@@ -141665,6 +141773,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-31",
       "Artículo 31. Naturaleza, plazo, duración del escrutinio"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-49",
+      "Artículo 49. Dependencia de las instituciones forales."
     ]
   ],
   "disuelta": [
@@ -143899,6 +144019,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-32",
       "Artículo 32. Evaluación permanente de procedimientos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-76",
+      "Artículo 76. Preferencia en la tramitación."
     ]
   ],
   "dificulta": [
@@ -144317,6 +144443,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligaciones de las entidades del tercer se"
     ]
   ],
   "diari": [
@@ -145611,6 +145743,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title10",
       "art-103",
       "Artículo 103. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-2",
+      "Artículo 2. Habilitación de reuniones de los órganos de"
     ]
   ],
   "dictaminar": [
@@ -146685,6 +146823,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-47",
+      "Artículo 47. Transparencia."
     ]
   ],
   "distribuidoras": [
@@ -147961,6 +148105,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-41",
       "Artículo 41. Atributos de servicio e infraestructura pa"
+    ],
+    [
+      "BOE-A-2020-5269",
+      "title1",
+      "art-3",
+      "Artículo 3. Organizaciones sindicales y empresariales m"
     ]
   ],
   "distritos": [
@@ -150373,6 +150523,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-60",
       "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "discrecional": [
@@ -155131,6 +155287,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Priorización de la prevención y protección "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-62",
+      "Artículo 62. Prohibición de construcción de nuevos puer"
     ]
   ],
   "diarios": [
@@ -156227,6 +156389,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-25",
       "Artículo 25. Acciones en el ámbito de la responsabilida"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title2",
+      "art-8",
+      "Artículo 8. Oficina del Mecenazgo Cultural y Deportivo."
     ]
   ],
   "dirija": [
@@ -159309,6 +159477,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-86",
       "Artículo 86. Escritura pública de transformación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
     ]
   ],
   "dispersion": [
@@ -160681,6 +160855,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-36",
       "Artículo 36. Comité Económico y Social Europeo."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-40",
+      "Artículo 40. Fomento del movimiento asociativo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title4",
+      "art-20",
+      "Artículo 20. Funciones."
     ]
   ],
   "diferidas": [
@@ -164945,6 +165137,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso parcial."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso parcial."
     ]
   ],
   "diversificadas": [
@@ -178841,6 +179039,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "dispusiera": [
@@ -181211,6 +181421,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-80",
       "Artículo 80. Responsabilidad social territorial."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-18",
+      "Artículo 18. Salud en el trabajo."
     ]
   ],
   "dividendos": [
@@ -182911,6 +183133,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-6",
       "Artículo 6. Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-105",
+      "Artículo 105. Comisiones de servicio."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-136",
+      "Artículo 136. Ascensos honoríficos."
     ]
   ],
   "disenara": [
@@ -185081,6 +185315,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Criterios generales de planificación."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
     ]
   ],
   "dinerarios": [
@@ -185269,6 +185509,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-22",
+      "Artículo 22. Importe de los créditos fiscales."
     ]
   ],
   "difirieran": [
@@ -189623,6 +189869,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-66",
       "Artículo 66. Gestión de la accesibilidad universal y de"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido del acuerdo de inicio y document"
     ]
   ],
   "dibujos": [
@@ -191401,6 +191653,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Rendición de cuentas y control financiero "
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito del fomento de la inve"
     ]
   ],
   "diversa": [
@@ -191757,6 +192015,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-50",
       "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-21",
+      "Artículo 21. De la actividad complementaria ante las en"
     ]
   ],
   "disfruten": [
@@ -196429,6 +196699,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento de productividad extraordinario"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "disciplinares": [
@@ -197057,6 +197339,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ],
   "distribuyendo": [
@@ -200909,6 +201197,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-93",
       "Artículo 93. Subsanación de las solicitudes."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "dictaran": [
@@ -208889,6 +209189,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "dictaron": [
@@ -211607,6 +211913,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-6",
       "Artículo 6. De las demarcaciones hidrográficas en Galic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-38",
+      "Artículo 38. Prevención de la erosión y conservación de"
     ]
   ],
   "divergencias": [
@@ -213225,6 +213537,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-21",
       "Artículo 21. Divisiones territoriales."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-47",
+      "Artículo 47. Estructura orgánica y relación de puestos."
     ]
   ],
   "distinciones": [
@@ -214725,6 +215043,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title5",
       "art-31",
       "Artículo 31. Naturaleza, plazo, duración del escrutinio"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-46",
+      "Artículo 46. Uniformidad, armamento y equipamiento."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-49",
+      "Artículo 49. Dependencia de las instituciones forales."
     ]
   ],
   "disenar": [
@@ -216867,6 +217197,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Unidad de Acompañamiento Empresarial."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title10",
+      "art-77",
+      "Artículo 77. Medidas especiales de información y agilid"
     ]
   ],
   "discuta": [
@@ -217093,6 +217429,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-28",
       "Artículo 28. Proyección suprarregional del sistema de I"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-29",
+      "Artículo 29. Medidas de fomento en los centros educativ"
     ]
   ],
   "diferirse": [
@@ -220647,6 +220989,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-63",
       "Artículo 63. Publicidad."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-31",
+      "Artículo 31. Medidas de apoyo para la participación."
     ]
   ],
   "diferenciarse": [
@@ -221015,6 +221363,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura organizativa y funcional."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-62",
+      "Artículo 62. Agentes de movilidad."
     ]
   ],
   "disolveran": [
@@ -222793,6 +223147,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-36",
       "Artículo 36. De la oferta de empleo público u otro inst"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-42",
+      "Artículo 42. Distinciones honoríficas."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-40",
+      "Artículo 40. Incentivos al voluntariado."
     ]
   ],
   "disponente": [
@@ -226493,6 +226859,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-21",
       "Artículo 21. Transparencia de los viajes y actuaciones "
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-4",
+      "Artículo 4. Centros sociosanitarios provisionales."
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-4",
+      "Artículo 4. Centros sociosanitarios provisionales."
     ]
   ],
   "distinguidos": [
@@ -227105,6 +227483,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-20",
       "Artículo 20. Gobernanza y gestión del agua de riego a n"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "discurren": [
@@ -231065,6 +231449,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title14",
       "art-137",
       "Artículo 137. Facultades."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de contratación de cuid"
     ]
   ],
   "diagnosticas": [
@@ -231885,6 +232281,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-43",
       "Artículo 43. Símbolo de accesibilidad para la movilidad"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-101",
+      "Artículo 101. Puestos singularizados y no singularizado"
     ]
   ],
   "discrepara": [
@@ -233591,6 +233993,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-16",
       "Artículo 16. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-12",
+      "Artículo 12. Subvenciones a inquilinos de viviendas pro"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-15",
+      "Artículo 15. Precios públicos y tasas municipales."
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-11",
+      "Artículo 11. Subvenciones a inquilinos de viviendas pro"
     ]
   ],
   "divorciado": [
@@ -233829,6 +234249,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-48",
       "Artículo 48. Bajas por adjudicación de obras municipale"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos de la economía circular."
     ]
   ],
   "dispensarios": [
@@ -234423,6 +234855,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-5",
+      "Artículo 5. Coordinación y promoción de acciones por la"
     ]
   ],
   "diga": [
@@ -237579,6 +238017,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-124",
       "Artículo 124. Pago y justificación."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-14",
+      "Artículo 14. Plazo y forma de presentación de las solic"
     ]
   ],
   "diligenciar": [
@@ -239253,6 +239697,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-33",
       "Artículo 33. Valoración."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-14",
+      "Artículo 14. Peritación de los daños materiales ."
     ]
   ],
   "digan": [
@@ -244017,6 +244467,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Actuación de Aprendizaje y capacitación."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "diametro": [
@@ -246203,6 +246659,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan para la mejora del éxito educativo."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "dilucidaran": [
@@ -247719,6 +248181,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Contenido del programa de cribado neonatal "
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title5",
+      "art-19",
+      "Artículo 19. Creación de un Fondo para paliar gastos li"
     ]
   ],
   "distintivas": [
@@ -254097,6 +254565,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title6",
+      "art-43",
+      "Artículo 43. Reconocimiento institucional y memoria de "
     ]
   ],
   "disenadas": [
@@ -257035,6 +257509,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-44",
       "Artículo 44. Acciones en el ámbito de la responsabilida"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-71",
+      "Artículo 71. Programa formativo para los agentes turíst"
     ]
   ],
   "diverso": [
@@ -257259,6 +257739,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-80",
       "Artículo 80. Vías e instrumentos para la divulgación."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
     ]
   ],
   "dinamizadoras": [
@@ -258261,6 +258747,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-21",
       "Artículo 21. La planificación de la actividad de los ju"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-69",
+      "Artículo 69. Plan de Promoción Turística."
     ]
   ],
   "discurrira": [
@@ -259149,6 +259641,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-97",
       "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-67",
+      "Artículo 67. Rampas para el acceso diario de embarcacio"
     ]
   ],
   "disrupcion": [
@@ -260217,6 +260715,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. De los sistemas de archivo públicos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "distribuirlas": [
@@ -262017,6 +262521,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas en favor de la igualdad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
     ]
   ],
   "digitalizado": [
@@ -268991,6 +269501,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-40",
+      "Artículo 40. Fomento del movimiento asociativo."
     ]
   ],
   "distracciones": [
@@ -270723,6 +271239,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. Reconocimientos."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title5",
+      "art-40",
+      "Artículo 40. Fomento del movimiento asociativo."
     ]
   ],
   "diposicion": [
@@ -270871,6 +271393,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Disolución de museos y colecciones museogr"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-55",
+      "Artículo 55. Plan de viabilidad y disolución por inviab"
     ]
   ],
   "diborano": [
@@ -276473,6 +277001,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-17",
+      "Artículo 17. Relación de las personas voluntarias con l"
     ]
   ],
   "discriminarse": [
@@ -276493,6 +277027,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-10",
       "Artículo 10. Personas destinatarias de la acción volunt"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title5",
+      "art-33",
+      "Artículo 33. Las personas destinatarias de la acción vo"
     ]
   ],
   "disartria": [
@@ -282595,6 +283135,14 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libros de texto y material esco"
+    ]
+  ],
+  "dispociones": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ]
 };

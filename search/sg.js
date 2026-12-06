@@ -1209,6 +1209,18 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2020-5247",
+      "title1",
+      "art-3",
+      "Artículo 3. Previsiones en materia financiera."
     ]
   ],
   "sgipyme": [

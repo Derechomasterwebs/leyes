@@ -3127,6 +3127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-98",
       "Artículo 98. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-4",
+      "Artículo 4. Procedimiento de concesión."
     ]
   ],
   "agrupar": [
@@ -3735,6 +3741,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-120",
       "Artículo 120. Criterios generales de aplicación en los "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "agente": [
@@ -10563,6 +10575,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
     ]
   ],
   "agroalimentaria": [
@@ -23179,6 +23203,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-30",
       "Artículo 30. Tramitación de los procedimientos para la "
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución."
     ]
   ],
   "agrupadas": [
@@ -24015,6 +24045,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-22",
       "Artículo 22. Programas locales de prevención y gestión "
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-5",
+      "Artículo 5. Titulares del derecho a la participación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-52",
+      "Artículo 52. Derecho a participar."
     ]
   ],
   "agregada": [
@@ -28045,6 +28087,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-10",
+      "Artículo 10. Entidades Colaboradoras de la Administraci"
     ]
   ],
   "agrupa": [
@@ -31683,6 +31731,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "agrupan": [
@@ -32147,6 +32201,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Escalas de los cuerpos generales."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agricultores": [
@@ -33469,6 +33529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-39",
       "Artículo 39. Línea telefónica de información y emergenc"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
     ]
   ],
   "agresiones": [
@@ -34209,6 +34275,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-102",
       "Artículo 102. Cooperativas, empresas y asociaciones emp"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "agotaren": [
@@ -34597,6 +34669,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-114",
       "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-16",
+      "Artículo 16. Determinación del importe de las subvencio"
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-18",
+      "Artículo 18. Aplicación presupuestaria y financiación."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento de tramitación y concesión."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
     ]
   ],
   "agresion": [
@@ -36625,6 +36721,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "agregar": [
@@ -42635,6 +42737,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Instrucción y resolución del procedimiento"
+    ],
+    [
+      "BOE-A-2020-8753",
+      "title1",
+      "art-2",
+      "Artículo 2. Plazos de presentación e ingreso de autoliq"
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-23",
+      "Artículo 23. Utilización del crédito fiscal."
     ]
   ],
   "agricultora": [
@@ -43841,6 +43961,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "agrupada": [
@@ -44185,6 +44311,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-49",
       "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-47",
+      "Artículo 47. Implementación obligatoria de un sistema d"
     ]
   ],
   "agraviada": [
@@ -45937,6 +46075,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos privados concurrentes en la acción "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-29",
+      "Artículo 29. Limitación de la actividad agrícola en ter"
     ]
   ],
   "agilice": [
@@ -48133,6 +48277,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-69",
+      "Artículo 69. Obligaciones y derechos de las personas y "
     ]
   ],
   "agregando": [
@@ -49605,6 +49761,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-33",
       "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de las mujeres a la titularidad de"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-15",
+      "Artículo 15. Titularidad compartida de las explotacione"
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de la afiliación de las mujeres ag"
     ]
   ],
   "agregara": [
@@ -50065,6 +50245,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2020-8012",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas de integración paisajística y ambie"
     ]
   ],
   "agotando": [
@@ -50587,6 +50773,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-15",
       "Artículo 15. Empleo público, descentralización y descon"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "agroambientales": [
@@ -50727,6 +50931,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
     ]
   ],
   "agravan": [
@@ -51939,6 +52149,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aguda": [
@@ -52401,6 +52617,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-8",
+      "Artículo 8. Objeto de la subvención."
+    ],
+    [
+      "BOE-A-2020-8754",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-7",
+      "Artículo 7. Recursos de acogida provisionales para muje"
     ]
   ],
   "agroseguro": [
@@ -55265,6 +55499,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-10",
       "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-46",
+      "Artículo 46. Operadores agroambientales."
     ]
   ],
   "agricultural": [
@@ -56457,6 +56697,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-209",
       "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
     ]
   ],
   "agresora": [
@@ -56519,6 +56765,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-70",
       "Artículo 70. De la atención a la persona menor agresora"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-29",
+      "Artículo 29. Principios de intervención y uso de armas."
     ]
   ],
   "agar": [
@@ -57109,6 +57361,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-30",
       "Artículo 30. La protección de las razas autóctonas vasc"
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y definiciones."
     ]
   ],
   "agroturismos": [
@@ -57267,6 +57525,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-75",
       "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-16",
+      "Artículo 16. Seguimiento y publicidad."
     ]
   ],
   "agrariamente": [
@@ -57657,6 +57921,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-20",
       "Artículo 20. Participación de las entidades locales en "
+    ]
+  ],
+  "agregarlos": [
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación de demarcaciones."
     ]
   ]
 };

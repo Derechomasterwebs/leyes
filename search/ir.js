@@ -6979,6 +6979,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-6",
       "Artículo 6. Justificación de las distintas formas de me"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las donaciones."
     ]
   ],
   "irse": [
@@ -8715,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-18",
+      "Artículo 18. Caducidad del título habilitante."
     ]
   ],
   "irrogarian": [
@@ -8803,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-14",
       "Artículo 14. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-97",
+      "Artículo 97. Irrenunciabilidad y límites a la participa"
     ]
   ],
   "irreducibles": [
@@ -9203,6 +9221,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-43",
       "Artículo 43. Movilidad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-97",
+      "Artículo 97. Irrenunciabilidad y límites a la participa"
     ]
   ],
   "irrelevantes": [
@@ -12073,6 +12097,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "irracionales": [

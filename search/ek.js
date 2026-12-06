@@ -16,5 +16,19 @@ window.BOE_SEARCH_SHARDS["ek"] = {
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
     ]
+  ],
+  "ekinbide": [
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-14",
+      "Artículo 14. Presentación de quejas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-16",
+      "Artículo 16. Seguimiento y publicidad."
+    ]
   ]
 };

@@ -7053,6 +7053,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Retribuciones del personal al servicio de "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-62",
+      "Artículo 62. Agentes de movilidad."
     ]
   ],
   "asistencia": [
@@ -66153,6 +66159,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-53",
       "Artículo 53. Requisitos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-78",
+      "Artículo 78. Acceso por promoción interna."
     ]
   ],
   "asignen": [
@@ -75759,6 +75771,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Módulos económicos de distribución de fond"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones de la Ertzaintza."
     ]
   ],
   "asamblearios": [
@@ -86009,6 +86027,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-9",
       "Artículo 9. Del Fondo de Contingencia."
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía y financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-9",
+      "Artículo 9. Importe del indicador Suficiencia Adquisiti"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-8",
+      "Artículo 8. Importe del indicador Suficiencia Adquisiti"
     ]
   ],
   "astillado": [
@@ -87343,6 +87379,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-46",
       "Artículo 46. Condecoraciones de la Medalla Militar Cole"
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-5",
+      "Artículo 5. Uso de la bandera de Navarra."
     ]
   ],
   "asumirlas": [
@@ -89865,6 +89907,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-30",
       "Artículo 30. Gestión de los recursos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-53",
+      "Artículo 53. Garantías para la participación y colabora"
     ]
   ],
   "asturias": [
@@ -91621,6 +91669,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Comprobación material de la inversión."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-17",
+      "Artículo 17. El Pleno."
     ]
   ],
   "asistieren": [
@@ -92825,6 +92879,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-224",
       "Artículo 224. Operaciones de restauración de la ordenac"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-5",
+      "Artículo 5. Financiación de las actuaciones."
     ]
   ],
   "asciendan": [
@@ -92875,6 +92935,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-114",
       "Artículo 114. Consignación presupuestaria con destino a"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title2",
+      "art-12",
+      "Artículo 12. Requisitos y supuestos de creación de Cáma"
     ]
   ],
   "ascendidos": [
@@ -94221,6 +94287,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-74",
+      "Artículo 74. Funcionarios o funcionarias en prácticas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-97",
+      "Artículo 97. Irrenunciabilidad y límites a la participa"
     ]
   ],
   "asignarle": [
@@ -94961,6 +95039,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "asumiendolas": [
@@ -98813,6 +98897,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-13",
       "Artículo 13. El Consejo Extremeño de Cooperación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "aseis": [
@@ -100021,6 +100111,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-19",
+      "Artículo 19. Requisitos."
     ]
   ],
   "aseguraba": [
@@ -100457,6 +100553,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-34",
       "Artículo 34. Derechos de acceso y uso de la información"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-33",
+      "Artículo 33. Derechos y obligaciones."
     ]
   ],
   "asignandoseles": [
@@ -100621,6 +100723,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-36",
       "Artículo 36. Deberes relativos a la producción de infor"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-8",
+      "Artículo 8. Obligación de transparencia."
     ]
   ],
   "asentimiento": [
@@ -101081,6 +101189,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-27",
       "Artículo 27. Personas mayores, con diversidad funcional"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "asesoras": [
@@ -101599,6 +101713,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-12",
       "Artículo 12. Consejo Asesor de la Actividad Física y el"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
     ]
   ],
   "asumirse": [
@@ -101673,6 +101793,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-80",
       "Artículo 80. Prestación de servicios en polígonos indus"
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title7",
+      "art-59",
+      "Artículo 59. Procedimiento de extinción."
     ]
   ],
   "asumieran": [
@@ -103297,6 +103423,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-10",
       "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas beneficiarias."
     ]
   ],
   "asemejarse": [
@@ -107553,6 +107685,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Dotación."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayuda y su cuantía."
     ]
   ],
   "asimilar": [
@@ -111651,6 +111789,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28. Formación y periodo de prácticas."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-73",
+      "Artículo 73. Carácter eliminatorio del curso de formaci"
     ]
   ],
   "asocian": [
@@ -113449,6 +113593,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-121",
       "Artículo 121. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-17",
+      "Artículo 17. Relación de las personas voluntarias con l"
     ]
   ],
   "asiente": [

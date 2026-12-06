@@ -38657,6 +38657,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
     ]
   ],
   "terminales": [
@@ -53975,6 +53981,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-144",
+      "Artículo 144. Extinción de la responsabilidad."
     ]
   ],
   "temas": [
@@ -56183,6 +56195,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Cuantía de la subvención."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "testigo": [
@@ -60503,6 +60521,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Cuantía."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "telefericos": [
@@ -62511,6 +62541,126 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, finalidad y ámbito."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-5",
+      "Artículo 5. Procedimiento de declaración de aguas terma"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-6",
+      "Artículo 6. Título habilitante."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-7",
+      "Artículo 7. Aprovechamientos lúdicos en perímetros de p"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-8",
+      "Artículo 8. Solicitud."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-13",
+      "Artículo 13. Plazo de inicio del aprovechamiento y plan"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-15",
+      "Artículo 15. Declaración de utilidad pública del aprove"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-24",
+      "Artículo 24. Condiciones higiénico-sanitarias de las in"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-25",
+      "Artículo 25. Condiciones de accesibilidad y seguridad d"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-26",
+      "Artículo 26. Prelación entre aprovechamientos terapéuti"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title3",
+      "art-27",
+      "Artículo 27. Compatibilidad de aprovechamientos terapéu"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-28",
+      "Artículo 28. Inspección."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-35",
+      "Artículo 35. Graduación de las sanciones."
     ]
   ],
   "television": [
@@ -67425,6 +67575,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-74",
       "Artículo 74. Deporte federado."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-73",
+      "Artículo 73. Promoción y divulgación de los valores amb"
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title4",
+      "art-22",
+      "Artículo 22. Importe de los créditos fiscales."
     ]
   ],
   "telefonia": [
@@ -70777,6 +70939,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas relativas a la convocatoria y celeb"
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title2",
+      "art-2",
+      "Artículo 2. Ayudas para trabajadoras y trabajadores aut"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title3",
+      "art-48",
+      "Artículo 48. Forma, plazo y presentación de la reclamac"
     ]
   ],
   "tendencia": [
@@ -80871,6 +81045,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-24",
       "Artículo 24. Directrices en energías renovables."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-7",
+      "Artículo 7. Guía técnica para la adecuación y la rehabi"
+    ],
+    [
+      "BOE-A-2020-9344",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivo de las actuaciones edificatorias."
     ]
   ],
   "terapeuticas": [
@@ -89643,6 +89835,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-81",
       "Artículo 81. Promoción interna horizontal del personal "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
     ]
   ],
   "temarios": [
@@ -90615,6 +90813,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Pérdida de ingresos subvencionable."
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
     ]
   ],
   "templo": [
@@ -96605,6 +96809,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-24",
       "Artículo 24. Prestación del servicio en la modalidad no"
+    ],
+    [
+      "BOE-A-2020-9554",
+      "title1",
+      "art-1",
+      "Artículo 1. Complemento de productividad extraordinario"
     ]
   ],
   "terrorista": [
@@ -97489,6 +97699,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-133",
       "Artículo 133. Permisos del personal funcionario."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-2",
+      "Artículo 2. Valores y finalidades."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito temporal y subjetivo de aplicación."
     ]
   ],
   "teatral": [
@@ -100711,6 +100939,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto, características y finalidades."
     ]
   ],
   "tensiones": [
@@ -101695,6 +101929,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-71",
       "Artículo 71. Participación pública por medios electróni"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-6",
+      "Artículo 6. Estrategia de Economía Circular de Castilla"
     ]
   ],
   "tenian": [
@@ -102237,6 +102483,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-6428",
+      "title3",
+      "art-3",
+      "Artículo 3. Medidas relativas a la convocatoria y celeb"
     ]
   ],
   "tenderse": [
@@ -106227,6 +106485,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitación del horario de cierre de los est"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-54",
+      "Artículo 54. Adopción de medidas adicionales en el prog"
     ]
   ],
   "terraplenes": [
@@ -113761,6 +114025,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios generales."
     ]
   ],
   "teleformacion": [
@@ -113979,6 +114249,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-165",
       "Artículo 165. La igualdad de género en el teletrabajo."
+    ],
+    [
+      "BOE-A-2020-4691",
+      "title1",
+      "art-2",
+      "Artículo 2. Medidas excepcionales en la ejecución de de"
     ]
   ],
   "termofilo": [
@@ -116285,6 +116561,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras en la gestión de la"
     ]
   ],
   "termia": [
@@ -122179,6 +122461,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodo constituyente. Comisión gestora: no"
     ]
   ],
   "terremoto": [
@@ -122807,6 +123101,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Parques científicos y/o tecnológicos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-16",
+      "Artículo 16. Área de exclusión temporal."
     ]
   ],
   "televisivos": [
@@ -124175,6 +124475,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-18",
+      "Artículo 18. Caducidad del título habilitante."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-23",
+      "Artículo 23. Obligaciones y prohibiciones."
     ]
   ],
   "termicamente": [
@@ -126453,6 +126783,54 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-6",
+      "Artículo 6. Asunción de funciones de Consejo Andaluz de"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodo constituyente. Comisión gestora: no"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-8",
+      "Artículo 8. La asamblea constituyente."
     ]
   ],
   "tensores": [
@@ -128291,6 +128669,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-102",
       "Artículo 102. Grados de perjuicio estético."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-32",
+      "Artículo 32. Ayudas en el ámbito de la vivienda."
     ]
   ],
   "telesenalizacion": [
@@ -130643,6 +131027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-63",
       "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2020-4794",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas en el ámbito del fomento de la inve"
     ]
   ],
   "telealarma": [
@@ -131259,6 +131649,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Ratios mínimas de profesionales de la salu"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
     ]
   ],
   "temporeras": [
@@ -131429,6 +131831,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-34",
       "Artículo 34. Financiación de las ayudas."
+    ]
+  ],
+  "tensiometros": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-53",
+      "Artículo 53. Limitaciones adicionales relativas al rieg"
     ]
   ]
 };

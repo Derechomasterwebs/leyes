@@ -4181,6 +4181,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-18",
+      "Artículo 18. Plan de gestión integral de los espacios p"
     ]
   ],
   "isletas": [
@@ -5657,6 +5663,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ]
+  ],
+  "ispln": [
+    [
+      "BOE-A-2020-4794",
+      "title5",
+      "art-9",
+      "Artículo 9. Coordinación ejecutiva de todos los Servici"
     ]
   ]
 };

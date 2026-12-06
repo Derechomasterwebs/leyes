@@ -26203,6 +26203,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas en relación con el Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-6928",
+      "title3",
+      "art-8",
+      "Artículo 8. Flexibilización de forma temporal del uso d"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto, características y finalidades."
     ]
   ],
   "viabilidad": [
@@ -44563,6 +44575,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-21",
       "Artículo 21. Régimen competencial."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-2",
+      "Artículo 2. Medidas en el ámbito de la contratación púb"
     ]
   ],
   "videoconferencia": [
@@ -45189,6 +45213,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Medidas en relación con el Consejo Rector."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-2",
+      "Artículo 2. Habilitación de reuniones de los órganos de"
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title4",
+      "art-4",
+      "Artículo 4. Medidas aplicables a les personas jurídicas"
+    ],
+    [
+      "BOE-A-2020-5270",
+      "title4",
+      "art-5",
+      "Artículo 5. Medidas concretas aplicables a las cooperat"
     ]
   ],
   "viajeros": [
@@ -46365,6 +46407,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title4",
+      "art-61",
+      "Artículo 61. Auxiliares de policía."
     ]
   ],
   "viene": [
@@ -54151,6 +54199,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-29",
       "Artículo 29. Asunción de responsabilidades."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-30",
+      "Artículo 30. Inscripción en el Registro de Explotacione"
     ]
   ],
   "vitalicias": [
@@ -59569,6 +59623,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title7",
+      "art-43",
+      "Artículo 43. Colaboración de las entidades locales."
     ]
   ],
   "violentamente": [
@@ -69501,6 +69567,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Pérdida de ingresos subvencionable."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "vistos": [
@@ -70795,6 +70873,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Definición."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-19",
+      "Artículo 19. Investigaciones."
     ]
   ],
   "videocasetes": [
@@ -74549,6 +74633,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-95",
       "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "violencias": [
@@ -75391,6 +75487,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-35",
       "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-9",
+      "Artículo 9. Enfoque de derechos en la intervención del "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "vizcaya": [
@@ -78773,6 +78881,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-89",
       "Artículo 89. Concurrencia de sanciones y relaciones con"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-71",
+      "Artículo 71. Convocatorias de selección."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-126",
+      "Artículo 126. Pactos y acuerdos."
     ]
   ],
   "viese": [
@@ -86177,6 +86303,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas frente al daño moral por discrimin"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-33",
+      "Artículo 33. Denuncia de violaciones del código."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "viera": [
@@ -86541,6 +86679,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-25",
       "Artículo 25. Atención sanitaria a personas trans."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-66",
+      "Artículo 66. Medidas en favor de la igualdad."
     ]
   ],
   "vitalicios": [
@@ -91681,6 +91825,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-32",
       "Artículo 32. Protección contra ruidos y vibraciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "vientos": [
@@ -91935,6 +92085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "vigesimoprimera": [
@@ -96789,6 +96945,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-138",
+      "Artículo 138. Responsabilidad."
     ]
   ],
   "violento": [
@@ -100843,6 +101005,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "viceconsejeria": [
@@ -101157,6 +101325,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-49",
       "Artículo 49. Régimen jurídico de los convenios para la "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-143",
+      "Artículo 143. Competencia sancionadora."
     ]
   ],
   "visceras": [
@@ -102527,6 +102701,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "viticultoras": [
@@ -109293,6 +109473,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-139",
+      "Artículo 139. Faltas."
     ]
   ],
   "viral": [
@@ -111621,6 +111807,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Beneficios fiscales y sobre determinados pr"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-14",
+      "Artículo 14. Aplazamiento excepcional de deudas tributa"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-13",
+      "Artículo 13. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "virologia": [
@@ -112521,6 +112719,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-13",
       "Artículo 13. Versión digital del Documento Nacional de "
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "vin": [
@@ -112607,6 +112811,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Análisis de riesgos por los operadores 5G."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "visiones": [
@@ -113055,6 +113265,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Cultivos abandonados."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-43",
+      "Artículo 43. Manejo de restos de cultivo."
     ]
   ],
   "virosis": [

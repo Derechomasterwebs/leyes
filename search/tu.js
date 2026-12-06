@@ -25563,6 +25563,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-11",
       "Artículo 11. Responsables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title5",
+      "art-67",
+      "Artículo 67. Órganos de selección y tribunales."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "turbinacion": [
@@ -25917,6 +25929,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "tur": [
@@ -28363,6 +28381,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-42",
       "Artículo 42. Otras medidas de control de los gastos de "
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-127",
+      "Artículo 127. Protección de la salud y prevención de ri"
     ]
   ],
   "turnandolos": [

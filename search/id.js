@@ -15069,6 +15069,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos generales."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-16",
+      "Artículo 16. Deberes."
     ]
   ],
   "identificarse": [
@@ -19465,6 +19483,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-124",
       "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title7",
+      "art-44",
+      "Artículo 44. Tarjeta identificativa de víctima de terro"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title3",
+      "art-15",
+      "Artículo 15. Derechos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-29",
+      "Artículo 29. Acreditación identificativa de la persona "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "idoneo": [
@@ -20567,6 +20609,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligatoriedad de suministrar información."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-5",
+      "Artículo 5. Principios rectores del voluntariado."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-21",
+      "Artículo 21. Derechos."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title5",
+      "art-33",
+      "Artículo 33. Las personas destinatarias de la acción vo"
     ]
   ],
   "idae": [
@@ -25213,6 +25273,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos."
+    ],
+    [
+      "BOE-A-2020-1655",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-9",
+      "Artículo 9. Enfoque de derechos en la intervención del "
     ]
   ],
   "identificadores": [
@@ -25659,6 +25731,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-69",
       "Artículo 69. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "identificador": [
@@ -26273,6 +26351,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "identificables": [
@@ -31075,6 +31159,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-19",
       "Artículo 19. Espacios estables de participación ciudada"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title5",
+      "art-33",
+      "Artículo 33. Las personas destinatarias de la acción vo"
     ]
   ],
   "ideologia": [
@@ -31677,6 +31767,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-80",
       "Artículo 80. Principios de la política pública autonómi"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-25",
+      "Artículo 25. Transparencia y relaciones con la ciudadan"
     ]
   ],
   "identificarlas": [
@@ -33273,6 +33369,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "identifier": [
+    [
+      "BOE-A-2020-9793",
+      "title2",
+      "art-11",
+      "Artículo 11. Condiciones de reutilización de la informa"
     ]
   ]
 };

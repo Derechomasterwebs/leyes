@@ -1487,6 +1487,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-91",
       "Artículo 91. Secciónes deportivas de entidades no depor"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title7",
+      "art-63",
+      "Artículo 63. Obligaciones exigibles a los concesionario"
     ]
   ],
   "ambiente": [
@@ -8921,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-34",
       "Artículo 34. Elaboración y contenido."
+    ],
+    [
+      "BOE-A-2020-4557",
+      "title1",
+      "art-1",
+      "Artículo 1. Plazos de presentación y pago de los Impues"
     ]
   ],
   "ambientales": [
@@ -13663,6 +13675,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-33",
       "Artículo 33. Abstención."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-8",
+      "Artículo 8. Condiciones para el ejercicio del voluntari"
     ]
   ],
   "ampliables": [
@@ -16615,6 +16633,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-4",
+      "Artículo 4. Descripción de la bandera de Navarra."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title3",
+      "art-9",
+      "Artículo 9. Descripción del escudo de Navarra."
     ]
   ],
   "amplien": [
@@ -25527,6 +25557,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-53",
+      "Artículo 53. Garantías para la participación y colabora"
     ]
   ],
   "amortizada": [
@@ -26225,6 +26261,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-2",
+      "Artículo 2. Personas beneficiarias de la ayuda."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-4",
+      "Artículo 4. Ayuda y su cuantía."
+    ],
+    [
+      "BOE-A-2020-8155",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades colaboradoras en la gestión de la"
     ]
   ],
   "amparado": [
@@ -27037,6 +27097,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-17",
       "Artículo 17. Tratamientos tasados de datos personales e"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
     ]
   ],
   "amparara": [
@@ -27533,6 +27599,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-96",
       "Artículo 96. Situaciones administrativas del personal f"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-104",
+      "Artículo 104. Adscripción provisional tras el cese."
     ]
   ],
   "ampliatorio": [
@@ -28677,6 +28749,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-63",
       "Artículo 63. Procedimiento para la autorización de expl"
+    ],
+    [
+      "BOE-A-2020-8849",
+      "title1",
+      "art-3",
+      "Artículo 3. Cuantía y financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title5",
+      "art-19",
+      "Artículo 19. Creación de un Fondo para paliar gastos li"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title5",
+      "art-19",
+      "Artículo 19. Creación de un Fondo para paliar gastos li"
     ]
   ],
   "amenazados": [
@@ -31017,6 +31107,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title4",
+      "art-13",
+      "Artículo 13. Suspensión de plazos en el ámbito tributar"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title4",
+      "art-12",
+      "Artículo 12. Suspensión de plazos en el ámbito tributar"
     ]
   ],
   "amparen": [
@@ -33125,6 +33227,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "amortizadas": [
@@ -39095,6 +39203,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-144",
+      "Artículo 144. Extinción de la responsabilidad."
     ]
   ],
   "amplias": [
@@ -42129,6 +42243,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-21",
+      "Artículo 21. Prohibición de vertidos al Mar Menor."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-22",
+      "Artículo 22. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-5",
+      "Artículo 5. Obligaciones de las empresas de la cadena a"
     ]
   ],
   "amplificacion": [
@@ -42403,6 +42541,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-41",
       "Artículo 41. Comisión para las tecnologías cloud."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title4",
+      "art-8",
+      "Artículo 8. Medidas excepcionales en materia de contrat"
     ]
   ],
   "amarillas": [
@@ -43071,6 +43215,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-14",
       "Artículo 14. Prohibición del uso de fertilizantes de so"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-40",
+      "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
     ]
   ],
   "amamanten": [
@@ -45065,6 +45221,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-42",
+      "Artículo 42. Limitación del uso de materiales orgánicos"
     ]
   ],
   "amenazador": [

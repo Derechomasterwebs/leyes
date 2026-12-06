@@ -1873,6 +1873,30 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-14",
       "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-17",
+      "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-19",
+      "Artículo 19. Planes y proyectos de restauración hidroló"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-24",
+      "Artículo 24. Implantación de redes separativas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "dragados": [
@@ -4475,6 +4499,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-21",
       "Artículo 21. Redes de drenaje."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "dragas": [
@@ -4589,6 +4619,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-4",
       "Artículo 4. Objeto y finalidad de la prestación."
+    ],
+    [
+      "BOE-A-2020-5651",
+      "title3",
+      "art-4",
+      "Artículo 4. Finalidad de la prestación."
     ]
   ],
   "drb4": [
@@ -4705,6 +4741,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "dran": [

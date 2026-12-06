@@ -24641,6 +24641,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-35",
       "Artículo 35. Incentivación de la explotación de los res"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los titulares del derecho a la "
     ]
   ],
   "eficientes": [
@@ -27093,6 +27099,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-19",
       "Artículo 19. Seguimiento y coordinación de los proyecto"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-103",
+      "Artículo 103. Cese en el puesto."
     ]
   ],
   "efluente": [

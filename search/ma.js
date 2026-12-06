@@ -25911,6 +25911,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title3",
+      "art-29",
+      "Artículo 29. Asistencia en el ámbito educativo."
     ]
   ],
   "marcadas": [
@@ -26489,6 +26495,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas encaminadas a garantizar la autono"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title4",
+      "art-22",
+      "Artículo 22. Deberes."
     ]
   ],
   "matricula": [
@@ -54853,6 +54865,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-34",
       "Artículo 34. Protocolo de atención educativa a la ident"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-103",
+      "Artículo 103. Cese en el puesto."
     ]
   ],
   "marcados": [
@@ -81817,6 +81835,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-2",
       "Artículo 2. Condiciones laborales básicas del profesora"
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title2",
+      "art-5",
+      "Artículo 5. Puesta a disposición del Departamento de Sa"
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title2",
+      "art-5",
+      "Artículo 5. Puesta a disposición del Departamento de Sa"
     ]
   ],
   "mantenidos": [
@@ -94255,6 +94285,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-19",
       "Artículo 19. Contenido de los informes de fiscalización"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-13",
+      "Artículo 13. Mecanismos de control."
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title6",
+      "art-37",
+      "Artículo 37. De la promoción del voluntariado desde las"
     ]
   ],
   "manuales": [
@@ -101239,6 +101281,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title2",
+      "art-4",
+      "Artículo 4. Orientación."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbitos de intervención social."
     ]
   ],
   "maltratadas": [
@@ -104505,6 +104559,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-52",
       "Artículo 52. Objetivos de la política de suelos."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-8",
+      "Artículo 8. Mecanismos para la participación ciudadana "
     ]
   ],
   "materialicen": [
@@ -110569,6 +110635,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-27",
       "Artículo 27. Uso comercial del suelo."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-7",
+      "Artículo 7. Obligaciones de la Administración de la Jun"
     ]
   ],
   "marcaran": [
@@ -124379,6 +124451,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2020-4540",
+      "title2",
+      "art-12",
+      "Artículo 12. Cómputo del periodo de suspensión educativ"
+    ],
+    [
+      "BOE-A-2020-4381",
+      "title2",
+      "art-12",
+      "Artículo 12. Cómputo del periodo de suspensión educativ"
     ]
   ],
   "mamparas": [
@@ -124689,6 +124773,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mata": [
@@ -126533,6 +126623,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de las entidades de iniciativa"
     ]
   ],
   "marquista": [
@@ -127273,6 +127369,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-85",
       "Artículo 85. Prioridades de la Cooperación Gallega."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title4",
+      "art-13",
+      "Artículo 13. Cooperación con el tercer sector social."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos de los titulares del derecho a la "
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-8",
+      "Artículo 8. Mecanismos para la participación ciudadana "
     ]
   ],
   "marginales": [
@@ -127701,6 +127815,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Acceso al agua destinada al consumo humano"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
     ]
   ],
   "manipuladora": [
@@ -128455,6 +128575,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1986, de 5 de mayo, del Patrimonio de"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a la participación ciudadana."
     ]
   ],
   "mantenerlas": [
@@ -131277,6 +131403,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-16",
       "Artículo 16. Comunicación."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "manuscritos": [
@@ -136359,6 +136491,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-57",
       "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan de Ordenación Territorial de la Cuenc"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-61",
+      "Artículo 61. Embarcaciones de pesca profesional."
     ]
   ],
   "marruecos": [
@@ -136969,6 +137113,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title2",
+      "art-11",
+      "Artículo 11. Instrumentos de participación ciudadana."
     ]
   ],
   "marroquineria": [
@@ -137315,6 +137465,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title11",
+      "art-81",
+      "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2020-4473",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios de actuación."
     ]
   ],
   "marea": [
@@ -140631,6 +140793,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-30",
       "Artículo 30. Modulaciones en materia de transportes."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas y subvenciones en el ámbito agrario"
     ]
   ],
   "manufacturadas": [
@@ -143721,6 +143895,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-4",
+      "Artículo 4. Necesidad de declaración termal de las agua"
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-10",
+      "Artículo 10. Resolución."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title4",
+      "art-35",
+      "Artículo 35. Graduación de las sanciones."
     ]
   ],
   "macromoleculares": [
@@ -144547,6 +144745,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "mareomotriz": [
@@ -144663,6 +144867,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-49",
       "Artículo 49. Reserva natural."
+    ],
+    [
+      "BOE-A-2020-7942",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "masificada": [
@@ -146853,6 +147063,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación territorial."
     ]
   ],
   "malaguide": [
@@ -147105,6 +147321,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title22",
       "art-44-2",
       "Artículo 44. Medidas y normas a cumplir por las actuaci"
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title4",
+      "art-33",
+      "Artículo 33. Centros residenciales de personas mayores."
     ]
   ],
   "mazos": [
@@ -149775,6 +149997,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-35",
       "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-9",
+      "Artículo 9. Enfoque de derechos en la intervención del "
+    ],
+    [
+      "BOE-A-2019-15519",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbitos de actuación."
     ]
   ],
   "mantequilla": [
@@ -149961,6 +150195,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-48",
       "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-27",
+      "Artículo 27. Programas de formación para la ciudadanía."
+    ],
+    [
+      "BOE-A-2020-1654",
+      "title4",
+      "art-30",
+      "Artículo 30. Medidas de sensibilización y difusión."
+    ],
+    [
+      "BOE-A-2020-1533",
+      "title4",
+      "art-19",
+      "Artículo 19. Creación y composición."
     ]
   ],
   "marchena": [
@@ -154869,6 +155121,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title8",
+      "art-74",
+      "Artículo 74. Protección del patrimonio cultural del Mar"
     ]
   ],
   "maluenda": [
@@ -157155,6 +157413,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-77",
       "Artículo 77. Calidad de los servicios sociales."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-54",
+      "Artículo 54. Asuntos excluidos de la participación y co"
     ]
   ],
   "madrilena": [
@@ -158407,6 +158677,28 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ]
+  ],
+  "matricial": [
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-32",
+      "Artículo 32. Suministro de información relativa al volu"
+    ]
+  ],
+  "madex": [
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas en materia de conciertos sociales p"
+    ],
+    [
+      "BOE-A-2020-4560",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Decreto 151/2006, de 31 de"
     ]
   ]
 };

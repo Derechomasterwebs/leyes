@@ -433,6 +433,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-50",
       "Artículo 50. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-8",
+      "Artículo 8. Homenaje a la bandera de Navarra y fomento "
     ]
   ],
   "ceuta": [
@@ -19369,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-29",
       "Artículo 29. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title2",
+      "art-19",
+      "Artículo 19. Cierre definitivo y abandono."
     ]
   ],
   "certificara": [
@@ -31779,6 +31791,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Nombramiento y cese."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-10",
+      "Artículo 10. Información institucional."
     ]
   ],
   "cesar": [
@@ -36423,6 +36441,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-123",
       "Artículo 123. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-31",
+      "Artículo 31. Necesidad de contar con derecho de aprovec"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-33",
+      "Artículo 33. Restitución de cultivos por razones de com"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento de restitución de cultivos."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title2",
+      "art-12",
+      "Artículo 12. Información relativa a altos cargos y pers"
     ]
   ],
   "cesado": [
@@ -39163,6 +39205,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title2",
+      "art-2",
+      "Artículo 2. Habilitación de reuniones de los órganos de"
     ]
   ],
   "celebrarlo": [
@@ -49317,6 +49365,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-56",
       "Artículo 56. Avales."
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "centralizacion": [
@@ -51011,6 +51065,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2020-6929",
+      "title2",
+      "art-2",
+      "Artículo 2. Vigencia de las cédulas de habitabilidad."
+    ],
+    [
+      "BOE-A-2020-4541",
+      "title3",
+      "art-8",
+      "Artículo 8. Vigencia de las cédulas de habitabilidad y "
+    ],
+    [
+      "BOE-A-2020-4382",
+      "title3",
+      "art-7",
+      "Artículo 7. Vigencia de las cédulas de habitabilidad y "
     ]
   ],
   "cedula": [
@@ -55919,6 +55991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Inicio y ejercicio de la actividad."
+    ],
+    [
+      "BOE-A-2020-4559",
+      "title1",
+      "art-2",
+      "Artículo 2. Pagos parciales."
     ]
   ],
   "cesionarios": [
@@ -58937,6 +59015,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-79",
       "Artículo 79. Normas especiales en la gestión presupuest"
+    ],
+    [
+      "BOE-A-2020-7384",
+      "title3",
+      "art-4",
+      "Artículo 4. Fusión de entidades deportivas de Cataluña."
     ]
   ],
   "centesima": [
@@ -64613,6 +64697,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-11",
       "Artículo 11. Censo público."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-15",
+      "Artículo 15. Censo público."
     ]
   ],
   "centrarse": [
@@ -66303,6 +66393,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. La Dirección del Institut Cartogràfic Valen"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-104",
+      "Artículo 104. Adscripción provisional tras el cese."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-24",
+      "Artículo 24. De la Tesorería."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-26",
+      "Artículo 26. De la Dirección Gerencia."
     ]
   ],
   "centraran": [
@@ -70995,6 +71103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-27",
       "Artículo 27. Infraestructuras científico-tecnológicas."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title4",
+      "art-23",
+      "Artículo 23. Vertidos de aguas freáticas y vertido fort"
     ]
   ],
   "celestes": [
@@ -73593,6 +73707,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-31",
       "Artículo 31. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2020-5710",
+      "title2",
+      "art-22",
+      "Artículo 22. Organización y principios del procedimient"
     ]
   ],
   "certificable": [
@@ -74393,6 +74513,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title3",
+      "art-23",
+      "Artículo 23. Elección y funciones de la Vicepresidencia"
     ]
   ],
   "celebrase": [
@@ -75083,6 +75209,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Procedimiento para la declaración de áreas "
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios técnicos."
     ]
   ],
   "cederlas": [
@@ -80915,6 +81047,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-39",
       "Artículo 39. Composición y elección del consejo rector "
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title6",
+      "art-45",
+      "Artículo 45. Liquidación del presupuesto, balance anual"
     ]
   ],
   "cevhc": [
@@ -82069,6 +82207,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title13",
       "art-131",
       "Artículo 131. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-5",
+      "Artículo 5. Medidas excepcionales en materia de subvenc"
+    ],
+    [
+      "BOE-A-2020-4558",
+      "title3",
+      "art-6",
+      "Artículo 6. Medidas excepcionales en materia de conveni"
     ]
   ],
   "ceee": [
@@ -82505,6 +82655,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2020-1850",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cetic": [
@@ -85283,6 +85439,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-51",
+      "Artículo 51. Limitaciones adicionales relativas al cicl"
     ]
   ],
   "cebollas": [
@@ -87551,6 +87713,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Personal con puesto de trabajo de Celador. "
+    ],
+    [
+      "BOE-A-2019-8514",
+      "title1",
+      "art-3",
+      "Artículo 3. Personal con puesto de trabajo de Servicios"
     ]
   ],
   "cervecero": [

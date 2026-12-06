@@ -10411,6 +10411,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-131",
       "Artículo 131. Niños, niñas y adolescentes migrantes no "
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodo constituyente. Comisión gestora: no"
     ]
   ],
   "ocupaciones": [
@@ -15283,6 +15301,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2020-3355",
+      "title2",
+      "art-6",
+      "Artículo 6. Ubicación preferente de la bandera de Navar"
     ]
   ],
   "ocupe": [
@@ -18453,6 +18477,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-18",
       "Artículo 18. De la planificación autonómica."
+    ],
+    [
+      "BOE-A-2020-3955",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ocurra": [
@@ -24397,6 +24427,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Régimen de actuación y fines de la Agencia"
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-90",
+      "Artículo 90. Segunda actividad."
     ]
   ],
   "oculten": [
@@ -26955,6 +26991,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-17",
       "Artículo 17. Requisitos del proyecto para obtener la su"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración autonómica"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-6",
+      "Artículo 6. Asunción de funciones de Consejo Andaluz de"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-7",
+      "Artículo 7. Periodo constituyente. Comisión gestora: no"
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-8",
+      "Artículo 8. La asamblea constituyente."
     ]
   ],
   "occitano": [
@@ -29951,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-60",
       "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title3",
+      "art-18",
+      "Artículo 18. Composición."
     ]
   ],
   "ocasionan": [
@@ -30673,6 +30763,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-39",
       "Artículo 39. Responsabilidad."
+    ],
+    [
+      "BOE-A-2019-11575",
+      "title1",
+      "art-8",
+      "Artículo 8. La asamblea constituyente."
     ]
   ],
   "ocuparen": [
@@ -31903,6 +31999,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Destino de la subvención."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-7",
+      "Artículo 7. Beneficiarios."
     ]
   ],
   "ocasionada": [
@@ -34409,6 +34511,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-83",
+      "Artículo 83. Jubilación."
+    ],
+    [
+      "BOE-A-2020-9740",
+      "title6",
+      "art-134",
+      "Artículo 134. Reconocimiento a la labor policial por da"
     ]
   ],
   "ocurrido": [

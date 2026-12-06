@@ -2707,6 +2707,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de atención temprana."
+    ],
+    [
+      "BOE-A-2019-18153",
+      "title4",
+      "art-32",
+      "Artículo 32. Memoria Anual."
     ]
   ],
   "glp": [

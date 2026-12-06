@@ -265,6 +265,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines del sistema educativo extremeño."
+    ],
+    [
+      "BOE-A-2020-7440",
+      "title2",
+      "art-10",
+      "Artículo 10. Entidades colaboradoras."
     ]
   ],
   "xxii": [

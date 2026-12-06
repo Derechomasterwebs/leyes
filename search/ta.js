@@ -28995,6 +28995,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-44",
       "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2020-1534",
+      "title1",
+      "art-5",
+      "Artículo 5. Líneas generales de actuación dentro de la "
     ]
   ],
   "tablados": [
@@ -36001,6 +36007,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglamento de pesca profesional en el Mar "
     ]
   ],
   "tacos": [
@@ -38325,6 +38337,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-46",
       "Artículo 46. Criterios específicos de intervención en e"
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-36",
+      "Artículo 36. Obligación de implantación de estructuras "
+    ],
+    [
+      "BOE-A-2020-9793",
+      "title5",
+      "art-37",
+      "Artículo 37. Superficies de retención de nutrientes."
     ]
   ],
   "tangil": [
@@ -38745,6 +38769,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-58",
       "Artículo 58. Partenariado, patrocinio y mecenazgo en el"
+    ],
+    [
+      "BOE-A-2019-10102",
+      "title4",
+      "art-65",
+      "Artículo 65. Registro de Transparencia."
     ]
   ],
   "talentos": [
