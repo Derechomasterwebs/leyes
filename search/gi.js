@@ -1719,6 +1719,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "girada": [
@@ -3093,6 +3111,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "girasol": [

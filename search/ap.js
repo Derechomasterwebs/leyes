@@ -1683,6 +1683,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-46",
       "Artículo 46. Plan sobre Drogas para Asturias: naturalez"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "apoyado": [
@@ -35599,6 +35605,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-23",
       "Artículo 23. Obligaciones del titular de la explotación"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
     ]
   ],
   "aparezca": [
@@ -40973,6 +40985,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-35",
+      "Artículo 35. Aportación de fondos privados al desarroll"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
     ]
   ],
   "apreciara": [
@@ -44233,6 +44257,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-15",
       "Artículo 15. La preservación del paisaje."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "aparejada": [
@@ -50813,6 +50843,36 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-140",
       "Artículo 140. Calificación previa."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-46",
+      "Artículo 46. Reincidencia y concurrencia de infraccione"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-13",
+      "Artículo 13. Normas generales sobre el seguimiento y co"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-14",
+      "Artículo 14. Control del objetivo de estabilidad en la "
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-15",
+      "Artículo 15. Control del objetivo de estabilidad en la "
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "aprecien": [
@@ -61685,6 +61745,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title8",
       "art-51",
       "Artículo 51. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "aprobatorio": [
@@ -80713,6 +80779,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-17",
       "Articulo 17. Modificación de la Ley de Cantabria 2/2007"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
     ]
   ],
   "aportara": [
@@ -86083,6 +86155,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-10",
       "Artículo 10. Declaraciones y comunicaciones oficiales d"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-17",
+      "Artículo 17. Aplicación forzosa de medidas correctoras."
     ]
   ],
   "aprovisionamiento": [
@@ -91273,6 +91351,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-45",
       "Artículo 45. Infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-48",
+      "Artículo 48. Documentación de la actuación inspectora."
     ]
   ],
   "aparentemente": [
@@ -91665,6 +91749,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de discriminación por razón de"
     ]
   ],
   "apatrida": [
@@ -92331,6 +92427,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-39",
       "Artículo 39. Resolución de discrepancias en los procedi"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "aparatado": [
@@ -95517,6 +95619,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos y procedimiento."
     ]
   ],
   "apreciaciones": [
@@ -96121,6 +96229,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-13",
       "Artículo 13. Revocación por caducidad de la Calificació"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "apreciare": [
@@ -99933,6 +100047,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-29",
       "Artículo 29. Ejecución del Plan Director de Promoción I"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "aportarlo": [
@@ -102465,6 +102585,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-25",
       "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-48",
+      "Artículo 48. Régimen de contratación pública."
     ]
   ],
   "aporofobia": [
@@ -105381,6 +105513,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "apoyarse": [
@@ -105797,6 +105935,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-112",
       "Artículo 112. Informe de la administración pública comp"
+    ],
+    [
+      "BOE-A-2013-2820",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "apeo": [
@@ -106907,6 +107051,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-14",
       "Artículo 14. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del profesorado."
     ]
   ],
   "apresamiento": [
@@ -114305,6 +114455,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-81",
       "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
     ]
   ],
   "aprendido": [
@@ -117619,6 +117781,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
     ]
   ],
   "aplazara": [
@@ -119727,6 +119895,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "aplanados": [
@@ -121823,6 +121997,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-156",
       "Artículo 156. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "apercibiendole": [
@@ -122129,6 +122309,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-26",
       "Artículo 26. Apuestas."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "apostantes": [
@@ -122443,6 +122629,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-6",
       "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "aplicador": [
@@ -124049,6 +124241,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Líneas generales de actuación dentro de la "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "apariencias": [
@@ -128411,6 +128609,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios rectores de los poderes público"
     ]
   ],
   "apacentar": [
@@ -128487,6 +128691,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-64",
       "Artículo 64. Proyectos de I+D liderados por el sector p"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-35",
+      "Artículo 35. Aportación de fondos privados al desarroll"
     ]
   ],
   "apeada": [

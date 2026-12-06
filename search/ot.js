@@ -15763,6 +15763,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-9",
+      "Artículo 9. Centros de apoyo a la docencia y la investi"
     ]
   ],
   "otorgaren": [

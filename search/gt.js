@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["gt"] = {
       "art-1",
       "Artículo 1. Hibernación de la instalación."
     ]
+  ],
+  "gtp": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la denominación y de los f"
+    ]
   ]
 };

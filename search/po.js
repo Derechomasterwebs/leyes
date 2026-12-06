@@ -32463,6 +32463,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
     ]
   ],
   "porcinos": [
@@ -36521,6 +36527,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "porcinas": [
@@ -42075,6 +42087,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-4",
+      "Artículo 4. Sistema gallego de investigación e innovaci"
     ]
   ],
   "positiva": [
@@ -43249,6 +43267,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-35",
       "Artículo 35. Centros y ámbitos de formación, fines y of"
+    ],
+    [
+      "BOE-A-2013-2819",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "porcentajes": [
@@ -49791,6 +49815,36 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-39",
       "Artículo 39. Educación para la salud."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-49",
+      "Artículo 49. Medidas de defensa y protección."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-6",
+      "Artículo 6. Elaboración del Plan estratégico de juventu"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "polizas": [
@@ -61195,6 +61249,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
     ]
   ],
   "positivas": [
@@ -78925,6 +78985,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "ponderados": [
@@ -81215,6 +81281,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title7",
       "art-54",
       "Artículo 54. De la mejora y conservación del hábitat."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-27",
+      "Artículo 27. Personal de las empresas autorizadas para "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "postor": [
@@ -82625,6 +82703,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-9",
+      "Artículo 9. Ajustes razonables."
     ]
   ],
   "ponencia": [
@@ -92205,6 +92289,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. Medidas de apoyo a la internacionalización"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-67",
+      "Artículo 67. Principios de calidad."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo educativo."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-25",
+      "Artículo 25. Simplificación administrativa para la crea"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-42",
+      "Artículo 42. Colaboración entre la Ertzaintza y las pol"
     ]
   ],
   "potencialmente": [
@@ -97631,6 +97739,30 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-61",
       "Artículo 61. Cooperación para el desarrollo profesional"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura de las universidades."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-9",
+      "Artículo 9. Centros de apoyo a la docencia y la investi"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación, modificación y supresión de cent"
     ]
   ],
   "polos": [
@@ -100625,6 +100757,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-23",
       "Artículo 23. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title6",
+      "art-72",
+      "Artículo 72. Estudios, innovación e investigaciones en "
     ]
   ],
   "potencialidades": [
@@ -101053,6 +101197,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-18",
       "Artículo 18. Planificación en materia de desarrollo rur"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-13",
+      "Artículo 13. Programas, ejes prioritarios, retos u otro"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos y Finalidad."
     ]
   ],
   "poseidos": [
@@ -102041,6 +102203,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-10",
       "Artículo 10. Respeto al secreto industrial y comercial."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
     ]
   ],
   "potenciados": [
@@ -103539,6 +103707,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-99",
       "Artículo 99. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización administrativa de explotación"
     ]
   ],
   "portamerica": [
@@ -106339,6 +106513,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-22",
       "Artículo 22. Secretaría General y Secretaría del Pleno "
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "poderse": [
@@ -109715,6 +109895,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-76",
+      "Artículo 76. Relaciones de cooperación."
     ]
   ],
   "pontificias": [
@@ -116633,6 +116819,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "poblacionales": [
@@ -119691,6 +119883,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-61",
+      "Artículo 61. Extinción de la Agencia de Protección de D"
     ]
   ],
   "postumos": [
@@ -120635,6 +120833,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-41",
+      "Artículo 41. Otras ayudas en el ámbito de la educación."
     ]
   ],
   "porteadora": [
@@ -126321,6 +126525,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "poseerlas": [
@@ -127769,6 +127985,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "podcast": [
@@ -127821,6 +128043,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-36",
       "Artículo 36. Formación permanente de padres y madres."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
     ]
   ],
   "polipropileno": [
@@ -131253,6 +131481,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-40",
       "Artículo 40. Dedicación del profesorado universitario."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-67",
+      "Artículo 67. Principios de calidad."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "polite": [
@@ -133397,6 +133637,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-27",
       "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
     ]
   ],
   "podios": [

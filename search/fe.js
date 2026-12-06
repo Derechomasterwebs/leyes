@@ -325,6 +325,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-32",
       "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "ferroviarias": [
@@ -4541,6 +4547,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Políticas de juego responsable."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-25",
+      "Artículo 25. Acciones informativas y de sensibilización"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-22",
+      "Artículo 22. Coeducación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-36",
+      "Artículo 36. Investigación en materia de violencia sobr"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-51",
+      "Artículo 51. Análisis y evaluación permanente."
     ]
   ],
   "fermentacion": [
@@ -17691,6 +17733,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-75",
       "Artículo 75. Cultura."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "fedatario": [
@@ -19237,6 +19285,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "fermentada": [
@@ -25071,6 +25125,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-29",
       "Artículo 29. Centro Memoria Democrática y Documentación"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "femenino": [
@@ -25859,6 +25919,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de la violencia sobre la mujer."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual hacia la mujer y acoso por ra"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-42",
+      "Artículo 42. Detección y asistencia."
     ]
   ],
   "fehacientes": [
@@ -26583,6 +26661,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "ferreas": [
@@ -32193,6 +32277,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "fechando": [
@@ -34861,6 +34957,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-17",
       "Artículo 17. Agrupaciones de Arquitectos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de inscripción de las federa"
     ]
   ],
   "fesabid": [
@@ -35107,6 +35209,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-51",
       "Artículo 51. Asunción por la Generalitat de la carga de"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-17",
+      "Artículo 17. Ferrocarrils de la Generalitat Valenciana "
     ]
   ],
   "fertilicen": [
@@ -36693,6 +36801,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "feriantes": [
@@ -36761,6 +36881,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "feminidad": [

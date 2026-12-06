@@ -6957,6 +6957,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-22",
       "Artículo 22. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-19",
+      "Artículo 19. Solicitud."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-41",
+      "Artículo 41. Faltas graves."
     ]
   ],
   "jefa": [

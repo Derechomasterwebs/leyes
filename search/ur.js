@@ -12641,6 +12641,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title8",
       "art-23",
       "Artículo 23. Composición del Consejo Extremeño para la "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "url": [
@@ -16451,6 +16457,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-9",
       "Artículo 9. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a espacios tecnológi"
     ]
   ],
   "urbanizables": [

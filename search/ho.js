@@ -2225,6 +2225,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Material para la práctica de juego y apues"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de las máquinas de juego o disp"
     ]
   ],
   "homologacion": [
@@ -8461,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-31",
       "Artículo 31. Documento acreditativo."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-37",
+      "Artículo 37. Reclamaciones."
     ]
   ],
   "homogeneidad": [
@@ -18373,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "hospitalizados": [
@@ -21955,6 +21973,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-98",
       "Artículo 98. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-11",
+      "Artículo 11. Coordinación."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "hoteles": [
@@ -22563,6 +22593,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "hostales": [
@@ -23919,6 +23955,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "hogares": [
@@ -30693,6 +30735,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "homologada": [
@@ -33171,6 +33219,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-10",
       "Artículo 10. Criterios y prioridades para la ejecución "
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-9",
+      "Artículo 9. La Comisión Asesora."
     ]
   ],
   "horquilla": [
@@ -39571,6 +39625,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-10",
       "Artículo 10. Material para la práctica de juego y apues"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "homologarse": [
@@ -41471,6 +41531,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "hostiles": [
@@ -47919,6 +47985,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-55",
       "Artículo 55. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad y reparación de daños."
     ]
   ],
   "holgadamente": [

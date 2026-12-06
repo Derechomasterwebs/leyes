@@ -18385,6 +18385,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "heladas": [
@@ -22401,6 +22407,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-47",
       "Artículo 47. Información sobre precios."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "heterosexual": [
@@ -24277,6 +24289,14 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-32",
       "Artículo 32. Garantía de disponibilidad de determinados"
+    ]
+  ],
+  "hematomas": [
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ]
 };

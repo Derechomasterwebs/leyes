@@ -13033,6 +13033,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "criticos": [
@@ -13761,6 +13773,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-26",
       "Artículo 26. Investigación en cuidados paliativos"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas de cooperación y coordinación."
     ]
   ],
   "creadas": [
@@ -29417,6 +29435,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-62",
+      "Artículo 62. Emergencias derivadas de actuaciones crimi"
     ]
   ],
   "crucen": [
@@ -30035,6 +30059,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title11",
       "art-150",
       "Artículo 150. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-5",
+      "Artículo 5. Extinción de la unión de hecho y cancelació"
     ]
   ],
   "credenciales": [
@@ -30565,6 +30595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-37",
       "Artículo 37. El Estatuto del Inspector de Artesanía."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-62",
+      "Artículo 62. Facultades de inspección."
     ]
   ],
   "creaciones": [
@@ -30933,6 +30969,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-10",
+      "Artículo 10. Difusión del patrimonio lingüístico aragon"
     ]
   ],
   "creibles": [
@@ -34191,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-15",
       "Artículo 15. Garantía de la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
     ]
   ],
   "criaderos": [
@@ -37139,6 +37187,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Educación para la salud."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "crece": [
@@ -38221,6 +38275,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-44",
       "Artículo 44. De las autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "criminalizacion": [
@@ -40415,6 +40475,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Las áreas funcionales estratégicas."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
     ]
   ],
   "cronico": [
@@ -41019,6 +41091,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-17",
       "Artículo 17. Planes de accesibilidad."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-20",
+      "Artículo 20. El Plan Estratégico del Trabajo Autónomo."
     ]
   ],
   "creador": [
@@ -43213,6 +43291,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-65",
       "Artículo 65. Principios éticos."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-9",
+      "Artículo 9. La Comisión Asesora."
     ]
   ],
   "cromatografico": [
@@ -45073,6 +45157,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. Promoción, prevención, protección y apoyo a"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "crustacea": [
@@ -45829,6 +45919,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "criptologia": [
@@ -46925,6 +47021,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
     ]
   ],
   "cromatica": [
@@ -47503,6 +47605,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción de infraestructuras de telecomuni"
     ]
   ],
   "creciendo": [
@@ -47707,6 +47815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "creaf": [

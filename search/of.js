@@ -4431,6 +4431,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-19",
       "Artículo 19. Centros colaboradores."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "ofrecer": [
@@ -13707,6 +13719,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-33",
       "Artículo 33. Ventas en rebajas."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "ofrecerse": [
@@ -14291,6 +14309,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-70",
       "Artículo 70. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-42",
+      "Artículo 42. Ámbito de actuación."
     ]
   ],
   "ofertadas": [
@@ -16325,6 +16349,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Oferta integrada de formación profesional."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-28",
+      "Artículo 28. Enseñanzas."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-24",
+      "Artículo 24. Enseñanzas de formación profesional."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "ofrecido": [
@@ -21915,6 +21957,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-27",
       "Artículo 27. El Plan Director de Promoción Industrial d"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de protección."
     ]
   ],
   "ofreceran": [
@@ -22751,6 +22799,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-9",
       "Artículo 9. Medios de acceso a la información."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-7",
+      "Artículo 7. Reagrupación familiar."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-27",
+      "Artículo 27. Reutilización de la información administra"
     ]
   ],
   "ofreciera": [
@@ -25045,6 +25105,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-23",
       "Artículo 23. Bases y programas mínimos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-10",
+      "Artículo 10. Oferta de plazas y acceso de estudiantes."
     ]
   ],
   "ofendido": [
@@ -25323,6 +25389,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-116",
       "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
     ]
   ],
   "ofensivas": [
@@ -25451,6 +25523,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del profesorado."
     ]
   ],
   "ofertarse": [
@@ -26487,6 +26565,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-33",
       "Artículo 33. Artesanía y docencia."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización."
     ]
   ],
   "ofimaticos": [
@@ -27285,6 +27369,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-14",
       "Artículo 14. Programas de desarrollo de las actividades"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "ofreciese": [
@@ -28065,6 +28155,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-28",
       "Artículo 28. Coordinación de ayudas públicas."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "ofrecerla": [
@@ -29105,6 +29201,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual hacia la mujer y acoso por ra"
     ]
   ],
   "off": [
@@ -29191,6 +29299,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a espacios tecnológi"
     ]
   ],
   "ofertantes": [
@@ -30547,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-13",
       "Artículo 13. Fomento de la actividad físico-deportiva l"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "ofensor": [
@@ -30617,6 +30737,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-135",
       "Artículo 135. Sanciones accesorias y consecuencias."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "oficioso": [
@@ -31271,6 +31397,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-167",
       "Artículo 167. Actuaciones posteriores a la ejecución de"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitudes imprecisas."
     ]
   ],
   "ofertarle": [
@@ -31371,6 +31503,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ]
+  ],
+  "ofertarles": [
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-34",
+      "Artículo 34. Medidas de las Administraciones Públicas."
     ]
   ]
 };

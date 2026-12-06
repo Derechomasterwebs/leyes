@@ -21197,6 +21197,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-35",
       "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "afloren": [
@@ -22143,6 +22149,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-44",
       "Artículo 44. Inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos básicos del consumidor."
     ]
   ],
   "afectividad": [
@@ -23809,6 +23821,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 17/1997, de"
     ]
   ],
   "afirmada": [
@@ -26633,6 +26651,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
     ]
   ],
   "aforos": [
@@ -28413,6 +28437,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-17",
+      "Artículo 17. Aplicación forzosa de medidas correctoras."
     ]
   ],
   "afirmativas": [
@@ -29651,6 +29681,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-120",
       "Artículo 120. Renuncia."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "afianzar": [
@@ -31777,6 +31813,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "aflore": [
@@ -33329,6 +33371,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title13",
       "art-90",
       "Artículo 90. Contenido del régimen especial de comercia"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-13",
+      "Artículo 13. Integración con otros instrumentos de plan"
     ]
   ],
   "afiliaran": [

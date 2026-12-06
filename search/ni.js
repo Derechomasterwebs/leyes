@@ -12383,6 +12383,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-54",
       "Artículo 54. Régimen económico."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución."
     ]
   ],
   "niepi": [

@@ -16041,6 +16041,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Planificación del hecho emigratorio."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-25",
+      "Artículo 25. Acciones informativas y de sensibilización"
     ]
   ],
   "migratoria": [
@@ -38573,6 +38579,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-25",
       "Artículo 25. Reglamento de Organización y Funcionamient"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-52",
+      "Artículo 52. Informes."
     ]
   ],
   "misiones": [
@@ -41571,6 +41583,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesión de Entrenador o Entrenadora."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-16",
+      "Artículo 16. Oficina de iniciativas ciudadanas para la "
     ]
   ],
   "ministras": [
@@ -45025,6 +45043,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minimizacion": [
@@ -51559,6 +51589,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "minimice": [
@@ -52537,6 +52573,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-123",
       "Artículo 123. Principios orientadores."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones generales para la instalación "
     ]
   ],
   "minimizados": [
@@ -56573,6 +56615,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "midan": [
@@ -56641,6 +56689,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-42",
       "Artículo 42. Limitación del uso de materiales orgánicos"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-6",
+      "Artículo 6. Programación."
     ]
   ],
   "microeconomicos": [
@@ -56941,6 +56995,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13. Normas específicas sobre transferencias de"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
     ]
   ],
   "midad": [
@@ -58299,6 +58359,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Comisiones Provinciales de Colaboración de"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title4",
+      "art-32",
+      "Artículo 32. Órgano autonómico de coordinación y partic"
     ]
   ],
   "minos": [
@@ -58915,6 +58987,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. Fijación de la carga contaminante."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
     ]
   ],
   "minuciosa": [
@@ -61133,6 +61211,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. El Sistema Universitario Valenciano."
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "milagros": [
@@ -64063,6 +64147,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-43",
       "Artículo 43. Erradicación de prejuicios en los centros "
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-7",
+      "Artículo 7. Juventud y educación."
     ]
   ],
   "mios": [
@@ -65185,6 +65275,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas activas de fomento del empleo aut"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "militen": [
@@ -65405,6 +65513,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-92",
       "Artículo 92. Cargas y gravámenes."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-11",
+      "Artículo 11. Del lenguaje."
     ]
   ],
   "miseria": [

@@ -19801,6 +19801,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-148",
       "Artículo 148. Equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2012-13583",
+      "title1",
+      "art-4",
+      "Artículo 4. Base imponible."
     ]
   ],
   "autonomo": [
@@ -22489,6 +22495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimientos de elaboración de disposici"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "autoempleo": [
@@ -37159,6 +37171,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-46",
       "Artículo 46. Aulas del río."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-40",
+      "Artículo 40. Situaciones de violencia sobre la mujer en"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "audiovisuales": [
@@ -38669,6 +38711,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-22",
       "Artículo 22. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y reconocimiento."
     ]
   ],
   "automaticas": [
@@ -39181,6 +39235,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "auxiliar": [
@@ -41167,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-53",
       "Artículo 53. Otros permisos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 19/1998, de"
     ]
   ],
   "automatizados": [
@@ -41877,6 +41943,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspección médica del personal del sector p"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-45",
+      "Artículo 45. Centro de Elaboración de Datos de la Polic"
     ]
   ],
   "automaticamente": [
@@ -56543,6 +56621,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-14",
       "Artículo 14. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2012-14247",
+      "title1",
+      "art-6",
+      "Artículo 6. Regla de gasto."
     ]
   ],
   "auditores": [
@@ -61429,6 +61513,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-35",
       "Artículo 35. Condiciones de accesibilidad en la socieda"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-62",
+      "Artículo 62. Medios audiovisuales."
     ]
   ],
   "autoliquidaciones": [
@@ -62455,6 +62545,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicaciones comerciales y publicidad."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "autotaxis": [
@@ -63391,6 +63487,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title2",
+      "art-7",
+      "Artículo 7. Fondo de Contingencia."
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del profesorado."
     ]
   ],
   "autorizarla": [
@@ -68327,6 +68435,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-22",
       "Artículo 22. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "autorizare": [
@@ -68859,6 +68973,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "autoctona": [
@@ -71915,6 +72041,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-33",
       "Artículo 33. Desarrollo de la evaluación de la calidad "
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-17",
+      "Artículo 17. Evaluación de la calidad."
     ]
   ],
   "autosuficiencia": [
@@ -72675,6 +72807,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-11",
       "Artículo 11. La administración electrónica."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-8",
+      "Artículo 8. Planificación y coordinación."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "autofinanciacion": [
@@ -72809,6 +72953,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-85",
       "Artículo 85. Constitución de federaciones deportivas."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación, modificación y supresión de cent"
     ]
   ],
   "auditivas": [
@@ -75469,6 +75619,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-30",
       "Artículo 30. Liquidación."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "aumentarse": [
@@ -75741,6 +75897,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la cuantía de la Renta Ext"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "automaticidad": [
@@ -76123,6 +76285,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-26",
       "Artículo 26. GITPA."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
     ]
   ],
   "autorizarlas": [
@@ -79111,6 +79279,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "autoseguimiento": [
@@ -84165,6 +84339,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "autoinmunes": [
@@ -84479,6 +84659,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-12",
       "Artículo 12. Medidas de acción positiva en la comunicac"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "autosuficiente": [
@@ -89661,6 +89853,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "autocuidado": [
@@ -90385,6 +90583,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-61",
+      "Artículo 61. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "automovilistas": [
@@ -91235,6 +91445,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Autorización de usos provisionales."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-9",
+      "Artículo 9. Usos que favorecen el desarrollo rural sost"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "autentificacion": [
@@ -94511,6 +94733,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-32",
       "Artículo 32. Evaluación de la calidad de los servicios "
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-17",
+      "Artículo 17. Evaluación de la calidad."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-29",
+      "Artículo 29. Naturaleza y funciones."
     ]
   ],
   "auspiciados": [
@@ -96047,6 +96281,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-16",
       "Artículo 16. Tasa por levantamiento de acta de no inici"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "auge": [
@@ -97653,6 +97893,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-39",
       "Artículo 39. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-68",
+      "Artículo 68. Viviendas tuteladas."
     ]
   ],
   "autonimo": [
@@ -97769,6 +98015,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-49",
       "Artículo 49. Medios de transporte público."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "autodesarrollo": [
@@ -98233,6 +98485,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Clasificación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-42",
+      "Artículo 42. Ámbito de actuación."
     ]
   ],
   "autobomba": [
@@ -99029,6 +99287,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "aumentacion": [
@@ -99209,6 +99473,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-20",
       "Artículo 20. Régimen excepcional de no devolución de ay"
+    ]
+  ],
+  "audiovision": [
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
     ]
   ]
 };

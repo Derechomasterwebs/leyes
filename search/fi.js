@@ -53231,6 +53231,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-40",
       "Artículo 40. Acta de la asamblea general."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "fijo": [
@@ -66847,6 +66853,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-11",
       "Artículo 11. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo a la financiación pública"
     ]
   ],
   "firmante": [
@@ -69965,6 +69977,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-77",
       "Artículo 77. Imposición."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-14",
+      "Artículo 14. Fundación de la Comunitat Valenciana La Ll"
     ]
   ],
   "firmara": [
@@ -71979,6 +71997,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-47",
       "Artículo 47. Fiscalidad."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-46",
+      "Artículo 46. Fiscalidad."
     ]
   ],
   "figuras": [
@@ -77443,6 +77467,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de las máquinas de juego o disp"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "finalizados": [
@@ -86825,6 +86861,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-53",
+      "Artículo 53. Composición."
     ]
   ],
   "figurado": [
@@ -96721,6 +96763,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-50",
       "Artículo 50. Dirección de la cooperativa."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "ficticios": [
@@ -98201,6 +98249,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13950",
+      "title1",
+      "art-1",
+      "Artículo 1. Prolongación de la permanencia en el servic"
     ]
   ],
   "fijase": [
@@ -98991,6 +99045,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-29",
       "Artículo 29. Caracterización y delimitación de la compe"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-35",
+      "Artículo 35. Aportación de fondos privados al desarroll"
     ]
   ],
   "figueres": [
@@ -105345,6 +105405,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-26",
       "Artículo 26. Modificación de la Ley 5/2012, de 7 de jun"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-35",
+      "Artículo 35. Aportación de fondos privados al desarroll"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title3",
+      "art-9",
+      "Artículo 9. Fondo de Reserva para Deuda."
+    ],
+    [
+      "BOE-A-2012-14247",
+      "title1",
+      "art-6",
+      "Artículo 6. Regla de gasto."
     ]
   ],
   "fisionables": [
@@ -115547,6 +115625,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
     ]
   ],
   "fitopatologias": [
@@ -117907,6 +117991,22 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-8",
       "Artículo 8. Índice de documentación de entrega precepti"
+    ]
+  ],
+  "fisabio": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro Superior de Investigación en Salud "
+    ]
+  ],
+  "fida": [
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-19",
+      "Artículo 19. Racionalización de entes públicos y otros "
     ]
   ]
 };

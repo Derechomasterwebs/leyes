@@ -120,5 +120,13 @@ window.BOE_SEARCH_SHARDS["cy"] = {
       "art-9",
       "Artículo 9. El Consejo Consultivo de la Autoridad Vasca"
     ]
+  ],
+  "cyl": [
+    [
+      "BOE-A-2013-5998",
+      "title5",
+      "art-65",
+      "Artículo 65. Participación en la iniciativa social."
+    ]
   ]
 };

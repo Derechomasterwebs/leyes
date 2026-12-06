@@ -49883,6 +49883,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-28",
       "Artículo 28. Salud y seguridad en el trabajo."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-30",
+      "Artículo 30. Salud y seguridad en el trabajo."
     ]
   ],
   "secundarias": [
@@ -53883,6 +53889,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Centros y ámbitos de formación, fines y of"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "sexta": [
@@ -60029,6 +60041,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación del Decreto 74/2011, de 20 de "
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-25",
+      "Artículo 25. Jornada laboral."
     ]
   ],
   "semestral": [
@@ -68375,6 +68393,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-15",
       "Artículo 15. Tasa para el levantamiento de acta o infor"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-11",
+      "Artículo 11. Producto seguro."
     ]
   ],
   "secretos": [
@@ -86441,6 +86465,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-7",
       "Artículo 7. Inspección y control."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-24",
+      "Artículo 24. Suspensión y revocación de la adscripción."
     ]
   ],
   "servido": [
@@ -99199,6 +99229,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-42",
+      "Artículo 42. Detección y asistencia."
     ]
   ],
   "senalaran": [
@@ -108901,6 +108937,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Publicidad de la adopción o aprobación del"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
     ]
   ],
   "seleccionara": [
@@ -111747,6 +111789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "seleccionadas": [
@@ -118087,6 +118135,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "semovientes": [
@@ -119237,6 +119297,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-27",
       "Artículo 27. Formalización del acceso a la información "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "separador": [
@@ -119829,6 +119895,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización del acceso y costes."
     ]
   ],
   "selladas": [
@@ -119951,6 +120029,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por prestación de servicios relaciona"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-27",
+      "Artículo 27. Obligación formal de los empresarios dedic"
     ]
   ],
   "semestrales": [
@@ -121821,6 +121905,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre contratos y convenios."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-9",
+      "Artículo 9. Concesión de servicios."
     ]
   ],
   "seminaristas": [
@@ -127869,6 +127959,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-50",
       "Artículo 50. Limitaciones sobre la actividad de juego."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "semejante": [
@@ -129581,6 +129677,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-10",
       "Artículo 10. Aplicación de las posibles diferencias ent"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de neutralidad e interoperabilida"
     ]
   ],
   "selvicultura": [
@@ -131425,6 +131527,36 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-22",
+      "Artículo 22. Coeducación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-28",
+      "Artículo 28. Del principio de igualdad en el sistema ed"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-7",
+      "Artículo 7. Juventud y educación."
     ]
   ],
   "selecciones": [
@@ -132141,6 +132273,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-11",
+      "Artículo 11. Juventud, salud y deporte."
     ]
   ],
   "seroestatus": [
@@ -132409,6 +132547,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. Atención a personas intersexuales."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "sendas": [
@@ -133189,6 +133333,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
     ]
   ],
   "sepa": [
@@ -137347,6 +137497,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "separen": [
@@ -141111,6 +141267,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-74",
       "Artículo 74. Limitación del derecho en función de la cl"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-9",
+      "Artículo 9. Usos que favorecen el desarrollo rural sost"
     ]
   ],
   "sectorizados": [
@@ -142663,6 +142825,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo a la financiación pública"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ],
   "seleccionador": [
@@ -144055,6 +144229,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "seriado": [
@@ -145331,6 +145517,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Líneas vertebradoras."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "sentada": [
@@ -145611,6 +145803,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-92",
       "Artículo 92. Límite del gasto no financiero."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-16",
+      "Artículo 16. Control del objetivo de estabilidad tras l"
     ]
   ],
   "sepi": [
@@ -146033,6 +146231,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-30",
       "Artículo 30. Evaluación externa de políticas públicas."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito material."
     ]
   ],
   "semiperiodos": [
@@ -148853,6 +149057,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
     ]
   ],
   "semirremolque": [
@@ -155445,6 +155655,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Carrera profesional del personal funcionari"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-8",
+      "Artículo 8. Retribuciones del profesorado de la enseñan"
     ]
   ],
   "segre": [
@@ -159791,6 +160007,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-32",
+      "Artículo 32. Publicación, difusión y acceso a publicaci"
     ]
   ],
   "serial": [
@@ -163533,6 +163755,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
     ]
   ],
   "secale": [
@@ -166109,6 +166337,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-32",
       "Artículo 32. Pluralismo democrático y derecho de acceso"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-62",
+      "Artículo 62. Medios audiovisuales."
     ]
   ],
   "sexualizacion": [
@@ -167035,6 +167269,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-24",
       "Artículo 24. Procesos de presupuestos participativos de"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-38",
+      "Artículo 38. De la cooperación internacional."
     ]
   ],
   "separandolo": [
@@ -167929,6 +168169,22 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-5",
       "Artículo 5. Modificación del Decreto 74/2011, de 20 de "
+    ]
+  ],
+  "sepiva": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguridad y Promoción Industrial Valencian"
+    ]
+  ],
+  "sergas": [
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ]
 };

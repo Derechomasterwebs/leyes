@@ -16215,6 +16215,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-41",
       "Artículo 41. Promoción interna."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-25",
+      "Artículo 25. Jornada laboral."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/2011, de 28 de di"
     ]
   ],
   "legitimada": [
@@ -26111,6 +26123,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-24",
       "Artículo 24. Plazos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-20",
+      "Artículo 20. Reserva de actividad y de denominación."
     ]
   ],
   "legislador": [
@@ -33093,6 +33111,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito competencial."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "leve": [
@@ -37287,6 +37311,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-16",
+      "Artículo 16. Culminación del proceso de ejecución de la"
     ]
   ],
   "leyendas": [
@@ -39171,6 +39201,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-36",
+      "Artículo 36. De las situaciones de unión legalizadas."
     ]
   ],
   "levantaran": [
@@ -44031,6 +44067,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-58",
       "Artículo 58. Comunicación de datos personales a la dire"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y reconocimiento."
     ]
   ],
   "lesionen": [
@@ -47351,6 +47399,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-119",
       "Artículo 119. Condiciones para la práctica de los asien"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-38",
+      "Artículo 38. Derecho a la realización de pactos de conv"
     ]
   ],
   "leerse": [
@@ -48217,6 +48271,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-38",
       "Artículo 38. Actas de la inspección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-57",
+      "Artículo 57. Quebrantamiento de las medidas cautelares."
     ]
   ],
   "legatarios": [
@@ -49573,6 +49633,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "lechos": [
@@ -55175,6 +55247,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "lenosas": [
@@ -55605,6 +55683,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "lenguajes": [
@@ -57277,6 +57361,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-58",
+      "Artículo 58. De la secretaría del Consejo."
     ]
   ],
   "leader": [
@@ -59321,6 +59411,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-51",
       "Artículo 51. Apartamiento y preterición de legitimarios"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
     ]
   ],
   "letristas": [
@@ -60907,6 +61003,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-48",
+      "Artículo 48. Fomento de la participación juvenil."
     ]
   ],
   "legitimando": [
@@ -63707,6 +63809,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "leguminosa": [
@@ -65087,6 +65195,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Igualdad de acceso de los ciudadanos a los"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y al patrimonio cultur"
     ]
   ],
   "leonesa": [
@@ -65173,6 +65293,72 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-51",
       "Artículo 51. Uso de la caña y elementos auxiliares."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-5",
+      "Artículo 5. Integración en la sociedad castellana y leo"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-6",
+      "Artículo 6. Compromiso de integración ciudadana."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso y permanencia en la escolarización o"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-12",
+      "Artículo 12. Convivencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-17",
+      "Artículo 17. Atención a jóvenes inmigrantes."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades deportivas y turísticas."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-25",
+      "Artículo 25. Acciones informativas y de sensibilización"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de sensibilización, promoción y fo"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas de promoción de la autonomía perso"
     ]
   ],
   "lesionare": [
@@ -65775,6 +65961,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-206",
       "Artículo 206. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "legitimarlos": [
@@ -66287,6 +66479,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-67",
       "Artículo 67. Supuestos de adopción."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-54",
+      "Artículo 54. Adopción."
     ]
   ],
   "lesbofeministas": [
@@ -66953,6 +67151,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-32",
       "Artículo 32. Órgano competente para la incoación y reso"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-4",
+      "Artículo 4. Autoridades públicas en materia de segurida"
     ]
   ],
   "legem": [

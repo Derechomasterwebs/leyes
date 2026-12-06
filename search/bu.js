@@ -8057,6 +8057,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-30",
       "Artículo 30. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-33",
+      "Artículo 33. Visibilidad internacional de la investigac"
     ]
   ],
   "buscador": [
@@ -11981,6 +12005,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-12",
+      "Artículo 12. Convivencia en el ámbito educativo."
     ]
   ],
   "buscaran": [
@@ -12169,6 +12205,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-16",
+      "Artículo 16. Límites al derecho de acceso a la informac"
     ]
   ],
   "burunduky": [
@@ -13985,6 +14027,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-90",
       "Artículo 90. Lugares geológicos o paleontológicos de in"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-6",
+      "Artículo 6. Elaboración del Plan estratégico de juventu"
     ]
   ],
   "buzon": [

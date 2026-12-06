@@ -55,6 +55,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a espacios tecnológi"
     ]
   ],
   "spreader": [

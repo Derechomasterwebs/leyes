@@ -5895,6 +5895,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-28",
       "Artículo 28. Consulta a los Comités de Ética Asistencia"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-67",
+      "Artículo 67. Principios de calidad."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-23",
+      "Artículo 23. Los comités de la ética de la investigació"
     ]
   ],
   "etnologico": [
@@ -11819,6 +11831,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "etnica": [
@@ -12049,6 +12067,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios para la valoración de la situació"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "etnicidad": [
@@ -13405,6 +13429,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "etnicos": [
@@ -15591,6 +15627,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "etilica": [

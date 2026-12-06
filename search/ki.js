@@ -3465,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-4",
       "Artículo 4. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "kilotoneladas": [

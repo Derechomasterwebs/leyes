@@ -35711,6 +35711,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-82",
       "Artículo 82. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "perjuicios": [
@@ -51293,6 +51305,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-68",
       "Artículo 68. Acceso a las acciones formativas dirigidas"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-22",
+      "Artículo 22. Coordinación entre los ámbitos educativo, "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas del sector público."
     ]
   ],
   "periodicidad": [
@@ -55189,6 +55213,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "perfectamente": [
@@ -55977,6 +56007,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "pequenas": [
@@ -63567,6 +63603,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de la juventud."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
     ]
   ],
   "persiguen": [
@@ -64301,6 +64343,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "permitiendose": [
@@ -64777,6 +64837,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "persigue": [
@@ -65487,6 +65553,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title9",
       "art-122",
       "Artículo 122. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones de la inspección."
     ]
   ],
   "permanentes": [
@@ -81459,6 +81537,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-151",
       "Artículo 151. Financiación de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-42",
+      "Artículo 42. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-54",
+      "Artículo 54. Estructura organizativa."
     ]
   ],
   "percibida": [
@@ -94211,6 +94301,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-141",
       "Artículo 141. Normas complementarias y supletorias."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-58",
+      "Artículo 58. Personación de la Generalitat."
     ]
   ],
   "pertenecen": [
@@ -101865,6 +101961,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-17",
+      "Artículo 17. Ferrocarrils de la Generalitat Valenciana "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "percibe": [
@@ -102515,6 +102629,30 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción de retribuciones."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-9",
+      "Artículo 9. Retribuciones del personal del Servicio And"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificación del módulo económico para la "
     ]
   ],
   "perseguiran": [
@@ -103505,6 +103643,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-9",
       "Artículo 9. El Pleno."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-59",
+      "Artículo 59. Estatuto jurídico de los miembros del Cons"
     ]
   ],
   "permanecen": [
@@ -110415,6 +110559,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención temprana."
     ]
   ],
   "penitenciarios": [
@@ -113847,6 +113997,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. El principio de solidaridad y la función so"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-39",
+      "Artículo 39. Régimen disciplinario del personal funcion"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "percibiran": [
@@ -123445,6 +123613,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title5",
+      "art-23",
+      "Artículo 23. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso parcial."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios comunes."
     ]
   ],
   "perjudiquen": [
@@ -127789,6 +127975,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "permitidos": [
@@ -132999,6 +133197,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-7",
+      "Artículo 7. Medidas de calidad."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-12",
+      "Artículo 12. Principio de sostenibilidad ambiental."
     ]
   ],
   "perfeccion": [
@@ -133319,6 +133529,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-27",
       "Artículo 27. Mandatario o mandataria."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación y calidad."
     ]
   ],
   "perfeccionaran": [
@@ -133647,6 +133863,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-32",
       "Artículo 32. Criterios generales."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos."
     ]
   ],
   "penultimo": [
@@ -140497,6 +140719,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "personandose": [
@@ -141491,6 +141719,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-23",
       "Artículo 23. Asunciones de gastos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "perforacion": [
@@ -142225,6 +142459,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección y cesión de datos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
     ]
   ],
   "petroleos": [
@@ -147679,6 +147919,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-57",
       "Artículo 57. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos."
     ]
   ],
   "persisten": [
@@ -151605,6 +151851,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-21",
       "Artículo 21. Concesión de la autorización."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la aprobación de los Pr"
     ]
   ],
   "perturbados": [
@@ -152863,6 +153115,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-5",
       "Artículo 5. Convenio regulador."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "perturbaren": [
@@ -156157,6 +156421,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-42",
       "Artículo 42. Tácticas operativas y movilización de recu"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-8",
+      "Artículo 8. Personal de empresa."
     ]
   ],
   "perderan": [
@@ -157653,6 +157929,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-27",
+      "Artículo 27. Reutilización de la información administra"
     ]
   ],
   "permutas": [
@@ -163991,6 +164279,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-34",
       "Artículo 34. Expropiación forzosa."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "pecuniario": [
@@ -167361,6 +167661,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración."
     ]
   ],
   "percibiera": [
@@ -170437,6 +170767,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-34",
       "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-43",
+      "Artículo 43. Estatuto del Inspector de Consumo."
     ]
   ],
   "periferico": [
@@ -174179,6 +174515,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-18",
       "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
     ]
   ],
   "penosa": [
@@ -176859,6 +177201,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-31",
       "Artículo 31. Base imponible."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "peajes": [
@@ -184041,6 +184389,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-82",
       "Artículo 82. Ayudas para las zonas de influencia socioe"
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos del profesorado."
     ]
   ],
   "pedagogicos": [
@@ -184915,6 +185269,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "personalizacion": [
@@ -185163,6 +185523,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-17",
       "Artículo 17. Información sobre contratos y convenios."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
     ]
   ],
   "permitirle": [
@@ -186225,6 +186591,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-14",
       "Artículo 14. Instrucción del procedimiento."
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title3",
+      "art-10",
+      "Artículo 10. Responsabilidad y reparación de daños."
     ]
   ],
   "perfecto": [
@@ -186671,6 +187043,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "peritacion": [
@@ -188839,6 +189217,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "perpetrarlas": [
@@ -189459,6 +189843,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-30",
       "Artículo 30. Personas interesadas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-47",
+      "Artículo 47. Citaciones y requerimientos."
     ]
   ],
   "pedimentos": [
@@ -189585,6 +189975,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-38",
       "Artículo 38. Entornos sanos, seguros y sostenibles."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-20",
+      "Artículo 20. Concepto y efectos."
     ]
   ],
   "pescado": [
@@ -191161,6 +191557,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-59",
       "Artículo 59. Funciones de los equipos."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la extensión de la cobertura fin"
     ]
   ],
   "pecuniarios": [
@@ -194909,6 +195311,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-7",
+      "Artículo 7. Retribuciones del personal funcionario, eve"
     ]
   ],
   "penadas": [
@@ -195567,6 +195975,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-48",
       "Artículo 48. Composición."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-77",
+      "Artículo 77. Composición del consejo social."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-83",
+      "Artículo 83. Órganos unipersonales."
     ]
   ],
   "pelagicas": [
@@ -197369,6 +197789,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-19",
+      "Artículo 19. Fines."
     ]
   ],
   "pecuniariamente": [
@@ -199505,6 +199931,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la Ley 1/2006, de 23 de mar"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "perteneciese": [
@@ -203027,6 +203459,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "perigeo": [
@@ -206605,6 +207043,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Gestión de la accesibilidad universal y des"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "percate": [
@@ -207551,6 +207995,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-11",
       "Artículo 11. Formación, empleo y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-9",
+      "Artículo 9. Juventud, creatividad y espíritu emprendedo"
     ]
   ],
   "peleteras": [
@@ -207981,6 +208431,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-40",
       "Artículo 40. Las actuaciones inspectoras y su formaliza"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-47",
+      "Artículo 47. Citaciones y requerimientos."
     ]
   ],
   "penetraran": [
@@ -208927,6 +209383,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-59",
       "Artículo 59. La promoción y protección del deporte de l"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "perseguirla": [
@@ -215019,6 +215481,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "percibiesen": [
@@ -215051,6 +215519,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-20",
       "Artículo 20. Anticipos de las subvenciones para gastos "
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "pesara": [
@@ -217679,6 +218153,22 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-7",
       "Artículo 7. Las áreas funcionales."
+    ]
+  ],
+  "peyorativas": [
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
+    ]
+  ],
+  "permisivos": [
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-23",
+      "Artículo 23. Currículos educativos."
     ]
   ]
 };

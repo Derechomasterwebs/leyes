@@ -17529,6 +17529,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-36",
       "Artículo 36. Planes Técnicos de Gestión de Cuenca."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-45",
+      "Artículo 45. La seguridad en la tramitación de los proc"
     ]
   ],
   "alimenticias": [
@@ -24609,6 +24621,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-43",
       "Artículo 43. Disposiciones comunes."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-16",
+      "Artículo 16. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "alegado": [
@@ -31155,6 +31179,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "alertas": [
@@ -38985,6 +39015,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "almacenaran": [
@@ -43221,6 +43257,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-26",
       "Artículo 26. Información de la planificación y programa"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de seguridad."
     ]
   ],
   "alijen": [
@@ -47975,6 +48017,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Compatibilidad con cargos electivos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-48",
+      "Artículo 48. Convenios de colaboración."
     ]
   ],
   "alcalde": [
@@ -58481,6 +58529,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-5",
+      "Artículo 5. Departamento competente en seguridad públic"
     ]
   ],
   "alimentario": [
@@ -64535,6 +64589,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-50",
       "Artículo 50. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "alcohol": [
@@ -86127,6 +86199,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-22",
       "Artículo 22. Impulso del reconocimiento del tercer sect"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios generales."
     ]
   ],
   "alveo": [
@@ -87823,6 +87901,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-32",
       "Artículo 32. Limitaciones a la entrada y permanencia en"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-57",
+      "Artículo 57. Comisión Mixta de Coordinación de la Segur"
     ]
   ],
   "aludidas": [
@@ -88143,6 +88227,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-77",
       "Artículo 77. Actividades autorizables."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
     ]
   ],
   "alzadas": [
@@ -89443,6 +89533,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-58",
       "Artículo 58. Juventud."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-28",
+      "Artículo 28. La Red de Albergues Juveniles de Galicia."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "aljibes": [
@@ -90615,6 +90729,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Publicidad en materia de bebidas alcohólic"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "alquitranes": [
@@ -93201,6 +93321,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición, objetivos y naturaleza jurídica"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligación de comunicación de accidentes."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "albergar": [
@@ -95073,6 +95205,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-18",
+      "Artículo 18. Revisión y actualización."
     ]
   ],
   "aledanos": [
@@ -96231,6 +96369,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a la manifestación antici"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "alzarse": [
@@ -97587,6 +97731,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-9",
+      "Artículo 9. La Comisión Asesora."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen disciplinario de los alumnos."
     ]
   ],
   "alumnas": [
@@ -101613,6 +101775,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-17",
       "Artículo 17. Grupos de acción local."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-14",
+      "Artículo 14. Misión y visión del Plan gallego de invest"
     ]
   ],
   "almacenamientos": [
@@ -107253,6 +107421,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "albergue": [
@@ -108533,6 +108707,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Las bibliotecas de titularidad municipal."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-28",
+      "Artículo 28. Del principio de igualdad en el sistema ed"
     ]
   ],
   "ala": [
@@ -112731,6 +112911,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de aprobación de los estudio"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-16",
+      "Artículo 16. Condiciones de los contratos."
     ]
   ],
   "aliscafos": [
@@ -113269,6 +113455,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-8",
       "Artículo 8. Alteraciones de las demarcaciones territori"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "alterarla": [
@@ -116697,6 +116895,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-65",
       "Artículo 65. Adhesión al voluntariado."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-7",
+      "Artículo 7. Bomberos voluntarios."
     ]
   ],
   "altruistas": [

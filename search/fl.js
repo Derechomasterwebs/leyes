@@ -10981,6 +10981,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-100",
+      "Artículo 100. Conciliación de la vida familiar y labora"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos y Finalidad."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-32",
+      "Artículo 32. Directrices y principios informadores rela"
     ]
   ],
   "flexibles": [

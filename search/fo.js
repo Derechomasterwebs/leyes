@@ -51577,6 +51577,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Impulso de la figura del emprendedor en el "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-24",
+      "Artículo 24. Enseñanzas de formación profesional."
     ]
   ],
   "formalizados": [
@@ -64445,6 +64457,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-553-9",
       "Artículo 553-9. Escritura de constitución y constancia "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-37",
+      "Artículo 37. Reclamaciones."
     ]
   ],
   "fotograficos": [
@@ -66511,6 +66529,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-37",
       "Artículo 37. Competencias y actividad inspectora."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y principios de esta ley."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución de las uniones de hecho formal"
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones para constituir una unión de "
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-5",
+      "Artículo 5. Extinción de la unión de hecho y cancelació"
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title6",
+      "art-15",
+      "Artículo 15. Otros efectos de la unión de hecho formali"
     ]
   ],
   "forzoso": [
@@ -67721,6 +67769,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Potestades de investigación e inspección."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-27",
+      "Artículo 27. Obligación formal de los empresarios dedic"
     ]
   ],
   "formaciones": [
@@ -71861,6 +71915,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-77",
       "Artículo 77. Clases de medidas especiales y cautelares."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "formalizando": [
@@ -76107,6 +76167,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "fotogrametria": [
@@ -79405,6 +79471,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-34",
+      "Artículo 34. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "foso": [
@@ -86667,6 +86745,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-35",
       "Artículo 35. Actuaciones y medidas de reparación y reco"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "fotografica": [
@@ -87181,6 +87265,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "forrajeros": [
@@ -91713,6 +91803,14 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ]
+  ],
+  "formulandole": [
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-56",
+      "Artículo 56. Competencias del Consejo Gallego de Univer"
     ]
   ]
 };

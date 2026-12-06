@@ -272,5 +272,13 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-79",
       "Artículo 79. Infracciones graves."
     ]
+  ],
+  "oavd": [
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-63",
+      "Artículo 63. Oficinas de atención a las víctimas del de"
+    ]
   ]
 };

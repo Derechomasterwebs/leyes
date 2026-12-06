@@ -14055,6 +14055,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-152",
       "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-44",
+      "Artículo 44. Sanciones."
     ]
   ],
   "normalidad": [
@@ -48085,6 +48091,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-41",
       "Artículo 41. Actividades deportivas."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-43",
+      "Artículo 43. Actividades deportivas."
     ]
   ],
   "nominados": [
@@ -49241,6 +49253,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-34",
       "Artículo 34. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-33",
+      "Artículo 33. Premios y distinciones."
     ]
   ],
   "notifican": [
@@ -54681,6 +54699,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-37",
       "Artículo 37. Modificación de la ley 6/2004, de 28 de di"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-42",
+      "Artículo 42. Proceso de racionalización administrativa "
     ]
   ],
   "notorias": [
@@ -54997,6 +55021,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-11",
       "Artículo 11. Medios económicos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-86",
+      "Artículo 86. Presupuesto y medios materiales y personal"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
     ]
   ],
   "notoria": [
@@ -56267,6 +56303,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-79",
       "Artículo 79. Directores conservadores."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-41",
+      "Artículo 41. Composición."
     ]
   ],
   "nombradas": [
@@ -57771,6 +57813,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7. Cooperación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "nombro": [
@@ -58965,6 +59013,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-104",
       "Artículo 104. Nombramiento de liquidadores."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-58",
+      "Artículo 58. Composición."
     ]
   ],
   "nombrando": [
@@ -60081,6 +60135,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción de retribuciones."
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales. Paga extraordinaria del m"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-5",
+      "Artículo 5. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-6",
+      "Artículo 6. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-8",
+      "Artículo 8. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "notificandolo": [
@@ -60473,6 +60575,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title12",
       "art-139",
       "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de concurso."
     ]
   ],
   "nomenclator": [
@@ -60829,6 +60937,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-39",
       "Artículo 39. Elementos conmemorativos y actos contrario"
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas para la aplicación del régimen de la"
     ]
   ],
   "notificando": [
@@ -61787,6 +61901,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-23",
+      "Artículo 23. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-80",
+      "Artículo 80. Plazo máximo del procedimiento para la apr"
     ]
   ],
   "nocivos": [
@@ -65585,6 +65711,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-44",
       "Artículo 44. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-4",
+      "Artículo 4. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-5",
+      "Artículo 5. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-6",
+      "Artículo 6. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-7",
+      "Artículo 7. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-8",
+      "Artículo 8. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificación del módulo económico para la "
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "notifico": [
@@ -67755,6 +67929,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "novedad": [
@@ -68081,6 +68261,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios."
     ]
   ],
   "novedosas": [
@@ -72665,6 +72851,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-53",
       "Artículo 53. Tasa por la expedición de documentos sanit"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "novillostoros": [
@@ -73851,6 +74043,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas."
     ]
   ],
   "noti": [

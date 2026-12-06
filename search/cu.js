@@ -48619,6 +48619,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Plan de actuación y memorias de actividad."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento de periodos de estudios, tí"
     ]
   ],
   "curricular": [
@@ -53499,6 +53505,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-51",
       "Artículo 51. Tramitación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-25",
+      "Artículo 25. Escolarización."
     ]
   ],
   "cumplimentaran": [
@@ -56165,6 +56177,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas para la aplicación del régimen de la"
     ]
   ],
   "cumplimentados": [
@@ -57057,6 +57075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
     ]
   ],
   "curriculo": [
@@ -58699,6 +58723,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-41",
       "Artículo 41. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-78",
+      "Artículo 78. Efectos accesorios de las sanciones."
     ]
   ],
   "cumpliran": [
@@ -63679,6 +63709,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de la Ley Foral del Impuest"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "cubrira": [
@@ -64539,6 +64575,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidad de las personas usuarias."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-30",
+      "Artículo 30. Seguros."
     ]
   ],
   "cualificados": [
@@ -78803,6 +78845,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-125",
       "Artículo 125. Características del sistema de ejecución "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "cuencas": [
@@ -82133,6 +82181,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen de funcionamiento del Consejo de Di"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-61",
+      "Artículo 61. Órganos colegiados."
     ]
   ],
   "cumplimentarse": [
@@ -89657,6 +89711,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-75",
       "Artículo 75. Transportes públicos discrecionales de via"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-9",
+      "Artículo 9. Análisis de la demanda y grado de satisfacc"
     ]
   ],
   "cualitativas": [
@@ -89983,6 +90043,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-9",
+      "Artículo 9. Análisis de la demanda y grado de satisfacc"
     ]
   ],
   "cumplimente": [
@@ -95143,6 +95209,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 3/2008, de 23 de ma"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-19",
+      "Artículo 19. Fines."
     ]
   ],
   "cuantitativo": [
@@ -100239,6 +100311,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-36",
+      "Artículo 36. Apoyo a las familias y personas cuidadoras"
     ]
   ],
   "culto": [
@@ -102455,6 +102533,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-46",
       "Artículo 46. Duración, cese y vacantes de los consejero"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-59",
+      "Artículo 59. Estatuto jurídico de los miembros del Cons"
     ]
   ],
   "cubre": [
@@ -105383,6 +105467,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-42",
       "Artículo 42. Efectos económicos de la baja."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-16",
+      "Artículo 16. Control del objetivo de estabilidad tras l"
     ]
   ],
   "cuaderno": [
@@ -106567,6 +106657,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y al patrimonio cultur"
     ]
   ],
   "cuidando": [
@@ -109063,6 +109159,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-44",
       "Artículo 44. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-12",
+      "Artículo 12. Creación y reconocimiento."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-21",
+      "Artículo 21. Publicidad."
     ]
   ],
   "cumplirla": [
@@ -110643,6 +110751,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-21",
+      "Artículo 21. Elaboración del Plan Estratégico del Traba"
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-5",
+      "Artículo 5. Rendición de cuentas."
     ]
   ],
   "cuadriciclos": [
@@ -110741,6 +110861,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-64",
       "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cuatriciclos": [
@@ -111271,6 +111397,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "custodie": [
@@ -111677,6 +111809,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "culpas": [
@@ -116909,6 +117047,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Concepto de deportista."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "cursa": [
@@ -117677,6 +117821,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-16",
       "Artículo 16. Cumplimientos en torno a las instrucciones"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "cuadrilateros": [
@@ -118825,6 +118975,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del capítulo I del título II d"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-36",
+      "Artículo 36. Apoyo a las familias y personas cuidadoras"
     ]
   ],
   "cundo": [
@@ -120175,6 +120331,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "curtido": [
@@ -121175,6 +121337,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
     ]
   ],
   "cumplimenten": [
@@ -123785,6 +123953,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-36",
+      "Artículo 36. Apoyo a las familias y personas cuidadoras"
     ]
   ],
   "cuasi": [
@@ -124143,6 +124317,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-16",
+      "Artículo 16. Culminación del proceso de ejecución de la"
     ]
   ],
   "cuadruplicado": [
@@ -127393,6 +127579,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-32",
       "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "cubilotes": [
@@ -127433,6 +127625,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-37",
       "Artículo 37. Documentación que se debe acompañar a la s"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-48",
+      "Artículo 48. Documentación de la actuación inspectora."
     ]
   ],
   "cuestionarlo": [
@@ -127543,6 +127741,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "curricaneros": [
@@ -128277,6 +128481,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title10",
       "art-126-bis",
       "Artículo 126 bis. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización o licencia provisional condic"
     ]
   ],
   "cuticula": [
@@ -130331,6 +130541,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title15",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de las supresiones de las entidade"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto Cultural de Castellón, SA (PCC)."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-13",
+      "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-15",
+      "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
     ]
   ],
   "curadora": [
@@ -130677,6 +130917,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-65",
       "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "culminadas": [
@@ -130835,6 +131081,14 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "culminados": [
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-22",
+      "Artículo 22. Coordinación entre los ámbitos educativo, "
     ]
   ]
 };

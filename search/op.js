@@ -3555,6 +3555,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-11",
       "Artículo 11. Efectos de los informes."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
     ]
   ],
   "optimizacion": [
@@ -18107,6 +18113,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-28",
       "Artículo 28. Juego de apuestas."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-10",
+      "Artículo 10. Convenios de colaboración."
     ]
   ],
   "operara": [
@@ -34861,6 +34873,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-77",
       "Artículo 77. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "optase": [
@@ -41183,6 +41201,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones en materia de contratación ag"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
     ]
   ],
   "operadora": [
@@ -44169,6 +44193,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-32",
       "Artículo 32. Evaluación de la calidad de los servicios "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-93",
+      "Artículo 93. Coordinación, formación y movilidad."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-10",
+      "Artículo 10. Objetivos del Plan gallego de investigació"
     ]
   ],
   "opusieron": [
@@ -45283,6 +45319,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-31",
       "Artículo 31. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-24",
+      "Artículo 24. Resolución."
     ]
   ],
   "opuestas": [
@@ -46403,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-30",
       "Artículo 30. Juventud."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas del sector público."
     ]
   ],
   "opcionales": [
@@ -47433,6 +47481,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios y objetivos de la Política cloud"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios comunes."
     ]
   ],
   "oponibilidad": [
@@ -49707,6 +49761,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "optativamente": [
@@ -49753,6 +49813,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-56",
       "Artículo 56. Para hacer efectivo el derecho a la partic"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "operables": [

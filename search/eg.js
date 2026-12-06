@@ -139,6 +139,18 @@ window.BOE_SEARCH_SHARDS["eg"] = {
       "title4",
       "art-66",
       "Artículo 66. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-54",
+      "Artículo 54. Fines de la coordinación universitaria."
     ]
   ],
   "eguia": [

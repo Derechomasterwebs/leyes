@@ -607,6 +607,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title5",
       "art-24",
       "Artículo 24. Preferencia del uso de los medios electrón"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
     ]
   ],
   "globales": [
@@ -2791,6 +2797,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-7",
       "Artículo 7. Seguimiento de actividades."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios de actuación en el ámbito de lo"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "glp": [

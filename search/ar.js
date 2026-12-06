@@ -8777,6 +8777,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-61",
+      "Artículo 61. Extinción de la Agencia de Protección de D"
     ]
   ],
   "armador": [
@@ -13699,6 +13705,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-174",
       "Artículo 174. Representación del sector agrario."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "articule": [
@@ -27257,6 +27269,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura básica del Plan gallego de inve"
     ]
   ],
   "aras": [
@@ -38467,6 +38485,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Directrices generales sobre operaciones de "
     ]
   ],
   "arbitrarse": [
@@ -38649,6 +38673,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-44",
       "Artículo 44. Inspección ambiental."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
     ]
   ],
   "arbitrara": [
@@ -39065,6 +39095,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-16",
+      "Artículo 16. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la evaluación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas de cooperación y coordinación."
     ]
   ],
   "armonizadas": [
@@ -40419,6 +40467,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-57",
+      "Artículo 57. Aparcamientos reservados."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-57",
+      "Artículo 57. Valoración de los servicios traspasados."
     ]
   ],
   "armonizada": [
@@ -44439,6 +44499,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Comisiones Provinciales de Colaboración de"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-4",
+      "Artículo 4. Dignificación de las lenguas y modalidades "
     ]
   ],
   "arquitectura": [
@@ -47079,6 +47145,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "arte": [
@@ -59879,6 +59957,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "archivarse": [
@@ -61369,6 +61453,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-49",
       "Artículo 49. Modificación de la Ley 5/2006, de 2 de may"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "armonizandolas": [
@@ -62141,6 +62231,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title4",
+      "art-17",
+      "Artículo 17. Ayudas."
     ]
   ],
   "artesanas": [
@@ -66583,6 +66679,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-29",
       "Artículo 29. Distinciones y condecoraciones."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
     ]
   ],
   "aragonesas": [
@@ -69491,6 +69605,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "armonico": [
@@ -73469,6 +73589,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-24",
       "Artículo 24. Comisos."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "armonizara": [
@@ -78927,6 +79053,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-89",
       "Artículo 89. Árboles notables."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
     ]
   ],
   "arrendadora": [
@@ -81991,6 +82123,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-53",
       "Artículo 53. Dominio Público."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "armonica": [
@@ -82161,6 +82299,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan sectorial de infraestructuras de tele"
     ]
   ],
   "archivandose": [
@@ -83453,6 +83597,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-24",
       "Artículo 24. Ámbito educativo y universitario."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades deportivas y turísticas."
     ]
   ],
   "arqueologia": [
@@ -84023,6 +84173,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho de participación ciudadana."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos del Plan estratégico de juventud "
     ]
   ],
   "articuladas": [
@@ -84193,6 +84349,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title5",
+      "art-48",
+      "Artículo 48. Jubilación forzosa del personal estatutari"
     ]
   ],
   "arqueologica": [
@@ -85437,6 +85599,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de otras personas sin relación co"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "artis": [
@@ -94645,6 +94813,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de la violencia sobre la mujer."
     ]
   ],
   "articulo102": [
@@ -99505,6 +99679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
     ]
   ],
   "arpsis": [
@@ -99735,6 +99915,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-13",
+      "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
     ]
   ],
   "armadura": [
@@ -100483,6 +100669,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-104",
       "Artículo 104. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "arrancadas": [
@@ -101617,6 +101809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-32",
       "Artículo 32. Recursos económicos del Consejo General."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
     ]
   ],
   "aromatizar": [
@@ -106521,6 +106719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "arbolillo": [
@@ -108141,6 +108345,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-16",
       "Artículo 16. Elementos formales."
+    ]
+  ],
+  "artigo": [
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-15",
+      "Artículo 15. Aprobación del Plan gallego de investigaci"
+    ]
+  ],
+  "arkaute": [
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-22",
+      "Artículo 22. Sede."
     ]
   ]
 };

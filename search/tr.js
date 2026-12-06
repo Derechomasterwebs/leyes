@@ -8661,6 +8661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Coordinación y colaboración entre los ámbi"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "tramos": [
@@ -18319,6 +18325,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-112",
       "Artículo 112. Inspección y control."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title3",
+      "art-29",
+      "Artículo 29. Documentación de control."
     ]
   ],
   "transmita": [
@@ -38493,6 +38505,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-136",
       "Artículo 136. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinaciones mínimas de los instrumento"
     ]
   ],
   "transferidas": [
@@ -42643,6 +42661,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Competencia de la reparación y reconocimie"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-4",
+      "Artículo 4. Objeto social del emprendedor y el trabajad"
     ]
   ],
   "tripartito": [
@@ -52975,6 +52999,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "trimestralmente": [
@@ -56181,6 +56217,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento disciplinario."
     ]
   ],
   "transcurridos": [
@@ -76571,6 +76613,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-18",
+      "Artículo 18. Requisitos de la autorización para la real"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "transmisiones": [
@@ -78333,6 +78387,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-8",
+      "Artículo 8. Medidas contra la discriminación."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de discriminación por razón de"
     ]
   ],
   "tramitado": [
@@ -95431,6 +95503,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-16",
       "Artículo 16. Personas obligadas a prestar alimentos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-67",
+      "Artículo 67. Centros de recuperación integral."
     ]
   ],
   "transborden": [
@@ -97979,6 +98063,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-46",
       "Artículo 46. Aplicación del derecho privado a los contr"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-34",
+      "Artículo 34. Aplicación del derecho privado a los contr"
     ]
   ],
   "tradicional": [
@@ -100247,6 +100337,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-19",
       "Artículo 19. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-57",
+      "Artículo 57. Valoración de los servicios traspasados."
     ]
   ],
   "transitorias": [
@@ -108599,6 +108695,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Recursos humanos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-57",
+      "Artículo 57. Valoración de los servicios traspasados."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-58",
+      "Artículo 58. Traspaso de bienes y de documentación."
     ]
   ],
   "tramitarse": [
@@ -116415,6 +116523,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-48",
       "Artículo 48. Acuerdo internacional no normativo por ini"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "traspasando": [
@@ -120413,6 +120527,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-21",
+      "Artículo 21. Cartera común básica de servicios en la Co"
     ]
   ],
   "transmitido": [
@@ -140629,6 +140749,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "tradiciones": [
@@ -141459,6 +141597,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "tramitadas": [
@@ -142121,6 +142277,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-49",
       "Artículo 49. Sistemas de firma."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "transitos": [
@@ -143777,6 +143939,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-41",
       "Artículo 41. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas de seguridad en espectáculos y act"
     ]
   ],
   "trasnacional": [
@@ -144631,6 +144799,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-53",
       "Artículo 53. Código de conducta."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de sensibilización, promoción y fo"
     ]
   ],
   "traducida": [
@@ -145177,6 +145351,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Exceso de horas."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title5",
+      "art-52",
+      "Artículo 52. Jornada de trabajo a tiempo parcial de los"
     ]
   ],
   "tramitada": [
@@ -145721,6 +145901,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-22",
+      "Artículo 22. Intervención de terceros y otros órganos y"
     ]
   ],
   "traspasadas": [
@@ -149179,6 +149365,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-81",
+      "Artículo 81. Competencias de la Administración local."
     ]
   ],
   "trienio": [
@@ -150735,6 +150927,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras medidas de simplificación administra"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración ciudadana."
     ]
   ],
   "trebep": [
@@ -157395,6 +157593,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación de la Ley 6/2001, de 17 de ma"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "traspasarle": [
@@ -163427,6 +163637,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-26",
       "Artículo 26. Coordinación de los servicios de salud púb"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación universitaria."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
     ]
   ],
   "trb": [
@@ -166329,6 +166551,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-8",
       "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "troquelado": [
@@ -166787,6 +167015,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-67",
       "Artículo 67. Determinación del inventario y relación de"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-8",
+      "Artículo 8. Planificación y coordinación."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "transcurren": [
@@ -167743,6 +167989,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
     ]
   ],
   "transcurriera": [
@@ -172355,6 +172607,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-69",
       "Artículo 69. Visita a las instalaciones."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción de infraestructuras de telecomuni"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-29",
+      "Artículo 29. Deberes."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-48",
+      "Artículo 48. Fomento de la participación juvenil."
     ]
   ],
   "traduzca": [
@@ -173247,6 +173523,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-154",
       "Artículo 154. Marca de garantía «Tierra de Sabor»."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
     ]
   ],
   "transmitirlas": [
@@ -177543,6 +177825,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
     ]
   ],
   "triplicado": [
@@ -177839,6 +178127,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-8",
       "Artículo 8. Elementos formales."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-48",
+      "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "transmitiera": [
@@ -178199,6 +178499,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-8",
       "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "trasmita": [
@@ -178667,6 +178973,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-12",
       "Artículo 12. Adjudicación de nuevas licencias de taxi."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-59",
+      "Artículo 59. Medidas para garantizar la accesibilidad e"
     ]
   ],
   "transferirla": [
@@ -181767,6 +182079,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-6",
       "Artículo 6. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 16/1999, de "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "tra": [
@@ -182733,6 +183069,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "trama": [
@@ -184699,6 +185041,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-37",
       "Artículo 37. Archivos de gestión."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-54",
+      "Artículo 54. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos y procedimiento."
     ]
   ],
   "transformara": [
@@ -186321,6 +186675,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "traducen": [
@@ -187537,6 +187897,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-5",
       "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "trasmitidas": [
@@ -188723,6 +189089,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-26",
       "Artículo 26. Infraestructuras para la incubación y el d"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-28",
+      "Artículo 28. Coordinación de Infraestructuras para el d"
     ]
   ],
   "transportando": [
@@ -188981,6 +189353,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "transcurriere": [
@@ -195013,6 +195391,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-56",
       "Artículo 56. Intervención administrativa."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "tranjeros": [
@@ -195413,6 +195797,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-212",
       "Artículo 212."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de los inspeccionados."
     ]
   ],
   "transformarle": [
@@ -198501,6 +198891,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "tratarlos": [
@@ -199419,6 +199815,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title8",
       "art-101",
       "Artículo 101. Reglas intertemporales."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-58",
+      "Artículo 58. Traspaso de bienes y de documentación."
     ]
   ],
   "translucidas": [
@@ -200907,6 +201309,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-43",
       "Artículo 43. Personal investigador de los agentes del S"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal investigador de los agentes del Si"
     ]
   ],
   "transmisario": [

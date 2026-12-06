@@ -3147,6 +3147,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-38",
       "Artículo 38. Declaración de bienes, derechos e interese"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaraciones de actividades, bienes, dere"
     ]
   ],
   "omitido": [
@@ -4199,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-25",
       "Artículo 25. Límites al derecho de acceso a la informac"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso parcial."
     ]
   ],
   "omita": [
@@ -4895,6 +4907,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas de información y formación del per"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "omitira": [

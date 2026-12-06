@@ -4265,6 +4265,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-17",
       "Artículo 17. Colaboración técnica del Instituto de Esta"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones de la inspección."
     ]
   ],
   "ajena": [
@@ -16683,6 +16689,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-5",
       "Artículo 5. Compatibilidad."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-5",
+      "Artículo 5. Agentes del Sistema gallego de investigació"
     ]
   ],
   "ajustandolo": [

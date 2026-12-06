@@ -16793,6 +16793,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-58",
       "Artículo 58. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-72",
+      "Artículo 72. Procedimiento."
     ]
   ],
   "tudela": [
@@ -17535,6 +17541,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de vivienda protegida."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los hijos e hijas de las vícti"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-25",
+      "Artículo 25. Escolarización."
     ]
   ],
   "turistico": [
@@ -21139,6 +21157,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-53",
       "Artículo 53. Medidas de defensa y protección."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-49",
+      "Artículo 49. Medidas de defensa y protección."
     ]
   ],
   "tuteladas": [
@@ -21687,6 +21711,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-15",
       "Artículo 15. Edad."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-42",
+      "Artículo 42. Detección y asistencia."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-59",
+      "Artículo 59. La Red de la Generalitat de Asistencia Soc"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-68",
+      "Artículo 68. Viviendas tuteladas."
     ]
   ],
   "tutelando": [
@@ -24443,6 +24491,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-34",
+      "Artículo 34. Aplicación del derecho privado a los contr"
     ]
   ],
   "tutelante": [
@@ -27365,6 +27419,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho de acceso a la cultura."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-60",
+      "Artículo 60. Competencias de la inspección."
     ]
   ],
   "turones": [
@@ -28655,6 +28715,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Derecho a indemnización por causa de g"
     ]
   ],
   "turnada": [
@@ -29791,6 +29857,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-25",
       "Artículo 25. Plan formativo individual, tutorización y "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo a la financiación pública"
     ]
   ],
   "tutelador": [

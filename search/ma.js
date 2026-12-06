@@ -25081,6 +25081,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-52",
       "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-28",
+      "Artículo 28. Condiciones para la reutilización."
     ]
   ],
   "matriculado": [
@@ -26603,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-40",
       "Artículo 40. El sistema integrado de orientación a lo l"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "matricula": [
@@ -45477,6 +45489,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "mantendran": [
@@ -73077,6 +73095,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-14",
       "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "manifestadas": [
@@ -77953,6 +77977,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Personas obligadas a prestar alimentos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-67",
+      "Artículo 67. Centros de recuperación integral."
     ]
   ],
   "madres": [
@@ -86177,6 +86213,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-97",
       "Artículo 97. Órganos de selección."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "materializado": [
@@ -86799,6 +86841,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Excepciones."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "matematica": [
@@ -90489,6 +90537,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-74",
       "Artículo 74. Fondo de Formación y Promoción."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "marcan": [
@@ -100035,6 +100089,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para la protección"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-10",
+      "Artículo 10. Consumo y utilización de determinados prod"
     ]
   ],
   "magneticas": [
@@ -102361,6 +102421,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo educativo."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-16",
+      "Artículo 16. De las personas que sufran marginación, po"
     ]
   ],
   "maltratadas": [
@@ -104459,6 +104531,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "masiva": [
@@ -107303,6 +107381,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "magistrada": [
@@ -109239,6 +109323,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
     ]
   ],
   "mancomunen": [
@@ -113645,6 +113735,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-94",
       "Artículo 94. Funciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-7",
+      "Artículo 7. Juventud y educación."
     ]
   ],
   "materializadas": [
@@ -121679,6 +121775,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-24",
       "Artículo 24. Ayudas a las enseñanzas artísticas superio"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "manejada": [
@@ -128387,6 +128495,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones por incumplimiento de los deb"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "marquista": [
@@ -128437,6 +128563,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-16",
       "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "marquistas": [
@@ -129651,6 +129783,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. Descalificación de las viviendas protegida"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "manipuladora": [
@@ -142379,6 +142523,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title10",
       "art-148",
       "Artículo 148. Funciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "marchamadores": [
@@ -143623,6 +143773,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-40",
       "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-6",
+      "Artículo 6. Coubicación y uso compartido de las infraes"
     ]
   ],
   "majadas": [
@@ -145893,6 +146055,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "malnutricion": [
@@ -148499,6 +148667,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "manuscrito": [
@@ -149193,6 +149367,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición y tipología."
     ]
   ],
   "manipularse": [
@@ -149445,6 +149625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "manorreductor": [
@@ -149533,6 +149719,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "matices": [
@@ -151093,6 +151285,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "mantenerles": [
@@ -151515,6 +151713,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el ejercicio de la activida"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "marchar": [
@@ -152871,6 +153075,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos de la juventud."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "mantequilla": [
@@ -155771,6 +155981,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "maximum": [
@@ -159579,6 +159795,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title5",
+      "art-48",
+      "Artículo 48. Jubilación forzosa del personal estatutari"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title5",
+      "art-49",
+      "Artículo 49. Jornada de trabajo a tiempo parcial del pe"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-19",
+      "Artículo 19. Racionalización de entes públicos y otros "
     ]
   ],
   "masculinizadas": [
@@ -161769,6 +162009,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Currículos educativos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "matorralizacion": [
@@ -161991,6 +162237,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-52",
+      "Artículo 52. Fines del Consejo Asesor y Consultivo de J"
     ]
   ],
   "macrodatos": [

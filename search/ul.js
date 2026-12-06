@@ -6889,6 +6889,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-27",
       "Artículo 27. Aprobación final."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de incumplimie"
     ]
   ],
   "ultraperiferica": [

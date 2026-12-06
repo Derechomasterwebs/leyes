@@ -11729,6 +11729,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-14",
+      "Artículo 14. Aprobación del proyecto y declaración de u"
     ]
   ],
   "ejecuta": [
@@ -25737,6 +25743,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-24",
       "Artículo 24. Garantía de información."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios generales."
     ]
   ],
   "ejercerla": [
@@ -32735,6 +32747,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-27",
       "Artículo 27. Información de las obras públicas."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-8",
+      "Artículo 8. Sistemas de evaluación."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "ejercerse": [
@@ -43365,6 +43389,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-9",
       "Artículo 9. Libro Diario de Presentación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-48",
+      "Artículo 48. Asesoramiento y asistencia jurídica gratui"
     ]
   ],
   "ejecutorias": [
@@ -44279,6 +44309,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-49",
       "Artículo 49. Publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-71",
+      "Artículo 71. Publicidad de las sanciones."
     ]
   ],
   "ejercientes": [
@@ -46667,6 +46709,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-28",
       "Artículo 28. Otras medidas de simplificación administra"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-76",
+      "Artículo 76. Reincidencia y reiteración."
     ]
   ],
   "ejecutaba": [
@@ -48901,6 +48949,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-12",
       "Artículo 12. Paisajes relevantes."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la creatividad empresarial."
     ]
   ],
   "ejercerian": [
@@ -49187,6 +49241,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-43",
+      "Artículo 43. Estatuto del Inspector de Consumo."
     ]
   ],
   "ejecutor": [
@@ -49467,6 +49527,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-41",
       "Artículo 41. Órganos de dirección, apoyo y colaboración"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-25",
+      "Artículo 25. Organismos ejecutores del plan."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones de los organismos ejecutores."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones de los espacios tecnológicos y d"
     ]
   ],
   "ejerciere": [
@@ -52635,6 +52713,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Proyectos de actuación paisajística."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-6",
+      "Artículo 6. Programación."
     ]
   ],
   "ejercitan": [

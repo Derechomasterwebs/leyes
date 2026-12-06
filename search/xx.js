@@ -271,6 +271,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xxii": [
@@ -1007,6 +1013,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "xxxiv": [
@@ -1021,6 +1033,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xxxviii": [
@@ -1049,6 +1067,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "xxix": [
@@ -1077,6 +1101,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "xxxiii": [
@@ -1085,6 +1115,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xxxix": [
@@ -1107,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "xxxi": [

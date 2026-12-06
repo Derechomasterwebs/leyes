@@ -7265,6 +7265,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-34",
+      "Artículo 34. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivos del Plan estratégico de juventud "
     ]
   ],
   "elaboracion": [
@@ -29259,6 +29271,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-40",
       "Artículo 40. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-40",
+      "Artículo 40. Funciones de los/las vocales."
     ]
   ],
   "electorales": [
@@ -39189,6 +39207,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-15",
       "Artículo 15. Plan estratégico de acción exterior y de r"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-5",
+      "Artículo 5. Rendición de cuentas."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-11",
+      "Artículo 11. Plan general de seguridad de Euskadi."
     ]
   ],
   "elevada": [
@@ -45191,6 +45227,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Evaluación."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-48",
+      "Artículo 48. Atribuciones."
     ]
   ],
   "elevado": [
@@ -52895,6 +52937,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-26",
       "Artículo 26. El Consejo de Informativos."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-40",
+      "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-61",
+      "Artículo 61. Funciones de la inspección."
     ]
   ],
   "electas": [
@@ -53089,6 +53143,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-8",
       "Artículo 8. Organización."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-50",
+      "Artículo 50. Funcionamiento."
     ]
   ],
   "electo": [
@@ -56241,6 +56301,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
     ]
   ],
   "eliminen": [
@@ -57067,6 +57133,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-60",
       "Artículo 60. Garantías del derecho."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-7",
+      "Artículo 7. Juventud y educación."
     ]
   ],
   "elegibilidad": [
@@ -58669,6 +58741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-33",
+      "Artículo 33. Seguimiento."
     ]
   ],
   "eliminarse": [
@@ -64831,6 +64909,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-17",
       "Artículo 17. Exigencias derivadas de la atribución por "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, modificación y supresión de cent"
     ]
   ],
   "electa": [
@@ -69383,6 +69467,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-59",
       "Artículo 59. Elección y nombramiento del comisionado o "
+    ]
+  ],
+  "elevarselo": [
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
     ]
   ]
 };

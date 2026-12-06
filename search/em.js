@@ -16407,6 +16407,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido del Plan Director de Promoción I"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-43",
+      "Artículo 43. Comisiones de coordinación policial de ámb"
     ]
   ],
   "emanadas": [
@@ -25609,6 +25621,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-38",
       "Artículo 38. Instrumentos para impulsar la cooperación "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "emprendimiento": [
@@ -28707,6 +28725,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-56",
       "Artículo 56. Convenio de inclusión sociolaboral con com"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-32",
+      "Artículo 32. Publicación, difusión y acceso a publicaci"
     ]
   ],
   "embutida": [
@@ -43009,6 +43033,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-89",
       "Artículo 89. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "embriaguez": [
@@ -47687,6 +47717,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-13",
       "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones del Consejo de Comunidades Galle"
     ]
   ],
   "emitan": [
@@ -51387,6 +51423,78 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema Integral de Apoyo al Emprendedor p"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso único y coordinado al Sistema Integ"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-25",
+      "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-4",
+      "Artículo 4. Objeto social del emprendedor y el trabajad"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas activas de fomento del empleo aut"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios rectores de los poderes público"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-9",
+      "Artículo 9. Juventud, creatividad y espíritu emprendedo"
     ]
   ],
   "emprendedores": [
@@ -61387,6 +61495,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-24",
+      "Artículo 24. Retribuciones del personal de las entidade"
     ]
   ],
   "empatado": [
@@ -63239,6 +63353,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "eminentemente": [
@@ -63475,6 +63595,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-35",
+      "Artículo 35. Aportación de fondos privados al desarroll"
     ]
   ],
   "emprestitos": [
@@ -63633,6 +63759,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "embarcar": [
@@ -68287,6 +68419,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-47",
       "Artículo 47. Estructura orgánica y funcionamiento."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones para constituir una unión de "
     ]
   ],
   "empadronamiento": [
@@ -71345,6 +71489,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Acreditación e identificación profesional."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-18",
+      "Artículo 18. Uniformidad."
     ]
   ],
   "emprestito": [
@@ -74405,6 +74555,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-54",
+      "Artículo 54. Requisitos para adquirir la condición de g"
     ]
   ],
   "embotellado": [
@@ -75395,6 +75551,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-30",
       "Artículo 30. Casinos."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title4",
+      "art-20",
+      "Artículo 20. Deber de conservación."
     ]
   ],
   "emplazaran": [
@@ -76969,6 +77131,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. Ejercicio del derecho a la libre elección."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
     ]
   ],
   "emplazando": [
@@ -78889,6 +79057,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
     ]
   ],
   "emprendidas": [
@@ -79137,6 +79311,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-16",
       "Artículo 16. Conclusión de las actuaciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones por incumplimiento de los deb"
     ]
   ],
   "empezaran": [
@@ -80181,6 +80367,114 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Relaciones del Gobierno con otros gobierno"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-3",
+      "Artículo 3. Ciudadanos/as gallegos/as residentes fuera "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de inscripción de las federa"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-16",
+      "Artículo 16. Redes sociales en el ámbito de la gallegui"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación del reconocimiento de la galleg"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-21",
+      "Artículo 21. Reconocimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación del Registro."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-35",
+      "Artículo 35. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones del Consejo de Comunidades Galle"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-37",
+      "Artículo 37. Composición."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-43",
+      "Artículo 43. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-45",
+      "Artículo 45. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-48",
+      "Artículo 48. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-50",
+      "Artículo 50. Funcionamiento."
     ]
   ],
   "ema": [
@@ -81231,6 +81525,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Enseñanza no universitaria."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
     ]
   ],
   "emancipado": [
@@ -83569,6 +83869,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12. Regreso a Cataluña."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "emigraron": [
@@ -84257,6 +84563,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "embaladas": [
@@ -85231,6 +85543,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de seguridad."
     ]
   ],
   "embalen": [
@@ -85959,6 +86277,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-92",
       "Artículo 92. Personal voluntario en el ámbito de la coo"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-31",
+      "Artículo 31. Codesarrollo."
     ]
   ],
   "emporda": [
@@ -87103,6 +87427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-26",
       "Artículo 26. Deber de intervención."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-6",
+      "Artículo 6. De la promoción y defensa de las personas m"
     ]
   ],
   "emulsionar": [
@@ -89153,6 +89483,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-13",
       "Artículo 13. Adscripción y datos inscribibles."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "emisorista": [

@@ -11937,6 +11937,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-42",
       "Artículo 42. Modificación de la Ley 3/2012, de 2 de abr"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas de seguridad en espectáculos y act"
     ]
   ],
   "sindical": [
@@ -34003,6 +34009,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-99",
       "Artículo 99. Simultaneidad y aceptación de la atribució"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "significativa": [
@@ -36575,6 +36587,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "sindicato": [
@@ -38749,6 +38773,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "singularmente": [
@@ -45077,6 +45107,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "siendole": [
@@ -56741,6 +56783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-9",
       "Artículo 9. Otras instituciones de la Generalidad."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-50",
+      "Artículo 50. Vinculación de los poderes públicos."
     ]
   ],
   "sindica": [
@@ -60230,6 +60278,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2014-3560",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-6050",
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
@@ -70061,6 +70115,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-30",
+      "Artículo 30. Definición."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ],
   "signifiquen": [
@@ -74419,6 +74485,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-19",
+      "Artículo 19. Acceso al empleo."
     ]
   ],
   "sitos": [
@@ -74907,6 +74979,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-62",
       "Artículo 62. La troncalidad."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
     ]
   ],
   "sirvieren": [
@@ -77043,6 +77121,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-32",
       "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de protección."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "simplificada": [
@@ -78097,6 +78187,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la extensión de la cobertura fin"
     ]
   ],
   "sientan": [
@@ -82969,6 +83065,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-21-bis",
       "Artículo 21 bis. Obligaciones derivadas de supuestos de"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
     ]
   ],
   "sita": [
@@ -87551,6 +87653,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-134",
       "Artículo 134. Dotación tecnológica."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "significados": [
@@ -88287,6 +88395,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-40",
       "Artículo 40. Limitaciones en el uso de fertilizantes mi"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura básica del Plan gallego de inve"
     ]
   ],
   "sincronas": [
@@ -92377,6 +92491,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-22",
       "Artículo 22. Asistencia sociosanitaria."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-25",
+      "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
     ]
   ],
   "sincronizar": [
@@ -95107,6 +95227,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema Integral de Apoyo al Emprendedor p"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-18",
+      "Artículo 18. Acceso único y coordinado al Sistema Integ"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-25",
+      "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-26",
+      "Artículo 26. Foro Regional de Apoyo a la Creación de Em"
     ]
   ],
   "sica": [
@@ -97089,6 +97233,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-8",
+      "Artículo 8. Beneficiarios de las políticas activas para"
     ]
   ],
   "sirviendoles": [
@@ -98041,6 +98191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Disposiciones formales y procedimentales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
     ]
   ],
   "sidenor": [
@@ -99793,6 +99949,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-136",
       "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
     ]
   ],
   "siscat": [
@@ -100381,6 +100543,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Categorías de Bienes inmuebles de Interés "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-103",
+      "Artículo 103. Movilidad fuera del Espacio europeo de ed"
     ]
   ],
   "singer": [
@@ -101141,6 +101309,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-64",
+      "Artículo 64. Plan estratégico y planes de actuación en "
     ]
   ],
   "simplificadora": [
@@ -101435,6 +101609,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-50",
       "Artículo 50. Autorizaciones."
+    ]
+  ],
+  "sismos": [
+    [
+      "BOE-A-2013-1870",
+      "title1",
+      "art-2",
+      "Artículo 2. Deber de edificar y plazo."
     ]
   ]
 };

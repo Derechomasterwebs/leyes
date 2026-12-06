@@ -6621,6 +6621,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-13",
       "Artículo 13. Clasificación de las instituciones museíst"
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "beneficas": [
@@ -7235,6 +7241,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "benefico": [
@@ -13849,6 +13861,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-25",
       "Artículo 25. Fomento de la incorporación a la actividad"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-108",
+      "Artículo 108. Ayudas y becas."
     ]
   ],
   "benefician": [
@@ -15207,6 +15225,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-25",
       "Artículo 25. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "beca": [
@@ -16461,6 +16485,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "belicismo": [
@@ -17175,6 +17205,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-24",
       "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios generales."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-77",
+      "Artículo 77. Principio de proporcionalidad."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-40",
+      "Artículo 40. Determinación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17489,6 +17543,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "belleza": [
@@ -19883,6 +19943,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-350",
       "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "becerros": [

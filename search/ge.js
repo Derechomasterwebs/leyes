@@ -24745,6 +24745,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Centros de Atención e Intervención Tempran"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-41",
+      "Artículo 41. Otras ayudas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-60",
+      "Artículo 60. Otros servicios de información y atención "
     ]
   ],
   "genericas": [
@@ -30085,6 +30097,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-146",
       "Artículo 146. Infracciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-42",
+      "Artículo 42. Proceso de racionalización administrativa "
     ]
   ],
   "generalizado": [
@@ -30753,6 +30771,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-9",
+      "Artículo 9. Infraestructuras de telecomunicaciones en e"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos básicos del consumidor."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de protección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-42",
+      "Artículo 42. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "generada": [
@@ -32353,6 +32401,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual hacia la mujer y acoso por ra"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-35",
+      "Artículo 35. Actuación en el ámbito laboral."
     ]
   ],
   "geotermicos": [
@@ -36473,6 +36533,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Tipos de entidades de participación juveni"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-10",
+      "Artículo 10. Juventud y vivienda."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-13",
+      "Artículo 13. Juventud y voluntariado."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-43",
+      "Artículo 43. Creación, naturaleza y finalidad."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-44",
+      "Artículo 44. Funciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-50",
+      "Artículo 50. Asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-52",
+      "Artículo 52. Fines del Consejo Asesor y Consultivo de J"
     ]
   ],
   "generado": [
@@ -37941,6 +38049,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Los ayuntamientos."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones relativas a espacios tecnológi"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-30",
+      "Artículo 30. Transferencia de resultados de investigaci"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-67",
+      "Artículo 67. Medidas para erradicar la violencia ejerci"
     ]
   ],
   "generadora": [
@@ -38315,6 +38441,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gestiones": [
@@ -43191,6 +43323,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-142",
       "Artículo 142. Objeto."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-61",
+      "Artículo 61. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-9",
+      "Artículo 9. Ayudas y subvenciones."
     ]
   ],
   "gestionandose": [
@@ -46827,6 +46971,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "gestacion": [
@@ -47333,6 +47483,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-55",
       "Artículo 55. Protección a las menores."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "gestiona": [
@@ -49019,6 +49175,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "genocidio": [
@@ -50567,6 +50729,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis. Asesoramiento jurídico de las Instituci"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-58",
+      "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "gestionaran": [
@@ -51325,6 +51499,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de los aragoneses a una política a"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "gestoria": [
@@ -54459,6 +54639,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "geologicos": [
@@ -60293,6 +60479,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-8",
       "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "generalizaran": [
@@ -61149,6 +61341,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-36",
       "Artículo 36. Protección de las personas trans mayores."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-8",
+      "Artículo 8. De la protección de las personas mayores."
     ]
   ],
   "geriatrica": [
@@ -65557,6 +65755,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificación de la Orden de 27 de junio de "
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-9",
+      "Artículo 9. Ayudas y subvenciones."
     ]
   ],
   "geotecnica": [
@@ -65759,6 +65963,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Emplazamientos con actividad de deposición "
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-12",
+      "Artículo 12. Facultades del agente edificador."
     ]
   ],
   "geomecanicas": [
@@ -68751,6 +68961,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
     ]
   ],
   "generalizara": [

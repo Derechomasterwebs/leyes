@@ -625,6 +625,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
     ]
   ],
   "totalidad": [
@@ -9375,6 +9381,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-10",
       "Artículo 10. Respeto al secreto industrial y comercial."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "tomo": [
@@ -15353,6 +15365,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-76",
       "Artículo 76. Toponimia de Arán."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
     ]
   ],
   "tomarse": [
@@ -22255,6 +22273,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-6",
+      "Artículo 6. Coubicación y uso compartido de las infraes"
     ]
   ],
   "toxico": [
@@ -22437,6 +22467,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la extensión de la cobertura fin"
     ]
   ],
   "tormentas": [
@@ -23203,6 +23239,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-16",
       "Artículo 16. Tipo impositivo y cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "toponimia": [
@@ -23415,6 +23463,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-76",
       "Artículo 76. Toponimia de Arán."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
     ]
   ],
   "topografico": [
@@ -23893,6 +23947,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-36",
       "Artículo 36. Elementos integrantes."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "torneo": [
@@ -24937,6 +24997,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-16",
       "Artículo 16. Actuaciones en el ámbito de la justicia ju"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "totalizacion": [
@@ -25899,6 +25965,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-49",
       "Artículo 49. Otras sustancias."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "toxica": [
@@ -30943,6 +31015,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-34",
       "Artículo 34. Espectáculos y festejos taurinos."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "totalizadas": [
@@ -32333,6 +32411,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "torremolinos": [
@@ -34787,6 +34883,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
     ]
   ],
   "toxicodependencia": [
@@ -35041,6 +35143,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-5",
       "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "torilero": [

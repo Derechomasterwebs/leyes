@@ -22577,6 +22577,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-19-bis",
+      "Artículo 19 bis. Promoción de la excelencia de centros "
     ]
   ],
   "ligados": [
@@ -38881,6 +38893,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-8",
       "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación del patrimonio lingüístico ara"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-10",
+      "Artículo 10. Difusión del patrimonio lingüístico aragon"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-16",
+      "Artículo 16. Juventud y dinamización lingüística."
     ]
   ],
   "linguistica": [
@@ -42303,6 +42339,156 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-9",
       "Artículo 9. Movilidad y cooperación."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-11",
+      "Artículo 11. Aprendizaje del castellano."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-4",
+      "Artículo 4. Dignificación de las lenguas y modalidades "
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de utilización de las lenguas y modal"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaración de las zonas de utilización de "
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-8",
+      "Artículo 8. Norma lingüística de las lenguas y modalida"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-9",
+      "Artículo 9. Conservación del patrimonio lingüístico ara"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title5",
+      "art-12",
+      "Artículo 12. De la enseñanza de las lenguas y modalidad"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title5",
+      "art-13",
+      "Artículo 13. Currículo."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title5",
+      "art-14",
+      "Artículo 14. Educación permanente."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title5",
+      "art-15",
+      "Artículo 15. Profesorado."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-16",
+      "Artículo 16. Relaciones de los ciudadanos con las Admin"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-17",
+      "Artículo 17. Publicaciones oficiales."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-18",
+      "Artículo 18. Las Cortes de Aragón."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-19",
+      "Artículo 19. El Justicia de Aragón."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-20",
+      "Artículo 20. Entidades locales."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-21",
+      "Artículo 21. Instrumentos notariales."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-23",
+      "Artículo 23. Antroponimia."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-25",
+      "Artículo 25. Iniciativa social."
     ]
   ],
   "litoral": [
@@ -47443,6 +47629,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-45",
       "Artículo 45. Elección de los consejeros."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "licitacion": [
@@ -57613,6 +57805,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "litro": [
@@ -63905,6 +64109,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
     ]
   ],
   "licitos": [
@@ -71471,6 +71681,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-36",
       "Artículo 36. El presidente o presidenta."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-15",
+      "Artículo 15. Control del objetivo de estabilidad en la "
     ]
   ],
   "librados": [
@@ -72621,6 +72837,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
     ]
   ],
   "limpias": [
@@ -80537,6 +80759,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-10",
       "Artículo 10. Información económica, presupuestaria y es"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-14",
+      "Artículo 14. Transparencia en el gasto público."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-11",
+      "Artículo 11. Amortización de plazas en sectores no prio"
     ]
   ],
   "limito": [
@@ -82567,6 +82801,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "licuado": [
@@ -84149,6 +84389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title19",
       "art-656",
       "Artículo 656. Certificación de dominio y cargas."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-38",
+      "Artículo 38. Derecho a la realización de pactos de conv"
     ]
   ],
   "liberando": [
@@ -86695,6 +86941,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "licenciatario": [
@@ -93777,6 +94029,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-13",
       "Artículo 13. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-14",
+      "Artículo 14. Transparencia en el gasto público."
     ]
   ],
   "librilla": [
@@ -94685,6 +94943,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 8/1997, de 23 de diciembre, por la que "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "ligamento": [
@@ -94859,6 +95123,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-65",
       "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-16",
+      "Artículo 16. Financiación del Plan gallego de investiga"
     ]
   ],
   "licuables": [
@@ -97477,6 +97747,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "liii": [

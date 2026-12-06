@@ -4027,6 +4027,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-59",
       "Artículo 59. Coordinación y garantía de eficiencia en e"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración local."
     ]
   ],
   "duplicidades": [
@@ -12569,6 +12575,42 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title10",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto Cultural de Castellón, SA (PCC)."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-22",
+      "Artículo 22. Agencia Valenciana de Prestaciones Sociale"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-25",
+      "Artículo 25. Instituto Valenciano de la Exportación, SA"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-27",
+      "Artículo 27. Instituto Valenciano de Vivienda, SA (IVVS"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguridad y Promoción Industrial Valencian"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
     ]
   ],
   "duplicadas": [
@@ -13307,6 +13349,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-30",
       "Artículo 30. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
     ]
   ],
   "dudar": [
@@ -16121,6 +16175,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas correctoras de las conductas leves"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-18",
+      "Artículo 18. Incumplimiento puntual de los deberes."
     ]
   ],
   "duero": [

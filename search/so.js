@@ -19257,6 +19257,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-41",
       "Artículo 41. Colaboración."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "solidos": [
@@ -33673,6 +33679,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-30",
       "Artículo 30. Puesta a disposición."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad y reparación de daños."
     ]
   ],
   "soporta": [
@@ -35631,6 +35655,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-75",
       "Artículo 75. Elementos cuantitativos."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito material."
     ]
   ],
   "solvencia": [
@@ -64057,6 +64087,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "someterla": [
@@ -74343,6 +74379,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Electores."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title6",
+      "art-24",
+      "Artículo 24. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-10",
+      "Artículo 10. Los comités de evaluación."
     ]
   ],
   "societarios": [
@@ -78739,6 +78793,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "solicitase": [
@@ -79197,6 +79257,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-15",
       "Artículo 15. Terminación del procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-50",
+      "Artículo 50. Funcionamiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-42",
+      "Artículo 42. Funcionamiento."
     ]
   ],
   "solicitarla": [
@@ -83175,6 +83253,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-22",
+      "Artículo 22. Establecimientos de Juegos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-47",
+      "Artículo 47. Protección de datos."
     ]
   ],
   "solidarios": [
@@ -85127,6 +85217,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-34",
       "Artículo 34. Funciones de los cargos de la Junta de Gob"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title5",
+      "art-45",
+      "Artículo 45. De las prestaciones para las personas afec"
     ]
   ],
   "sordos": [
@@ -88483,6 +88579,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-61",
+      "Artículo 61. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title5",
+      "art-46",
+      "Artículo 46. Garantía de su uso."
     ]
   ],
   "sobrevengan": [
@@ -91267,6 +91375,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title3",
+      "art-20",
+      "Artículo 20. Criterios de organización territorial."
     ]
   ],
   "sod": [
@@ -91601,6 +91721,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-26",
       "Artículo 26. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
     ]
   ],
   "sobrepresiones": [
@@ -94177,6 +94303,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-25",
       "Artículo 25. Impuestos cedidos a la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-11",
+      "Artículo 11. Inserción y orientación en el ámbito del e"
     ]
   ],
   "sobreexplotados": [
@@ -94663,6 +94795,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. El sistema bibliotecario de Canarias."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-41",
+      "Artículo 41. Otras ayudas en el ámbito de la educación."
     ]
   ],
   "sonorama": [
@@ -97037,6 +97175,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-5",
+      "Artículo 5. Rendición de cuentas."
     ]
   ],
   "sordociegas": [
@@ -97471,6 +97615,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-34",
       "Artículo 34. Accesibilidad de los sistemas de comunicac"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-61",
+      "Artículo 61. Apoyos a la comunicación y comprensión de "
     ]
   ],
   "sostuviere": [
@@ -97819,6 +97969,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-45",
+      "Artículo 45. Funcionamiento."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-82",
+      "Artículo 82. Órganos colegiados."
     ]
   ],
   "sobrevenga": [
@@ -99611,6 +99773,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "sometiendose": [
@@ -100009,6 +100177,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-84",
       "Artículo 84. Publicidad de los bienes del Fondo de Tier"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen aplicable."
     ]
   ],
   "sospechas": [
@@ -101113,6 +101287,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "solemnidad": [
@@ -102129,6 +102309,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-55",
       "Artículo 55. Acuerdo para la integración socioeducativa"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los hijos e hijas de las vícti"
     ]
   ],
   "sofia": [
@@ -102407,6 +102593,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-13",
+      "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
     ]
   ],
   "solucionarlas": [
@@ -102977,6 +103169,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-35",
       "Artículo 35. Centros y ámbitos de formación, fines y of"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-7",
+      "Artículo 7. Reagrupación familiar."
     ]
   ],
   "socioeducativas": [
@@ -105905,6 +106103,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-17",
+      "Artículo 17. Atención integrada de carácter social y sa"
     ]
   ],
   "sociosanitarias": [
@@ -108719,6 +108923,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-18",
       "Artículo 18. Objeto de los Planes de Movilidad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "socioculturales": [
@@ -109375,6 +109585,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Movilidad y cooperación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas del sector público."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-36",
+      "Artículo 36. Investigación en materia de violencia sobr"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-67",
+      "Artículo 67. Medidas para erradicar la violencia ejerci"
     ]
   ],
   "solados": [
@@ -109909,6 +110143,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-107",
       "Artículo 107. Prohibiciones de contratar."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-11",
+      "Artículo 11. Distrito único."
     ]
   ],
   "sobrevino": [
@@ -110815,6 +111055,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-22",
       "Artículo 22. Información en materia normativa."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas de protección "
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "solventes": [
@@ -110991,6 +111243,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "soltas": [
@@ -111345,6 +111603,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-30",
       "Artículo 30. Fomento de la contratación de trabajadores"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
     ]
   ],
   "sobreinjertado": [
@@ -112663,6 +112927,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-19",
       "Artículo 19. Comunicación por parte de personas menores"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-38",
+      "Artículo 38. Intervención, coordinación y comunicación."
     ]
   ],
   "socorros": [
@@ -114551,6 +114821,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-37",
       "Artículo 37. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "sobrepeso": [
@@ -114619,6 +114895,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-74",
       "Artículo 74. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-11",
+      "Artículo 11. Juventud, salud y deporte."
     ]
   ],
   "sociodemografica": [
@@ -118769,6 +119051,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Jefe de Sala de SOS Navarra. Modificación d"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-15",
+      "Artículo 15. Teléfono de emergencias 1-1-2."
     ]
   ],
   "socorristas": [
@@ -119537,6 +119831,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-59",
+      "Artículo 59. Prestaciones."
     ]
   ],
   "sonas": [
@@ -121271,6 +121577,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-37",
       "Artículo 37. Trabajo doméstico y personas cuidadas y cu"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-67",
+      "Artículo 67. Medidas para erradicar la violencia ejerci"
     ]
   ],
   "solicitandoles": [
@@ -123825,6 +124137,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "sobretarifados": [
@@ -123869,6 +124187,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Tasa fiscal sobre el juego."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "sociabilidad": [
@@ -125613,6 +125937,20 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-97",
       "Artículo 97."
+    ]
+  ],
+  "socioasistencial": [
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
     ]
   ]
 };

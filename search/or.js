@@ -23373,6 +23373,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Movilidad y cooperación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-33",
+      "Artículo 33. Objetivos y finalidad."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "ordenadora": [
@@ -28163,6 +28175,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title9",
       "art-123",
       "Artículo 123. Principios orientadores."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios comunes."
     ]
   ],
   "ordenara": [
@@ -32529,6 +32547,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-16",
       "Artículo 16. Jefe del Cuerpo."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-22",
+      "Artículo 22. Del informador o informadora juvenil y del"
     ]
   ],
   "organizarse": [
@@ -33877,6 +33901,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a las personas emprendedo"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
     ]
   ],
   "ordenando": [
@@ -42477,6 +42513,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-25",
       "Artículo 25. Objeto del servicio."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-71",
+      "Artículo 71. Actividad de inspección."
     ]
   ],
   "ordenarle": [
@@ -47045,6 +47087,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-33",
       "Artículo 33. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title6",
+      "art-24",
+      "Artículo 24. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "organizaran": [
@@ -54517,6 +54571,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos lingüísticos."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos lingüísticos."
     ]
   ],
   "oral": [
@@ -72235,6 +72295,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ordenaciones": [
@@ -76289,6 +76355,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-24",
+      "Artículo 24. Suspensión y revocación de la adscripción."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-56",
+      "Artículo 56. Confirmación, modificación o levantamiento"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-15",
+      "Artículo 15. Control del objetivo de estabilidad en la "
     ]
   ],
   "ordeno": [
@@ -79021,6 +79105,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-143",
       "Artículo 143. Calificación y graduación de las infracci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "orientativa": [
@@ -79997,6 +80087,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title14",
       "art-211",
       "Artículo 211. Sanciones en materia de comercialización "
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas cautelares."
     ]
   ],
   "orientativo": [
@@ -81599,6 +81695,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-58",
       "Artículo 58. Asignación presupuestaria y gestión orient"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas de sensibilización y formación."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de la evaluación."
     ]
   ],
   "ortogonal": [
@@ -82189,6 +82297,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-62",
       "Artículo 62. Modificación sustancial y no sustancial, c"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-16",
+      "Artículo 16. Control del objetivo de estabilidad tras l"
     ]
   ],
   "oriente": [
@@ -82617,6 +82731,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-41",
       "Artículo 41. Asamblea general de delegados."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-111",
+      "Artículo 111. Transferencia de conocimiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-22",
+      "Artículo 22. Del informador o informadora juvenil y del"
     ]
   ],
   "ortopedica": [
@@ -83017,6 +83143,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-5",
       "Artículo 5. Características de los planes y programas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
     ]
   ],
   "orientadora": [
@@ -83931,6 +84063,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-155",
       "Artículo 155. Mercados de productos agrarios en origen "
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
     ]
   ],
   "origenes": [
@@ -84887,6 +85025,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-17",
+      "Artículo 17. Sistema Integral de Apoyo al Emprendedor p"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
     ]
   ],
   "ortofotografias": [
@@ -85301,6 +85451,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "ordenamientos": [
@@ -85405,6 +85561,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-20",
       "Artículo 20. Colaboración con el Protectorado y con el "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-42",
+      "Artículo 42. Proceso de racionalización administrativa "
     ]
   ],
   "originador": [
@@ -87303,6 +87465,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de utilización de las lenguas y modal"
     ]
   ],
   "organizativamente": [
@@ -90883,6 +91057,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-33",
+      "Artículo 33. Objetivos y finalidad."
     ]
   ],
   "ordenarlas": [

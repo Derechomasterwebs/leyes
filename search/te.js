@@ -30231,6 +30231,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-48",
       "Artículo 48. Usos turísticos y no consuntivos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-69",
+      "Artículo 69. Naturaleza y fines."
     ]
   ],
   "terrorismo": [
@@ -41231,6 +41237,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
     ]
   ],
   "telematico": [
@@ -57837,6 +57849,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención temprana."
     ]
   ],
   "tecnologicos": [
@@ -61045,6 +61063,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "telefonicas": [
@@ -70781,6 +70805,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-41",
       "Artículo 41. Principios del sistema integrado de orient"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "telematicamente": [
@@ -73033,6 +73069,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "terminados": [
@@ -75387,6 +75429,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "telefono": [
@@ -83391,6 +83439,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Líneas básicas de la política de residuos d"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "tema": [
@@ -87411,6 +87465,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-15",
+      "Artículo 15. Teléfono de emergencias 1-1-2."
     ]
   ],
   "teleasistencia": [
@@ -88261,6 +88321,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Comisiones Provinciales de Colaboración de"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "tervicies": [
@@ -95759,6 +95825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-120",
       "Artículo 120. Garantías de los procedimientos disciplin"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
     ]
   ],
   "tenerlos": [
@@ -96389,6 +96461,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-137",
       "Artículo 137. Fomento de los desplazamientos peatonales"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación, modificación y supresión de cent"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-67",
+      "Artículo 67. Principios de calidad."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción de infraestructuras de telecomuni"
     ]
   ],
   "terna": [
@@ -100863,6 +100953,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-7",
+      "Artículo 7. Equilibrio territorial y campus universitar"
     ]
   ],
   "terrenales": [
@@ -102781,6 +102883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-13",
+      "Artículo 13. Programas, ejes prioritarios, retos u otro"
     ]
   ],
   "tensiones": [
@@ -103801,6 +103909,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-11",
       "Artículo 11. Órganos de asesoramiento y comisiones de t"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-42",
+      "Artículo 42. Funcionamiento."
     ]
   ],
   "tenian": [
@@ -104385,6 +104499,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de las supresiones de las entidade"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-24",
+      "Artículo 24. Agencia Valenciana de la Energía (AVEN)."
     ]
   ],
   "tenderse": [
@@ -106887,6 +107013,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-39",
       "Artículo 39. Servicio de atención de llamadas de emerge"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-15",
+      "Artículo 15. Teléfono de emergencias 1-1-2."
     ]
   ],
   "temeraria": [
@@ -107105,6 +107237,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-40",
       "Artículo 40. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
     ]
   ],
   "terapeutica": [
@@ -112285,6 +112423,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "temer": [
@@ -114033,6 +114177,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-10",
+      "Artículo 10. Usos que favorecen el desarrollo de la act"
     ]
   ],
   "teledisparo": [
@@ -118883,6 +119033,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la Universidad de las Hes"
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "termia": [
@@ -119465,6 +119621,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso y permanencia en la escolarización o"
     ]
   ],
   "temporalizacion": [
@@ -120925,6 +121087,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-24",
       "Artículo 24. Recursos humanos del sistema de I+D+i de C"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-14",
+      "Artículo 14. Misión y visión del Plan gallego de invest"
     ]
   ],
   "telemedidas": [
@@ -121805,6 +121973,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Procedimiento para la declaración de incum"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title2",
+      "art-4",
+      "Artículo 4. Procedimiento de declaración de incumplimie"
     ]
   ],
   "teletransmision": [
@@ -122731,6 +122905,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-26",
       "Artículo 26. Indemnización en los casos de denegación d"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-31",
+      "Artículo 31. Defensa y asistencia jurídica."
     ]
   ],
   "templos": [
@@ -125245,6 +125425,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-56",
+      "Artículo 56. Animales de asistencia y animales de terap"
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
     ]
   ],
   "terremoto": [
@@ -125283,6 +125481,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-58",
       "Artículo 58. Modificación de la Ley 5/2011, de 26 de di"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "terminantemente": [
@@ -125927,6 +126131,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "televisivos": [
@@ -127587,6 +127797,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
     ]
   ],
   "tender": [
@@ -127763,6 +127979,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-18",
       "Artículo 18. Cohesión y bienestar sociales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "temporeros": [
@@ -128043,6 +128265,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-58",
       "Artículo 58. Territorialización."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-47",
+      "Artículo 47. Territorialización y especialización de lo"
     ]
   ],
   "terraza": [
@@ -129891,6 +130119,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "tensores": [
@@ -130317,6 +130575,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Contenido."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-47",
+      "Artículo 47. Territorialización y especialización de lo"
     ]
   ],
   "telepeaje": [
@@ -130949,6 +131213,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-5",
       "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-6",
+      "Artículo 6. Formación de emprendedores fuera de los cen"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-22",
+      "Artículo 22. Coeducación."
     ]
   ],
   "techa": [
@@ -132097,6 +132373,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-22",
       "Artículo 22. Finalidad."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "termostatos": [
@@ -133615,6 +133897,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "telecabines": [
@@ -134973,6 +135261,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Colegiación."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "temporeras": [
@@ -135095,6 +135389,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "telesquies": [
@@ -135393,6 +135693,38 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ]
+  ],
+  "teletramitacion": [
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
+    ]
+  ],
+  "tecnoloxia": [
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ]
+  ],
+  "teatres": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
+    ]
+  ],
+  "telesquis": [
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ]
 };

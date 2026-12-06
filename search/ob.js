@@ -20969,6 +20969,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-31",
       "Artículo 31. Ventas a pérdida."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "obtendra": [
@@ -33167,6 +33173,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-153",
       "Artículo 153. Normas comunes."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-63",
+      "Artículo 63. Documentación de la inspección."
     ]
   ],
   "obrantes": [
@@ -46983,6 +46995,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-112",
       "Artículo 112. Carácter reglado."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
     ]
   ],
   "obren": [
@@ -52321,6 +52339,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-128",
       "Artículo 128. Adscripción provisional."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title3",
+      "art-9",
+      "Artículo 9. Fondo de Reserva para Deuda."
     ]
   ],
   "obtiene": [
@@ -56011,6 +56035,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Colaboración de los particulares."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-10",
+      "Artículo 10. Consumo y utilización de determinados prod"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-48",
+      "Artículo 48. Documentación de la actuación inspectora."
     ]
   ],
   "obre": [
@@ -61651,6 +61687,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-31",
       "Artículo 31. Constitución de garantías mediante seguro "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "obsequio": [
@@ -62527,6 +62569,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "obliterados": [
@@ -63295,6 +63343,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "obstaculicen": [
@@ -64907,6 +64961,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "obtuviere": [
@@ -65339,6 +65405,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-83",
       "Artículo 83. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-17",
+      "Artículo 17. Empresas titulares de autorizaciones para "
     ]
   ],
   "obedece": [
@@ -65737,6 +65809,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Armamento."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-46",
+      "Artículo 46. Obligaciones de los inspeccionados."
     ]
   ],
   "obstaculizado": [
@@ -65987,6 +66065,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios para la simplificación de procedi"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-8",
+      "Artículo 8. Planificación y coordinación."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-17",
+      "Artículo 17. Determinaciones mínimas de los instrumento"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-42",
+      "Artículo 42. Proceso de racionalización administrativa "
     ]
   ],
   "obesidad": [
@@ -67737,6 +67833,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-32",
       "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-35",
+      "Artículo 35. Transparencia en la acción de gobierno y r"
     ]
   ],
   "obtienen": [
@@ -69163,6 +69265,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "objetivadas": [
@@ -71811,6 +71919,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-41",
+      "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones por incumplimiento de los deb"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "observadora": [
@@ -73563,6 +73689,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-25",
+      "Artículo 25. Escolarización."
     ]
   ],
   "observandose": [
@@ -74839,6 +74971,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de los pacientes inscritos en"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-45",
+      "Artículo 45. Funciones de la Inspección de Consumo."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-54",
+      "Artículo 54. Adopción."
     ]
   ],
   "obsequie": [
@@ -75665,6 +75809,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-38",
       "Artículo 38. Evaluación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-53",
+      "Artículo 53. Composición."
     ]
   ],
   "obstaran": [
@@ -77527,6 +77677,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "obten": [

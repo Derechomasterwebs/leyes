@@ -19371,6 +19371,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-41",
       "Artículo 41. Suspensión de las actuaciones."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
     ]
   ],
   "efectuadas": [
@@ -24767,6 +24773,42 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title10",
       "art-132",
       "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-74",
+      "Artículo 74. Naturaleza del consejo social."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas de protección "
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-42",
+      "Artículo 42. Colaboración entre la Ertzaintza y las pol"
     ]
   ],
   "eficientes": [
@@ -28837,6 +28879,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de organización y funci"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-18",
+      "Artículo 18. Sistemas de evaluación."
     ]
   ],
   "efec": [

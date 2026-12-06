@@ -2084,5 +2084,13 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
+  ],
+  "ipg": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-18",
+      "Artículo 18. Instituto del Paisaje de la Generalitat (I"
+    ]
   ]
 };

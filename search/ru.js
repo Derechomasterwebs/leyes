@@ -3327,6 +3327,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-102",
       "Artículo 102. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-40",
+      "Artículo 40. Funciones de los/las vocales."
     ]
   ],
   "rubrica": [
@@ -6779,6 +6785,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-35",
       "Artículo 35. Autorización de demolición en bienes catal"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title1",
+      "art-2",
+      "Artículo 2. Deber de edificar y plazo."
     ]
   ],
   "ruptura": [
@@ -7537,6 +7555,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Conflictos objeto de mediación social y fam"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "ruinosas": [
@@ -14707,6 +14731,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "rutina": [

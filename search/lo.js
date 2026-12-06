@@ -8473,6 +8473,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-75",
       "Artículo 75. Beneficios."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-28",
+      "Artículo 28. La Red de Albergues Juveniles de Galicia."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "localizara": [
@@ -13723,6 +13741,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-22",
       "Artículo 22. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-81",
+      "Artículo 81. Competencias de la Administración local."
     ]
   ],
   "logra": [
@@ -15407,6 +15431,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "logopedas": [
@@ -15517,6 +15547,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con las Administraciones Pública"
     ]
   ],
   "log": [
@@ -18029,6 +18089,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos y Finalidad."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-35",
+      "Artículo 35. Transparencia en la acción de gobierno y r"
     ]
   ],
   "locomocion": [
@@ -18585,6 +18657,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "longitud": [
@@ -20641,6 +20719,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "logran": [
@@ -20945,6 +21029,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-10",
+      "Artículo 10. Infraestructuras de telecomunicaciones en "
     ]
   ],
   "lo3": [
@@ -21915,6 +22005,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-38",
       "Artículo 38. Modificación de la Ley 3/1999, de 10 de ma"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-11",
+      "Artículo 11. Inserción y orientación en el ámbito del e"
     ]
   ],
   "logo": [
@@ -24239,6 +24335,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-81",
       "Artículo 81. Programas de tecnificación deportiva y ser"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "loteria": [
@@ -25025,6 +25127,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-142",
       "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-31",
+      "Artículo 31. Valorización de resultados y fondo de prue"
     ]
   ],
   "localizables": [
@@ -25251,6 +25359,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Carácter voluntario de la colegiación."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
     ]
   ],
   "logopedia": [
@@ -25367,6 +25481,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con las Administraciones Pública"
     ]
   ],
   "lorenzo": [

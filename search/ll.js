@@ -14293,6 +14293,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-31",
       "Artículo 31. Encomienda de gestión entre administracion"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "llegasen": [
@@ -22409,6 +22421,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-139",
       "Artículo 139. Repudiación y aceptación de herencias."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "llamaran": [
@@ -23289,6 +23307,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-87",
       "Artículo 87. Procedimiento de adjudicación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 16/1999, de "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "llevarlos": [
@@ -23561,6 +23591,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-67",
+      "Artículo 67. Principios de calidad."
     ]
   ],
   "llenado": [
@@ -26001,6 +26037,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "llegarse": [
@@ -29549,6 +29597,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-53",
       "Artículo 53. Censos."
+    ]
+  ],
+  "llum": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-14",
+      "Artículo 14. Fundación de la Comunitat Valenciana La Ll"
     ]
   ]
 };

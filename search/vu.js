@@ -1785,6 +1785,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-31",
       "Artículo 31. Fomento de la igualdad en los medios de co"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-66",
+      "Artículo 66. Otras infracciones."
     ]
   ],
   "vulnerado": [
@@ -2225,6 +2231,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-29",
       "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title5",
+      "art-44",
+      "Artículo 44. Recursos y reclamaciones."
     ]
   ],
   "vuelva": [

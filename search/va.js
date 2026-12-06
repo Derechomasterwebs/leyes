@@ -29727,6 +29727,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-35",
       "Artículo 35. Procedimiento de la pérdida de calificació"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "vasco": [
@@ -36637,6 +36643,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title5",
+      "art-15",
+      "Artículo 15. Profesorado."
     ]
   ],
   "variaran": [
@@ -43359,6 +43371,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-53",
       "Artículo 53. Censos."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la carta."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-2",
+      "Artículo 2. Los derechos sociales."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios de actuación en el ámbito de lo"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguridad y vinculación al territorio."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-16",
+      "Artículo 16. De las personas que sufran marginación, po"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-26",
+      "Artículo 26. Principios rectores de los poderes público"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title6",
+      "art-48",
+      "Artículo 48. Principios rectores de la actuación de la "
     ]
   ],
   "valencianidad": [
@@ -46669,6 +46729,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-9",
+      "Artículo 9. Obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "variabilidad": [
@@ -47111,6 +47183,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "vaciado": [
@@ -51807,6 +51885,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Centros de interpretación del patrimonio cu"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Consejo Asesor en Investigac"
     ]
   ],
   "vainilla": [
@@ -55985,6 +56069,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-56",
       "Artículo 56. Necesidad de registro de los contratos."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "vacunacion": [
@@ -56641,6 +56731,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones de vacunación y programas de dete"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "varsovia": [
@@ -59377,6 +59473,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-51",
       "Artículo 51. Rodaje de obras cinematográficas y audiovi"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-92",
+      "Artículo 92. Personal docente e investigador."
     ]
   ],
   "varia": [
@@ -61505,6 +61607,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-77",
       "Artículo 77. Sanciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-44",
+      "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "validara": [
@@ -61645,6 +61759,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-120",
       "Artículo 120. Efectos de la inscripción en el Registro "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación del Registro."
     ]
   ],
   "vabt": [
@@ -62841,6 +62961,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-29",
       "Artículo 29. Creación y composición."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-39",
+      "Artículo 39. Comisión de Coordinación de las Policías L"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-49",
+      "Artículo 49. Asociación para prestar servicios policial"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "valija": [
@@ -65725,6 +65863,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Registro de vacunación de Cataluña."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-21",
+      "Artículo 21. Cartera común básica de servicios en la Co"
     ]
   ],
   "vacunales": [
@@ -66141,6 +66285,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "vajilla": [
@@ -68101,6 +68251,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-6",
+      "Artículo 6. Consell Valencià de l'Esport."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-52",
+      "Artículo 52. Informes."
     ]
   ],
   "valorizaran": [
@@ -69229,6 +69391,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la producción y a la co"
     ]
   ],
   "valladas": [
@@ -69657,6 +69825,14 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ]
+  ],
+  "valencianoparlantes": [
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-53",
+      "Artículo 53."
     ]
   ]
 };

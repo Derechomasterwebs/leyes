@@ -18161,6 +18161,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-44",
       "Artículo 44. Fines del Gobierno de Aragón en el ámbito "
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-29",
+      "Artículo 29. Deberes."
     ]
   ],
   "guepardo": [
@@ -18239,6 +18245,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-76",
       "Artículo 76. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-77",
+      "Artículo 77. Principio de proporcionalidad."
     ]
   ],
   "guadalajara": [

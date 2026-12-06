@@ -1539,6 +1539,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-9",
       "Artículo 9. Guarda y custodia de los hijos e hijas."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de la violencia sobre la mujer."
     ]
   ],
   "psicologica": [
@@ -5319,6 +5325,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-48",
       "Artículo 48. La salud laboral."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-67",
+      "Artículo 67. Infracciones muy graves."
     ]
   ],
   "psiquicamente": [
@@ -7403,6 +7421,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-24",
       "Artículo 24. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-42",
+      "Artículo 42. Detección y asistencia."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo común de actuación sanitaria ant"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
     ]
   ],
   "psicotecnicas": [
@@ -8063,6 +8099,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-22",
       "Artículo 22. Actuaciones en materia de transexualidad e"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas que se han de adoptar por las Admi"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos de las personas con discapacidad "
     ]
   ],
   "psicofisica": [
@@ -10879,6 +10927,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-54",
+      "Artículo 54. Asistencia psicosocial."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-66",
+      "Artículo 66. Centros de emergencia."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-67",
+      "Artículo 67. Centros de recuperación integral."
     ]
   ],
   "psicofisico": [
@@ -12777,6 +12843,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-24",
       "Artículo 24. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "psicofarmacos": [

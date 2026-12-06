@@ -6359,6 +6359,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-21",
       "Artículo 21. Fines."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-18",
+      "Artículo 18. Objetivos y Finalidad."
     ]
   ],
   "ayudara": [

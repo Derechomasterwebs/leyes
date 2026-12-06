@@ -8449,6 +8449,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-17",
       "Artículo 17. Criterios de cómputo de recursos económico"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-96",
+      "Artículo 96. Conciliación de la vida familiar y laboral"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-100",
+      "Artículo 100. Conciliación de la vida familiar y labora"
     ]
   ],
   "historica": [
@@ -31915,6 +31927,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-87",
       "Artículo 87. Silencio administrativo."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
     ]
   ],
   "hipocarbonicos": [
@@ -41873,6 +41891,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-3",
+      "Artículo 3. Promoción de la creatividad empresarial."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title5",
+      "art-71",
+      "Artículo 71. Acuerdos de colaboración."
     ]
   ],
   "hito": [
@@ -42891,6 +42921,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-26",
       "Artículo 26. Atribución del impuesto complementario pri"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-47",
+      "Artículo 47. Protección de datos."
     ]
   ],
   "hipoteticamente": [
@@ -44549,6 +44585,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "hidromasaje": [
@@ -47675,6 +47717,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "histidina": [

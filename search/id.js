@@ -15183,6 +15183,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "identificarse": [
@@ -23947,6 +23959,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "idiomas": [
@@ -25181,6 +25199,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas de apoyo a la consolidación del pr"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-19",
+      "Artículo 19. Medidas de apoyo a las personas emprendedo"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "identidades": [
@@ -29739,6 +29775,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones leves."
     ]
   ],
   "identificandose": [
@@ -30771,6 +30813,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-10",
+      "Artículo 10. Objetivos del Plan gallego de investigació"
     ]
   ],
   "ideales": [
@@ -31531,6 +31579,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-32",
       "Artículo 32. Declaración de área y punto de interés art"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-26",
+      "Artículo 26. Información relativa a adquisición de vivi"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la protección efectiva."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la atención integral y especiali"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho a la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la intimidad y privacidad."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos laborales."
     ]
   ],
   "identification": [
@@ -32047,6 +32131,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-12",
+      "Artículo 12. Convivencia en el ámbito educativo."
     ]
   ],
   "ideologia": [
@@ -32787,6 +32877,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-17",
+      "Artículo 17. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "identificarlas": [
@@ -33681,6 +33783,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Medios de participación juvenil."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-48",
+      "Artículo 48. Fomento de la participación juvenil."
     ]
   ],
   "ideologicos": [
@@ -33752,6 +33860,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
     ],
     [
       "BOE-A-2015-5330",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-11413",
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
@@ -34257,6 +34371,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
     ]
   ],
   "identitaria": [
@@ -34413,6 +34533,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-15",
+      "Artículo 15. Seguridad y vinculación al territorio."
     ]
   ],
   "identificarles": [

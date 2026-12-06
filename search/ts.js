@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title1",
       "art-2",
       "Artículo 2. Personas beneficiarias de la ayuda."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "tshrh": [

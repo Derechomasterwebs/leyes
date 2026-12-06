@@ -3091,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-82",
       "Artículo 82. Constancia en la escritura de enajenación "
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de concurso."
     ]
   ],
   "editar": [
@@ -13469,6 +13475,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "editores": [
@@ -14433,6 +14445,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-26",
       "Artículo 26. El Consejo de Informativos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "editor": [
@@ -16163,6 +16181,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "edictal": [
@@ -19629,6 +19653,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto y material curri"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de los usuarios."
     ]
   ],
   "edafologicas": [
@@ -20561,6 +20591,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2013-3146",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3146",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-3146",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-3146",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2013-3146",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "ede": [
@@ -21441,6 +21501,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos de la actividad urbanística públi"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title2",
+      "art-5",
+      "Artículo 5. Efectos y contenido de la declaración de in"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de concurso."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la aprobación de los Pr"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-11",
+      "Artículo 11. Relaciones entre el agente edificador y la"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-12",
+      "Artículo 12. Facultades del agente edificador."
     ]
   ],
   "editen": [
@@ -22753,6 +22861,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-17",
       "Artículo 17. Grandes superficies comerciales."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
     ]
   ],
   "edifico": [
@@ -23123,6 +23237,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-21",
       "Artículo 21. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-12",
+      "Artículo 12. Convivencia en el ámbito educativo."
     ]
   ],
   "edu": [
@@ -23721,6 +23841,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-39",
       "Artículo 39. Conservación de Conjuntos Históricos."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
     ]
   ],
   "edafologia": [
@@ -24929,6 +25055,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulación académica habilitante para la co"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-18",
+      "Artículo 18. De los servicios a la juventud."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-23",
+      "Artículo 23. De la formación de las personas educadoras"
     ]
   ],
   "edic": [
@@ -25569,6 +25707,54 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-191",
       "Artículo 191. Venta forzosa."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de concurso."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-8",
+      "Artículo 8. Definición, objeto y función de los Program"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la aprobación de los Pr"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-11",
+      "Artículo 11. Relaciones entre el agente edificador y la"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-12",
+      "Artículo 12. Facultades del agente edificador."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-16",
+      "Artículo 16. Culminación del proceso de ejecución de la"
     ]
   ],
   "edafologicos": [
@@ -26175,6 +26361,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-23",
+      "Artículo 23. Currículos educativos."
     ]
   ]
 };

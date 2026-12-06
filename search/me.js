@@ -55817,6 +55817,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-110",
       "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "mesas": [
@@ -66227,6 +66233,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "medido": [
@@ -76685,6 +76697,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title9",
       "art-83",
       "Artículo 83. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "mediando": [
@@ -77619,6 +77637,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-30",
       "Artículo 30. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de los premios."
     ]
   ],
   "mensurables": [
@@ -82551,6 +82575,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "mentalmente": [
@@ -85255,6 +85285,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "mezclados": [
@@ -92411,6 +92453,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-32",
+      "Artículo 32. Publicación, difusión y acceso a publicaci"
     ]
   ],
   "merman": [
@@ -93169,6 +93217,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-42",
       "Artículo 42. Las mancomunidades de interés general urba"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-16",
+      "Artículo 16. Agencia Valenciana de Movilidad (AVM)."
     ]
   ],
   "menosprecien": [
@@ -96355,6 +96409,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-7",
+      "Artículo 7. Políticas activas de fomento del empleo aut"
     ]
   ],
   "mejoraran": [
@@ -98783,6 +98849,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-22",
       "Artículo 22. Información sobre ordenación del territori"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-11",
+      "Artículo 11. Coordinación."
     ]
   ],
   "medien": [
@@ -109905,6 +109983,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
     ]
   ],
   "metrologica": [
@@ -110233,6 +110317,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "mejorarse": [
@@ -112297,6 +112387,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-21",
       "Artículo 21. De los transportes metropolitanos."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "mejilloneras": [
@@ -112437,6 +112533,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-31",
       "Artículo 31. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "mentorizacion": [
@@ -112463,6 +112571,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas de apoyo a la consolidación del pr"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la producción y a la co"
     ]
   ],
   "merced": [
@@ -112753,6 +112867,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios."
     ]
   ],
   "merluza": [
@@ -115307,6 +115427,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes con respecto a la limitación del e"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-42",
+      "Artículo 42. Detección y asistencia."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos del profesorado."
     ]
   ],
   "membrana": [
@@ -115671,6 +115809,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "mercadotecnia": [
@@ -120795,6 +120939,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-5",
+      "Artículo 5. Agentes del Sistema gallego de investigació"
     ]
   ],
   "mediaset": [

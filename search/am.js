@@ -13227,6 +13227,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "ampliando": [
@@ -21527,6 +21539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-115",
       "Artículo 115. Concurso de provisión de puestos de traba"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-16",
+      "Artículo 16. Condiciones de los contratos."
     ]
   ],
   "ambulancia": [
@@ -26085,6 +26103,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-18",
       "Artículo 18. Garantías para la participación de la ciud"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de apoyo a la innovación."
     ]
   ],
   "amortizada": [
@@ -26437,6 +26461,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación de autorizaciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-9",
+      "Artículo 9. Reordenación de efectivos."
     ]
   ],
   "amueblados": [
@@ -26849,6 +26879,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas para la aplicación del régimen de la"
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la extensión de la cobertura fin"
     ]
   ],
   "amparado": [
@@ -27715,6 +27757,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-137",
       "Artículo 137. Extinción del reconocimiento de la figura"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "amparara": [
@@ -36007,6 +36055,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-19",
       "Artículo 19. Medidas en materia de servicios sanitarios"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-59",
+      "Artículo 59. La Red de la Generalitat de Asistencia Soc"
     ]
   ],
   "amistosos": [
@@ -37161,6 +37215,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "amenace": [
@@ -39995,6 +40055,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-17",
       "Artículo 17. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "amperios": [
@@ -42141,6 +42207,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen disciplinario de los alumnos."
     ]
   ],
   "ampliarlas": [
@@ -42793,6 +42865,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "ambientalmente": [
@@ -48719,6 +48803,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-51",
       "Artículo 51. Sistema de financiación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-57",
+      "Artículo 57. Valoración de los servicios traspasados."
     ]
   ],
   "aministracion": [

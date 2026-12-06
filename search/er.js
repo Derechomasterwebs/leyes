@@ -5151,6 +5151,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-27",
       "Artículo 27. Formalización del acceso a la información "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización del acceso y costes."
     ]
   ],
   "erroneas": [
@@ -5291,6 +5297,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito del sistema educat"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "erronea": [
@@ -8535,6 +8547,60 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-44",
       "Artículo 44. Práctica de la inspección."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-5",
+      "Artículo 5. Departamento competente en seguridad públic"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-25",
+      "Artículo 25. Consejo Rector."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-35",
+      "Artículo 35. Integración y coordinación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-42",
+      "Artículo 42. Colaboración entre la Ertzaintza y las pol"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-43",
+      "Artículo 43. Comisiones de coordinación policial de ámb"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-55",
+      "Artículo 55. Seguridad privada."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-62",
+      "Artículo 62. Emergencias derivadas de actuaciones crimi"
     ]
   ],
   "eresma": [
@@ -8643,6 +8709,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en el dominio público hidráuli"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "erosivos": [
@@ -9985,6 +10057,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "erotismo": [
@@ -10007,6 +10085,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-17",
       "Artículo 17. Documentación que hay que presentar con la"
+    ]
+  ],
+  "eritemas": [
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ]
 };

@@ -113,6 +113,12 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title1",
       "art-14",
       "Artículo 14. Solicitud. Alta en la plataforma e inicio "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "pdj": [
@@ -229,6 +235,14 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "pda": [
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo común de actuación sanitaria ant"
     ]
   ]
 };

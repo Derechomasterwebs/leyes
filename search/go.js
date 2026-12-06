@@ -3079,6 +3079,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-37",
       "Artículo 37. Inspección del juego."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad."
     ]
   ],
   "gozar": [
@@ -8443,6 +8449,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-10",
       "Artículo 10. Respeto al secreto industrial y comercial."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-4",
+      "Artículo 4. Régimen jurídico y principios de organizaci"
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title2",
+      "art-5",
+      "Artículo 5. Autoridad pública."
     ]
   ],
   "gocen": [

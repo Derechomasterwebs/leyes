@@ -23587,6 +23587,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "fase": [
@@ -28061,6 +28067,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "factores": [
@@ -41315,6 +41327,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-34",
       "Artículo 34. Instrumentos para la Internacionalización."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-20",
+      "Artículo 20. Concepto y efectos."
     ]
   ],
   "facilmente": [
@@ -46039,6 +46057,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Clases."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-29",
+      "Artículo 29. Inspección y control de las actividades de"
     ]
   ],
   "favoreceran": [
@@ -48615,6 +48639,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-16",
       "Artículo 16. Información y publicidad."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
     ]
   ],
   "favoritismo": [
@@ -52895,6 +52925,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "facilitadas": [
@@ -58405,6 +58447,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
     ]
   ],
   "fachada": [
@@ -59189,6 +59237,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificaciones relativas a los Tributos sob"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "falte": [
@@ -59773,6 +59833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Duración del mandato y sustitución."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-79",
+      "Artículo 79. Cese y sustitución."
     ]
   ],
   "facture": [
@@ -63661,6 +63727,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
     ]
   ],
   "factico": [
@@ -67543,6 +67627,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-10",
+      "Artículo 10. Incremento de plantilla en ejecución de se"
     ]
   ],
   "facilitados": [
@@ -70707,6 +70797,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-50",
       "Artículo 50. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de las máquinas de juego o disp"
     ]
   ],
   "facultara": [
@@ -71447,6 +71543,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-79",
       "Artículo 79. Obligación de reparar el daño."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-23",
+      "Artículo 23. Aprobación del proyecto."
     ]
   ],
   "facilitan": [
@@ -71965,6 +72073,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-122",
       "Artículo 122. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-25",
+      "Artículo 25. Adhesión al Sistema Integral de Apoyo al E"
     ]
   ],
   "favorecen": [
@@ -72213,6 +72327,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-9",
+      "Artículo 9. Usos que favorecen el desarrollo rural sost"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-10",
+      "Artículo 10. Usos que favorecen el desarrollo de la act"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "falseando": [
@@ -72467,6 +72599,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-22",
       "Artículo 22. Criterios de graduación de los incumplimie"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "facilitador": [
@@ -74175,6 +74313,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas de apoyo a los asturianos en el ext"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "fallecidas": [
@@ -77251,6 +77395,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "fabricarse": [
@@ -86843,6 +86993,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de apoyo a la innovación."
     ]
   ],
   "facultar": [
@@ -88075,6 +88231,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-48",
+      "Artículo 48. Asesoramiento y asistencia jurídica gratui"
     ]
   ],
   "facilitarlos": [
@@ -89527,6 +89689,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-32",
       "Artículo 32. Tarjetas de accesibilidad."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-9",
+      "Artículo 9. Juventud, creatividad y espíritu emprendedo"
     ]
   ],
   "facto": [
@@ -89673,6 +89841,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "faenando": [
@@ -90693,6 +90867,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-17",
       "Artículo 17. Colaboración con los ayuntamientos."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "facultando": [
@@ -91825,6 +92011,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-46",
       "Artículo 46. Tipología de las sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-72",
+      "Artículo 72. Decomisos."
     ]
   ],
   "farolas": [
@@ -94563,6 +94755,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios de conducta individual."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "favoritismos": [
@@ -95067,6 +95265,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-62",
       "Artículo 62. Medidas de bioseguridad durante la ejecuci"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "favorecieren": [
@@ -96063,6 +96267,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "falcidia": [
@@ -96835,6 +97045,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo y colaboración con otros agentes que"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-35",
+      "Artículo 35. Integración y coordinación."
     ]
   ],
   "fancinegay": [

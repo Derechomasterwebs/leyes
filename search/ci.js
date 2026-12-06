@@ -4871,6 +4871,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-16",
       "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-22",
+      "Artículo 22. Medidas de apoyo a la financiación pública"
     ]
   ],
   "ciudadano": [
@@ -23899,6 +23905,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Servicios incluidos en el PADI-Comunidad de"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "ciertas": [
@@ -32345,6 +32357,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-135",
       "Artículo 135. Fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-107",
+      "Artículo 107. Programas de actuación conjunta."
     ]
   ],
   "civica": [
@@ -34505,6 +34523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-18",
       "Artículo 18. Financiación privada y fomento del cine y "
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "circo": [
@@ -45885,6 +45909,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cinegeticas": [
@@ -47011,6 +47041,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "cif": [
@@ -47755,6 +47791,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-2",
+      "Artículo 2. Los derechos sociales."
     ]
   ],
   "circuito": [
@@ -49191,6 +49245,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-30",
       "Artículo 30. Principio general."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-41",
+      "Artículo 41. Reparación de daños."
     ]
   ],
   "cia": [
@@ -50991,6 +51051,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title30",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Instituto Valenciano del Audiovisual y la C"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de las supresiones de las entidade"
     ]
   ],
   "circunscriban": [
@@ -52689,6 +52767,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
     ]
   ],
   "circenses": [
@@ -54433,6 +54517,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "circularan": [
@@ -60259,6 +60349,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circunscrito": [
@@ -63331,6 +63427,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-24",
       "Artículo 24. División de la solicitud o del registro de"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias de la Administración local."
     ]
   ],
   "cierra": [
@@ -63599,6 +63701,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ciii": [
@@ -63613,6 +63721,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "circe": [
@@ -69507,6 +69621,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ciales": [
@@ -71419,6 +71539,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cidad": [
@@ -72649,6 +72775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title19",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
     ]
   ],
   "cibercafes": [

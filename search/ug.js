@@ -255,6 +255,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title4",
       "art-47",
       "Artículo 47. Alcance de la autorización ambiental integ"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "ugms": [

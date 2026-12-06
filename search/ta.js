@@ -10881,6 +10881,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "tablon": [
@@ -12217,6 +12223,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en el ejercicio de la función doce"
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos del profesorado."
     ]
   ],
   "tasacion": [
@@ -30411,6 +30423,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "taxi": [
@@ -32071,6 +32089,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-30",
       "Artículo 30. Idoneidad del alto cargo."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "taras": [
@@ -35903,6 +35927,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-15",
       "Artículo 15. Competencias de la Comunidad Autónoma de A"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "tasarse": [
@@ -39637,6 +39667,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-26",
       "Artículo 26. Seguridad en caso de incendio."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva."
     ]
   ],
   "tactica": [
@@ -40015,6 +40051,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-15",
+      "Artículo 15. Teléfono de emergencias 1-1-2."
     ]
   ],
   "tarifadas": [

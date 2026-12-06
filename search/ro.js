@@ -3027,6 +3027,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-18",
       "Artículo 18. Programa de actividad física y deporte en "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "rodeado": [
@@ -4229,6 +4235,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "rodio": [
@@ -5095,6 +5107,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-10",
       "Artículo 10. Complemento de turnicidad."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "rotatorio": [
@@ -6303,6 +6321,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "rodaje": [
@@ -7659,6 +7683,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-87",
       "Artículo 87. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "rodante": [

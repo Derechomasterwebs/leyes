@@ -16903,6 +16903,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de los profesionales en el eje"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "gratificaciones": [
@@ -21237,6 +21243,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-166",
       "Artículo 166. Normas básicas de los procedimientos sanc"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "graduaran": [
@@ -27057,6 +27075,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-11",
       "Artículo 11. Objeto."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "gratuitas": [
@@ -37169,6 +37193,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-53",
       "Artículo 53. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-41",
+      "Artículo 41. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "grabado": [
@@ -39617,6 +39659,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-63",
       "Artículo 63. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
     ]
   ],
   "gravan": [
@@ -45991,6 +46039,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
     ]
   ],
   "grupaje": [
@@ -47699,6 +47753,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones."
     ]
   ],
   "greenhouse": [

@@ -31273,6 +31273,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title10",
       "art-69",
       "Artículo 69. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios generales."
     ]
   ],
   "implementar": [
@@ -35465,6 +35477,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-13",
       "Artículo 13. Simplificación de procedimientos administr"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "impidan": [
@@ -38051,6 +38069,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-17",
       "Artículo 17. Creación del Instituto Vasco de Educación "
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-29",
+      "Artículo 29. Deberes."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "impartirse": [
@@ -38587,6 +38617,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-25",
       "Artículo 25. Apoyo para la actividad profesional."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
     ]
   ],
   "implementara": [
@@ -42509,6 +42545,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-75",
       "Artículo 75. Responsables."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-37",
+      "Artículo 37. Responsabilidad."
     ]
   ],
   "implican": [
@@ -51915,6 +51957,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "impugnarla": [
@@ -55611,6 +55659,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-43",
       "Artículo 43. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-84",
+      "Artículo 84. Acuerdos del consejo social."
     ]
   ],
   "impugnar": [
@@ -61857,6 +61911,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-98",
       "Artículo 98. Extinción."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-25",
+      "Artículo 25. Régimen de impugnaciones."
     ]
   ],
   "imponerse": [
@@ -67057,6 +67117,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-14",
       "Artículo 14. Requisitos para el desarrollo de los progr"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "impulsara": [
@@ -69507,6 +69573,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-115",
       "Artículo 115. Sujetos responsables, procedimiento, obli"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "impuestos": [
@@ -72025,6 +72103,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-59",
       "Artículo 59. El letrado asesor."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-84",
+      "Artículo 84. Acuerdos del consejo social."
     ]
   ],
   "imperativo": [
@@ -72741,6 +72825,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-139",
       "Artículo 139. Calificación."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-90",
+      "Artículo 90. El comisionado universitario o la comision"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-7",
+      "Artículo 7. Irrenunciabilidad de los derechos del consu"
     ]
   ],
   "implicito": [
@@ -73801,6 +73897,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "implicacion": [
@@ -82503,6 +82605,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-213",
       "Artículo 213. Sanciones en materia de ordenación de los"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "imputadas": [
@@ -84381,6 +84489,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "impersonal": [
@@ -87157,6 +87277,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-18",
       "Artículo 18. Simplificación y agilidad en las relacione"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-57",
+      "Artículo 57. Aparcamientos reservados."
     ]
   ],
   "impugnadas": [
@@ -89125,6 +89251,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-83",
       "Artículo 83. Indemnizaciones y obligación de reponer."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-47",
+      "Artículo 47. Prescripción de las sanciones."
     ]
   ],
   "imposibilitada": [
@@ -91929,6 +92061,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-11",
       "Artículo 11. Código Ético y de Austeridad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
     ]
   ],
   "implantaran": [
@@ -92591,6 +92729,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-22",
       "Artículo 22. Conciliación corresponsable."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-35",
+      "Artículo 35. Transparencia en la acción de gobierno y r"
     ]
   ],
   "imponen": [
@@ -97255,6 +97399,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-71",
       "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "imponibles": [
@@ -102667,6 +102817,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-39",
       "Artículo 39. Aportación de fondos a cuentas abiertas."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-14",
+      "Artículo 14. Las cargas administrativas."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "articulo-33-bis-declaraciones-anuales-de-la-situacion-financ",
+      "Artículo. 33 bis. Declaraciones anuales de la situación"
     ]
   ],
   "impactos": [
@@ -105641,6 +105803,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan general de mejora de la calidad de los"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-30",
+      "Artículo 30. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "implicitas": [
@@ -108839,6 +109025,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la universidad."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-53",
+      "Artículo 53. Medidas de protección de personas o entida"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-56",
+      "Artículo 56. Formación."
     ]
   ],
   "implicado": [
@@ -111039,6 +111237,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-74",
+      "Artículo 74. Naturaleza del consejo social."
     ]
   ],
   "imprescriptibles": [
@@ -112269,6 +112473,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-82",
       "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen disciplinario de los alumnos."
     ]
   ],
   "imperiosas": [
@@ -115175,6 +115385,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-85",
       "Artículo 85. De la colaboración entre administraciones "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-18",
+      "Artículo 18. Racionalización de la contratación adminis"
     ]
   ],
   "imdg": [
@@ -116149,6 +116371,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-63",
       "Artículo 63. Titulaciones deportivas."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-22",
+      "Artículo 22. Normas generales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-24",
+      "Artículo 24. Escuelas de educación en el tiempo libre."
     ]
   ],
   "implementado": [
@@ -116229,6 +116463,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de lucha contra el racismo y la xeno"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-64",
+      "Artículo 64. Plan estratégico y planes de actuación en "
     ]
   ],
   "impulsor": [
@@ -118511,6 +118751,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-12",
       "Artículo 12. Asistencia y cooperación de los Cabildos i"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-6",
+      "Artículo 6. Plan general de mejora de la calidad de los"
     ]
   ],
   "impositora": [
@@ -118737,6 +118983,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-124",
       "Artículo 124. La vigilancia de los procesos electorales"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-33",
+      "Artículo 33. Régimen de recursos."
     ]
   ],
   "imposibiliten": [
@@ -120563,6 +120815,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones graves."
     ]
   ],
   "imposibilitaren": [
@@ -122937,6 +123195,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "implementaran": [
@@ -123667,6 +123931,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-59",
       "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-50",
+      "Artículo 50. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-25",
+      "Artículo 25. Jornada laboral."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2011, de 23 de dic"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/2011, de 28 de di"
     ]
   ],
   "imprimiran": [
@@ -125881,6 +126169,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title14",
       "art-210",
       "Artículo 210. Infracciones en materia de comercializaci"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "imponiendoles": [
@@ -126819,6 +127119,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 5/2000, de 25 de oc"
     ]
   ],
   "imaaj": [
@@ -127821,6 +128127,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-26",
       "Artículo 26. Prescripción."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-38",
+      "Artículo 38. Sujetos responsables administrativamente."
     ]
   ],
   "imprimirles": [
@@ -133827,6 +134139,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-33",
       "Artículo 33. Tramitación."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitudes imprecisas."
     ]
   ],
   "impedirlos": [
@@ -133951,6 +134269,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-42",
       "Artículo 42. Solicitudes imprecisas."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-20",
+      "Artículo 20. Solicitudes imprecisas."
     ]
   ],
   "impresor": [
@@ -134539,6 +134863,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-39",
       "Artículo 39. Colaboración con la Comunidad Autónoma en "
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "immunoblotting": [
@@ -135303,6 +135633,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-88",
       "Artículo 88. Racionalización de los contratos de transp"
+    ]
+  ],
+  "imatges": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-14",
+      "Artículo 14. Fundación de la Comunitat Valenciana La Ll"
+    ]
+  ],
+  "impiva": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
+    ]
+  ],
+  "imidra": [
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-19",
+      "Artículo 19. Racionalización de entes públicos y otros "
     ]
   ]
 };

@@ -643,6 +643,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Obligaciones específicas para la protección"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura básica del Plan gallego de inve"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-29",
+      "Artículo 29. Deberes."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios comunes."
     ]
   ],
   "razon": [
@@ -10163,6 +10193,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos en el ejercicio de la función doce"
     ]
   ],
   "ratificara": [
@@ -28723,6 +28759,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-112",
       "Artículo 112. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "razonadamente": [
@@ -29373,6 +29415,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-168",
       "Artículo 168. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-80",
+      "Artículo 80. Derechos y deberes."
     ]
   ],
   "ratio": [
@@ -30847,6 +30895,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-26",
       "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-16",
+      "Artículo 16. Incremento de ratios de alumnos."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-17",
+      "Artículo 17. Medidas de racionalización del gasto públi"
     ]
   ],
   "rangos": [
@@ -31997,6 +32057,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
     ]
   ],
   "racionalizar": [
@@ -32665,6 +32731,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title11",
       "art-161",
       "Artículo 161. Finalidades de las organizaciones interpr"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-10",
+      "Artículo 10. Incremento de plantilla en ejecución de se"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-19",
+      "Artículo 19. Racionalización de entes públicos y otros "
     ]
   ],
   "ramos": [
@@ -40261,6 +40339,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
     ]
   ],
   "radicara": [
@@ -44175,6 +44259,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-24",
       "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-15",
+      "Artículo 15. De los centros de estudio y difusión de la"
     ]
   ],
   "ratificarla": [
@@ -45449,6 +45539,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title13",
       "art-97",
       "Artículo 97. Infracciones leves sobre el dominio públic"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "radiactivos": [
@@ -49051,6 +49147,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Red autonómica de sinergia audiovisual."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
     ]
   ],
   "rampa": [
@@ -54407,6 +54509,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-10",
+      "Artículo 10. Infraestructuras de telecomunicaciones en "
     ]
   ],
   "ralentizaran": [

@@ -17469,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación universitaria."
     ]
   ],
   "planteadas": [
@@ -22541,6 +22547,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de los usuarios."
     ]
   ],
   "planteamiento": [
@@ -29473,6 +29485,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Pluralismo y derecho de acceso."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-48",
+      "Artículo 48. Fomento de la participación juvenil."
     ]
   ],
   "plen": [
@@ -32287,6 +32323,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-37",
       "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "planteado": [
@@ -37931,6 +37973,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "plantacion": [
@@ -43005,6 +43053,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-125",
       "Artículo 125. Planificación de la protección y lucha co"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "pluripatologias": [
@@ -46041,6 +46095,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Órganos de coordinación."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-9",
+      "Artículo 9. Centros de apoyo a la docencia y la investi"
     ]
   ],
   "plenario": [
@@ -46703,6 +46763,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-23",
       "Artículo 23. Bases y programas mínimos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-55",
+      "Artículo 55. Órganos y procedimiento."
     ]
   ],
   "plural": [
@@ -47593,6 +47659,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-128",
       "Artículo 128. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguridad y Promoción Industrial Valencian"
     ]
   ],
   "plenarias": [
@@ -48313,6 +48391,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-38",
       "Artículo 38. Elaboración de los presupuestos."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores de la política presupue"
     ]
   ],
   "plagas": [
@@ -49475,6 +49559,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-18",
       "Artículo 18. Planificación en materia de desarrollo rur"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de planificación y ordenación te"
     ]
   ],
   "planificadas": [
@@ -53517,6 +53607,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-10",
+      "Artículo 10. Planificación de la seguridad."
     ]
   ],
   "plurinacionales": [
@@ -53865,6 +53961,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-66",
       "Artículo 66. Divulgación de la arquitectura."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "placer": [
@@ -55291,6 +55393,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32. Oferta integrada de formación profesional."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "pleamar": [
@@ -55479,6 +55587,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
     ]
   ],
   "pliegue": [
@@ -57427,6 +57541,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-26",
       "Artículo 26. Información de la planificación y programa"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-12",
+      "Artículo 12. Planes de seguridad."
     ]
   ],
   "plasencia": [
@@ -57785,6 +57905,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-22",
+      "Artículo 22. Del informador o informadora juvenil y del"
     ]
   ],
   "plaguicida": [
@@ -58863,6 +58989,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-33",
       "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-33",
+      "Artículo 33. Objetivos y finalidad."
     ]
   ],
   "placentas": [
@@ -59301,6 +59433,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Acreditación."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-3",
+      "Artículo 3. Constitución de las uniones de hecho formal"
     ]
   ],
   "plurilingue": [
@@ -60013,6 +60151,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-74",
       "Artículo 74. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "plantearen": [

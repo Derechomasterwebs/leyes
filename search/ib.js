@@ -2051,6 +2051,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
     ]
   ],
   "iberoamericana": [
@@ -2483,6 +2489,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-103",
+      "Artículo 103. Movilidad fuera del Espacio europeo de ed"
     ]
   ],
   "iba": [

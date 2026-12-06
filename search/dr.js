@@ -3593,6 +3593,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-21",
       "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-11",
+      "Artículo 11. Juventud, salud y deporte."
     ]
   ],
   "drogodependientes": [

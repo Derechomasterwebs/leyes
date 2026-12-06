@@ -19829,6 +19829,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-186",
       "Artículo 186. Motivación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-51",
+      "Artículo 51. Medidas de sensibilización y formación."
     ]
   ],
   "bajas": [
@@ -24801,6 +24807,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "barras": [
@@ -37717,6 +37735,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-31",
       "Artículo 31. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "bachillerato": [
@@ -51469,6 +51493,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-10",
       "Artículo 10. Informes del Gabinete Jurídico."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "batiduras": [
@@ -58031,6 +58061,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-27",
       "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "barometros": [

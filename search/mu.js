@@ -13193,6 +13193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-69",
       "Artículo 69. Vigilancia e inspección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-66",
+      "Artículo 66. Otras infracciones."
     ]
   ],
   "multidisciplinares": [
@@ -13693,6 +13699,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "mundial": [
@@ -27965,6 +27977,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11. Objeto de la consulta."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios generales."
     ]
   ],
   "mutua": [
@@ -35531,6 +35549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "mutualismo": [
@@ -36169,6 +36193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-136",
       "Artículo 136. Prestación económica complementaria."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento a la prestación económica por i"
     ]
   ],
   "multisectoriales": [
@@ -42765,6 +42795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-625-11",
       "Artículo 625-11. Indemnizaciones de la Administración."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "multiplicada": [
@@ -48943,6 +48979,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-67",
       "Artículo 67. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "museograficos": [
@@ -55125,6 +55167,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-33",
       "Artículo 33. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-11",
+      "Artículo 11. Medidas de sensibilización, promoción y fo"
     ]
   ],
   "mutagenos": [
@@ -56621,6 +56669,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-81",
       "Artículo 81. Comisos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16-ter",
+      "Artículo 16 ter. Derecho a indemnización por causa de m"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-55-bis",
+      "Artículo 55 bis."
     ]
   ],
   "muda": [
@@ -57489,6 +57549,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "multiprofesional": [
@@ -57593,6 +57659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-17",
       "Artículo 17. Plan Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "muestreado": [
@@ -57619,6 +57691,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-117",
       "Artículo 117. Compras de prueba, tomas de muestras y pr"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "museograficas": [
@@ -58753,6 +58831,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-50",
       "Artículo 50. La transversalidad de la salud."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-11",
+      "Artículo 11. Juventud, salud y deporte."
     ]
   ],
   "musico": [
@@ -60193,6 +60277,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-45",
       "Artículo 45. Reserva de estabilización."
+    ],
+    [
+      "BOE-A-2012-13583",
+      "title2",
+      "art-5",
+      "Artículo 5. Cuota tributaria y base de reparto."
     ]
   ],
   "multiejes": [
@@ -62523,6 +62613,20 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ]
+  ],
+  "munoz": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Instituto Valenciano del Audiovisual y la C"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de las supresiones de las entidade"
     ]
   ]
 };

@@ -15653,6 +15653,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-81",
       "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-12",
+      "Artículo 12. Productividad, complementos variables y co"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-20",
+      "Artículo 20. Productividad, complementos variables y co"
     ]
   ],
   "asegurar": [
@@ -30081,6 +30093,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-58",
       "Artículo 58. Territorialización."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-12",
+      "Artículo 12. Financiación."
     ]
   ],
   "aspecto": [
@@ -64857,6 +64875,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Accesibilidad."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-10",
+      "Artículo 10. Consumo y utilización de determinados prod"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-20",
+      "Artículo 20. Eficacia temporal de los Decretos 11/2001,"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "asesorara": [
@@ -65381,6 +65429,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-39",
       "Artículo 39. Programas de apoyo."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-10",
+      "Artículo 10. Necesidades y expectativas de los ciudadan"
     ]
   ],
   "asesoria": [
@@ -66645,6 +66699,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-5",
+      "Artículo 5. Evaluación y calidad."
     ]
   ],
   "asignen": [
@@ -72875,6 +72935,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-42",
       "Artículo 42. Las mancomunidades de interés general urba"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-49",
+      "Artículo 49. Asociación para prestar servicios policial"
     ]
   ],
   "asume": [
@@ -81287,6 +81353,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-13",
+      "Artículo 13. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-60",
+      "Artículo 60. Competencias de la inspección."
     ]
   ],
   "aseguradores": [
@@ -88115,6 +88193,132 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-7",
       "Artículo 7. Reconocimiento de asturianía."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-2",
+      "Artículo 2. Galleguidad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de las entidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-13",
+      "Artículo 13. De las federaciones de entidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de inscripción de las federa"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación del Registro."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-35",
+      "Artículo 35. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones del Consejo de Comunidades Galle"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-48",
+      "Artículo 48. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "asta": [
@@ -89177,6 +89381,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-8",
       "Artículo 8. Bienes de interés cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
     ]
   ],
   "asilo": [
@@ -93439,6 +93649,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-61",
       "Artículo 61. Adopción de medidas urgentes."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title6",
+      "art-17",
+      "Artículo 17. Aplicación forzosa de medidas correctoras."
     ]
   ],
   "ascienda": [
@@ -93579,6 +93795,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Colectivos de especial protección."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
     ]
   ],
   "ascender": [
@@ -96311,6 +96533,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones de los servicios de orientación."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección y reconocimiento."
     ]
   ],
   "asumiendolas": [
@@ -104173,6 +104401,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-53",
+      "Artículo 53. Condición de gallego/a retornado/a."
     ]
   ],
   "asistent": [
@@ -104763,6 +104997,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-25",
       "Artículo 25. Responsables de la mediación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-22",
+      "Artículo 22. Del informador o informadora juvenil y del"
     ]
   ],
   "asesoro": [
@@ -105101,6 +105341,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-14",
       "Artículo 14. Estatuto de la persona denunciante."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16-bis",
+      "Artículo 16 bis. Derecho a indemnización por causa de g"
     ]
   ],
   "ascendente": [
@@ -105457,6 +105709,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-105",
       "Artículo 105. Carrera profesional horizontal."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
     ]
   ],
   "asemejarse": [
@@ -105519,6 +105777,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
     ]
   ],
   "asemeja": [
@@ -106949,6 +107213,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de la Ley 49/2002, de 23 de di"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "astillero": [
@@ -107261,6 +107531,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title11",
       "art-112",
       "Artículo 112. Identificación de las empresas y profesio"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-13",
+      "Artículo 13. De las federaciones de entidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-31",
+      "Artículo 31. Codesarrollo."
     ]
   ],
   "ascensor": [
@@ -107599,6 +107893,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-27",
       "Artículo 27. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-20",
+      "Artículo 20. Eficacia temporal de los Decretos 11/2001,"
     ]
   ],
   "asalariada": [
@@ -109071,6 +109377,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-45",
+      "Artículo 45. Funcionamiento."
     ]
   ],
   "asistiesen": [
@@ -116671,6 +116983,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-38",
+      "Artículo 38. De la cooperación internacional."
     ]
   ],
   "asistieron": [
@@ -119353,6 +119671,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
     ]
   ],
   "asistio": [
@@ -120261,6 +120585,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-58",
       "Artículo 58. Puntos de lactancia."
+    ]
+  ],
+  "asumiendose": [
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ]
 };

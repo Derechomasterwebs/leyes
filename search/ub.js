@@ -7881,6 +7881,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-26",
       "Artículo 26. Estructura básica del Sistema Público de S"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-77",
+      "Artículo 77. Composición del consejo social."
     ]
   ],
   "ubicado": [
@@ -9043,6 +9049,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-12",
       "Artículo 12. Medidas de acción positiva en la comunicac"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-48",
+      "Artículo 48. Asesoramiento y asistencia jurídica gratui"
     ]
   ],
   "ubicar": [

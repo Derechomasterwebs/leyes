@@ -67,6 +67,12 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "title3",
       "art-87",
       "Artículo 87. Administrador de infraestructuras de trans"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-17",
+      "Artículo 17. Ferrocarrils de la Generalitat Valenciana "
     ]
   ],
   "fgc": [

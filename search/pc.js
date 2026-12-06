@@ -1144,5 +1144,13 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "art-15",
       "Artículo 15. Funciones de Lurralde."
     ]
+  ],
+  "pcc": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto Cultural de Castellón, SA (PCC)."
+    ]
   ]
 };

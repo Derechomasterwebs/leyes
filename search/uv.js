@@ -948,5 +948,13 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "art-66",
       "Artículo 66. Especialización del personal funcionario y"
     ]
+  ],
+  "uvmi": [
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-3",
+      "Artículo 3. Inspección médica del personal del sector p"
+    ]
   ]
 };

@@ -15491,6 +15491,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-10",
+      "Artículo 10. De los centros colaboradores de la gallegu"
     ]
   ],
   "lamina": [
@@ -19121,6 +19139,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "lacteos": [
@@ -19797,6 +19821,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-8",
       "Artículo 8. Condiciones de accesibilidad en el transpor"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "latentes": [
@@ -23307,6 +23337,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-28",
       "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción de retribuciones."
     ]
   ],
   "lanos": [
@@ -23469,6 +23505,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "lacrada": [
@@ -24975,6 +25017,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "latiguillos": [

@@ -2171,6 +2171,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title12",
       "art-139",
       "Artículo 139. Concurrencia de responsabilidades discipl"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xiphias": [
@@ -2391,6 +2397,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title9",
       "art-44",
       "Artículo 44. Modificación del texto refundido de las di"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xinzo": [

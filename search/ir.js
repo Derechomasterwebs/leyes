@@ -601,6 +601,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-44",
+      "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-58",
+      "Artículo 58. Procedimiento para la adopción de medidas "
     ]
   ],
   "iran": [
@@ -9241,6 +9253,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "articulo-6-irrenunciabilidad-de-los-derechos-reconocidos-a-l",
       "Artículo. 6. Irrenunciabilidad de los derechos reconoci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-7",
+      "Artículo 7. Irrenunciabilidad de los derechos del consu"
     ]
   ],
   "irreducibles": [
@@ -9325,6 +9343,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-109",
       "Artículo 109. Normas aplicables a las instalaciones de "
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-14",
+      "Artículo 14. Aprobación del proyecto y declaración de u"
     ]
   ],
   "irrecurribilidad": [
@@ -12047,6 +12071,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-19",
+      "Artículo 19. Racionalización de entes públicos y otros "
     ]
   ],
   "irlanda": [
@@ -12695,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-47",
       "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "irrepartibilidad": [

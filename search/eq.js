@@ -9009,6 +9009,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-13",
+      "Artículo 13. Igualdad y conciliación de la vida familia"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title6",
+      "art-48",
+      "Artículo 48. Principios rectores de la actuación de la "
     ]
   ],
   "equivalentes": [
@@ -18411,6 +18423,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-42",
       "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-36",
+      "Artículo 36. Actuaciones administrativas de protección."
     ]
   ],
   "equitativos": [
@@ -21149,6 +21167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-9",
       "Artículo 9. Denominación social."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso parcial."
     ]
   ],
   "equivoco": [
@@ -22183,6 +22207,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-23",
       "Artículo 23. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 9/1990, de 8 de novi"
     ]
   ],
   "equivalen": [
@@ -24657,6 +24687,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos de la política de servicios socia"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "equitacion": [

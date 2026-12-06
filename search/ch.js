@@ -1379,6 +1379,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-41",
       "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "champinones": [
@@ -5107,6 +5113,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "chatelier": [

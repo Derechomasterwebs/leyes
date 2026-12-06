@@ -36779,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-51",
       "Artículo 51. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "analogica": [
@@ -49007,6 +49013,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-22",
       "Artículo 22. Capitalización íntegra de la prestación po"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "analogo": [
@@ -51181,6 +51193,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación de la Ley 9/2014, de 1 de oct"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "anonimas": [
@@ -56507,6 +56531,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-8",
       "Artículo 8. Banco de ADN."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-41",
+      "Artículo 41. Iniciativas normativas."
     ]
   ],
   "antieconomica": [
@@ -58291,6 +58321,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-35",
       "Artículo 35. Forma y contenido de convocatoria de la as"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-10",
+      "Artículo 10. Procedimiento para la aprobación de los Pr"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos de los usuarios."
     ]
   ],
   "anadido": [
@@ -59845,6 +59887,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-21",
+      "Artículo 21. Reconocimiento."
     ]
   ],
   "anormales": [
@@ -60943,6 +60991,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-48",
       "Artículo 48. Restitución de cantidades percibidas indeb"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-78",
+      "Artículo 78. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "anunciarse": [
@@ -61341,6 +61407,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "anunciado": [
@@ -61835,6 +61907,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Garantías para la participación de la ciud"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "antecedente": [
@@ -62817,6 +62895,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-41",
       "Artículo 41. Publicación."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "anualizado": [
@@ -66187,6 +66271,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "anadidos": [
@@ -67267,6 +67357,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas para la aplicación del régimen de la"
     ]
   ],
   "anatomia": [
@@ -70905,6 +71001,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-189",
       "Artículo 189. Descalificación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "antiguos": [
@@ -71645,6 +71747,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-77",
+      "Artículo 77. Composición del consejo social."
     ]
   ],
   "andalucia": [
@@ -77077,6 +77185,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-32",
       "Artículo 32. Área industrial consolidada."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción de infraestructuras de telecomuni"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
     ]
   ],
   "analizando": [
@@ -77793,6 +77913,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-31",
       "Artículo 31. Evaluación de las políticas públicas: conc"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-26",
+      "Artículo 26. Foro Regional de Apoyo a la Creación de Em"
     ]
   ],
   "anticipen": [
@@ -82905,6 +83031,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-76",
       "Artículo 76. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-14",
+      "Artículo 14. Criterios de planificación y ordenación te"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan sectorial de infraestructuras de tele"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones generales para la instalación "
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-5",
+      "Artículo 5. Alcance de la extensión de la cobertura fin"
     ]
   ],
   "andamios": [
@@ -85937,6 +86087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-63",
       "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de los premios."
     ]
   ],
   "antedichos": [
@@ -86525,6 +86681,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "anunciadores": [
@@ -86903,6 +87065,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Garantías."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-33",
+      "Artículo 33. Actuación sobre la publicidad."
     ]
   ],
   "anexas": [
@@ -87977,6 +88145,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-20",
+      "Artículo 20. El Plan Estratégico del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-36",
+      "Artículo 36. Investigación en materia de violencia sobr"
     ]
   ],
   "anticompetitivas": [
@@ -89095,6 +89275,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "anestesia": [
@@ -89849,6 +90041,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-30",
       "Artículo 30. Funciones del Laboratorio de salud pública"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "antropologico": [
@@ -90411,6 +90609,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-6",
+      "Artículo 6. Coubicación y uso compartido de las infraes"
     ]
   ],
   "anilla": [
@@ -90637,6 +90847,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-40",
+      "Artículo 40. Arbitraje de consumo."
     ]
   ],
   "anunciandola": [
@@ -95575,6 +95791,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "anuncian": [
@@ -99885,6 +100107,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-61",
       "Artículo 61. Documentación de las actuaciones inspector"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso parcial."
     ]
   ],
   "antorcha": [
@@ -100741,6 +100969,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-15",
       "Artículo 15. Inventario y mapa de riesgos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "antella": [
@@ -103579,6 +103813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "anaerobias": [
@@ -104113,6 +104353,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-146",
       "Artículo 146. Infracciones en los transportes por cable"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-37",
+      "Artículo 37. Reclamaciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-66",
+      "Artículo 66. Otras infracciones."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "annuus": [
@@ -104345,6 +104603,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Cooperación en la provisión de servicios d"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
     ]
   ],
   "antropogenos": [
@@ -105823,6 +106087,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "antidiscriminatorios": [
@@ -108685,6 +108955,14 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-24",
       "Artículo 24."
+    ]
+  ],
+  "antroponimia": [
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-23",
+      "Artículo 23. Antroponimia."
     ]
   ]
 };

@@ -691,6 +691,12 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "rcds": [

@@ -898,5 +898,13 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
+  ],
+  "csisp": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro Superior de Investigación en Salud "
+    ]
   ]
 };

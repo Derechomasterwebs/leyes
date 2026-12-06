@@ -24537,6 +24537,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-8",
+      "Artículo 8. Beneficiarios de las políticas activas para"
     ]
   ],
   "participar": [
@@ -59691,6 +59697,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-11",
       "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones para constituir una unión de "
     ]
   ],
   "pactaran": [
@@ -60147,6 +60159,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-17",
       "Artículo 17. De la integración de fincas en los cotos d"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-36",
+      "Artículo 36. Potenciación del desarrollo tecnológico y "
     ]
   ],
   "pagas": [
@@ -100113,6 +100131,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-13",
       "Artículo 13. La sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
     ]
   ],
   "pasado": [
@@ -101499,6 +101523,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Federación Internacional de Centros Asturi"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-59",
+      "Artículo 59. Modificación parcial de la Ley 3/2003, de "
     ]
   ],
   "parametro": [
@@ -102371,6 +102401,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title2",
+      "art-5",
+      "Artículo 5. Marco presupuestario a medio plazo."
     ]
   ],
   "paralice": [
@@ -111111,6 +111147,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-7",
+      "Artículo 7. Juventud y educación."
     ]
   ],
   "patatas": [
@@ -117157,6 +117199,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-13",
       "Artículo 13. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-10",
+      "Artículo 10. Medidas de acción positiva."
     ]
   ],
   "parada": [
@@ -119853,6 +119901,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-40",
       "Artículo 40. Plazo y forma de presentación de las decla"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaraciones de actividades, bienes, dere"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 5/2011, de 23 de dic"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-8",
+      "Artículo 8. Régimen de incapacidad temporal del persona"
     ]
   ],
   "paternofiliales": [
@@ -125361,6 +125427,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-23",
       "Artículo 23. Aportación de bienes."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-70",
+      "Artículo 70. Sujetos responsables."
     ]
   ],
   "paseos": [
@@ -127913,6 +127985,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-6",
+      "Artículo 6. De la promoción y defensa de las personas m"
     ]
   ],
   "padecido": [
@@ -128083,6 +128161,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos básicos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
     ]
   ],
   "padecer": [
@@ -128547,6 +128631,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-53",
+      "Artículo 53. Habilitación y promoción de la autonomía p"
     ]
   ],
   "particularidad": [
@@ -131215,6 +131311,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "paciente": [
@@ -137941,6 +138043,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Créditos iniciales."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-13",
+      "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
     ]
   ],
   "papa": [
@@ -150019,6 +150127,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Fomento de la participación ciudadana."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "patines": [
@@ -153595,6 +153709,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Promoción de la convivencia."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-5",
+      "Artículo 5. Departamento competente en seguridad públic"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "pacificamente": [
@@ -155019,6 +155145,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "patronatos": [
@@ -162171,6 +162303,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-28",
       "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción de retribuciones."
     ]
   ],
   "palinurus": [
@@ -162255,6 +162393,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "pano": [
@@ -164265,6 +164415,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "participare": [
@@ -167739,6 +167895,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "patrocinadas": [
@@ -169753,6 +169915,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-59",
       "Artículo 59. Áreas y criterios de actuación aplicables "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención temprana."
     ]
   ],
   "parcelarias": [
@@ -181673,6 +181841,14 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-23",
       "Artículo 23. Trabajos agrícolas."
+    ]
+  ],
+  "particularizar": [
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-5",
+      "Artículo 5. Agentes del Sistema gallego de investigació"
     ]
   ]
 };

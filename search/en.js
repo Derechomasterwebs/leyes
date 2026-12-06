@@ -34717,6 +34717,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "envolturas": [
@@ -39475,6 +39481,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-30",
+      "Artículo 30. Mediación intercultural."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "enviar": [
@@ -47045,6 +47069,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "engloba": [
@@ -48051,6 +48081,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-30",
       "Artículo 30. Criterios de intervención en bienes mueble"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-65",
+      "Artículo 65. Infracciones por incumplimiento de los deb"
     ]
   ],
   "enmarcadas": [
@@ -52455,6 +52491,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-4",
       "Artículo 4. Órganos competentes y funciones."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-30",
+      "Artículo 30. Mediación intercultural."
     ]
   ],
   "entenderan": [
@@ -57323,6 +57365,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-35",
       "Artículo 35. Acreditación de no incompatibilidad en lic"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-100",
+      "Artículo 100. Conciliación de la vida familiar y labora"
     ]
   ],
   "enferma": [
@@ -70845,6 +70893,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Solicitudes y documentación."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
     ]
   ],
   "entrado": [
@@ -75717,6 +75771,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-29",
       "Artículo 29. Intervención del Consejo de Política Local"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-10",
+      "Artículo 10. Objetivos del Plan gallego de investigació"
     ]
   ],
   "envie": [
@@ -80619,6 +80679,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-82",
       "Artículo 82. Acciones de responsabilidad social de los "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-21",
+      "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-40",
+      "Artículo 40. Infracciones muy graves."
     ]
   ],
   "encuadrarse": [
@@ -81187,6 +81259,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-90",
       "Artículo 90. Medidas complementarias."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-72",
+      "Artículo 72. Decomisos."
     ]
   ],
   "enumerados": [
@@ -86145,6 +86223,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-38-bis",
       "Artículo 38 bis. Evaluación de Impacto Patrimonial en b"
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
     ]
   ],
   "ensayo": [
@@ -87487,6 +87571,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-19",
       "Artículo 19. Adición del artículo 7 bis a la Ley 23/199"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-62",
+      "Artículo 62. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-83",
+      "Artículo 83. Órganos unipersonales."
     ]
   ],
   "entregas": [
@@ -88691,6 +88787,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios de calidad institucional."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-58",
+      "Artículo 58. Derecho a la información para el retorno."
     ]
   ],
   "encargos": [
@@ -94037,6 +94139,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-52",
       "Artículo 52. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación parcial de la Ley 9/1990, de 8"
     ]
   ],
   "enumeraran": [
@@ -101875,6 +101983,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-57",
       "Artículo 57. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-2820",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "encontrasen": [
@@ -102303,6 +102417,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-25",
       "Artículo 25. Modificación de la Ley 4/1998, de 8 de abr"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
     ]
   ],
   "entiendase": [
@@ -107887,6 +108007,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la denominación y de los f"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación de la denominación y de los f"
     ]
   ],
   "entradas": [
@@ -114061,6 +114193,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "encontraren": [
@@ -118233,6 +118371,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-93",
       "Artículo 93. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-37",
+      "Artículo 37. Responsabilidad."
     ]
   ],
   "encomendandose": [
@@ -124159,6 +124303,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-122",
       "Artículo 122."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
     ]
   ],
   "entrenadoras": [
@@ -125077,6 +125227,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-8",
+      "Artículo 8. Planificación y coordinación."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Directrices generales sobre operaciones de "
     ]
   ],
   "entrelazados": [
@@ -128021,6 +128183,36 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-27",
+      "Artículo 27. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "enganosos": [
@@ -128433,6 +128625,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "entablados": [
@@ -128827,6 +129025,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-84",
       "Artículo 84. Infracciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "enfiteuticos": [
@@ -129805,6 +130009,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-62",
       "Artículo 62. Programas de formación para la participaci"
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos del profesorado."
     ]
   ],
   "entendidos": [
@@ -131175,6 +131391,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-18",
       "Artículo 18. Equipamientos culturales."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones de los organismos ejecutores."
     ]
   ],
   "enumerado": [
@@ -135095,6 +135317,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "envuelven": [
@@ -140417,6 +140645,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "envolvente": [
@@ -143203,6 +143443,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-38",
       "Artículo 38. Evaluación de impacto sobre orientación se"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "enfrentan": [
@@ -143983,6 +144229,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-11",
       "Artículo 11. Plan de estudios."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-69",
+      "Artículo 69. Naturaleza y fines."
     ]
   ],
   "energizacion": [
@@ -145919,6 +146171,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title5",
+      "art-44",
+      "Artículo 44. Recursos y reclamaciones."
     ]
   ],
   "enresa": [
@@ -146869,6 +147127,42 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-32",
+      "Artículo 32. Obligaciones formales sobre los tributos s"
     ]
   ],
   "enmarcaran": [
@@ -148889,6 +149183,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-30",
       "Artículo 30. Modificación de la Ley 24/2003, de 26 de d"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "encuesta": [
@@ -152897,6 +153197,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Las áreas funcionales estables."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas del sector público."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
     ]
   ],
   "enfoques": [
@@ -154751,6 +155063,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "encaminen": [
@@ -155145,6 +155463,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-33",
       "Artículo 33. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "entrerrenglonadura": [
@@ -156667,6 +156997,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "enviandolas": [
@@ -157497,6 +157833,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-200",
       "Artículo 200. Clases de infracciones administrativas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-24",
+      "Artículo 24. Oficinas de información al consumidor."
     ]
   ],
   "enzootia": [
@@ -159053,6 +159395,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Pérdida de la condición de familia monopare"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-4",
+      "Artículo 4. Ámbito temporal."
     ]
   ],
   "enjuiciamineto": [
@@ -159169,6 +159517,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "encauzando": [
@@ -160077,6 +160431,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Entrenador Deportivo."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-17",
+      "Artículo 17. Juventud e igualdad."
     ]
   ],
   "encajar": [
@@ -162029,6 +162389,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-12",
       "Artículo 12. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-27",
+      "Artículo 27. Actividad publicitaria."
     ]
   ],
   "en16931": [
@@ -163287,6 +163653,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-5",
+      "Artículo 5. Agentes del Sistema gallego de investigació"
     ]
   ],
   "enlazaran": [
@@ -164437,6 +164809,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Colaboración con la Administración de Justi"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "encolado": [
@@ -165045,6 +165423,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-216",
       "Artículo 216. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "enmascararlos": [
@@ -165065,6 +165449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title14",
       "art-216",
       "Artículo 216. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "enumeraciones": [
@@ -166691,6 +167081,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-25",
       "Artículo 25. Zonas Básicas de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title4",
+      "art-27",
+      "Artículo 27. Los espacios tecnológicos y las áreas de i"
     ]
   ],
   "entidadoalapersona": [
@@ -166893,6 +167289,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones y aplicación supletoria."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "enarbolar": [
@@ -167347,6 +167749,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios informadores."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "enlatadas": [
@@ -170669,6 +171083,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "envejecer": [
@@ -170907,6 +171327,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-36",
       "Artículo 36. Instrumentos para la innovación y el I+D+i"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la producción y a la co"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-23",
+      "Artículo 23. Medidas de apoyo a la innovación."
     ]
   ],
   "enfundadas": [
@@ -173037,6 +173469,14 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ]
+  ],
+  "ensalce": [
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ]
 };

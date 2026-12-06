@@ -7379,6 +7379,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-84",
       "Artículo 84. Medios de comunicación social de titularid"
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad y reparación de daños."
     ]
   ],
   "viaria": [
@@ -26485,6 +26491,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-38",
       "Artículo 38. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "viabilidad": [
@@ -29017,6 +29035,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
     ]
   ],
   "viceversa": [
@@ -45789,6 +45819,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-23",
       "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-45",
+      "Artículo 45. La seguridad en la tramitación de los proc"
     ]
   ],
   "viajeros": [
@@ -46983,6 +47019,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-41",
       "Artículo 41. Excepciones a las limitaciones de consumo "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "viene": [
@@ -54689,6 +54731,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-72",
       "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-12",
+      "Artículo 12. Autorización o licencia provisional condic"
     ]
   ],
   "viniendo": [
@@ -55077,6 +55125,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-11",
       "Artículo 11. Patrimonio computable de la unidad familia"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "articulo-33-bis-declaraciones-anuales-de-la-situacion-financ",
+      "Artículo. 33 bis. Declaraciones anuales de la situación"
     ]
   ],
   "vitalicia": [
@@ -56011,6 +56065,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Cuestión de confianza."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-113",
+      "Artículo 113. Personal para proyectos concretos de inve"
     ]
   ],
   "vital": [
@@ -59079,6 +59139,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusula social referente a la subrogación."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
     ]
   ],
   "viables": [
@@ -70659,6 +70725,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title3",
+      "art-15",
+      "Artículo 15. Plan sectorial de infraestructuras de tele"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones generales para la instalación "
     ]
   ],
   "vistos": [
@@ -70975,6 +71053,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-51",
       "Artículo 51. Limitaciones sobre la oferta de medios sus"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "vidrio": [
@@ -75027,6 +75111,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-52",
       "Artículo 52. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-22",
+      "Artículo 22. Coeducación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-27",
+      "Artículo 27. Programa de reeducación a hombres con prob"
     ]
   ],
   "viven": [
@@ -79133,6 +79229,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento a la prestación económica por i"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "vinculaciones": [
@@ -80697,6 +80811,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-43",
       "Artículo 43. La promoción de la salud en el ámbito audi"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas del sector privado."
     ]
   ],
   "vive": [
@@ -81745,6 +81865,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-108",
       "Artículo 108. Infracciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
     ]
   ],
   "virus": [
@@ -86457,6 +86583,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-42",
       "Artículo 42. Funciones de los servicios de orientación."
+    ],
+    [
+      "BOE-A-2013-2819",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-9",
+      "Artículo 9. Juventud, creatividad y espíritu emprendedo"
     ]
   ],
   "videos": [
@@ -87655,6 +87793,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-49",
       "Artículo 49. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title5",
+      "art-71",
+      "Artículo 71. Acuerdos de colaboración."
     ]
   ],
   "visibilizando": [
@@ -89623,6 +89773,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición del patronato."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-62",
+      "Artículo 62. Órganos unipersonales."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-25",
+      "Artículo 25. Consejo Rector."
     ]
   ],
   "vicerrectoras": [
@@ -91583,6 +91745,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "viere": [
@@ -96293,6 +96467,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "vid": [
@@ -96872,6 +97052,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
     ],
     [
       "BOE-A-2014-5596",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2013-1422",
       "title2",
       "art-7",
       "Artículo 7. Deber de colaboración."
@@ -97525,6 +97711,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-26",
       "Artículo 26. Infraestructuras para la incubación y el d"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-20",
+      "Artículo 20. Medidas de apoyo al desarrollo inicial de "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-28",
+      "Artículo 28. Coordinación de Infraestructuras para el d"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "visitan": [
@@ -98763,6 +98967,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-18",
       "Artículo 18. Áreas destinadas a actividades productivas"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "vigesimocuarta": [
@@ -103515,6 +103725,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
       "Artículo único. Creación de Aukerak, Agencia Vasca de R"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-22",
+      "Artículo 22. Sede."
     ]
   ],
   "vigo": [
@@ -103871,6 +104087,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación y ámbito territorial"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-3",
+      "Artículo 3. Universidades integrantes del Sistema unive"
     ]
   ],
   "visitante": [
@@ -112543,6 +112765,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-72",
       "Artículo 72. Del ejercicio de la pesca por el personal "
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-20",
+      "Artículo 20. Creación, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-40",
+      "Artículo 40. Registro de las Policías Locales."
     ]
   ],
   "virtudes": [
@@ -113079,6 +113331,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-47",
+      "Artículo 47. Protección de datos."
     ]
   ],
   "viral": [
@@ -113271,6 +113529,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-39",
       "Artículo 39. Consejo del Trabajo Autónomo de Aragón."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 1/1983, de 13 de dic"
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-25",
+      "Artículo 25. Consejo Rector."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-26",
+      "Artículo 26. Dirección General de la Academia."
     ]
   ],
   "viroides": [
@@ -114691,6 +114973,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title10",
       "art-91",
       "Artículo 91."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas de seguridad en espectáculos y act"
     ]
   ],
   "visiten": [
@@ -115665,6 +115953,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-90",
       "Artículo 90. Órganos unipersonales universitarios."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-7",
+      "Artículo 7. Equilibrio territorial y campus universitar"
     ]
   ],
   "vicedecanatos": [
@@ -118543,6 +118837,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
     ]
   ],
   "vicealcaldesas": [
@@ -118639,6 +118939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-67",
+      "Artículo 67. Centros de recuperación integral."
     ]
   ],
   "vidual": [
@@ -119487,6 +119793,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-25",
+      "Artículo 25. Consejo Rector."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-26",
+      "Artículo 26. Dirección General de la Academia."
     ]
   ],
   "vigorosa": [

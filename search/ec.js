@@ -3765,6 +3765,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-25",
       "Artículo 25. Reglamento de Organización y Funcionamient"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-52",
+      "Artículo 52. Informes."
     ]
   ],
   "economicas": [
@@ -17271,6 +17277,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-14",
       "Artículo 14. Cualificación necesaria para el ejercicio "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-9",
+      "Artículo 9. Usos que favorecen el desarrollo rural sost"
     ]
   ],
   "echarle": [
@@ -19445,6 +19457,14 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-27",
       "Artículo 27. Plan de apoyo a emprendedores."
+    ]
+  ],
+  "ecoindustriales": [
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-9",
+      "Artículo 9. Ayudas y subvenciones."
     ]
   ]
 };

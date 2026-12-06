@@ -6205,6 +6205,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-33",
       "Artículo 33. Fomento de la igualdad en las nuevas tecno"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-52",
+      "Artículo 52. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "igc": [
@@ -7683,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "igps": [
@@ -7761,6 +7791,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-29",
       "Artículo 29. Prácticas agresivas por acoso."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "ignorare": [

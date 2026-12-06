@@ -18681,6 +18681,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Incompatibilidades directas o indirectas du"
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Gobierno."
     ]
   ],
   "ocurra": [
@@ -27531,6 +27537,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-59",
       "Artículo 59. Servicios sociales."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title6",
+      "art-68",
+      "Artículo 68. Plan Estratégico de Igualdad de Oportunida"
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-4",
+      "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2013-3145",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración de la Comu"
     ]
   ],
   "occitano": [
@@ -36755,6 +36797,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-66",
+      "Artículo 66. Otras infracciones."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
     ]
   ],
   "ocasionara": [
@@ -37685,6 +37745,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "ocelote": [

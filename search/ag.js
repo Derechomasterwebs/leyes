@@ -3855,6 +3855,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Plataforma del Emprendedor y de la Pyme."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
     ]
   ],
   "agente": [
@@ -6893,6 +6899,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-39",
       "Artículo 39. Modificación de la Ley 16/2006, de 28 de d"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-75",
+      "Artículo 75. Tramos de las multas."
     ]
   ],
   "agencias": [
@@ -26531,6 +26549,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "agrupados": [
@@ -28777,6 +28807,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
     ]
   ],
   "agrupa": [
@@ -29133,6 +29169,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2013-2683",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "agenda": [
@@ -34399,6 +34441,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-73",
       "Artículo 73. Tráfico y explotación sexual."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-6",
+      "Artículo 6. Concepto de agresor."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la intimidad y privacidad."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-45",
+      "Artículo 45. La seguridad en la tramitación de los proc"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-46",
+      "Artículo 46. Información a la víctima."
     ]
   ],
   "agresiones": [
@@ -35755,6 +35833,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title2",
+      "art-5",
+      "Artículo 5. Efectos y contenido de la declaración de in"
     ]
   ],
   "agresion": [
@@ -42887,6 +42971,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director del Instituto."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-84",
+      "Artículo 84. Acuerdos del consejo social."
     ]
   ],
   "agruparan": [
@@ -46037,6 +46127,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "agregadores": [
@@ -49127,6 +49223,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-79",
       "Artículo 79. Forma de las medidas especiales y cautelar"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title5",
+      "art-44",
+      "Artículo 44. Recursos y reclamaciones."
     ]
   ],
   "agotasen": [
@@ -50279,6 +50381,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-35",
       "Artículo 35. Confinamiento por la autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2013-2683",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2012-14409",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
     ]
   ],
   "age": [
@@ -51209,6 +51323,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-78",
       "Artículo 78. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-70",
+      "Artículo 70. Cierre temporal o no utilización del estab"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-72",
+      "Artículo 72. Decomisos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-75",
+      "Artículo 75. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "agonistas": [
@@ -52397,6 +52547,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12. Disposiciones comunes a las competiciones "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación parcial de la Ley 16/1999, de "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "agotase": [
@@ -55957,6 +56119,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-67",
       "Artículo 67. Ayudas para la completa recuperación y gar"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-47",
+      "Artículo 47. Territorialización y especialización de lo"
     ]
   ],
   "agroclimaticas": [

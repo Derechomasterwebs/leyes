@@ -7,6 +7,12 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xcix": [
@@ -15,6 +21,12 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xcii": [
@@ -23,6 +35,12 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xcv": [
@@ -31,6 +49,12 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xciii": [
@@ -39,6 +63,12 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "xci": [
@@ -47,6 +77,36 @@ window.BOE_SEARCH_SHARDS["xc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "xcviii": [
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "xcvii": [
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "xcvi": [
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ]
 };

@@ -1509,6 +1509,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuaciones ilícitas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-32",
+      "Artículo 32. Derechos de las asociaciones de consumidor"
     ]
   ],
   "ilegal": [
@@ -6099,6 +6105,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-57",
       "Artículo 57. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de acceso a la información pública"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-44",
+      "Artículo 44. Convenios."
     ]
   ],
   "ilustrisima": [
@@ -8425,6 +8443,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-50",
       "Artículo 50. Gobierno de las fundaciones y exigencia de"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "ilegitimos": [
@@ -9519,6 +9543,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigaciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title6",
+      "art-36",
+      "Artículo 36. Potenciación del desarrollo tecnológico y "
     ]
   ],
   "iluminadores": [

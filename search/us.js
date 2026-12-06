@@ -2291,6 +2291,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de artesanía y de artesano."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-9",
+      "Artículo 9. Principios generales."
     ]
   ],
   "uso": [
@@ -9485,6 +9491,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-7",
       "Artículo 7. Igualdad de trato."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-17",
+      "Artículo 17. Criterios generales."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-12",
+      "Artículo 12. Principio de sostenibilidad ambiental."
     ]
   ],
   "usuaria": [
@@ -13215,6 +13233,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación en la gestión del c"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-25",
+      "Artículo 25. Instituto Valenciano de la Exportación, SA"
     ]
   ],
   "usara": [
@@ -13859,6 +13883,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
     ]
   ],
   "usb": [
@@ -14079,6 +14109,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
     ]
   ],
   "usateguia": [

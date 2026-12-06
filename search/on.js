@@ -4577,6 +4577,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la producción y a la co"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "ondas": [
@@ -5775,6 +5787,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "articulo-cincuenta-y-cuatro",
       "Artículo cincuenta y cuatro."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-23",
+      "Artículo 23. Antroponimia."
     ]
   ],
   "onip": [

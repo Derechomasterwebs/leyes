@@ -23747,6 +23747,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "jugadores": [
@@ -24541,6 +24565,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificaciones relativas a los Tributos sob"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratos de crédito destinados a la reali"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-32",
+      "Artículo 32. Obligaciones formales sobre los tributos s"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "jugada": [
@@ -24621,6 +24699,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "jugadas": [
@@ -24791,6 +24875,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Exacción del Impuesto sobre las actividade"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
     ]
   ],
   "justo": [
@@ -39077,6 +39167,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-43",
       "Artículo 43. Colaboración y coordinación entre Administ"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-48",
+      "Artículo 48. Asesoramiento y asistencia jurídica gratui"
     ]
   ],
   "jueces": [
@@ -52877,6 +52973,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-27",
+      "Artículo 27. Convocatoria y concesión de los premios."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "justifica": [
@@ -56323,6 +56431,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title7",
+      "art-52",
+      "Artículo 52. Informes."
     ]
   ],
   "justifico": [
@@ -57155,6 +57269,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-101",
       "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "juzgando": [
@@ -57675,6 +57795,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. La jurisprudencia."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-14",
+      "Artículo 14. Las cargas administrativas."
     ]
   ],
   "juicios": [
@@ -60057,6 +60183,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Proyectos prioritarios de inversión."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "jurisprudencial": [
@@ -61203,6 +61335,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-22",
       "Artículo 22. Plan Director de Transportes de la Región "
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-82",
+      "Artículo 82. Órganos colegiados."
     ]
   ],
   "jurados": [
@@ -62103,6 +62241,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-45",
       "Artículo 45. Registro."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-11",
+      "Artículo 11. Amortización de plazas en sectores no prio"
     ]
   ],
   "juzgada": [
@@ -64595,6 +64739,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-8",
       "Artículo 8. Simplificación de procedimientos."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-9",
+      "Artículo 9. Medidas específicas de reducción de trabas "
     ]
   ],
   "junco": [
@@ -64617,6 +64767,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-245",
       "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "judicializacion": [
@@ -64921,6 +65077,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-18",
       "Artículo 18. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
     ]
   ],
   "jugados": [
@@ -66633,6 +66795,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "justiciable": [

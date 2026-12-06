@@ -16107,6 +16107,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Derecho a la exhumación de las personas ase"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-21",
+      "Artículo 21. Causas de inadmisión."
+    ],
+    [
+      "BOE-A-2013-2820",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "dacion": [
@@ -18605,6 +18617,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-20",
       "Artículo 20. Integración paisajística."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
     ]
   ],
   "dandoseles": [

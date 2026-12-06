@@ -45211,6 +45211,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-20",
       "Artículo 20. Composición del tramo personal y familiar."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 9/1998, de 2 de jul"
     ]
   ],
   "habitaciones": [
@@ -51449,6 +51455,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-18",
       "Artículo 18. Infraestructuras para el desarrollo de pro"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-28",
+      "Artículo 28. Coordinación de Infraestructuras para el d"
     ]
   ],
   "habersela": [
@@ -58509,6 +58527,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "hallaran": [
@@ -61851,6 +61875,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title28",
       "art-171",
       "Artículo 171."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "habilitarlos": [
@@ -64151,6 +64181,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title1",
+      "art-2",
+      "Artículo 2. Las lenguas y modalidades lingüísticas prop"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-24",
+      "Artículo 24. Medios de comunicación."
     ]
   ],
   "habiendole": [
@@ -64753,6 +64807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-39",
       "Artículo 39. Juventud y consumo."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrumentación del principio de responsab"
     ]
   ],
   "haberlas": [
@@ -64983,6 +65043,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-41",
       "Artículo 41. Convalidación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "habilito": [
@@ -67065,6 +67131,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-40",
       "Artículo 40. Modificación de la Ley 7/2011, de 27 de oc"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-26",
+      "Artículo 26. Formalización del acceso y costes."
     ]
   ],
   "habito": [
@@ -72665,6 +72737,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Orientación sociolaboral."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-21",
+      "Artículo 21. Orientación sociolaboral."
     ]
   ],
   "habilitadora": [
@@ -72915,6 +72993,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-32",
       "Artículo 32. Modificación de la Ley 2/2000, de 28 de ju"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "haciendolas": [
@@ -74233,6 +74317,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title6",
+      "art-68",
+      "Artículo 68. Plan Estratégico de Igualdad de Oportunida"
     ]
   ],
   "halcon": [

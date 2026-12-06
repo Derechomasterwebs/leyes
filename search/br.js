@@ -7711,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2015, de 29 de abr"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-10",
+      "Artículo 10. Retribuciones del personal de los cuerpos "
     ]
   ],
   "brazoladas": [
@@ -8259,6 +8265,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-61",
+      "Artículo 61. Apoyos a la comunicación y comprensión de "
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "brea": [

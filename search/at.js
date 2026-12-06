@@ -7939,6 +7939,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de inspección."
     ]
   ],
   "ateniendose": [
@@ -8361,6 +8367,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-43",
       "Artículo 43. Ámbitos del deporte."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-45",
+      "Artículo 45. Publicidad de las sanciones administrativa"
     ]
   ],
   "atribuciones": [
@@ -9715,6 +9727,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title14",
       "art-125",
       "Artículo 125."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-45",
+      "Artículo 45. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title5",
+      "art-24",
+      "Artículo 24. Sanciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "atender": [
@@ -13191,6 +13227,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-55",
       "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-15",
+      "Artículo 15. Detección de situaciones que comportan dis"
     ]
   ],
   "atiendan": [
@@ -20765,6 +20807,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-37",
       "Artículo 37. Derecho de voto."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title3",
+      "art-28",
+      "Artículo 28. Régimen de inspección."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-32",
+      "Artículo 32. Personal."
     ]
   ],
   "atendera": [
@@ -24983,6 +25037,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-16",
       "Artículo 16. Protección de las personas y de las famili"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de protección."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "atmosferico": [
@@ -27877,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-32",
+      "Artículo 32. Directrices y principios informadores rela"
     ]
   ],
   "atribuibles": [
@@ -29351,6 +29423,30 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title7",
       "art-78",
       "Artículo 78. Atenuantes y agravantes."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-75",
+      "Artículo 75. Tramos de las multas."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "atribuible": [
@@ -30217,6 +30313,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-4",
       "Artículo 4. Aplicación, reconocimiento y pertenencia al"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-38",
+      "Artículo 38. Sujetos responsables administrativamente."
+    ],
+    [
+      "BOE-A-2013-2560",
+      "title4",
+      "art-11",
+      "Artículo 11. Instrumentación del principio de responsab"
     ]
   ],
   "atribuyera": [
@@ -31971,6 +32079,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-22",
       "Artículo 22. Personal."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-109",
+      "Artículo 109. Docencia."
     ]
   ],
   "atribuyendola": [
@@ -40511,6 +40625,24 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-30",
+      "Artículo 30. Acoso sexual hacia la mujer y acoso por ra"
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-5",
+      "Artículo 5. Extinción de la unión de hecho y cancelació"
     ]
   ],
   "atane": [
@@ -41113,6 +41245,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-28",
       "Artículo 28. Comunicación en materia de salud pública."
+    ],
+    [
+      "BOE-A-2013-2683",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración regional."
     ]
   ],
   "atraviesen": [
@@ -42077,6 +42215,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "atarjeas": [
@@ -44575,6 +44719,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-10",
+      "Artículo 10. Objetivos del Plan gallego de investigació"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
     ]
   ],
   "atenuacion": [
@@ -46283,6 +46439,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-54",
+      "Artículo 54. Medidas de protección en infraestructuras "
     ]
   ],
   "aterrizaje": [
@@ -47809,6 +47977,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-18",
       "Artículo 18. Limitaciones y prohibiciones del derecho d"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-9",
+      "Artículo 9. Acreditación de la violencia sobre la mujer"
     ]
   ],
   "atraso": [
@@ -48905,6 +49079,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-19",
       "Artículo 19. Formas de participación juvenil."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "atracar": [
@@ -50239,6 +50419,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-29",
       "Artículo 29. Los inspectores de consumo."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-43",
+      "Artículo 43. Estatuto del Inspector de Consumo."
     ]
   ],
   "atractivos": [
@@ -54815,6 +55001,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-13",
       "Artículo 13. Dirección General de Aviación Civil."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title6",
+      "art-61",
+      "Artículo 61. Extinción de la Agencia de Protección de D"
     ]
   ],
   "atentan": [

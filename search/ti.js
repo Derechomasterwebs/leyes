@@ -15707,6 +15707,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-73",
       "Artículo 73. Asociaciones, fundaciones, corporaciones d"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title4",
+      "art-69",
+      "Artículo 69. Naturaleza y fines."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación universitaria."
     ]
   ],
   "tipificacion": [
@@ -16953,6 +16977,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-34",
+      "Artículo 34. Régimen disciplinario de los alumnos."
     ]
   ],
   "tipificar": [
@@ -17303,6 +17333,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-120",
       "Artículo 120. Objeto y actividades."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-37",
+      "Artículo 37. Objeto."
     ]
   ],
   "tir": [
@@ -19375,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-54",
+      "Artículo 54. Fines de la coordinación universitaria."
     ]
   ],
   "ticu": [
@@ -28767,6 +28809,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
     ]
   ],
   "tipifican": [
@@ -29381,6 +29429,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title5",
+      "art-23",
+      "Artículo 23. Tipificación de las infracciones."
     ]
   ],
   "titularidades": [
@@ -33229,6 +33283,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-30",
       "Artículo 30. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-36",
+      "Artículo 36. Sanciones."
     ]
   ],
   "tirfaa": [
@@ -33795,6 +33855,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-39",
       "Artículo 39. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-39",
+      "Artículo 39. Régimen disciplinario del personal funcion"
     ]
   ],
   "tire": [
@@ -34311,6 +34377,14 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-25",
       "Artículo 25. De los cotos deportivos de caza."
+    ]
+  ],
+  "tissat": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-32",
+      "Artículo 32. Mandatos de enajenación y desinversión."
     ]
   ]
 };

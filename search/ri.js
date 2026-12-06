@@ -4219,6 +4219,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-23",
       "Artículo 23. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-90",
+      "Artículo 90. El comisionado universitario o la comision"
     ]
   ],
   "rinones": [
@@ -5761,6 +5767,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-109",
+      "Artículo 109. Docencia."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-37",
+      "Artículo 37. Principios e instrumentos."
     ]
   ],
   "ritmo": [
@@ -10713,6 +10731,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-51",
       "Artículo 51. Modificación del artículo 19 bis de la Ley"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "rite": [
@@ -16953,6 +16977,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "rinda": [
@@ -22051,6 +22093,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Sistema educativo universitario."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-35",
+      "Artículo 35. Consejo Riojano de Consumo."
     ]
   ],
   "rivadedeva": [
@@ -23229,6 +23277,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-49",
       "Artículo 49. Informe preceptivo de la Agencia Gallega d"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones del Consejo Asesor en Investigac"
     ]
   ],
   "ribagorzana": [
@@ -23245,6 +23299,20 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "ricardo": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Instituto Valenciano del Audiovisual y la C"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de las supresiones de las entidade"
     ]
   ]
 };

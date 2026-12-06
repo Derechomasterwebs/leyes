@@ -3061,6 +3061,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-23",
       "Artículo 23. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "clausulas": [
@@ -6919,6 +6925,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Material para la práctica de juego y apues"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-25",
+      "Artículo 25. Requisitos de las máquinas de juego o disp"
     ]
   ],
   "cliente": [
@@ -20133,6 +20145,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-98",
       "Artículo 98. De la Agencia de Tecnología y Certificació"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
     ]
   ],
   "clave": [
@@ -25077,6 +25101,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-138",
       "Artículo 138. Tipología de las instalaciones deportivas"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title3",
+      "art-21",
+      "Artículo 21. Organización."
     ]
   ],
   "claros": [
@@ -25943,6 +25973,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento de concesión de autorizacione"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas de protección "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-55",
+      "Artículo 55. Tipos de medidas cautelares."
     ]
   ],
   "claro": [
@@ -35833,6 +35875,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Derecho a la información."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "cloro": [
@@ -36757,6 +36805,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-8",
+      "Artículo 8. Principios generales."
     ]
   ],
   "clinicoestadistica": [
@@ -37821,6 +37875,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas en materia de "
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas de protección "
     ]
   ],
   "clasicos": [
@@ -39063,6 +39123,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14. Otras consejerías y entes del sector públi"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "clasificable": [

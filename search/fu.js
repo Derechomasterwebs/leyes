@@ -24361,6 +24361,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-31",
       "Artículo 31. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
     ]
   ],
   "fundamento": [
@@ -28823,6 +28829,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-35",
       "Artículo 35. Normas generales de funcionamiento."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
     ]
   ],
   "fundacion": [
@@ -30051,6 +30063,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-183",
       "Artículo 183. Procedimiento arbitral en vía de recurso."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "futura": [
@@ -31311,6 +31329,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-87",
       "Artículo 87. Fusión especial."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-19",
+      "Artículo 19. Fines."
     ]
   ],
   "futuros": [
@@ -34229,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-57",
       "Artículo 57. Viviendas convertibles."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-11",
+      "Artículo 11. Infraestructuras de telecomunicaciones en "
     ]
   ],
   "funcionar": [
@@ -36165,6 +36195,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-40",
       "Artículo 40. Consumo de tabaco."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "fuero": [
@@ -49589,6 +49625,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-104",
       "Artículo 104. Reglas generales de funcionamiento de los"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-48",
+      "Artículo 48. Asesoramiento y asistencia jurídica gratui"
     ]
   ],
   "fundamentaran": [
@@ -50489,6 +50531,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-38",
+      "Artículo 38. Denuncias."
     ]
   ],
   "fundamentarlo": [
@@ -53557,6 +53605,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2013-1422",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fusionado": [
@@ -55969,6 +56023,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-63",
       "Artículo 63. Fomento de las fusiones de municipios."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title1",
+      "art-5",
+      "Artículo 5. Directrices generales sobre operaciones de "
     ]
   ],
   "funcionariado": [
@@ -57187,6 +57253,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "fumado": [
@@ -58059,6 +58131,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-28",
+      "Artículo 28. Planificación y programación."
     ]
   ],
   "funerarios": [

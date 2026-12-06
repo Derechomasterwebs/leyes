@@ -4793,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones."
     ]
   ],
   "hundido": [
@@ -11433,6 +11439,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title11",
       "art-152",
       "Artículo 152. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-40",
+      "Artículo 40. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -14881,6 +14893,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-36",
       "Artículo 36. Difusión en acceso abierto."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-110",
+      "Artículo 110. Investigación."
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y fines."
     ]
   ],
   "humanitarios": [
@@ -17893,6 +17917,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
     ]
   ],
   "humanistica": [
@@ -18045,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-12",
       "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-75",
+      "Artículo 75. Funciones del consejo social."
     ]
   ],
   "humedas": [
@@ -21669,6 +21705,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "huertas": [
@@ -24375,6 +24417,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-139",
       "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "hunter": [

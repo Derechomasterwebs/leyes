@@ -7391,6 +7391,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-57",
       "Artículo 57. Aportaciones económicas de los municipios "
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-56",
+      "Artículo 56. Asamblea general."
     ]
   ],
   "ostentaria": [
@@ -8885,6 +8891,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-38",
       "Artículo 38. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "oscile": [
@@ -9569,6 +9587,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-82",
       "Artículo 82. Otros responsables."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-40",
+      "Artículo 40. Arbitraje de consumo."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
     ]
   ],
   "osce": [
@@ -10433,6 +10463,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2012-14019",
+      "title1",
+      "art-3",
+      "Artículo 3. Normas para la aplicación del régimen de la"
     ]
   ],
   "oseas": [

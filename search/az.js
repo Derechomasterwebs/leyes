@@ -3846,5 +3846,13 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
     ]
+  ],
+  "azoto": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
+    ]
   ]
 };

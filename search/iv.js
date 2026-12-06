@@ -1363,6 +1363,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title30",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-15",
+      "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
     ]
   ],
   "ivaspe": [
@@ -1651,6 +1657,12 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title34",
       "art-183",
       "Artículo 183. Creación del Centro Especial de Empleo de"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la denominación y de los f"
     ]
   ],
   "ivas": [
@@ -1667,6 +1679,46 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title2",
       "art-17",
       "Artículo 17. Creación del Instituto Vasco de Educación "
+    ]
+  ],
+  "ivm": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-8",
+      "Artículo 8. Instituto Valenciano de la Música (IVM)."
+    ]
+  ],
+  "ivac": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-9",
+      "Artículo 9. Instituto Valenciano del Audiovisual y la C"
+    ]
+  ],
+  "ivc": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-10",
+      "Artículo 10. Instituto Valenciano de Conservación y Res"
+    ]
+  ],
+  "ivex": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-25",
+      "Artículo 25. Instituto Valenciano de la Exportación, SA"
+    ]
+  ],
+  "ivvsa": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-27",
+      "Artículo 27. Instituto Valenciano de Vivienda, SA (IVVS"
     ]
   ]
 };

@@ -70,5 +70,13 @@ window.BOE_SEARCH_SHARDS["ds"] = {
       "art-8",
       "Artículo 8. Inicio del procedimiento, forma y plazo de "
     ]
+  ],
+  "dsm": [
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
   ]
 };

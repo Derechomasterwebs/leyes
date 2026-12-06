@@ -10829,6 +10829,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-29",
       "Artículo 29. Creación y composición."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "euskaldunizacion": [
@@ -10891,6 +10897,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-12",
       "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "euskaldun": [

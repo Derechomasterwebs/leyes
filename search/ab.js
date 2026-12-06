@@ -14407,6 +14407,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-20",
       "Artículo 20. Ámbitos de actuación en materia de desarro"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-49",
+      "Artículo 49. Acuerdos de cooperación y colaboración con"
     ]
   ],
   "abandona": [
@@ -22889,6 +22895,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-16",
       "Artículo 16. Prevención del absentismo y abandono escol"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso y permanencia en la escolarización o"
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-19",
+      "Artículo 19. Medidas que se han de adoptar por las Admi"
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-6",
+      "Artículo 6. De la promoción y defensa de las personas m"
     ]
   ],
   "abarca": [
@@ -26361,6 +26385,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-81",
       "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "abonada": [
@@ -31719,6 +31749,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title11",
       "art-172",
       "Artículo 172. Del Defensor de la cadena alimentaria."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-64",
+      "Artículo 64. Infracciones por incumplimiento de obligac"
     ]
   ],
   "absolutos": [
@@ -32773,6 +32815,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-11",
+      "Artículo 11. Ámbito material."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "abonado": [
@@ -37913,6 +37967,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho de participación ciudadana."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto y ámbito de aplicación."
     ]
   ],
   "abone": [
@@ -38767,6 +38827,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "abstractas": [
@@ -39167,6 +39233,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-44",
       "Artículo 44. Creación de nuevos servicios públicos."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title5",
+      "art-63",
+      "Artículo 63. Comisión de Seguridad Vial de Euskadi."
     ]
   ],
   "abonarsele": [
@@ -40035,6 +40107,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-33",
+      "Artículo 33. Declaraciones de actividades, bienes, dere"
     ]
   ],
   "abonables": [
@@ -42167,6 +42245,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-13",
       "Artículo 13. Derechos de las y los artistas, intérprete"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "abreviado": [
@@ -43611,6 +43695,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-43",
       "Artículo 43. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-21",
+      "Artículo 21. Causas de inadmisión."
     ]
   ],
   "absolucion": [
@@ -44299,6 +44389,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "abusos": [
@@ -44865,6 +44961,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-39",
       "Artículo 39. Adopción de acuerdos en la asamblea genera"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-43",
+      "Artículo 43. Protocolo común de actuación sanitaria ant"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-64",
+      "Artículo 64. Centros Mujer."
     ]
   ],
   "abstendra": [
@@ -47735,6 +47849,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-37",
+      "Artículo 37. Objeto."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
     ]
   ],
   "abstracta": [
@@ -48625,6 +48751,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas para reforzar la cobertura."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "abarque": [
@@ -49559,6 +49697,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-78",
       "Artículo 78. Contabilidad y cuentas anuales."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-80",
+      "Artículo 80. Plazo máximo del procedimiento para la apr"
     ]
   ],
   "absorbida": [
@@ -50727,6 +50871,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-21",
       "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-47",
+      "Artículo 47. Citaciones y requerimientos."
     ]
   ],
   "abastezca": [
@@ -51733,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "abastecimientos": [
@@ -52696,6 +52852,18 @@ window.BOE_SEARCH_SHARDS["ab"] = {
     ],
     [
       "BOE-A-2014-11994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-21",
+      "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2012-11413",
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
@@ -57645,6 +57813,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-41",
       "Artículo 41. La promoción de la salud en el ámbito comu"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "abastecer": [
@@ -60227,6 +60401,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Declaración de viñedo abandonado y efectos"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-84",
+      "Artículo 84. Procedimiento para la declaración de finca"
     ]
   ],
   "abastezcan": [
@@ -65939,6 +66119,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "abogar": [

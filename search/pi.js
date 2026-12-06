@@ -5573,6 +5573,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-13",
+      "Artículo 13. Proyecto de reparcelación."
     ]
   ],
   "pignoraticios": [
@@ -10395,6 +10401,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-27",
       "Artículo 27. Modalidades."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-32",
+      "Artículo 32. Mandatos de enajenación y desinversión."
     ]
   ],
   "piezometros": [
@@ -10849,6 +10861,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-24",
       "Artículo 24. Información económico-financiera."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-16",
+      "Artículo 16. Financiación del Plan gallego de investiga"
     ]
   ],
   "piscinas": [
@@ -16619,6 +16637,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "pirotecnia": [
@@ -19161,6 +19185,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-69",
       "Artículo 69. Tipos de gravamen del canon de aducción y "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "picada": [
@@ -24261,6 +24291,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-127",
       "Artículo 127. Tarifas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "piton": [
@@ -25555,6 +25591,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-6",
       "Artículo 6. Ecorregiones y tipos de masas de agua super"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de utilización de las lenguas y modal"
     ]
   ],
   "piro": [

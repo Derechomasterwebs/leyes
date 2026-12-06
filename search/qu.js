@@ -9557,6 +9557,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "quinientos": [
@@ -17947,6 +17959,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-21",
       "Artículo 21. Acuerdos y deliberaciones."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Gobierno."
     ]
   ],
   "quieran": [
@@ -25983,6 +26001,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-200",
       "Artículo 200. Clases de infracciones administrativas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title4",
+      "art-57",
+      "Artículo 57. Quebrantamiento de las medidas cautelares."
     ]
   ],
   "quebrantado": [
@@ -29349,6 +29373,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-208",
       "Artículo 208. Sanciones en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-69",
+      "Artículo 69. Cuantías de las multas."
     ]
   ],
   "quincena": [
@@ -30763,6 +30793,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "querosenos": [
@@ -31231,6 +31267,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-182",
       "Artículo 182. Cesiones onerosas."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
     ]
   ],
   "quita": [
@@ -35041,6 +35083,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ],
   "quitarle": [
@@ -36831,6 +36879,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Uniformidad, equipamiento y acreditación pr"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "quarta": [

@@ -17329,6 +17329,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "natividad": [
@@ -17639,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-13",
       "Artículo 13. Residencia y empadronamiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-53",
+      "Artículo 53. Condición de gallego/a retornado/a."
     ]
   ],
   "nacido": [
@@ -20267,6 +20279,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-23",
       "Artículo 23. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-77",
+      "Artículo 77. Composición del consejo social."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-79",
+      "Artículo 79. Cese y sustitución."
     ]
   ],
   "nauticos": [
@@ -26953,6 +26977,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-31",
       "Artículo 31. Ayudas por parto o adopción múltiple."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-3",
+      "Artículo 3. Ciudadanos/as gallegos/as residentes fuera "
     ]
   ],
   "nacionalizado": [
@@ -31307,6 +31337,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Formación del profesorado."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
     ]
   ],
   "navegando": [

@@ -53,6 +53,12 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "cviii": [
@@ -85,6 +91,14 @@ window.BOE_SEARCH_SHARDS["cv"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ]
+  ],
+  "cvi": [
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ]
 };

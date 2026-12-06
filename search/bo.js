@@ -10987,6 +10987,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-43",
       "Artículo 43. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho de acceso a la información pública"
     ]
   ],
   "borrara": [
@@ -13419,6 +13425,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-25",
       "Artículo 25. Supuestos de no sujeción y exenciones."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-5",
+      "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-6",
+      "Artículo 6. Coubicación y uso compartido de las infraes"
     ]
   ],
   "bonificada": [
@@ -17163,6 +17181,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "bonn": [
@@ -20121,6 +20145,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "bocadillos": [
@@ -23297,6 +23333,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-9",
+      "Artículo 9. Condición de agente de autoridad."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-30",
+      "Artículo 30. Seguros."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "bompus": [
@@ -23541,6 +23595,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "borgona": [
@@ -24293,6 +24359,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-72",
       "Artículo 72. Tipos y cuotas tributarios."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "boscosa": [
@@ -24681,6 +24753,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-17",
       "Artículo 17. Casinos de juego."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "bocaminas": [

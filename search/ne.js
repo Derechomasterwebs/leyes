@@ -11437,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-38",
+      "Artículo 38. Sujetos responsables administrativamente."
     ]
   ],
   "negarse": [
@@ -12497,6 +12503,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-32",
+      "Artículo 32. Mandatos de enajenación y desinversión."
     ]
   ],
   "negro": [
@@ -14553,6 +14565,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-27",
       "Artículo 27. Operaciones especiales."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title2",
+      "art-3",
+      "Artículo 3. Declaración de incumplimiento del deber de "
     ]
   ],
   "negociados": [
@@ -25777,6 +25795,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Cohesión y bienestar sociales."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-5",
+      "Artículo 5. Prohibición de discriminación."
     ]
   ],
   "negociara": [
@@ -26003,6 +26027,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-47",
       "Artículo 47. Estatutos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
     ]
   ],
   "neutral": [
@@ -31225,6 +31255,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-28",
       "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-28",
+      "Artículo 28. Participantes y usuarios en las actividade"
     ]
   ],
   "nexo": [
@@ -33509,6 +33545,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-25",
       "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title4",
+      "art-68",
+      "Artículo 68. Viviendas tuteladas."
     ]
   ],
   "negar": [
@@ -34493,6 +34541,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas del sector privado."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "neutralizacion": [
@@ -36377,6 +36437,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "negados": [
@@ -36999,6 +37065,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-42",
       "Artículo 42. Acta de inspección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-49",
+      "Artículo 49. Toma de muestras."
     ]
   ],
   "neutros": [
@@ -37271,6 +37343,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de discriminación."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "neonatal": [
@@ -37387,6 +37465,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-14",
+      "Artículo 14. Promoción de la salud y prevención de la d"
     ]
   ],
   "neurodegenerativos": [
@@ -38751,6 +38835,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-129",
       "Artículo 129. Indemnización por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-35",
+      "Artículo 35. Atención temprana."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-54",
+      "Artículo 54. Medidas de protección en infraestructuras "
     ]
   ],
   "negandoles": [
@@ -39145,6 +39241,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-11",
       "Artículo 11. Objeto de la consulta."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title3",
+      "art-21",
+      "Artículo 21. Prohibición de discriminación por razón de"
     ]
   ],
   "neutrales": [
@@ -39303,6 +39405,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "necesitado": [
@@ -39801,6 +39915,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-20",
       "Artículo 20. Renovación de instalaciones, equipos, flot"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "network": [

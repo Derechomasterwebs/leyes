@@ -17831,6 +17831,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-35",
       "Artículo 35. Procedimiento de la pérdida de calificació"
+    ],
+    [
+      "BOE-A-2013-6876",
+      "title1",
+      "art-4",
+      "Artículo 4. Voluntariedad de la colegiación."
     ]
   ],
   "volado": [
@@ -21673,6 +21679,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición y tipología."
     ]
   ],
   "volcanologia": [
@@ -25457,6 +25469,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-6",
+      "Artículo 6. Contenido del pliego de condiciones."
     ]
   ],
   "vota": [

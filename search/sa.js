@@ -20731,6 +20731,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-106",
       "Artículo 106. La Red de centros de recuperación de anim"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "sacrificio": [
@@ -36373,6 +36379,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-13",
+      "Artículo 13. Medidas en materia de recursos humanos de "
     ]
   ],
   "sancionadores": [
@@ -38983,6 +39001,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-49",
       "Artículo 49. Sanciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-46",
+      "Artículo 46. Reincidencia y concurrencia de infraccione"
     ]
   ],
   "satisfactoria": [
@@ -39687,6 +39711,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-30",
       "Artículo 30. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "sancionaran": [
@@ -44323,6 +44353,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-38",
       "Artículo 38. Copias y reproducciones."
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title3",
+      "art-13",
+      "Artículo 13. Autorizaciones y actuaciones concurrentes."
     ]
   ],
   "satisfacerla": [
@@ -47581,6 +47617,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación de los estatutos."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-45",
+      "Artículo 45. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-74",
+      "Artículo 74. Agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-18",
+      "Artículo 18. Causas de extinción de los contratos."
     ]
   ],
   "satisface": [
@@ -51551,6 +51605,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "sabia": [
@@ -53019,6 +53079,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "santa": [
@@ -53717,6 +53783,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la «Universidad Fernando "
+    ],
+    [
+      "BOE-A-2012-14246",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
     ]
   ],
   "salvoconductos": [
@@ -59241,6 +59313,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-34",
       "Artículo 34. Infracciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "salvado": [
@@ -64403,6 +64481,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2012-13583",
+      "title1",
+      "art-4",
+      "Artículo 4. Base imponible."
     ]
   ],
   "sacas": [
@@ -70805,6 +70889,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-3",
+      "Artículo 3. Universidades integrantes del Sistema unive"
     ]
   ],
   "salamanca": [
@@ -74731,6 +74821,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-28",
+      "Artículo 28. Seguridad y Promoción Industrial Valencian"
     ]
   ],
   "safor": [
@@ -76067,6 +76163,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-38",
       "Artículo 38. Tipificación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "sacrifico": [
@@ -76301,6 +76403,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-67",
       "Artículo 67. Bienes etnológicos inmateriales."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-10",
+      "Artículo 10. Difusión del patrimonio lingüístico aragon"
     ]
   ],
   "sacado": [
@@ -76755,6 +76863,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
     ]
   ],
   "sazonadores": [

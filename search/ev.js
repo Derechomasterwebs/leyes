@@ -19529,6 +19529,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-13",
+      "Artículo 13. Provisión de puestos."
     ]
   ],
   "evacuar": [
@@ -20293,6 +20299,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-6",
       "Artículo 6. Elaboración del mapa de unidades básicas de"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "evaluadas": [
@@ -20913,6 +20925,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "evaluables": [
@@ -21443,6 +21461,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-6",
+      "Artículo 6. Estructura."
     ]
   ],
   "evacuados": [
@@ -22889,6 +22913,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-39",
       "Artículo 39. Instrumentos documentales."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-19",
+      "Artículo 19. Actuaciones administrativas de protección."
     ]
   ],
   "evaporada": [
@@ -23897,6 +23927,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-61",
       "Artículo 61. Personas responsables."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-21",
+      "Artículo 21. Prevención de la violencia sobre la mujer."
     ]
   ],
   "evacuaran": [
@@ -30913,6 +30949,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2012-14247",
+      "title1",
+      "art-8",
+      "Artículo 8. Planificación y ejecución presupuestaria."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-6",
+      "Artículo 6. Elaboración del Plan estratégico de juventu"
     ]
   ],
   "evaluadoras": [
@@ -31839,6 +31887,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-11",
+      "Artículo 11. Del lenguaje."
     ]
   ],
   "eventualidad": [
@@ -32221,6 +32281,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-44",
       "Artículo 44. Procedimiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title2",
+      "art-6",
+      "Artículo 6. Elaboración del Plan estratégico de juventu"
     ]
   ],
   "evaluativa": [
@@ -32429,6 +32495,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-91",
       "Artículo 91. Competencias de seguimiento."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "evacuada": [
@@ -35051,6 +35123,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo del Plan gallego de inves"
     ]
   ],
   "evitase": [

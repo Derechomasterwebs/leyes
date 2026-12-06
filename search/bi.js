@@ -16883,6 +16883,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificación de la Tasa 19 por prestación "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "bisuteria": [
@@ -17407,6 +17437,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-7",
       "Artículo 7. Diálogo civil."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto y ámbito de aplicación."
     ]
   ],
   "biotecnologia": [
@@ -21419,6 +21461,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "biocarburante": [
@@ -24461,6 +24509,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-63",
       "Artículo 63. Investigación biomédica y sociosanitaria."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title6",
+      "art-72",
+      "Artículo 72. Estudios, innovación e investigaciones en "
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-19",
+      "Artículo 19. Centro Superior de Investigación en Salud "
     ]
   ],
   "bilingue": [

@@ -15795,6 +15795,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas de acción positiva en el transporte"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-10",
+      "Artículo 10. Financiación para el trabajo autónomo y ap"
     ]
   ],
   "doctorado": [
@@ -18197,6 +18203,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-101",
       "Artículo 101. Grupos de clasificación profesional del p"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "docente": [
@@ -24407,6 +24419,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "domingo": [
@@ -34835,6 +34853,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Identificación de los vehículos que prestan"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-13",
+      "Artículo 13. De las federaciones de entidades gallegas."
     ]
   ],
   "dolencia": [
@@ -36443,6 +36467,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-87",
+      "Artículo 87. Modificación de la Ley 1/2007, de 12 de fe"
     ]
   ],
   "documentaran": [
@@ -37201,6 +37231,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-54",
       "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-48",
+      "Artículo 48. Documentación de la actuación inspectora."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización administrativa de explotación"
     ]
   ],
   "doloso": [
@@ -42869,6 +42911,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-21",
       "Artículo 21. Responsables."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-38",
+      "Artículo 38. Sujetos responsables administrativamente."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
     ]
   ],
   "dotandola": [
@@ -51203,6 +51257,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-14",
+      "Artículo 14. Misión y visión del Plan gallego de invest"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title3",
+      "art-7",
+      "Artículo 7. La Academia Aragonesa de la Lengua."
     ]
   ],
   "doctoras": [
@@ -51573,6 +51639,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-48",
       "Artículo 48. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-31",
+      "Artículo 31. Titularidad."
     ]
   ],
   "domesticos": [
@@ -60325,6 +60397,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Destino de los fondos y reservas."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "dotacional": [
@@ -61089,6 +61167,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "dorado": [
@@ -64227,6 +64317,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-73",
+      "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-35",
+      "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-36",
+      "Artículo 36. Infracciones graves."
     ]
   ],
   "dominacion": [
@@ -65765,6 +65873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-117",
       "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-27",
+      "Artículo 27. Programa de reeducación a hombres con prob"
     ]
   ],
   "domesticadas": [
@@ -65829,6 +65943,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Planes de estudios."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-9",
+      "Artículo 9. Centros de apoyo a la docencia y la investi"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-22",
+      "Artículo 22. Normas generales."
     ]
   ],
   "download": [
@@ -68367,6 +68493,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-34",
       "Artículo 34. Criterios generales de intervención sobre "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title2",
+      "art-5",
+      "Artículo 5. Educación universitaria."
     ]
   ],
   "downstream": [

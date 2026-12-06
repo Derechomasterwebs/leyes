@@ -4777,6 +4777,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title10",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "lucrativos": [
@@ -6323,6 +6329,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-12",
       "Artículo 12. Medidas de promoción de igualdad de trato "
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-16",
+      "Artículo 16. De las personas que sufran marginación, po"
     ]
   ],
   "lugano": [
@@ -12051,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividad física y deporte en edad escolar"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición y tipología."
     ]
   ],
   "lumbreras": [
@@ -13853,6 +13871,14 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "luxaciones": [
+    [
+      "BOE-A-2012-14978",
+      "title1",
+      "art-3",
+      "Artículo 3. Manifestaciones de la violencia sobre la mu"
     ]
   ]
 };

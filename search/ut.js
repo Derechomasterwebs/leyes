@@ -16133,6 +16133,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-60",
       "Artículo 60. Garantías del derecho."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title4",
+      "art-58",
+      "Artículo 58. Medidas para garantizar la accesibilidad."
     ]
   ],
   "utensilios": [
@@ -17327,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "utiliza": [
@@ -19565,6 +19583,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "uti": [

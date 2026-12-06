@@ -30071,6 +30071,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Contratos."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-17",
+      "Artículo 17. Medidas de protección."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-27",
+      "Artículo 27. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "pura": [
@@ -30610,6 +30634,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
     ],
     [
       "BOE-A-2014-9900",
+      "title1",
+      "art-3",
+      "Artículo 3. Supuestos excluidos."
+    ],
+    [
+      "BOE-A-2013-3676",
       "title1",
       "art-3",
       "Artículo 3. Supuestos excluidos."
@@ -32767,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-29",
+      "Artículo 29. Deberes."
     ]
   ],
   "publicandose": [
@@ -34345,6 +34381,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-78",
       "Artículo 78. Valoración del bien raíz."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ],
   "publicarlos": [
@@ -44283,6 +44325,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-31",
+      "Artículo 31. Actuaciones de información sensibilización"
     ]
   ],
   "puros": [
@@ -51983,6 +52031,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-20",
+      "Artículo 20. Reserva de actividad y de denominación."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-21",
+      "Artículo 21. Publicidad."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-15",
+      "Artículo 15. Teléfono de emergencias 1-1-2."
     ]
   ],
   "publicandolas": [
@@ -54821,6 +54893,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-29",
       "Artículo 29. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-80",
+      "Artículo 80. Plazo máximo del procedimiento para la apr"
     ]
   ],
   "puntualizar": [
@@ -58907,6 +58985,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-72",
+      "Artículo 72. Decomisos."
     ]
   ],
   "punicion": [

@@ -8551,6 +8551,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-75",
       "Artículo 75. Infracciones leves."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "canon": [
@@ -24761,6 +24767,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones en materia de documentación, "
     ]
   ],
   "capaces": [
@@ -37571,6 +37583,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-82",
+      "Artículo 82. Procedimiento sancionador."
     ]
   ],
   "causen": [
@@ -63979,6 +63997,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Régimen Jurídico aplicable a la universidad"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y fines del Sistema universitario"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-14",
+      "Artículo 14. Requisitos específicos para las universida"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-92",
+      "Artículo 92. Personal docente e investigador."
     ]
   ],
   "caracterizan": [
@@ -75629,6 +75665,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "catorce": [
@@ -90657,6 +90699,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-61",
       "Artículo 61. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-18",
+      "Artículo 18. Acceso parcial."
     ]
   ],
   "carentes": [
@@ -99775,6 +99823,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "camara": [
@@ -123005,6 +123059,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-33",
+      "Artículo 33. Reconocimiento de periodos de estudios, tí"
     ]
   ],
   "cancelado": [
@@ -124537,6 +124597,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-21",
       "Artículo 21. Ejecución de la obra social."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-11",
+      "Artículo 11. Contenido mínimo del Plan gallego de inves"
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-20",
+      "Artículo 20. Derechos de los hijos e hijas de las vícti"
     ]
   ],
   "canalice": [
@@ -129017,6 +129089,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-32",
       "Artículo 32. Área industrial consolidada."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cartas": [
@@ -132559,6 +132637,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "cautelares": [
@@ -136037,6 +136121,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-139",
       "Artículo 139. Faltas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-34",
+      "Artículo 34. Cancelación de la inscripción."
     ]
   ],
   "catastroficos": [
@@ -136761,6 +136851,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-7",
       "Artículo 7. Consultas preliminares del mercado."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-9",
+      "Artículo 9. Contenido de los Programas de Actuación Edi"
     ]
   ],
   "caracterizarlos": [
@@ -140949,6 +141051,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-30",
       "Artículo 30. Proyectos industriales prioritarios."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-10",
+      "Artículo 10. Infraestructuras de telecomunicaciones en "
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title4",
+      "art-19",
+      "Artículo 19. Condiciones generales para la instalación "
     ]
   ],
   "cableado": [
@@ -149885,6 +149999,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title11",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición y tipología."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-27",
+      "Artículo 27. Tipología de instalaciones juveniles."
     ]
   ],
   "carpinteria": [
@@ -153565,6 +153691,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title9",
       "art-50",
       "Artículo 50. Acceso y utilización de bienes y servicios"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuación de las administraciones públicas."
     ]
   ],
   "catalogos": [
@@ -158261,6 +158393,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificaciones relativas a los Tributos sob"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-30",
+      "Artículo 30. Devengo de los tributos sobre juegos de su"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-31",
+      "Artículo 31. Plazo de ingreso de los tributos sobre jue"
     ]
   ],
   "calcularse": [
@@ -163703,6 +163853,72 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-15",
       "Artículo 15. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-5",
+      "Artículo 5. Integración en la sociedad castellana y leo"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-6",
+      "Artículo 6. Compromiso de integración ciudadana."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso y permanencia en la escolarización o"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-11",
+      "Artículo 11. Aprendizaje del castellano."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-12",
+      "Artículo 12. Convivencia en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-17",
+      "Artículo 17. Atención a jóvenes inmigrantes."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-22",
+      "Artículo 22. Actividades deportivas y turísticas."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title3",
+      "art-25",
+      "Artículo 25. Acciones informativas y de sensibilización"
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title6",
+      "art-22",
+      "Artículo 22. Toponimia."
     ]
   ],
   "calificador": [
@@ -163957,6 +164173,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-13",
       "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "catedraticos": [
@@ -165101,6 +165323,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-23",
+      "Artículo 23. Funciones."
     ]
   ],
   "camf": [
@@ -165501,6 +165735,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-12",
+      "Artículo 12. Proyecto Cultural de Castellón, SA (PCC)."
     ]
   ],
   "caben": [
@@ -166507,6 +166747,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Normas comunes para la aplicación de los ti"
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones para constituir una unión de "
     ]
   ],
   "casada": [
@@ -172663,6 +172909,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-13",
       "Artículo 13. Los letrados del Gabinete Jurídico. Selecc"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "causarse": [
@@ -172989,6 +173241,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-24",
       "Artículo 24. Aseguramiento de la responsabilidad civil."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-2",
+      "Artículo 2. Complemento a la prestación económica por i"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización administrativa de explotación"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-14",
+      "Artículo 14. Complemento por incapacidad temporal, emba"
     ]
   ],
   "calificarian": [
@@ -178919,6 +179189,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-9",
       "Artículo 9. Reparación del daño."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsabilidad y reparación de daños."
     ]
   ],
   "caudal": [
@@ -182577,6 +182859,36 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-39",
       "Artículo 39. Medios técnicos y personales."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-7",
+      "Artículo 7. Equilibrio territorial y campus universitar"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-8",
+      "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-13",
+      "Artículo 13. Requisitos generales para la creación o re"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-77",
+      "Artículo 77. Composición del consejo social."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title6",
+      "art-104",
+      "Artículo 104. Derechos."
     ]
   ],
   "catedras": [
@@ -186319,6 +186631,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-70",
       "Artículo 70. Caducidad."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "campeonato": [
@@ -186753,6 +187071,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-6",
       "Artículo 6. Museos."
+    ],
+    [
+      "BOE-A-2013-6103",
+      "title4",
+      "art-11",
+      "Artículo 11. Promoción cultural de las lenguas y modali"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-21",
+      "Artículo 21. El Centro Coordinador de Información Juven"
     ]
   ],
   "canjeables": [
@@ -187781,6 +188111,24 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-10",
+      "Artículo 10. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "caducada": [
@@ -193763,6 +194111,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cante": [
@@ -198779,6 +199133,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-87",
       "Artículo 87. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-18",
+      "Artículo 18. De los servicios a la juventud."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-29",
+      "Artículo 29. Finalidad."
     ]
   ],
   "callejeras": [
@@ -201029,6 +201395,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "calamidades": [
@@ -201295,6 +201667,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-36",
       "Artículo 36. Protección civil."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto."
     ]
   ],
   "carbonico": [
@@ -204759,6 +205137,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-67",
+      "Artículo 67. Calificación de las infracciones."
     ]
   ],
   "catalogadas": [
@@ -205649,6 +206033,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title6",
       "art-65",
       "Artículo 65. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-54",
+      "Artículo 54. Medidas de protección en infraestructuras "
     ]
   ],
   "cargoso": [
@@ -206957,6 +207347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title14",
       "art-206",
       "Artículo 206. Infracciones muy graves en materia de cal"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
     ]
   ],
   "cajetilla": [
@@ -214951,6 +215347,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-27",
       "Artículo 27. Programación y acceso."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-23",
+      "Artículo 23. Medidas de difusión e información sobre el"
     ]
   ],
   "canalizada": [
@@ -215075,6 +215477,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-36",
+      "Artículo 36. Concepto y ámbito de aplicación."
     ]
   ],
   "calibrar": [
@@ -215415,6 +215823,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-16",
       "Artículo 16. Oficina de Atención del Emprendedor y de l"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-49",
+      "Artículo 49. Formas de participación juvenil."
     ]
   ],
   "cafeteria": [
@@ -215683,6 +216097,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title5",
+      "art-24",
+      "Artículo 24. Plan de Apoyo a la Creación de Empresas."
     ]
   ],
   "cableados": [
@@ -216757,6 +217177,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-13776",
+      "title1",
+      "art-4",
+      "Artículo 4. Prohibiciones para constituir una unión de "
     ]
   ],
   "cardiovasculares": [
@@ -218015,6 +218441,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-12",
       "Artículo 12. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones del Consejo de Comunidades Galle"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-43",
+      "Artículo 43. Atribuciones."
     ]
   ],
   "cartucheria": [
@@ -223101,6 +223539,42 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-23",
+      "Artículo 23. Regulación específica de los casinos en Ce"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "cabia": [
@@ -223911,6 +224385,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-17",
       "Artículo 17. Medidas en materia de cultura, deporte, oc"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-39",
+      "Artículo 39. Infracciones."
     ]
   ],
   "canalizan": [
@@ -225225,6 +225705,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title7",
       "art-101",
       "Artículo 101. El voluntariado deportivo."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-36",
+      "Artículo 36. Actuaciones administrativas de protección."
     ]
   ],
   "canjes": [
@@ -226647,6 +227133,48 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-4",
       "Artículo 4. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-4",
+      "Artículo 4. Reducción de retribuciones del personal de "
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales. Paga extraordinaria del m"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-5",
+      "Artículo 5. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-6",
+      "Artículo 6. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-8",
+      "Artículo 8. Paga extraordinaria del mes de diciembre o "
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-2",
+      "Artículo 2. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "carpooling": [
@@ -227917,6 +228445,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title2",
       "art-5",
       "Artículo 5. Desarrollo Curricular e incorporación de in"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "calzadas": [
@@ -233495,6 +234029,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-8",
       "Artículo 8. Consejo Asesor de Medio Ambiente de la Comu"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-20",
+      "Artículo 20. De la Red Gallega de Información Juvenil."
     ]
   ],
   "carretes": [
@@ -235275,6 +235815,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-55",
       "Artículo 55. Atención a colectivos específicos."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title4",
+      "art-35",
+      "Artículo 35. De los derechos de las personas menores de"
     ]
   ],
   "casilla": [
@@ -236509,6 +237055,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-23",
       "Artículo 23. Centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2012-10758",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "canela": [
@@ -237553,6 +238105,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "cajitas": [
@@ -245711,6 +246269,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-96",
       "Artículo 96. Medidas de bienestar laboral."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-22",
+      "Artículo 22. Actuaciones administrativas en materia de "
     ]
   ],
   "caliza": [
@@ -246465,6 +247029,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-149",
       "Artículo 149. Agente urbanizador. Concepto."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "caballo": [
@@ -246943,6 +247513,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y funciones."
     ]
   ],
   "cardiopatia": [
@@ -249411,6 +249987,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "captando": [
@@ -251295,6 +251877,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title5",
       "art-51",
       "Artículo 51. Medidas provisionales previas a la incoaci"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Seguridad Pública de Euskadi."
     ]
   ],
   "catadores": [
@@ -251407,6 +251995,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title7",
+      "art-112",
+      "Artículo 112. Carrera investigadora."
     ]
   ],
   "case": [
@@ -256473,6 +257067,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title4",
       "art-19",
       "Artículo 19. Capacitación profesional de la persona adi"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title3",
+      "art-9",
+      "Artículo 9. Usos que favorecen el desarrollo rural sost"
     ]
   ],
   "castellanos": [
@@ -256625,6 +257225,18 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-13",
       "Artículo 13. Igualdad de acceso de los ciudadanos a los"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de la integración de l"
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y al patrimonio cultur"
     ]
   ],
   "capellanes": [
@@ -257167,6 +257779,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-15",
       "Artículo 15. Sistema de autoevaluación."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-18",
+      "Artículo 18. Sistemas de evaluación."
     ]
   ],
   "captaron": [
@@ -259303,6 +259921,12 @@ window.BOE_SEARCH_SHARDS["ca"] = {
       "title3",
       "art-21",
       "Artículo 21. Hipódromos, pistas hípicas y canódromos."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-16",
+      "Artículo 16. Juegos autorizables y catalogados."
     ]
   ],
   "caiss": [

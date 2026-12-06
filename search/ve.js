@@ -3235,6 +3235,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. Destino."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-20",
+      "Artículo 20. Concepto y efectos."
     ]
   ],
   "velar": [
@@ -21015,6 +21021,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Autorización para la puesta en funcionamien"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-28",
+      "Artículo 28. Enseñanzas."
     ]
   ],
   "veracidad": [
@@ -31483,6 +31495,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2013-793",
+      "title1",
+      "art-1",
+      "Artículo 1. Reducción de retribuciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title3",
+      "art-5",
+      "Artículo 5. Minoración retributiva en el ejercicio 2012"
+    ],
+    [
+      "BOE-A-2012-11416",
+      "title1",
+      "art-1",
+      "Artículo 1. Paga extraordinaria del mes de diciembre de"
     ]
   ],
   "veintidos": [
@@ -38279,6 +38309,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones por incumplimiento de los req"
     ]
   ],
   "veintisiete": [
@@ -39151,6 +39187,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "veintiseis": [
@@ -42101,6 +42143,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-8",
       "Artículo 8. Lengua propia."
+    ],
+    [
+      "BOE-A-2013-6547",
+      "title2",
+      "art-11",
+      "Artículo 11. Aprendizaje del castellano."
     ]
   ],
   "veraz": [
@@ -49527,6 +49575,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title14",
       "art-215",
       "Artículo 215. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones por alteración, adulteración "
     ]
   ],
   "vencimientos": [
@@ -50611,6 +50665,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-23",
       "Artículo 23. Condiciones especiales para adquirentes de"
+    ],
+    [
+      "BOE-A-2012-13290",
+      "title2",
+      "art-3",
+      "Artículo 3. Normas generales. Paga extraordinaria del m"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title2",
+      "art-3",
+      "Artículo 3. Minoración retributiva ejercicio 2012 de lo"
     ]
   ],
   "venido": [
@@ -51483,6 +51549,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-50",
       "Artículo 50. Declaración judicial o administrativa."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title6",
+      "art-68",
+      "Artículo 68. Plan Estratégico de Igualdad de Oportunida"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-29",
+      "Artículo 29. Construcciones e Infraestructuras Educativ"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "versen": [
@@ -52837,6 +52921,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-156",
       "Artículo 156. Finalidades."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-76",
+      "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
     ]
   ],
   "ventajosa": [
@@ -53439,6 +53529,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Contratación."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title3",
+      "art-7",
+      "Artículo 7. Procedimiento de concurso."
     ]
   ],
   "venga": [
@@ -61185,6 +61281,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-22",
       "Artículo 22. Capitalización íntegra de la prestación po"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-19",
+      "Artículo 19. Innovación y desarrollo en técnicas de seg"
     ]
   ],
   "verbal": [
@@ -65555,6 +65663,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Plan integral sobre educación y diversidad"
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-18",
+      "Artículo 18. Uniformidad."
     ]
   ],
   "venda": [
@@ -65899,6 +66013,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-43",
       "Artículo 43. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "vendidos": [
@@ -69769,6 +69889,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title5",
+      "art-28",
+      "Artículo 28. Derechos."
     ]
   ],
   "verificarlos": [
@@ -72059,6 +72185,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "veintiocho": [
@@ -78899,6 +79031,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-158",
       "Artículo 158. Promoción del cooperativismo agrario."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-35",
+      "Artículo 35. De la coordinación con la Administración l"
     ]
   ],
   "velando": [
@@ -80671,6 +80809,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-91",
       "Artículo 91. Uso de palabra."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-19",
+      "Artículo 19. Del derecho a la sanidad y a la protección"
     ]
   ],
   "vendida": [
@@ -86465,6 +86609,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-12",
       "Artículo 12. Puntos de Atención al Emprendedor."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title5",
+      "art-25",
+      "Artículo 25. Simplificación administrativa para la crea"
     ]
   ],
   "verticalmente": [
@@ -89623,6 +89773,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-99",
       "Artículo 99. Exclusiones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-82",
+      "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
     ]
   ],
   "vegetativa": [
@@ -90405,6 +90561,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-45",
       "Artículo 45. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title2",
+      "art-28",
+      "Artículo 28. Enseñanzas."
     ]
   ],
   "verla": [
@@ -93097,6 +93259,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "vertidas": [
@@ -94257,6 +94425,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-38",
       "Artículo 38. Ventas de saldo."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-86",
+      "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
     ]
   ],
   "vertices": [
@@ -95369,6 +95543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción de infraestructuras de telecomuni"
     ]
   ],
   "vease": [
@@ -95971,6 +96151,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-55-bis",
       "Artículo 55 bis. Procedimiento para la adopción de medi"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title3",
+      "art-4",
+      "Artículo 4. Ámbito temporal."
     ]
   ],
   "veanse": [
@@ -98877,6 +99063,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-76",
       "Artículo 76. La Comisión de las Políticas de Discapacid"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title5",
+      "art-63",
+      "Artículo 63. Infracciones en materia de información y p"
     ]
   ],
   "velan": [
@@ -99199,6 +99391,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-33",
+      "Artículo 33. Actuación sobre la publicidad."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-40",
+      "Artículo 40. Situaciones de violencia sobre la mujer en"
     ]
   ],
   "vertebrar": [
@@ -103433,6 +103637,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-35",
       "Artículo 35. Del destino de los bienes adscritos a la C"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-39",
+      "Artículo 39. Naturaleza y objeto."
     ]
   ],
   "vedar": [
@@ -104161,6 +104371,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-73",
       "Artículo 73. Educación en valores."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title3",
+      "art-19",
+      "Artículo 19. Agencia Gallega de Innovación."
     ]
   ],
   "venture": [

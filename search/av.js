@@ -6069,6 +6069,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-30",
       "Artículo 30. Alcance de la incompatibilidad."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-18",
+      "Artículo 18. Derechos reconocidos."
     ]
   ],
   "avalar": [
@@ -6853,6 +6865,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios informadores."
     ]
   ],
   "avalista": [
@@ -11199,6 +11217,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-19-bis",
       "Artículo 19 bis. Municipio Industrial Excelente."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de coordinación."
     ]
   ],
   "avanzar": [
@@ -14791,6 +14815,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-89",
       "Artículo 89. El Fondo para la financiación del Consejo "
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title4",
+      "art-21",
+      "Artículo 21. Medidas de apoyo a la producción y a la co"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-32",
+      "Artículo 32. Mandatos de enajenación y desinversión."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones por cuerpos."
     ]
   ],
   "avisar": [
@@ -15993,6 +16035,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-80",
       "Artículo 80. Competencia y procedimiento"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-13",
+      "Artículo 13. Sujetos responsables."
     ]
   ],
   "avalistas": [
@@ -20001,6 +20049,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-26",
+      "Artículo 26. Objetivos y finalidad."
     ]
   ],
   "avituallarse": [
@@ -23549,6 +23603,38 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ]
+  ],
+  "avm": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-16",
+      "Artículo 16. Agencia Valenciana de Movilidad (AVM)."
+    ]
+  ],
+  "avsa": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-20",
+      "Artículo 20. Agencia Valenciana de Seguridad Alimentari"
+    ]
+  ],
+  "avapsa": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-22",
+      "Artículo 22. Agencia Valenciana de Prestaciones Sociale"
+    ]
+  ],
+  "aven": [
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-24",
+      "Artículo 24. Agencia Valenciana de la Energía (AVEN)."
     ]
   ]
 };

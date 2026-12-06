@@ -22463,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación de la Ley de Cantabria 7/2002"
+    ],
+    [
+      "BOE-A-2013-7476",
+      "title2",
+      "art-11",
+      "Artículo 11. Infraestructuras de telecomunicaciones en "
     ]
   ],
   "gases": [
@@ -27275,6 +27281,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-38",
+      "Artículo 38. Consejo Extremeño de Ciudadanos."
     ]
   ],
   "gaciones": [
@@ -27449,6 +27461,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-94",
       "Artículo 94. Premios Espacios Productivos de Andalucía."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de los premios."
     ]
   ],
   "gasolinas": [
@@ -27979,6 +27997,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "gasoleos": [
@@ -28473,6 +28503,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "garajes": [
@@ -33727,6 +33763,138 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos generales de acceso a la renta "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-3",
+      "Artículo 3. Ciudadanos/as gallegos/as residentes fuera "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-6",
+      "Artículo 6. Comunidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-15",
+      "Artículo 15. De los centros de estudio y difusión de la"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-26",
+      "Artículo 26. Actuaciones en el ámbito de la igualdad de"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-28",
+      "Artículo 28. Actuaciones en el ámbito económico."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-53",
+      "Artículo 53. Condición de gallego/a retornado/a."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title7",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito del retorno."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title8",
+      "art-62",
+      "Artículo 62. Censo de ciudadanos/as gallegos/as residen"
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title8",
+      "art-116",
+      "Artículo 116. Convenios celebrados al amparo de los pla"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-32",
+      "Artículo 32. Publicación, difusión y acceso a publicaci"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-38",
+      "Artículo 38. De la cooperación internacional."
     ]
   ],
   "gallegas": [
@@ -34667,6 +34835,198 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-108",
       "Artículo 108. Funciones de las delegaciones exteriores "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-2",
+      "Artículo 2. Galleguidad."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología de las entidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-7",
+      "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-10",
+      "Artículo 10. De los centros colaboradores de la gallegu"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-12",
+      "Artículo 12. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-13",
+      "Artículo 13. De las federaciones de entidades gallegas."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de inscripción de las federa"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-15",
+      "Artículo 15. De los centros de estudio y difusión de la"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-16",
+      "Artículo 16. Redes sociales en el ámbito de la gallegui"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-17",
+      "Artículo 17. Revocación del reconocimiento de la galleg"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-19",
+      "Artículo 19. Fines."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-21",
+      "Artículo 21. Reconocimiento."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-22",
+      "Artículo 22. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-23",
+      "Artículo 23. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title3",
+      "art-24",
+      "Artículo 24. Alcance del reconocimiento de la galleguid"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-25",
+      "Artículo 25. Actuaciones en el ámbito social."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-26",
+      "Artículo 26. Actuaciones en el ámbito de la igualdad de"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-30",
+      "Artículo 30. Creación del Registro."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-32",
+      "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title5",
+      "art-33",
+      "Artículo 33. Organización."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-36",
+      "Artículo 36. Funciones del Consejo de Comunidades Galle"
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-37",
+      "Artículo 37. Composición."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-41",
+      "Artículo 41. Funciones de la Secretaría del Consejo de "
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-43",
+      "Artículo 43. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-48",
+      "Artículo 48. Atribuciones."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title6",
+      "art-49",
+      "Artículo 49. Composición."
     ]
   ],
   "gabinetes": [
@@ -35917,6 +36277,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-12",
+      "Artículo 12. Producto inseguro."
     ]
   ],
   "gananciales": [
@@ -37293,6 +37659,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "gasolina": [
@@ -38455,6 +38827,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-14",
       "Artículo 14. Base imponible."
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "gaseoso": [
@@ -40169,6 +40547,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-18",
+      "Artículo 18. Del derecho a la educación y del acceso en"
     ]
   ],
   "gasificacion": [
@@ -40653,6 +41037,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title2",
+      "art-85",
+      "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
     ]
   ],
   "gastados": [
@@ -41277,6 +41667,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-41",
       "Artículo 41. Juventud y medio rural."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-10",
+      "Artículo 10. Clasificación de las instalaciones."
     ]
   ],
   "gastar": [
@@ -44415,6 +44811,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-unico-creacion-de-aukerak-agencia-vasca-de-reinserc",
       "Artículo único. Creación de Aukerak, Agencia Vasca de R"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title2",
+      "art-22",
+      "Artículo 22. Sede."
     ]
   ],
   "gamiento": [
@@ -44507,6 +44909,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de los premios."
     ]
   ],
   "ganzuas": [
@@ -44835,6 +45243,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-12",
       "Artículo 12. Académicos de Honor."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-28",
+      "Artículo 28. Efectos de los premios."
     ]
   ],
   "gamos": [
@@ -47481,6 +47895,20 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ]
+  ],
+  "galegas": [
+    [
+      "BOE-A-2013-7478",
+      "title2",
+      "art-5",
+      "Artículo 5. Agentes del Sistema gallego de investigació"
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title5",
+      "art-32",
+      "Artículo 32. Publicación, difusión y acceso a publicaci"
     ]
   ]
 };

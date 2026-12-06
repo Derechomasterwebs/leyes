@@ -33539,6 +33539,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2013-1870",
+      "title4",
+      "art-14",
+      "Artículo 14. Pago en metálico de los costes de la actua"
     ]
   ],
   "motivaran": [
@@ -37193,6 +37199,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title2",
+      "art-24",
+      "Artículo 24. Constitución, ámbito y funcionamiento."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title5",
+      "art-55",
+      "Artículo 55. Presidencia."
     ]
   ],
   "motivar": [
@@ -54939,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-83",
       "Artículo 83. Contenido de la resolución."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title5",
+      "art-78",
+      "Artículo 78. Incompatibilidades."
     ]
   ],
   "movilizarlo": [
@@ -56995,6 +57019,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho de acceso al entorno."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-34",
+      "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title6",
+      "art-62",
+      "Artículo 62. Facultades de inspección."
     ]
   ],
   "montadas": [
@@ -59217,6 +59253,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios comunes."
     ]
   ],
   "monte": [
@@ -65385,6 +65427,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "modificase": [
@@ -67253,6 +67301,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-26",
       "Artículo 26. Programas para la conservación, fomento, p"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-24",
+      "Artículo 24. Escuelas de educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "monitor": [
@@ -67887,6 +67947,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Monitora Deportiva/Monitor Deportivo."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title3",
+      "art-24",
+      "Artículo 24. Escuelas de educación en el tiempo libre."
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title4",
+      "art-46",
+      "Artículo 46. Funciones."
     ]
   ],
   "monitora": [
@@ -68301,6 +68373,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title30",
       "art-178",
       "Artículo 178."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación de la denominación y de los fi"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-15",
+      "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
     ]
   ],
   "modernos": [
@@ -68951,6 +69035,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-68",
       "Artículo 68. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-23",
+      "Artículo 23. Modificación de la denominación y de los f"
     ]
   ],
   "motivaciones": [
@@ -70069,6 +70159,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-42",
       "Artículo 42. De las obligaciones de las personas benefi"
+    ],
+    [
+      "BOE-A-2013-2682",
+      "title2",
+      "art-9",
+      "Artículo 9. Responsabilidad y reparación de daños."
     ]
   ],
   "motivaba": [
@@ -72509,6 +72605,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la intimidad, privacidad y confi"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title2",
+      "art-9",
+      "Artículo 9. Ayudas y subvenciones."
     ]
   ],
   "modernizar": [
@@ -82589,6 +82691,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title3",
+      "art-37",
+      "Artículo 37. Formación en materia de violencia sobre la"
     ]
   ],
   "modificativos": [
@@ -84641,6 +84749,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Participación en el Fondo para Inversiones "
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-18",
+      "Artículo 18. Instituto del Paisaje de la Generalitat (I"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación de la denominación y de los f"
     ]
   ],
   "modificandolo": [
@@ -84971,6 +85091,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-79",
       "Artículo 79. Sanciones y su graduación."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-38",
+      "Artículo 38. Circunstancias modificativas."
     ]
   ],
   "moluscos": [
@@ -87621,6 +87747,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2013-498",
+      "title4",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "motorizadas": [
@@ -90627,6 +90759,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-106",
       "Artículo 106. Disposición de los derechos del instituid"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "moderada": [
@@ -91405,6 +91543,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "monitorizado": [
@@ -92065,6 +92209,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-14978",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a indemnización por causa de muert"
     ]
   ],
   "molturan": [
@@ -94651,6 +94801,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos generales de la política de desa"
+    ],
+    [
+      "BOE-A-2013-3676",
+      "title1",
+      "art-5",
+      "Artículo 5. Objeto."
     ]
   ],
   "monografia": [
@@ -94765,6 +94921,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2013-498",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "molibdeno": [
@@ -98413,6 +98575,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Presentación."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-25",
+      "Artículo 25. Información en materia de precios."
     ]
   ],
   "modulos05": [
@@ -99567,6 +99735,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-24",
       "Artículo 24. Promoción por las administraciones pública"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title4",
+      "art-60",
+      "Artículo 60. Servicios básicos y complementarios."
     ]
   ],
   "motoras": [

@@ -21835,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-33",
+      "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
     ]
   ],
   "cedidas": [
@@ -33775,6 +33781,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-12",
       "Artículo 12. Nombramientos y ceses."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-13",
+      "Artículo 13. Provisión de puestos."
     ]
   ],
   "cerradas": [
@@ -50855,6 +50867,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title1",
+      "art-18",
+      "Artículo 18. Racionalización de la contratación adminis"
     ]
   ],
   "celebro": [
@@ -52097,6 +52115,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-60",
       "Artículo 60. Vivienda."
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cedula": [
@@ -57763,6 +57787,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-46",
       "Artículo 46. Reposición de la situación alterada."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title2",
+      "art-8",
+      "Artículo 8. Contratos públicos."
     ]
   ],
   "cedan": [
@@ -62279,6 +62309,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-32",
       "Artículo 32. Censo de instalaciones y contribuyentes de"
+    ],
+    [
+      "BOE-A-2013-7749",
+      "title1",
+      "art-2",
+      "Artículo 2. Destinatarios."
     ]
   ],
   "centrara": [
@@ -64295,6 +64331,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-30-bis",
       "Artículo 30 bis. Régimen económico y patrimonial."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos."
     ]
   ],
   "cesaren": [
@@ -69247,6 +69289,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-33",
       "Artículo 33. Cambios de titularidad: supuestos especial"
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 9/1995, de "
     ]
   ],
   "cercanas": [
@@ -72795,6 +72849,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2013-2685",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
     ]
   ],
   "celestes": [
@@ -73961,6 +74021,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "cerramiento": [
@@ -75585,6 +75651,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title3",
+      "art-33",
+      "Artículo 33. Objetivos y finalidad."
     ]
   ],
   "certificable": [
@@ -77183,6 +77255,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Delegación de competencias y encomienda de"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title4",
+      "art-42",
+      "Artículo 42. Proceso de racionalización administrativa "
     ]
   ],
   "cederlas": [
@@ -77747,6 +77825,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
+    ],
+    [
+      "BOE-A-2012-13126",
+      "title2",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de las dis"
     ]
   ],
   "centralizando": [
@@ -78877,6 +78967,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Plan Integral de Atención Temprana."
+    ],
+    [
+      "BOE-A-2013-7478",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "centesimas": [
@@ -82407,6 +82503,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-64",
       "Artículo 64. Práctica de las pruebas analíticas."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title3",
+      "art-50",
+      "Artículo 50. Pruebas analíticas."
     ]
   ],
   "centralmente": [
@@ -83331,6 +83433,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Combatir el acoso y favorecer la visibilid"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "certificante": [
@@ -88499,6 +88607,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2013-5998",
+      "title5",
+      "art-65",
+      "Artículo 65. Participación en la iniciativa social."
     ]
   ],
   "cepco": [
@@ -89651,6 +89765,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-55",
       "Artículo 55. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-29",
+      "Artículo 29. Regulación de los tipos tributarios y cuot"
     ]
   ],
   "centralizan": [
@@ -90735,6 +90855,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-43",
       "Artículo 43. Mantenimiento y conservación de la infraes"
+    ],
+    [
+      "BOE-A-2013-452",
+      "title1",
+      "art-34",
+      "Artículo 34. Modificación de la Ley 5/2000, de 25 de oc"
     ]
   ],
   "centrando": [
@@ -90819,6 +90945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
+    ],
+    [
+      "BOE-A-2013-6050",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cebar": [
@@ -92873,6 +93005,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación del capítulo I del título II d"
+    ]
+  ],
+  "centenarias": [
+    [
+      "BOE-A-2013-7912",
+      "title4",
+      "art-27",
+      "Artículo 27. Actuaciones en el ámbito cultural."
     ]
   ]
 };

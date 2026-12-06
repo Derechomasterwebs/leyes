@@ -2399,6 +2399,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-25",
       "Artículo 25. Integración contractual."
+    ],
+    [
+      "BOE-A-2013-4464",
+      "title2",
+      "art-21",
+      "Artículo 21. Principios generales."
     ]
   ],
   "uniformes": [
@@ -3097,6 +3103,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-63",
       "Artículo 63. Funciones del comisionado o comisionada de"
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
     ]
   ],
   "unicamente": [
@@ -22393,6 +22405,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2013-8015",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-7",
+      "Artículo 7. De la protección de la juventud."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title2",
+      "art-14",
+      "Artículo 14. Principios de actuación en el ámbito de lo"
+    ],
+    [
+      "BOE-A-2012-11413",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -34307,6 +34343,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Sucesión universal y particular."
+    ],
+    [
+      "BOE-A-2012-13775",
+      "title1",
+      "art-2",
+      "Artículo 2. Los derechos sociales."
     ]
   ],
   "uniran": [
@@ -37035,6 +37077,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-12",
       "Artículo 12. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2013-7911",
+      "title3",
+      "art-66",
+      "Artículo 66. Consorcio Interuniversitario Gallego."
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-13",
+      "Artículo 13. La Fundación de la Comunitat Valenciana Pa"
+    ],
+    [
+      "BOE-A-2013-6047",
+      "title2",
+      "art-15",
+      "Artículo 15. Instituto Valenciano de Arte Moderno (IVAM"
     ]
   ],
   "unira": [
@@ -39939,6 +39999,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Fusión entre Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2013-7912",
+      "title2",
+      "art-19",
+      "Artículo 19. Fines."
     ]
   ],
   "unificadora": [
@@ -41465,6 +41531,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2012-12816",
+      "title5",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "uniformados": [
@@ -41509,6 +41581,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2012-9665",
+      "title3",
+      "art-37",
+      "Artículo 37. Contenido."
     ]
   ],
   "unirlos": [
@@ -42555,6 +42633,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-19",
       "Artículo 19. Identificación."
+    ],
+    [
+      "BOE-A-2013-3810",
+      "title6",
+      "art-42",
+      "Artículo 42. Faltas leves."
     ]
   ],
   "unado": [
@@ -43033,6 +43117,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-87",
       "Artículo 87. Hecho imponible."
+    ],
+    [
+      "BOE-A-2012-9663",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza y régimen jurídico."
     ]
   ],
   "unnuevo": [
