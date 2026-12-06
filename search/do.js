@@ -235,6 +235,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-11",
       "Artículo 11. Impulso a la financiación de proyectos emp"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-65",
+      "Artículo 65. Acampada Provisional para eventos."
     ]
   ],
   "doce": [
@@ -18257,6 +18263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-57",
       "Artículo 57. Composición del personal investigador."
+    ],
+    [
+      "BOE-A-2011-15729",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el acceso."
     ]
   ],
   "docente": [
@@ -25431,6 +25443,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ],
   "dotados": [
@@ -27729,6 +27747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "dotada": [
@@ -29233,6 +29257,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del paciente al tratamiento del do"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
     ]
   ],
   "domestico": [
@@ -32729,6 +32795,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-7",
       "Artículo 7. Responsabilidad de las personas y entidades"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipamientos culturales y deportivos (B)."
     ]
   ],
   "documentar": [
@@ -35709,6 +35781,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11. Garantía de libre elección de profesionale"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-21",
+      "Artículo 21. Medidas específicas de apoyo a las familia"
     ]
   ],
   "domiciliada": [
@@ -36569,6 +36647,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-87",
       "Artículo 87. Modificación de la Ley 1/2007, de 12 de fe"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-72",
+      "Artículo 72. Expansión territorial."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-84",
+      "Artículo 84. Presupuesto de la obra benéfico-social."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-107",
+      "Artículo 107. Medidas provisionales."
     ]
   ],
   "documentaran": [
@@ -37339,6 +37441,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-24",
       "Artículo 24. Autorización administrativa de explotación"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-92",
+      "Artículo 92. Documentación de la actuación inspectora."
     ]
   ],
   "doloso": [
@@ -41317,6 +41425,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-132",
       "Artículo 132. Conceptos en materia de calidad diferenci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "documentada": [
@@ -43061,6 +43175,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidades."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-95",
+      "Artículo 95. Responsables de las infracciones."
     ]
   ],
   "dotandola": [
@@ -43541,6 +43667,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones de los órganos de control de "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
     ]
   ],
   "donativos": [
@@ -44221,6 +44353,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-20",
+      "Artículo 20. Financiación de los consejos reguladores."
     ]
   ],
   "documenten": [
@@ -50861,6 +50999,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "dominada": [
@@ -51819,6 +51963,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-10",
       "Artículo 10. Requisitos generales."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-18",
+      "Artículo 18. Responsabilidad de los órganos de represen"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de actuación de los miembros de"
     ]
   ],
   "domesticos": [
@@ -54783,6 +54939,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-12",
       "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-41",
+      "Artículo 41. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
     ]
   ],
   "dominicales": [
@@ -55025,6 +55193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-114",
       "Artículo 114. Competencia para la defensa de los bienes"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de la permuta de suelos agrarios"
     ]
   ],
   "documentes": [
@@ -55573,6 +55747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-30",
       "Artículo 30. Infracciones dolosas de autoridades y pers"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "documentandose": [
@@ -57839,6 +58019,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 3/2007, de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-56",
+      "Artículo 56. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-59",
+      "Artículo 59. Conciliación en el empleo público."
     ]
   ],
   "donantes": [
@@ -60637,6 +60853,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-13",
       "Artículo 13. Relaciones con las Administraciones Públic"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitaciones generales."
     ]
   ],
   "dotacional": [
@@ -63751,6 +63973,102 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-26",
       "Artículo 26. Titularidad de los bienes protegidos."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-10",
+      "Artículo 10. Titularidad, uso y gestión de los nombres "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-12",
+      "Artículo 12. Naturaleza, régimen jurídico y ámbito de c"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión de más de una denominación de cali"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-21",
+      "Artículo 21. Organismos de evaluación de la conformidad"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-24",
+      "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-26",
+      "Artículo 26. Controles oficiales."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección del organismo independiente de co"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-37",
+      "Artículo 37. Control subsidiario."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "doctorales": [
@@ -64581,6 +64899,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title4",
+      "art-45",
+      "Artículo 45. Infracciones graves."
     ]
   ],
   "dominacion": [
@@ -65079,6 +65409,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title26",
       "art-168",
       "Artículo 168."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "donasen": [
@@ -66009,6 +66345,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "dossier": [
@@ -68117,6 +68459,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
     ]
   ],
   "documentando": [
@@ -68295,6 +68643,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-96",
+      "Artículo 96. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "dorados": [
@@ -68553,6 +68913,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-5",
+      "Artículo 5. Sede y otros centros."
     ]
   ],
   "documen": [
@@ -69887,6 +70253,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title3",
+      "art-40",
+      "Artículo 40. Composición."
     ]
   ],
   "dotandolo": [
@@ -70301,6 +70673,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ]
+  ],
+  "dotmcc": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ]
+  ],
+  "dobra": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

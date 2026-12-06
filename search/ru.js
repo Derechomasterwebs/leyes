@@ -7591,6 +7591,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-23",
       "Artículo 23. Otros derechos de los socios, complementar"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-20",
+      "Artículo 20. Ratificación judicial de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-63",
+      "Artículo 63. Igualdad en las políticas de inclusión soc"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-35",
+      "Articulo 35. Puntos de encuentro familiar."
     ]
   ],
   "ruinosas": [
@@ -10591,6 +10633,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "rubricado": [
@@ -12381,6 +12435,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de la permuta de suelos agrarios"
     ]
   ],
   "ruinas": [
@@ -15153,6 +15213,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-41",
       "Artículo 41. Reserva y derecho de admisión."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "rutinaria": [
@@ -15895,6 +15973,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-20",
+      "Artículo 20. Ratificación judicial de los acuerdos."
     ]
   ],
   "ruidosas": [
@@ -15991,6 +16081,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ]
+  ],
+  "rubagon": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

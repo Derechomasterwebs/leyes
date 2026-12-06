@@ -12567,6 +12567,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Solicitud, forma y momento de las consulta"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-13",
+      "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "efectuara": [
@@ -18257,6 +18269,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-73",
+      "Artículo 73. Competencia sancionadora."
     ]
   ],
   "efectue": [
@@ -28099,6 +28117,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-37",
       "Artículo 37. Funciones de la Agencia Vasca del Agua."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-59",
+      "Artículo 59. Gestión de los residuos en instalaciones g"
     ]
   ],
   "efectuarle": [

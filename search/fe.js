@@ -4595,6 +4595,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación del artículo 16 de la Ley 3/2"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-95",
+      "Artículo 95. Formación de profesionales e investigación"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title2",
+      "art-8",
+      "Artículo 8. Protocolos o acuerdos de actuación coordina"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de investigación sobre violencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivo de las medidas y campañas de sens"
     ]
   ],
   "fermentacion": [
@@ -9205,6 +9235,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-15",
       "Artículo 15. Representatividad de las asociaciones prof"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-86",
+      "Artículo 86. Federación de Cajas de Ahorros de Canarias"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-88",
+      "Artículo 88. Funciones de la Federación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-90",
+      "Artículo 90. El Consejo General."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "federacion": [
@@ -17793,6 +17847,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "fedatario": [
@@ -18323,6 +18383,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-41",
       "Artículo 41. Formalización."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-39",
+      "Artículo 39. Acta."
     ]
   ],
   "federal": [
@@ -19363,6 +19429,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones en materia alimentaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-59",
+      "Artículo 59. Gestión de los residuos en instalaciones g"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fermentada": [
@@ -20981,6 +21065,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-33",
       "Artículo 33. Derechos específicos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-60",
+      "Artículo 60. Embarazo, maternidad y paternidad."
     ]
   ],
   "felicitaciones": [
@@ -21723,6 +21813,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-13",
       "Artículo 13. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos de la organización col"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de las competiciones y concursos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "fes": [
@@ -23603,6 +23723,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "federada": [
@@ -23941,6 +24079,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-77",
       "Artículo 77. Federación vasca."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-28",
+      "Artículo 28. Extinción de la responsabilidad."
     ]
   ],
   "federativo": [
@@ -24159,6 +24303,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-92",
       "Artículo 92. Obligaciones de buen gobierno."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-19",
+      "Artículo 19. Otras funciones de la Federación Canaria d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "federado": [
@@ -24779,6 +24935,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-36",
       "Artículo 36. Modificación del artículo 26 del texto úni"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-28",
+      "Artículo 28. Extinción de la responsabilidad."
     ]
   ],
   "federados": [
@@ -25159,6 +25327,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "federatario": [
@@ -26117,6 +26291,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-42",
       "Artículo 42. Detección y asistencia."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-64",
+      "Artículo 64. Actividad física y deportes."
     ]
   ],
   "fehacientes": [
@@ -27173,6 +27365,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "ferrea": [
@@ -27855,6 +28053,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-42",
       "Artículo 42. Fomento de la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-40",
+      "Artículo 40. Igualdad en el empleo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-49",
+      "Artículo 49. Seguridad y salud laboral."
     ]
   ],
   "fernando": [
@@ -32487,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ],
   "fechando": [
@@ -33111,6 +33327,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-42",
       "Artículo 42. Otras medidas de control de los gastos de "
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-25",
+      "Artículo 25. Tratamiento de los complementos que se dev"
     ]
   ],
   "fedes": [
@@ -36925,6 +37147,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "fepc": [
@@ -37147,6 +37375,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-25",
       "Artículo 25. Colonias felinas"
+    ]
+  ],
+  "fenar": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "ferreras": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

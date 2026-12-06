@@ -25099,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-28",
       "Artículo 28. Condiciones para la reutilización."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-67",
+      "Artículo 67. Régimen de transferencias."
     ]
   ],
   "matriculado": [
@@ -46755,6 +46761,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-24",
       "Artículo 24. Composición."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-55",
+      "Artículo 55. Marca de Excelencia en Igualdad."
     ]
   ],
   "manifestar": [
@@ -59105,6 +59117,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-17",
       "Artículo 17. Actuaciones en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del complemento de atención c"
     ]
   ],
   "matrimonio": [
@@ -61695,6 +61719,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-129",
       "Artículo 129. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-16",
+      "Artículo 16. Asamblea General."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title9",
+      "art-92",
+      "Artículo 92. Consejo Agrario, Alimentario y de Desarrol"
     ]
   ],
   "mandatarios": [
@@ -61961,6 +61997,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-88",
       "Artículo 88. Responsabilidad de las personas jurídicas."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "mayorias": [
@@ -75781,6 +75829,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Censo General de Organizaciones del Volunt"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-6",
+      "Artículo 6. Capacidad."
     ]
   ],
   "manifestado": [
@@ -78061,6 +78115,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-67",
       "Artículo 67. Centros de recuperación integral."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "madres": [
@@ -81857,6 +81935,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-53",
       "Artículo 53. Régimen del personal al servicio de las ma"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-26",
+      "Artículo 26. Abastecimiento de agua (P)."
     ]
   ],
   "manteniendose": [
@@ -86303,6 +86387,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "materializado": [
@@ -93647,6 +93737,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-94",
+      "Artículo 94. Actas de Inspección."
     ]
   ],
   "mandamientos": [
@@ -94111,6 +94213,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-116",
+      "Artículo 116. Documentación soporte."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-117",
+      "Artículo 117. Libramientos provisionales."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-118",
+      "Artículo 118. Justificación de los libramientos provisi"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-119",
+      "Artículo 119. Créditos provisionales."
     ]
   ],
   "materialmente": [
@@ -95461,6 +95587,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-85",
       "Artículo 85. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-20",
+      "Artículo 20. Infrautilización del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "manuales": [
@@ -102595,6 +102739,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-16",
       "Artículo 16. De las personas que sufran marginación, po"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores fundamentales y principios inspirad"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-46",
+      "Artículo 46. Principio general."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-82",
+      "Artículo 82. Objeto del sistema de reeducación de menor"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-96",
+      "Artículo 96. Entidades prestadoras de servicios de aten"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "maltratadas": [
@@ -109093,6 +109285,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "mantenida": [
@@ -109521,6 +109719,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones de la Ley 16/2005, de 30 de "
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligaciones de las partes."
     ]
   ],
   "mancomunen": [
@@ -117543,6 +117753,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-130",
       "Artículo 130. Alcance y cese de la comunicación foral d"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "marisquera": [
@@ -118399,6 +118615,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-41",
       "Artículo 41. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-26",
+      "Artículo 26. Abastecimiento de agua (P)."
     ]
   ],
   "materializaciones": [
@@ -121499,6 +121721,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-60",
+      "Artículo 60. La ordenación del sistema agrario en la Mo"
     ]
   ],
   "matriculadas": [
@@ -122219,6 +122447,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-29",
       "Artículo 29. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "mandando": [
@@ -124073,6 +124307,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "mayorista": [
@@ -124891,6 +125131,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-50",
       "Artículo 50. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "manejen": [
@@ -128157,6 +128403,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-19",
       "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "manipular": [
@@ -128861,6 +129113,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "marquista": [
@@ -132123,6 +132387,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-114",
       "Artículo 114. Anillamiento y marcaje científico."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "maltrato": [
@@ -134033,6 +134303,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mandos": [
@@ -135343,6 +135625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-20",
+      "Artículo 20. Estrategias de las medidas de sensibilizac"
     ]
   ],
   "matroneria": [
@@ -136811,6 +137099,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "maestras": [
@@ -137181,6 +137475,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. La información Estadística."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-34",
+      "Artículo 34. Medios de caza."
     ]
   ],
   "macroeconomicos": [
@@ -138067,6 +138367,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-32",
       "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-51",
+      "Artículo 51. El principio de seguridad en los productos"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "macroprudenciales": [
@@ -138781,6 +139093,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
     ]
   ],
   "maritime": [
@@ -138809,6 +139127,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-39",
       "Artículo 39. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "manifiestas": [
@@ -139823,6 +140147,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-51",
       "Artículo 51. Elaboración de los Presupuestos Generales."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-9",
+      "Artículo 9. Observatorio de Turismo."
     ]
   ],
   "materializados": [
@@ -140769,6 +141099,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ],
   "malletas": [
@@ -142409,6 +142745,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-24",
       "Artículo 24. Ayudas públicas y subvenciones a deportist"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
     ]
   ],
   "maquinista": [
@@ -142671,6 +143013,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación de las especies."
     ]
   ],
   "marcacion": [
@@ -142769,6 +143117,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
     ]
   ],
   "maliciosas": [
@@ -144603,6 +144963,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "manteniendolos": [
@@ -144985,6 +145357,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-4885",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundaciones del sector pú"
     ]
   ],
   "marmoleria": [
@@ -150801,6 +151179,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-33",
       "Artículo 33. Centros residenciales de personas mayores."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "mazos": [
@@ -152433,6 +152817,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-31",
       "Artículo 31. Libro del Edificio y Manual del Usuario de"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejercicio."
     ]
   ],
   "matanza": [
@@ -153609,6 +153999,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "mantequilla": [
@@ -154135,6 +154531,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-103",
       "Artículo 103. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "maderables": [
@@ -154443,6 +154845,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "maec": [
@@ -154621,6 +155029,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-5",
+      "Artículo 5. Potestades que, como administración delegan"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-7",
+      "Artículo 7. Edificios e instalaciones."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales asociados a la delegación"
     ]
   ],
   "maya": [
@@ -154847,6 +155285,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-51",
       "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "matachispas": [
@@ -156163,6 +156625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "mansedumbre": [
@@ -156359,6 +156827,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-38",
       "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-49",
+      "Artículo 49. Señalización de batidas, líneas de tiro y "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "machacadas": [
@@ -156533,6 +157019,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso a las tecnologías de la comunicación"
     ]
   ],
   "maximum": [
@@ -156931,6 +157423,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "marcaciones": [
@@ -157311,6 +157809,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "manchado": [
@@ -157599,6 +158103,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-563",
       "Artículo 563-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
     ]
   ],
   "magenta": [
@@ -157765,6 +158275,30 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-45",
+      "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-46",
+      "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "maderable": [
@@ -157857,6 +158391,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-84",
       "Artículo 84. Otros requisitos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
     ]
   ],
   "martos": [
@@ -158425,6 +158965,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Sede del Museo Nacional del Romanticismo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ],
   "mamarios": [
@@ -158529,6 +159099,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-8",
       "Artículo 8. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "manifestandoles": [
@@ -158571,6 +159153,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 3/2001, de 26 de abr"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejercicio."
     ]
   ],
   "masters": [
@@ -159267,6 +159855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "macetas": [
@@ -160413,6 +161007,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-19",
       "Artículo 19. Racionalización de entes públicos y otros "
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-16",
+      "Artículo 16. Derechos sindicales."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-18",
+      "Artículo 18. Extinción del Instituto Madrileño de Desar"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-21",
+      "Artículo 21. Extinción del Instituto de Nutrición y Tra"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción del Patronato Madrileño de Áreas"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-23",
+      "Artículo 23. Extinción del Instituto Madrileño de Admin"
     ]
   ],
   "masculinizadas": [
@@ -163405,6 +164029,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-41",
       "Artículo 41. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-72",
+      "Artículo 72. Participación social y política."
     ]
   ],
   "mastin": [
@@ -163553,6 +164183,84 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-50",
       "Artículo 50. Reforma de las estructuras comerciales."
+    ]
+  ],
+  "marana": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ]
+  ],
+  "mantinos": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "mansilla": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "madurar": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ]
+  ],
+  "maltratadores": [
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-87",
+      "Artículo 87. Red Extremeña de Atención a las Víctimas d"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios de la Red."
+    ]
+  ],
+  "maltratada": [
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
     ]
   ]
 };

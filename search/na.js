@@ -12927,6 +12927,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-12",
+      "Artículo 12. Acreditación de la condición de familia nu"
     ]
   ],
   "naufragados": [
@@ -17699,6 +17705,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
     ]
   ],
   "nacido": [
@@ -20345,6 +20363,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección de las concejalas y de los conceja"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "nauticos": [
@@ -20839,6 +20863,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "naciones": [
@@ -25319,6 +25349,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-29",
       "Artículo 29. Nacimiento del derecho."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "navegado": [
@@ -27421,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-13",
       "Artículo 13. Centro Documental de la Memoria Histórica "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
     ]
   ],
   "naturalmente": [
@@ -28733,6 +28775,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores y derechos reconocidos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
     ]
   ],
   "naceran": [
@@ -29425,6 +29473,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "navegantes": [
@@ -29559,6 +29613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-64",
       "Artículo 64. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Consejo."
     ]
   ],
   "nasas": [
@@ -30881,6 +30941,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-4",
       "Artículo 4. Criterios de sostenibilidad aplicables a la"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-3",
+      "Artículo 3. Piezas de caza."
     ]
   ],
   "nativa": [
@@ -31385,6 +31451,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-32",
       "Artículo 32. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de designación y sustitución."
     ]
   ],
   "naturally": [
@@ -32409,6 +32481,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-25",
       "Artículo 25. Impuestos cedidos a la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title1",
+      "art-5",
+      "Artículo 5. Planificación estratégica de ayuda a las fa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-28",
+      "Artículo 28. Principios rectores de la conciliación de "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-31",
+      "Artículo 31. Sensibilización."
     ]
   ],
   "naoh": [
@@ -33305,6 +33407,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "naturalesoalaexistencia": [
@@ -33955,6 +34069,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "naredo": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ]
 };

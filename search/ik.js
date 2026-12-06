@@ -52,5 +52,13 @@ window.BOE_SEARCH_SHARDS["ik"] = {
       "art-7",
       "Artículo 7."
     ]
+  ],
+  "ikaskuntza": [
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
+    ]
   ]
 };

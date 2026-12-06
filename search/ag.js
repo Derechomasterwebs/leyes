@@ -3199,6 +3199,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "agrupar": [
@@ -6965,6 +6977,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-57",
       "Artículo 57. Criterios para la determinación y graduaci"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-51",
+      "Artículo 51. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-49",
+      "Artículo 49. Circunstancias agravantes y atenuantes de "
     ]
   ],
   "agencias": [
@@ -10827,6 +10851,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-131",
       "Artículo 131. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title13",
+      "art-47",
+      "Artículo 47. Uniones de asociaciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-28",
+      "Artículo 28. Servicios sociales municipales."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-86",
+      "Artículo 86. Federación de Cajas de Ahorros de Canarias"
     ]
   ],
   "agroalimentaria": [
@@ -12885,6 +12927,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-33",
       "Artículo 33. Disposición general."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
     ]
   ],
   "agroalimentario": [
@@ -17787,6 +17835,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Las unidades básicas de ordenación y servic"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "agilidad": [
@@ -26681,6 +26735,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-22",
+      "Artículo 22. Revisión de la situación de dependencia."
     ]
   ],
   "agrupados": [
@@ -27939,6 +28005,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Controles administrativos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-47",
+      "Artículo 47. Garantía de participación."
     ]
   ],
   "agregadas": [
@@ -28945,6 +29017,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-13",
       "Artículo 13. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios éticos."
     ]
   ],
   "agrupa": [
@@ -29304,6 +29382,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2013-2683",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-21",
+      "Artículo 21. División territorial."
+    ],
+    [
+      "BOE-A-2011-2906",
       "title1",
       "art-3",
       "Artículo 3. Profesionales que agrupa el Colegio."
@@ -34627,6 +34717,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Información a la víctima."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos de violencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-20",
+      "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-30",
+      "Artículo 30. Intervención respecto de la víctima con me"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención telefónica y de emergencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de colaboración."
     ]
   ],
   "agresiones": [
@@ -37327,6 +37453,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-18",
+      "Artículo 18. Resolución del reconocimiento de persona e"
     ]
   ],
   "agregarla": [
@@ -38253,6 +38385,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Modificación de la Ley 5/2007, de 19 de abr"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas de discriminación positiva."
     ]
   ],
   "agravar": [
@@ -43169,6 +43307,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-3",
+      "Artículo 3. Tribunal Administrativo de Contratación Púb"
     ]
   ],
   "agruparan": [
@@ -43619,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-109",
       "Artículo 109. Disposiciones disciplinarias de las feder"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-8",
+      "Artículo 8. Modelo de atención y de intervención."
     ]
   ],
   "agravado": [
@@ -44483,6 +44645,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-67",
+      "Artículo 67. Duración, modificación, renovación y extin"
     ]
   ],
   "agricultora": [
@@ -44659,6 +44827,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-45",
       "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-73",
+      "Artículo 73. Estatuto de joven agricultor y de la joven"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-75",
+      "Artículo 75. Estatuto de la mujer agricultora y polític"
     ]
   ],
   "agricultor": [
@@ -45737,6 +45929,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-68",
       "Artículo 68. Agroturismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-22",
+      "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-23",
+      "Artículo 23. Diversificación de la oferta turística."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-82",
+      "Artículo 82. Actividades turísticas alternativas."
     ]
   ],
   "agrupada": [
@@ -46135,6 +46345,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-38",
       "Artículo 38. Colaboración de las empresas y entidades e"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ],
   "agraviada": [
@@ -47411,6 +47627,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento de concesiones de aguas subte"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "agronomicas": [
@@ -49475,6 +49703,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-27",
       "Artículo 27. Régimen general."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos administrativos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen electoral."
     ]
   ],
   "agotasen": [
@@ -50317,6 +50557,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Información sobre altos cargos y sobre el "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "agregando": [
@@ -50645,6 +50897,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-50",
+      "Artículo 50. Clasificación funcional."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "age": [
@@ -51623,6 +51893,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-38",
       "Artículo 38. Sanciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-51",
+      "Artículo 51. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-49",
+      "Artículo 49. Circunstancias agravantes y atenuantes de "
     ]
   ],
   "agonistas": [
@@ -52041,6 +52335,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-54",
       "Artículo 54. Derecho al tornallom."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-24",
+      "Artículo 24. Buenas prácticas higiénicas y agrarias."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-29",
+      "Artículo 29. Abonos, semillas, y productos fitosanitari"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-61",
+      "Artículo 61. Desarrollo de la industria agraria y alime"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-73",
+      "Artículo 73. Estatuto de joven agricultor y de la joven"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-74",
+      "Artículo 74. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
     ]
   ],
   "agregara": [
@@ -52591,6 +52927,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación del Consejo de Agricultura y "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo global: la calidad de vida (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "agotando": [
@@ -52647,6 +53013,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-33",
+      "Artículo 33. Competencia para la imposición de sancione"
     ]
   ],
   "agotarse": [
@@ -53325,6 +53697,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title13",
       "art-103",
       "Artículo 103. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-57",
+      "Artículo 57. Directrices generales para la actividad pr"
     ]
   ],
   "agravan": [
@@ -54447,6 +54825,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "agresividad": [
@@ -55253,6 +55637,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "agueda": [
@@ -55497,6 +55887,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-47",
       "Artículo 47. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-57",
+      "Artículo 57. Directrices generales para la actividad pr"
     ]
   ],
   "agresivas": [
@@ -56039,6 +56435,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-96",
       "Artículo 96. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "aglutinarse": [
@@ -56419,6 +56827,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Territorialización y especialización de lo"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios de la Red."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title5",
+      "art-50",
+      "Artículo 50. Programas de intervención con hombres en r"
     ]
   ],
   "agroclimaticas": [
@@ -56665,6 +57085,78 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "aguardarse": [
@@ -57859,6 +58351,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Pérdida de la condición de perro de asiste"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-94",
+      "Artículo 94. Sobre la atención complementaria."
     ]
   ],
   "agency": [
@@ -58917,6 +59421,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-55",
+      "Artículo 55. Bases para el desarrollo económico del ámb"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "aga166": [
@@ -59229,6 +59745,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "agostadas": [
@@ -59603,6 +60125,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-97-bis",
       "Artículo 97 bis. Tramitación de proyectos sobre suelos "
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento del uso del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-16",
+      "Artículo 16. Protección especial del suelo de alto valo"
     ]
   ],
   "agrologica": [
@@ -59629,6 +60163,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-6",
       "Artículo 6. Autorización excepcional de instalación de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-60",
+      "Artículo 60. La ordenación del sistema agrario en la Mo"
     ]
   ],
   "agrologicas": [
@@ -60065,6 +60605,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de los pacientes a la administraci"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho del paciente a la administración d"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de las personas a recibir cuidados"
     ]
   ],
   "aglo": [
@@ -60163,6 +60733,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-22",
       "Artículo 22. Funciones de la Red de Tierras."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de la persona titular de la ex"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-20",
+      "Artículo 20. Infrautilización del suelo agrario."
     ]
   ],
   "agarradas": [
@@ -60291,6 +60873,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "aglomerantes": [
@@ -60338,6 +60926,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
     ],
     [
       "BOE-A-2023-10057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3637",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -60903,6 +61497,14 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-15",
       "Artículo 15. Olivar tradicional."
+    ]
+  ],
+  "agroaldeas": [
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-14",
+      "Artículo 14. Fondos de suelo agrario."
     ]
   ]
 };

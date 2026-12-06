@@ -23409,6 +23409,48 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-56",
       "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios rectores de la gestión de los m"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title9",
+      "art-100",
+      "Artículo 100. Complementariedad con la normativa sector"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de espacios, horarios y creac"
     ]
   ],
   "ordenadora": [
@@ -25811,6 +25853,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-27",
       "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-53",
+      "Artículo 53. La calidad de los productos agrarios y ali"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ordena": [
@@ -28223,6 +28283,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-13",
       "Artículo 13. Compromiso de colaboración."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación administrativa."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "ordenara": [
@@ -34003,6 +34075,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-84",
       "Artículo 84. Clasificación de las agencias de viajes."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "ordenando": [
@@ -34887,6 +34971,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ordenado": [
@@ -42645,6 +42735,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-80",
       "Artículo 80. Enajenación de derechos de propiedad incor"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-25",
+      "Artículo 25. Activación de los planes de protección civ"
     ]
   ],
   "ordenarle": [
@@ -44103,6 +44199,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Régimen general de inicio y funcionamiento "
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title3",
+      "art-13",
+      "Artículo 13. Cumplimiento del objetivo de estabilidad p"
     ]
   ],
   "organiza": [
@@ -54233,6 +54335,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-55",
+      "Artículo 55. Voluntariado de protección civil."
     ]
   ],
   "oralmente": [
@@ -58053,6 +58167,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-41",
       "Artículo 41. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-16",
+      "Artículo 16. Reintegros de gastos y remanentes de tesor"
     ]
   ],
   "originar": [
@@ -65819,6 +65945,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Fijación de tiempos máximos de acceso."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios."
     ]
   ],
   "ortopedias": [
@@ -66547,6 +66679,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-16",
       "Artículo 16. Medidas del sistema sanitario público de A"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-14",
+      "Artículo 14. Valoración de la situación de dependencia."
     ]
   ],
   "organicos": [
@@ -69161,6 +69299,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-27",
       "Artículo 27. Actuaciones en caso de abuso, arbitrarieda"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "originadas": [
@@ -74323,6 +74467,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "organizada": [
@@ -76655,6 +76805,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-15",
       "Artículo 15. Control del objetivo de estabilidad en la "
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title4",
+      "art-26",
+      "Artículo 26. Seguimiento de prestaciones económicas y s"
     ]
   ],
   "ordeno": [
@@ -77035,6 +77191,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejercicio y disposición de acciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "originaran": [
@@ -78089,6 +78251,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "ordenare": [
@@ -79491,6 +79671,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-9",
       "Artículo 9. Formalización de la iniciativa de constituc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-3",
+      "Artículo 3. Grado de aplicación (P)."
     ]
   ],
   "orquesta": [
@@ -81145,6 +81331,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title1",
+      "articulo-unico-aprobacion-de-las-directrices-de-ordenacion-d",
+      "Artículo único. Aprobación de las Directrices de Ordena"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
     ]
   ],
   "ornamentales": [
@@ -82037,6 +82235,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos y características de prestaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ortogonal": [
@@ -82633,6 +82855,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-16",
       "Artículo 16. Control del objetivo de estabilidad tras l"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-19",
+      "Artículo 19. Administración de la Comunidad Autónoma, O"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-67",
+      "Artículo 67. Régimen de transferencias."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-71",
+      "Artículo 71. Agrupación de programas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-76",
+      "Artículo 76. Procedimiento de aprobación."
     ]
   ],
   "oriente": [
@@ -83479,6 +83725,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación de la Ley 5/2011, de 23 de di"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos de la persona mediadora."
     ]
   ],
   "orientadora": [
@@ -83927,6 +84179,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "orquestas": [
@@ -85097,6 +85355,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-26",
       "Artículo 26. Persona mediadora para la búsqueda de oríg"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-74",
+      "Artículo 74. Derechos de las personas menores de edad c"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "orlada": [
@@ -85391,6 +85679,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Contratos territoriales de explotación."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title9",
+      "art-100",
+      "Artículo 100. Complementariedad con la normativa sector"
     ]
   ],
   "ortofotografias": [
@@ -85811,6 +86117,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios sociales forales."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-88",
+      "Artículo 88. Funciones de la Federación."
     ]
   ],
   "ordenamientos": [
@@ -86293,6 +86611,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Condiciones de accesibilidad en los espacio"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "originaren": [
@@ -86429,6 +86753,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-23",
       "Artículo 23. Unidades de acompañamiento y de atención a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
     ]
   ],
   "ortodoxa": [
@@ -87843,6 +88173,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Zonas de utilización de las lenguas y modal"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "organizativamente": [
@@ -89161,6 +89509,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director del Instituto."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-30",
+      "Artículo 30. Recursos Humanos de la Red de Bibliotecas "
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-19",
+      "Artículo 19. Otras funciones de la Federación Canaria d"
     ]
   ],
   "ordenarlo": [
@@ -90151,6 +90523,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "ortograficamente": [
@@ -90265,6 +90643,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-22",
       "Artículo 22. Evaluación de la responsabilidad social. L"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "ortografico": [
@@ -92415,6 +92799,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "ornitologico": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-82",
+      "Artículo 82. Actividades turísticas alternativas."
+    ]
+  ],
+  "orza": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "organizarlo": [
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-5",
+      "Artículo 5. Voluntariedad."
     ]
   ]
 };

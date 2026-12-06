@@ -805,6 +805,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-98",
+      "Artículo 98. Rutas de transporte de sustancias peligros"
     ]
   ],
   "clasificacion": [
@@ -3091,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "clausulas": [
@@ -17799,6 +17811,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-12",
+      "Artículo 12. Entrega de palomas mensajeras."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos de la organización col"
     ]
   ],
   "climatica": [
@@ -25161,6 +25197,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "claros": [
@@ -26039,6 +26081,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-55",
       "Artículo 55. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-13",
+      "Artículo 13. Mejora de la regulación."
     ]
   ],
   "claro": [
@@ -28403,6 +28457,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-11",
       "Artículo 11. Reglamentos sectoriales."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-45",
+      "Artículo 45. Dispensa."
     ]
   ],
   "clinicas": [
@@ -30253,6 +30313,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-140",
       "Artículo 140. Miembros del consejo de administración."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios éticos."
     ]
   ],
   "clima": [
@@ -32993,6 +33059,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-29",
       "Artículo 29. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
     ]
   ],
   "climaticamente": [
@@ -34525,6 +34597,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-11",
+      "Artículo 11. Categorías de familias numerosas."
     ]
   ],
   "clasifiquen": [
@@ -36305,6 +36383,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "climatologicas": [
@@ -36643,6 +36727,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-13",
       "Artículo 13. Requisitos de núcleos zoológicos de animal"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "clarificar": [
@@ -36759,6 +36849,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-21",
       "Artículo 21. Personal de las entidades del Tercer Secto"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-71",
+      "Artículo 71. Directrices generales (P)."
     ]
   ],
   "cluster": [
@@ -37201,6 +37303,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-135",
       "Artículo 135. Fomento y promoción de la calidad agroali"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-56",
+      "Artículo 56. Fórmulas de colaboración financiera entre "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y fomento de la calidad."
     ]
   ],
   "clerigos": [
@@ -37951,6 +38065,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-52",
       "Artículo 52. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines básicos de la política turística."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Publicidad y comercialización de activ"
     ]
   ],
   "clausurar": [
@@ -38517,6 +38643,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-63",
       "Artículo 63. Funciones de la inspección turística."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "clasificandolas": [
@@ -39279,6 +39411,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes territoriales de protección civil m"
     ]
   ],
   "clasificable": [
@@ -39573,6 +39711,42 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a las personas que puedan"
     ]
   ],
   "cloracion": [
@@ -41169,6 +41343,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "clientelismo": [

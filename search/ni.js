@@ -9135,6 +9135,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
     ]
   ],
   "ninas": [
@@ -11887,6 +11893,30 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "nicotina": [
@@ -14013,6 +14043,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "nitrico": [
@@ -14225,6 +14261,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-82",
       "Artículo 82. De las infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "nieblas": [
@@ -15377,6 +15425,42 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado, pérdida de la anilla de nido o "
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "nitarias": [
@@ -15607,6 +15691,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "nientes": [
@@ -15725,6 +15815,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-12",
       "Artículo 12. Efectos de la declaración como víctima."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
     ]
   ],
   "nitaria": [
@@ -15757,6 +15853,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-4",
       "Artículo 4. Reconocimiento del derecho a la identidad d"
+    ]
+  ],
+  "nicolau": [
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ]
 };

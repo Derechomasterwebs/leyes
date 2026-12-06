@@ -3385,6 +3385,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "gibraltar": [
@@ -3637,6 +3643,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de la caza."
     ]
   ],
   "giese": [

@@ -41,6 +41,12 @@ window.BOE_SEARCH_SHARDS["bt"] = {
       "title2",
       "art-110",
       "Artículo 110. Caducidad."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-26",
+      "Artículo 26. Requisitos de acceso por escalas y categor"
     ]
   ],
   "bto": [

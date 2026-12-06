@@ -128,5 +128,13 @@ window.BOE_SEARCH_SHARDS["iu"] = {
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
     ]
+  ],
+  "ius": [
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-12",
+      "Artículo 12. Inmediatez y presencialidad."
+    ]
   ]
 };

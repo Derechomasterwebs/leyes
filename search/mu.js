@@ -9797,6 +9797,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-68",
       "Artículo 68. Destrucción de cadáveres y subproductos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-47",
+      "Artículo 47. Recuperación de zonas ambientalmente degra"
     ]
   ],
   "muerto": [
@@ -13199,6 +13205,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-66",
       "Artículo 66. Otras infracciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-54",
+      "Artículo 54. Vigilancia de la caza."
     ]
   ],
   "multidisciplinares": [
@@ -13711,6 +13723,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Marco institucional de la salud."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-35",
+      "Articulo 35. Puntos de encuentro familiar."
     ]
   ],
   "mundial": [
@@ -15449,6 +15467,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Servicio de control de acceso."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "mutuo": [
@@ -25409,6 +25433,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-94",
+      "Artículo 94. Prevención de riesgos en materia de aguas "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-25",
+      "Artículo 25. Vedados de caza."
     ]
   ],
   "multilaterales": [
@@ -29825,6 +29873,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Marco político."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones de responsabilidad social de l"
     ]
   ],
   "mundo": [
@@ -33851,6 +33905,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-31",
       "Artículo 31. Bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición de servicios de las bibliotecas"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "murales": [
@@ -35621,6 +35711,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado, pérdida de la anilla de nido o "
     ]
   ],
   "mutualismo": [
@@ -36369,6 +36465,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-41",
       "Artículo 41. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
     ]
   ],
   "murcia": [
@@ -45769,6 +45871,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-29",
+      "Artículo 29. Abonos, semillas, y productos fitosanitari"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
     ]
   ],
   "multiplicados": [
@@ -49349,6 +49463,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-18",
       "Artículo 18. Reconocimientos públicos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
     ]
   ],
   "multiculturales": [
@@ -49615,6 +49741,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivo de las medidas y campañas de sens"
     ]
   ],
   "multiplicaran": [
@@ -50183,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "mutatis": [
@@ -51457,6 +51595,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-44",
+      "Artículo 44. Transporte."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "multidivisa": [
@@ -51563,6 +51725,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-18",
       "Artículo 18. Colaboración entre Administraciones para e"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones prioritarias."
     ]
   ],
   "multidonantes": [
@@ -52999,6 +53167,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "muevan": [
@@ -54207,6 +54393,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
     ]
   ],
   "mutacion": [
@@ -55005,6 +55197,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "multipunto": [
@@ -55371,6 +55581,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de sensibilización, promoción y fo"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones y composición."
     ]
   ],
   "mutagenos": [
@@ -55733,6 +55949,48 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Impulso de la figura del emprendedor en el "
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Jornada, horario, permisos y licencias."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayudas de acción social."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-12",
+      "Artículo 12. Complemento de turnicidad y atención conti"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-13",
+      "Artículo 13. Acuerdo de homologación retributiva con el"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del complemento de atención c"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-28",
+      "Artículo 28. Retribución aplicable a las sustituciones "
     ]
   ],
   "multipantalla": [
@@ -56879,6 +57137,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-55-bis",
       "Artículo 55 bis."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-44",
+      "Artículo 44. Transporte."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "muda": [
@@ -56911,6 +57187,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-93",
       "Artículo 93. Zonas de especial protección para las aves"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "mutilarlas": [
@@ -57753,6 +58047,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "multiprofesional": [
@@ -60029,6 +60329,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-21",
       "Artículo 21. Directrices."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-7",
+      "Artículo 7. Directrices."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
     ]
   ],
   "multirriesgo": [
@@ -60703,6 +61027,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "multiespecie": [
@@ -60877,6 +61213,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipamientos culturales y deportivos (B)."
     ]
   ],
   "multiuso": [
@@ -61193,6 +61535,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-45",
+      "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "multilingue": [
@@ -62907,6 +63267,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "munoz": [
@@ -62951,6 +63317,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ]
+  ],
+  "mutante": [
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de la permuta de suelos agrarios"
+    ]
+  ],
+  "multiinstitucional": [
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases y alcance de las cartas ciudadanas."
+    ]
+  ],
+  "multiinstitucionales": [
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases y alcance de las cartas ciudadanas."
     ]
   ]
 };

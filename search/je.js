@@ -6987,6 +6987,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-64",
       "Artículo 64. Los servicios de inspección turística."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "jefa": [
@@ -7265,6 +7283,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-26",
       "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-115",
+      "Artículo 115. Órganos competentes."
     ]
   ],
   "jergas": [
@@ -7419,6 +7443,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-10",
       "Artículo 10. Concepto y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-8",
+      "Artículo 8. Bomberos voluntarios."
     ]
   ],
   "jeep": [
@@ -8735,6 +8771,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-127",
       "Artículo 127. Sustitución de los recursos administrativ"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-22",
+      "Artículo 22. Escalas y categorías."
     ]
   ],
   "jeringuillas": [
@@ -9005,6 +9047,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "jerarquizaran": [

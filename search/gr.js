@@ -21297,6 +21297,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-128",
       "Artículo 128. Sanciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-27",
+      "Artículo 27. Graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -25209,6 +25221,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones edificatorias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
     ]
   ],
   "granel": [
@@ -31221,6 +31245,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-36",
+      "Artículo 36. Bienes sujetos a depósito bibliográfico de"
     ]
   ],
   "gravados": [
@@ -39779,6 +39821,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-27",
       "Artículo 27. Tipología de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-3",
+      "Artículo 3. Piezas de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas de caza industrial."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-43",
+      "Artículo 43. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-44",
+      "Artículo 44. Transporte."
     ]
   ],
   "gravan": [
@@ -41177,6 +41261,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-29",
       "Artículo 29. Vigencia y adecuación de los PORN."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "grande": [
@@ -41389,6 +41479,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "graneles": [
@@ -43829,6 +43925,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-58",
       "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "graciosa": [
@@ -46195,6 +46297,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-64",
       "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
     ]
   ],
   "grupaje": [
@@ -48557,6 +48665,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
     ]
   ],
   "gross": [
@@ -55135,6 +55249,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. Modificación de la Ley 8/2013, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 3/2007, de "
     ]
   ],
   "granito": [
@@ -57673,6 +57793,28 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ]
+  ],
+  "gradefes": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ]
+  ],
+  "gr1": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ]
 };

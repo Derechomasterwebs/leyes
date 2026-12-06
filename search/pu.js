@@ -24803,6 +24803,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese, suspensión y suplencia de las vocales"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "publicacion": [
@@ -32851,6 +32857,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
     ]
   ],
   "publicandose": [
@@ -36447,6 +36459,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-5",
       "Artículo 5. Punibilidad."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-106",
+      "Artículo 106. Clasificación de las infracciones."
     ]
   ],
   "pueblos": [
@@ -37325,6 +37343,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-3",
       "Artículo 3. Servicio a la sociedad."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
     ]
   ],
   "pueblo": [
@@ -42767,6 +42803,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-23",
       "Artículo 23. Promoción de infraestructuras."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "publicitarios": [
@@ -44445,6 +44499,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-36",
       "Artículo 36. Libertad de empresa, establecimiento y pre"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones de responsabilidad social de l"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones promocionales."
     ]
   ],
   "puros": [
@@ -49933,6 +50005,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-71",
       "Artículo 71. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-110",
+      "Artículo 110. Restitución del exceso percibido."
     ]
   ],
   "puerta": [
@@ -50821,6 +50899,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-10",
       "Artículo 10. Preparadora Física/Preparador Físico."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
     ]
   ],
   "puntales": [
@@ -51083,6 +51167,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
     ]
   ],
   "purificado": [
@@ -53263,6 +53353,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento de modificación puntual de l"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-9",
+      "Artículo 9. Adhesión a Sistemas Institucionales de Prot"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-10",
+      "Artículo 10. Ejercicio indirecto de la actividad financ"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-11",
+      "Artículo 11. Transformación de Cajas de Ahorros en fund"
     ]
   ],
   "puntuaciones": [
@@ -53769,6 +53877,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-9-2010-de-23-de-diciem",
       "Artículo único. Modificación de la Ley 9/2010, de 23 de"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-3",
+      "Artículo 3. Tribunal Administrativo de Contratación Púb"
     ]
   ],
   "pulverulentos": [
@@ -54639,6 +54753,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
     ]
   ],
   "pusieren": [
@@ -55991,6 +56117,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-43",
+      "Artículo 43. Estiércoles y purines."
     ]
   ],
   "publicitarlos": [
@@ -56597,6 +56735,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-10",
       "Artículo 10. Organización comarcal. Órganos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ],
   "purisima": [
@@ -57539,6 +57707,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-7",
       "Artículo 7. Gestión de la accesibilidad universal."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pudiendola": [
@@ -57981,6 +58155,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-40",
       "Artículo 40. Activación de la demanda."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficina de Atención a la Víctima del Delit"
     ]
   ],
   "punzon": [
@@ -58247,6 +58427,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-91",
       "Artículo 91. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "publicables": [
@@ -59287,6 +59473,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "puron": [
@@ -59295,6 +59487,20 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
+  ],
+  "pulso": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
     ]
   ]
 };

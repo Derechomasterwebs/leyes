@@ -645,6 +645,90 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "title7",
       "art-154",
       "Artículo 154. Publicación de infracciones cometidas."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de Kontsumobide-Instituto Vasco de"
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-2",
+      "Artículo 2. Sede de Kontsumobide-Instituto Vasco de Con"
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos y competencias."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-5",
+      "Artículo 5. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-6",
+      "Artículo 6. La Presidencia."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-9",
+      "Artículo 9. La Dirección."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-11",
+      "Artículo 11. Estructuración orgánica."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-12",
+      "Artículo 12. Personal."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-13",
+      "Artículo 13. Recursos económicos."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-15",
+      "Artículo 15. Anteproyecto de presupuesto."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-16",
+      "Artículo 16. Régimen jurídico de los actos dictados por"
     ]
   ],
   "komunitateko": [

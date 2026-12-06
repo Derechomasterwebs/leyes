@@ -53255,6 +53255,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-50",
       "Artículo 50. Convocatoria y constitución de la asamblea"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la iniciativa social."
     ]
   ],
   "fijo": [
@@ -56449,6 +56455,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-33",
+      "Artículo 33. Fiestas de interés turístico de Extremadur"
     ]
   ],
   "finalizara": [
@@ -58633,6 +58651,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Información de las obras públicas."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title5",
+      "art-18",
+      "Artículo 18. Sostenibilidad de la deuda pública."
     ]
   ],
   "finalizadas": [
@@ -64037,6 +64067,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-6",
       "Artículo 6. Pago del precio."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión presupuestaria."
     ]
   ],
   "ficheros": [
@@ -66539,6 +66575,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
     ]
   ],
   "financieramente": [
@@ -66913,6 +66955,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Medidas de apoyo a la financiación pública"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title5",
+      "art-59",
+      "Artículo 59. Anteproyectos."
     ]
   ],
   "firmante": [
@@ -70037,6 +70085,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Fundación de la Comunitat Valenciana La Ll"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title4",
+      "art-14",
+      "Artículo 14. Gestión presupuestaria."
     ]
   ],
   "firmara": [
@@ -70783,6 +70837,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-7",
       "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "fiscalizador": [
@@ -71671,6 +71737,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "fiscalidad": [
@@ -78357,6 +78441,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title5",
+      "art-61",
+      "Artículo 61. Documentación adjunta."
     ]
   ],
   "fiabilidad": [
@@ -82607,6 +82697,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-15",
       "Artículo 15. Dotación inicial e incrementos posteriores"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-89",
+      "Artículo 89. Forma de incorporación."
     ]
   ],
   "filpe": [
@@ -84025,6 +84121,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-38",
       "Artículo 38. Interesados."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title2",
+      "art-6",
+      "Artículo 6. Principio de transparencia."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
     ]
   ],
   "fisicamente": [
@@ -84795,6 +84903,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-25",
       "Artículo 25. Venta de saldos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "financien": [
@@ -93369,6 +93489,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-74",
       "Artículo 74. Consejo Vasco sobre Adicciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
     ]
   ],
   "fijandose": [
@@ -97541,6 +97667,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-10",
       "Artículo 10. Materias objeto de fiscalización."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen económico y financiero."
     ]
   ],
   "fiador": [
@@ -98441,6 +98573,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Profesoras y profesores eméritos y visitan"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-19",
+      "Artículo 19. Final de la mediación familiar."
     ]
   ],
   "fijase": [
@@ -99727,6 +99865,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-53",
+      "Artículo 53. La calidad de los productos agrarios y ali"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "fideicomiso": [
@@ -104343,6 +104493,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "fitogeneticos": [
@@ -105657,6 +105819,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-92",
       "Artículo 92. Los contratos-programa."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title3",
+      "art-12",
+      "Artículo 12. Límite del gasto no financiero."
     ]
   ],
   "fisionables": [
@@ -106249,6 +106417,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-12",
+      "Artículo 12. Inmediatez y presencialidad."
     ]
   ],
   "fideicomisos": [
@@ -108913,6 +109087,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-30",
+      "Artículo 30. Sanidad vegetal."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanidad forestal."
     ]
   ],
   "fiae": [
@@ -109041,6 +109227,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-49",
+      "Artículo 49. Seguridad y salud laboral."
     ]
   ],
   "financial": [
@@ -111839,6 +112031,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "ficticiamente": [
@@ -112515,6 +112713,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "fideicomisaria": [
@@ -113707,6 +113911,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso."
     ]
   ],
   "firmarlas": [
@@ -114463,6 +114673,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Sistema tarifario integrado."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-65",
+      "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
     ]
   ],
   "fisionable": [
@@ -115961,6 +116177,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-7",
       "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "fitopatologias": [
@@ -117339,6 +117561,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-34",
       "Artículo 34. Suelo rústico: categorías y subcategorías."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-48",
+      "Artículo 48. Definición de las unidades (B)."
     ]
   ],
   "financiarlo": [
@@ -118375,6 +118603,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ]
+  ],
+  "finisterre": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ]
 };

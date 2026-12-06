@@ -33507,6 +33507,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado, pérdida de la anilla de nido o "
     ]
   ],
   "paulatina": [
@@ -33671,6 +33677,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pastizal": [
@@ -33703,6 +33715,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. La actividad agropecuaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "padre": [
@@ -44047,6 +44065,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-49",
       "Artículo 49. Plan de Aprendizaje a lo Largo de la Vida."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-48",
+      "Artículo 48. Negociación colectiva."
     ]
   ],
   "pasara": [
@@ -49407,6 +49431,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "parientes": [
@@ -63635,6 +63665,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-22",
       "Artículo 22. Pago del precio."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-19",
+      "Artículo 19. Administración de la Comunidad Autónoma, O"
     ]
   ],
   "pagandose": [
@@ -64613,6 +64649,72 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-25",
+      "Artículo 25. Asesoramiento en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-25",
+      "Artículo 25. Asesoramiento especializado en cuidados pa"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-34",
+      "Artículo 34. Gastos y ayudas."
     ]
   ],
   "pareja": [
@@ -85471,6 +85573,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas de control de la venta, suministro"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "paralelo": [
@@ -97651,6 +97759,90 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-74",
       "Artículo 74. Solicitud de información."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, fines y actividades de las Caja"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-33",
+      "Artículo 33. Causas de cese."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-35",
+      "Artículo 35. Constitución."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-37",
+      "Artículo 37. Derecho de información."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-38",
+      "Artículo 38. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-44",
+      "Artículo 44. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-54",
+      "Artículo 54. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-63",
+      "Artículo 63. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-66",
+      "Artículo 66. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-77",
+      "Artículo 77. Emisión de valores computables como recurs"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-80",
+      "Artículo 80. Normas generales."
     ]
   ],
   "pasan": [
@@ -100377,6 +100569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-60",
       "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominación."
     ]
   ],
   "pasado": [
@@ -102659,6 +102857,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "paralice": [
@@ -107725,6 +107929,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-133",
       "Artículo 133. Participación de la ciudadanía en el proc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-22",
+      "Artículo 22. Infraestructuras ferroviarias. Integración"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-32",
+      "Artículo 32. Integración de redes de energía (B)."
     ]
   ],
   "padecidos": [
@@ -111055,6 +111271,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-52",
       "Artículo 52. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipamientos culturales y deportivos (B)."
     ]
   ],
   "papeles": [
@@ -111459,6 +111681,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Juventud y educación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-74",
+      "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
     ]
   ],
   "patatas": [
@@ -111647,6 +111881,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "pagadas": [
@@ -113045,6 +113285,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de biblioteca, clasificación y def"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "paleontologico": [
@@ -114689,6 +114935,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "paliar": [
@@ -119617,6 +119869,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido del derecho a la expresión antici"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho del paciente a la administración d"
     ]
   ],
   "pair": [
@@ -120297,6 +120555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-72",
       "Artículo 72. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas generales."
     ]
   ],
   "paternofiliales": [
@@ -121319,6 +121583,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-20",
       "Artículo 20. Información semestral."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "paternidad": [
@@ -124231,6 +124501,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "paralizados": [
@@ -125797,6 +126073,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
     ]
   ],
   "participasen": [
@@ -128393,6 +128675,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. De la promoción y defensa de las personas m"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-17",
+      "Artículo 17. Implantación de sistemas de seguridad."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-15",
+      "Artículo 15. Elaboración del Programa Individual de Ate"
     ]
   ],
   "padecido": [
@@ -129051,6 +129345,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Contenido del derecho a la expresión antici"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-83",
+      "Artículo 83. Derecho a la atención social."
     ]
   ],
   "particularidad": [
@@ -138611,6 +138923,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Medidas en materia de juego."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
     ]
   ],
   "paralisis": [
@@ -138963,6 +139281,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-11",
       "Artículo 11. Fase de instrucción."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria."
     ]
   ],
   "pagados": [
@@ -139703,6 +140027,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-92",
       "Artículo 92. Acuerdo de disolución o de solicitud de de"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-18",
+      "Artículo 18. Contenido."
     ]
   ],
   "pagando": [
@@ -144661,6 +144991,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27. Revocación o modificación unilateral en vi"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-7",
+      "Artículo 7. Verdad."
     ]
   ],
   "participaron": [
@@ -147539,6 +147875,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-141",
       "Artículo 141. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
     ]
   ],
   "page": [
@@ -148515,6 +148863,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones muy graves"
     ]
   ],
   "paralelos": [
@@ -150601,6 +150961,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios e instrumentos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-89",
+      "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
     ]
   ],
   "patines": [
@@ -152735,6 +153107,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Prevención en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuaciones de apoyo a la familia."
     ]
   ],
   "paut": [
@@ -153339,6 +153729,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ],
   "parpadeo": [
@@ -154201,6 +154609,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-118",
       "Artículo 118. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-20",
+      "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención en el ámbito educativo."
     ]
   ],
   "pacificamente": [
@@ -154807,6 +155233,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 7/2006, de 2 de octu"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-75",
+      "Artículo 75. Actividades deportivas de ciclismo (B)."
     ]
   ],
   "parcelaciones": [
@@ -158211,6 +158655,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-43",
       "Artículo 43. Modificación del artículo 19 de la Ley 20/"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-94",
+      "Artículo 94. Prevención de riesgos en materia de aguas "
     ]
   ],
   "pauta": [
@@ -158381,6 +158831,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-151",
       "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pac": [
@@ -159971,6 +160427,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-58",
+      "Artículo 58. Conservación y explotación de los sistemas"
     ]
   ],
   "pastan": [
@@ -160461,6 +160929,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-102",
       "Artículo 102. Modalidades de aprovechamiento."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "pasten": [
@@ -160697,6 +161171,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
     ]
   ],
   "pantera": [
@@ -161553,6 +162033,48 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-48",
+      "Artículo 48. Definición de las unidades (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title9",
+      "art-100",
+      "Artículo 100. Complementariedad con la normativa sector"
     ]
   ],
   "pausa": [
@@ -164967,6 +165489,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "participare": [
@@ -165179,6 +165713,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-76",
       "Artículo 76. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-39",
+      "Artículo 39. Directrices sobre la protección del oso pa"
     ]
   ],
   "pasamaneria": [
@@ -165989,6 +166529,114 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-7",
+      "Artículo 7. Licencia federativa."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-10",
+      "Artículo 10. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-11",
+      "Artículo 11. Delimitación de zonas de vuelo, lugares de"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-12",
+      "Artículo 12. Entrega de palomas mensajeras."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de las competiciones y concursos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-19",
+      "Artículo 19. Otras funciones de la Federación Canaria d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-33",
+      "Artículo 33. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-37",
+      "Artículo 37. Ejecución subsidiaria."
     ]
   ],
   "pastar": [
@@ -167003,6 +167651,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de los derechos de las personas u"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "pasaia": [
@@ -168115,6 +168769,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "patogeno": [
@@ -169223,6 +169895,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ],
   "paramagnetica": [
@@ -169767,6 +170445,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido y principios generales."
     ]
   ],
   "patronazgo": [
@@ -170363,6 +171047,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27. Derecho de acceso y consulta de los docume"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación."
     ]
   ],
   "pallasar": [
@@ -170513,6 +171203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "padecerla": [
@@ -170587,6 +171283,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-35",
       "Artículo 35. Atención temprana."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-78",
+      "Artículo 78. Derecho a la atención efectiva."
     ]
   ],
   "parcelarias": [
@@ -170745,6 +171447,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-60",
       "Artículo 60. Financiación de la concentración parcelari"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-60",
+      "Artículo 60. La ordenación del sistema agrario en la Mo"
     ]
   ],
   "paneuropeo": [
@@ -171807,6 +172515,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-39",
+      "Artículo 39. Directrices sobre la protección del oso pa"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "paliarlas": [
@@ -172123,6 +172849,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de los pacientes a la administraci"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho del paciente a la administración d"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "paletizados": [
@@ -173043,6 +173787,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas de protección al medio ambiente."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-10",
+      "Artículo 10. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "pagarle": [
@@ -174551,6 +175331,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Estudios de paisaje."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-48",
+      "Artículo 48. Definición de las unidades (B)."
     ]
   ],
   "patrocino": [
@@ -174769,6 +175555,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-121",
       "Artículo 121. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-31",
+      "Artículo 31. Ejecutividad de las sanciones."
     ]
   ],
   "pals": [
@@ -174971,6 +175763,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-30",
+      "Artículo 30. Sanidad vegetal."
     ]
   ],
   "paratifico": [
@@ -175099,6 +175897,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "paratuberculosa": [
@@ -176379,6 +177183,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-11",
+      "Artículo 11. Delimitación de zonas de vuelo, lugares de"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "palo": [
@@ -178001,6 +178841,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Límites de las denominaciones."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominación."
     ]
   ],
   "paleozoico": [
@@ -179473,6 +180319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-38",
+      "Artículo 38. Profesiones turísticas."
     ]
   ],
   "padeciera": [
@@ -179665,6 +180517,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-63",
       "Artículo 63. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "paletizada": [
@@ -179711,6 +180569,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-22",
       "Artículo 22. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-26",
+      "Artículo 26. Prescripción de las sanciones."
     ]
   ],
   "particularizadas": [
@@ -180417,6 +181281,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "parvovirosis": [
@@ -180577,6 +181447,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -181073,6 +181961,78 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-27",
       "Artículo 27. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado, pérdida de la anilla de nido o "
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-12",
+      "Artículo 12. Entrega de palomas mensajeras."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "papila": [
@@ -181237,6 +182197,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-27",
       "Artículo 27. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "patricova": [
@@ -182237,6 +183203,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ],
   "partidaria": [
@@ -182269,6 +183241,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-100",
       "Artículo 100. Estaciones Invernales y de Montaña del Pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "paleoecologia": [
@@ -182623,6 +183607,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Deporte autóctono."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "partidistas": [
@@ -182663,6 +183659,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "pallaresa": [
@@ -182793,6 +183795,96 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-21",
       "Artículo 21. Sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "pardave": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "palentinas": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
+    ]
+  ],
+  "palentina": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "pahis": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "parador": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "pateros": [
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ]
 };

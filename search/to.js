@@ -643,6 +643,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-19",
       "Artículo 19. Actas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-99",
+      "Artículo 99. Excedentes de fondos."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-42",
+      "Artículo 42. Contenido de los acuerdos adoptados durant"
     ]
   ],
   "totalidad": [
@@ -9751,6 +9763,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-122",
       "Artículo 122. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-99",
+      "Artículo 99. Otros recursos de atención a la infancia y"
     ]
   ],
   "toma": [
@@ -16605,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-36",
       "Artículo 36. «Business angels» e inversores privados."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-82",
+      "Artículo 82. Fondos de garantía y compensación."
     ]
   ],
   "tomadora": [
@@ -22339,6 +22363,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-6",
       "Artículo 6. Coubicación y uso compartido de las infraes"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "toxico": [
@@ -22613,6 +22643,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-78",
       "Artículo 78. Recursos hídricos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "tonelada": [
@@ -24013,6 +24049,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "torneo": [
@@ -27575,6 +27623,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "totalizador": [
@@ -28037,6 +28091,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "tocante": [
@@ -28627,6 +28693,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-50",
+      "Artículo 50. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección frente al acoso sexual y al aco"
     ]
   ],
   "torre": [
@@ -28911,6 +28989,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "tomarlos": [
@@ -29967,6 +30057,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposición general."
     ]
   ],
   "tomate": [
@@ -30441,6 +30537,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-23",
+      "Artículo 23. Naturaleza, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-32",
+      "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
     ]
   ],
   "tortugas": [
@@ -32531,6 +32645,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "torremolinos": [
@@ -33223,6 +33343,42 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-136",
       "Artículo 136. Principios de actuación y prerrogativas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "tolvas": [
@@ -33727,6 +33883,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "toxicocinetica": [
@@ -37227,6 +37389,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-54",
       "Artículo 54. Derecho al tornallom."
+    ]
+  ],
+  "totalitario": [
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria."
+    ]
+  ],
+  "torreon": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "torrencialidad": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

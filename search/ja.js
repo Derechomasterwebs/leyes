@@ -1277,6 +1277,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title8",
       "art-61",
       "Artículo 61. Del transporte de especies cinegéticas viv"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "jardin": [

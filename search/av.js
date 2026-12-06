@@ -6877,6 +6877,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-24",
       "Artículo 24. Tecnología e innovación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "avalista": [
@@ -11235,6 +11241,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-13",
       "Artículo 13. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de los planes."
     ]
   ],
   "avanzar": [
@@ -13365,6 +13383,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-23",
       "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "avance": [
@@ -14857,6 +14905,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-22",
       "Artículo 22. Funciones por cuerpos."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas de sensibilización."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-24",
+      "Artículo 24. Funciones por escalas y categorías."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-34",
+      "Artículo 34. Red de Bibliotecas Especializadas y Centro"
     ]
   ],
   "avisar": [
@@ -21429,6 +21495,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-45",
+      "Artículo 45. Dispensa."
     ]
   ],
   "avd": [
@@ -21525,6 +21597,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "avena": [
@@ -22045,6 +22123,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-88",
       "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "avalan": [
@@ -22437,6 +22521,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "aviar": [

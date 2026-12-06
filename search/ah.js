@@ -2266,5 +2266,13 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "art-8",
       "Artículo 8."
     ]
+  ],
+  "ahuyentarlos": [
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ]
   ]
 };

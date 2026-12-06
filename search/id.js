@@ -20861,6 +20861,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-17",
       "Artículo 17. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "idae": [
@@ -26181,6 +26187,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-81",
       "Artículo 81. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-89",
+      "Artículo 89. La señalización como medida de difusión de"
     ]
   ],
   "identificador": [
@@ -29811,6 +29823,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-40",
       "Artículo 40. Clasificación."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identificandose": [
@@ -29951,6 +29969,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-58",
       "Artículo 58. Funciones del registro."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-54",
+      "Artículo 54. Modalidades."
     ]
   ],
   "idiomaticos": [
@@ -31657,6 +31681,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos laborales."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-21",
+      "Artículo 21. Definición y características del Catálogo "
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-7",
+      "Artículo 7. Edificios e instalaciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
     ]
   ],
   "identification": [
@@ -32961,6 +33003,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos del sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "identificarlas": [
@@ -33237,6 +33291,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "ideacion": [
@@ -33601,6 +33667,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-3",
+      "Artículo 3. Reconocimiento e identificación."
     ]
   ],
   "idem": [
@@ -33873,6 +33945,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-48",
       "Artículo 48. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-49",
+      "Artículo 49. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title7",
+      "art-35",
+      "Artículo 35. Derechos de la ciudadanía."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-47",
+      "Artículo 47. Infracciones muy graves."
     ]
   ],
   "ideologicos": [
@@ -34461,6 +34551,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Fines."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-22",
+      "Artículo 22. Desarrollo del principio de interseccional"
     ]
   ],
   "identitaria": [
@@ -34525,6 +34621,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-16",
       "Artículo 16. Programas de Turismos Específicos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-23",
+      "Artículo 23. Diversificación de la oferta turística."
     ]
   ],
   "identitarias": [
@@ -34545,6 +34647,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-37",
       "Artículo 37. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "identifi": [
@@ -34629,6 +34737,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Seguridad y vinculación al territorio."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "identificarles": [

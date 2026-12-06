@@ -8567,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-98",
       "Artículo 98. Competencias."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-39",
+      "Artículo 39. Disposiciones generales."
     ]
   ],
   "eco": [
@@ -8905,6 +8911,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
     ]
   ],
   "ecologicas": [
@@ -9741,6 +9759,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-35",
+      "Artículo 35. Directrices sobre la conectividad espacial"
     ]
   ],
   "ecologicos": [
@@ -10785,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-26",
       "Artículo 26. Contenido del plan de actuación integral."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "eclesiasticas": [
@@ -17355,6 +17385,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-9",
       "Artículo 9. Usos que favorecen el desarrollo rural sost"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-76",
+      "Artículo 76. Actividades ecuestres (B)."
     ]
   ],
   "echarle": [
@@ -17785,6 +17827,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ecuanimidad": [
@@ -19549,6 +19597,20 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-9",
       "Artículo 9. Ayudas y subvenciones."
+    ]
+  ],
+  "ecla": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ]
 };

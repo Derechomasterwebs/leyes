@@ -19269,6 +19269,54 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades del sistema autonómico de protec"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas de emergencia."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-44",
+      "Artículo 44. Deberes específicos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-48",
+      "Artículo 48. Servicios operativos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-55",
+      "Artículo 55. Voluntariado de protección civil."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-57",
+      "Artículo 57. Organizaciones no gubernamentales."
     ]
   ],
   "solidos": [
@@ -33843,6 +33891,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sorteos": [
@@ -40667,6 +40721,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-25",
+      "Artículo 25. Disposiciones de carácter general."
     ]
   ],
   "solicitaran": [
@@ -46825,6 +46885,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-81",
       "Artículo 81. Contenido del Fondo de Tierras Disponibles"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y efectos de la integración de"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "sola": [
@@ -49227,6 +49299,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-96",
       "Artículo 96. Adecuación de competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de mediación."
     ]
   ],
   "sometan": [
@@ -67865,6 +67943,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-61",
       "Artículo 61. Cooperación para el desarrollo profesional"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones y composición."
     ]
   ],
   "soportara": [
@@ -69701,6 +69785,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-9",
       "Artículo 9. Inscripción en el Registro de Museos y Cole"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
     ]
   ],
   "sobrevaloracion": [
@@ -71629,6 +71719,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-30",
+      "Artículo 30. Definición."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-98",
+      "Artículo 98. Supuestos específicos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "sobrepasara": [
@@ -76705,6 +76813,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto."
     ]
   ],
   "sobres": [
@@ -78883,6 +79003,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
     ]
   ],
   "solicitase": [
@@ -79781,6 +79907,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-34",
       "Artículo 34. Convocatoria de la asamblea general."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
     ]
   ],
   "solar": [
@@ -81447,6 +81579,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-131",
       "Artículo 131. Objeto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title9",
+      "art-32",
+      "Artículo 32. Facultades de los liquidadores."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title9",
+      "art-34",
+      "Artículo 34. Destino del patrimonio sobrante."
     ]
   ],
   "soportaron": [
@@ -82829,6 +82973,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-29",
       "Artículo 29. Modificación de la legislación sobre ruido"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las bibliotecas de la red de"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title7",
+      "art-35",
+      "Artículo 35. Derechos de la ciudadanía."
     ]
   ],
   "soja": [
@@ -85285,6 +85441,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes territoriales de protección civil m"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de autoprotección."
     ]
   ],
   "sobraron": [
@@ -85551,6 +85719,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices de actuación."
     ]
   ],
   "socioformativo": [
@@ -86027,6 +86207,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos medioambientales para las aguas "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-18",
+      "Artículo 18. Trato preferente de los miembros de las fa"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos de violencia."
     ]
   ],
   "solicitare": [
@@ -88115,6 +88307,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-54",
       "Artículo 54. Criterios relativos a los funcionarios con"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-19",
+      "Artículo 19. Competencias de los municipios."
     ]
   ],
   "sordas": [
@@ -89759,6 +89957,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-55",
       "Artículo 55. Acuerdo para la integración socioeducativa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-20",
+      "Artículo 20. Potenciación de políticas públicas por la "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-82",
+      "Artículo 82. Objeto del sistema de reeducación de menor"
     ]
   ],
   "societario": [
@@ -90157,6 +90367,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones sociales de la microempresa co"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "soberana": [
@@ -90527,6 +90743,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea general."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-16",
+      "Artículo 16. Asamblea General."
     ]
   ],
   "soberanas": [
@@ -90807,6 +91029,30 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-27",
       "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-24",
+      "Artículo 24. Homogeneización de las medidas fiscales."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title9",
+      "art-124",
+      "Artículo 124. Documentación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "socioambiental": [
@@ -91609,6 +91855,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-39",
       "Artículo 39. Modificación del capítulo I del título XXI"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-31",
+      "Artículo 31. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbitos de actuación."
     ]
   ],
   "sod": [
@@ -94531,6 +94795,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Inserción y orientación en el ámbito del e"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-87",
+      "Artículo 87. Organizaciones profesionales agrarias."
     ]
   ],
   "sobreexplotados": [
@@ -94877,6 +95147,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-36",
       "Artículo 36. Régimen jurídico del riego."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-58",
+      "Artículo 58. Conservación y explotación de los sistemas"
     ]
   ],
   "sostenidas": [
@@ -95041,6 +95317,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-41",
       "Artículo 41. Otras ayudas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "sonorama": [
@@ -97463,6 +97745,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-27",
       "Artículo 27. Carácter de los dictámenes y acuerdos."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title5",
+      "art-50",
+      "Artículo 50. Programas de intervención con hombres en r"
     ]
   ],
   "sordociegas": [
@@ -98943,6 +99231,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-26",
+      "Artículo 26. Abastecimiento de agua (P)."
     ]
   ],
   "sobrepasen": [
@@ -100519,6 +100813,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación del Consejo de Agricultura y "
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-34",
+      "Artículo 34. Conciliación y arbitraje."
     ]
   ],
   "sospechas": [
@@ -102173,6 +102473,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-36",
       "Artículo 36. Informes preceptivos y determinantes emiti"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-98",
+      "Artículo 98. Centros de atención a la infancia y la ado"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-100",
+      "Artículo 100. Derechos de las y los menores en los cent"
     ]
   ],
   "socioprofesionales": [
@@ -102651,6 +102963,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-20",
       "Artículo 20. Derechos de los hijos e hijas de las vícti"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-15",
+      "Artículo 15. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "sofia": [
@@ -103741,6 +104065,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Actuaciones en el ámbito de la justicia ju"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-87",
+      "Artículo 87. Medidas judiciales que corresponde ejecuta"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
     ]
   ],
   "socia": [
@@ -105675,6 +106011,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-38",
+      "Artículo 38. Igualdad de oportunidades en la enseñanza "
     ]
   ],
   "sociosanitaria": [
@@ -106487,6 +106829,48 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Sectores de actuación de la acción voluntar"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-56",
+      "Artículo 56. Fórmulas de colaboración financiera entre "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-21",
+      "Artículo 21. De la atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2011-4885",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones pública"
     ]
   ],
   "sociosanitarias": [
@@ -106729,6 +107113,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-56",
+      "Artículo 56. Fórmulas de colaboración financiera entre "
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-21",
+      "Artículo 21. Garantía de los derechos de las personas a"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "soportando": [
@@ -107007,6 +107427,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-36",
+      "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
     ]
   ],
   "sostenibiiidad": [
@@ -108429,6 +108855,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "solapamientos": [
@@ -108955,6 +109387,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-57",
       "Artículo 57. Patrimonio bibliográfico integrante del Pa"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "soportarlos": [
@@ -110823,6 +111267,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "sondeo": [
@@ -112571,6 +113021,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-58",
       "Artículo 58. De las granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-41",
+      "Artículo 41. Declaración oficial de enfermedad."
     ]
   ],
   "so2": [
@@ -113575,6 +114031,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-9",
       "Artículo 9. Bases reguladoras de la concesión de las su"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "sostiene": [
@@ -114065,6 +114527,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "sobrevivir": [
@@ -114579,6 +115047,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-31",
       "Artículo 31. Prestaciones Garantizadas en los Servicios"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "sofritos": [
@@ -115247,6 +115721,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-56",
+      "Artículo 56. Fórmulas de colaboración financiera entre "
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "sobrepeso": [
@@ -115424,6 +115916,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
     ],
     [
       "BOE-A-2023-10057",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3637",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -115651,6 +116149,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
     ]
   ],
   "sobreembalajes": [
@@ -115835,6 +116339,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las bibliotecas de la red de"
     ]
   ],
   "somatico": [
@@ -117689,6 +118199,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-84",
       "Artículo 84. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title6",
+      "art-78",
+      "Artículo 78. Formación y cualificación de profesionales"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-46",
+      "Artículo 46. Principio general."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe social."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-16",
+      "Artículo 16. Trámite de audiencia."
     ]
   ],
   "sometiera": [
@@ -117765,6 +118311,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ],
   "sobreexplotadas": [
@@ -117849,6 +118401,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Planes y programas de desarrollo rural."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "soponizacion": [
@@ -118763,6 +119321,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
     ]
   ],
   "sordoceguera": [
@@ -119585,6 +120149,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-15",
       "Artículo 15. Teléfono de emergencias 1-1-2."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención telefónica y de emergencia."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicios y simulacros."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-9",
+      "Artículo 9. Red de comunicación, de información y alarm"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-25",
+      "Artículo 25. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
     ]
   ],
   "socorristas": [
@@ -119783,6 +120383,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-7",
       "Artículo 7. Turnos de vuelo."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-11",
+      "Artículo 11. Delimitación de zonas de vuelo, lugares de"
     ]
   ],
   "sobresale": [
@@ -120389,6 +120995,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title7",
       "art-59",
       "Artículo 59. Prestaciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención."
     ]
   ],
   "sonas": [
@@ -124413,6 +125025,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "sobremadurada": [
@@ -124559,6 +125177,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-25",
       "Artículo 25. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones muy graves"
     ]
   ],
   "sociocognitivo": [
@@ -125263,6 +125893,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-35",
       "Artículo 35. Criterios comunes de evaluación de actuaci"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios de actuación."
     ]
   ],
   "socioeductivas": [
@@ -125461,6 +126103,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-15",
+      "Artículo 15. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "sorribas": [
@@ -126633,6 +127287,50 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "sotillos": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ]
+  ],
+  "sobrepastoreo": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "sorbia": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
+    ]
+  ],
+  "sobren": [
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-18",
+      "Artículo 18. Cotos sociales de caza."
     ]
   ]
 };

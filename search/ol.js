@@ -1999,6 +1999,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "oleoducto": [
@@ -2317,6 +2323,24 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title2",
       "art-5",
       "Artículo 5. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-81",
+      "Artículo 81. Seguros agrarios."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
     ]
   ],
   "olivenza": [
@@ -3585,6 +3609,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "olavide": [
@@ -4005,6 +4035,14 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ]
+  ],
+  "olleros": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ]
 };

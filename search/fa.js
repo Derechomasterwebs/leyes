@@ -2869,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "facilitando": [
@@ -23599,6 +23605,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
     ]
   ],
   "fase": [
@@ -35537,6 +35555,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-40",
+      "Artículo 40. De los perros."
     ]
   ],
   "fabricacion": [
@@ -41369,6 +41399,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-20",
       "Artículo 20. Concepto y efectos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos y características de prestaciones."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-25",
+      "Artículo 25. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación en el ámbito educativo."
     ]
   ],
   "facilmente": [
@@ -45305,6 +45359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-18",
       "Artículo 18. Órganos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-50",
+      "Artículo 50. La identificación de los productos agrario"
     ]
   ],
   "facilitarles": [
@@ -46123,6 +46183,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-102",
       "Artículo 102. Deberes del personal de la inspección tur"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "favoreceran": [
@@ -48705,6 +48771,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "favoritismo": [
@@ -49489,6 +49573,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53021,6 +53135,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Red Gallega de Oficinas de Turismo."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso a las tecnologías de la comunicación"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones muy graves"
     ]
   ],
   "facilitadas": [
@@ -53635,6 +53773,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho a formular quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "favorecera": [
@@ -55013,6 +55157,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-51",
       "Artículo 51. Modificación de la Ley 8/1998, de 16 de ju"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-56",
+      "Artículo 56. La autorización sanitaria."
     ]
   ],
   "fabricado": [
@@ -55615,6 +55765,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Incumplimientos y colaboración entre las Ad"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-17",
+      "Artículo 17. Prestaciones tecnológicas."
     ]
   ],
   "facturacion": [
@@ -62199,6 +62355,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
     ]
   ],
   "favorezca": [
@@ -63913,6 +64075,78 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-121",
+      "Artículo 121. Medida provisional de suspensión y cese d"
     ]
   ],
   "factico": [
@@ -65061,6 +65295,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "falsas": [
@@ -69085,6 +69331,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-18",
       "Artículo 18. De las infracciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-89",
+      "Artículo 89. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-90",
+      "Artículo 90. Infracciones graves."
     ]
   ],
   "facultativos": [
@@ -71741,6 +71999,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrocinio de deportistas y entidades."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-48",
+      "Artículo 48. Régimen general."
     ]
   ],
   "facilitan": [
@@ -72277,6 +72541,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-32",
+      "Artículo 32. Bibliotecas de los centros públicos de ens"
     ]
   ],
   "favorecen": [
@@ -77073,6 +77343,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-61",
       "Artículo 61. Contenido del patrimonio industrial."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "facilitasen": [
@@ -80435,6 +80711,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-93",
       "Artículo 93. Ejercicio del usufructo poderoso."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
     ]
   ],
   "facultarse": [
@@ -82407,6 +82689,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-13",
       "Artículo 13. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
     ]
   ],
   "farmacopea": [
@@ -83245,6 +83533,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-117",
       "Artículo 117. Adjudicación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-30",
+      "Artículo 30. Sanidad vegetal."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-43",
+      "Artículo 43. Programas de gastos de estructura."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención en el ámbito educativo."
     ]
   ],
   "fabrique": [
@@ -86075,6 +86381,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-163",
       "Artículo 163. Actuaciones de apoyo postmedida y de segu"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-93",
+      "Artículo 93. Actuaciones posteriores a la ejecución de "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-96",
+      "Artículo 96. Entidades prestadoras de servicios de aten"
     ]
   ],
   "fao": [
@@ -86489,6 +86807,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-55",
       "Artículo 55. Definición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-56",
+      "Artículo 56. Ejes estratégicos de dinamización (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-25",
+      "Artículo 25. Promoción turística."
     ]
   ],
   "facilitadores": [
@@ -87207,6 +87555,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "favorecedora": [
@@ -88525,6 +88891,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la información clínica."
     ]
   ],
   "facilitarlos": [
@@ -88881,6 +89253,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-6",
       "Artículo 6. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
     ]
   ],
   "favorecerse": [
@@ -88937,6 +89315,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-31",
       "Artículo 31. Sector empresarial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "falsean": [
@@ -90069,6 +90453,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-118",
       "Artículo 118. Procedimiento de inclusión, cambio de cat"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "facultaran": [
@@ -91203,6 +91593,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios e instrumentos."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "facultando": [
@@ -91387,6 +91783,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-13",
       "Artículo 13. Actuaciones en el ámbito de las administra"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-74",
+      "Artículo 74. Imagen de las mujeres y hombres."
     ]
   ],
   "fallecieran": [
@@ -91887,6 +92289,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
     ]
   ],
   "farmacologicas": [
@@ -92249,6 +92657,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "falsificada": [
@@ -93909,6 +94329,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-54",
       "Artículo 54. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "farmacologos": [
@@ -94310,6 +94736,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
     ],
     [
       "BOE-A-2014-3560",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
@@ -95011,6 +95449,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-39",
       "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "fanatismos": [
@@ -95507,6 +95951,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-64",
       "Artículo 64. Seguimiento de las declaraciones de impact"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-37",
+      "Artículo 37. Derecho de información."
     ]
   ],
   "faltaron": [
@@ -96765,6 +97215,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-46",
       "Artículo 46. Campamentos de turismo o campings."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-39",
+      "Artículo 39. Directrices sobre la protección del oso pa"
     ]
   ],
   "facturable": [
@@ -97137,6 +97593,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "facilitandoseles": [
@@ -97335,6 +97809,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a las personas que puedan"
     ]
   ],
   "facultandola": [
@@ -97427,6 +97913,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-42",
       "Artículo 42. Movilidad."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-30",
+      "Artículo 30. Movilidad."
     ]
   ],
   "falconiformes": [
@@ -97479,6 +97971,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-29",
       "Artículo 29. Centro Memoria Democrática y Documentación"
+    ]
+  ],
+  "faunistica": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ]
 };

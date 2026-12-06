@@ -2063,6 +2063,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title6",
       "art-61",
       "Artículo 61. Actividades de tiempo libre."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
     ]
   ],
   "italia": [
@@ -3769,6 +3775,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-50",
       "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ites": [

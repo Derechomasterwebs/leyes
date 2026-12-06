@@ -1545,6 +1545,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de la violencia sobre la mujer."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-25",
+      "Artículo 25. Órganos competentes."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "psicologica": [
@@ -3707,6 +3725,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-19",
       "Artículo 19. Unidad de Intersexualidad y Transexualidad"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-34",
+      "Artículo 34. Servicio de atención psicológica inmediata"
     ]
   ],
   "psicologico": [
@@ -5337,6 +5367,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los se"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-21",
+      "Artículo 21. De la atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title5",
+      "art-31",
+      "Artículo 31. Graduación."
     ]
   ],
   "psiquicamente": [
@@ -5872,6 +5938,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
     ],
     [
       "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title2",
+      "art-9",
+      "Artículo 9. De las personas mediadoras."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -7451,6 +7535,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-64",
       "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
     ]
   ],
   "psicotecnicas": [
@@ -7657,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-94",
       "Artículo 94. Principios."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
     ]
   ],
   "ps40": [
@@ -8123,6 +8225,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-42",
       "Artículo 42. Derechos de las personas con discapacidad "
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-19",
+      "Artículo 19. Ámbito de la asistencia psicológica."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios de actuación."
     ]
   ],
   "psicofisica": [
@@ -8851,6 +8965,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-40",
+      "Artículo 40. Segunda actividad."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-42",
+      "Artículo 42. Puestos de segunda actividad."
     ]
   ],
   "psicofisicas": [
@@ -10079,6 +10205,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-54",
       "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-99",
+      "Artículo 99. Otros recursos de atención a la infancia y"
     ]
   ],
   "psicosocial": [
@@ -10969,6 +11101,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-134",
       "Artículo 134. Adición de una disposición adicional a la"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-15",
+      "Artículo 15. Prestaciones técnicas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "psicofisico": [
@@ -11145,6 +11289,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-33",
       "Artículo 33. Salud laboral."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-60",
+      "Artículo 60. Embarazo, maternidad y paternidad."
     ]
   ],
   "psicoactivas": [
@@ -12281,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-12",
       "Artículo 12. Composición y funciones de las unidades de"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title2",
+      "art-9",
+      "Artículo 9. De las personas mediadoras."
     ]
   ],
   "psicomotriz": [
@@ -12873,6 +13029,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title2",
+      "art-9",
+      "Artículo 9. De las personas mediadoras."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso."
     ]
   ],
   "psicofarmacos": [
@@ -13149,6 +13317,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-13",
       "Artículo 13. Atención sanitaria a personas transexuales"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "psiquiatria": [
@@ -13985,6 +14165,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-18",
+      "Artículo 18. Ámbito de la salud física."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito de la enseñanza."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito de la formación."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-24",
+      "Artículo 24. Función Pública."
     ]
   ],
   "psicologo": [

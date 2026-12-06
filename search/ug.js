@@ -261,6 +261,12 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-61",
+      "Artículo 61. Agricultura ecológica, producción integrad"
     ]
   ],
   "ugms": [
@@ -339,6 +345,44 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "ugp": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-48",
+      "Artículo 48. Definición de las unidades (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-49",
+      "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ]
 };

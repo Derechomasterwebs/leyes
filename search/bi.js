@@ -12313,6 +12313,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Marco político."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones de responsabilidad social de l"
     ]
   ],
   "bienestar": [
@@ -13871,6 +13877,252 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-93",
       "Artículo 93. Modificación de la Ley 4/1993."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de información."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-10",
+      "Artículo 10. Efectos de la integración en el Sistema Bi"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios rectores de la gestión de los m"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-12",
+      "Artículo 12. Gratuidad de los servicios bibliotecarios."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-15",
+      "Artículo 15. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y deberes de los usuarios de las "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-30",
+      "Artículo 30. Coordinación con otros centros."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title5",
+      "art-31",
+      "Artículo 31. Bibliotecas universitarias públicas."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title8",
+      "art-44",
+      "Artículo 44. Consejo Asesor de Bibliotecas."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-50",
+      "Artículo 50. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-51",
+      "Artículo 51. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-52",
+      "Artículo 52. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-53",
+      "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-28",
+      "Artículo 28. Efectos y condiciones de la integración en"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-30",
+      "Artículo 30. Recursos Humanos de la Red de Bibliotecas "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-51",
+      "Artículo 51. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-4",
+      "Artículo 4. Estructura del Sistema Bibliotecario Valenc"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la integración en el Sistema Bib"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de información."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-12",
+      "Artículo 12. Bibliotecas digitales."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-20",
+      "Artículo 20. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y obligaciones de los usuarios de"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-25",
+      "Artículo 25. Bibliotecas centrales de red urbana munici"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-26",
+      "Artículo 26. Bibliotecas públicas municipales."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-27",
+      "Artículo 27. Agencias de lectura pública municipales."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-28",
+      "Artículo 28. Servicios bibliotecarios móviles."
     ]
   ],
   "bibliografico": [
@@ -15435,6 +15687,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title5",
+      "art-31",
+      "Artículo 31. Bibliotecas universitarias públicas."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title7",
+      "art-41",
+      "Artículo 41. Declaración de fondos de interés nacional."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-35",
+      "Artículo 35. Funciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-49",
+      "Artículo 49. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición y estructura de la Red de Bibli"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-25",
+      "Artículo 25. Bibliotecas centrales de red urbana munici"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-34",
+      "Artículo 34. Red de Bibliotecas Especializadas y Centro"
     ]
   ],
   "biometricos": [
@@ -18959,6 +19265,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la información académica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "bibliotecaria": [
@@ -19333,6 +19657,108 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-27",
       "Artículo 27. Mapa de bibliotecas públicas de Galicia."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de información."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-10",
+      "Artículo 10. Efectos de la integración en el Sistema Bi"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y efectos de la integración de"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-23",
+      "Artículo 23. Mapa de la red de lectura pública de Euska"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-12",
+      "Artículo 12. Efectos de la integración en el Sistema de"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-14",
+      "Artículo 14. Deber de información."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligación de prestación de servicios bibl"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias de la Junta de Comunidades de"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-26",
+      "Artículo 26. Centros y servicios que integran la Red de"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-6",
+      "Artículo 6. Efectos de la integración en el Sistema Bib"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-7",
+      "Artículo 7. Deber de información."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-25",
+      "Artículo 25. Bibliotecas centrales de red urbana munici"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-28",
+      "Artículo 28. Servicios bibliotecarios móviles."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title3",
+      "art-41",
+      "Artículo 41. Funciones."
     ]
   ],
   "bibliotecarias": [
@@ -19449,6 +19875,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones del Consejo de Cooperación Biblio"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-10",
+      "Artículo 10. Otros servicios sociales y de interés gene"
     ]
   ],
   "bibliograficas": [
@@ -19709,6 +20153,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los ayuntamientos."
     ]
   ],
   "bibliotecarios": [
@@ -20491,6 +20959,126 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-36",
       "Artículo 36. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-5",
+      "Artículo 5. Convergencia de archivos, bibliotecas y mus"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-12",
+      "Artículo 12. Gratuidad de los servicios bibliotecarios."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y deberes de los usuarios de las "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-26",
+      "Artículo 26. Organización de la red de lectura pública "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-48",
+      "Artículo 48. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-51",
+      "Artículo 51. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-52",
+      "Artículo 52. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-9",
+      "Artículo 9. Definición."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-16",
+      "Artículo 16. Obligación de prestación de servicios bibl"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-17",
+      "Artículo 17. Mapa de Bibliotecas de Castilla-La Mancha."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-19",
+      "Artículo 19. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-20",
+      "Artículo 20. Competencias de las provincias."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias de la Junta de Comunidades de"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-25",
+      "Artículo 25. Definición y misión."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-31",
+      "Artículo 31. Financiación de la Red de Bibliotecas Públ"
     ]
   ],
   "bicentenario": [
@@ -21717,6 +22305,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-59",
+      "Artículo 59. Gestión de los residuos en instalaciones g"
     ]
   ],
   "biodegradable": [
@@ -24929,6 +25529,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de las y los deportistas."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-62",
+      "Artículo 62. Investigación biomédica."
     ]
   ],
   "bilingue": [
@@ -25299,6 +25905,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-18",
       "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a la información bibliográfica."
     ]
   ],
   "bienales": [
@@ -25749,6 +26361,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "biopsicosocial": [
@@ -25811,6 +26429,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones y composición."
     ]
   ],
   "biopsicosociales": [
@@ -26569,6 +27193,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-75",
+      "Artículo 75. Actividades deportivas de ciclismo (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "bianualmente": [
@@ -26789,6 +27425,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Consulta a los Comités de Ética Asistencia"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title6",
+      "art-77",
+      "Artículo 77. Observatorio Vasco de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-27",
+      "Artículo 27. Comité de Bioética de Aragón."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial"
     ]
   ],
   "bioliquido": [
@@ -27627,6 +28281,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-13",
       "Artículo 13. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-43",
+      "Artículo 43. Estiércoles y purines."
     ]
   ],
   "bifobico": [
@@ -27813,6 +28473,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-57",
       "Artículo 57. Bioindustrias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "bicicletas": [
@@ -29343,6 +30009,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-22",
+      "Artículo 22. Infraestructuras ferroviarias. Integración"
     ]
   ],
   "bibliometricos": [
@@ -29711,6 +30383,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a la información bibliográfica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y efectos de la integración de"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-34",
+      "Artículo 34. Depósito Bibliográfico de Euskadi."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-36",
+      "Artículo 36. Bienes sujetos a depósito bibliográfico de"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-25",
+      "Artículo 25. Bibliotecas centrales de red urbana munici"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-30",
+      "Artículo 30. Obligaciones de la Generalitat."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-33",
+      "Artículo 33. Bibliotecas de los centros públicos de ens"
     ]
   ],
   "bibliometria": [
@@ -29929,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-32",
       "Artículo 32. Plan de Prevención de la Corrupción."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-19",
+      "Artículo 19. Tutela de los consejos reguladores."
     ]
   ],
   "bizkaia": [
@@ -30135,6 +30873,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de la caza."
     ]
   ],
   "biologos": [
@@ -31125,6 +31869,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-4",
       "Artículo 4. Objetivos y funciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-31",
+      "Artículo 31. Infraestructuras de telecomunicaciones (B)"
     ]
   ],
   "biocontencion": [
@@ -31583,6 +32333,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-33",
       "Artículo 33. Área industrial avanzada."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "biosimilar": [
@@ -33817,6 +34579,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
     ]
   ],
   "biotransformacion": [
@@ -35173,6 +35941,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "biografica": [
@@ -35581,6 +36355,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-27",
       "Artículo 27. Lenguas oficiales en los procesos de forma"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "biosicosocial": [
@@ -36215,6 +36995,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "biodepuracion": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
+    ]
+  ],
+  "biblioteconomicos": [
+    [
+      "BOE-A-2011-6876",
+      "title3",
+      "art-41",
+      "Artículo 41. Funciones."
+    ]
+  ],
+  "bidegorris": [
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ]
 };

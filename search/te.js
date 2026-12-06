@@ -41255,6 +41255,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-32",
       "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-48",
+      "Artículo 48. Régimen general."
     ]
   ],
   "telematico": [
@@ -42741,6 +42747,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Programas."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-50",
+      "Artículo 50. Prestación por profesionales y empresas tu"
     ]
   ],
   "teoricas": [
@@ -47467,6 +47479,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "tenido": [
@@ -57909,6 +57927,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-64",
+      "Artículo 64. Concepto y contenido."
     ]
   ],
   "tecnologicos": [
@@ -69095,6 +69119,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso a las tecnologías de la comunicación"
     ]
   ],
   "tenerse": [
@@ -70907,6 +70937,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización de tecnologías informáticas y "
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-16",
+      "Artículo 16. Aportaciones documentales."
     ]
   ],
   "telematicamente": [
@@ -80063,6 +80111,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-78",
       "Artículo 78. Restaurantes."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "telecomunicacion": [
@@ -81227,6 +81281,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores del Sistema Público de "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia del Gobierno de Canarias y prin"
     ]
   ],
   "telegraficos": [
@@ -87615,6 +87675,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-20",
+      "Artículo 20. Estrategias de las medidas de sensibilizac"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficina de Atención a la Víctima del Delit"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas usuarias."
     ]
   ],
   "teleasistencia": [
@@ -87953,6 +88031,42 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-72",
       "Artículo 72. Accesibilidad en el acceso y utilización d"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-17",
+      "Artículo 17. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-27",
+      "Artículo 27. Organización y estructura del Sistema Vasc"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-40",
+      "Artículo 40. Del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-42",
+      "Artículo 42. De los ayuntamientos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-10",
+      "Artículo 10. Otros servicios sociales y de interés gene"
     ]
   ],
   "teatros": [
@@ -91679,6 +91793,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-14",
       "Artículo 14. Personal."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas para eliminar desigualdades y prom"
     ]
   ],
   "termalismo": [
@@ -92385,6 +92505,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Sanciones a deportistas."
+    ],
+    [
+      "BOE-A-2011-4885",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundaciones del sector pú"
     ]
   ],
   "templo": [
@@ -94217,6 +94343,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-16",
       "Artículo 16. Medidas de las empresas y otras organizaci"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-78",
+      "Artículo 78. Trabajo temporero."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-80",
+      "Artículo 80. Riesgos laborales."
     ]
   ],
   "tenida": [
@@ -96361,6 +96499,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
     ]
   ],
   "ternas": [
@@ -96653,6 +96803,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-17",
+      "Artículo 17. Mapa de Bibliotecas de Castilla-La Mancha."
     ]
   ],
   "terna": [
@@ -103069,6 +103225,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-29",
       "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title1",
+      "articulo-unico-aprobacion-de-las-directrices-de-ordenacion-d",
+      "Artículo único. Aprobación de las Directrices de Ordena"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
     ]
   ],
   "tensiones": [
@@ -104101,6 +104269,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-21",
       "Artículo 21. Constitución de depósitos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title9",
+      "art-93",
+      "Artículo 93. Comisión de Política Agraria, Alimentaria "
     ]
   ],
   "tenian": [
@@ -104709,6 +104883,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-89",
       "Artículo 89. Reestructuración del patrimonio empresaria"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-92",
+      "Artículo 92. Supuestos de reposición."
     ]
   ],
   "tenderse": [
@@ -107217,6 +107397,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-15",
       "Artículo 15. Teléfono de emergencias 1-1-2."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención telefónica y de emergencia."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "temeraria": [
@@ -107441,6 +107633,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-40",
       "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "terapeutica": [
@@ -108861,6 +109059,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ],
   "terraplenes": [
@@ -108983,6 +109193,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "tendidos": [
@@ -109297,6 +109525,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "tendria": [
@@ -109941,6 +110175,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-35",
       "Artículo 35. Procedimiento de evaluación de impacto amb"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre la persona representante designada e"
     ]
   ],
   "tensionado": [
@@ -112633,6 +112879,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "temer": [
@@ -112779,6 +113031,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines generales, objetivos y ámbito de actu"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-48",
+      "Artículo 48. Conceptos generales."
     ]
   ],
   "testimoniarlos": [
@@ -115629,6 +115887,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-136",
       "Artículo 136. Sociedades Tenedoras de Participaciones E"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "telemedida": [
@@ -116665,6 +116929,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
     ]
   ],
   "teleformacion": [
@@ -119619,6 +119889,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "articulo-unico-modificacion-del-texto-refundido-de-la-ley-ge",
       "Artículo único. Modificación del texto refundido de la "
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
     ]
   ],
   "temprano": [
@@ -119989,6 +120265,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. Contenido del Plan Director de Promoción I"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-14",
+      "Artículo 14. Inventario y simplificación de procedimien"
     ]
   ],
   "textuales": [
@@ -121691,6 +121973,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-35",
       "Artículo 35. Funciones del Tesorero o de la Tesorera."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-8",
+      "Artículo 8. Acta de constitución."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-9",
+      "Artículo 9. Estatutos."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-15",
+      "Artículo 15. Órganos necesarios de las asociaciones."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-16",
+      "Artículo 16. Asamblea General."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title11",
+      "art-39",
+      "Artículo 39. Inscripciones registrales."
     ]
   ],
   "tentativas": [
@@ -122059,6 +122371,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-114",
       "Artículo 114. Modificación del artículo 96 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-89",
+      "Artículo 89. Infracciones leves."
     ]
   ],
   "teniendola": [
@@ -123169,6 +123487,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-31",
       "Artículo 31. Defensa y asistencia jurídica."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-37",
+      "Artículo 37. Defensa jurídica y asistencia jurídica."
     ]
   ],
   "templos": [
@@ -125707,6 +126031,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-64",
       "Artículo 64. Centros Mujer."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto de apoyo familiar."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-8",
+      "Artículo 8. Acceso."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "terremoto": [
@@ -126667,6 +127021,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas específicas de apoyo a las familia"
     ]
   ],
   "tenadas": [
@@ -127191,6 +127551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes."
     ]
   ],
   "telecopia": [
@@ -127865,6 +128231,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-20",
+      "Artículo 20. Municipios y Zonas Singulares."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-23",
+      "Artículo 23. Diversificación de la oferta turística."
     ]
   ],
   "termicamente": [
@@ -128035,6 +128413,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title34",
       "art-573",
       "Artículo 573."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "televisiones": [
@@ -128085,6 +128469,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-24",
       "Artículo 24. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "tender": [
@@ -128273,6 +128663,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-33",
       "Artículo 33. Principios generales de prestación de los "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
     ]
   ],
   "temporeros": [
@@ -128349,6 +128745,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a sectores agrarios en virtud del R"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-57",
+      "Artículo 57. Clasificación territorial."
     ]
   ],
   "teosoficas": [
@@ -128571,6 +128973,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-57",
+      "Artículo 57. Clasificación territorial."
     ]
   ],
   "terraza": [
@@ -129801,6 +130209,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "terrario": [
@@ -130449,6 +130869,96 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las funciones de Consejo Profe"
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración regional."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
     ]
   ],
   "tensores": [
@@ -130887,6 +131397,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-79",
+      "Artículo 79. Transferencias a los Territorios Histórico"
     ]
   ],
   "telepeaje": [
@@ -131755,6 +132271,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title14",
       "art-77",
       "Artículo 77. De la Comisión Permanente."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
     ]
   ],
   "tenora": [
@@ -134165,6 +134687,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Integración del derecho a la igualdad de t"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ],
   "terneras": [
@@ -134623,6 +135151,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-154",
       "Artículo 154. Eficacia temporal y caducidad de la licen"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title10",
+      "art-130",
+      "Artículo 130. Asunción de nuevas competencias."
     ]
   ],
   "testimoniarlo": [
@@ -135073,6 +135607,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-67",
       "Artículo 67. La salud laboral."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-78",
+      "Artículo 78. Trabajo temporero."
     ]
   ],
   "teaser": [
@@ -135591,6 +136131,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
     ]
   ],
   "temporeras": [
@@ -135989,6 +136541,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "tetrax": [
@@ -136085,6 +136643,20 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-60",
       "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ]
+  ],
+  "telecentros": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-15",
+      "Artículo 15. Equipamientos culturales y deportivos (B)."
     ]
   ]
 };

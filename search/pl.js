@@ -21151,6 +21151,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-3",
       "Artículo 3. Sectores de interés concurrente."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title2",
+      "art-10",
+      "Artículo 10. Consejo Asesor de la Mediación Familiar."
     ]
   ],
   "planteados": [
@@ -21705,6 +21711,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-68",
+      "Artículo 68. Planes sectoriales de investigación, desar"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-85",
+      "Artículo 85. Objetivo y actuaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-9",
+      "Artículo 9. Acceso a las tecnologías de la comunicación"
     ]
   ],
   "plantearse": [
@@ -24315,6 +24339,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8-bis",
       "Artículo 8 bis."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la mediación familiar."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-30",
+      "Artículo 30. Movilidad."
     ]
   ],
   "pluralidad": [
@@ -27343,6 +27379,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title2",
+      "art-10",
+      "Artículo 10. El Instituto de la Mujer de Extremadura."
     ]
   ],
   "plenaria": [
@@ -28173,6 +28215,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Constitución de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejeros elegidos por las corporaciones "
     ]
   ],
   "plenas": [
@@ -28787,6 +28835,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "articulo-decimosexto",
       "Artículo decimosexto."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-40",
+      "Artículo 40. Naturaleza."
     ]
   ],
   "pluralismo": [
@@ -29647,6 +29707,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-42",
+      "Artículo 42. Asociaciones de utilidad pública."
     ]
   ],
   "plen": [
@@ -34429,6 +34501,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "platino": [
@@ -35105,6 +35189,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-66",
       "Artículo 66. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
     ]
   ],
   "plasticos": [
@@ -43215,6 +43305,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pluripatologias": [
@@ -44921,6 +45023,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-45",
       "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto."
     ]
   ],
   "plano": [
@@ -46269,6 +46377,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-27",
       "Artículo 27. Mapa de bibliotecas públicas de Galicia."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-3",
+      "Artículo 3. Distribución competencial."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-15",
+      "Artículo 15. Competencia de la Comunidad Autónoma de Ca"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-37",
+      "Artículo 37. Reunión inicial e información."
     ]
   ],
   "plenario": [
@@ -46979,6 +47105,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-46",
       "Artículo 46. Organización."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-20",
+      "Artículo 20. Municipios y Zonas Singulares."
     ]
   ],
   "plural": [
@@ -48625,6 +48757,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Plurianualidad."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title2",
+      "art-5",
+      "Artículo 5. Principio de plurianualidad."
     ]
   ],
   "plagas": [
@@ -49793,6 +49931,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-14",
       "Artículo 14. Criterios de planificación y ordenación te"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-68",
+      "Artículo 68. Formalización de los conciertos."
     ]
   ],
   "planificadas": [
@@ -51335,6 +51479,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-67",
       "Artículo 67. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title9",
+      "art-100",
+      "Artículo 100. Complementariedad con la normativa sector"
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino."
     ]
   ],
   "planificador": [
@@ -53895,6 +54057,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-45",
+      "Artículo 45. De la producción forestal."
     ]
   ],
   "plurinacionales": [
@@ -54079,6 +54247,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-81",
       "Artículo 81. Objetivos de la política pública autonómic"
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente ley."
     ]
   ],
   "plurilingues": [
@@ -54613,6 +54787,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Eficiencia en la asignación y utilización d"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de eficiencia en la asignación y "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "plantada": [
@@ -55433,6 +55619,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-32",
       "Artículo 32. Consejo Asesor de Investigación y Desarrol"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "planificados": [
@@ -55705,6 +55909,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en materia de recursos humanos de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-27",
+      "Artículo 27. Depuración de aguas residuales (B)."
     ]
   ],
   "pleamar": [
@@ -57871,6 +58081,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Planes de seguridad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-5",
+      "Artículo 5. Concepto y ámbito."
     ]
   ],
   "plasencia": [
@@ -57997,6 +58213,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Unidad de convivencia. Criterios y reglas "
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y fines de actuación."
     ]
   ],
   "pluma": [
@@ -58131,6 +58353,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "planifique": [
@@ -58537,6 +58771,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-273",
       "Artículo 273. Organismos de intermediación en adopción "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-97",
+      "Artículo 97. De las entidades que realicen funciones de"
     ]
   ],
   "plastificado": [
@@ -59885,6 +60125,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios rectores de la gestión de los m"
     ]
   ],
   "planificadoras": [
@@ -59911,6 +60157,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-57",
       "Artículo 57. Finalidad."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-15",
+      "Artículo 15. Zonas de caza controlada."
     ]
   ],
   "plurifamiliares": [
@@ -60493,6 +60745,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-27",
+      "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-67",
+      "Artículo 67. Planeamiento urbanístico y vivienda."
     ]
   ],
   "plantearen": [
@@ -62593,6 +62857,28 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "pluridimensional": [
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-5",
+      "Artículo 5. Coordinación interinstitucional y cooperaci"
+    ]
+  ],
+  "platercar": [
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan Territorial de Protección Civil de La"
     ]
   ]
 };

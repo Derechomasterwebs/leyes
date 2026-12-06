@@ -15797,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-70",
       "Artículo 70. Funciones."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las funciones de Consejo Profe"
     ]
   ],
   "tipificacion": [
@@ -17067,6 +17073,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-42",
       "Artículo 42. Deberes básicos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-67",
+      "Artículo 67. Alojamientos de turismo rural."
     ]
   ],
   "tipificar": [
@@ -17429,6 +17441,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-79",
       "Artículo 79. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title5",
+      "art-31",
+      "Artículo 31. Graduación."
     ]
   ],
   "tir": [
@@ -18761,6 +18779,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-63",
+      "Artículo 63. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-64",
+      "Artículo 64. Zonas de acampada de titularidad pública."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras modalidades de acampada."
     ]
   ],
   "tiendan": [
@@ -19537,6 +19573,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title8",
       "art-43",
       "Artículo 43. Destino del tributo."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-13",
+      "Artículo 13. Mejora de la regulación."
     ]
   ],
   "ticu": [
@@ -27143,6 +27185,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-41",
       "Artículo 41. Creación."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones y composición."
     ]
   ],
   "tintas": [
@@ -28825,6 +28873,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "tipologicas": [
@@ -29645,6 +29705,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-45",
+      "Artículo 45. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-43",
+      "Artículo 43. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title4",
+      "art-42",
+      "Artículo 42. Disposiciones generales."
     ]
   ],
   "titularidades": [
@@ -30301,6 +30391,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-15",
       "Artículo 15. Contratos de obras en inmuebles de natural"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-17",
+      "Artículo 17. Promoción de la permuta de suelos agrarios"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "tireostatico": [
@@ -31351,6 +31453,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-20",
       "Artículo 20. Armamento."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-49",
+      "Artículo 49. Señalización de batidas, líneas de tiro y "
     ]
   ],
   "titeres": [
@@ -32011,6 +32125,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-153",
       "Artículo 153. Faltas graves."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title5",
+      "art-28",
+      "Artículo 28. Infracciones y sanciones."
     ]
   ],
   "tipograficamente": [
@@ -32159,6 +32279,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
     ]
   ],
   "tintura": [
@@ -32399,6 +32525,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-57",
       "Artículo 57. Objetivos."
+    ],
+    [
+      "BOE-A-2011-5718",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la evaluación."
     ]
   ],
   "tiva": [
@@ -32803,6 +32935,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-146",
       "Artículo 146. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
     ]
   ],
   "tiflotecnico": [
@@ -32865,6 +33003,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "tiem": [
@@ -33541,6 +33685,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-30",
+      "Artículo 30. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -34113,6 +34263,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-39",
       "Artículo 39. Régimen disciplinario del personal funcion"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 3/2007, de "
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-50",
+      "Artículo 50. Régimen disciplinario."
     ]
   ],
   "tire": [

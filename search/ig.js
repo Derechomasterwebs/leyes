@@ -4047,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-8",
       "Artículo 8. Otros sujetos obligados."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de inclusión."
     ]
   ],
   "iguale": [
@@ -4669,6 +4675,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-16",
       "Artículo 16. Régimen penitenciario."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores fundamentales y principios inspirad"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-27",
+      "Artículo 27. Lenguaje e imagen no sexista."
     ]
   ],
   "iglesia": [
@@ -6253,6 +6277,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-74",
+      "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
     ]
   ],
   "igc": [
@@ -7407,6 +7443,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Contratación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-30",
+      "Artículo 30. Contratación pública."
     ]
   ],
   "igd": [
@@ -8241,6 +8283,102 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-10",
+      "Artículo 10. Titularidad, uso y gestión de los nombres "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-12",
+      "Artículo 12. Naturaleza, régimen jurídico y ámbito de c"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión de más de una denominación de cali"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-21",
+      "Artículo 21. Organismos de evaluación de la conformidad"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-24",
+      "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-26",
+      "Artículo 26. Controles oficiales."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección del organismo independiente de co"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-37",
+      "Artículo 37. Control subsidiario."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-46",
+      "Artículo 46. Sanciones."
     ]
   ],
   "igualase": [
@@ -8625,6 +8763,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-127",
       "Artículo 127. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "igic": [
@@ -9315,6 +9459,136 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "igbe": [
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-10",
+      "Artículo 10. Titularidad, uso y gestión de los nombres "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-12",
+      "Artículo 12. Naturaleza, régimen jurídico y ámbito de c"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-17",
+      "Artículo 17. Gestión de más de una denominación de cali"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-21",
+      "Artículo 21. Organismos de evaluación de la conformidad"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-24",
+      "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-26",
+      "Artículo 26. Controles oficiales."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-35",
+      "Artículo 35. Elección del organismo independiente de co"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-46",
+      "Artículo 46. Sanciones."
+    ]
+  ],
+  "igpva": [
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-26",
+      "Artículo 26. Controles oficiales."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de las denominaciones de origen pr"
     ]
   ]
 };

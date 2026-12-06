@@ -13319,6 +13319,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-37",
       "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
     ]
   ],
   "salido": [
@@ -13741,6 +13747,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-23",
       "Artículo 23. Testamento en peligro de muerte o «hilburu"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
     ]
   ],
   "salvaguardar": [
@@ -20743,6 +20761,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-34",
+      "Artículo 34. Movimiento de los animales."
     ]
   ],
   "sacrificio": [
@@ -25203,6 +25227,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-3",
+      "Artículo 3. Piezas de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "sanitaria": [
@@ -32643,6 +32679,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-66",
       "Artículo 66. Obligaciones de las personas administradas"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-94",
+      "Artículo 94. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-71",
+      "Artículo 71. Responsabilidad penal."
     ]
   ],
   "satisfaga": [
@@ -39067,6 +39115,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-58",
       "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-22",
+      "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -39789,6 +39855,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Clasificación de las variedades de vid y co"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-50",
+      "Artículo 50. La identificación de los productos agrario"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-34",
+      "Artículo 34. Medios de caza."
     ]
   ],
   "sancionaran": [
@@ -41945,6 +42023,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-20",
       "Artículo 20. Condiciones y requisitos generales."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-13",
+      "Artículo 13. Obligaciones de la persona mediadora."
     ]
   ],
   "sanitario": [
@@ -45239,6 +45323,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "saldos": [
@@ -47725,6 +47815,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Causas de extinción de los contratos."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-111",
+      "Artículo 111. Fases de ejecución."
     ]
   ],
   "satisface": [
@@ -50133,6 +50229,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Competencia para la realización de los con"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-4885",
+      "title1",
+      "art-2",
+      "Artículo 2. Régimen jurídico de las fundaciones pública"
     ]
   ],
   "sanatorios": [
@@ -50407,6 +50521,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho a la enseñanza y a la igualdad de o"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-38",
+      "Artículo 38. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-54",
+      "Artículo 54. Constitución y acuerdos."
     ]
   ],
   "salgan": [
@@ -50931,6 +51057,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "sake": [
@@ -51773,6 +51905,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-71",
+      "Artículo 71. Modalidades."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-72",
+      "Artículo 72. Definiciones."
     ]
   ],
   "sabia": [
@@ -53987,6 +54131,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-177",
       "Artículo 177. Adición de un anexo a la Ley 4/1998."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ],
   "salvoconductos": [
@@ -56221,6 +56371,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-51",
       "Artículo 51. Vacaciones."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-26",
+      "Artículo 26. Modificación del complemento de atención c"
     ]
   ],
   "sancione": [
@@ -59939,6 +60095,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-29",
       "Artículo 29. Sanciones por dolo o negligencia."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-95",
+      "Artículo 95. Responsables de las infracciones."
     ]
   ],
   "saneen": [
@@ -62819,6 +62981,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title14",
       "art-195",
       "Artículo 195. Criterios de graduación y régimen de las "
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-105",
+      "Artículo 105. Infracciones y sanciones en materia agrar"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-108",
+      "Artículo 108. Graduación de las sanciones en materia al"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-48",
+      "Artículo 48. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección frente al acoso sexual y al aco"
     ]
   ],
   "sad": [
@@ -62957,6 +63143,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-150",
       "Artículo 150. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes."
     ]
   ],
   "satisfactorios": [
@@ -63427,6 +63625,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "saturacion": [
@@ -64249,6 +64465,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Reconocimiento de la universidad."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "santidad": [
@@ -64479,6 +64701,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-66",
+      "Artículo 66. De la guarda rogada."
     ]
   ],
   "salvamentos": [
@@ -64751,6 +64979,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Base imponible."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial del Texto Refundido de"
     ]
   ],
   "sacas": [
@@ -65069,6 +65309,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "sabor": [
@@ -66215,6 +66467,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "salvaguardas": [
@@ -67499,6 +67757,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-39",
       "Artículo 39. Educación para la salud."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-36",
+      "Artículo 36. Productos para la alimentación animal."
     ]
   ],
   "sanas": [
@@ -67835,6 +68099,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-69",
       "Artículo 69. Responsabilidad por daños producidos por e"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-35",
+      "Artículo 35. Finalidades de la mediación familiar."
     ]
   ],
   "salvando": [
@@ -67981,6 +68251,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen aplicable a las actuaciones de tra"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-55",
+      "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "sanitariamente": [
@@ -69523,6 +69811,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-22",
       "Artículo 22. Estructura organizativa y funcional."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-22",
+      "Artículo 22. Escalas y categorías."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-23",
+      "Artículo 23. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-27",
+      "Artículo 27. Sistemas de acceso a los puestos de las di"
     ]
   ],
   "sat": [
@@ -70177,6 +70483,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-39",
       "Artículo 39. Intrusismo profesional."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Publicidad y comercialización de activ"
     ]
   ],
   "sarias": [
@@ -70489,6 +70801,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-43",
+      "Artículo 43. Valoración."
     ]
   ],
   "safety": [
@@ -71237,6 +71555,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-109",
       "Artículo 109. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "salamanca": [
@@ -72555,6 +72879,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-15",
       "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-20",
+      "Artículo 20. Recursos."
     ]
   ],
   "sant": [
@@ -73791,6 +74121,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificación del artículo 20 de la Ley 9/19"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "salmo": [
@@ -74447,6 +74789,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "salarlo": [
@@ -79893,6 +80247,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-23",
       "Artículo 23. Cuantía y ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "saldados": [
@@ -80613,6 +80979,42 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
     ]
   ],
   "santiurde": [
@@ -80651,6 +81053,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial y capitalidad."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "salit": [
@@ -81241,6 +81649,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "sacaderas": [
@@ -82283,6 +82697,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "saludde": [
@@ -82523,6 +82961,110 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-18",
       "Artículo 18. Personal."
+    ]
+  ],
+  "sabero": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ]
+  ],
+  "sajambre": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-49",
+      "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "sahechores": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "saliamica": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ]
 };

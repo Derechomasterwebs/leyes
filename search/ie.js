@@ -469,6 +469,18 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-33",
+      "Artículo 33. Control de las denominaciones de origen pr"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de las ETG, de la indicación produ"
     ]
   ],
   "iet": [
@@ -1055,6 +1067,14 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ]
+  ],
+  "ieso": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices para la mejora de equipamiento"
     ]
   ]
 };

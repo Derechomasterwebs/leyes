@@ -43,6 +43,12 @@ window.BOE_SEARCH_SHARDS["sv"] = {
       "title2",
       "art-18",
       "Artículo 18. Implantación de un sistema de valoración d"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas usuarias."
     ]
   ],
   "svhc": [

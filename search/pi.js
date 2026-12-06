@@ -3711,6 +3711,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-12",
       "Artículo 12. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-48",
+      "Artículo 48. Causas de cese."
     ]
   ],
   "pierdan": [
@@ -4953,6 +4959,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "pisos": [
@@ -5597,6 +5609,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-56",
+      "Artículo 56. Fórmulas de colaboración financiera entre "
     ]
   ],
   "pignoraticios": [
@@ -7039,6 +7057,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios rectores."
     ]
   ],
   "pinacotecas": [
@@ -8469,6 +8493,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "pirateria": [
@@ -10291,6 +10321,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "piedra": [
@@ -10473,6 +10509,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-32",
       "Artículo 32. Mandatos de enajenación y desinversión."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "piezometros": [
@@ -10936,6 +10984,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2012-9063",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
+    ],
+    [
+      "BOE-A-2011-12506",
       "title6",
       "art-19",
       "Artículo 19. Instrumentación del principio de transpare"
@@ -14973,6 +15027,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Electores."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
     ]
   ],
   "pidiera": [
@@ -15771,6 +15831,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "pii": [
@@ -16211,6 +16277,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "pipa": [
@@ -17595,6 +17667,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación del artículo 6 de la Ley 9/199"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-47",
+      "Artículo 47. Incendios."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-48",
+      "Artículo 48. Pistas forestales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-99",
+      "Artículo 99. Régimen de autorizaciones y licencias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "pignorado": [
@@ -21137,6 +21239,84 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "piezometrico": [
@@ -21779,6 +21959,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "piezometrica": [
@@ -22293,6 +22479,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-4",
+      "Artículo 4. Dignidad."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación parcial de la Ley 3/2007, de "
     ]
   ],
   "pistolas": [
@@ -22785,6 +22983,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-9",
       "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "piraguista": [
@@ -23323,6 +23527,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, fines y actividades de las Caja"
     ]
   ],
   "pignorada": [
@@ -24551,6 +24761,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-2",
       "Artículo 2. Medidas de continuidad respecto de la habil"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "pistacia": [
@@ -25053,6 +25287,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5-ter",
       "Artículo 5 ter. Métodos de producción tradicionales."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-5",
+      "Artículo 5. Expedición de anillas y títulos de propieda"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
     ]
   ],
   "pierna": [
@@ -25841,6 +26099,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "piera": [
@@ -26111,6 +26375,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "pintar": [
@@ -26983,6 +27271,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pintos": [
@@ -26991,6 +27285,34 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "piedrasluengas": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ]
+  ],
+  "piedemonte": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-48",
+      "Artículo 48. Definición de las unidades (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ]
 };

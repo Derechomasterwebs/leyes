@@ -975,6 +975,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title4",
       "art-32",
       "Artículo 32. Fines, funciones y ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones en materia alimentaria."
     ]
   ],
   "uve": [
@@ -1039,6 +1045,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "uvvis": [

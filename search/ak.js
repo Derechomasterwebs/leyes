@@ -35,6 +35,12 @@ window.BOE_SEARCH_SHARDS["ak"] = {
       "title3",
       "art-16",
       "Artículo 16. Red Vasca de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title9",
+      "art-93",
+      "Artículo 93. Comisión de Política Agraria, Alimentaria "
     ]
   ],
   "akita": [

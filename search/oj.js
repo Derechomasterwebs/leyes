@@ -373,6 +373,24 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "ojeador": [
@@ -449,6 +467,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-33",
       "Artículo 33. Excepción a la exigencia de licencia de ca"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "ojrm": [
@@ -465,6 +489,34 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de los medios de difusión."
+    ]
+  ],
+  "ojeda": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ]
+  ],
+  "ojeadoras": [
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-34",
+      "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ]
 };

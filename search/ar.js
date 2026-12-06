@@ -13771,6 +13771,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-21",
       "Artículo 21. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-23",
+      "Artículo 23. Cartera de Prestaciones y Servicios del Si"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-30",
+      "Artículo 30. Consejo Vasco de Familia."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-8",
+      "Artículo 8. Servicio de transporte público (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-55",
+      "Artículo 55. Bases para el desarrollo económico del ámb"
     ]
   ],
   "articule": [
@@ -15903,6 +15933,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-11",
       "Artículo 11. Trabajos agrícolas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-38",
+      "Artículo 38. Directrices para la gestión de la biodiver"
     ]
   ],
   "area": [
@@ -17937,6 +17979,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Información en materia de retribuciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-5",
+      "Artículo 5. El Sistema Vasco de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan sectorial de sensibilización, protecci"
     ]
   ],
   "articularan": [
@@ -21781,6 +21835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-24",
       "Artículo 24. Órgano responsable de la gestión de los ex"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-11",
+      "Artículo 11. Utilización de medios electrónicos por órg"
     ]
   ],
   "artistas": [
@@ -27353,6 +27413,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Estructura básica del Plan gallego de inve"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-73",
+      "Artículo 73. Apoyo público a la iniciativa social sin á"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
     ]
   ],
   "aras": [
@@ -36647,6 +36725,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-135",
       "Artículo 135. Fomento y promoción de la calidad agroali"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-23",
+      "Artículo 23. Métodos de producción."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-58",
+      "Artículo 58. Distintivos de calidad y origen."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y fomento de la calidad."
     ]
   ],
   "archiveros": [
@@ -38111,6 +38213,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. El contrato-programa."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-18",
+      "Artículo 18. Servicios."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo global: la calidad de vida (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-18",
+      "Artículo 18. Organización de la colombofilia en Canaria"
     ]
   ],
   "aranceles": [
@@ -38617,6 +38743,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-89",
       "Artículo 89. Reestructuración del patrimonio empresaria"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-32",
+      "Artículo 32. Aplicación del régimen fiscal del patrimon"
     ]
   ],
   "arbitrarse": [
@@ -39281,6 +39413,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-44",
       "Artículo 44. Derecho a becas y créditos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title6",
+      "art-81",
+      "Artículo 81. Símbolo distintivo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-54",
+      "Artículo 54. Declaración de la situación de desamparo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-56",
+      "Artículo 56. Principios de intervención mínima y propor"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title5",
+      "art-44",
+      "Artículo 44. Escolarización inmediata de hijos de vícti"
     ]
   ],
   "armonizadas": [
@@ -40653,6 +40809,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-14",
       "Artículo 14. Régimen de funcionamiento del Consejo de A"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos del paciente."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-21",
+      "Artículo 21. Garantía de los derechos de las personas a"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-41",
+      "Artículo 41. Plan de Seguridad Personal."
     ]
   ],
   "armonizada": [
@@ -44691,6 +44865,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-45",
+      "Artículo 45. Cooperación y coordinación entre el Sistem"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-23",
+      "Artículo 23. Ámbito del empleo."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación obligatoria y minoría de edad."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-10",
+      "Artículo 10. Archivo electrónico."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-50",
+      "Artículo 50. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-35",
+      "Articulo 35. Puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-10",
+      "Artículo 10. Control e inspección."
     ]
   ],
   "arquitectura": [
@@ -47361,6 +47583,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-21",
+      "Artículo 21. Número de miembros y sectores representado"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-28",
+      "Artículo 28. Consejeros elegidos en representación de e"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "arte": [
@@ -48739,6 +48997,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-63",
       "Artículo 63. Posadas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo global: la calidad de vida (P)."
     ]
   ],
   "arruina": [
@@ -51293,6 +51557,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-11",
       "Artículo 11. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-15729",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el acceso."
     ]
   ],
   "arrendamientos": [
@@ -59649,6 +59919,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-38",
       "Artículo 38. Protección del patrimonio natural y cultur"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-16",
+      "Artículo 16. Protección de los recursos turísticos."
     ]
   ],
   "arco": [
@@ -59753,6 +60029,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-46",
       "Artículo 46. De las zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-42",
+      "Artículo 42. Cetrería y caza con arco."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "arbitren": [
@@ -59815,6 +60103,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-32",
       "Artículo 32. Medidas de actuación desarrolladas con las"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y efectos de la integración de"
     ]
   ],
   "articulo138": [
@@ -62519,6 +62813,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-17",
       "Artículo 17. Ayudas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-23",
+      "Artículo 23. Métodos de producción."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-56",
+      "Artículo 56. La autorización sanitaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
     ]
   ],
   "artesanas": [
@@ -69917,6 +70235,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-31",
       "Artículo 31. Docencia y formación continuada."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-59",
+      "Artículo 59. Delegación en alianzas de Cajas de Ahorros"
     ]
   ],
   "armonico": [
@@ -71129,6 +71453,60 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-38",
+      "Artículo 38. Directrices para la gestión de la biodiver"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los terrenos a efectos de"
     ]
   ],
   "arrastren": [
@@ -71805,6 +72183,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
     ]
   ],
   "arborea": [
@@ -71987,6 +72371,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Cambio de uso forestal y modificaciones de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "arbustiva": [
@@ -72181,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-25",
       "Artículo 25. Licencia urbanística."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "armada": [
@@ -75747,6 +76143,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "arboladas": [
@@ -75851,6 +76253,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-51",
       "Artículo 51. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "arqueologicas": [
@@ -82567,6 +82987,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-64",
+      "Artículo 64. Un modelo de turismo sostenible (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "armonica": [
@@ -82743,6 +83175,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Plan sectorial de infraestructuras de tele"
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Internaci"
     ]
   ],
   "archivandose": [
@@ -83137,6 +83575,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Instrumentos de ordenación del territorio."
+    ],
+    [
+      "BOE-A-2011-15729",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el acceso."
     ]
   ],
   "arqueologicos": [
@@ -84665,6 +85109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-10",
       "Artículo 10. Deber general de colaboración."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-34",
+      "Artículo 34. Principios para la planificación de los se"
     ]
   ],
   "articuladas": [
@@ -84841,6 +85291,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-48",
       "Artículo 48. Jubilación forzosa del personal estatutari"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "arqueologica": [
@@ -86091,6 +86547,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-82",
       "Artículo 82. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-10",
+      "Artículo 10. Archivo electrónico."
     ]
   ],
   "artis": [
@@ -86177,6 +86639,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-21",
       "Artículo 21. Garantía de cumplimiento de las instruccio"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "articulados": [
@@ -86395,6 +86863,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-25",
+      "Artículo 25. Objetivos básicos."
     ]
   ],
   "articulandose": [
@@ -87173,6 +87647,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-54",
+      "Artículo 54. Carácter de las dotaciones y recursos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "arrendar": [
@@ -87727,6 +88219,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "arrendando": [
@@ -90385,6 +90883,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "archivistas": [
@@ -91179,6 +91683,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Consumo de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "armazon": [
@@ -92757,6 +93267,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-15",
       "Artículo 15. Ámbito."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
     ]
   ],
   "arrumbadores": [
@@ -95449,6 +95965,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-39",
       "Artículo 39. Exenciones y reducciones de precios públic"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos de violencia."
     ]
   ],
   "articulo102": [
@@ -96279,6 +96813,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "arbitrarias": [
@@ -97169,6 +97709,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46. Los archivos de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "arias": [
@@ -98605,6 +99151,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
     ]
   ],
   "arriar": [
@@ -99071,6 +99623,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Enfoque de soluciones multilaterales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "artibai": [
@@ -100089,6 +100647,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-32",
       "Artículo 32. La gestión forestal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "arboreo": [
@@ -100357,6 +100921,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-82",
       "Artículo 82. Modificación de la Ley 2/1995, de 10 de fe"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "arpsis": [
@@ -102843,6 +103413,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Catálogo de Árboles Monumentales y Singular"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "aridez": [
@@ -103389,6 +103965,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-40",
       "Artículo 40. Principios de buen gobierno."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
     ]
   ],
   "archivando": [
@@ -103703,6 +104285,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Protección de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-7",
+      "Artículo 7. Protección de la familia."
     ]
   ],
   "arpa": [
@@ -106003,6 +106603,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-111",
       "Artículo 111. Mantenimiento y restauración del carácter"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-38",
+      "Artículo 38. Directrices para la gestión de la biodiver"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "armilla": [
@@ -106537,6 +107161,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-57",
       "Artículo 57. Criterios para la determinación y graduaci"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-27",
+      "Artículo 27. Graduación de las sanciones."
     ]
   ],
   "aramidica": [
@@ -107545,6 +108175,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-49",
       "Artículo 49. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas específicas de apoyo a las familia"
     ]
   ],
   "arcangel": [
@@ -108241,6 +108877,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Portadores del patrimonio cultural inmateri"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "arraiguen": [
@@ -109685,6 +110327,14 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
+  ],
+  "articulador": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
     ]
   ]
 };

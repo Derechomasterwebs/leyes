@@ -121,6 +121,12 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title3",
       "art-30",
       "Artículo 30. El karst y las cavidades."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "kayacs": [
@@ -281,6 +287,14 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
+  ],
+  "kart": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ]
 };

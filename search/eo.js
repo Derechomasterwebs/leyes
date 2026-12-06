@@ -457,6 +457,30 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos"
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible y exenciones."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos pasivos."
     ]
   ],
   "eolicidad": [
@@ -1009,6 +1033,36 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización de cierre de parques eólicos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible y exenciones."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones, plazos y lugar de presentaci"
     ]
   ],
   "eolicas": [
@@ -1711,6 +1765,60 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title2",
       "art-25",
       "Artículo 25. Autorización de cierre de parques eólicos."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos"
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-2",
+      "Artículo 2. Creación, naturaleza, objeto y ámbito de ap"
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible y exenciones."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones, plazos y lugar de presentaci"
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-12",
+      "Artículo 12. Aplicación del canon eólico."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title3",
+      "art-16",
+      "Artículo 16. Financiación."
     ]
   ],
   "eot": [

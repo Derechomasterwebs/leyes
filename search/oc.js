@@ -16967,6 +16967,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-153",
       "Artículo 153. Modificación del artículo 3 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ochenta": [
@@ -18723,6 +18729,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-63",
+      "Artículo 63. Campamentos de turismo."
     ]
   ],
   "ocurra": [
@@ -21829,6 +21847,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
     ]
   ],
   "ocasionar": [
@@ -22877,6 +22901,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-18",
       "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-27",
+      "Artículo 27. Personal que realiza control oficial."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "ocasiono": [
@@ -27633,6 +27675,102 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de la Comu"
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las funciones de Consejo Profe"
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-7707",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-9",
+      "Artículo 9. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-3",
+      "Artículo 3. Profesionales que agrupa el Colegio."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración regional."
+    ],
+    [
+      "BOE-A-2011-2906",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen jurídico."
     ]
   ],
   "occitano": [
@@ -28309,6 +28447,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-77",
       "Artículo 77. Enajenación por adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "ocde": [
@@ -29167,6 +29311,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-21",
       "Artículo 21. Establecimientos de venta. Criadores."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-42",
+      "Artículo 42. Igualdad en el trabajo."
     ]
   ],
   "ocultos": [
@@ -29939,6 +30095,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-59",
       "Artículo 59. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "octiesdecies": [
@@ -31657,6 +31819,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-22",
       "Artículo 22. Tratamiento y honores."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales asociados a la delegación"
     ]
   ],
   "ocuparen": [
@@ -32929,6 +33097,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-54",
       "Artículo 54. Prioridad de atención a mujeres embarazada"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ocasionada": [
@@ -34073,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-67",
       "Artículo 67. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -36911,6 +37097,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -37651,6 +37849,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-24",
       "Artículo 24. Creación del Registro de la CAPV de Bienes"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "ocvv": [
@@ -39201,6 +39405,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "ocupo": [
@@ -40197,6 +40413,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-17",
+      "Artículo 17. Implantación de sistemas de seguridad."
     ]
   ],
   "ocm": [

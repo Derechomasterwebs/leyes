@@ -40489,6 +40489,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-39",
       "Artículo 39. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-74",
+      "Artículo 74. Comunicación al Parlamento."
     ]
   ],
   "haberle": [
@@ -42755,6 +42761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Deportistas con obligación de someterse a "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones muy graves."
     ]
   ],
   "hallados": [
@@ -45789,6 +45801,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-14",
       "Artículo 14. Residencias para personas mayores."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-62",
+      "Artículo 62. Albergues turísticos."
     ]
   ],
   "haciendas": [
@@ -52811,6 +52829,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-15",
       "Artículo 15. Derechos y deberes de las entidades de vol"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "habrian": [
@@ -54947,6 +54971,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19",
       "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-34",
+      "Artículo 34. Medios de caza."
     ]
   ],
   "hayanse": [
@@ -55245,6 +55287,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "harinas": [
@@ -55999,6 +56047,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title12",
       "art-60",
       "Artículo 60. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-50",
+      "Artículo 50. Prestación por profesionales y empresas tu"
     ]
   ],
   "habiendolos": [
@@ -56513,6 +56567,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-17",
       "Artículo 17. Contrato sobre parte de los frutos."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "habria": [
@@ -58235,6 +58295,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "hallase": [
@@ -58755,6 +58821,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "hallaran": [
@@ -59569,6 +59641,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-36",
+      "Artículo 36. Protección de los corredores ecológicos (P"
     ]
   ],
   "habilitando": [
@@ -63553,6 +63631,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-76",
+      "Artículo 76. Disposiciones generales."
     ]
   ],
   "hacerla": [
@@ -65071,6 +65155,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-11",
       "Artículo 11. Instrumentación del principio de responsab"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-22",
+      "Artículo 22. De la educación y la formación."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de información y colaboración de "
     ]
   ],
   "haberlas": [
@@ -65313,6 +65415,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-60",
+      "Artículo 60. Embarazo, maternidad y paternidad."
     ]
   ],
   "habilito": [
@@ -65437,6 +65545,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-87",
       "Artículo 87. Modificación del artículo 37 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "habia": [
@@ -65973,6 +66093,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-8",
       "Artículo 8. Causas justificadas de desocupación de una "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-121",
+      "Artículo 121. Medida provisional de suspensión y cese d"
     ]
   ],
   "habitacional": [
@@ -67419,6 +67545,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "habito": [
@@ -67793,6 +67925,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios de planificación del juego."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-9",
+      "Artículo 9. Plan de Fomento de la Lectura de la Comunit"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición y estructura de la Red de Bibli"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de las bibliotecas de la Red de "
     ]
   ],
   "hacerle": [
@@ -71397,6 +71565,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Capacidad de los vehículos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "halar": [
@@ -72057,6 +72231,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "hacinamiento": [
@@ -72521,6 +72701,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "habilitarian": [
@@ -73359,6 +73545,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "haciendolas": [

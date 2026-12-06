@@ -8485,6 +8485,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
     ]
   ],
   "homogeneidad": [
@@ -11253,6 +11265,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-47",
+      "Artículo 47. Trofeos de caza."
     ]
   ],
   "horarios": [
@@ -18409,6 +18427,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-26",
+      "Artículo 26. Estancia en habitación individual para per"
     ]
   ],
   "hospitalizados": [
@@ -22009,6 +22033,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Normalización."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-86",
+      "Artículo 86. Protección de las vías pecuarias (B)."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title3",
+      "art-11",
+      "Artículo 11. Coordinación."
     ]
   ],
   "hoteles": [
@@ -22689,6 +22731,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-68",
+      "Artículo 68. Clasificación de los alojamientos de turis"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-69",
+      "Artículo 69. Definiciones de cada clase."
     ]
   ],
   "hostales": [
@@ -22817,6 +22877,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
     ]
   ],
   "hosteleria": [
@@ -30843,6 +30909,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-55",
+      "Artículo 55. Voluntariado de protección civil."
     ]
   ],
   "homologada": [
@@ -31217,6 +31301,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-14354",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
     ]
   ],
   "hotelera": [
@@ -31315,6 +31417,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación de la Ley 12/2013, de 20 de di"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
     ]
   ],
   "horticolas": [
@@ -31919,6 +32027,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-4",
+      "Artículo 4. Dignidad."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "hoteleras": [
@@ -33271,6 +33391,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-68",
       "Artículo 68. Agroturismo."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-13",
+      "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-62",
+      "Artículo 62. Albergues turísticos."
     ]
   ],
   "homologables": [
@@ -36995,6 +37127,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-32",
       "Artículo 32. De las licencias de caza y pruebas de apti"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-6",
+      "Artículo 6. Renta familiar estandarizada."
     ]
   ],
   "hoc": [
@@ -38271,6 +38409,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-73",
       "Artículo 73. Régimen de explotación."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-58",
+      "Artículo 58. Hospederías de Extremadura."
     ]
   ],
   "hornos": [
@@ -38587,6 +38731,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-66",
       "Artículo 66. Cuotas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-89",
+      "Artículo 89. Asociaciones de productores de Euskadi."
     ]
   ],
   "horcajadas": [
@@ -39407,6 +39557,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. El Registro de Personas y Entidades Mediad"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "homologar": [
@@ -39817,6 +39973,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-37",
       "Artículo 37. Acceso a la universidad."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title4",
+      "art-22",
+      "Artículo 22. Funciones del departamento competente en m"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-40",
+      "Artículo 40. Naturaleza y funciones."
     ]
   ],
   "homologarse": [
@@ -41083,6 +41251,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-12",
       "Artículo 12. Medidas generales de fomento."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-18",
+      "Artículo 18. Retribuciones de los miembros de los órgan"
     ]
   ],
   "horquillas": [
@@ -41225,6 +41399,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-22",
       "Artículo 22. Dirección General de Españoles en el Exter"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-25",
+      "Artículo 25. Modalidades de personas asociadas."
     ]
   ],
   "homologos": [
@@ -41747,6 +41927,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-24",
       "Artículo 24. Entorpecimiento a su gestión."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hostiles": [
@@ -42146,6 +42344,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
     ],
     [
       "BOE-A-2023-11946",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -43219,6 +43423,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-76",
       "Artículo 76. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-58",
+      "Artículo 58. Hospederías de Extremadura."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones muy graves"
     ]
   ],
   "homogeneizados": [
@@ -43567,6 +43795,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades del sistema autonómico de protec"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-53",
+      "Artículo 53. Servicios de asistencia sanitaria."
     ]
   ],
   "homonimas": [
@@ -43723,6 +43963,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-13",
+      "Artículo 13. Alojamiento provisional."
     ]
   ],
   "homogeneizaciones": [
@@ -44047,6 +44293,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-38",
       "Artículo 38. Prevención de la erosión y conservación de"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-19",
+      "Artículo 19. Criterios de organización territorial."
     ]
   ],
   "hogareno": [
@@ -44313,6 +44565,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title34",
       "art-170",
       "Artículo 170."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "homenajes": [
@@ -44911,6 +45169,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title15",
       "art-21-11",
       "Artículo 21. Sistema Júcar."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "hombros": [
@@ -45423,6 +45693,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-54",
+      "Artículo 54. Modalidades."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-59",
+      "Artículo 59. Hotel Balneario."
     ]
   ],
   "hormigonado": [
@@ -45901,6 +46189,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-36",
       "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "hoguera": [
@@ -46485,6 +46779,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-30",
       "Artículo 30. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "hostilizar": [
@@ -47509,6 +47809,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-61",
       "Artículo 61. Hotel talaso."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Alojamientos turísticos hoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-59",
+      "Artículo 59. Hotel Balneario."
     ]
   ],
   "horticultor": [
@@ -48625,6 +48937,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-75",
       "Artículo 75. Protección de hórreos, paneras y cabazos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "honda": [
@@ -48931,6 +49249,14 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-62",
       "Artículo 62. Pensiones."
+    ]
+  ],
+  "hoz": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

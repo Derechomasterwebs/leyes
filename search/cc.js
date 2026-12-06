@@ -503,6 +503,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title1",
       "art-3",
       "Artículo 3. Características de los vehículos."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
     ]
   ],
   "ccs": [

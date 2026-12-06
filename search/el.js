@@ -7289,6 +7289,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-11",
       "Artículo 11. Director o directora."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "elaboracion": [
@@ -11049,6 +11061,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. El Director del Instituto."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-20",
+      "Artículo 20. Ratificación judicial de los acuerdos."
     ]
   ],
   "elaboraran": [
@@ -17767,6 +17785,60 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title10",
       "art-154",
       "Artículo 154. Marca de garantía «Tierra de Sabor»."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-51",
+      "Artículo 51. El principio de seguridad en los productos"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases y alcance de las cartas ciudadanas."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes territoriales."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimientos operativos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-38",
+      "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "eliminar": [
@@ -28507,6 +28579,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "elegiran": [
@@ -38287,6 +38377,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-58",
       "Artículo 58. Composición."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
     ]
   ],
   "eluda": [
@@ -39309,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Sugerencias y propuestas de actuación admi"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
     ]
   ],
   "elevada": [
@@ -41459,6 +41561,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-24",
+      "Artículo 24. Consejeros generales elegidos por el secto"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-22",
+      "Artículo 22. Autorización, inscripción, suspensión, rev"
     ]
   ],
   "eligen": [
@@ -41557,6 +41671,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición y composición de la Comisión de"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-9",
+      "Artículo 9. Observatorio de Turismo."
     ]
   ],
   "electricidad": [
@@ -44451,6 +44571,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-24",
+      "Artículo 24. Consejeros generales elegidos por el secto"
     ]
   ],
   "elevaran": [
@@ -46437,6 +46563,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-11",
       "Artículo 11. El presidente y los vicepresidentes."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
     ]
   ],
   "elija": [
@@ -47871,6 +48003,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-22",
       "Artículo 22. Plan Director Sectorial de Caminos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-90",
+      "Artículo 90. Infracciones graves."
     ]
   ],
   "eliminadas": [
@@ -50933,6 +51071,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Sanciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "elegidas": [
@@ -52701,6 +52845,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6",
       "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-43",
+      "Artículo 43. Efectos de los acuerdos adoptados durante "
     ]
   ],
   "elevando": [
@@ -53111,6 +53261,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-61",
       "Artículo 61. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "electas": [
@@ -53859,6 +54015,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-44",
       "Artículo 44. Principios generales de los órganos de gob"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-35",
+      "Artículo 35. Dedicación exclusiva al cargo público."
     ]
   ],
   "eliminatorias": [
@@ -56735,6 +56903,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-109",
       "Artículo 109. Condiciones para la eliminación de rastro"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-35",
+      "Artículo 35. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "eliminando": [
@@ -58131,6 +58317,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-45",
       "Artículo 45. Requisitos de elegibilidad."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-33",
+      "Artículo 33. Causas de cese."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-43",
+      "Artículo 43. Requisitos."
     ]
   ],
   "elusion": [
@@ -58969,6 +59167,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "eliminarse": [
@@ -59589,6 +59793,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
     ]
   ],
   "electroliticos": [
@@ -62075,6 +62285,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Bases de selección."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
     ]
   ],
   "elaborandose": [
@@ -63281,6 +63497,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-28",
       "Artículo 28. Solicitud de reconocimiento."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-65",
+      "Artículo 65. Mercados y ferias locales tradicionales."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-15",
+      "Artículo 15. Estructura de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "elprimer": [
@@ -63509,6 +63743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-18",
       "Artículo 18. Publicidad y Difusión."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y fomento de la calidad."
     ]
   ],
   "electromovilidad": [
@@ -64785,6 +65025,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Aplazamiento excepcional de deudas tributar"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-20",
+      "Artículo 20. Desarrollo de las colecciones."
     ]
   ],
   "elaboradoras": [
@@ -65021,6 +65267,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación del Consejo de Agricultura y "
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-12",
+      "Artículo 12. Naturaleza, régimen jurídico y ámbito de c"
     ]
   ],
   "elevo": [
@@ -67553,6 +67811,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-136",
       "Artículo 136. Resolución."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantificación del coste de la delegación."
     ]
   ],
   "elevador": [
@@ -67895,6 +68159,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Simplificación de procedimientos administr"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-33",
+      "Artículo 33. Principios de igualdad en educación."
     ]
   ],
   "ela": [
@@ -68619,6 +68889,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "elimino": [
@@ -69371,6 +69647,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "elec": [
@@ -69797,6 +70079,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Coherencia de políticas para el desarrollo"
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "elejercicio": [
@@ -69913,6 +70207,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-75",
       "Artículo 75. Funciones del consejo social."
+    ]
+  ],
+  "eliminarles": [
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

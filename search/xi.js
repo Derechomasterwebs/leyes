@@ -1485,6 +1485,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del capítulo V del título XIV"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "xiii": [

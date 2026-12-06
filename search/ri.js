@@ -739,6 +739,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "rias": [
@@ -5917,6 +5935,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-45",
       "Artículo 45. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
     ]
   ],
   "ritmo": [
@@ -6471,6 +6495,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-71",
       "Artículo 71. Prueba del instrumental."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-20",
+      "Artículo 20. Desarrollo de las colecciones."
     ]
   ],
   "rigen": [
@@ -13689,6 +13719,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-27",
+      "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-36",
+      "Artículo 36. Protección de los corredores ecológicos (P"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "rio": [
@@ -15823,6 +15901,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-36",
+      "Artículo 36. Procedimiento para la designación de la pe"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones y composición."
     ]
   ],
   "ritmos": [
@@ -17253,6 +17349,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "rinda": [
@@ -17543,6 +17645,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-28",
+      "Artículo 28. Medidas de emergencia."
     ]
   ],
   "rina": [
@@ -18557,6 +18665,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "riquezas": [
@@ -18835,6 +18949,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-15",
       "Artículo 15. Obras e intervenciones en la vía pública."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "rifa": [
@@ -19281,6 +19401,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "rica": [
@@ -19741,6 +19867,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title22",
       "art-46-2",
       "Artículo 46. Riesgo de inundación y planificación terri"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "ripario": [
@@ -20209,6 +20341,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-20",
       "Artículo 20. Medidas de apoyo a la innovación."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-18",
+      "Artículo 18. Formación de los profesionales de la comun"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento de la información en los medio"
     ]
   ],
   "riojanas": [
@@ -22363,6 +22507,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-35",
       "Artículo 35. Consejo Riojano de Consumo."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-17",
+      "Artículo 17. Formación a profesionales de la salud."
     ]
   ],
   "rivadedeva": [
@@ -22749,6 +22899,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-5",
+      "Artículo 5. Cesión de los terrenos desafectados."
     ]
   ],
   "ripoll": [
@@ -23273,6 +23435,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "riza": [
@@ -23603,6 +23783,104 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "riano": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-18",
+      "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
+    ]
+  ],
+  "riopinos": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "riosol": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "riosequino": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

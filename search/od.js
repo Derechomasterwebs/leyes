@@ -2002,5 +2002,13 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "odr": [
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones."
+    ]
   ]
 };

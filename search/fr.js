@@ -3539,6 +3539,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-45",
+      "Artículo 45. De la producción forestal."
     ]
   ],
   "fraccion": [
@@ -8801,6 +8807,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "francas": [
@@ -9707,6 +9719,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-44",
       "Artículo 44. Otras actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
     ]
   ],
   "fraudes": [
@@ -13953,6 +13971,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "fronteriza": [
@@ -15851,6 +15881,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-11",
       "Artículo 11. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "frutas": [
@@ -17297,6 +17339,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Dotaciones iniciales y financiación de los "
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-52",
+      "Artículo 52. Infracciones graves."
     ]
   ],
   "frances": [
@@ -18363,6 +18411,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-9",
       "Artículo 9. Comunidades gallegas en el exterior."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-55",
+      "Artículo 55. La gestión de las crisis alimentarias."
     ]
   ],
   "fronterizo": [
@@ -18985,6 +19039,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Bajas deportivas."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios rectores de la mediación familia"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-8",
+      "Artículo 8. Buena fe."
     ]
   ],
   "fronterizas": [
@@ -24997,6 +25063,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-41",
+      "Artículo 41. Atribución de competencias."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "framework": [
@@ -26057,6 +26135,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-80",
       "Artículo 80. Finalidades."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "frutales": [
@@ -29051,6 +29135,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-14",
       "Artículo 14. Programas de Recualificación de Destinos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "franquicias": [
@@ -32337,6 +32445,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-36",
       "Artículo 36. Modificación del título V del texto refund"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-94",
+      "Artículo 94. Prevención de riesgos en materia de aguas "
     ]
   ],
   "freaticas": [
@@ -32425,6 +32539,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "frutal": [

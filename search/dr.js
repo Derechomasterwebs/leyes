@@ -1927,6 +1927,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-18",
       "Artículo 18. Masas de agua superficial artificiales o m"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "dragados": [
@@ -2733,6 +2745,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "drogodependencias": [
@@ -3629,6 +3647,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-29",
       "Artículo 29. Venta automática."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 5/2002, de "
     ]
   ],
   "drogodependientes": [
@@ -4513,6 +4537,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-22",
+      "Artículo 22. Desarrollo del principio de interseccional"
     ]
   ],
   "drogadiccion": [

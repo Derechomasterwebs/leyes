@@ -380,5 +380,13 @@ window.BOE_SEARCH_SHARDS["yo"] = {
       "art-13",
       "Artículo 13. Formación de profesionales sanitarios."
     ]
+  ],
+  "yogurt": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ]
   ]
 };

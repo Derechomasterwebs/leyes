@@ -2699,6 +2699,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-29",
       "Artículo 29. Actividades con incidencia en el ámbito tu"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-105",
+      "Artículo 105. Infracciones y sanciones en materia agrar"
     ]
   ],
   "zoologia": [
@@ -4341,6 +4347,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-34",
       "Artículo 34. Servicios públicos de baja utilización."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-82",
+      "Artículo 82. Fondos de garantía y compensación."
     ]
   ],
   "zoonosis": [
@@ -4775,6 +4787,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-55",
       "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "zootecnica": [
@@ -5661,6 +5685,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación de las especies."
     ]
   ],
   "zoosanitarios": [
@@ -6287,6 +6317,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "zoosanitario": [

@@ -13245,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-58",
       "Artículo 58. Concepto."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-17",
+      "Artículo 17. Planes de actuación municipal."
     ]
   ],
   "ampliando": [
@@ -13945,6 +13951,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de voluntariado."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "ampliables": [
@@ -17277,6 +17295,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-82",
       "Artículo 82. Clasificación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad de oportunidades en el acceso al "
     ]
   ],
   "amarillo": [
@@ -18277,6 +18301,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-113",
       "Artículo 113. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
     ]
   ],
   "ampliarse": [
@@ -22059,6 +22095,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-14",
       "Artículo 14. Provisionalidad del régimen de usos."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-24",
+      "Artículo 24. Calificación."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title10",
+      "art-130",
+      "Artículo 130. Asunción de nuevas competencias."
     ]
   ],
   "amortizaciones": [
@@ -26975,6 +27023,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Alcance de la extensión de la cobertura fin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "amparado": [
@@ -27871,6 +27925,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-20",
       "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
     ]
   ],
   "amparara": [
@@ -28593,6 +28653,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-25",
+      "Artículo 25. Objetivos básicos."
     ]
   ],
   "ampararan": [
@@ -30469,6 +30535,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-120",
       "Artículo 120. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-86",
+      "Artículo 86. Protección de las vías pecuarias (B)."
     ]
   ],
   "amarres": [
@@ -32477,6 +32549,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas de promoción y protección."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-86",
+      "Artículo 86. Incorporación por el Departamento competen"
     ]
   ],
   "amateur": [
@@ -35891,6 +35969,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Sector público."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-36",
+      "Artículo 36. Red de recursos."
     ]
   ],
   "ambulatorio": [
@@ -36199,6 +36283,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-59",
       "Artículo 59. La Red de la Generalitat de Asistencia Soc"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-87",
+      "Artículo 87. Medidas judiciales que corresponde ejecuta"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
     ]
   ],
   "amistosos": [
@@ -37371,6 +37467,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "amenace": [
@@ -37975,6 +38077,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title4",
+      "art-27",
+      "Artículo 27. Fomento de acciones."
     ]
   ],
   "amiotrofica": [
@@ -40785,6 +40893,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-42",
       "Artículo 42. De las Misiones Diplomáticas Permanentes y"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de mediación."
     ]
   ],
   "amcesfi": [
@@ -42313,6 +42427,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-138",
       "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "amonestaciones": [
@@ -43791,6 +43911,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-29",
       "Artículo 29. Prohibición de contaminación o degradación"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-26",
+      "Artículo 26. Energías renovables."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-47",
+      "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "amplificacion": [
@@ -44517,6 +44667,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-10",
       "Artículo 10. Fomento de la información."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-9",
+      "Artículo 9. Teléfono gratuito."
     ]
   ],
   "ambientacion": [
@@ -44907,6 +45063,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "amarilla": [
@@ -46745,6 +46907,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-27",
       "Artículo 27. Fomento del Sistema Arbitral de Consumo."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "amputaciones": [
@@ -47859,6 +48027,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-64",
       "Artículo 64. Tasa fiscal sobre los juegos de suerte, en"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
     ]
   ],
   "amics": [
@@ -47961,6 +48135,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "amarraderos": [
@@ -48071,6 +48251,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-37",
+      "Artículo 37. Dispositivos auxiliares."
     ]
   ],
   "ampliacio": [
@@ -49105,6 +49291,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-52",
       "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización de espacios, horarios y creac"
     ]
   ],
   "aminorables": [
@@ -49417,6 +49609,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-33",
       "Artículo 33. Incumplimiento de las obligaciones de los "
+    ]
+  ],
+  "ampurias": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
+    ]
+  ],
+  "amedrentar": [
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
+    ]
+  ],
+  "amilanar": [
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ]
 };

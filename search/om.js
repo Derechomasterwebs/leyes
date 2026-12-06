@@ -4757,6 +4757,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-13",
       "Artículo 13. Consentimiento de las personas menores de "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-54",
+      "Artículo 54. Declaración de la situación de desamparo."
     ]
   ],
   "omfn": [
@@ -5395,6 +5401,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos de violencia."
     ]
   ],
   "omitiendose": [
@@ -5513,6 +5525,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-44",
       "Artículo 44. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-4",
+      "Artículo 4. Conceptos de violencia."
     ]
   ],
   "omitente": [

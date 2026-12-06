@@ -1927,6 +1927,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "articulo-unico-aprobacion-del-protocolo-de-intervencion-de-l",
       "Artículo único. Aprobación del Protocolo de Intervenció"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
     ]
   ],
   "umbria": [

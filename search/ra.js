@@ -685,6 +685,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de colaboración."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
     ]
   ],
   "razon": [
@@ -8139,6 +8163,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-16",
       "Artículo 16. Animales potencialmente peligrosos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-44",
+      "Artículo 44. Razas animales."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "rastrear": [
@@ -14129,6 +14165,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de los acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-27",
+      "Artículo 27. Consejeros elegidos en representación de l"
     ]
   ],
   "racionalizacion": [
@@ -20233,6 +20275,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Pérdida de la condición de miembro de una c"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-5",
+      "Artículo 5. Patronato Fundacional."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-71",
+      "Artículo 71. Protección del cliente."
     ]
   ],
   "ratificar": [
@@ -20979,6 +21033,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-54",
       "Artículo 54. Funciones de la junta de gobierno."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title5",
+      "art-21",
+      "Artículo 21. Reunión inicial."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes territoriales de protección civil m"
     ]
   ],
   "rastrojeras": [
@@ -27593,6 +27659,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-59",
       "Artículo 59. Procedimiento y competencia."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "ratificase": [
@@ -29583,6 +29655,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-68",
       "Artículo 68. Actas de infracción."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-19",
+      "Artículo 19. Final de la mediación familiar."
     ]
   ],
   "ratio": [
@@ -31075,6 +31153,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-19",
       "Artículo 19. Instrumentación del principio de transpare"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-65",
+      "Artículo 65. Medidas de discriminación positiva."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-72",
+      "Artículo 72. Cláusulas sociales, medidas de discriminac"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title6",
+      "art-19",
+      "Artículo 19. Instrumentación del principio de transpare"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "rangos": [
@@ -40103,6 +40205,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-33",
+      "Artículo 33. Televisión Autonómica de la Región de Murc"
     ]
   ],
   "radicado": [
@@ -45001,6 +45109,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-67",
       "Artículo 67. Reconocimiento."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-96",
+      "Artículo 96. Medidas provisionales en procedimientos po"
     ]
   ],
   "razone": [
@@ -45259,6 +45373,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria."
     ]
   ],
   "radicaren": [
@@ -51091,6 +51211,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-21",
       "Artículo 21. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "radican": [
@@ -56231,6 +56357,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
     ]
   ],
   "ratificandola": [
@@ -58195,6 +58327,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-10",
       "Artículo 10. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title7",
+      "art-43",
+      "Artículo 43. Normas en materia de conservación y reprod"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-11",
+      "Artículo 11. Normas en materia de conservación y reprod"
     ]
   ],
   "rareza": [
@@ -60799,6 +60943,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ],
   "radiooperador": [
@@ -60943,6 +61093,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-7",
       "Artículo 7. Entorno profesional."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "radioterapia": [
@@ -61695,6 +61851,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-77",
       "Artículo 77. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos del mediador familiar."
     ]
   ],
   "raro": [
@@ -62565,6 +62727,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-70",
       "Artículo 70. Protección frente a prácticas deportivas d"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ],
   "radiodifundan": [
@@ -63129,6 +63297,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-66",
       "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "radicantes": [
@@ -66039,6 +66219,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-54",
       "Artículo 54. Adopción de medidas adicionales en el prog"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "radiotoxico": [
@@ -66215,6 +66401,14 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Las Estadísticas."
+    ]
+  ],
+  "raids": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ]
 };

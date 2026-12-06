@@ -18015,6 +18015,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-128",
       "Artículo 128. Sanciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-57",
+      "Artículo 57. Cooperación de la familia."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "obstaculizar": [
@@ -21005,6 +21029,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios éticos y de actuación."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
     ]
   ],
   "obtendra": [
@@ -29413,6 +29443,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-40",
+      "Artículo 40. Apertura de datos."
     ]
   ],
   "obstaculos": [
@@ -33221,6 +33257,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-97",
       "Artículo 97. Principios de gestión."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-24",
+      "Artículo 24. Actualización de la Cartera de Prestacione"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-98",
+      "Artículo 98. Actas de Infracción."
     ]
   ],
   "obrantes": [
@@ -43867,6 +43921,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-15",
       "Artículo 15. Obligaciones y efectos de los museos y col"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas en situaciones de"
     ]
   ],
   "objetiva": [
@@ -46441,6 +46507,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-38",
+      "Artículo 38. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-54",
+      "Artículo 54. Constitución y acuerdos."
     ]
   ],
   "observado": [
@@ -51417,6 +51495,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto."
     ]
   ],
   "obtenerla": [
@@ -52211,6 +52295,42 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-58",
+      "Artículo 58. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-59",
+      "Artículo 59. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-64",
+      "Artículo 64. Ámbito de eficacia de las sanciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-37",
+      "Artículo 37. Guías de Turismo."
     ]
   ],
   "obtuviese": [
@@ -54499,6 +54619,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-3",
       "Artículo 3. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-96",
+      "Artículo 96. Actas de conformidad con la normativa turí"
     ]
   ],
   "obli": [
@@ -55391,6 +55517,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratación pública."
     ]
   ],
   "observen": [
@@ -56203,6 +56335,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-98",
       "Artículo 98. Competencias."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-12",
+      "Artículo 12. Deberes de las personas profesionales de l"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-18",
+      "Artículo 18. Duración de la mediación familiar."
     ]
   ],
   "obre": [
@@ -61675,6 +61819,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "observaren": [
@@ -64747,6 +64903,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Artesanía agroalimentaria."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-66",
+      "Artículo 66. Principios generales."
     ]
   ],
   "obedecieren": [
@@ -65177,6 +65339,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title2",
+      "art-10",
+      "Artículo 10. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "obtuviere": [
@@ -65831,6 +66011,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-200",
       "Artículo 200. Traslados entre territorios históricos y "
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipología."
     ]
   ],
   "observase": [
@@ -69493,6 +69679,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-9",
+      "Artículo 9. Registro de infracciones."
     ]
   ],
   "objetivadas": [
@@ -70641,6 +70839,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-97",
+      "Artículo 97. Actas de constancia de hechos."
     ]
   ],
   "obtendria": [
@@ -72189,6 +72393,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
     ]
   ],
   "observadora": [
@@ -74769,6 +74979,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22",
       "Artículo 22. Régimen de los fondos bibliográficos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a los servicios socia"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio social de base."
     ]
   ],
   "obro": [
@@ -75067,6 +75289,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title9",
       "art-108",
       "Artículo 108. Concurrencia de sanciones y vinculaciones"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-92",
+      "Artículo 92. Supuestos de reposición."
     ]
   ],
   "obedeciendo": [
@@ -75117,6 +75345,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-9",
       "Artículo 9. Planeamiento general municipal. Objeto, det"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
     ]
   ],
   "observarsen": [
@@ -76037,6 +76271,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-15",
+      "Artículo 15. Objetivos generales de la Administración."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-24",
+      "Artículo 24. Modernización y profesionalización del sec"
     ]
   ],
   "obvio": [
@@ -76397,6 +76643,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-20",
+      "Artículo 20. Instrumentos técnicos comunes."
     ]
   ],
   "obstruyan": [
@@ -76531,6 +76783,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-36",
       "Artículo 36. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-94",
+      "Artículo 94. Prevención de riesgos en materia de aguas "
     ]
   ],
   "obligadamente": [
@@ -78461,6 +78719,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-21",
       "Artículo 21. Deberes respecto a la adecuación del esfue"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación de las me"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a la limitación del esfue"
     ]
   ],
   "obte": [
@@ -78761,6 +79043,22 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-20",
       "Artículo 20. Apoyo a la familia y a las personas cuidad"
+    ]
+  ],
+  "obedecerles": [
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
+    ]
+  ],
+  "obsequiar": [
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ]
 };

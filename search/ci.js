@@ -23929,6 +23929,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-50",
       "Artículo 50. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title5",
+      "art-21",
+      "Artículo 21. Reunión inicial."
     ]
   ],
   "ciertas": [
@@ -25150,6 +25156,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
     ],
     [
       "BOE-A-2012-9063",
+      "title6",
+      "art-20",
+      "Artículo 20. Informe sobre el grado de cumplimiento del"
+    ],
+    [
+      "BOE-A-2011-12506",
       "title6",
       "art-20",
       "Artículo 20. Informe sobre el grado de cumplimiento del"
@@ -28925,6 +28937,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-94",
+      "Artículo 94. Prevención de riesgos en materia de aguas "
     ]
   ],
   "cine": [
@@ -31219,6 +31237,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title4",
+      "art-57",
+      "Artículo 57. Clasificación territorial."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-24",
+      "Artículo 24. Consejeros generales elegidos por el secto"
     ]
   ],
   "circunscripcion": [
@@ -32405,6 +32435,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividades de interés general."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-42",
+      "Artículo 42. Asociaciones de utilidad pública."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
     ]
   ],
   "civica": [
@@ -35207,6 +35249,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-66",
       "Artículo 66. Obligaciones de las personas administradas"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title5",
+      "art-19",
+      "Artículo 19. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
     ]
   ],
   "circular": [
@@ -40745,6 +40799,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposiciones generales sobre accesibilidad"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "circuitos": [
@@ -41623,6 +41683,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-50",
       "Artículo 50. Efectos de la integración en la Red Museís"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-64",
+      "Artículo 64. Desarrollo de la comercialización agraria "
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-71",
+      "Artículo 71. Líneas de actuación en formación profesion"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones del personal inspector de la c"
     ]
   ],
   "cigarrillos": [
@@ -47881,6 +47965,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "circuito": [
@@ -48669,6 +48765,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-78",
       "Artículo 78. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "circunstanciada": [
@@ -49335,6 +49443,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-60",
+      "Artículo 60. Responsabilidad."
     ]
   ],
   "cia": [
@@ -49803,6 +49917,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "articulo-sexto-puesta-en-servicio-de-maquinaria-minera-movil",
       "Artículo sexto. Puesta en servicio de maquinaria minera"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-11",
+      "Artículo 11. Delimitación de zonas de vuelo, lugares de"
     ]
   ],
   "cifrada": [
@@ -57425,6 +57545,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
     ]
   ],
   "circunscriba": [
@@ -59665,6 +59791,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cierres": [
@@ -60231,6 +60363,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-17",
       "Artículo 17. Expansión."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-72",
+      "Artículo 72. Expansión territorial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "ciemat": [
@@ -62023,6 +62173,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-75",
+      "Artículo 75. Actividades deportivas de ciclismo (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "circunstanciales": [
@@ -63807,6 +63969,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-17",
       "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "cii": [
@@ -65411,6 +65579,90 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Determinación de agrupación de partidos jud"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "cieza": [
@@ -66429,6 +66681,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-75",
+      "Artículo 75. Actividades deportivas de ciclismo (B)."
     ]
   ],
   "cierd": [
@@ -70921,6 +71179,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "cibernetica": [
@@ -72287,6 +72551,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-36",
       "Artículo 36. Empleo de aves de cetrería, hurones y otro"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "ciprinicolas": [
@@ -73041,6 +73317,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-13",
       "Artículo 13. Ejercicio profesional forzoso."
+    ]
+  ],
+  "cinera": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ]
 };

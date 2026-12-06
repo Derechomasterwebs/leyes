@@ -11461,6 +11461,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title13",
       "art-69",
       "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-95",
+      "Artículo 95. Responsables de las infracciones."
     ]
   ],
   "negarse": [
@@ -14613,6 +14619,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-93",
+      "Artículo 93. Actuaciones posteriores a la ejecución de "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "negociados": [
@@ -16237,6 +16255,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2011-7338",
+      "title1",
+      "art-5",
+      "Artículo 5. Forma de ejercicio de la participación inst"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-48",
+      "Artículo 48. Negociación colectiva."
     ]
   ],
   "negociadoras": [
@@ -16683,6 +16713,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Participación en la negociación de tratado"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-48",
+      "Artículo 48. Negociación colectiva."
     ]
   ],
   "negociacion": [
@@ -24361,6 +24397,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-52",
       "Artículo 52. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección frente al acoso sexual y al aco"
     ]
   ],
   "negociador": [
@@ -26001,6 +26043,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-49",
       "Artículo 49. Modelos de memorandos de entendimiento."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Jornada, horario, permisos y licencias."
     ]
   ],
   "negligentes": [
@@ -26093,6 +26141,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-35",
       "Artículo 35. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-18",
+      "Artículo 18. Responsabilidad de los órganos de represen"
     ]
   ],
   "neutral": [
@@ -26365,6 +26419,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de mediación."
     ]
   ],
   "negocian": [
@@ -27035,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-20",
       "Artículo 20. Eliminación de la brecha salarial de géner"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-50",
+      "Artículo 50. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "neta": [
@@ -31301,6 +31379,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-66",
       "Artículo 66. Obligaciones de las personas administradas"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-91",
+      "Artículo 91. Procedimiento aplicable a las visitas de i"
     ]
   ],
   "negada": [
@@ -33665,6 +33749,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-25",
+      "Artículo 25. Modalidades de personas asociadas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
     ]
   ],
   "negar": [
@@ -34279,6 +34375,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "negociable": [
@@ -34843,6 +34945,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-51",
+      "Artículo 51. Objetivo de la actuación administrativa."
     ]
   ],
   "nes": [
@@ -36371,6 +36479,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Patrocinio de deportistas y entidades."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "negrita": [
@@ -37079,6 +37193,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Definiciones"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos."
     ]
   ],
   "nervio": [
@@ -37505,6 +37625,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -39003,6 +39129,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-54",
       "Artículo 54. Medidas de protección en infraestructuras "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-23",
+      "Artículo 23. Evaluación del impacto de género."
+    ],
+    [
+      "BOE-A-2011-5718",
+      "title1",
+      "art-3",
+      "Artículo 3. Contenido de la evaluación."
     ]
   ],
   "negandoles": [
@@ -40083,6 +40221,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
     ]
   ],
   "network": [
@@ -40967,6 +41111,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-38",
       "Artículo 38. Actas de la inspección."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-94",
+      "Artículo 94. Actas de Inspección."
     ]
   ],
   "negandose": [
@@ -42043,6 +42193,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-15",
       "Artículo 15. Comisiones Provinciales de Colaboración de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "neae": [
@@ -43017,6 +43173,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "neutronica": [

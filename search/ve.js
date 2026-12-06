@@ -3241,6 +3241,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-20",
       "Artículo 20. Concepto y efectos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-30",
+      "Artículo 30. Sanidad vegetal."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-111",
+      "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-112",
+      "Artículo 112. Principios."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title3",
+      "art-17",
+      "Artículo 17. Destino."
     ]
   ],
   "velar": [
@@ -21039,6 +21069,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-28",
       "Artículo 28. Enseñanzas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "veracidad": [
@@ -22771,6 +22807,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 17/1997, de"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "velaran": [
@@ -28019,6 +28073,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-69",
       "Artículo 69. Informes jurídicos y técnico-económicos."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-6",
+      "Artículo 6. Alcance de la mediación familiar."
     ]
   ],
   "vendra": [
@@ -31579,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
     ]
   ],
   "veintidos": [
@@ -46927,6 +46993,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-30",
       "Artículo 30. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-48",
+      "Artículo 48. Negociación colectiva."
     ]
   ],
   "verificable": [
@@ -49665,6 +49737,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-52-bis",
+      "Artículo 52 bis. Publicidad y comercialización de activ"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-53",
+      "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "vencimientos": [
@@ -51657,6 +51765,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-33",
       "Artículo 33. Tasas sobre rifas, tómbolas, apuestas y co"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-30",
+      "Artículo 30. Servicios sociales forales."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de actuación de los miembros de"
     ]
   ],
   "versen": [
@@ -52481,6 +52601,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-14",
+      "Artículo 14. Especialidades de la iniciación de la medi"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-27",
+      "Artículo 27. Clasificación de la persona mediadora."
     ]
   ],
   "vendedores": [
@@ -57107,6 +57245,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-37",
+      "Artículo 37. Derecho de información."
     ]
   ],
   "vencida": [
@@ -61419,6 +61563,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-42",
       "Artículo 42. Establecimientos en régimen de propiedad h"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-30",
+      "Artículo 30. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
     ]
   ],
   "verbal": [
@@ -64035,6 +64191,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "venzan": [
@@ -64381,6 +64543,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vegetales": [
@@ -65813,6 +65981,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Uniformidad."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-50",
+      "Artículo 50. Seguridad en la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "venda": [
@@ -69447,6 +69627,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "versan": [
@@ -70039,6 +70225,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-47",
+      "Artículo 47. Derechos."
     ]
   ],
   "verificarlos": [
@@ -70077,6 +70275,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-27",
       "Artículo 27. Sistemas de responsabilidad ampliada del p"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "vega": [
@@ -70205,6 +70409,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "vecinas": [
@@ -70561,6 +70771,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-14",
+      "Artículo 14. Directrices para la corrección del déficit"
     ]
   ],
   "vertederos": [
@@ -74115,6 +74331,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos de las campañas institucionales "
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-7",
+      "Artículo 7. Verdad."
     ]
   ],
   "versaran": [
@@ -75237,6 +75459,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido y principios generales."
     ]
   ],
   "veintiun": [
@@ -77533,6 +77761,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación del Decreto número 306/2010, d"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "ventanilla": [
@@ -79235,6 +79469,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-22",
+      "Artículo 22. Subsectores productivos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-64",
+      "Artículo 64. Desarrollo de la comercialización agraria "
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-70",
+      "Artículo 70. Principios generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la iniciativa social."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-64",
+      "Artículo 64. Un modelo de turismo sostenible (B)."
     ]
   ],
   "velando": [
@@ -80415,6 +80691,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "verificando": [
@@ -81025,6 +81307,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias de la Administración Pública "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "vendida": [
@@ -84285,6 +84573,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-25",
+      "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-44",
+      "Artículo 44. Transporte."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "vendido": [
@@ -86721,6 +87045,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "ventanillas": [
@@ -90493,6 +90823,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Líneas de actuación de los poderes públicos"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-84",
+      "Artículo 84. Instituto de la Mujer de Extremadura."
     ]
   ],
   "verificadas": [
@@ -92413,6 +92755,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "vetos": [
@@ -93065,6 +93413,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-14",
       "Artículo 14. Definición y contenidos de los programas."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-14",
+      "Artículo 14. La Biblioteca Valenciana Digital."
     ]
   ],
   "vetar": [
@@ -93085,6 +93439,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Nombramiento y mandato de la persona que o"
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
     ]
   ],
   "vehiculares": [
@@ -93547,6 +93907,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-43",
+      "Artículo 43. Responsabilidad social."
     ]
   ],
   "vertidas": [
@@ -93983,6 +94361,54 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-6",
+      "Artículo 6. Planificación."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-11",
+      "Artículo 11. Especies de interés cinegético."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación de las especies."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-20",
+      "Artículo 20. Zonas de adiestramiento de perros de caza "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-29",
+      "Artículo 29. Instrumentos de ordenación cinegética."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-31",
+      "Artículo 31. La orden foral de vedas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-45",
+      "Artículo 45. Comercialización."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "vestigios": [
@@ -94719,6 +95145,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "vertices": [
@@ -97407,6 +97839,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-85",
       "Artículo 85. Infracciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "velez": [
@@ -98995,6 +99433,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-5",
       "Artículo 5. Tutela Institucional."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento de la información en los medio"
     ]
   ],
   "vendedoras": [
@@ -99381,6 +99825,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "velan": [
@@ -99715,6 +100165,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-40",
       "Artículo 40. Situaciones de violencia sobre la mujer en"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-74",
+      "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title6",
+      "art-98",
+      "Artículo 98. Acciones frente a la publicidad ilícita."
     ]
   ],
   "vertebrar": [
@@ -100341,6 +100803,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-91",
+      "Artículo 91. Protección de los cauces y de las vegas fl"
     ]
   ],
   "verdaderamente": [
@@ -102161,6 +102629,30 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-13",
+      "Artículo 13. Clasificación de los terrenos a efectos de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-14",
+      "Artículo 14. Terrenos cinegéticos de aprovechamiento co"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-25",
+      "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "venganza": [
@@ -102575,6 +103067,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-83",
       "Artículo 83. De las infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ],
   "vein": [
@@ -103627,6 +104125,42 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "vegadeo": [
@@ -103687,6 +104221,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "vedras": [
@@ -103769,6 +104309,48 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "versal": [
@@ -104017,6 +104599,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-32",
       "Artículo 32. Vedados de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-15",
+      "Artículo 15. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-16",
+      "Artículo 16. Cotos de caza."
     ]
   ],
   "vedadas": [
@@ -104271,6 +104865,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Artículo 21. De la suspensión de la actividad cinegétic"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "venciminto": [
@@ -104431,6 +105031,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
     ]
   ],
   "veci": [
@@ -104755,6 +105361,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-19",
       "Artículo 19. Agencia Gallega de Innovación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ],
   "venture": [
@@ -105259,6 +105871,104 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-28",
       "Artículo 28. Declaración de utilidad pública de los bie"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ]
+  ],
+  "vegaquemada": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "vegacervera": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
+    ]
+  ],
+  "vegarada": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ]
+  ],
+  "vergano": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ]
 };

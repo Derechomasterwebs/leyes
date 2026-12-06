@@ -17251,6 +17251,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-15",
       "Artículo 15. Fomento de la formación profesional dual."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-41",
+      "Artículo 41. De las diputaciones forales."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-42",
+      "Artículo 42. De los ayuntamientos."
     ]
   ],
   "ajus": [

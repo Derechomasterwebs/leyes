@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2011-7707 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2011-7707"] = {
+  "idBoe": "BOE-A-2011-7707",
+  "titulo": "Ley 2/2011, de 10 de febrero, de creación del Colegio Oficial de Terapeutas Ocupacionales de Castilla-La Mancha.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20110210",
+  "fechaPublicacion": "20110430",
+  "fechaVigencia": "20110313",
+  "fechaActualizacionBoe": "20251219T130558Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-cm/l/2011/02/10/2",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la Ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Fines y funciones.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Ámbito territorial.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Ámbito personal.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Relaciones con la Administración.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2011-7707/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

@@ -6459,6 +6459,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "hemerotecas": [
@@ -7905,6 +7911,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-35",
       "Artículo 35. Documentación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-31",
+      "Artículo 31. Infraestructuras de telecomunicaciones (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "hechas": [
@@ -16521,6 +16539,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-11",
       "Artículo 11. Régimen de comunicación y estancia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-69",
+      "Artículo 69. Criterios de aplicación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-74",
+      "Artículo 74. Derechos de las personas menores de edad c"
     ]
   ],
   "heterogenea": [
@@ -18415,6 +18445,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "heladas": [
@@ -18471,6 +18513,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-115",
       "Artículo 115. Programa REDAREX Plus."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "hectogrado": [
@@ -19109,6 +19157,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hertzianas": [
@@ -19781,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "herido": [
@@ -20111,6 +20177,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "hemicelulosa": [
@@ -20277,6 +20349,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-60",
+      "Artículo 60. La ordenación del sistema agrario en la Mo"
     ]
   ],
   "hermetica": [
@@ -21795,6 +21873,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "henificado": [
@@ -21995,6 +22079,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-27",
       "Artículo 27. La Biblioteca, Hemeroteca y Archivo."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas de sensibilización."
     ]
   ],
   "hemorragicas": [
@@ -22841,6 +22931,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "hematologicos": [
@@ -23423,6 +23519,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-45",
       "Artículo 45. Transmisión mortis causa del derecho del a"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-82",
+      "Artículo 82. Derecho a la información, atención y asist"
     ]
   ],
   "heniles": [
@@ -23635,6 +23737,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-20",
       "Artículo 20. Solicitud, forma y momento de las consulta"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-67",
+      "Artículo 67. Foro de Innovación Agraria y Alimentaria."
     ]
   ],
   "hemoterapicos": [

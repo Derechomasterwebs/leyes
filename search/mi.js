@@ -3255,6 +3255,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "militar": [
@@ -16349,6 +16355,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-18",
       "Artículo 18. Composición del Consejo de Comunidades Ast"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-22",
+      "Artículo 22. Desarrollo del principio de interseccional"
     ]
   ],
   "migratorios": [
@@ -30593,6 +30605,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-11",
+      "Artículo 11. Términos en que debe ejercerse la gestión "
     ]
   ],
   "minusvalias": [
@@ -35051,6 +35075,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-40",
       "Artículo 40. Disposición general."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de los Planes de fomento de la le"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-26",
+      "Artículo 26. Prevención en el ámbito de la salud."
     ]
   ],
   "microfilmes": [
@@ -40589,6 +40625,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
     ]
   ],
   "minoria": [
@@ -41443,6 +41485,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-18",
       "Artículo 18. Del inicio de la investigación a instancia"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-51",
+      "Artículo 51. Circunstancias agravantes y atenuantes de "
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación obligatoria y minoría de edad."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-49",
+      "Artículo 49. Circunstancias agravantes y atenuantes de "
     ]
   ],
   "miras": [
@@ -47073,6 +47139,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-31",
       "Artículo 31. Definición, estructura y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-14",
+      "Artículo 14. Organización."
     ]
   ],
   "minorando": [
@@ -47859,6 +47931,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-18",
       "Artículo 18. Superficie."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "minorados": [
@@ -48143,6 +48227,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitaciones generales."
     ]
   ],
   "microbuses": [
@@ -48489,6 +48579,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-66",
       "Artículo 66. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-70",
+      "Artículo 70. Créditos y programas de nueva creación."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-48",
+      "Artículo 48. Graduación de las sanciones."
     ]
   ],
   "mililitros": [
@@ -50085,6 +50187,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
     ]
   ],
   "mililitro": [
@@ -51679,6 +51793,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "minimice": [
@@ -52663,6 +52783,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-19",
       "Artículo 19. Condiciones generales para la instalación "
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "minimizados": [
@@ -53249,6 +53381,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-27",
       "Artículo 27. Estimación por cálculo global de la contam"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-56",
+      "Artículo 56. La autorización sanitaria."
     ]
   ],
   "mitiguen": [
@@ -53499,6 +53637,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-13",
       "Artículo 13. Validación y calificación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-16",
+      "Artículo 16. Equipamientos comerciales (B)."
     ]
   ],
   "minoritarias": [
@@ -54583,6 +54727,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración del mandato."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-31",
+      "Artículo 31. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-44",
+      "Artículo 44. Duración del mandato y renovación."
     ]
   ],
   "milimetro": [
@@ -55237,6 +55393,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "minera": [
@@ -56559,6 +56721,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-59",
       "Artículo 59. Procedimiento y competencia."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-102",
+      "Artículo 102. Inspección."
     ]
   ],
   "microcreditos": [
@@ -56887,6 +57055,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Programación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos para acceder al cargo de consej"
     ]
   ],
   "microeconomicos": [
@@ -58563,6 +58737,48 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-32",
       "Artículo 32. Órgano autonómico de coordinación y partic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-12",
+      "Artículo 12. Clasificación de las especies."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-14",
+      "Artículo 14. Terrenos cinegéticos de aprovechamiento co"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-30",
+      "Artículo 30. Normas, decretos y órdenes forales de caza"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-31",
+      "Artículo 31. La orden foral de vedas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "minos": [
@@ -59405,6 +59621,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-32",
       "Artículo 32. Aportaciones no integrables a capital de c"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-88",
+      "Artículo 88. Organizaciones profesionales agrarias más "
     ]
   ],
   "mimbre": [
@@ -61033,6 +61255,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-37",
+      "Artículo 37. Dispositivos auxiliares."
     ]
   ],
   "mitigarlo": [
@@ -62771,6 +62999,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ministracion": [
@@ -64099,6 +64333,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-24",
       "Artículo 24. Evaluación climática estratégica de planes"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "microbiota": [
@@ -65477,6 +65717,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-185",
       "Artículo 185. Regulación de aprovechamientos específico"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-74",
+      "Artículo 74. Especializaciones."
     ]
   ],
   "microfinanciacion": [
@@ -66445,6 +66691,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-51",
       "Artículo 51. Competencias y funciones de los consorcios"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ]
 };

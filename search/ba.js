@@ -19895,6 +19895,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-28",
       "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "bajas": [
@@ -23423,6 +23429,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-80",
       "Artículo 80. Bares."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-71",
+      "Artículo 71. Modalidades."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-72",
+      "Artículo 72. Definiciones."
     ]
   ],
   "bancaria": [
@@ -24897,6 +24915,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
     ]
   ],
   "barras": [
@@ -29705,6 +29729,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-15",
       "Artículo 15. La Dirección."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen económico y financiero."
     ]
   ],
   "bancarias": [
@@ -37007,6 +37037,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-60",
       "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-59",
+      "Artículo 59. Hotel Balneario."
     ]
   ],
   "bachiller": [
@@ -40727,6 +40763,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-11",
+      "Artículo 11. Lugar de presentación de las solicitudes."
     ]
   ],
   "balear": [
@@ -43051,6 +43105,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-28",
       "Artículo 28. Servicios turísticos."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-20",
+      "Artículo 20. Condiciones y efectos de la integración de"
     ]
   ],
   "baile": [
@@ -43793,6 +43853,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "bateas": [
@@ -44337,6 +44403,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-88",
       "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "barracas": [
@@ -44515,6 +44593,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-70",
       "Artículo 70. Responsabilidad en accidentes de tráfico o"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-49",
+      "Artículo 49. Señalización de batidas, líneas de tiro y "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "bastando": [
@@ -47407,6 +47509,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "basar": [
@@ -50269,6 +50377,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-34",
       "Artículo 34. Composición de la Comisión de Garantías de"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
     ]
   ],
   "ballesteros": [
@@ -50827,6 +50941,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Retirada de símbolos, leyendas y menciones"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-89",
+      "Artículo 89. La señalización como medida de difusión de"
     ]
   ],
   "balancin": [
@@ -53103,6 +53223,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-18",
       "Artículo 18. Definición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-47",
+      "Artículo 47. Recuperación de zonas ambientalmente degra"
     ]
   ],
   "banistas": [
@@ -55795,6 +55921,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-7",
       "Artículo 7. Lugar de realización de las prestaciones de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "balizaje": [
@@ -56249,6 +56381,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-31",
       "Artículo 31. Normas especiales para artefactos navales "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "balistico": [
@@ -56483,6 +56621,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-47",
       "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
     ]
   ],
   "balmis": [
@@ -56559,6 +56703,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
     ]
   ],
   "balling": [
@@ -56765,6 +56915,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-60",
       "Artículo 60. Hotel balneario."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-59",
+      "Artículo 59. Hotel Balneario."
     ]
   ],
   "balleneros": [
@@ -57049,6 +57205,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
     ]
   ],
   "baiona": [
@@ -57783,6 +57975,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-49",
+      "Artículo 49. Señalización de batidas, líneas de tiro y "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-50",
+      "Artículo 50. Seguridad en la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "bario": [
@@ -57895,6 +58111,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-29",
       "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
     ]
   ],
   "batidores": [
@@ -58477,6 +58699,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-32",
       "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
     ]
   ],
   "basque": [
@@ -58497,6 +58725,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title10",
       "art-94",
       "Artículo 94. Ordenación y promoción del deporte de alto"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "bacara": [
@@ -58843,6 +59077,46 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
+    ]
+  ],
+  "batidoras": [
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-34",
+      "Artículo 34. Medios de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-50",
+      "Artículo 50. Seguridad en la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ]
+  ],
+  "banquetes": [
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-71",
+      "Artículo 71. Modalidades."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-72",
+      "Artículo 72. Definiciones."
     ]
   ]
 };

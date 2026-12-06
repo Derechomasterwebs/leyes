@@ -27287,6 +27287,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-38",
       "Artículo 38. Consejo Extremeño de Ciudadanos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
     ]
   ],
   "gaciones": [
@@ -29117,6 +29123,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "galvanicos": [
@@ -33955,6 +33967,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-28",
       "Artículo 28. Servicios mínimos de los municipios turíst"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-40",
+      "Artículo 40. Planificación de actuaciones y programació"
     ]
   ],
   "gallegas": [
@@ -36349,6 +36367,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Producto inseguro."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-25",
+      "Artículo 25. Bibliotecas centrales de red urbana munici"
     ]
   ],
   "gananciales": [
@@ -41923,6 +41947,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "garantir": [
@@ -44283,6 +44319,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-32",
       "Artículo 32. Promoción y comercialización."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción y fomento de la calidad."
     ]
   ],
   "gana": [
@@ -44973,6 +45015,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Adscripción y domicilio."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-6",
+      "Artículo 6. Sede."
     ]
   ],
   "gamiento": [
@@ -46561,6 +46609,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-56",
       "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-32",
+      "Artículo 32. Marcas de excelencia turística e incentivo"
     ]
   ],
   "gargantillo": [
@@ -46905,6 +46959,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-23",
+      "Artículo 23. Diversificación de la oferta turística."
     ]
   ],
   "gastronomicos": [
@@ -46971,6 +47031,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "garse": [
@@ -47877,6 +47943,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-2",
+      "Artículo 2. Desafectación."
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-5",
+      "Artículo 5. Cesión de los terrenos desafectados."
     ]
   ],
   "gaitanes": [

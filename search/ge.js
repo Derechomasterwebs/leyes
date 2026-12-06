@@ -11371,6 +11371,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-38",
+      "Artículo 38. Información al Parlamento."
     ]
   ],
   "geograficos": [
@@ -24677,6 +24689,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "generalista": [
@@ -29819,6 +29837,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-57",
       "Artículo 57. Colaboración."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices de actuación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-8",
+      "Artículo 8. Información."
     ]
   ],
   "generalizada": [
@@ -30157,6 +30187,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generalizado": [
@@ -30855,6 +30891,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-80",
+      "Artículo 80. El alcance de las nuevas tecnologías de la"
     ]
   ],
   "generada": [
@@ -38133,6 +38181,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-67",
       "Artículo 67. Medidas para erradicar la violencia ejerci"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-40",
+      "Artículo 40. Autorizaciones a la Dirección General comp"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de autoprotección."
     ]
   ],
   "generadora": [
@@ -38519,6 +38579,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "gestiones": [
@@ -47055,6 +47127,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-14",
       "Artículo 14. Provisionalidad del régimen de usos."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de fomento de la lectura."
     ]
   ],
   "gestacion": [
@@ -47567,6 +47645,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Complemento por incapacidad temporal, emba"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del mediador familiar."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-29",
+      "Artículo 29. Promoción interna."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-44",
+      "Artículo 44. Prestación."
     ]
   ],
   "gestiona": [
@@ -51601,6 +51697,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-11",
+      "Artículo 11. Registro General de Explotaciones Agrarias"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-23",
+      "Artículo 23. Métodos de producción."
     ]
   ],
   "gestoria": [
@@ -52217,6 +52325,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-18",
       "Artículo 18. Acuerdos con los ayuntamientos."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-12",
+      "Artículo 12. Difusión de estudios e investigaciones."
     ]
   ],
   "generaria": [
@@ -52683,6 +52797,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title12",
       "art-54",
       "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio social de base."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-32",
+      "Artículo 32. Colaboración con otras entidades territori"
     ]
   ],
   "genericamente": [
@@ -55649,6 +55775,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "geologico": [
@@ -56491,6 +56623,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-49",
       "Artículo 49. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-88",
+      "Artículo 88. Protección de los puntos de interés geológ"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-89",
+      "Artículo 89. La señalización como medida de difusión de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "generaran": [
@@ -57111,6 +57273,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "generarse": [
@@ -57503,6 +57671,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-45",
       "Artículo 45. Evaluación de impacto ambiental de proyect"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de autoprotección."
     ]
   ],
   "generaron": [
@@ -59457,6 +59631,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-9",
       "Artículo 9. Subrogación en los contratos suscritos por "
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "generalist": [
@@ -59733,6 +59913,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-65",
       "Artículo 65. Razas ganaderas autóctonas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-23",
+      "Artículo 23. Métodos de producción."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-44",
+      "Artículo 44. Razas animales."
     ]
   ],
   "gestionables": [
@@ -60121,6 +60313,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-57",
       "Artículo 57. Colaboración."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-4",
+      "Artículo 4. Directrices de actuación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-5",
+      "Artículo 5. Centros y Servicios de atención a la matern"
     ]
   ],
   "generalistas": [
@@ -60665,6 +60887,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-9",
+      "Artículo 9. Expediente electrónico."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-23",
+      "Artículo 23. Calidad en la gestión."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines básicos de la política turística."
     ]
   ],
   "generalizaran": [
@@ -61453,6 +61699,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-42",
       "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gerontologica": [
@@ -63191,6 +63443,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ],
   "gei": [
@@ -63969,6 +64227,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-90",
       "Artículo 90. Lugares geológicos o paleontológicos de in"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-38",
+      "Artículo 38. Profesiones turísticas."
     ]
   ],
   "gestcuotas": [
@@ -66027,6 +66291,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-10",
+      "Artículo 10. Ordenación del territorio y urbanismo."
     ]
   ],
   "geotecnicos": [
@@ -66167,6 +66437,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-12",
       "Artículo 12. Facultades del agente edificador."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "geomecanicas": [
@@ -67009,6 +67285,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "gel": [
@@ -67765,6 +68047,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-16",
       "Artículo 16. Conservación del germoplasma."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-23",
+      "Artículo 23. Métodos de producción."
     ]
   ],
   "generacional": [
@@ -68259,6 +68547,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Actuaciones dirigidas a la incorporación de"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-72",
+      "Artículo 72. Principio básico de actuación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-19",
+      "Artículo 19. Principios rectores."
     ]
   ],
   "genica": [
@@ -69235,6 +69535,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-113",
       "Artículo 113. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "gelatinas": [
@@ -70685,6 +70991,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-42",
+      "Artículo 42. Asociaciones de utilidad pública."
     ]
   ],
   "gestionandolas": [
@@ -71361,6 +71679,28 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-48",
       "Artículo 48. Tarifas."
+    ]
+  ],
+  "geras": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "gestionaban": [
+    [
+      "BOE-A-2011-4885",
+      "title1",
+      "art-1",
+      "Artículo 1. Transformación de fundaciones del sector pú"
     ]
   ]
 };

@@ -280,5 +280,19 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-63",
       "Artículo 63. Oficinas de atención a las víctimas del de"
     ]
+  ],
+  "oapib": [
+    [
+      "BOE-A-2011-7709",
+      "title4",
+      "art-50",
+      "Artículo 50. Oficina de Evaluación Pública de las Illes"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
+    ]
   ]
 };

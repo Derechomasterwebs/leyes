@@ -28175,6 +28175,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-21",
       "Artículo 21. Limitaciones a la publicidad de bebidas al"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "formados": [
@@ -46939,6 +46945,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "formadas": [
@@ -51619,6 +51631,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-24",
       "Artículo 24. Enseñanzas de formación profesional."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-18",
+      "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines básicos de la política turística."
     ]
   ],
   "formalizados": [
@@ -56455,6 +56479,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Comisión Técnica de Coordinación en materia"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación en el ámbito judicial."
     ]
   ],
   "foros": [
@@ -64025,6 +64055,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-31",
+      "Artículo 31. Infraestructuras de telecomunicaciones (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición y estructura de la Red de Bibli"
     ]
   ],
   "fortuitas": [
@@ -65767,6 +65821,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-16",
       "Artículo 16. Promoción y protección de las artes visual"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "formaba": [
@@ -65811,6 +65871,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Incompatibilidades después del cese en el c"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-73",
+      "Artículo 73. Créditos de compromiso."
     ]
   ],
   "fotolito": [
@@ -68967,6 +69033,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-5",
       "Artículo 5. Censo de víctimas."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "fotografia": [
@@ -76263,6 +76335,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-96",
       "Artículo 96. Fomento de los estudios turísticos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-31",
+      "Artículo 31. Formación turística."
     ]
   ],
   "fotogrametria": [
@@ -76711,6 +76789,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-63",
       "Artículo 63. Derecho de desistimiento."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-56",
+      "Artículo 56. Comisión de la Obra Benéfico-Social."
     ]
   ],
   "forzosas": [
@@ -78457,6 +78541,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Cese, suspensión y suplencia de las vocales"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-111",
+      "Artículo 111. Fases de ejecución."
     ]
   ],
   "forestalmente": [
@@ -79321,6 +79411,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-93",
       "Artículo 93. Cumplimiento del objetivo de estabilidad p"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title3",
+      "art-13",
+      "Artículo 13. Cumplimiento del objetivo de estabilidad p"
     ]
   ],
   "formarlo": [
@@ -79621,6 +79717,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "foso": [
@@ -80257,6 +80365,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-22",
       "Artículo 22. Infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
     ]
   ],
   "fomentandose": [
@@ -80357,6 +80471,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-97",
       "Artículo 97. Concepto de pastos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-36",
+      "Artículo 36. Productos para la alimentación animal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-61",
+      "Artículo 61. Agricultura ecológica, producción integrad"
     ]
   ],
   "forraje": [
@@ -82453,6 +82579,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "foco": [
@@ -83099,6 +83231,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones esenciales de salud pública."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto de apoyo familiar."
     ]
   ],
   "formarles": [
@@ -83279,6 +83417,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "forzosamente": [
@@ -84327,6 +84483,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-18",
       "Artículo 18. Las comunidades catalanas virtuales en el "
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-8",
+      "Artículo 8. Bomberos voluntarios."
     ]
   ],
   "forestadas": [
@@ -84377,6 +84539,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25. Del acceso a la propiedad."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "follaje": [
@@ -86721,6 +86889,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-27",
       "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
     ]
   ],
   "folclore": [
@@ -87095,6 +87269,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento de declaración de los Bienes"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fonas": [
@@ -88595,6 +88781,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-20",
       "Artículo 20. Personalidad, adscripción, régimen jurídic"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "formalizasen": [
@@ -89423,6 +89615,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "fotografiados": [
@@ -90477,6 +90675,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-14",
       "Artículo 14. Principios."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de la mediación famili"
     ]
   ],
   "fotodinamica": [
@@ -90995,6 +91199,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-64",
+      "Artículo 64. Un modelo de turismo sostenible (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "forestas": [
@@ -91291,6 +91513,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. De los procesos del sistema escénico y de l"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "folcloricas": [
@@ -91375,6 +91603,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios orientadores."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-4",
+      "Artículo 4. Fomento de la lectura."
     ]
   ],
   "folkloricas": [
@@ -92063,6 +92297,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "focaliza": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-14",
+      "Artículo 14. Directrices para la corrección del déficit"
+    ]
+  ],
+  "foder": [
+    [
+      "BOE-A-2011-7842",
+      "title1",
+      "art-1",
+      "Artículo 1. Objetivos"
+    ]
+  ],
+  "foral17": [
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la Declaración de Volunt"
     ]
   ]
 };

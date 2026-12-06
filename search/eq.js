@@ -9057,6 +9057,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-17",
       "Artículo 17. Régimen laboral y de la Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-55",
+      "Artículo 55. Marca de Excelencia en Igualdad."
     ]
   ],
   "equivalentes": [
@@ -14081,6 +14087,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-11",
       "Artículo 11. Coordinación en los transportes urbanos."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "equipararan": [
@@ -15999,6 +16011,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title9",
       "art-148",
       "Artículo 148. Equipamientos deportivos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "equivalent": [
@@ -18483,6 +18501,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-36",
       "Artículo 36. Actuaciones administrativas de protección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-45",
+      "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title5",
+      "art-59",
+      "Artículo 59. Anteproyectos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-14",
+      "Artículo 14. Directrices para la corrección del déficit"
     ]
   ],
   "equitativos": [
@@ -19551,6 +19587,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-115",
       "Artículo 115. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title2",
+      "art-9",
+      "Artículo 9. De las personas mediadoras."
     ]
   ],
   "equipaje": [
@@ -20493,6 +20535,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-21",
       "Artículo 21. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-41",
+      "Artículo 41. Declaración oficial de enfermedad."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-8",
+      "Artículo 8. Bomberos voluntarios."
     ]
   ],
   "equipar": [
@@ -21271,6 +21325,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-36",
       "Artículo 36. Publicidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "equivoca": [
@@ -21979,6 +22039,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-16",
       "Artículo 16. Programa de armonización y desarrollo de a"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title3",
+      "art-11",
+      "Artículo 11. Escenario presupuestario plurianual."
     ]
   ],
   "equivalga": [
@@ -22961,6 +23027,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-65-bis",
       "Artículo 65 bis. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-64",
+      "Artículo 64. Zonas de acampada de titularidad pública."
     ]
   ],
   "equiparse": [
@@ -26159,6 +26231,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-15",
       "Artículo 15. Modificación del título III del texto refu"
+    ]
+  ],
+  "equinococosis": [
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ]
 };

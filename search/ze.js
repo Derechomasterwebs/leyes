@@ -201,6 +201,36 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-58",
       "Artículo 58. Declaración de las zonas Red Natura 2000."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "zec": [
@@ -419,6 +449,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-58",
       "Artículo 58. Declaración de las zonas Red Natura 2000."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
     ]
   ],
   "zee": [

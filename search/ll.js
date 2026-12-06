@@ -14311,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title13",
       "art-68",
       "Artículo 68. Infracciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-95",
+      "Artículo 95. Formación de profesionales e investigación"
     ]
   ],
   "llegasen": [
@@ -15799,6 +15805,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "llegado": [
@@ -21521,6 +21533,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-41",
       "Artículo 41. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-3",
+      "Artículo 3. Acción pública en materia de protección civ"
     ]
   ],
   "llamando": [
@@ -22457,6 +22475,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones y convenios."
     ]
   ],
   "llamaran": [
@@ -23039,6 +23063,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-81",
       "Artículo 81. Concepto."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-56",
+      "Artículo 56. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-75",
+      "Artículo 75. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-76",
+      "Artículo 76. Concepto."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-81",
+      "Artículo 81. Organizadores Profesionales de Congresos."
     ]
   ],
   "llevare": [
@@ -26503,6 +26551,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-12-2013-de-20-de-dic",
       "Artículo segundo. Modificación de la Ley 12/2013, de 20"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
     ]
   ],
   "llubi": [
@@ -26851,6 +26911,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-51",
       "Artículo 51. Limitaciones adicionales relativas al cicl"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "llego": [
@@ -28147,6 +28213,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "llevandolas": [
@@ -28283,6 +28355,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Denominación, delimitación y extensión de l"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "llenador": [
@@ -28679,6 +28763,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-24",
       "Artículo 24. Información a los consumidores, usuarios, "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "llenan": [
@@ -29119,6 +29209,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-81",
       "Artículo 81. De las infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "llegaron": [
@@ -29195,6 +29291,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-62",
       "Artículo 62. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "llima": [

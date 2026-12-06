@@ -3277,6 +3277,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title10",
       "art-134",
       "Artículo 134. Alcance de la protección."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-35",
+      "Artículo 35. Directrices sobre la conectividad espacial"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
     ]
   ],
   "aislada": [
@@ -6507,6 +6519,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "aitat": [
@@ -7197,6 +7215,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-19",
       "Artículo 19. Autorización y modificación de instalacion"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "airline": [

@@ -8403,6 +8403,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-181",
       "Artículo 181. Cortes arbitrales."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-34",
+      "Artículo 34. Conciliación y arbitraje."
     ]
   ],
   "lactancia": [
@@ -9559,6 +9565,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-60",
+      "Artículo 60. Embarazo, maternidad y paternidad."
     ]
   ],
   "laborables": [
@@ -10113,6 +10125,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-29",
+      "Artículo 29. Adopción de medidas."
     ]
   ],
   "laborable": [
@@ -15551,6 +15569,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-5",
       "Artículo 5. Del reconocimiento de los centros vascos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ],
   "lamina": [
@@ -17451,6 +17475,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lados": [
@@ -17957,6 +17999,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "lapso": [
@@ -18587,6 +18635,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-41",
       "Artículo 41. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-109",
+      "Artículo 109. Medidas complementarias en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-94",
+      "Artículo 94. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -19723,6 +19783,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-118",
       "Artículo 118. Cuotas de la tasa por controles sanitario"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-74",
+      "Artículo 74. Especializaciones."
     ]
   ],
   "largos": [
@@ -21401,6 +21467,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la caza."
     ]
   ],
   "lastres": [
@@ -23439,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1. Reducción de retribuciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "lanos": [
@@ -23497,6 +23575,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-42",
       "Artículo 42. Recuperación del coste de los servicios de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "lancara": [
@@ -24669,6 +24753,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-85",
       "Artículo 85. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-49",
+      "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "lagar": [
@@ -24795,6 +24891,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos y características de prestaciones."
     ]
   ],
   "lavable": [
@@ -26147,6 +26249,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "laboriosidad": [
@@ -27919,6 +28033,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "labrarse": [
@@ -28005,6 +28131,14 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "labias": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

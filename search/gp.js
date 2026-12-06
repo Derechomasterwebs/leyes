@@ -93,6 +93,12 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficina de Atención a la Víctima del Delit"
     ]
   ],
   "gpotn": [

@@ -14553,6 +14553,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipo de gravamen y cuota tributaria."
     ]
   ],
   "aerogeneradores": [
@@ -14813,6 +14819,42 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible y exenciones."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-7",
+      "Artículo 7. Base imponible."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-8",
+      "Artículo 8. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-7842",
+      "title2",
+      "art-9",
+      "Artículo 9. Declaraciones, plazos y lugar de presentaci"
     ]
   ],
   "aeroespacial": [
@@ -19163,6 +19205,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title6",
       "art-60",
       "Artículo 60. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "aeroclub": [
@@ -21549,6 +21597,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "aerostatico": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ]
 };

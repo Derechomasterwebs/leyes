@@ -921,6 +921,18 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-11",
       "Artículo 11. Exenciones y bonificaciones en tasas auton"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-89",
+      "Artículo 89. Asociaciones de productores de Euskadi."
     ]
   ],
   "ovalos": [

@@ -12045,6 +12045,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-9",
       "Artículo 9. Nombramiento."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-8",
+      "Artículo 8. Constitución, sesiones y actas."
     ]
   ],
   "volviendo": [
@@ -12935,6 +12941,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-118",
       "Artículo 118. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title2",
+      "art-15",
+      "Artículo 15. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-102",
+      "Artículo 102. Prescripción."
     ]
   ],
   "votado": [
@@ -17885,6 +17903,42 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-4",
       "Artículo 4. Voluntariedad de la colegiación."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios rectores de la mediación familia"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de la mediación famili"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-5",
+      "Artículo 5. Voluntariedad."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-37",
+      "Artículo 37. Reunión inicial e información."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-38",
+      "Artículo 38. Acta inicial de la reunión."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-54",
+      "Artículo 54. Actuaciones de responsabilidad social de l"
     ]
   ],
   "volado": [
@@ -18165,6 +18219,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-9",
       "Artículo 9. Grado alcohólico."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "volvera": [
@@ -18773,6 +18833,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-38",
       "Artículo 38. Prescripción."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title7",
+      "art-104",
+      "Artículo 104. Régimen de prescripción."
     ]
   ],
   "voluntarios": [
@@ -24437,6 +24503,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-37",
       "Artículo 37. Composición del Consejo Gallego de Acción "
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de designación y sustitución."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-15",
+      "Artículo 15. Estructura de los consejos reguladores."
     ]
   ],
   "voluminosos": [
@@ -25459,6 +25537,102 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-7",
       "Artículo 7. Comunicación de las voluntades anticipadas "
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a la declaración de volun"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación de las me"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la Declaración de Volunt"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre la persona representante designada e"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la Declaración de Volun"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-25",
+      "Artículo 25. Asesoramiento especializado en cuidados pa"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title5",
+      "art-28",
+      "Artículo 28. Infracciones y sanciones."
     ]
   ],
   "volviesen": [
@@ -25887,6 +26061,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-48",
       "Artículo 48. Sistema de Información sobre servicios soc"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-41",
+      "Artículo 41. De las diputaciones forales."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-51",
+      "Artículo 51. Tipos de registros de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title6",
+      "art-79",
+      "Artículo 79. Sistema Vasco de Información sobre Servici"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "volantillas": [
@@ -27101,6 +27299,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "voladores": [
@@ -28035,6 +28239,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-81",
       "Artículo 81. Programas de tecnificación deportiva y ser"
+    ]
+  ],
+  "voluminosas": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ]
 };

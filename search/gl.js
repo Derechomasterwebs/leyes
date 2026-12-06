@@ -619,6 +619,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-8",
       "Artículo 8. Administración industrial."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
     ]
   ],
   "globales": [
@@ -3973,6 +3979,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "glacial": [
@@ -4367,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-45",
+      "Artículo 45. De la producción forestal."
     ]
   ],
   "glicinuria": [
@@ -4429,6 +4447,34 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "articulo-duodecimo",
       "Artículo duodécimo."
+    ]
+  ],
+  "glorio": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-18",
+      "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "globalizadoras": [
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

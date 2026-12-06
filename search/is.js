@@ -4327,6 +4327,24 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "isoconductividad": [
@@ -4695,6 +4713,48 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Internaci"
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización para el comienzo de actividade"
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-4",
+      "Artículo 4. Plazo de funcionamiento de la Universidad I"
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-5",
+      "Artículo 5. Inspección y control."
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-6",
+      "Artículo 6. Variación de las condiciones de reconocimie"
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-7",
+      "Artículo 7. Memoria de las actividades."
     ]
   ],
   "isabelle": [
@@ -5715,6 +5775,14 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "isoba": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

@@ -16705,6 +16705,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-10",
       "Artículo 10. Reservas en el transporte."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones leves."
     ]
   ],
   "utilizo": [
@@ -17417,6 +17429,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-31",
       "Artículo 31. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-50",
+      "Artículo 50. La identificación de los productos agrario"
     ]
   ],
   "utiliza": [
@@ -19003,6 +19021,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title8",
       "art-113",
       "Artículo 113. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "utilizable": [
@@ -19257,6 +19281,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-16",
       "Artículo 16. Productos enológicos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "utilizaciones": [

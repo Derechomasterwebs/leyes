@@ -4899,6 +4899,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-96",
       "Artículo 96. Modificación del artículo 6 de la Ley 34/2"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "ilegalidades": [
@@ -8491,6 +8497,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title11",
+      "art-40",
+      "Artículo 40. Régimen jurídico de las inscripciones."
     ]
   ],
   "ilegitimos": [
@@ -9877,6 +9889,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Garantía de derechos."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "ilmo": [
@@ -10177,6 +10201,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
     ]
   ],
   "ilegitimidad": [
@@ -10369,6 +10399,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-37",
+      "Artículo 37. Dispositivos auxiliares."
     ]
   ],
   "ilevadas": [

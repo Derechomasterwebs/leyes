@@ -4479,6 +4479,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-88",
       "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-43",
+      "Artículo 43. Accesibilidad."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-74",
+      "Artículo 74. Especializaciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-82",
+      "Artículo 82. Actividades turísticas alternativas."
     ]
   ],
   "ofrecer": [
@@ -16421,6 +16439,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-23",
       "Artículo 23. Competencias de las entidades locales de G"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-56",
+      "Artículo 56. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-75",
+      "Artículo 75. Actividades turísticas complementarias."
     ]
   ],
   "ofrecido": [
@@ -22889,6 +22919,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-27",
       "Artículo 27. Reutilización de la información administra"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las bibliotecas de la red de"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-16",
+      "Artículo 16. Acceso a redes electrónicas."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de las bibliotecas de la Red de "
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-19",
+      "Artículo 19. Acceso a redes electrónicas."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficina de Atención a la Víctima del Delit"
     ]
   ],
   "ofreciera": [
@@ -24735,6 +24795,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Movilidad."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación en el ámbito educativo."
     ]
   ],
   "ofendida": [
@@ -24887,6 +24953,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-11",
       "Artículo 11. Responsabilidad y reparación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-102",
+      "Artículo 102. Medidas educativas correctoras."
     ]
   ],
   "ofertaran": [
@@ -26667,6 +26739,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Modificación del artículo 2 de la Ley 2/19"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title4",
+      "art-22",
+      "Artículo 22. Escalas y categorías."
     ]
   ],
   "ofimaticos": [
@@ -28293,6 +28371,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Venta en promoción."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-5",
+      "Artículo 5. Tipología y clasificación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto de apoyo familiar."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-88",
+      "Artículo 88. Funciones de la Federación."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-22",
+      "Artículo 22. Definición."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-32",
+      "Artículo 32. Oficina de Atención a la Víctima del Delit"
     ]
   ],
   "ofrecerla": [
@@ -28905,6 +29019,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a la limitación del esfue"
     ]
   ],
   "ofenda": [
@@ -29363,6 +29483,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "off": [
@@ -30309,6 +30447,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-122",
       "Artículo 122. Ofrecimientos y declaración de idoneidad "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-32",
+      "Artículo 32. Colaboración con otras entidades territori"
     ]
   ],
   "ofrecerlos": [
@@ -30621,6 +30765,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-15",
       "Artículo 15. Infracciones profesionales."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
     ]
   ],
   "oftalmologo": [
@@ -31345,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-157",
       "Artículo 157. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "oficioal": [

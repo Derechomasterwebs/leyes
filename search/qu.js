@@ -6591,6 +6591,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
     ]
   ],
   "quedara": [
@@ -9079,6 +9085,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-51",
       "Artículo 51. Modificación del título XXVI del texto ref"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "quality": [
@@ -17567,6 +17579,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-70",
       "Artículo 70. Plan sobre Adicciones de Euskadi."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones y convenios."
     ]
   ],
   "quintos": [
@@ -19141,6 +19159,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-19",
       "Artículo 19. Autorizaciones de empresas de juego."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de actuación de los miembros de"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "quedase": [
@@ -22145,6 +22175,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-56",
       "Artículo 56. Tasas por servicios de los Consejos Regula"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "quinque": [
@@ -30681,6 +30717,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
     ]
   ],
   "queriendo": [
@@ -31271,6 +31313,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "quedare": [
@@ -34281,6 +34335,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-108",
       "Artículo 108. Custodia de títulos."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-101",
+      "Artículo 101. No realización de proyectos."
     ]
   ],
   "queso": [
@@ -34361,6 +34421,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "quebranten": [
@@ -34541,6 +34607,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-5",
       "Artículo 5. Obligación de registrar las operaciones de "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-65",
+      "Artículo 65. Reparación del daño."
     ]
   ],
   "quincenal": [
@@ -34603,6 +34675,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-61",
       "Artículo 61. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-65",
+      "Artículo 65. Reparación del daño."
     ]
   ],
   "quedarian": [
@@ -35379,6 +35457,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "quemados": [
@@ -35467,6 +35557,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "queserias": [
@@ -35639,6 +35735,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones muy graves."
     ]
   ],
   "quinquagesima": [
@@ -35939,6 +36041,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "quinquenios": [
@@ -36187,6 +36295,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-79",
       "Artículo 79. Plazos generales."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a las personas que puedan"
     ]
   ],
   "querellada": [
@@ -37591,6 +37705,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-53",
       "Artículo 53. Incompatibilidades."
+    ]
+  ],
+  "quebrase": [
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-35",
+      "Artículo 35. Régimen de prescripciones."
     ]
   ]
 };

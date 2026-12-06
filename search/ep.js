@@ -487,6 +487,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-17",
       "Artículo 17. Medidas para nuevos desarrollos urbanístic"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
     ]
   ],
   "epoca": [
@@ -1383,6 +1389,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "epidemiologica": [
@@ -4865,6 +4877,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-40",
+      "Artículo 40. De los perros."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-54",
+      "Artículo 54. Servicios contra incendios forestales y de"
     ]
   ],
   "epidemiologicas": [
@@ -5577,6 +5601,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-9",
       "Artículo 9. Actividades instrumentales del sistema."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-41",
+      "Artículo 41. Declaración oficial de enfermedad."
     ]
   ],
   "epizootias": [
@@ -6203,6 +6233,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-65",
       "Artículo 65. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "episiotomia": [
@@ -6539,6 +6587,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-6",
       "Artículo 6. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
     ]
   ],
   "epidemiologia": [
@@ -7467,6 +7521,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title9",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
     ]
   ],
   "epizootiologicos": [
@@ -7701,6 +7761,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-8",
       "Artículo 8. Suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
     ]
   ],
   "epitome": [
@@ -8063,6 +8129,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. El Servicio de Intervención Rápida."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "epizootiologicas": [

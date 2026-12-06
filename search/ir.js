@@ -631,6 +631,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-27",
       "Artículo 27. Infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-38",
+      "Artículo 38. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-68",
+      "Artículo 68. Imposición de sanciones accesorias, correl"
     ]
   ],
   "iran": [
@@ -3629,6 +3641,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-41",
+      "Artículo 41. Igualdad de oportunidades en el acceso al "
     ]
   ],
   "irretroactividad": [
@@ -4419,6 +4437,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Intrusismo y otras actuaciones profesional"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "irregularidades": [
@@ -7195,6 +7219,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-44",
       "Artículo 44. Transmisión ínter vivos del derecho del ar"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-33",
+      "Artículo 33. Causas de cese."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-48",
+      "Artículo 48. Causas de cese."
     ]
   ],
   "irse": [
@@ -7681,6 +7717,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-115",
       "Artículo 115. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-108",
+      "Artículo 108. Clases."
     ]
   ],
   "irrelevante": [
@@ -9204,6 +9246,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
     ],
     [
       "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho del paciente a la administración d"
+    ],
+    [
+      "BOE-A-2011-7408",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -11769,6 +11835,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-53",
+      "Artículo 53. Responsabilidad civil."
     ]
   ],
   "irredimible": [
@@ -11815,6 +11887,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-113",
+      "Artículo 113. Criterios para la graduación de las sanci"
     ]
   ],
   "irrogaren": [
@@ -12827,6 +12905,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-45",
+      "Artículo 45. Infracciones leves."
     ]
   ],
   "irrepartibilidad": [
@@ -12861,6 +12951,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title2",
+      "art-11",
+      "Artículo 11. Clasificación de las infracciones."
     ]
   ],
   "iridotomia": [

@@ -3127,6 +3127,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-97",
       "Artículo 97. Principios de gestión."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-28",
+      "Artículo 28. Servicios sociales municipales."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-26",
+      "Artículo 26. Prevención en el ámbito de la salud."
     ]
   ],
   "unicamente": [
@@ -18923,6 +18935,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, régimen y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "unanimidad": [
@@ -22513,6 +22531,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores fundamentales y principios inspirad"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-40",
+      "Artículo 40. Planificación de actuaciones y programació"
     ]
   ],
   "unificacion": [
@@ -28001,6 +28037,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-15",
       "Artículo 15. Gestión privada de los mercados y mercadil"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-56",
+      "Artículo 56. Ejes estratégicos de dinamización (B)."
     ]
   ],
   "unipersonales": [
@@ -34475,6 +34517,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Los derechos sociales."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores fundamentales y principios inspirad"
     ]
   ],
   "uniran": [
@@ -37245,6 +37293,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-88",
+      "Artículo 88. Funciones de la Federación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-94",
+      "Artículo 94. Sobre la atención complementaria."
     ]
   ],
   "unira": [
@@ -37871,6 +37931,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-13",
       "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title7",
+      "art-21",
+      "Artículo 21. Disposiciones específicas para las univers"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title9",
+      "art-124",
+      "Artículo 124. Documentación."
     ]
   ],
   "unidos": [
@@ -40197,6 +40269,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title13",
+      "art-47",
+      "Artículo 47. Uniones de asociaciones."
     ]
   ],
   "unificadora": [
@@ -42685,6 +42763,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-27",
       "Artículo 27. Archivo del Reino de Aragón."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "unipersonalidad": [
@@ -42855,6 +42939,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-42",
       "Artículo 42. Faltas leves."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-53",
+      "Artículo 53. Infracciones leves."
     ]
   ],
   "unado": [
@@ -43257,6 +43347,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-20",
       "Artículo 20. Solicitud, forma y momento de las consulta"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-67",
+      "Artículo 67. Foro de Innovación Agraria y Alimentaria."
     ]
   ],
   "unieran": [
@@ -43517,6 +43613,14 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-73",
       "Artículo 73. Responsables de las infracciones."
+    ]
+  ],
+  "uniria": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
     ]
   ]
 };

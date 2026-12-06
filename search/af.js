@@ -16883,6 +16883,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34. Modificación del artículo 14 del texto úni"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos económicos de la organización col"
     ]
   ],
   "afirmativo": [
@@ -17437,6 +17443,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la Declaración de Volun"
     ]
   ],
   "afectarse": [
@@ -17691,6 +17703,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-25",
       "Artículo 25. Mutación demanial a favor de otras adminis"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
     ]
   ],
   "afiliados": [
@@ -18479,6 +18497,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de las competiciones y concurso"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de las competiciones y concursos."
     ]
   ],
   "afectarles": [
@@ -18775,6 +18811,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-23",
       "Artículo 23. Derechos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de información y colaboración de "
     ]
   ],
   "afronta": [
@@ -18887,6 +18929,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-46",
       "Artículo 46. Acciones sobre los usos del tiempo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-56",
+      "Artículo 56. Derecho y deber de la corresponsabilidad d"
     ]
   ],
   "afectas": [
@@ -21269,6 +21317,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley y principio de no discrimi"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title2",
+      "art-10",
+      "Artículo 10. Deberes del mediador familiar."
     ]
   ],
   "afloren": [
@@ -21301,6 +21355,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-8",
+      "Artículo 8. Modelo de atención y de intervención."
     ]
   ],
   "afectaciones": [
@@ -23929,6 +23989,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-28",
       "Artículo 28. Servicios mínimos de los municipios turíst"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-65",
+      "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-98",
+      "Artículo 98. Rutas de transporte de sustancias peligros"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-27",
+      "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-65",
+      "Artículo 65. Acampada Provisional para eventos."
     ]
   ],
   "afirmada": [
@@ -28273,6 +28357,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-173",
       "Artículo 173. Prerrogativas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-63",
+      "Artículo 63. Normativa aplicable."
     ]
   ],
   "afirmadas": [
@@ -28593,6 +28683,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-17",
       "Artículo 17. Aplicación forzosa de medidas correctoras."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-73",
+      "Artículo 73. Créditos de compromiso."
     ]
   ],
   "afirmativas": [
@@ -29005,6 +29101,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-41",
       "Artículo 41. Formalización."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "afirma": [
@@ -29855,6 +29957,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-67",
       "Artículo 67. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "afianzar": [
@@ -32743,6 +32851,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-18",
       "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-27",
+      "Artículo 27. Activación de los planes de autoprotección"
     ]
   ],
   "afianzamientos": [
@@ -33243,6 +33357,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-74",
+      "Artículo 74. Derechos de las personas menores de edad c"
     ]
   ],
   "afrontando": [
@@ -33284,6 +33404,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -33647,6 +33773,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
     ]
   ],
   "aficionada": [
@@ -34017,6 +34149,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Diálogo civil."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-75",
+      "Artículo 75. Organizaciones de ayuda mutua y voluntaria"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto."
     ]
   ],
   "afd614": [
@@ -34587,6 +34731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-16",
       "Artículo 16. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención."
     ]
   ],
   "afd160": [
@@ -34931,6 +35081,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-3",
+      "Artículo 3. Alcance y ámbito de aplicación."
     ]
   ],
   "afec": [

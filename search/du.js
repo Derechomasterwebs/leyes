@@ -1933,6 +1933,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-25",
       "Artículo 25. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "dure": [
@@ -3173,6 +3191,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-23",
       "Artículo 23. Ámbito de aplicación y órgano ambiental co"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "duplicidad": [
@@ -5297,6 +5321,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title14",
       "art-213",
       "Artículo 213. Sanciones en materia de ordenación de los"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-68",
+      "Artículo 68. Imposición de sanciones accesorias, correl"
     ]
   ],
   "dudas": [
@@ -6483,6 +6513,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-11",
       "Artículo 11. Duración del régimen de protección."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejercicio."
     ]
   ],
   "duradero": [
@@ -12751,6 +12787,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "duplicada": [
@@ -13397,6 +13439,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-21",
       "Artículo 21. Excepciones a la consecución de los objeti"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-25",
+      "Artículo 25. Modalidades de personas asociadas."
     ]
   ],
   "dudar": [
@@ -15419,6 +15467,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-68",
+      "Artículo 68. Imposición de sanciones accesorias, correl"
     ]
   ],
   "dura": [
@@ -16209,6 +16263,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-20",
       "Artículo 20. Controles por los productores."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-35",
+      "Artículo 35. Finalidades de la mediación familiar."
     ]
   ],
   "durase": [
@@ -16571,6 +16631,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-87",
+      "Artículo 87. Red Extremeña de Atención a las Víctimas d"
     ]
   ],
   "duplicaciones": [
@@ -17023,6 +17089,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-41",
       "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "duplicandose": [
@@ -18559,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-86",
       "Artículo 86. Responsables."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "ducado": [
@@ -18813,6 +18891,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ]
+  ],
+  "duerna": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

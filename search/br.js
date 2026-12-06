@@ -4911,6 +4911,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-36",
       "Artículo 36. Protocolo de vigilancia."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "brutos": [
@@ -8277,6 +8283,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title7",
+      "art-35",
+      "Artículo 35. Derechos de la ciudadanía."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Derechos de las personas usuarias."
     ]
   ],
   "brea": [
@@ -8869,6 +8887,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-32",
       "Artículo 32. Competencias profesionales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
     ]
   ],
   "bromo": [
@@ -9265,6 +9289,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ],
   "brucella": [
@@ -9789,6 +9819,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "broza": [
@@ -10357,6 +10393,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-28",
       "Artículo 28. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-21",
+      "Artículo 21. Fomento del turismo."
     ]
   ],
   "brotacion": [
@@ -11089,6 +11131,46 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "branosera": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "brezo": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ]
 };

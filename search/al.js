@@ -13109,6 +13109,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-41",
       "Artículo 41. Modalidades."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "alcanzar": [
@@ -17553,6 +17559,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-45",
       "Artículo 45. La seguridad en la tramitación de los proc"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
     ]
   ],
   "alimenticias": [
@@ -17867,6 +17879,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de los usuarios de viviendas pro"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-22",
+      "Artículo 22. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-63",
+      "Artículo 63. Igualdad en las políticas de inclusión soc"
     ]
   ],
   "alejado": [
@@ -23339,6 +23363,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos susceptibles de mediación famili"
     ]
   ],
   "altas": [
@@ -29421,6 +29451,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
     ]
   ],
   "altere": [
@@ -32129,6 +32165,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-55",
       "Artículo 55. La vigilancia en salud pública."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-40",
+      "Artículo 40. Notificación de enfermedades y procesos pa"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-55",
+      "Artículo 55. La gestión de las crisis alimentarias."
     ]
   ],
   "alteren": [
@@ -47235,6 +47283,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-19",
       "Artículo 19. Ampliación del periodo de amortización de "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-21",
+      "Artículo 21. De la atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-49",
+      "Artículo 49. UGP Alta Montaña (O)."
     ]
   ],
   "alcaldesa": [
@@ -50417,6 +50477,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Afectaciones secundarias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
     ]
   ],
   "alterado": [
@@ -51677,6 +51743,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Desarrollo del proceso de deliberación par"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-10",
+      "Artículo 10. Fomento y programas de investigación sobre"
     ]
   ],
   "alineados": [
@@ -56069,6 +56141,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-79",
       "Artículo 79. Enajenación de muebles."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-8",
+      "Artículo 8. Cuantificación del coste de la delegación."
     ]
   ],
   "alzado": [
@@ -57213,6 +57291,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Requisitos para poder ser adjudicatarias de"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-89",
+      "Artículo 89. Infracciones leves."
     ]
   ],
   "alzando": [
@@ -58703,6 +58787,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación por grupos de los establecim"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "alimentario": [
@@ -59985,6 +60075,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-17",
       "Artículo 17. Criterios de cómputo de recursos económico"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "alcanzasen": [
@@ -66377,6 +66473,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-27",
       "Artículo 27. Norma específica reguladora de los vinos d"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alcoholicas": [
@@ -69179,6 +69281,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-17",
+      "Artículo 17. Prestaciones tecnológicas."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alcantarillados": [
@@ -70769,6 +70895,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-27",
       "Artículo 27. Investigación, desarrollo, innovación y fo"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "alhajas": [
@@ -72943,6 +73075,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-104",
       "Artículo 104. De la adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-68",
+      "Artículo 68. Concepto y contenido."
     ]
   ],
   "alumno": [
@@ -75763,6 +75901,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-30",
+      "Artículo 30. Intervención respecto de la víctima con me"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención telefónica y de emergencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de colaboración."
     ]
   ],
   "alava": [
@@ -75969,6 +76125,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title9",
+      "art-93",
+      "Artículo 93. Comisión de Política Agraria, Alimentaria "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de la caza."
     ]
   ],
   "aldaia": [
@@ -76081,6 +76249,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-40",
+      "Artículo 40. Audiencia y participación de terceros."
     ]
   ],
   "alimentarios": [
@@ -77723,6 +77897,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Servicio de apoyo y mediación LGTBI."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos susceptibles de mediación famili"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial"
     ]
   ],
   "alcaldes": [
@@ -79289,6 +79475,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección de las concejalas y de los conceja"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
     ]
   ],
   "aldeas": [
@@ -79525,6 +79717,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-72",
       "Artículo 72. Aldeas de turismo rural."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
     ]
   ],
   "alcaldia": [
@@ -83445,6 +83643,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades de deportes de invierno (B)."
     ]
   ],
   "altimetricos": [
@@ -85265,6 +85469,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho del paciente a recibir cuidados pa"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas al alivio del sufr"
     ]
   ],
   "almacenada": [
@@ -86541,6 +86769,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-36",
       "Artículo 36. Cooperación en el sector transformador-com"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-59",
+      "Artículo 59. Delegación en alianzas de Cajas de Ahorros"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-23",
+      "Artículo 23. Calidad en la gestión."
     ]
   ],
   "alveo": [
@@ -87643,6 +87883,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-11",
       "Artículo 11. Usos permitidos en el área de interés arqu"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "almagro": [
@@ -88931,6 +89183,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-72",
       "Artículo 72. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-102",
+      "Artículo 102. Inspección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas cautelares."
     ]
   ],
   "alzo": [
@@ -90061,6 +90325,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-74",
       "Artículo 74. Albergue turístico."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-56",
+      "Artículo 56. Servicios de la Administración y concesion"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-60",
+      "Artículo 60. Alojamientos turísticos extrahoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-62",
+      "Artículo 62. Albergues turísticos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras modalidades de acampada."
     ]
   ],
   "aljibes": [
@@ -91251,6 +91545,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-21",
       "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alquitranes": [
@@ -92393,6 +92693,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "allanare": [
@@ -92719,6 +93031,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Ley 4/1986, de 5 de mayo, del Patrimonio de"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley de Patrimonio"
     ]
   ],
   "alimenticia": [
@@ -93149,6 +93467,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-110",
       "Artículo 110. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "alimentaciones": [
@@ -93885,6 +94209,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "albergar": [
@@ -94595,6 +94931,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-98",
       "Artículo 98. Competencias."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-31",
+      "Artículo 31. Infraestructuras de telecomunicaciones (B)"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "alimentarias": [
@@ -96471,6 +96825,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-17",
       "Artículo 17. Tipo de gravamen y cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-10",
+      "Artículo 10. Archivo electrónico."
     ]
   ],
   "alteradores": [
@@ -96957,6 +97317,48 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-40",
       "Artículo 40. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a la declaración de volun"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-22",
+      "Artículo 22. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivo de las medidas y campañas de sens"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-20",
+      "Artículo 20. Estrategias de las medidas de sensibilizac"
     ]
   ],
   "alzarse": [
@@ -100905,6 +101307,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "alfabeto": [
@@ -101027,6 +101435,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title7",
+      "art-35",
+      "Artículo 35. Derechos de la ciudadanía."
     ]
   ],
   "alfabetico": [
@@ -104221,6 +104635,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-121",
       "Artículo 121. Aportaciones de las personas usuarias a l"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "aleatoriamente": [
@@ -106027,6 +106447,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-59",
+      "Artículo 59. Delegación en alianzas de Cajas de Ahorros"
     ]
   ],
   "alzadamente": [
@@ -107625,6 +108051,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
     ]
   ],
   "alcanzare": [
@@ -108093,6 +108531,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
     ]
   ],
   "albergue": [
@@ -108359,6 +108803,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-74",
       "Artículo 74. Albergue turístico."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-44",
+      "Artículo 44. Deberes específicos."
     ]
   ],
   "alcoholemia": [
@@ -108741,6 +109191,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-32",
+      "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
     ]
   ],
   "algeciras": [
@@ -109183,6 +109645,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-13",
       "Artículo 13. Requisitos de núcleos zoológicos de animal"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-13",
+      "Artículo 13. Directorio de instituciones y centros pert"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
     ]
   ],
   "aloja": [
@@ -110149,6 +110623,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. La actividad cinegética y piscícola."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-3",
+      "Artículo 3. Piezas de caza."
     ]
   ],
   "alfanumericas": [
@@ -111121,6 +111601,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title11",
       "art-27",
       "Artículo 27. Principios del procedimiento y derechos de"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento."
     ]
   ],
   "alfanumericos": [
@@ -112147,6 +112633,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-21",
       "Artículo 21. Prevención en el ámbito de los medios de c"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de los planes."
     ]
   ],
   "algoritmicos": [
@@ -112861,6 +113353,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones con respecto a los animales d"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto."
     ]
   ],
   "albergado": [
@@ -113329,6 +113827,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-71",
+      "Artículo 71. Desarrollo rural."
     ]
   ],
   "alternan": [
@@ -114691,6 +115195,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-116",
       "Artículo 116. Competencia."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley de Patrimonio"
     ]
   ],
   "alertar": [
@@ -114825,6 +115335,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-20",
       "Artículo 20. Modificación de la Ley 3/2007, de 9 de abr"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-42",
+      "Artículo 42. Derechos de información y colaboración de "
     ]
   ],
   "algebraica": [
@@ -115641,6 +116157,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-18",
       "Artículo 18. Técnicos profesionales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ],
   "aliento": [
@@ -115787,6 +116309,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-129",
       "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "albinos": [
@@ -115893,6 +116421,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-27",
       "Artículo 27. Clasificación de la severidad de los proce"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alistar": [
@@ -117891,6 +118425,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alelicas": [
@@ -118073,6 +118613,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-209",
       "Artículo 209."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title6",
+      "art-20",
+      "Artículo 20. Régimen de actividades."
     ]
   ],
   "almirante": [
@@ -119869,6 +120415,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
     ]
   ],
   "alcubierre": [
@@ -121269,6 +121821,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-24",
       "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-42",
+      "Artículo 42. Asociaciones de utilidad pública."
     ]
   ],
   "alces": [
@@ -121619,6 +122183,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Permanencia de las personas que se encuent"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-26",
+      "Artículo 26. Estancia en habitación individual para per"
     ]
   ],
   "albaricoques": [
@@ -121827,6 +122397,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "albergados": [
@@ -121865,6 +122441,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-13",
       "Artículo 13. Requisitos de núcleos zoológicos de animal"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-46",
+      "Artículo 46. Integración de las actividades extractivas"
     ]
   ],
   "alcanzaria": [
@@ -123687,6 +124269,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-124",
       "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-64",
+      "Artículo 64. Concepto y contenido."
     ]
   ],
   "alimentante": [
@@ -124747,6 +125335,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-9",
       "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "alberguismo": [
@@ -124873,6 +125467,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del paciente al tratamiento del do"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas al alivio del sufr"
     ]
   ],
   "alud": [
@@ -125531,6 +126137,44 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación del Consejo de Agricultura y "
+    ]
+  ],
+  "almuhey": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ]
+  ],
+  "alineamientos": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ]
+  ],
+  "almorrones": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ]
+  ],
+  "allende": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ]
 };

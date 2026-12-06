@@ -563,6 +563,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title16",
       "art-134",
       "Artículo 134."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-43",
+      "Artículo 43. Valoración."
     ]
   ],
   "nca": [

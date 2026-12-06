@@ -2621,6 +2621,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivo global: la calidad de vida (P)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-61",
+      "Artículo 61. Apartamentos turísticos."
     ]
   ],
   "bloqueada": [
@@ -5339,6 +5351,30 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "blancos": [
@@ -5449,6 +5485,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-15",
       "Artículo 15. Prácticas y tratamientos enológicos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-37",
+      "Artículo 37. Dispositivos auxiliares."
     ]
   ],
   "bloquearan": [

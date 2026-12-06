@@ -7427,6 +7427,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-118",
       "Artículo 118. Premio por denuncia."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-107",
+      "Artículo 107. Medidas provisionales."
     ]
   ],
   "ostentaria": [
@@ -7577,6 +7583,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title8",
       "art-23",
       "Artículo 23. Composición del Consejo Extremeño para la "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
     ]
   ],
   "ostentadas": [
@@ -7917,6 +7929,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-24",
       "Artículo 24. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de actuación de los miembros de"
     ]
   ],
   "oscilara": [
@@ -8549,6 +8567,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-21",
       "Artículo 21. Pleno."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-46",
+      "Artículo 46. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "oscilar": [
@@ -10885,6 +10909,24 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-39",
+      "Artículo 39. Directrices sobre la protección del oso pa"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "ostatu": [
@@ -11021,6 +11063,40 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "oseja": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-49",
+      "Artículo 49. UGP Alta Montaña (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ]
+  ],
+  "ostentosas": [
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ]
 };

@@ -3561,6 +3561,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-27",
       "Artículo 27. Tipología de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-31",
+      "Artículo 31. Obligaciones de los ayuntamientos."
     ]
   ],
   "optimizacion": [
@@ -18143,6 +18149,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-74",
+      "Artículo 74. Comunicación al Parlamento."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-12",
+      "Artículo 12. Complemento de turnicidad y atención conti"
     ]
   ],
   "operara": [
@@ -18943,6 +18961,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-16",
+      "Artículo 16. Principios de actuación de los miembros de"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-30",
+      "Artículo 30. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "optara": [
@@ -19359,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Órganos de la cooperativa rural."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas cautelares."
     ]
   ],
   "optar": [
@@ -32237,6 +32273,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos."
     ]
   ],
   "optarse": [
@@ -38127,6 +38169,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del texto refundido de"
     ]
   ],
   "optativo": [
@@ -41357,6 +41405,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "operadora": [
@@ -42205,6 +42259,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Registro de operadores y operadoras."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-13",
+      "Artículo 13. Fines y funciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "optima": [
@@ -44379,6 +44451,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-10",
       "Artículo 10. Objetivos del Plan gallego de investigació"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-23",
+      "Artículo 23. Control del impacto de los desarrollos urb"
     ]
   ],
   "opusieron": [
@@ -46643,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-23",
       "Artículo 23. El Plan Hidrológico de la Demarcación Hidr"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayudas de acción social."
     ]
   ],
   "opcionales": [
@@ -47169,6 +47253,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title7",
+      "art-34",
+      "Artículo 34. Horario laboral."
     ]
   ],
   "operados": [
@@ -48619,6 +48709,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-39",
       "Artículo 39. Educación para la salud."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de profesionales y del personal "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-19",
+      "Artículo 19. Planificación de Áreas Turísticas de Acció"
     ]
   ],
   "opiaceos": [
@@ -49365,6 +49467,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "opticamente": [
@@ -50029,6 +50137,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-37",
       "Artículo 37. Principios e instrumentos."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
     ]
   ],
   "operables": [
@@ -50067,6 +50181,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-7",
       "Artículo 7. Gestión de la accesibilidad universal y des"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios electrónicos, informáticos y telemát"
     ]
   ],
   "oponentes": [
@@ -50877,6 +50997,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-39",
       "Artículo 39. Obra bibliográfica. Concepto."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "oportu": [

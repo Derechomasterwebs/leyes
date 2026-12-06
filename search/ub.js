@@ -4865,6 +4865,30 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-33",
+      "Artículo 33. Fomento de energías renovables (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "ubiquen": [
@@ -6615,6 +6639,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-9",
       "Artículo 9. Mesas electorales."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-13",
+      "Artículo 13. Informe social."
     ]
   ],
   "ubicada": [
@@ -7905,6 +7935,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-77",
       "Artículo 77. Composición del consejo social."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-46",
+      "Artículo 46. Complejos turísticos."
     ]
   ],
   "ubicado": [
@@ -9073,6 +9115,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-48",
       "Artículo 48. Asesoramiento y asistencia jurídica gratui"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-18",
+      "Artículo 18. Equipamientos industriales y logística (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "ubicar": [
@@ -9627,6 +9681,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-69",
       "Artículo 69. Hospederías rurales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-31",
+      "Artículo 31. Infraestructuras de telecomunicaciones (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-55",
+      "Artículo 55. Bases para el desarrollo económico del ámb"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "ubicara": [

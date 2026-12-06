@@ -7543,6 +7543,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-31",
       "Artículo 31. Contenido de los contratos."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención en el ámbito educativo."
     ]
   ],
   "tutora": [
@@ -8175,6 +8181,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-20",
       "Artículo 20. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-63",
+      "Artículo 63. Promoción de la tutela ordinaria."
     ]
   ],
   "tutor": [
@@ -17589,6 +17601,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-24",
       "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
     ]
   ],
   "turistico": [
@@ -21199,6 +21223,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-49",
       "Artículo 49. Medidas de defensa y protección."
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-16",
+      "Artículo 16. Trámite de audiencia."
     ]
   ],
   "tuteladas": [
@@ -21771,6 +21801,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-68",
       "Artículo 68. Viviendas tuteladas."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
     ]
   ],
   "tutelando": [
@@ -24105,6 +24141,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios de evaluación."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title3",
+      "art-17",
+      "Artículo 17. Control de las competiciones y concursos."
     ]
   ],
   "tuvieron": [
@@ -26077,6 +26119,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-9",
       "Artículo 9. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención en el ámbito educativo."
     ]
   ],
   "tutoras": [
@@ -26919,6 +26967,66 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-31",
       "Artículo 31. Capacidad."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-39",
+      "Artículo 39. Principio de corresponsabilidad y deber de"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-50",
+      "Artículo 50. Actuación ante la situación de riesgo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-51",
+      "Artículo 51. Objetivo de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuaciones de apoyo a la familia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-65",
+      "Artículo 65. Ejercicio."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-66",
+      "Artículo 66. De la guarda rogada."
     ]
   ],
   "turbinacion": [
@@ -28319,6 +28427,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-55",
       "Artículo 55. Definición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-66",
+      "Artículo 66. Buenas prácticas empresariales en Espacios"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-37",
+      "Artículo 37. Guías de Turismo."
     ]
   ],
   "tundido": [
@@ -28805,6 +28943,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-16-bis",
       "Artículo 16 bis. Derecho a indemnización por causa de g"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "turnada": [
@@ -29093,6 +29237,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-38",
+      "Artículo 38. Profesiones turísticas."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "turia": [
@@ -29941,6 +30097,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-127",
       "Artículo 127. Protección de la salud y prevención de ri"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-12",
+      "Artículo 12. Complemento de turnicidad y atención conti"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-24",
+      "Artículo 24. Reducción general de los complementos de a"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-27",
+      "Artículo 27. Valor del complemento que retribuye la pre"
     ]
   ],
   "turnandolos": [
@@ -31077,6 +31251,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "tuerces": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
     ]
   ]
 };

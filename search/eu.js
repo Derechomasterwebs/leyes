@@ -9091,6 +9091,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "articulo-unico",
       "Artículo único."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "europhyt": [
@@ -9463,6 +9469,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-20",
       "Artículo 20. Solicitud, forma y momento de las consulta"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-67",
+      "Artículo 67. Foro de Innovación Agraria y Alimentaria."
     ]
   ],
   "euskera": [
@@ -10391,6 +10415,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-12",
       "Artículo 12. Del Consejo Asesor de Relaciones con las C"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "euid": [
@@ -11165,6 +11195,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-66",
       "Artículo 66. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-7",
+      "Artículo 7. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title9",
+      "art-93",
+      "Artículo 93. Comisión de Política Agraria, Alimentaria "
     ]
   ],
   "euskaldunizacion": [
@@ -11589,6 +11631,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-71",
       "Artículo 71. Formación para mejorar la capacitación lin"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-70",
+      "Artículo 70. Principios generales."
     ]
   ],
   "eupl": [
@@ -11793,6 +11841,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "articulo-decimonoveno",
       "Artículo decimonoveno."
+    ]
+  ],
+  "eutrofizantes": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ]
 };

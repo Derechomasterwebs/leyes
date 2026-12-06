@@ -7213,6 +7213,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-40",
       "Artículo 40. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito horario de los representantes del p"
     ]
   ],
   "otorgue": [
@@ -11817,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Comunicación de las voluntades anticipadas "
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen de ayudas y subvenciones."
     ]
   ],
   "otorgandole": [
@@ -12865,6 +12877,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro Vasco de Voluntades Anticipadas."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación de Cajas de Ahorros."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejeros elegidos por las corporaciones "
     ]
   ],
   "otorgaran": [
@@ -15877,6 +15901,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "articulo-quinto",
       "Artículo quinto."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación de empresas, cámaras de come"
     ]
   ],
   "otorgaren": [
@@ -16399,6 +16429,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-56",
       "Artículo 56. Asambleas ordinarias y extraordinarias."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-38",
+      "Artículo 38. Votos y acuerdos."
     ]
   ],
   "otc": [
@@ -16743,6 +16785,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-85",
       "Artículo 85. Modificación del artículo 31 de la Ley 11/"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-5",
+      "Artículo 5. Potestades que, como administración delegan"
     ]
   ],
   "otorgare": [

@@ -33619,6 +33619,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-67",
       "Artículo 67. Contratos de explotación de bienes o derec"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
     ]
   ],
   "implementados": [
@@ -35507,6 +35513,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-15",
       "Artículo 15. Detección de situaciones que comportan dis"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-88",
+      "Artículo 88. Servicios de la Red."
     ]
   ],
   "impidan": [
@@ -38117,6 +38135,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-46",
       "Artículo 46. Titulaciones."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-25",
+      "Artículo 25. De las personas mediadoras."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de profesionales y del personal "
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación en el ámbito judicial."
     ]
   ],
   "impartirse": [
@@ -42611,6 +42653,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-37",
       "Artículo 37. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-60",
+      "Artículo 60. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-61",
+      "Artículo 61. Disposición general."
     ]
   ],
   "implican": [
@@ -43989,6 +44049,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-26",
       "Artículo 26. Internacionalización."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-53",
+      "Artículo 53. Protección frente al acoso sexual y al aco"
     ]
   ],
   "implementarse": [
@@ -44533,6 +44599,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-28",
       "Artículo 28. Criterios para la imposición de sanciones "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-95",
+      "Artículo 95. Formación de profesionales e investigación"
     ]
   ],
   "impulsado": [
@@ -44709,6 +44781,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-75",
       "Artículo 75. Iniciativa."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-9",
+      "Artículo 9. Plan de Fomento de la Lectura de la Comunit"
     ]
   ],
   "impartan": [
@@ -47229,6 +47307,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-19",
+      "Artículo 19. Ámbito de la asistencia psicológica."
     ]
   ],
   "implementen": [
@@ -49415,6 +49499,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3-septies",
       "Artículo 3 septies. Caducidad."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-113",
+      "Artículo 113. Criterios para la graduación de las sanci"
     ]
   ],
   "impedira": [
@@ -52089,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-30",
       "Artículo 30. Extinción."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones leves en materia aliment"
     ]
   ],
   "impugnarla": [
@@ -62061,6 +62157,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "imponerse": [
@@ -69747,6 +69849,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "impuestos": [
@@ -71343,6 +71451,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-30",
       "Artículo 30. Consecuencias accesorias de la infracción "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-72",
+      "Artículo 72. Prescripción."
     ]
   ],
   "impulsa": [
@@ -74107,6 +74221,30 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-34",
+      "Artículo 34. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-13",
+      "Artículo 13. Calidad."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-31",
+      "Artículo 31. Servicio de mediación."
     ]
   ],
   "implicacion": [
@@ -78431,6 +78569,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-70",
       "Artículo 70. Ejercicio económico y determinación de res"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-38",
+      "Artículo 38. Imputación de gastos de ejercicios anterio"
     ]
   ],
   "imposible": [
@@ -82815,6 +82959,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-18",
+      "Artículo 18. Responsabilidad de los órganos de represen"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "imputadas": [
@@ -84711,6 +84867,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-7",
       "Artículo 7. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title1",
+      "art-3",
+      "Artículo 3. Transversalidad."
     ]
   ],
   "impersonal": [
@@ -86651,6 +86813,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "impedido": [
@@ -89491,6 +89659,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-47",
       "Artículo 47. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title5",
+      "art-33",
+      "Artículo 33. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-26",
+      "Artículo 26. Prescripción de las sanciones."
     ]
   ],
   "imposibilitada": [
@@ -92089,6 +92269,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-19",
+      "Artículo 19. Deberes respecto a las personas que puedan"
     ]
   ],
   "implicase": [
@@ -92307,6 +92499,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-32",
       "Artículo 32. Tipos de uso de los bienes destinados al u"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-101",
+      "Artículo 101. No realización de proyectos."
     ]
   ],
   "implantaran": [
@@ -92993,6 +93191,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-78",
       "Artículo 78. Función compartida."
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title2",
+      "art-8",
+      "Artículo 8. Principio de responsabilidad."
     ]
   ],
   "imponen": [
@@ -93769,6 +93973,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-12",
+      "Artículo 12. Deberes de las personas profesionales de l"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-47",
+      "Artículo 47. Multas coercitivas."
     ]
   ],
   "impresa": [
@@ -94341,6 +94557,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-93",
       "Artículo 93. Modificación de la Ley 4/1993."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-7",
+      "Artículo 7. Medios electrónicos, informáticos y telemát"
     ]
   ],
   "importaciones": [
@@ -98971,6 +99199,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-42",
       "Artículo 42. Publicidad."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-38",
+      "Artículo 38. Sujetos obligados a constituir el Depósito"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias de la Junta de Comunidades de"
     ]
   ],
   "impresionados": [
@@ -106291,6 +106531,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Declaración de utilidad pública y necesidad"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-2",
+      "Artículo 2. Alcance de la delegación."
     ]
   ],
   "imprevistas": [
@@ -109367,6 +109613,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-31",
       "Artículo 31. Contenido de los contratos."
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Internaci"
     ]
   ],
   "implicado": [
@@ -111227,6 +111479,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-16",
       "Artículo 16. Adición del título III bis al texto refund"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-23",
+      "Artículo 23. Obligaciones de los organismos de evaluaci"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "impugnarlo": [
@@ -114277,6 +114541,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
     ]
   ],
   "impulsados": [
@@ -115055,6 +115331,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-29",
+      "Artículo 29. Adopción de medidas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-38",
+      "Artículo 38. Directrices para la gestión de la biodiver"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-96",
+      "Artículo 96. Prevención de accidentes industriales grav"
     ]
   ],
   "implicitos": [
@@ -115383,6 +115677,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines y personas beneficiarias."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "impulsadas": [
@@ -115799,6 +116099,36 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-31",
       "Artículo 31. Galicia como marca turística."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-8",
+      "Artículo 8. Funciones del Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-95",
+      "Artículo 95. Principios de la intervención de la Admini"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-56",
+      "Artículo 56. Ejes estratégicos de dinamización (B)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-28",
+      "Artículo 28. Extremadura como marca turística."
     ]
   ],
   "imdg": [
@@ -116803,6 +117133,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-43",
       "Artículo 43. Derecho a la información académica."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-13",
+      "Artículo 13. Formación de profesionales y del personal "
     ]
   ],
   "implementado": [
@@ -119183,6 +119519,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-6",
       "Artículo 6. Plan general de mejora de la calidad de los"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-22",
+      "Artículo 22. Subsectores productivos."
     ]
   ],
   "impositora": [
@@ -120309,6 +120651,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-38",
       "Artículo 38. Transmisión y revocación."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
     ]
   ],
   "impugnabilidad": [
@@ -121259,6 +121607,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-66",
       "Artículo 66. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "imposibilitaren": [
@@ -123675,6 +124029,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-65",
       "Artículo 65. Funciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "implementaran": [
@@ -124049,6 +124409,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-24",
       "Artículo 24. Concepto de tutela a emprendedores."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
     ]
   ],
   "imparte": [
@@ -124429,6 +124795,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-15",
       "Artículo 15. Modificación de la Ley 6/2011, de 28 de di"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-15",
+      "Artículo 15. Distribución de la jornada semanal y modif"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del texto refundido de"
     ]
   ],
   "imprimiran": [
@@ -125463,6 +125841,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Prohibiciones genéricas."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "impulsores": [
@@ -125531,6 +125915,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-34",
       "Artículo 34. Estructura territorial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
     ]
   ],
   "implante": [
@@ -125899,6 +126289,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-47",
       "Artículo 47. Casas rurales."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-18",
+      "Artículo 18. Ámbito de la salud física."
     ]
   ],
   "implementando": [
@@ -127005,6 +127401,48 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-21",
+      "Artículo 21. Número de miembros y sectores representado"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-24",
+      "Artículo 24. Consejeros generales elegidos por el secto"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos para acceder al cargo de consej"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "impositor": [
@@ -127329,6 +127767,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-24",
       "Artículo 24. Las patronas y los patronos."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-47",
+      "Artículo 47. Multas coercitivas."
     ]
   ],
   "importo": [
@@ -127579,6 +128023,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "impositiva": [
@@ -129109,6 +129571,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-10",
       "Artículo 10. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las bibliotecas de la red de"
     ]
   ],
   "implicare": [
@@ -130379,6 +130847,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "imposibilitara": [
@@ -131307,6 +131787,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
     ]
   ],
   "impermeabilizacion": [
@@ -131987,6 +132473,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "imprudentes": [
@@ -132091,6 +132583,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title8",
       "art-65",
       "Artículo 65. Infracciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "impericia": [
@@ -133081,6 +133579,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-12",
       "Artículo 12. Impulso y seguimiento de las recomendacion"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-3",
+      "Artículo 3. Justicia."
     ]
   ],
   "impermeabilidad": [
@@ -135329,6 +135833,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudios de Evaluación de la Movilidad Gen"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-98",
+      "Artículo 98. Rutas de transporte de sustancias peligros"
     ]
   ],
   "impe": [
@@ -135689,6 +136199,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-14",
       "Artículo 14. Tipología y régimen jurídico de los suelos"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-36",
+      "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
     ]
   ],
   "implicarlas": [
@@ -135955,6 +136471,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de la mediación famili"
     ]
   ],
   "implantan": [
@@ -136331,6 +136853,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "impactante": [
@@ -136379,6 +136907,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-39",
       "Artículo 39. Incorporación."
+    ]
+  ],
+  "impresores": [
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-38",
+      "Artículo 38. Sujetos obligados a constituir el Depósito"
     ]
   ]
 };

@@ -5893,6 +5893,48 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-30",
       "Artículo 30. Concesiones y autorizaciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-12",
+      "Artículo 12. Disposición general."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title8",
+      "art-89",
+      "Artículo 89. Asociaciones de productores de Euskadi."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-102",
+      "Artículo 102. Inspección."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-63",
+      "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "libremente": [
@@ -19347,6 +19389,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-15",
       "Artículo 15. Medidas en el ámbito de la contratación pú"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-117",
+      "Artículo 117. Libramientos provisionales."
     ]
   ],
   "listado": [
@@ -21831,6 +21879,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-34",
       "Artículo 34. Servicios públicos de baja utilización."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-35",
+      "Artículo 35. Directrices sobre la conectividad espacial"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-86",
+      "Artículo 86. Protección de las vías pecuarias (B)."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
     ]
   ],
   "liderazgo": [
@@ -22619,6 +22685,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-3",
       "Artículo 3. Contenidos curriculares."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-66",
+      "Artículo 66. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-23",
+      "Artículo 23. Calidad en la gestión."
     ]
   ],
   "ligados": [
@@ -28831,6 +28909,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-17",
       "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-119",
+      "Artículo 119. Créditos provisionales."
     ]
   ],
   "limitrofes": [
@@ -31009,6 +31093,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-16-bis",
       "Artículo 16 bis. Abstención."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "licenciados": [
@@ -36329,6 +36425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-70",
       "Artículo 70. Participación en la Asamblea General."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
     ]
   ],
   "liquidar": [
@@ -39019,6 +39121,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-93",
       "Artículo 93. Modificación de la Ley 4/1993."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title1",
+      "art-4",
+      "Artículo 4. Principio de colaboración."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-34",
+      "Artículo 34. Depósito Bibliográfico de Euskadi."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
     ]
   ],
   "linguistica": [
@@ -42597,6 +42729,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y fines."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de los Planes de fomento de la le"
     ]
   ],
   "litoral": [
@@ -55273,6 +55411,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-9",
       "Artículo 9. Indemnización."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "listados": [
@@ -57777,6 +57921,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
     ]
   ],
   "libranzas": [
@@ -64259,6 +64409,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-7",
       "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "licitos": [
@@ -64507,6 +64663,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-20",
       "Artículo 20. Obligaciones y responsabilidades de los so"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido y principios generales."
     ]
   ],
   "liquidadoras": [
@@ -67135,6 +67297,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-63",
       "Artículo 63. Remuneración de las aportaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "litigar": [
@@ -69611,6 +69779,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title5",
+      "art-22",
+      "Artículo 22. Actas de mediación familiar."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-38",
+      "Artículo 38. Acta inicial de la reunión."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-41",
+      "Artículo 41. Acta final de la mediación."
     ]
   ],
   "liquidas": [
@@ -71873,6 +72059,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-112",
+      "Artículo 112. Principios."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-117",
+      "Artículo 117. Libramientos provisionales."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-118",
+      "Artículo 118. Justificación de los libramientos provisi"
     ]
   ],
   "librados": [
@@ -73035,6 +73239,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-48",
+      "Artículo 48. Régimen general."
     ]
   ],
   "limpias": [
@@ -75113,6 +75323,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ],
   "licenciatura": [
@@ -78125,6 +78341,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-78",
       "Artículo 78. Enajenación de bienes y derechos litigioso"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-41",
+      "Artículo 41. Funciones."
     ]
   ],
   "librador": [
@@ -78609,6 +78831,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión de residuos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "lisboa": [
@@ -79239,6 +79473,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-60",
       "Artículo 60. Proporcionalidad y cuantía de las sancione"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "limitativos": [
@@ -79457,6 +79703,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-34",
       "Artículo 34. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-97",
+      "Artículo 97. General."
     ]
   ],
   "liberalizadoras": [
@@ -81059,6 +81311,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-11",
       "Artículo 11. Amortización de plazas en sectores no prio"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación de un Registro de Órganos de Repre"
     ]
   ],
   "limito": [
@@ -82259,6 +82517,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. De la liquidación de los presupuestos de l"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-25",
+      "Artículo 25. Créditos ampliables por naturaleza."
     ]
   ],
   "liar": [
@@ -83095,6 +83359,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-6",
+      "Artículo 6. Ejercicio del derecho."
     ]
   ],
   "licuado": [
@@ -85389,6 +85665,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
     ]
   ],
   "listo": [
@@ -87247,6 +87529,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios."
     ]
   ],
   "licenciatario": [
@@ -87671,6 +87959,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-22",
       "Artículo 22. Secretaría General y Secretaría del Pleno "
+    ],
+    [
+      "BOE-A-2011-15729",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para el acceso."
     ]
   ],
   "licenciaturas": [
@@ -88131,6 +88425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Campaña electoral."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-7",
+      "Artículo 7. Constitución."
     ]
   ],
   "libranza": [
@@ -90027,6 +90327,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-117",
+      "Artículo 117. Libramientos provisionales."
     ]
   ],
   "libraran": [
@@ -90365,6 +90671,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-15",
       "Artículo 15. Expedición de órdenes de pago."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-116",
+      "Artículo 116. Documentación soporte."
     ]
   ],
   "libretas": [
@@ -90851,6 +91163,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "litigaran": [
@@ -91461,6 +91779,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-7",
       "Artículo 7. Miembros correspondientes."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
     ]
   ],
   "licitud": [
@@ -92227,6 +92551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "lisas": [
@@ -92511,6 +92841,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "liso": [
@@ -93817,6 +94153,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-56",
       "Artículo 56. Concepto y composición."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "limitadamente": [
@@ -94365,6 +94725,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-14",
       "Artículo 14. Transparencia en el gasto público."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-7",
+      "Artículo 7. Crédito horario de los representantes del p"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación de un Registro de Órganos de Repre"
     ]
   ],
   "librilla": [
@@ -95935,6 +96307,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "liechtenstein": [
@@ -96329,6 +96707,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-35",
       "Artículo 35. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-5",
+      "Artículo 5. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
     ]
   ],
   "lidiados": [
@@ -98095,6 +98485,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "liii": [
@@ -99189,6 +99585,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Asistencia personal y oficina de vida inde"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-95",
+      "Artículo 95. Formación de profesionales e investigación"
     ]
   ],
   "lidere": [
@@ -99331,6 +99733,38 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ]
+  ],
+  "lillo": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
     ]
   ]
 };

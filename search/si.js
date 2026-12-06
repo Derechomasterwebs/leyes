@@ -17301,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-50",
       "Artículo 50. Reforma de las estructuras comerciales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title6",
+      "art-66",
+      "Artículo 66. Principios generales."
     ]
   ],
   "significar": [
@@ -17465,6 +17471,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-38",
       "Artículo 38. Becas, créditos y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-28",
+      "Artículo 28. Modalidades de premios."
     ]
   ],
   "simulacion": [
@@ -34051,6 +34063,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 9/2001, de "
     ]
   ],
   "significativa": [
@@ -35191,6 +35209,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto de personal directivo profesional"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "similar": [
@@ -36653,6 +36677,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-30",
       "Artículo 30. Extinción."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-65",
+      "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-93",
+      "Artículo 93. Sobre la atención de emergencia y especial"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-7",
+      "Artículo 7. Licencia federativa."
     ]
   ],
   "sindicato": [
@@ -37689,6 +37731,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
     ]
   ],
   "sigilo": [
@@ -42171,6 +42219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Potestad de control e intervención de la a"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
     ]
   ],
   "significativas": [
@@ -45221,6 +45275,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "siendole": [
@@ -45709,6 +45769,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-19",
       "Artículo 19. Presidencia."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-11",
+      "Artículo 11. Dirección."
     ]
   ],
   "similares": [
@@ -48343,6 +48409,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-61",
       "Artículo 61. Procedimiento para el arrendamiento de inm"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Jornada, horario, permisos y licencias."
     ]
   ],
   "situa": [
@@ -53813,6 +53885,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Obligación de anunciar la accesibilidad en"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title6",
+      "art-81",
+      "Artículo 81. Símbolo distintivo."
     ]
   ],
   "simple": [
@@ -55787,6 +55865,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-20",
       "Artículo 20. Lugares e itinerarios de la memoria democr"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "siglos": [
@@ -59883,6 +59967,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-20",
       "Artículo 20. Datos amparados."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
     ]
   ],
   "simplificados": [
@@ -62771,6 +62861,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-44",
+      "Artículo 44. Concepto."
     ]
   ],
   "significativo": [
@@ -70355,6 +70463,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-24",
       "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-12506",
+      "title2",
+      "art-7",
+      "Artículo 7. Principio de eficiencia en la asignación y "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-71",
+      "Artículo 71. Directrices generales (P)."
     ]
   ],
   "signifiquen": [
@@ -70877,6 +70997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-123",
       "Artículo 123. Modificación del artículo 34 de la Ley 33"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title9",
+      "art-124",
+      "Artículo 124. Documentación."
     ]
   ],
   "sintetizarse": [
@@ -71017,6 +71143,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-165",
       "Artículo 165. Zonas catastróficas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
     ]
   ],
   "similitud": [
@@ -71295,6 +71427,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "siembra": [
@@ -71975,6 +72125,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación del título IV del texto refun"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "sillas": [
@@ -73531,6 +73687,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-17",
       "Artículo 17. Definición."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-8",
+      "Artículo 8. Memoria."
     ]
   ],
   "simbologia": [
@@ -76217,6 +76379,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-54",
       "Artículo 54. Servicios sanitarios y sociosanitarios."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title9",
+      "art-34",
+      "Artículo 34. Destino del patrimonio sobrante."
     ]
   ],
   "sistematicamente": [
@@ -76753,6 +76921,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-28",
       "Artículo 28. Estudios, investigaciones y estadísticas."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-21",
+      "Artículo 21. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-28",
+      "Artículo 28. Estadísticas e investigaciones con perspec"
     ]
   ],
   "situen": [
@@ -79097,6 +79277,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
     ]
   ],
   "siendoles": [
@@ -79741,6 +79933,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-112",
       "Artículo 112. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones en materia alimentaria."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-3",
+      "Artículo 3. Tribunal Administrativo de Contratación Púb"
     ]
   ],
   "significa": [
@@ -80789,6 +80993,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-31",
+      "Artículo 31. Vigilancia y comunicación del estado fitos"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del paciente al tratamiento del do"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento asistencial."
     ]
   ],
   "sistemica": [
@@ -81911,6 +82157,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-14",
+      "Artículo 14. Inventario y simplificación de procedimien"
     ]
   ],
   "sirviente": [
@@ -83387,6 +83639,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-69",
       "Artículo 69. Bienes y derechos enajenables."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación de la Ley de Patrimonio"
     ]
   ],
   "siguio": [
@@ -84901,6 +85159,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title11",
       "art-81",
       "Artículo 81. Infracciones."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-19",
+      "Artículo 19. Final de la mediación familiar."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title1",
+      "articulo-unico-aprobacion-de-las-directrices-de-ordenacion-d",
+      "Artículo único. Aprobación de las Directrices de Ordena"
     ]
   ],
   "sips": [
@@ -85475,6 +85745,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-31",
       "Artículo 31. Composición del Sistema de Indicadores Ter"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-36",
+      "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
     ]
   ],
   "silvicola": [
@@ -85585,6 +85861,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Modificación de la Ley 7/2012, de 28 de ju"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "significara": [
@@ -87649,6 +87931,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-25",
       "Artículo 25. Observatorio Vasco del Tercer Sector Socia"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-29",
+      "Artículo 29. Servicio social de base."
     ]
   ],
   "sistematicas": [
@@ -90483,6 +90771,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-214",
       "Artículo 214. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "sinoptico": [
@@ -90789,6 +91095,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-22",
       "Artículo 22. Casinos de juego."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-20",
+      "Artículo 20. Desarrollo de las colecciones."
     ]
   ],
   "siguiera": [
@@ -91115,6 +91427,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-36",
       "Artículo 36. Recuperación del tejido socio-económico."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-14",
+      "Artículo 14. Daños en vehículos."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-15",
+      "Artículo 15. Daños en sedes de partidos políticos, sind"
     ]
   ],
   "sialp": [
@@ -92291,6 +92615,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "singularizan": [
@@ -93441,6 +93771,48 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-36",
       "Artículo 36. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicios y simulacros."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-18",
+      "Artículo 18. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-36",
+      "Artículo 36. Participación de órganos de la Administrac"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-38",
+      "Artículo 38. Municipios."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-63",
+      "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "sidere": [
@@ -93847,6 +94219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-42",
+      "Artículo 42. Derecho a la atención sanitaria."
     ]
   ],
   "siripq": [
@@ -94111,6 +94489,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-71",
       "Artículo 71. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-7",
+      "Artículo 7. Prevención."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "sitas": [
@@ -95607,6 +95997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-11",
       "Artículo 11. Cambio de vivienda."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-13",
+      "Artículo 13. Alojamiento provisional."
     ]
   ],
   "sigchc": [
@@ -95795,6 +96191,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "sig": [
@@ -96649,6 +97057,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-31",
+      "Artículo 31. Vigilancia y comunicación del estado fitos"
     ]
   ],
   "sistematizadas": [
@@ -96969,6 +97383,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-98",
       "Artículo 98. Concepto y alcance."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-14",
+      "Artículo 14. Requisitos de las bibliotecas de la red de"
     ]
   ],
   "simbolicas": [
@@ -97064,6 +97484,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -97209,6 +97635,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-110",
       "Artículo 110. Entrada del ganado en los rastrojos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "sicti": [
@@ -97457,6 +97895,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho del paciente al tratamiento del do"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas al alivio del sufr"
     ]
   ],
   "sintomatico": [
@@ -97609,6 +98077,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-42",
       "Artículo 42. De las armas, municiones, calibres y dispo"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-37",
+      "Artículo 37. Dispositivos auxiliares."
     ]
   ],
   "sintonia": [
@@ -97691,6 +98165,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-49",
       "Artículo 49. Régimen de Seguridad Social."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-14",
+      "Artículo 14. Tipos y características de prestaciones."
     ]
   ],
   "sinceridad": [
@@ -98681,6 +99161,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-140",
       "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-91",
+      "Artículo 91. Infracciones muy graves."
     ]
   ],
   "sirenas": [
@@ -98809,6 +99295,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-52",
       "Artículo 52. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
     ]
   ],
   "sight": [
@@ -99031,6 +99523,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-66",
+      "Artículo 66. Buenas prácticas empresariales en Espacios"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-18",
+      "Artículo 18. Deber de colaboración."
     ]
   ],
   "sinac": [
@@ -99639,6 +100149,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "sistematiza": [
@@ -99835,6 +100357,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición, función y destino de las vías p"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-79",
+      "Artículo 79. Agencias de Viajes."
     ]
   ],
   "sinterizado": [
@@ -101029,6 +101557,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-28",
       "Artículo 28. Condiciones de la edificación."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominación."
     ]
   ],
   "simplifican": [
@@ -102081,6 +102615,34 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución o disposición adoptada, notific"
+    ]
+  ],
+  "silvopastoreo": [
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-32",
+      "Artículo 32. De la producción ganadera."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-47",
+      "Artículo 47. Incendios."
+    ]
+  ],
+  "siniestral": [
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-23",
+      "Artículo 23. Procedimientos operativos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-33",
+      "Artículo 33. Medidas."
     ]
   ]
 };

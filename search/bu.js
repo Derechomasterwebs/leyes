@@ -7953,6 +7953,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-18",
       "Artículo 18. Medidas de apoyo a las personas emprendedo"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del texto refundido de"
     ]
   ],
   "busquen": [
@@ -8099,6 +8105,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-33",
       "Artículo 33. Visibilidad internacional de la investigac"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "buscador": [
@@ -12047,6 +12059,48 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. La Biblioteca de Galicia."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-10",
+      "Artículo 10. Sobre la persona representante designada e"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-10",
+      "Artículo 10. Participación de empresas, cámaras de come"
     ]
   ],
   "buscaran": [
@@ -12973,6 +13027,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Internaci"
     ]
   ],
   "burlon": [
@@ -14687,6 +14765,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-44",
       "Artículo 44. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-66",
+      "Artículo 66. Buenas prácticas empresariales en Espacios"
     ]
   ],
   "buhardilla": [
@@ -14773,6 +14857,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-9",
+      "Artículo 9. Ayudas de acción social."
     ]
   ],
   "bufete": [
@@ -16155,6 +16245,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title10",
       "art-73",
       "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butlletin": [
@@ -16315,6 +16417,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-44",
       "Artículo 44. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
     ]
   ],
   "bufes": [
@@ -16427,6 +16535,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "butanol": [
@@ -16669,6 +16783,40 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title8",
       "art-91",
       "Artículo 91. Competencias y principios de actuación."
+    ]
+  ],
+  "buron": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ]
+  ],
+  "buchon": [
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

@@ -16449,6 +16449,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-13",
+      "Artículo 13. Fomento del uso del suelo agrario."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de suelos de titularidad pública."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-97",
+      "Artículo 97. Políticas de apoyo."
     ]
   ],
   "emanadas": [
@@ -19101,6 +19119,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "empleados": [
@@ -27083,6 +27131,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-77",
+      "Artículo 77. Principio básico de actuación."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-11",
+      "Artículo 11. Definición."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-12",
+      "Artículo 12. Tipología."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-16",
+      "Artículo 16. Ayudas económicas a los empleadores para l"
     ]
   ],
   "empresarios": [
@@ -28797,6 +28869,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-32",
       "Artículo 32. Publicación, difusión y acceso a publicaci"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "embutida": [
@@ -29365,6 +29455,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-13",
+      "Artículo 13. Fines y funciones."
     ]
   ],
   "empleen": [
@@ -31729,6 +31831,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación de la Tasa 28 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-64",
+      "Artículo 64. Un modelo de turismo sostenible (B)."
     ]
   ],
   "emitidas": [
@@ -43129,6 +43243,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Adolescentes y jóvenes embarazadas."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridad de atención y no discriminación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación obligatoria y minoría de edad."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-60",
+      "Artículo 60. Embarazo, maternidad y paternidad."
     ]
   ],
   "embriaguez": [
@@ -62869,6 +63007,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-87",
       "Artículo 87. Silencio administrativo."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "emano": [
@@ -62921,6 +63065,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-19",
       "Artículo 19. Contenido."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "empotrados": [
@@ -63533,6 +63689,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-7",
+      "Artículo 7. Directrices."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones prioritarias."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-42",
+      "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos administrativos."
     ]
   ],
   "eminentemente": [
@@ -63775,6 +63961,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-35",
       "Artículo 35. Aportación de fondos privados al desarroll"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-38",
+      "Artículo 38. Principios rectores."
     ]
   ],
   "emprestitos": [
@@ -68429,6 +68621,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-113",
       "Artículo 113. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title5",
+      "art-32",
+      "Artículo 32. Integración de las bibliotecas escolares y"
     ]
   ],
   "emancipadas": [
@@ -68725,6 +68923,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de pareja de hecho y ámbito de apl"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos de las personas menores de edad."
     ]
   ],
   "empadronamiento": [
@@ -69797,6 +70001,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-49",
       "Artículo 49. Requisitos."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "empadronados": [
@@ -70653,6 +70869,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-94",
       "Artículo 94. Fomento del turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-23",
+      "Artículo 23. Diversificación de la oferta turística."
     ]
   ],
   "emblematicos": [
@@ -70703,6 +70925,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas para el fomento de la Música."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-58",
+      "Artículo 58. Hospederías de Extremadura."
     ]
   ],
   "emocionales": [
@@ -71029,6 +71257,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios básicos"
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-17",
+      "Artículo 17. Funciones del mediador familiar."
     ]
   ],
   "emblemas": [
@@ -71475,6 +71709,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-quater",
+      "Artículo 106 quáter. Infracciones muy graves en materia"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "emblema": [
@@ -73657,6 +73909,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "embarcaderos": [
@@ -74817,6 +75075,48 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-11",
       "Artículo 11. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridad de atención y no discriminación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-7",
+      "Artículo 7. Educación obligatoria y minoría de edad."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-9",
+      "Artículo 9. Teléfono gratuito."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-10",
+      "Artículo 10. Convenios de colaboración y subvenciones."
     ]
   ],
   "empadronado": [
@@ -77617,6 +77917,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación parcial de la Ley 15/2001, de "
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-6",
+      "Artículo 6. Capacidad."
     ]
   ],
   "emplazando": [
@@ -78015,6 +78321,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-9",
       "Artículo 9. Del aprendizaje en la Formación no reglada."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-95",
+      "Artículo 95. Prevención de riesgos geológicos, meteorol"
     ]
   ],
   "empoderamiento": [
@@ -79555,6 +79867,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-104",
       "Artículo 104. Modificación del artículo 6 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a los servicios socia"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "emprendidas": [
@@ -79815,6 +80139,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-65",
       "Artículo 65. Infracciones por incumplimiento de los deb"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empezaran": [
@@ -80197,6 +80527,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Información en los centros sociales y sanit"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-61",
+      "Artículo 61. Políticas de salud."
     ]
   ],
   "emigracion": [
@@ -80973,6 +81315,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-50",
       "Artículo 50. Funcionamiento."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-7",
+      "Artículo 7. Modificación parcial de la Ley 7/2007, de 2"
     ]
   ],
   "ema": [
@@ -81559,6 +81907,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones, reconocimiento y principios rect"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "emocionalmente": [
@@ -81681,6 +82035,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "empatica": [
@@ -82041,6 +82401,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-51",
       "Artículo 51. Información turística."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-42",
+      "Artículo 42. Igualdad en el trabajo."
     ]
   ],
   "emancipado": [
@@ -84523,6 +84889,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Entidades."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-4",
+      "Artículo 4. Información a la ciudadanía."
     ]
   ],
   "emeticos": [
@@ -85091,6 +85463,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de información sensibilización"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "embaladas": [
@@ -86817,6 +87195,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-31",
       "Artículo 31. Codesarrollo."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente ley."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones y convenios."
     ]
   ],
   "emporda": [
@@ -87131,6 +87527,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "empleare": [
@@ -89303,6 +89705,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-37",
+      "Artículo 37. Remanente de tesorería."
     ]
   ],
   "empeorarse": [
@@ -89387,6 +89795,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificación de la disposición adicional sé"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-60",
+      "Artículo 60. Registros."
     ]
   ],
   "empene": [
@@ -90013,6 +90427,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8",
       "Artículo 8. Presupuesto."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title4",
+      "art-35",
+      "Artículo 35. Funciones."
     ]
   ],
   "emprendizaje": [

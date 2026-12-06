@@ -10363,6 +10363,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-8",
+      "Artículo 8. Palomares, centros de cría, entrenamiento y"
     ]
   ],
   "cruces": [
@@ -13809,6 +13815,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-98",
+      "Artículo 98. Rutas de transporte de sustancias peligros"
     ]
   ],
   "creadas": [
@@ -15553,6 +15565,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-66",
+      "Artículo 66. Definiciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-74",
+      "Artículo 74. Obligaciones de información a la Comunidad"
     ]
   ],
   "criterio": [
@@ -25851,6 +25875,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-47",
+      "Artículo 47. Autorización de determinadas operaciones."
     ]
   ],
   "criticas": [
@@ -27079,6 +27109,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "crudos": [
@@ -28927,6 +28963,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-29",
       "Artículo 29. Identificación."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title3",
+      "art-22",
+      "Artículo 22. Extinción del Patronato Madrileño de Áreas"
     ]
   ],
   "cruzar": [
@@ -30125,6 +30167,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-13",
+      "Artículo 13. Inicio de la mediación familiar."
     ]
   ],
   "credenciales": [
@@ -32021,6 +32069,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Áreas destinadas a actividades productivas"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-36",
+      "Artículo 36. Mapa de Servicios Sociales de la Comunidad"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "cruzadas": [
@@ -34335,6 +34407,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-99",
+      "Artículo 99. Otros recursos de atención a la infancia y"
     ]
   ],
   "criaderos": [
@@ -34495,6 +34573,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices para la mejora de equipamiento"
     ]
   ],
   "creosota": [
@@ -35951,6 +36035,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-17",
       "Artículo 17. Ámbitos de Coordinación urbanística."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-23",
+      "Artículo 23. Control del impacto de los desarrollos urb"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-26",
+      "Artículo 26. Abastecimiento de agua (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-27",
+      "Artículo 27. Depuración de aguas residuales (B)."
     ]
   ],
   "crecimientoyalamejora": [
@@ -36573,6 +36675,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-23",
+      "Artículo 23. Ámbito del empleo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title7",
+      "art-100",
+      "Artículo 100. Infracciones."
     ]
   ],
   "creativa": [
@@ -36809,6 +36923,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Objetivo de la calidad artesana."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto de apoyo familiar."
     ]
   ],
   "criticamente": [
@@ -37301,6 +37421,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-14",
       "Artículo 14. Promoción de la salud y prevención de la d"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-41",
+      "Artículo 41. Atribución de competencias."
     ]
   ],
   "crece": [
@@ -38425,6 +38557,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-27",
+      "Artículo 27. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-30",
+      "Artículo 30. Normas, decretos y órdenes forales de caza"
     ]
   ],
   "criminalizacion": [
@@ -38489,6 +38633,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-29",
       "Artículo 29. Principios de igualdad en educación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-33",
+      "Artículo 33. Principios de igualdad en educación."
     ]
   ],
   "credo": [
@@ -40855,6 +41005,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias comunes de las administracione"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
     ]
   ],
   "cronograma": [
@@ -41277,6 +41433,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. El Plan Estratégico del Trabajo Autónomo."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-14",
+      "Artículo 14. Inventario y simplificación de procedimien"
     ]
   ],
   "creador": [
@@ -41497,6 +41659,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-153",
       "Artículo 153. Modificación del artículo 3 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "creativos": [
@@ -41849,6 +42017,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crowdfunding": [
@@ -42305,6 +42479,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-28",
       "Artículo 28. De los cotos intensivos de caza menor."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas de caza industrial."
     ]
   ],
   "criaran": [
@@ -42739,6 +42919,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-98",
       "Artículo 98. Contenido de las ordenanzas de pastos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "criadora": [
@@ -44317,6 +44515,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-42",
       "Artículo 42. Tasa por inspecciones y controles sanitari"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "crecida": [
@@ -47413,6 +47617,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-105",
       "Artículo 105. Concepto."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
     ]
   ],
   "cronificacion": [
@@ -47793,6 +48003,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "crecientemente": [
@@ -47833,6 +48061,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción de infraestructuras de telecomuni"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-61",
+      "Artículo 61. Desarrollo de la industria agraria y alime"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-19",
+      "Artículo 19. Medidas específicas de apoyo a las familia"
     ]
   ],
   "creciendo": [
@@ -48225,6 +48465,34 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-177",
       "Artículo 177. Adición de un anexo a la Ley 4/1998."
+    ]
+  ],
+  "cremenes": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ]
+  ],
+  "cra": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices para la mejora de equipamiento"
     ]
   ]
 };

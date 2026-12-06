@@ -667,6 +667,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-61",
       "Artículo 61. Modificación del artículo 26 de la Ley 12/"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratación pública."
     ]
   ],
   "lecho": [
@@ -14457,6 +14463,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-39",
+      "Artículo 39. Acta."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "lenguaje": [
@@ -15859,6 +15883,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en materia educativa."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-29",
+      "Artículo 29. Adopción de medidas."
     ]
   ],
   "lectiva": [
@@ -27935,6 +27965,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-8",
       "Artículo 8. Atribuciones de la asamblea metropolitana."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "legados": [
@@ -33261,6 +33297,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
     ]
   ],
   "leve": [
@@ -35421,6 +35469,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Modificación del artículo 70 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title6",
+      "art-23",
+      "Artículo 23. Obligaciones documentales y contables."
     ]
   ],
   "lege": [
@@ -35707,6 +35761,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas cautelares."
     ]
   ],
   "levantarse": [
@@ -36213,6 +36273,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-105",
       "Artículo 105. Actas de inspección y de infracción."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-96",
+      "Artículo 96. Medidas provisionales en procedimientos po"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-121",
+      "Artículo 121. Medida provisional de suspensión y cese d"
     ]
   ],
   "levantandose": [
@@ -39095,6 +39167,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones leves en materia aliment"
     ]
   ],
   "lectora": [
@@ -39247,6 +39325,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-59",
       "Artículo 59. La Academia de Seguridad Pública de Extrem"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-5",
+      "Artículo 5. Pacto social por la lectura."
     ]
   ],
   "legalizadas": [
@@ -39719,6 +39803,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-40",
       "Artículo 40. Actas de inspección."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-20",
+      "Artículo 20. Infrautilización del suelo agrario."
     ]
   ],
   "letrada": [
@@ -40983,6 +41073,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "lesa": [
@@ -44283,6 +44379,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y reconocimiento."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "lesionen": [
@@ -44801,6 +44903,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Áreas de especial protección."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "legitime": [
@@ -46523,6 +46631,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-53",
       "Artículo 53. La actividad deportiva extraescolar en los"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-29",
+      "Artículo 29. Adopción de medidas."
     ]
   ],
   "lesionan": [
@@ -48499,6 +48613,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-122",
       "Artículo 122. Incoación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-107",
+      "Artículo 107. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-94",
+      "Artículo 94. Actas de Inspección."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-121",
+      "Artículo 121. Medida provisional de suspensión y cese d"
     ]
   ],
   "legatarios": [
@@ -52913,6 +53045,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Marcos Estratégicos para la Ordenación de "
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "legitiman": [
@@ -56375,6 +56513,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-59",
       "Artículo 59. Profesionales y servicios sociales."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-55",
+      "Artículo 55. Marca de Excelencia en Igualdad."
     ]
   ],
   "lecto": [
@@ -57083,6 +57227,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-21",
       "Artículo 21. Garantía de cumplimiento de las instruccio"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "leidos": [
@@ -57789,6 +57939,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-25",
       "Artículo 25. Diversificación de la actividad económica "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
     ]
   ],
   "legislacio": [
@@ -59741,6 +59897,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-40",
       "Artículo 40. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-51",
+      "Artículo 51. Infracciones muy graves."
     ]
   ],
   "letristas": [
@@ -60263,6 +60425,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-19",
       "Artículo 19. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "lema": [
@@ -62249,6 +62423,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title18",
       "art-35-2",
       "Artículo 35. Sondeos para aprovechamientos de instalaci"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "lezuza": [
@@ -62423,6 +62603,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-11",
       "Artículo 11. Transporte de los animales de compañía."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-89",
+      "Artículo 89. Infracciones leves."
     ]
   ],
   "levedad": [
@@ -64101,6 +64287,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-21",
       "Artículo 21. Dirección de Relaciones Culturales y Cient"
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
     ]
   ],
   "lenoso": [
@@ -64513,6 +64705,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-37",
       "Artículo 37. Contenido de los planes de promoción de la"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-7",
+      "Artículo 7. Contenido de los Planes de fomento de la le"
     ]
   ],
   "lector": [
@@ -64617,6 +64821,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-9",
+      "Artículo 9. Plan de Fomento de la Lectura de la Comunit"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-15",
+      "Artículo 15. Definición y estructura de la Red de Bibli"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones de las bibliotecas de la Red de "
     ]
   ],
   "leishmaniosis": [
@@ -64785,6 +65019,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-31",
       "Artículo 31. Galicia como marca turística."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-28",
+      "Artículo 28. Extremadura como marca turística."
     ]
   ],
   "lesionada": [
@@ -65415,6 +65655,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Criterios generales de la política de promo"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "leoneses": [
@@ -65737,6 +65989,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas de promoción de la autonomía perso"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-85",
+      "Artículo 85. La red de senderos (B)."
     ]
   ],
   "lesionare": [
@@ -66581,6 +66845,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16. Condiciones higiénicas y sanitarias de los"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ],
   "legislen": [
@@ -67889,6 +68159,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-71",
       "Artículo 71. Composición."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
     ]
   ],
   "legem": [
@@ -68201,6 +68477,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-35",
       "Artículo 35. Participación en la Administración de la C"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
     ]
   ],
   "lease": [
@@ -68325,6 +68607,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "lesbiana": [
@@ -68493,6 +68781,14 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Área de la ría."
+    ]
+  ],
+  "leishmaniasis": [
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones higiénico-sanitarias."
     ]
   ]
 };

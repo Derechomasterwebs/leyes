@@ -35341,6 +35341,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-119",
       "Artículo 119. Modalidades de Acogimiento."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-7",
+      "Artículo 7. Naturaleza de la mediación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-67",
+      "Artículo 67. Cesación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-78",
+      "Artículo 78. Selección de las personas adoptantes y pro"
     ]
   ],
   "justa": [
@@ -36581,6 +36599,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos generales de la ley."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
     ]
   ],
   "justificando": [
@@ -51295,6 +51319,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-19",
+      "Artículo 19. Retribución de los órganos de representaci"
     ]
   ],
   "justificadamente": [
@@ -60091,6 +60121,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-60",
       "Artículo 60. Causas de no elegibilidad."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-46",
+      "Artículo 46. Causas de inelegibilidad e incompatibilida"
     ]
   ],
   "juzgar": [
@@ -61009,6 +61045,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-15729",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de desempeño de funciones."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-82",
+      "Artículo 82. Ingresos susceptibles de habilitación."
     ]
   ],
   "juzguen": [
@@ -62105,6 +62153,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas para eliminar desigualdades y prom"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "juan": [
@@ -63191,6 +63251,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-19",
+      "Artículo 19. Objetivo de las medidas y campañas de sens"
     ]
   ],
   "juguetes": [
@@ -63663,6 +63729,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Características del patrimonio cultural inm"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "justificarlos": [
@@ -67805,6 +67877,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Protección genérica."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
     ]
   ],
   "junteros": [

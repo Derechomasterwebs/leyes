@@ -14915,6 +14915,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-26",
       "Artículo 26. Combatir el acoso y favorecer la visibilid"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones básicas."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-33",
+      "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-34",
+      "Artículo 34. Gastos y ayudas."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-35",
+      "Artículo 35. El Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-36",
+      "Artículo 36. Participación de órganos de la Administrac"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
     ]
   ],
   "notificado": [
@@ -19595,6 +19637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. De los instrumentos de planificación singu"
+    ],
+    [
+      "BOE-A-2011-4632",
+      "title3",
+      "art-14",
+      "Artículo 14. Valoración de la situación de dependencia."
     ]
   ],
   "notificacion": [
@@ -30187,6 +30235,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 5/2002, de "
     ]
   ],
   "noche": [
@@ -30735,6 +30795,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "normalmente": [
@@ -38651,6 +38735,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-5",
       "Artículo 5. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-55",
+      "Artículo 55. Delegaciones y Comisiones Delegadas."
     ]
   ],
   "nominativas": [
@@ -40089,6 +40179,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "normativos": [
@@ -46833,6 +46929,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-20",
       "Artículo 20. Deberes de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-56",
+      "Artículo 56. Comisión de la Obra Benéfico-Social."
     ]
   ],
   "normalizados": [
@@ -48223,6 +48325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Derecho a la inserción socio-laboral."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-5",
+      "Artículo 5. Conflictos objeto de mediación familiar."
     ]
   ],
   "nominados": [
@@ -48675,6 +48783,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title9",
       "art-122",
       "Artículo 122. Incoación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-7",
+      "Artículo 7. Funcionamiento."
     ]
   ],
   "notoriamente": [
@@ -49409,6 +49523,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-29",
       "Artículo 29. Efectos de la declaración de municipio tur"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-49",
+      "Artículo 49. Premios y distinciones."
     ]
   ],
   "notifican": [
@@ -51983,6 +52103,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "noches": [
@@ -52075,6 +52213,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-28",
       "Artículo 28. Horario de los establecimientos públicos."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-17",
+      "Artículo 17. Duración de la jornada anual."
     ]
   ],
   "notas": [
@@ -54897,6 +55041,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-3",
+      "Artículo 3. Distribución competencial."
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-16",
+      "Artículo 16. Administraciones locales."
     ]
   ],
   "notorias": [
@@ -55231,6 +55387,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-37",
       "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title11",
+      "art-40",
+      "Artículo 40. Régimen jurídico de las inscripciones."
     ]
   ],
   "notoria": [
@@ -56531,6 +56693,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-9",
       "Artículo 9. Régimen sucesorio."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-41",
+      "Artículo 41. Composición."
     ]
   ],
   "nombradas": [
@@ -58041,6 +58215,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "nombro": [
@@ -59647,6 +59827,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-90",
+      "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -66065,6 +66263,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-1",
       "Artículo 1. Paga extraordinaria del mes de diciembre de"
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Jornada, horario, permisos y licencias."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales asociados a la delegación"
     ]
   ],
   "notifico": [
@@ -67601,6 +67811,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-108",
+      "Artículo 108. Graduación de las sanciones en materia al"
     ]
   ],
   "nociva": [
@@ -68259,6 +68475,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "novedad": [
@@ -68963,6 +69185,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Del aprendizaje en la Enseñanza Reglada."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-6",
+      "Artículo 6. Previsión."
     ]
   ],
   "notificarselo": [
@@ -69397,6 +69625,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title17",
       "art-137",
       "Artículo 137. Periodo nocturno, personal nocturno y sus"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares del derecho a los servicios socia"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-22",
+      "Artículo 22. Catálogo de Prestaciones y Servicios del S"
     ]
   ],
   "novatorios": [
@@ -70087,6 +70327,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "notificare": [
@@ -70265,6 +70511,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "notificarselos": [
@@ -70471,6 +70723,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title14",
       "art-207",
       "Artículo 207. Sujetos responsables en materia de calida"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
     ]
   ],
   "novedosa": [
@@ -71559,6 +71817,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-55",
       "Artículo 55. Definición."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la presente ley."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-60",
+      "Artículo 60. La ordenación del sistema agrario en la Mo"
     ]
   ],
   "notificadores": [
@@ -71689,6 +71965,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "nombrasen": [
@@ -73063,6 +73345,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title11",
       "art-85",
       "Artículo 85. De las circunstancias modificativas de la "
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-25",
+      "Artículo 25. Tratamiento de los complementos que se dev"
     ]
   ],
   "novillos": [
@@ -73637,6 +73925,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Regiones, subregiones y demarcaciones marin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "nomenclatores": [
@@ -74157,6 +74451,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades de ejecución que conserva la Adm"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
     ]
   ],
   "noe": [
@@ -74399,6 +74699,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-72",
       "Artículo 72. Objetivo de la actuación administrativa en"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-51",
+      "Artículo 51. Objetivo de la actuación administrativa."
     ]
   ],
   "normalizando": [

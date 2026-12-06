@@ -523,6 +523,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-92",
       "Artículo 92. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-29",
+      "Artículo 29. Principios generales de ejercicio de la po"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-27",
+      "Artículo 27. Actuaciones promocionales."
     ]
   ],
   "ceuta": [
@@ -19591,6 +19609,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "certificara": [
@@ -21895,6 +21919,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-66",
+      "Artículo 66. Duración del mandato y renovación."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title4",
+      "art-19",
+      "Artículo 19. Otras funciones de la Federación Canaria d"
     ]
   ],
   "cedidas": [
@@ -32259,6 +32295,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-34",
       "Artículo 34. Convocatoria de la asamblea general."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-14",
+      "Artículo 14. Especialidades de la iniciación de la medi"
     ]
   ],
   "cesar": [
@@ -33847,6 +33889,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-14",
+      "Artículo 14. Registro de Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales asociados a la delegación"
     ]
   ],
   "cerradas": [
@@ -34551,6 +34605,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cerrado": [
@@ -37167,6 +37227,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-9",
       "Artículo 9. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2011-14349",
+      "title1",
+      "art-9",
+      "Artículo 9. Consejo Rector."
     ]
   ],
   "cesado": [
@@ -39689,6 +39755,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-3",
+      "Artículo 3. Identificación y movimientos de las palomas"
     ]
   ],
   "celebra": [
@@ -42647,6 +42719,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
     ]
   ],
   "cesa": [
@@ -47733,6 +47811,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-31",
       "Artículo 31. Docencia y formación continuada."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "certificarse": [
@@ -50481,6 +50565,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
     ]
   ],
   "centralizacion": [
@@ -55887,6 +55983,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbitos del patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "cementerios": [
@@ -57323,6 +57425,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-58",
       "Artículo 58. Medidas accesorias."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases y alcance de las cartas ciudadanas."
     ]
   ],
   "cesionarios": [
@@ -58021,6 +58129,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-112",
       "Artículo 112. Aseguramiento."
+    ],
+    [
+      "BOE-A-2011-11429",
+      "title1",
+      "art-5",
+      "Artículo 5. Cesión de los terrenos desafectados."
     ]
   ],
   "cedan": [
@@ -58449,6 +58563,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-109",
       "Artículo 109. Régimen de los socios."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title3",
+      "art-14",
+      "Artículo 14. Fondos de suelo agrario."
     ]
   ],
   "cero": [
@@ -62719,6 +62839,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-14",
       "Artículo 14. Transformación en fundaciones de carácter "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-11",
+      "Artículo 11. Transformación de Cajas de Ahorros en fund"
     ]
   ],
   "cesaran": [
@@ -64911,6 +65037,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-30",
+      "Artículo 30. Movilidad."
     ]
   ],
   "cesaron": [
@@ -68267,6 +68399,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-47",
       "Artículo 47. Acciones de vacunación y programas de dete"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-37",
+      "Artículo 37. Planes sectoriales."
     ]
   ],
   "celebran": [
@@ -68969,6 +69107,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Fines de la ley y conceptos utilizados."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-40",
+      "Artículo 40. Planificación de actuaciones y programació"
     ]
   ],
   "cederse": [
@@ -69601,6 +69745,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-52",
+      "Artículo 52. Presidente ejecutivo."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-68",
+      "Artículo 68. Funciones y régimen de actuación."
     ]
   ],
   "cercanas": [
@@ -75045,6 +75201,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-10",
       "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-58",
+      "Artículo 58. Distintivos de calidad y origen."
     ]
   ],
   "certifica": [
@@ -75981,6 +76143,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-49",
       "Artículo 49. Base imponible."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-34",
+      "Artículo 34. Principios para la planificación de los se"
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de investigación sobre violencia."
     ]
   ],
   "certificable": [
@@ -76325,6 +76499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-21",
       "Artículo 21. Competencias en materia de vivienda."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-7",
+      "Artículo 7. Verdad."
     ]
   ],
   "celebrandose": [
@@ -76865,6 +77045,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-78",
       "Artículo 78. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de designación y sustitución."
     ]
   ],
   "celebrase": [
@@ -78887,6 +79073,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "centralizadamente": [
@@ -78901,6 +79099,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-15",
       "Artículo 15. Funciones del Ordenador General de Pagos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "cerrajeria": [
@@ -81743,6 +81947,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title4",
+      "art-30",
+      "Artículo 30. Normas, decretos y órdenes forales de caza"
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cerraran": [
@@ -81895,6 +82117,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Registros."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title9",
+      "art-123",
+      "Artículo 123. Fecha de cierre."
     ]
   ],
   "cestas": [
@@ -82713,6 +82941,78 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Descripción del Espacio Natural Protegido y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
     ]
   ],
   "centimetro": [
@@ -82983,6 +83283,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-25",
+      "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-29",
+      "Artículo 29. Principios generales de ejercicio de la po"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-30",
+      "Artículo 30. Competencia para el ejercicio de la potest"
     ]
   ],
   "cebados": [
@@ -83060,6 +83384,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
     ],
     [
       "BOE-A-2017-12357",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
@@ -83495,6 +83825,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Turnos de vuelo."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-20",
+      "Artículo 20. Zonas de adiestramiento de perros de caza "
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-42",
+      "Artículo 42. Cetrería y caza con arco."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-11",
+      "Artículo 11. Delimitación de zonas de vuelo, lugares de"
     ]
   ],
   "cer": [
@@ -83945,6 +84305,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-28",
       "Artículo 28. Fiscalización."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title5",
+      "art-15",
+      "Artículo 15. Órganos necesarios de las asociaciones."
     ]
   ],
   "cevhc": [
@@ -85121,6 +85487,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-25",
+      "Artículo 25. Vedados de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "cenira": [
@@ -85407,6 +85791,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-18",
       "Artículo 18. Cese del Presidente y de los miembros del "
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-106",
+      "Artículo 106. Prescripción de las infracciones."
     ]
   ],
   "cereza": [
@@ -85555,6 +85945,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-33",
       "Artículo 33. Terrenos excluidos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "centigramos": [
@@ -87871,6 +88267,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-26",
       "Artículo 26. Explotaciones cinegéticas comerciales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
     ]
   ],
   "cercare": [
@@ -88381,6 +88783,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-21",
       "Artículo 21. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "cementos": [
@@ -88961,6 +89369,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-13",
+      "Artículo 13. Directrices para la mejora de equipamiento"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-34",
+      "Artículo 34. Espacios Protegidos (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "ceguilla": [
@@ -89847,6 +90285,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
     ]
   ],
   "cesario": [
@@ -91845,6 +92289,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Medidas en materia de servicios sociales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-46",
+      "Artículo 46. Sanidad forestal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-57",
+      "Artículo 57. Directrices generales para la actividad pr"
     ]
   ],
   "cehopu": [
@@ -92689,6 +93145,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "cecir": [
@@ -93197,6 +93659,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-31",
       "Artículo 31. Activación, gestión y desactivación de los"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-21",
+      "Artículo 21. Centro de Coordinación Operativa de La Rio"
     ]
   ],
   "cecom": [
@@ -93445,6 +93913,50 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-27",
       "Artículo 27. Actuaciones en el ámbito cultural."
+    ]
+  ],
+  "cerealista": [
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "cebanico": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ]
+  ],
+  "cebrian": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ]
+  ],
+  "celorno": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

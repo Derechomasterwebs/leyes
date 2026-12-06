@@ -19541,6 +19541,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Provisión de puestos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
     ]
   ],
   "evacuar": [
@@ -20335,6 +20341,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Consejo del Turismo de Galicia."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title1",
+      "art-8",
+      "Artículo 8. Consejo de Turismo de Extremadura."
     ]
   ],
   "evaluadas": [
@@ -20961,6 +20973,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-104",
       "Artículo 104. Derechos."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-26",
+      "Artículo 26. Clases y alcance de las cartas ciudadanas."
     ]
   ],
   "evaluables": [
@@ -22985,6 +23003,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-115",
       "Artículo 115. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-19",
+      "Artículo 19. Planes de autoprotección."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-43",
+      "Artículo 43. Deberes."
     ]
   ],
   "evaporada": [
@@ -25549,6 +25579,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. La aplicación de los objetivos ambientales"
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title5",
+      "art-18",
+      "Artículo 18. Requisitos previos."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ],
   "evaluarle": [
@@ -25781,6 +25823,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-85",
       "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "evangelicas": [
@@ -27465,6 +27513,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-15",
       "Artículo 15. Filmoteca de Navarra, cinematografía y aud"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
     ]
   ],
   "evidencien": [
@@ -28541,6 +28595,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas correctoras."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-6",
+      "Artículo 6. Reanillado, pérdida de la anilla de nido o "
     ]
   ],
   "evacuen": [
@@ -31051,6 +31117,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-89",
       "Artículo 89. Principios generales."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-38",
+      "Artículo 38. Directrices para la gestión de la biodiver"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión de Impacto de Género de los Presu"
     ]
   ],
   "evaluadoras": [
@@ -31995,6 +32073,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Del lenguaje."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios y fines de actuación."
     ]
   ],
   "eventualidad": [
@@ -32183,6 +32285,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-22",
       "Artículo 22. Garantía de los derechos de los pacientes."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos del paciente."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-21",
+      "Artículo 21. Garantía de los derechos de las personas a"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evacuarse": [
@@ -34599,6 +34725,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-16",
       "Artículo 16. Prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
     ]
   ],
   "evolucionen": [
@@ -35147,6 +35279,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de los Colegios."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-88",
+      "Artículo 88. Funciones de la Inspección Turística."
     ]
   ],
   "evacuarlos": [
@@ -35203,6 +35341,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title19",
       "art-65-3",
       "Artículo 65. Consideración de datos más actualizados en"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-43",
+      "Artículo 43. Responsabilidad social."
     ]
   ],
   "evitandolo": [
@@ -35457,6 +35601,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-67",
       "Artículo 67. Valoración de la adecuación de la familia "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "evacua": [
@@ -36301,6 +36451,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Interés casacional."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-81",
+      "Artículo 81. Iniciativas en marcha. Grupos de Acción y "
     ]
   ],
   "eva": [

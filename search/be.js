@@ -5747,6 +5747,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del Decreto Legislativo 62/08,"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
     ]
   ],
   "beneficioso": [
@@ -5983,6 +5989,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-116",
       "Artículo 116. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-63",
+      "Artículo 63. Promoción de la tutela ordinaria."
     ]
   ],
   "bellas": [
@@ -7271,6 +7283,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-18",
       "Artículo 18. Modificaciones en la Ley 6/1997, de 8 de j"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-40",
+      "Artículo 40. Destino de los productos sometidos a inmov"
     ]
   ],
   "benefico": [
@@ -7657,6 +7675,126 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza, fines y actividades de las Caja"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-11",
+      "Artículo 11. Transformación de Cajas de Ahorros en fund"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-14",
+      "Artículo 14. Registro de Órganos de Gobierno."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-15",
+      "Artículo 15. Órganos de Gobierno de las Cajas de Ahorro"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-34",
+      "Artículo 34. Clases y convocatoria de la Asamblea Gener"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-40",
+      "Artículo 40. Naturaleza."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-56",
+      "Artículo 56. Comisión de la Obra Benéfico-Social."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-74",
+      "Artículo 74. Obligaciones de información a la Comunidad"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-76",
+      "Artículo 76. Competencias."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-80",
+      "Artículo 80. Normas generales."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-81",
+      "Artículo 81. Formas de realización."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-82",
+      "Artículo 82. Formas de gestión."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-83",
+      "Artículo 83. Fondo de reserva."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-84",
+      "Artículo 84. Presupuesto de la obra benéfico-social."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-85",
+      "Artículo 85. Obra social de las Cajas de Ahorros no dom"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-86",
+      "Artículo 86. Federación de Cajas de Ahorros de Canarias"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title5",
+      "art-88",
+      "Artículo 88. Funciones de la Federación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title6",
+      "art-100",
+      "Artículo 100. Infracciones graves."
     ]
   ],
   "becas": [
@@ -10653,6 +10791,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-132",
       "Artículo 132. Temeridad o mala fe en la interposición d"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo e impulso al sector productor."
     ]
   ],
   "beneficiarse": [
@@ -13013,6 +13157,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-76",
       "Artículo 76. Exclusiones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ],
   "belico": [
@@ -13379,6 +13541,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-47",
       "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "beneficiar": [
@@ -13927,6 +14101,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-108",
       "Artículo 108. Ayudas y becas."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-42",
+      "Artículo 42. Asociaciones de utilidad pública."
     ]
   ],
   "benefician": [
@@ -14793,6 +14973,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-10",
       "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones y convenios."
     ]
   ],
   "beneficiadas": [
@@ -17349,6 +17535,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-128",
       "Artículo 128. Sanciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-107",
+      "Artículo 107. Sanciones en materia alimentaria."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-46",
+      "Artículo 46. Sanciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title7",
+      "art-103",
+      "Artículo 103. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-27",
+      "Artículo 27. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -17995,6 +18205,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-16",
       "Artículo 16. Programas de Turismos Específicos."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-56",
+      "Artículo 56. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-75",
+      "Artículo 75. Actividades turísticas complementarias."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-82",
+      "Artículo 82. Actividades turísticas alternativas."
     ]
   ],
   "becario": [
@@ -19585,6 +19819,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
     ]
   ],
   "berd": [
@@ -20015,6 +20255,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-43",
       "Artículo 43. De las prohibiciones y limitaciones en ben"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "beneficiarlos": [
@@ -22093,6 +22339,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-3",
       "Artículo 3. Partidos judiciales: su capitalidad y denom"
+    ]
+  ],
+  "bernesga": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "besande": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ]
+  ],
+  "berrea": [
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
     ]
   ]
 };

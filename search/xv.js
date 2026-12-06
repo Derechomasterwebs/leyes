@@ -785,6 +785,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title7",
       "art-108",
       "Artículo 108. Bonificaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
     ]
   ]
 };

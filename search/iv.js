@@ -1467,6 +1467,30 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "title8",
       "art-108",
       "Artículo 108. Régimen disciplinario del personal funcio"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-8",
+      "Artículo 8. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-9",
+      "Artículo 9. Bomberos de empresa."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title5",
+      "art-28",
+      "Artículo 28. Selección."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
     ]
   ],
   "ivf": [

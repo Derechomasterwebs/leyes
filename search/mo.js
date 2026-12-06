@@ -12123,6 +12123,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Comité de cooperación."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-69",
+      "Artículo 69. Convenios para la gestión de servicios inc"
     ]
   ],
   "motivo": [
@@ -34217,6 +34223,78 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la intimidad personal y familiar"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento del paciente."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-25",
+      "Artículo 25. Asesoramiento en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "motivadoras": [
@@ -34557,6 +34635,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-9",
       "Artículo 9. Ámbitos y tipologías de subvenciones."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes territoriales de protección civil m"
     ]
   ],
   "monoparentalidad": [
@@ -39857,6 +39941,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title12",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "montante": [
@@ -45729,6 +45825,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-37",
+      "Artículo 37. Guías de Turismo."
     ]
   ],
   "montana": [
@@ -48219,6 +48321,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-15",
       "Artículo 15. Calificación de activos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencia del Gobierno de Canarias y prin"
     ]
   ],
   "moral": [
@@ -51353,6 +51461,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-19",
       "Artículo 19. Derechos de los socios."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-25",
+      "Artículo 25. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "modifiquen": [
@@ -55071,6 +55191,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-78",
       "Artículo 78. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-6",
+      "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-19",
+      "Artículo 19. Contratación pública."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-21",
+      "Artículo 21. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-22",
+      "Artículo 22. Régimen de ayudas y subvenciones."
     ]
   ],
   "movilizarlo": [
@@ -55165,6 +55309,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-41",
       "Artículo 41. Colaboración."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-22",
+      "Artículo 22. Colaboración en la atención de situaciones"
     ]
   ],
   "movilizado": [
@@ -56819,6 +56969,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-32",
       "Artículo 32. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2011-16757",
+      "title1",
+      "art-2",
+      "Artículo 2. Acuerdos y compromisos de solidaridad de es"
     ]
   ],
   "mostrando": [
@@ -69505,6 +69661,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-12",
       "Artículo 12. Elevar consulta."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-77",
+      "Artículo 77. Valoración de la idoneidad para adoptar."
     ]
   ],
   "mojones": [
@@ -72791,6 +72953,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-9",
       "Artículo 9. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-32",
+      "Artículo 32. Concepto de apoyo familiar."
     ]
   ],
   "modernizar": [
@@ -78369,6 +78537,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-22",
       "Artículo 22. Plan de organización turística de Galicia."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-6",
+      "Artículo 6. Fondos museísticos, bibliográficos, archiví"
     ]
   ],
   "mostrasen": [
@@ -81227,6 +81407,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-29",
       "Artículo 29. Sanciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-11",
+      "Artículo 11. Líneas de investigación sobre violencia."
     ]
   ],
   "mostraran": [
@@ -82485,6 +82671,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas de sensibilización."
     ]
   ],
   "modulares": [
@@ -83201,6 +83393,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-11",
       "Artículo 11. Excepciones y modulación de los criterios."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-9",
+      "Artículo 9. Estatutos."
     ]
   ],
   "modem": [
@@ -83747,6 +83945,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen general."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-26",
+      "Artículo 26. Procedimiento."
     ]
   ],
   "moralidad": [
@@ -83931,6 +84135,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-48",
       "Artículo 48. Tipología."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-26",
+      "Artículo 26. Ampliación por recaudación."
     ]
   ],
   "monetarios": [
@@ -84987,6 +85197,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-18",
       "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title6",
+      "art-33",
+      "Artículo 33. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-112",
+      "Artículo 112. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "modifico": [
@@ -87859,6 +88099,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-1",
       "Artículo 1. Actuaciones territoriales estratégicas. Def"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-83-bis",
+      "Artículo 83 bis. Establecimientos singulares."
     ]
   ],
   "modificarlas": [
@@ -89757,6 +90003,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title2",
+      "art-24",
+      "Artículo 24. Actualización de la Cartera de Prestacione"
     ]
   ],
   "mostoles": [
@@ -91619,6 +91871,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-68",
       "Artículo 68. Financiación de las infraestructuras agrar"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-13",
+      "Artículo 13. Plan Territorial de Protección Civil de La"
     ]
   ],
   "momentaneas": [
@@ -91903,6 +92161,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-87",
+      "Artículo 87. Red de corredores verdes (B)."
     ]
   ],
   "monitorizado": [
@@ -92199,6 +92463,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-34",
       "Artículo 34. Movilización de recursos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-29",
+      "Artículo 29. Movilización de recursos. Principios."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-37",
+      "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-38",
+      "Artículo 38. Municipios."
     ]
   ],
   "monarquia": [
@@ -92569,6 +92851,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho a indemnización por causa de muert"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho del paciente a recibir cuidados pa"
     ]
   ],
   "molturan": [
@@ -94225,6 +94519,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-8",
       "Artículo 8. Colaboración ciudadana."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "molinos": [
@@ -94335,6 +94635,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "modelaciones": [
@@ -94689,6 +95007,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-14",
       "Artículo 14. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-10",
+      "Artículo 10. Ordenación del territorio y urbanismo."
     ]
   ],
   "moratalla": [
@@ -95245,6 +95569,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-5",
+      "Artículo 5. Pacto social por la lectura."
     ]
   ],
   "monografia": [
@@ -95775,6 +96105,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-7",
       "Artículo 7. Funciones públicas delegadas."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ],
   "mome203": [
@@ -97617,6 +97953,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-72",
+      "Artículo 72. Actividades de montaña (B)."
     ]
   ],
   "montaran": [
@@ -98887,6 +99229,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-40",
       "Artículo 40. Calidad en los centros de carácter residen"
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-17",
+      "Artículo 17. Definición de servicios de las bibliotecas"
     ]
   ],
   "moderniza": [
@@ -99219,6 +99567,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-22",
       "Artículo 22. Corredores Ecológicos y de Biodiversidad."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "mopsc": [
@@ -99565,6 +99925,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-9",
       "Artículo 9. Prohibiciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
     ]
   ],
   "morsas": [
@@ -99731,6 +100097,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "mon": [
@@ -100505,6 +100889,24 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-45",
       "Artículo 45. Sector forestal."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-44",
+      "Artículo 44. La conservación de los montes y la protecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ],
   "molt": [
@@ -101521,6 +101923,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title10",
       "art-72",
       "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "monteros": [
@@ -101919,6 +102327,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "montea": [
@@ -102111,6 +102525,46 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-33",
       "Artículo 33. Modificación del capítulo II del título XV"
+    ]
+  ],
+  "morgovejo": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "montanos": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ]
+  ],
+  "montanoso": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
+    ]
+  ],
+  "monegro": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "morfometricos": [
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ]
 };

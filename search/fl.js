@@ -8913,6 +8913,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-6",
+      "Artículo 6. Subáreas estructurales (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-77",
+      "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-91",
+      "Artículo 91. Protección de los cauces y de las vegas fl"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-28",
+      "Artículo 28. Vallados y cercados de terrenos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-36",
+      "Artículo 36. Municiones."
     ]
   ],
   "fletamento": [
@@ -11029,6 +11059,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-39",
       "Artículo 39. Flexibilización de la vida familiar, labor"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-9",
+      "Artículo 9. Medios personales asociados a la delegación"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-59",
+      "Artículo 59. Conciliación en el empleo público."
     ]
   ],
   "flexibles": [
@@ -11661,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-34",
       "Artículo 34. Servicios públicos de baja utilización."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-82",
+      "Artículo 82. Infraestructuras para actividades producti"
     ]
   ],
   "fluye": [
@@ -12513,6 +12561,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-16",
       "Artículo 16. Controles de dopaje y controles de salud."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title4",
+      "art-40",
+      "Artículo 40. Actuaciones de colaboración."
     ]
   ],
   "flexibilizarse": [
@@ -13403,6 +13457,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Información precontractual."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-41",
+      "Artículo 41. Directrices para la recuperación y conserv"
     ]
   ],
   "flexibilizaciones": [
@@ -14321,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-42",
       "Artículo 42. Asociacionismo familiar."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title2",
+      "art-8",
+      "Artículo 8. Protocolos o acuerdos de actuación coordina"
     ]
   ],
   "flexibilizada": [
@@ -16761,6 +16827,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-58",
       "Artículo 58. Conciliación en las empresas privadas."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-58",
+      "Artículo 58. Conciliación en las empresas."
     ]
   ],
   "flix": [
@@ -16971,6 +17043,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Palmeral, huertos, agrupaciones y palmeras "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "fluctuar": [
@@ -16995,6 +17073,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-22",
       "Artículo 22."
+    ]
+  ],
+  "flanisquera": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

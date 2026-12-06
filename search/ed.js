@@ -10925,6 +10925,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-40",
       "Artículo 40. Planeamiento urbanístico en Conjuntos Hist"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-84",
+      "Artículo 84. Recuperación de construcciones tradicional"
     ]
   ],
   "edificar": [
@@ -13669,6 +13675,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. Promoción del libro y del sector editorial"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title2",
+      "art-5",
+      "Artículo 5. Pacto social por la lectura."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
     ]
   ],
   "editorial": [
@@ -14457,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestaciones en favor de los centros vascos"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "editor": [
@@ -17701,6 +17725,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-83",
       "Artículo 83. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title4",
+      "art-51",
+      "Artículo 51. Funciones."
     ]
   ],
   "editara": [
@@ -19677,6 +19707,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "edafologicas": [
@@ -19957,6 +19993,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-27",
+      "Artículo 27. Definición."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title4",
+      "art-21",
+      "Artículo 21. Competencias de la Junta de Comunidades de"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title5",
+      "art-24",
+      "Artículo 24. Funciones de la Biblioteca de Castilla-La "
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y funciones de la Biblioteca Va"
     ]
   ],
   "educador": [
@@ -21713,6 +21779,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-89",
       "Artículo 89. Actuaciones de promoción del derecho a la "
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-20",
+      "Artículo 20. Medidas específicas de apoyo a las familia"
     ]
   ],
   "editarse": [
@@ -23315,6 +23387,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-39",
       "Artículo 39. El olivar y el patrimonio natural e histór"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-68",
+      "Artículo 68. Concepto y contenido."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-15",
+      "Artículo 15. Formación en el ámbito educativo."
     ]
   ],
   "edu": [
@@ -24435,6 +24519,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-18",
       "Artículo 18. Publicidad y Difusión."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-33",
+      "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title6",
+      "art-36",
+      "Artículo 36. Bienes sujetos a depósito bibliográfico de"
     ]
   ],
   "edifact": [
@@ -25393,6 +25489,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-29",
       "Artículo 29. Las bibliotecas escolares."
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-32",
+      "Artículo 32. Bibliotecas de los centros públicos de ens"
     ]
   ],
   "edipsa": [
@@ -25687,6 +25789,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
     ]
   ],
   "edulcorado": [
@@ -26007,6 +26115,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-53",
       "Artículo 53. Concepto."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-53",
+      "Artículo 53. Concepto."
     ]
   ],
   "edificatorios": [
@@ -26137,6 +26251,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-124",
       "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-64",
+      "Artículo 64. Concepto y contenido."
     ]
   ],
   "educados": [

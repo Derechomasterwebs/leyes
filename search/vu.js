@@ -7065,6 +7065,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-17",
+      "Artículo 17. Información y secreto."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-62",
+      "Artículo 62. Funciones."
     ]
   ],
   "vuelta": [
@@ -7799,6 +7811,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-48",
       "Artículo 48. Proclamación de candidatos y convocatoria "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-35",
+      "Artículo 35. El Gobierno de La Rioja."
     ]
   ],
   "vulnerabilidad": [
@@ -9653,6 +9671,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-31",
       "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-74",
+      "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title4",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "vuelvan": [

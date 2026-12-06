@@ -160,5 +160,21 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "art-5",
       "Artículo 5. Funciones."
     ]
+  ],
+  "aquila": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
+    ]
+  ],
+  "aquerenciamiento": [
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
   ]
 };

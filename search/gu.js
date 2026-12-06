@@ -4663,6 +4663,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-37",
       "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title3",
+      "art-18",
+      "Artículo 18. Derechos y deberes de los usuarios de las "
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-41",
+      "Artículo 41. Acta final de la mediación."
     ]
   ],
   "guardadoras": [
@@ -5385,6 +5397,48 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-88",
       "Artículo 88. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos de especial protección de la infa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-45",
+      "Artículo 45. Deberes de la infancia y la adolescencia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-49",
+      "Artículo 49. Situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-51",
+      "Artículo 51. Objetivo de la actuación administrativa."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-60",
+      "Artículo 60. Actuaciones de apoyo a la familia."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title4",
+      "art-108",
+      "Artículo 108. Infracciones graves."
     ]
   ],
   "guardadores": [
@@ -7295,6 +7349,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-102",
       "Artículo 102. Deberes del personal de la inspección tur"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-53",
+      "Artículo 53. Reuniones del Consejo."
     ]
   ],
   "guardar": [
@@ -13309,6 +13375,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-15",
+      "Artículo 15. Zonas de caza controlada."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-22",
+      "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-54",
+      "Artículo 54. Vigilancia de la caza."
     ]
   ],
   "gubernamental": [
@@ -15675,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad investigadora e in"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-87",
+      "Artículo 87. Red Extremeña de Atención a las Víctimas d"
     ]
   ],
   "guiada": [
@@ -15773,6 +15863,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-101",
       "Artículo 101. Autonomía de gestión de los centros públi"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-56",
+      "Artículo 56. Principios de intervención mínima y propor"
     ]
   ],
   "guiar": [
@@ -16183,6 +16279,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title2",
+      "art-6",
+      "Artículo 6. Plan sectorial de sensibilización, protecci"
     ]
   ],
   "guardas": [
@@ -16683,6 +16785,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-71",
       "Artículo 71. Guardas Particulares de Campo."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-54",
+      "Artículo 54. Vigilancia de la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "guinovart": [
@@ -16923,6 +17037,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-38",
       "Artículo 38. Otras obligaciones económicas."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-18",
+      "Artículo 18. Medidas específicas de apoyo a las familia"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-24",
+      "Artículo 24. Homogeneización de las medidas fiscales."
     ]
   ],
   "guarismos": [
@@ -17173,6 +17299,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3. Plan estratégico de la utilización de la fr"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title7",
+      "art-95",
+      "Artículo 95. Graduación de las sanciones."
     ]
   ],
   "guardadas": [
@@ -18281,6 +18413,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes generales de los museos y coleccio"
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title8",
+      "art-48",
+      "Artículo 48. Deberes."
     ]
   ],
   "guepardo": [
@@ -18469,6 +18613,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title3",
+      "art-15",
+      "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title6",
+      "art-32",
+      "Artículo 32. El Consejo Asesor de la Red de Bibliotecas"
     ]
   ],
   "guardado": [
@@ -19257,6 +19413,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-27",
       "Artículo 27. Investigación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-72",
+      "Artículo 72. Principio básico de actuación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-90",
+      "Artículo 90. Protocolo Interdepartamental para la Preve"
     ]
   ],
   "guardados": [
@@ -20019,6 +20187,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-65",
+      "Artículo 65. Los Espacios Naturales de la Montaña Cantá"
     ]
   ],
   "guardada": [
@@ -21497,6 +21671,106 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ]
+  ],
+  "guzpena": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-78",
+      "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ]
+  ],
+  "guardo": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-12",
+      "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-20",
+      "Artículo 20. El corredor subcantábrico como eje estruct"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-28",
+      "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-67",
+      "Artículo 67. Ejes estratégicos de dinamización turístic"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-79",
+      "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ]
 };

@@ -765,6 +765,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-2",
       "Artículo 2. Cuentas Abiertas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-99",
+      "Artículo 99. Excedentes de fondos."
     ]
   ],
   "ibiza": [

@@ -24403,6 +24403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-56",
       "Artículo 56. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fundamento": [
@@ -31383,6 +31389,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-36",
       "Artículo 36. Fusión de las entidades de previsión socia"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title10",
+      "art-35",
+      "Artículo 35. Fusión de asociaciones."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-8",
+      "Artículo 8. Fusión y absorción de las Cajas de Ahorros."
     ]
   ],
   "futuros": [
@@ -33705,6 +33723,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-50",
       "Artículo 50. Representantes de las corporaciones munici"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-24",
+      "Artículo 24. Adquisición de la condición de persona aso"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-25",
+      "Artículo 25. Modalidades de personas asociadas."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-21",
+      "Artículo 21. Número de miembros y sectores representado"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejeros elegidos por las corporaciones "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-32",
+      "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
     ]
   ],
   "funcionalidades": [
@@ -34349,6 +34409,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-11",
       "Artículo 11. Infraestructuras de telecomunicaciones en "
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades del sistema autonómico de protec"
     ]
   ],
   "funcionar": [
@@ -39023,6 +39089,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-49",
       "Artículo 49. Tasaciones, valoraciones e informes técnic"
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-26",
+      "Artículo 26. Medidas de sensibilización."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de la mediación famili"
     ]
   ],
   "funciona": [
@@ -42515,6 +42593,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-55",
       "Artículo 55. Acuerdo para la integración socioeducativa"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-57",
+      "Artículo 57. Cooperación de la familia."
     ]
   ],
   "funde": [
@@ -44399,6 +44483,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos de acceso a la casación ante el "
+    ],
+    [
+      "BOE-A-2011-6653",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Internaci"
     ]
   ],
   "fundacionales": [
@@ -45537,6 +45627,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-9",
       "Artículo 9. Fusión con disolución."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title10",
+      "art-35",
+      "Artículo 35. Fusión de asociaciones."
     ]
   ],
   "fundados": [
@@ -47721,6 +47817,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-24",
+      "Artículo 24. Laboratorios de control."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios éticos."
     ]
   ],
   "funerales": [
@@ -53773,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de la mediación famili"
     ]
   ],
   "fusionado": [
@@ -54925,6 +55039,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-56",
       "Artículo 56. Modificación de los instrumentos de ordena"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-46",
+      "Artículo 46. Protectorado de Asociaciones de Utilidad P"
     ]
   ],
   "futbol": [
@@ -56221,6 +56341,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-37",
       "Artículo 37. Cooperación empresarial."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-8",
+      "Artículo 8. Fusión y absorción de las Cajas de Ahorros."
     ]
   ],
   "funcionariado": [
@@ -56785,6 +56911,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-43",
       "Artículo 43. Inversión de la carga de la prueba."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-78",
+      "Artículo 78. Trabajo temporero."
     ]
   ],
   "funebres": [
@@ -58329,6 +58461,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Resoluciones recurribles e infracciones ale"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-28",
+      "Artículo 28. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "funerarios": [
@@ -61711,6 +61855,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-70",
+      "Artículo 70. Ferrocarriles en desuso (O)."
     ]
   ],
   "fundadora": [
@@ -61833,6 +61989,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-49",
       "Artículo 49. Representantes del personal."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title7",
+      "art-24",
+      "Artículo 24. Adquisición de la condición de persona aso"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
     ]
   ],
   "futbolisticas": [
@@ -64669,6 +64843,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ],
   "fueseis": [
@@ -65858,6 +66038,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
   "futil": [
     [
       "BOE-A-2015-2295",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7408",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."

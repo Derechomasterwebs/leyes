@@ -6347,6 +6347,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-16",
       "Artículo 16. De las personas que sufran marginación, po"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2011-7331",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-77",
+      "Artículo 77. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-84",
+      "Artículo 84. Instituto de la Mujer de Extremadura."
     ]
   ],
   "lugano": [
@@ -9139,6 +9163,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-51",
       "Artículo 51. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-72",
+      "Artículo 72. Cláusulas sociales, medidas de discriminac"
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title5",
+      "art-73",
+      "Artículo 73. Apoyo público a la iniciativa social sin á"
     ]
   ],
   "luminica": [
@@ -11549,6 +11585,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-55",
       "Artículo 55. Medios y procedimientos prohibidos."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ],
   "luna": [
@@ -13089,6 +13131,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-36",
       "Artículo 36. Planes andaluces de caza y de pesca contin"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
     ]
   ],
   "lugones": [
@@ -13957,6 +14005,22 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-3",
       "Artículo 3. Manifestaciones de la violencia sobre la mu"
+    ]
+  ],
+  "lugueros": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "lucio": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ]
 };

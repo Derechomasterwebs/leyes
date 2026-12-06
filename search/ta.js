@@ -18059,6 +18059,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-34",
       "Artículo 34. Criterios con relación a las actuaciones d"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas generales."
     ]
   ],
   "tasadora": [
@@ -19753,6 +19759,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripciones y desadscripciones de bienes"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "tasador": [
@@ -20249,6 +20261,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "tanques": [
@@ -20911,6 +20929,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-55",
       "Artículo 55. Usos de la cadena mar-industria alimentari"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-92",
+      "Artículo 92. Peligro de movimientos de ladera y desliza"
     ]
   ],
   "tarjetas": [
@@ -23383,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-64",
       "Artículo 64. Los bienes raíces."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "tampones": [
@@ -31711,6 +31741,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-74",
       "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-43",
+      "Artículo 43. Incentivos a la contratación de mujeres."
     ]
   ],
   "tacha": [
@@ -33197,6 +33233,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-42",
+      "Artículo 42. Obligaciones."
     ]
   ],
   "tarifarios": [
@@ -39453,6 +39495,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-37",
       "Artículo 37. Superficies de retención de nutrientes."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-29",
+      "Artículo 29. Recuperación e integración paisajística de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-47",
+      "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "tangil": [
@@ -40249,6 +40321,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-15",
       "Artículo 15. Teléfono de emergencias 1-1-2."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-26",
+      "Artículo 26. Dirección operativa."
     ]
   ],
   "tarifadas": [
@@ -40683,6 +40761,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-13",
       "Artículo 13. Otros aprovechamientos."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title10",
+      "art-99",
+      "Artículo 99. Régimen de autorizaciones y licencias."
     ]
   ],
   "tablero": [
@@ -41095,6 +41179,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-112",
       "Artículo 112. Taxidermia."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title6",
+      "art-46",
+      "Artículo 46. Taxidermia."
     ]
   ],
   "taquigrafia": [
@@ -44041,6 +44131,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2",
       "Artículo 2. Jornadas y horarios de trabajo."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-27",
+      "Artículo 27. Valor del complemento que retribuye la pre"
     ]
   ],
   "tafetan": [
@@ -44289,6 +44385,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-61",
       "Artículo 61. Hotel talaso."
+    ]
+  ],
+  "taranilla": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ]
+  ],
+  "tarna": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ]
+  ],
+  "tapizantes": [
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ]
 };

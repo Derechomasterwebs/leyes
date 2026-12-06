@@ -36569,6 +36569,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-12",
+      "Artículo 12. Transmisión de datos, interoperabilidad, c"
     ]
   ],
   "aulas": [
@@ -39307,6 +39313,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-29",
       "Artículo 29. Venta automática."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-35",
+      "Artículo 35. Armas."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "auxiliar": [
@@ -40829,6 +40847,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Jornada, horario, permisos y licencias."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title1",
+      "art-3",
+      "Artículo 3. Programa de control del absentismo laboral."
     ]
   ],
   "ausentarse": [
@@ -41305,6 +41335,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 19/1998, de"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-24",
+      "Artículo 24. Función Pública."
     ]
   ],
   "automatizados": [
@@ -42027,6 +42063,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-45",
       "Artículo 45. Centro de Elaboración de Datos de la Polic"
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title2",
+      "art-16",
+      "Artículo 16. Aportaciones documentales."
     ]
   ],
   "automaticamente": [
@@ -48833,6 +48875,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title12",
       "art-55",
       "Artículo 55. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-5",
+      "Artículo 5. Hacia un modelo territorial más articulado."
     ]
   ],
   "autentico": [
@@ -49271,6 +49319,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "autenticara": [
@@ -50681,6 +50735,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-41",
       "Artículo 41. Movimiento de fondos."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los se"
     ]
   ],
   "auditors": [
@@ -52391,6 +52451,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación de Cajas de Ahorros."
     ]
   ],
   "auditados": [
@@ -52855,6 +52921,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-50",
       "Artículo 50. Medios instrumentales."
+    ],
+    [
+      "BOE-A-2011-10541",
+      "title2",
+      "art-36",
+      "Artículo 36. Régimen de control de los consorcios."
     ]
   ],
   "aumentar": [
@@ -56777,6 +56849,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Regla de gasto."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
     ]
   ],
   "auditores": [
@@ -58149,6 +58227,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-24",
       "Artículo 24. Funciones propias."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "autores": [
@@ -63685,6 +63769,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos del profesorado."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "autorizarla": [
@@ -65611,6 +65701,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-10",
       "Artículo 10. Normas generales."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title8",
+      "art-116",
+      "Artículo 116. Documentación soporte."
     ]
   ],
   "ausentado": [
@@ -66297,6 +66393,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-62",
       "Artículo 62. Competencias de otras administraciones."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los se"
     ]
   ],
   "auditoras": [
@@ -66787,6 +66889,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de los lugares, locales, esta"
+    ],
+    [
+      "BOE-A-2011-16753",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinación de lugares públicos o de uso "
     ]
   ],
   "auxiliado": [
@@ -69219,6 +69327,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-34",
       "Artículo 34. Personal del Área Metropolitana de Vigo."
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
     ]
   ],
   "autoctona": [
@@ -69875,6 +69989,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Plan rector de Uso y Gestión."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-50",
+      "Artículo 50. UGP Montaña de León (O)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-51",
+      "Artículo 51. UGP Montaña de Palencia (O)."
     ]
   ],
   "autorizan": [
@@ -70747,6 +70873,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title9",
       "art-185",
       "Artículo 185. Modificación del artículo 110 de la Ley 2"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-20",
+      "Artículo 20. Zonas de adiestramiento de perros de caza "
     ]
   ],
   "auditada": [
@@ -71711,6 +71843,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-11",
       "Artículo 11. Ética empresarial, responsabilidad social "
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title3",
+      "art-31",
+      "Artículo 31. Administración de la Comunidad Autónoma, O"
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-97",
+      "Artículo 97. General."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autoliquidaran": [
@@ -71841,6 +71997,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-105",
       "Artículo 105. Participación previa de empresas."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-69",
+      "Artículo 69. Limitaciones generales."
     ]
   ],
   "autoevaluacion": [
@@ -75177,6 +75339,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-24",
       "Artículo 24. Modificación de la Ley 8/2006, de 16 de no"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-53",
+      "Artículo 53. La calidad de los productos agrarios y ali"
     ]
   ],
   "auna": [
@@ -75417,6 +75585,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-66",
       "Artículo 66. Composición."
+    ],
+    [
+      "BOE-A-2011-7709",
+      "title3",
+      "art-46",
+      "Artículo 46. Alcance."
     ]
   ],
   "aumenta": [
@@ -76203,6 +76377,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-44",
       "Artículo 44. Sanciones."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-70",
+      "Artículo 70. Créditos y programas de nueva creación."
     ]
   ],
   "automaticidad": [
@@ -76725,6 +76905,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-17",
       "Artículo 17. El secretario o la secretaria general."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras modalidades de acampada."
     ]
   ],
   "auditado": [
@@ -77597,6 +77783,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-66",
       "Artículo 66. Campamentos de turismo."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-48",
+      "Artículo 48. Régimen general."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-60",
+      "Artículo 60. Alojamientos turísticos extrahoteleros."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-66",
+      "Artículo 66. Otras modalidades de acampada."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-66-bis",
+      "Artículo 66 bis. Áreas de autocaravanas."
     ]
   ],
   "autoliquidadas": [
@@ -78153,6 +78363,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title8",
       "art-78",
       "Artículo 78. Responsabilidad en la comisión de infracci"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "autoliquidada": [
@@ -79089,6 +79305,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-19",
       "Artículo 19. Actas."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-38",
+      "Artículo 38. Votos y acuerdos."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-46",
+      "Artículo 46. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-54",
+      "Artículo 54. Constitución y acuerdos."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-91",
+      "Artículo 91. Procedimiento aplicable a las visitas de i"
     ]
   ],
   "autoproductores": [
@@ -82429,6 +82669,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-25",
+      "Artículo 25. Prevención en el ámbito educativo."
     ]
   ],
   "autoaprendizaje": [
@@ -83975,6 +84227,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-45",
       "Artículo 45. Elección de los consejeros."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title4",
+      "art-73",
+      "Artículo 73. Publicidad."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-23",
+      "Artículo 23. Tratamiento de la información en los medio"
     ]
   ],
   "autoctonos": [
@@ -84439,6 +84709,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-42",
       "Artículo 42. Repoblaciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "automocion": [
@@ -89319,6 +89595,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios orientadores de la investigación"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "auricular": [
@@ -89679,6 +89961,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-19",
+      "Artículo 19. Infraestructuras de transporte viario. Los"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-83",
+      "Artículo 83. Centros de transporte (B)."
     ]
   ],
   "autopista": [
@@ -90365,6 +90659,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-12",
       "Artículo 12. Promoción de la salud y prevención de las "
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-46",
+      "Artículo 46. Cooperación y coordinación en el ámbito so"
     ]
   ],
   "autoocupacion": [
@@ -90747,6 +91047,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Cumplimiento de la función social."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-74",
+      "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title3",
+      "art-19",
+      "Artículo 19. Zonas de caza industrial."
     ]
   ],
   "autonomias": [
@@ -92311,6 +92623,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Potestades de ejecución que conserva la Adm"
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
     ]
   ],
   "autoverificacion": [
@@ -93521,6 +93839,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-31",
       "Artículo 31. Del Interventor."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-19",
+      "Artículo 19. Tutela de los consejos reguladores."
     ]
   ],
   "aumentarlos": [
@@ -96719,6 +97043,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del texto refundido de"
     ]
   ],
   "auge": [
@@ -96767,6 +97097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación del Real Decreto-ley 11/2010, "
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title2",
+      "art-11",
+      "Artículo 11. Transformación de Cajas de Ahorros en fund"
     ]
   ],
   "automatizaran": [
@@ -96791,6 +97127,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-82",
+      "Artículo 82. Fondos de garantía y compensación."
     ]
   ],
   "aunan": [
@@ -96805,6 +97147,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-23",
       "Artículo 23. Parques Periurbanos de Conservación y Ocio"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "aux": [
@@ -96963,6 +97311,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Servicios operativos."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-20",
+      "Artículo 20. Entidades del sistema autonómico de protec"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title3",
+      "art-56",
+      "Artículo 56. Servicios de la Administración y concesion"
     ]
   ],
   "autochequeo": [
@@ -97589,6 +97949,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title10",
       "art-327",
       "Artículo 327. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "autorizarapara": [
@@ -97927,6 +98293,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-4951",
+      "title3",
+      "art-21",
+      "Artículo 21. Apoyo al movimiento asociativo."
     ]
   ],
   "autocuidados": [
@@ -98563,6 +98935,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-146",
       "Artículo 146. Sistema de formación permanente de las Il"
+    ],
+    [
+      "BOE-A-2011-6876",
+      "title2",
+      "art-23",
+      "Artículo 23. Objetivos."
     ]
   ],
   "autorenovacion": [
@@ -98929,6 +99307,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-42",
       "Artículo 42. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-40",
+      "Artículo 40. Planificación de actuaciones y programació"
     ]
   ],
   "autobomba": [
@@ -99555,6 +99939,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-54",
       "Artículo 54. Corporación Radio y Televisión de Galicia."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-75",
+      "Artículo 75. Medios de comunicación social."
     ]
   ],
   "automantenimiento": [
@@ -99947,6 +100337,14 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-41",
       "Artículo 41. Régimen general de inicio de la actividad "
+    ]
+  ],
+  "aulagas": [
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-53",
+      "Artículo 53. UGP Las Loras (O)."
     ]
   ]
 };

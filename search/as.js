@@ -30129,6 +30129,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejeros elegidos por las corporaciones "
     ]
   ],
   "aspecto": [
@@ -64129,6 +64135,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-12",
+      "Artículo 12. Acreditación de la condición de familia nu"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-13",
+      "Artículo 13. Concepto."
     ]
   ],
   "ascensores": [
@@ -73079,6 +73103,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-12",
       "Artículo 12. Relaciones con otras organizaciones interp"
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title2",
+      "art-4",
+      "Artículo 4. Contenido y principios generales."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title13",
+      "art-47",
+      "Artículo 47. Uniones de asociaciones."
     ]
   ],
   "asume": [
@@ -76611,6 +76647,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-49",
       "Artículo 49. Proyecto de reordenación."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title3",
+      "art-40",
+      "Artículo 40. Del Gobierno Vasco."
     ]
   ],
   "asamblearios": [
@@ -85185,6 +85227,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-15",
+      "Artículo 15. Concepto."
     ]
   ],
   "asimiladas": [
@@ -86403,6 +86451,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/2009, de 6 de abri"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto y condiciones."
     ]
   ],
   "ascendera": [
@@ -91233,6 +91287,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-14",
+      "Artículo 14. Concepto."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-15",
+      "Artículo 15. Concepto."
     ]
   ],
   "asegurarles": [
@@ -94519,6 +94585,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-79",
+      "Artículo 79. Transferencias a los Territorios Histórico"
     ]
   ],
   "ascendidos": [
@@ -96767,6 +96839,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-8",
       "Artículo 8. Protección y reconocimiento."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "asumiendolas": [
@@ -96787,6 +96871,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-106",
       "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-66",
+      "Artículo 66. De la guarda rogada."
     ]
   ],
   "asegura": [
@@ -98387,6 +98477,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-15",
       "Artículo 15. Olivar tradicional."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-26",
+      "Artículo 26. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "asociativo": [
@@ -100931,6 +101039,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. Información sobre el patrimonio natural."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-94",
+      "Artículo 94. Sobre la atención complementaria."
     ]
   ],
   "aseis": [
@@ -102283,6 +102397,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-52",
       "Artículo 52. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-80",
+      "Artículo 80. Riesgos laborales."
     ]
   ],
   "aseguraba": [
@@ -102827,6 +102947,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-95",
+      "Artículo 95. Dificultades específicas y actuaciones en "
+    ],
+    [
+      "BOE-A-2011-8402",
+      "title3",
+      "art-14",
+      "Artículo 14. Especialidades de la iniciación de la medi"
     ]
   ],
   "asignandoseles": [
@@ -104137,6 +104269,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-74",
       "Artículo 74. Organización."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title3",
+      "art-14",
+      "Artículo 14. Incompatibilidades de la persona mediadora"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title3",
+      "art-34",
+      "Artículo 34. Causas de abstención."
     ]
   ],
   "asumirse": [
@@ -105457,6 +105601,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-11430",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "asincrono": [
@@ -106113,6 +106263,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-32",
       "Artículo 32. Datos inscribibles."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title3",
+      "art-10",
+      "Artículo 10. Denominación."
     ]
   ],
   "asemeja": [
@@ -109531,6 +109687,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de los operadores agroalimenta"
     ]
   ],
   "asas": [
@@ -111417,6 +111579,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-41",
       "Artículo 41. Derechos básicos."
+    ],
+    [
+      "BOE-A-2011-16287",
+      "title12",
+      "art-41",
+      "Artículo 41. Valor social y fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "aspiracion": [
@@ -115155,6 +115329,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Políticas de juego responsable y seguro."
+    ],
+    [
+      "BOE-A-2011-15726",
+      "title4",
+      "art-57",
+      "Artículo 57. Participación económica de las personas us"
     ]
   ],
   "aseverar": [
@@ -115301,6 +115481,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Libertad de ejercicio y títulos habilitante"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title2",
+      "art-11",
+      "Artículo 11. Especies de interés cinegético."
     ]
   ],
   "asesorados": [
@@ -115543,6 +115729,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-169",
       "Artículo 169. El procedimiento informal de solución."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-9",
+      "Artículo 9. Titulares del derecho subjetivo."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-31",
+      "Artículo 31. Duración del mandato y renovación."
     ]
   ],
   "asintomatica": [
@@ -117629,6 +117833,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title20",
       "art-150",
       "Artículo 150."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-3",
+      "Artículo 3. Piezas de caza."
     ]
   ],
   "associacio": [
@@ -117925,6 +118135,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title1",
+      "art-5",
+      "Artículo 5. Fines."
     ]
   ],
   "asiente": [
@@ -118431,6 +118653,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-34",
       "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-38",
+      "Artículo 38. Otros medios y procedimientos prohibidos p"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "asegurarlas": [
@@ -118713,6 +118947,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2011-11706",
+      "title6",
+      "art-78",
+      "Artículo 78. Incorporación de créditos."
     ]
   ],
   "asentar": [
@@ -119449,6 +119689,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-28",
       "Artículo 28. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "asis": [
@@ -119509,6 +119755,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-30",
+      "Artículo 30. Infraestructuras viarias en los Espacios N"
     ]
   ],
   "astacicolas": [
@@ -120935,6 +121187,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title5",
+      "art-92",
+      "Artículo 92. Actuaciones de sensibilización, prevención"
     ]
   ],
   "asociales": [
@@ -121045,6 +121303,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-10",
+      "Artículo 10. Control e inspección."
     ]
   ],
   "astacicultura": [

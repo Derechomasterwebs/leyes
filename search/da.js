@@ -7225,6 +7225,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-59",
       "Artículo 59. Procedimiento y competencia."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title7",
+      "art-83",
+      "Artículo 83. Declaración de zona catastrófica."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-11",
+      "Artículo 11. Reglas generales."
     ]
   ],
   "dato": [
@@ -13155,6 +13167,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-42",
       "Artículo 42. Establecimientos en régimen de propiedad h"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-60",
+      "Artículo 60. Medidas cautelares."
     ]
   ],
   "danoso": [
@@ -16149,6 +16167,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-63",
       "Artículo 63. Inspección."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de la caza."
     ]
   ],
   "dacion": [
@@ -17087,6 +17111,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-47",
       "Artículo 47. De los perros y la caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "danar": [
@@ -17749,6 +17779,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2011-16754",
+      "title9",
+      "art-47",
+      "Artículo 47. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-45",
+      "Artículo 45. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-7708",
+      "title10",
+      "art-46",
+      "Artículo 46. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "danando": [
@@ -20187,6 +20241,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title9",
       "art-132",
       "Artículo 132. Ejecución."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-14",
+      "Artículo 14. Daños en vehículos."
     ]
   ],
   "damasquinados": [
@@ -20443,6 +20503,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-43",
+      "Artículo 43. Directrices para la gestión forestal (B)."
     ]
   ],
   "dades": [
@@ -20687,6 +20753,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-24",
       "Artículo 24. Supuestos excluidos de evaluación de impac"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-51",
+      "Artículo 51. Protección de cultivos, ganado e instalaci"
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
     ]
   ],
   "data": [
@@ -21209,6 +21287,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-14345",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios rectores de la mediación familia"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title1",
+      "art-5",
+      "Artículo 5. Voluntariedad."
     ]
   ],
   "davis": [
@@ -21363,6 +21453,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-36",
       "Artículo 36. Recuperación del tejido socio-económico."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-13",
+      "Artículo 13. Alojamiento provisional."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-16",
+      "Artículo 16. Daños en establecimientos industriales y c"
     ]
   ],
   "dactilologico": [
@@ -21811,6 +21913,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-25",
       "Artículo 25. Derecho al desarrollo de la competencia di"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-10",
+      "Artículo 10. Objeto."
     ]
   ],
   "dativos": [
@@ -23521,6 +23629,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-74",
       "Artículo 74. Obligación de reponer y responsabilidad pa"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title3",
+      "art-12",
+      "Artículo 12. Daños en viviendas."
     ]
   ],
   "dantes": [

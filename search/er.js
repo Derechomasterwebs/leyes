@@ -6771,6 +6771,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de actuación."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-35",
+      "Artículo 35. Materiales curriculares y libros de texto."
     ]
   ],
   "erige": [
@@ -8009,6 +8015,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-60",
       "Artículo 60. Contenido."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "erosionabilidad": [
@@ -8883,6 +8895,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-62",
       "Artículo 62. Integración de la perspectiva de género en"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-49",
+      "Artículo 49. Seguridad y salud laboral."
     ]
   ],
   "erradicarlas": [
@@ -9027,6 +9045,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "ervilia": [
@@ -9643,6 +9673,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-85",
       "Artículo 85. Igualdad de género en los medios de titula"
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-70",
+      "Artículo 70. Sociedad de la Información y del conocimie"
     ]
   ],
   "eritrodiol": [
@@ -9743,6 +9779,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
     ]
   ],
   "erts89": [
@@ -9799,6 +9847,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-5",
+      "Artículo 5. Reparación."
     ]
   ],
   "eritrocitaria": [
@@ -9889,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-11",
       "Artículo 11. Control e inspección."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-10",
+      "Artículo 10. Control e inspección."
     ]
   ],
   "errante": [
@@ -10305,6 +10365,32 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ]
+  ],
+  "ercina": [
+    [
+      "BOE-A-2011-8024",
+      "title2",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación (P)."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-7",
+      "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-21",
+      "Artículo 21. Previsión de mejoras en el sistema viario "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-52",
+      "Artículo 52. UGP Piedemonte (O)."
     ]
   ]
 };

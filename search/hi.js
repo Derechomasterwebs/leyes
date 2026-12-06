@@ -8479,6 +8479,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-8",
       "Artículo 8. De la adopción."
+    ],
+    [
+      "BOE-A-2011-15727",
+      "title2",
+      "art-10",
+      "Artículo 10. Ayuda económica por hijos e hijas a cargo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title2",
+      "art-10",
+      "Artículo 10. Concepto y condiciones."
     ]
   ],
   "historica": [
@@ -29929,6 +29941,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-37",
       "Artículo 37. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-110",
+      "Artículo 110. Responsabilidad por las infracciones en m"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-45",
+      "Artículo 45. Responsabilidad por las infracciones."
     ]
   ],
   "hitos": [
@@ -32527,6 +32551,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-14",
       "Artículo 14. Deberes de las instituciones museísticas o"
+    ],
+    [
+      "BOE-A-2011-7406",
+      "title4",
+      "art-40",
+      "Artículo 40. Audiencia y participación de terceros."
     ]
   ],
   "higienicas": [
@@ -33357,6 +33387,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-24",
+      "Artículo 24. Buenas prácticas higiénicas y agrarias."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title2",
+      "art-9",
+      "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title4",
+      "art-104",
+      "Artículo 104. Infracciones muy graves"
     ]
   ],
   "hidrologico": [
@@ -36367,6 +36421,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligación de informar."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-45",
+      "Artículo 45. Protección de los suelos y aguas subterrán"
     ]
   ],
   "hidrologicas": [
@@ -40931,6 +40991,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-16",
       "Artículo 16. Recogida y eliminación."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-42",
+      "Artículo 42. Residuos de origen animal."
     ]
   ],
   "hidrogeno": [
@@ -41975,6 +42041,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-71",
       "Artículo 71. Acuerdos de colaboración."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-93",
+      "Artículo 93. Masas forestales sometidas a peligro de in"
     ]
   ],
   "hito": [
@@ -42687,6 +42759,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "hidrogeologicos": [
@@ -42797,6 +42875,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-16",
       "Artículo 16. Dirección General de Política Energética y"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title3",
+      "art-27",
+      "Artículo 27. Depuración de aguas residuales (B)."
     ]
   ],
   "hispano": [
@@ -44955,6 +45039,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Reservas en el entorno urbano, espacios púb"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-23",
+      "Artículo 23. Clasificación de las infracciones."
     ]
   ],
   "higienizarse": [
@@ -48853,6 +48943,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. De la propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title1",
+      "art-4",
+      "Artículo 4. Propiedad de las piezas."
     ]
   ],
   "hipersexualizadas": [
@@ -49529,6 +49625,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-70",
+      "Artículo 70. Concepto."
     ]
   ],
   "higrotermico": [

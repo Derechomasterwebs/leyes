@@ -1339,6 +1339,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title4",
       "art-52",
       "Artículo 52. Las campañas de promoción deportiva."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-47",
+      "Artículo 47. Acciones y medidas de prevención."
     ]
   ],
   "xerostomia": [

@@ -5201,6 +5201,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-15",
       "Artículo 15. Formación de los cuerpos y fuerzas de segu"
+    ],
+    [
+      "BOE-A-2011-7841",
+      "title1",
+      "art-4",
+      "Artículo 4. Composición del Consejo."
     ]
   ],
   "onoro": [
@@ -6317,6 +6323,14 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title2",
       "art-25",
       "Artículo 25. Control de otras sustancias adictivas o no"
+    ]
+  ],
+  "ondeando": [
+    [
+      "BOE-A-2011-6648",
+      "title5",
+      "art-39",
+      "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
   ]
 };

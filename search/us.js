@@ -2309,6 +2309,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-48",
       "Artículo 48. Tarifas."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-47",
+      "Artículo 47. Autorización de determinadas operaciones."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title2",
+      "art-14",
+      "Artículo 14. Obligaciones de las personas usuarias."
     ]
   ],
   "uso": [
@@ -8133,6 +8145,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-26",
       "Artículo 26. Coordinación de los servicios de salud púb"
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-91",
+      "Artículo 91. Medidas de medio abierto."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-24",
+      "Artículo 24. Laboratorios de control."
     ]
   ],
   "usufructo": [
@@ -12853,6 +12877,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-70",
       "Artículo 70. Pago aplazado del precio de venta."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-50",
+      "Artículo 50. La identificación de los productos agrario"
     ]
   ],
   "usura": [

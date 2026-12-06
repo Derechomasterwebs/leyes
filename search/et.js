@@ -5913,6 +5913,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-41",
       "Artículo 41. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-27",
+      "Artículo 27. Comité de Bioética de Aragón."
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial"
+    ],
+    [
+      "BOE-A-2011-7408",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
     ]
   ],
   "etnologico": [
@@ -6665,6 +6683,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title6",
+      "art-54",
+      "Artículo 54. Protección de la estructura tradicional de"
     ]
   ],
   "eticos": [
@@ -9823,6 +9847,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-24",
       "Artículo 24. Acciones de fomento de la acción voluntari"
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "etilico": [
@@ -11909,6 +11939,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-53",
       "Artículo 53. Definición."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-106-ter",
+      "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "etnica": [
@@ -12145,6 +12187,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title4",
+      "art-65",
+      "Artículo 65. Cultura."
     ]
   ],
   "etnicidad": [
@@ -12815,6 +12863,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-20",
       "Artículo 20. Etiquetado."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-42",
+      "Artículo 42. Infracciones leves."
     ]
   ],
   "etnia": [
@@ -13561,6 +13615,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2011-6651",
+      "title3",
+      "art-22",
+      "Artículo 22. Desarrollo del principio de interseccional"
     ]
   ],
   "etnicos": [
@@ -14693,6 +14753,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title4",
+      "art-35",
+      "Artículo 35. Requisitos para el bienestar de los animal"
     ]
   ],
   "etologia": [
@@ -15603,6 +15669,42 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen jurídico y protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-9",
+      "Artículo 9. Solicitud de reconocimiento y registro de D"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title5",
+      "art-34",
+      "Artículo 34. Control de las ETG, de la indicación produ"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-44",
+      "Artículo 44. Infracciones muy graves."
     ]
   ],
   "etnozootecnia": [
@@ -16081,6 +16183,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title7",
       "art-49",
       "Artículo 49. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-58",
+      "Artículo 58. Distintivos de calidad y origen."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "eta": [
@@ -16635,6 +16749,86 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-8",
       "Artículo 8. Prestaciones en favor de los centros vascos"
+    ]
+  ],
+  "etxepare": [
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-5",
+      "Artículo 5. Sede y otros centros."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos rectores."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-7",
+      "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-8",
+      "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-9",
+      "Artículo 9. La directora o director."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-10",
+      "Artículo 10. Estructura."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-11",
+      "Artículo 11. Régimen económico."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen de personal."
+    ],
+    [
+      "BOE-A-2011-16283",
+      "title1",
+      "art-13",
+      "Artículo 13. Informe anual del instituto."
     ]
   ]
 };

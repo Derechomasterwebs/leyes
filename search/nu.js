@@ -4667,6 +4667,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-9",
       "Artículo 9. Comunidades gallegas en el exterior."
+    ],
+    [
+      "BOE-A-2011-14348",
+      "title2",
+      "art-9",
+      "Artículo 9. Paz, libertad y convivencia."
     ]
   ],
   "numeracion": [
@@ -7357,6 +7363,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-18",
       "Artículo 18. Comisiones de selección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-42",
+      "Artículo 42. Composición y elección."
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-55",
+      "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2011-7338",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad y participac"
     ]
   ],
   "nulo": [
@@ -20743,6 +20767,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2011-7339",
+      "title1",
+      "art-4",
+      "Artículo 4. Potestades de ejecución que conserva la Adm"
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-7",
+      "Artículo 7. Regímenes de calidad."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title3",
+      "art-8",
+      "Artículo 8. Protección."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title4",
+      "art-22",
+      "Artículo 22. Autorización, inscripción, suspensión, rev"
     ]
   ],
   "nutren": [
@@ -25339,6 +25393,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación de la Tasa 41 por ocupación d"
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación parcial de la Ley 9/2001, de "
     ]
   ],
   "numerarios": [
@@ -26841,6 +26901,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2011-7405",
+      "title6",
+      "art-43",
+      "Artículo 43. Infracciones graves."
     ]
   ],
   "nutritivas": [
@@ -26951,6 +27017,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-53",
+      "Artículo 53. La calidad de los productos agrarios y ali"
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title5",
+      "art-59",
+      "Artículo 59. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutriran": [
@@ -27071,6 +27155,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2011-8629",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación parcial de la Ley 5/2002, de "
     ]
   ],
   "nubesara": [
@@ -27451,6 +27541,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de las funciones de Consejo Profe"
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2011-15728",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración General de"
     ]
   ],
   "nutrir": [
@@ -28067,6 +28187,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-14",
       "Artículo 14. Elección y nombramiento del Consejo de Adm"
+    ],
+    [
+      "BOE-A-2011-9622",
+      "title3",
+      "art-22",
+      "Artículo 22. Porcentajes de representación."
     ]
   ],
   "nutridos": [

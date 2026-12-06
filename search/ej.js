@@ -14381,6 +14381,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-74",
       "Artículo 74. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-31",
+      "Artículo 31. Ejecutividad de las sanciones."
     ]
   ],
   "ejes": [
@@ -25767,6 +25773,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-28",
       "Artículo 28. Principios generales."
+    ],
+    [
+      "BOE-A-2011-16752",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-83",
+      "Artículo 83. Principios de actuación."
     ]
   ],
   "ejercerla": [
@@ -26225,6 +26243,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-50",
       "Artículo 50. Órganos competentes para la adquisición de"
+    ],
+    [
+      "BOE-A-2011-4631",
+      "title5",
+      "art-33",
+      "Artículo 33. Competencia para la imposición de sancione"
     ]
   ],
   "ejecutarse": [
@@ -32819,6 +32843,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5. Objeto."
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-38",
+      "Artículo 38. Municipios."
     ]
   ],
   "ejercerse": [
@@ -39157,6 +39187,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2011-15731",
+      "title11",
+      "art-101",
+      "Artículo 101. Control y verificación."
     ]
   ],
   "ejecute": [
@@ -42891,6 +42927,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-28",
       "Artículo 28. Consulta a los Comités de Ética Asistencia"
+    ],
+    [
+      "BOE-A-2011-8403",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial"
     ]
   ],
   "ejercerlo": [
@@ -44429,6 +44471,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-85",
       "Artículo 85. Anotación, cancelación y publicidad de san"
+    ],
+    [
+      "BOE-A-2011-6553",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de conducta."
     ]
   ],
   "ejercientes": [
@@ -49117,6 +49165,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-3",
       "Artículo 3. Promoción de la creatividad empresarial."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-69",
+      "Artículo 69. Un importante patrimonio cultural ligado a"
     ]
   ],
   "ejercerian": [
@@ -49409,6 +49463,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-43",
       "Artículo 43. Estatuto del Inspector de Consumo."
+    ],
+    [
+      "BOE-A-2011-13120",
+      "title3",
+      "art-52",
+      "Artículo 52. Situaciones de desamparo."
     ]
   ],
   "ejecutor": [
@@ -49707,6 +49767,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones de los espacios tecnológicos y d"
+    ],
+    [
+      "BOE-A-2011-3637",
+      "title2",
+      "art-40",
+      "Artículo 40. Naturaleza y funciones."
     ]
   ],
   "ejerciere": [

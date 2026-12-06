@@ -1069,6 +1069,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-25",
       "Artículo 25. Aguas de pesca privada."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title5",
+      "art-47",
+      "Artículo 47. Recuperación de zonas ambientalmente degra"
     ]
   ],
   "champinon": [
@@ -1657,6 +1663,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-33",
       "Artículo 33. Artes menores de anzuelo."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-62",
+      "Artículo 62. Marcas de calidad y comercialización de pr"
     ]
   ],
   "chatarras": [
@@ -2909,6 +2921,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-45",
       "Artículo 45. De la seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2011-6648",
+      "title7",
+      "art-50",
+      "Artículo 50. Seguridad en la caza."
     ]
   ],
   "chasis": [
@@ -3419,6 +3437,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title43",
       "art-22-12",
       "Artículo 22. Plantaciones de arbolado y otros cultivos "
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-37",
+      "Artículo 37. Protección de ríos y arroyos (B)."
     ]
   ],
   "cht": [
@@ -5103,6 +5127,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title7",
+      "art-68",
+      "Artículo 68. Turismo ligado al patrimonio cultural (B)."
+    ],
+    [
+      "BOE-A-2011-3179",
+      "title3",
+      "art-69",
+      "Artículo 69. Definiciones de cada clase."
     ]
   ],
   "chats": [
@@ -5207,6 +5243,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-8",
       "Artículo 8. Terminología."
+    ],
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
     ]
   ],
   "championship": [
@@ -5267,6 +5309,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-25",
       "Artículo 25. Diagnóstico de empleabilidad."
+    ]
+  ],
+  "chrysaetos": [
+    [
+      "BOE-A-2011-8024",
+      "title4",
+      "art-40",
+      "Artículo 40. Directrices específicas sobre la protecció"
     ]
   ]
 };

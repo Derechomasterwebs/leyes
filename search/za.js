@@ -2038,5 +2038,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-4",
       "Artículo 4. Las cuencas hidrográficas de Euskadi."
     ]
+  ],
+  "zalambral": [
+    [
+      "BOE-A-2011-8024",
+      "title8",
+      "art-90",
+      "Artículo 90. Directrices en materia de prevención de ri"
+    ]
   ]
 };
