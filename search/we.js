@@ -1083,6 +1083,12 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-26",
       "Artículo 26. Difusión."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-12",
+      "Artículo 12. Oferta turística."
     ]
   ],
   "western": [

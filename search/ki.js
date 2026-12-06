@@ -3477,6 +3477,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "kilowatios": [

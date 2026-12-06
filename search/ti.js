@@ -14293,6 +14293,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-109",
       "Artículo 109. El procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-39",
+      "Artículo 39. Infracciones en materia de evaluación de i"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-135",
+      "Artículo 135. Infracciones."
     ]
   ],
   "titulados": [
@@ -16659,6 +16683,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-87",
       "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento."
     ]
   ],
   "tipificar": [
@@ -16913,6 +16949,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-185",
       "Artículo 185. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-46",
+      "Artículo 46. Potestad reglamentaria."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "tir": [
@@ -18607,6 +18655,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Ámbito funcional del sistema."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
     ]
   ],
   "ticu": [
@@ -20553,6 +20607,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-41",
       "Artículo 41. Régimen de dispensa."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
     ]
   ],
   "titulizaciones": [
@@ -20845,6 +20905,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-90",
       "Artículo 90. Importes de las sanciones y destino."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-90",
+      "Artículo 90. Prescripción."
     ]
   ],
   "tipicos": [
@@ -20949,6 +21015,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-42",
       "Artículo 42. Catálogo de productos alimenticios tradici"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-78",
+      "Artículo 78. Libertad de pactos."
     ]
   ],
   "tic": [
@@ -22825,6 +22897,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-21",
       "Artículo 21. Pago."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-22",
+      "Artículo 22. Recaudación de los ingresos de Derecho Púb"
     ]
   ],
   "tierras": [
@@ -25385,6 +25463,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "timbrar": [
@@ -25929,6 +26013,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-39",
       "Artículo 39. Corrección, aclaración, complemento y extr"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "tipograficos": [
@@ -26925,6 +27015,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-7",
       "Artículo 7. Obligaciones de marcado de los AEE y de inf"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "tipologicamente": [
@@ -27373,6 +27469,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-37",
       "Artículo 37. Modificaciones de los salones de juego, la"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "tipologicas": [
@@ -27929,6 +28031,42 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-75",
+      "Artículo 75. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-76",
+      "Artículo 76. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-19",
+      "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
     ]
   ],
   "titularidades": [
@@ -28839,6 +28977,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-238",
       "Artículo 238. Infracciones en materia de medio ambiente"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-65",
+      "Artículo 65. Modos de aprovechamiento."
     ]
   ],
   "tipifi": [
@@ -29045,6 +29189,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "tiro": [
@@ -31411,6 +31561,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-36",
       "Artículo 36. Sanciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title5",
+      "art-30",
+      "Artículo 30. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -32275,6 +32431,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ]
+  ],
+  "titularicen": [
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-148",
+      "Artículo 148. Remisión de información y publicidad de l"
+    ]
+  ],
+  "titulode": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito."
     ]
   ]
 };

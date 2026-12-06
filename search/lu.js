@@ -6071,6 +6071,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-15",
       "Artículo 15. Banco de Explotaciones."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-123",
+      "Artículo 123. Publicidad y Base de Datos de Subvencione"
     ]
   ],
   "lugano": [
@@ -6765,6 +6783,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title13",
       "art-244",
       "Artículo 244. Exenciones."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-9",
+      "Artículo 9. Adquisición onerosa o lucrativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "lubricantes": [
@@ -8539,6 +8575,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Organizaciones del Tercer Sector de Acción "
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "luminica": [
@@ -8733,6 +8775,48 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-14",
+      "Artículo 14. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-35",
+      "Articulo 35. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-105",
+      "Artículo 105. Objeto."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-107",
+      "Artículo 107. Criterios generales de competencia munici"
     ]
   ],
   "lucrativamente": [
@@ -8765,6 +8849,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "luces": [
@@ -9259,6 +9349,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "lucernarios": [
@@ -9431,11 +9527,23 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-41",
       "Artículo 41. Taxímetro e indicadores externos."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "luminiscencia": [
     [
       "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -9729,6 +9837,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-30",
       "Artículo 30. Superficie útil de exposición y venta al p"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-32",
+      "Artículo 32. Participación en el ámbito cultural."
     ]
   ],
   "lujo": [
@@ -9791,6 +9905,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-11",
       "Artículo 11. Incentivos en edificabilidad."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
     ]
   ],
   "luchando": [
@@ -10019,6 +10139,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "ludicos": [
@@ -10215,6 +10341,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-64",
       "Artículo 64. Ferias, exposiciones y concursos."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-107",
+      "Artículo 107. Criterios generales de competencia munici"
     ]
   ],
   "luminosas": [
@@ -10367,6 +10499,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "luna": [
@@ -10443,6 +10587,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-107",
+      "Artículo 107. Criterios generales de competencia munici"
     ]
   ],
   "luchas": [
@@ -11469,6 +11625,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "lumbares": [
@@ -11825,6 +11993,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-127",
       "Artículo 127. Ordenación territorial y urbanística."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
     ]
   ],
   "luchan": [
@@ -11885,6 +12059,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-40",
       "Artículo 40. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-38",
+      "Artículo 38. Sujetos responsables de las infracciones."
     ]
   ],
   "luga": [
@@ -11979,6 +12159,20 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ]
+  ],
+  "lusa": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ]
 };

@@ -2863,6 +2863,18 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-34",
+      "Artículo 34. Servicio de asesoramiento a personas, empr"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "europeos": [
@@ -8839,6 +8851,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "euskera": [
@@ -9297,6 +9315,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-26",
       "Artículo 26. Precios de los servicios turísticos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas titulares y benefi"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejo Vasco de Cooperación y Solidaridad"
     ]
   ],
   "euskaltzaindia": [
@@ -10001,6 +10037,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-87",
       "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "euskaldunizacion": [
@@ -10119,6 +10161,22 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title2",
       "art-14",
       "Artículo 14. Políticas activas de la Xunta de Galicia e"
+    ]
+  ],
+  "eustat": [
+    [
+      "BOE-A-2023-1405",
+      "title9",
+      "art-152",
+      "Artículo 152. Colaboración del Eustat-Instituto Vasco d"
+    ]
+  ],
+  "euros1": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ]
 };

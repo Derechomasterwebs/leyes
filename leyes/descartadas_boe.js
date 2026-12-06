@@ -3395,5 +3395,25 @@ window.BOE_DESCARTADAS = {
   "BOE-A-2003-10296": {
     "fechaAct": "20260120T112015Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-1986-12725": {
+    "fechaAct": "20260119T231002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2014-6438": {
+    "fechaAct": "20260115T123657Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2015-951": {
+    "fechaAct": "20260115T122005Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2016-4178": {
+    "fechaAct": "20260115T110828Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2017-267": {
+    "fechaAct": "20260115T104832Z",
+    "motivo": "sin fecha informada"
   }
 };

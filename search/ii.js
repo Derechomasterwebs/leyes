@@ -2276,5 +2276,19 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-1",
       "Artículo 1. Objeto, finalidad y ámbito de aplicación."
     ]
+  ],
+  "iineas": [
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-79",
+      "Artículo 79. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-97",
+      "Artículo 97. Cobertura presupuestaria de los gastos der"
+    ]
   ]
 };

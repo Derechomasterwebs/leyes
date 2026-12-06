@@ -45,6 +45,12 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aquejadas": [

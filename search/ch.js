@@ -463,6 +463,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-21",
       "Artículo 21. Pago."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title4",
+      "art-87",
+      "Artículo 87. Medios de pago e ingreso."
     ]
   ],
   "cheques": [
@@ -873,6 +879,18 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title6",
       "art-91",
       "Artículo 91. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-76",
+      "Artículo 76. Régimen de ingresos y pagos de la Tesorerí"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-17",
+      "Artículo 17. Potestad de investigación."
     ]
   ],
   "chipre": [
@@ -4825,6 +4843,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "chatelier": [

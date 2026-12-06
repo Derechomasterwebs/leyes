@@ -1943,6 +1943,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title10",
       "art-70",
       "Artículo 70. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones sanitarias específicas para lo"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "epigrafes": [
@@ -4615,6 +4627,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-102",
       "Artículo 102. Criterios generales de actuación para el "
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-17",
+      "Artículo 17. Protocolos en la atención farmacéutica."
     ]
   ],
   "epidemiologicos": [
@@ -7445,6 +7463,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "epsar": [
@@ -7631,6 +7655,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-86",
+      "Artículo 86. Valoraciones."
     ]
   ],
   "epk": [

@@ -23663,6 +23663,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-45",
       "Artículo 45. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
     ]
   ],
   "jugadores": [
@@ -24211,6 +24229,36 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-55",
+      "Artículo 55. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "jugada": [
@@ -24243,6 +24291,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "jugadas": [
@@ -27541,6 +27595,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Comité de Buenas Prácticas y Transparencia "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-30",
+      "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
     ]
   ],
   "justifique": [
@@ -30229,6 +30295,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-56",
       "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-168-bis",
+      "Artículo 168 bis. Supervisión continua."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-96-bis",
+      "Artículo 96 bis. Ámbito de aplicación, finalidad y prin"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-84",
+      "Artículo 84. Procedimientos de adjudicación."
     ]
   ],
   "justificado": [
@@ -31847,6 +31931,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-120",
       "Artículo 120. Delimitación de reservas."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones para la mejora de la empleabi"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-144",
+      "Artículo 144. Fiscalización previa e intervención de pa"
     ]
   ],
   "juntas": [
@@ -34483,6 +34579,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-106",
       "Artículo 106. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-130",
+      "Artículo 130. Medidas provisionales."
     ]
   ],
   "justa": [
@@ -35639,6 +35741,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-143",
       "Artículo 143. La venta de proximidad."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicación."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "justificando": [
@@ -38135,6 +38261,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-154",
       "Artículo 154. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-18",
+      "Artículo 18. Particularidades en la tramitación."
     ]
   ],
   "jueces": [
@@ -43337,6 +43469,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-48",
+      "Artículo 48. Adquisición de la condición de personal fu"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección y nombramiento."
     ]
   ],
   "juventud": [
@@ -47449,6 +47593,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-67",
       "Artículo 67. Principios generales del procedimiento."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-112",
+      "Artículo 112. Reglas generales para las enajenaciones."
     ]
   ],
   "justificarlo": [
@@ -48029,6 +48179,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-45",
       "Artículo 45. Idioma en las relaciones con la administra"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-12",
+      "Artículo 12. Justificación de las cesiones de uso o con"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las ayudas recibidas en v"
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-12",
+      "Artículo 12. Justificación de los préstamos de uso o co"
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-14",
+      "Artículo 14. Justificación de las ayudas recibidas en v"
     ]
   ],
   "justificante": [
@@ -56073,6 +56259,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-52",
       "Artículo 52. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "juicios": [
@@ -58045,6 +58237,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-171",
       "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
     ]
   ],
   "juzgar": [
@@ -59753,6 +59951,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-97",
       "Artículo 97. Naturaleza y clasificación de las infracci"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-33",
+      "Art. 33."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas para promover la igualdad."
     ]
   ],
   "juan": [
@@ -60555,6 +60771,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Definición de las medidas susceptibles de s"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124",
+      "Artículo 124. Pago y justificación."
     ]
   ],
   "juzga": [
@@ -61145,6 +61367,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-177",
       "Artículo 177. Destinatarios y requisitos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-86",
+      "Artículo 86. Utilización de sistemas de inteligencia ar"
     ]
   ],
   "juzgara": [
@@ -62527,6 +62755,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-41",
       "Artículo 41. Sitios utilizados bajo la denominación «.e"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "jugados": [
@@ -62559,6 +62793,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-43",
       "Artículo 43. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
     ]
   ],
   "justrficar": [
@@ -62749,6 +62989,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-99",
       "Artículo 99. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de ordenación."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title4",
+      "art-23",
+      "Artículo 23. Las personas usuarias."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-30",
+      "Artículo 30. Infracciones leves."
     ]
   ],
   "judo": [
@@ -63647,6 +63929,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-99",
       "Artículo 99. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "junior": [
@@ -63969,6 +64269,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones de la publicidad, promoción, p"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "justiciable": [
@@ -64017,6 +64323,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-104",
       "Artículo 104. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación con el orden jurisdiccional pen"
     ]
   ],
   "juzgaran": [
@@ -64291,6 +64603,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Pérdida y suspensión de la garantía."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-180",
+      "Artículo 180. Ejercicio de la potestad de desahucio."
     ]
   ],
   "julios": [

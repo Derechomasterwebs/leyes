@@ -4630,5 +4630,19 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
     ]
+  ],
+  "ita": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-8",
+      "Artículo 8. Dotación del Fondo en los ejercicios poster"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ]
   ]
 };

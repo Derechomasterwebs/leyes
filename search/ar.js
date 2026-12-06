@@ -1595,6 +1595,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "arsenales": [
@@ -7869,6 +7875,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "arqueo": [
@@ -8555,6 +8579,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen de los servicios públicos portuari"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "armador": [
@@ -10071,6 +10119,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-101",
       "Artículo 101. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-74",
+      "Artículo 74. Medidas para garantizar la seguridad en lo"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-82",
+      "Artículo 82. Responsables de las infracciones."
     ]
   ],
   "armas": [
@@ -13249,6 +13333,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-25",
       "Artículo 25. Instrumento de vinculación."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades de la cooperación riojana."
     ]
   ],
   "articule": [
@@ -17175,6 +17265,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-16",
       "Artículo 16. Comedores escolares."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-38",
+      "Artículo 38. Audiencia."
     ]
   ],
   "articularan": [
@@ -17783,6 +17879,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-69",
       "Artículo 69. Finalidad de la participación ciudadana y "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-79",
+      "Artículo 79. Promoción interna del personal funcionario"
     ]
   ],
   "arbitral": [
@@ -25997,6 +26099,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones generales."
     ]
   ],
   "aras": [
@@ -29019,6 +29127,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-85",
+      "Artículo 85. Formalización."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-165",
+      "Artículo 165. Aranceles aplicables por los registradore"
     ]
   ],
   "arriben": [
@@ -29563,6 +29683,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-79",
       "Artículo 79. Autoridad competente y organismos delegado"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumo cultural."
     ]
   ],
   "arquitectonico": [
@@ -35791,6 +35917,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-176",
       "Artículo 176. Reestructuración del patrimonio empresari"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-165",
+      "Artículo 165. Aranceles aplicables por los registradore"
     ]
   ],
   "arbitrarse": [
@@ -35943,6 +36075,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-74",
+      "Artículo 74. Aplicación efectiva del bien al fin y su c"
     ]
   ],
   "arbitrara": [
@@ -36245,6 +36383,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Horario general."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
     ]
   ],
   "armonizadas": [
@@ -37503,6 +37653,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Lengua oficial de las entidades locales de "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-56",
+      "Artículo 56. Solución extrajudicial de conflictos indiv"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-32",
+      "Artículo 32. Plan de Seguridad Personal."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "armonizada": [
@@ -40511,6 +40679,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-10",
+      "Artículo 10. Coherencia de políticas para el desarrollo"
     ]
   ],
   "aritmetico": [
@@ -40819,6 +40993,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-14",
+      "Artículo 14. Providencia de apremio y suspensión del pr"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-69",
+      "Artículo 69. Pagos indebidos y demás reintegros."
     ]
   ],
   "arbitraran": [
@@ -41241,6 +41427,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-32-bis",
       "Artículo 32 bis. Planes de igualdad cooperativos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-60",
+      "Artículo 60. Políticas urbanas, de ordenación territori"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-46",
+      "Artículo 46. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-57",
+      "Artículo 57. Políticas urbanas, de ordenación territori"
     ]
   ],
   "arquitectura": [
@@ -48977,6 +49181,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-54",
       "Artículo 54. Obligación de depósito de fianzas."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-37",
+      "Artículo 37. Adjudicación de los arrendamientos."
     ]
   ],
   "arquitectonicas": [
@@ -50499,6 +50709,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-101",
+      "Artículo 101. Reglas generales de los arrendamientos."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-23",
+      "Artículo 23. Obligación de fianza."
     ]
   ],
   "argumento": [
@@ -53319,6 +53541,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-26",
       "Artículo 26. Información y marcado de precios en los es"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-29",
+      "Artículo 29. Información de los precios."
     ]
   ],
   "arrienden": [
@@ -53913,6 +54141,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-33",
       "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumo cultural."
     ]
   ],
   "arancelarios": [
@@ -55325,6 +55559,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "arbitren": [
@@ -56999,6 +57239,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-129",
       "Artículo 129."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-118",
+      "Artículo 118. Normas reguladoras."
     ]
   ],
   "arbitrariedad": [
@@ -58775,6 +59021,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
     ]
   ],
   "armonizar": [
@@ -59557,6 +59809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "aragones": [
@@ -62821,6 +63079,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios del Sistema de Ciencia, Tecnolog"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-17",
+      "Artículo 17. Instrumentos."
     ]
   ],
   "arroje": [
@@ -64077,6 +64341,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "arborea": [
@@ -66261,6 +66531,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y finalidad."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ],
   "arrendataria": [
@@ -67061,6 +67343,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-101",
+      "Artículo 101. Reglas generales de los arrendamientos."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "arena": [
@@ -68867,6 +69161,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Actas de inspección."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "arc": [
@@ -69413,6 +69713,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-50",
       "Artículo 50. Derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "artificiosos": [
@@ -70595,6 +70901,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19",
       "Artículo 19. Información patrimonial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-90",
+      "Artículo 90. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-101",
+      "Artículo 101. Reglas generales de los arrendamientos."
     ]
   ],
   "arrendaticia": [
@@ -71645,6 +71963,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-10",
+      "Artículo 10. Deducción autonómica por cantidades invert"
     ]
   ],
   "arrojan": [
@@ -72319,6 +72643,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-96",
       "Artículo 96. Funciones de las liquidadoras o liquidador"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones de las oficinas de información a"
     ]
   ],
   "aridas": [
@@ -72901,6 +73231,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "arista": [
@@ -73215,6 +73557,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-37",
       "Artículo 37. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "armonizados": [
@@ -75577,6 +75937,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-122",
       "Artículo 122. Difusión, formación y educación."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
     ]
   ],
   "armonicos": [
@@ -75719,6 +76085,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Funciones relacionadas con el asesoramient"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-130",
+      "Artículo 130. Principios de la planificación."
     ]
   ],
   "articuladas": [
@@ -77025,6 +77397,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-24",
       "Artículo 24. Inventario de bienes."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-67",
+      "Artículo 67. Diligencias de inspección."
     ]
   ],
   "artis": [
@@ -77933,6 +78311,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-58",
       "Artículo 58. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "arrendar": [
@@ -78343,6 +78727,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de los derechos económicos de la H"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-37",
+      "Artículo 37. Adjudicación de los arrendamientos."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-43",
+      "Artículo 43. Régimen de explotación de bienes comunales"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-101",
+      "Artículo 101. Reglas generales de los arrendamientos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-134",
+      "Artículo 134. Arrendamientos de inmuebles destinados a "
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "arrendando": [
@@ -79509,6 +79935,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-135",
       "Artículo 135. Responsables."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
     ]
   ],
   "arrastreros": [
@@ -79887,6 +80319,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "argelia": [
@@ -80193,6 +80631,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "aritmeticamente": [
@@ -80749,6 +81205,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-70",
       "Artículo 70. Del desahucio administrativo."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
     ]
   ],
   "archivistas": [
@@ -81369,6 +81831,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Naturaleza jurídica y denominación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "armazon": [
@@ -82715,6 +83183,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "armar": [
@@ -83653,6 +84127,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-21",
       "Artículo 21. Uso de medios electrónicos."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-33",
+      "Artículo 33. Memoria anual."
     ]
   ],
   "argumental": [
@@ -83797,6 +84277,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "arriesgadas": [
@@ -83823,6 +84309,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-622-21",
       "Artículo 622-41. Deberes del gestor."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-14",
+      "Artículo 14. Apuestas."
     ]
   ],
   "arriesgan": [
@@ -83843,6 +84341,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-102",
       "Artículo 102. Limitaciones en el acceso a servicios."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-12",
+      "Artículo 12. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-14",
+      "Artículo 14. Apuestas."
     ]
   ],
   "archipielagico": [
@@ -84463,6 +84973,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de la violencia de género y ámbi"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "articulo102": [
@@ -85215,6 +85731,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-35",
       "Artículo 35. Artes, medios y modalidades de pesca prohi"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-68",
+      "Artículo 68. Vertidos."
     ]
   ],
   "arbitrarias": [
@@ -85259,6 +85787,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "archivisticas": [
@@ -86931,6 +87489,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "artificieros": [
@@ -87037,6 +87601,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "arriar": [
@@ -87435,6 +88005,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "arquitecturas": [
@@ -87873,6 +88449,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "arenoso": [
@@ -88353,6 +88935,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-28",
       "Artículo 28. Usos y actividades."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title3",
+      "art-54",
+      "Artículo 54. Repoblación de montes de las entidades loc"
     ]
   ],
   "arboreo": [
@@ -89085,6 +89673,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "arrestado": [
@@ -93133,6 +93727,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-13",
       "Artículo 13. Principios de actuación."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-16",
+      "Artículo 16. Libre acceso a los establecimientos turíst"
     ]
   ],
   "articulaciones": [
@@ -95603,6 +96203,22 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ]
+  ],
+  "argomedo": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "arredondo": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ]
 };

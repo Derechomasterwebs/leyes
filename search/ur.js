@@ -13263,6 +13263,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-25",
+      "Artículo 25. Locales e instalaciones de las oficinas de"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "urbanas": [
@@ -15033,6 +15051,24 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "urbanizado": [
@@ -16297,6 +16333,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-46",
       "Artículo 46. Gestión de la rehabilitación y regeneració"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-11",
+      "Artículo 11. Particularidades de la evaluación ambienta"
     ]
   ],
   "urbanisticamente": [
@@ -16455,6 +16497,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-65",
       "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes especiales de ordenación de los pue"
     ]
   ],
   "urbanizadas": [

@@ -5811,6 +5811,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios estadísticos."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial."
     ]
   ],
   "etnologico": [
@@ -6419,6 +6425,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-72",
       "Artículo 72. Expresiones no materiales."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos turísticos."
     ]
   ],
   "eticos": [
@@ -9415,6 +9427,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios específicos en materia de famili"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención especializada."
     ]
   ],
   "etilico": [
@@ -11297,6 +11321,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-82",
       "Artículo 82. Fomento de la utilización de la etiqueta e"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
     ]
   ],
   "etnica": [
@@ -11717,6 +11747,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "etanol": [
@@ -12331,6 +12373,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-6",
+      "Artículo 6. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Concepto de víctima de violencia de gén"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "etnicos": [
@@ -14011,6 +14071,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos generales."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-43",
+      "Artículo 43. Fiestas de interés turístico de la Comunid"
     ]
   ],
   "etbe": [
@@ -14701,6 +14767,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ]
+  ],
+  "etxebide": [
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-53",
+      "Artículo 53. Requisitos de acceso."
     ]
   ]
 };

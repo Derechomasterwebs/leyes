@@ -15211,6 +15211,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-78",
       "Artículo 78. Iniciativa para el impulso, elaboración y "
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-23",
+      "Artículo 23. Aportación de bienes."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "validaciones": [
@@ -16731,6 +16743,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Derechos de los pacientes."
     ]
   ],
   "validez": [
@@ -20329,6 +20347,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-78",
       "Artículo 78. Iniciativa para el impulso, elaboración y "
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-24",
+      "Artículo 24. Contratación pública."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-45",
+      "Artículo 45. Atención a colectivos especialmente vulner"
     ]
   ],
   "variables": [
@@ -24827,6 +24857,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-45",
+      "Artículo 45. Suspensión por incumplimiento de obligacio"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-48",
+      "Artículo 48. Extinción de la prestación."
     ]
   ],
   "valoraciones": [
@@ -29343,6 +29385,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-79",
+      "Artículo 79. Promoción interna del personal funcionario"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-140",
+      "Artículo 140. Miembros del consejo de administración."
     ]
   ],
   "vasco": [
@@ -31425,6 +31479,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-14",
       "Artículo 14. Escuelas infantiles."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
     ]
   ],
   "valoren": [
@@ -32563,6 +32623,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-11",
+      "Artículo 11. Compatibilidad de las prestaciones económi"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title2",
+      "art-15",
+      "Artículo 15. Expedición de órdenes de pago."
     ]
   ],
   "valorativas": [
@@ -32721,6 +32793,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-199",
       "Artículo 199. Valoraciones de los bienes y derechos inv"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-160",
+      "Artículo 160. Reflejo contable y actualización de la va"
     ]
   ],
   "valiendose": [
@@ -32969,6 +33047,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-83",
+      "Artículo 83. Criterios de graduación de las sanciones."
     ]
   ],
   "valer": [
@@ -35713,6 +35797,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "variaran": [
@@ -35805,6 +35919,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-149",
       "Artículo 149. El control contable y los principios cont"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
     ]
   ],
   "valorarse": [
@@ -36611,6 +36731,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-20",
       "Artículo 20. Principios y régimen jurídico del procedim"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-93",
+      "Artículo 93. Concurso."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-37",
+      "Artículo 37. Adjudicación de los arrendamientos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-96",
+      "Artículo 96. Reglas generales para las adquisiciones a "
     ]
   ],
   "valorados": [
@@ -38965,6 +39103,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-28",
       "Artículo 28. Acoso escolar."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "valencia": [
@@ -44103,6 +44253,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-83",
       "Artículo 83. Concepto y principios inspiradores."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación del desempeño del personal empl"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-11",
+      "Artículo 11. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-18",
+      "Artículo 18. Particularidades en la tramitación."
     ]
   ],
   "vacacional": [
@@ -44309,6 +44489,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-61",
+      "Artículo 61. Vacaciones."
     ]
   ],
   "validado": [
@@ -44641,6 +44827,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-4",
       "Artículo 4. Preferencia en la tramitación de las presta"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "variabilidad": [
@@ -45023,6 +45215,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-49",
+      "Artículo 49. Tipo de gravamen general para los document"
     ]
   ],
   "vaciado": [
@@ -46509,6 +46707,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-45",
       "Artículo 45. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-19",
+      "Artículo 19. Medios de comunicación públicos y privados"
     ]
   ],
   "variedades": [
@@ -48207,6 +48411,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-6",
       "Artículo 6. Elementos funcionales de las carreteras."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "vaselina": [
@@ -49359,6 +49575,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title5",
+      "art-23",
+      "Artículo 23. Escorias."
     ]
   ],
   "vainilla": [
@@ -52283,6 +52505,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "variados": [
@@ -53081,6 +53309,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "vacunacion": [
@@ -53569,6 +53803,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-48",
       "Artículo 48. Medidas de protección de la salud infantil"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "varsovia": [
@@ -55243,6 +55483,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Reglas generales de determinación de l"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "validen": [
@@ -57029,6 +57305,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "valverde": [
@@ -57683,6 +57965,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "vanos": [
@@ -58451,6 +58763,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-ter",
+      "Artículo 22 ter. Deducción por gastos veterinarios deri"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones sanitarias específicas para lo"
     ]
   ],
   "vaga": [
@@ -59001,6 +59325,54 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-7",
       "Artículo 7. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-18",
+      "Artículo 18. Requisitos para ser titular de las víctima"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-113",
+      "Artículo 113. Valoración y diagnóstico social."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-118",
+      "Artículo 118. Contenido del Programa Integrado y Person"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title8",
+      "art-142",
+      "Artículo 142. Comisión Interinstitucional para la Inclu"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-70",
+      "Artículo 70. Composición del Consejo Vasco de Políticas"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title4",
+      "art-17",
+      "Artículo 17. Personas de Euskadi que participan en actu"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicación."
     ]
   ],
   "valija": [
@@ -59841,6 +60213,132 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title9",
+      "art-149",
+      "Artículo 149. Funciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-6",
+      "Artículo 6. Colectivos de atención prioritaria."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-18",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-19",
+      "Artículo 19. Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-20",
+      "Artículo 20. Integración y cese en la Red Vasca de Empl"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de las entidades integrantes "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-24",
+      "Artículo 24. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-25",
+      "Artículo 25. Definición."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-26",
+      "Artículo 26. Suficiencia de recursos para la cartera de"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido prestacional técnico de los serv"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-28",
+      "Artículo 28. Mapa de la Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-29",
+      "Artículo 29. Garantía de prestación de la cartera de se"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-34",
+      "Artículo 34. Servicio de asesoramiento a personas, empr"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-35",
+      "Artículo 35. Servicio de información avanzada sobre el "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-36",
+      "Artículo 36. Personas, empresas y entidades usuarias."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas, empresas y e"
     ]
   ],
   "varela": [
@@ -61141,6 +61639,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-89",
       "Artículo 89. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos de las personas titulares de la t"
     ]
   ],
   "valla": [
@@ -62435,6 +62939,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-6",
       "Artículo 6. Condiciones higiénico-sanitarias y de biose"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "variase": [
@@ -64075,6 +64585,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-13",
       "Artículo 13. Tipos."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "vandalicas": [
@@ -64555,6 +65071,38 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ]
+  ],
+  "varengas": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ]
+  ],
+  "valdecilla": [
+    [
+      "BOE-A-1993-21443",
+      "title1",
+      "art-1",
+      "Artículo 1. De los créditos iniciales."
+    ]
+  ],
+  "valdicio": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "valcaba": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

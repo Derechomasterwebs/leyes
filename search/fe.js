@@ -169,6 +169,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-29",
       "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-16",
+      "Artículo 16. Usos en el dominio público portuario."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "ferroviarias": [
@@ -4145,6 +4157,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-6",
+      "Artículo 6. Líneas de investigación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "fermentacion": [
@@ -7195,6 +7225,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-54",
       "Artículo 54. Requisitos técnicos y obligaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen de los servicios públicos portuari"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "fenomenos": [
@@ -16497,6 +16539,66 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del Sistema Vasco de Garantía de"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las políticas públ"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-6",
+      "Artículo 6. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-63",
+      "Artículo 63. Nuevas tecnologías y sociedad de la inform"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "fedatario": [
@@ -16949,6 +17051,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-32",
       "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-102",
+      "Artículo 102. Suscripción y transmisión."
     ]
   ],
   "federal": [
@@ -19939,6 +20047,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-128",
       "Artículo 128. Exenciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "federativa": [
@@ -20609,6 +20729,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-117",
       "Artículo 117. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title1",
+      "art-5",
+      "Artículo 5. Actividad deportiva."
     ]
   ],
   "federada": [
@@ -20775,6 +20901,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-166",
       "Artículo 166. Concurrencia de procedimientos penales, a"
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo deportivo y de empre"
     ]
   ],
   "federado": [
@@ -20963,6 +21095,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-59",
       "Artículo 59. Licencias. Validez y clases."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-37",
+      "Artículo 37. Igualdad en el deporte."
     ]
   ],
   "federados": [
@@ -21231,6 +21369,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-18",
+      "Artículo 18. Limites en la concesión de avales."
     ]
   ],
   "femenino": [
@@ -21683,6 +21827,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas de promoción del Tercer Sector de A"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-37",
+      "Artículo 37. Igualdad en el deporte."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-41",
+      "Artículo 41. Promoción empresarial."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-61",
+      "Artículo 61. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaración de interés social deportivo a i"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-38",
+      "Artículo 38. Promoción empresarial."
     ]
   ],
   "fehacientes": [
@@ -23989,6 +24169,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-53",
       "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-5",
+      "Artículo 5. Fomento de las investigaciones."
     ]
   ],
   "fetales": [
@@ -25679,6 +25889,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-81",
       "Artículo 81. Medidas de publicidad."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-ter",
+      "Artículo 95 ter. Control de los fondos europeos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-120-bis",
+      "Artículo 120 bis. Procedimiento de gestión presupuestar"
     ]
   ],
   "feaga": [
@@ -26017,6 +26239,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-39",
+      "Artículo 39. Especialidad cualitativa y cuantitativa de"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-ter",
+      "Artículo 95 ter. Control de los fondos europeos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-120-bis",
+      "Artículo 120 bis. Procedimiento de gestión presupuestar"
     ]
   ],
   "fep": [
@@ -26801,6 +27041,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-44",
       "Artículo 44. Asistencia sanitaria a la reproducción."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguridad y salud laboral."
     ]
   ],
   "fechara": [
@@ -27805,6 +28051,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-156-5",
       "Artículo 156 séptimo. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad en la cultura."
     ]
   ],
   "festividad": [
@@ -27837,6 +28089,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "fedes": [
@@ -28147,6 +28405,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-53",
       "Artículo 53. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-9",
+      "Artículo 9. El Instituto para la Igualdad."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Participación para la Iguald"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
     ]
   ],
   "fenosa": [
@@ -29299,6 +29581,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-52",
       "Artículo 52. Actuaciones en materia de inclusión social"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fenecido": [
@@ -29341,6 +29629,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "federico": [
@@ -29711,6 +30011,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title3",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "festejo": [
@@ -30471,6 +30777,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Consejo de la Industria de las Illes Balea"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisión para la Igualdad de Género."
     ]
   ],
   "feminizados": [
@@ -31029,6 +31347,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "feriantes": [
@@ -31053,6 +31377,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "federacio": [
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisión para la Igualdad de Género."
     ]
   ]
 };

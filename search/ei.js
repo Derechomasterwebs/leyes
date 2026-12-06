@@ -803,6 +803,24 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title1",
       "art-2",
       "Artículo 2. Compensación económica extraordinaria en la"
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "einecs": [

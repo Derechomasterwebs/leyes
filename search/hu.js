@@ -4757,6 +4757,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-91",
       "Artículo 91. Adaptación al ambiente y protección del pa"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-74",
+      "Artículo 74. Medidas para garantizar la seguridad en lo"
     ]
   ],
   "hundido": [
@@ -4795,6 +4801,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-102",
       "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-74",
+      "Artículo 74. Medidas para garantizar la seguridad en lo"
     ]
   ],
   "hundidos": [
@@ -10149,6 +10161,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-12",
+      "Artículo 12. Custodia y conservación de medicamentos y "
     ]
   ],
   "huida": [
@@ -11103,6 +11121,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-73",
+      "Artículo 73. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
     ]
   ],
   "huespedes": [
@@ -11153,6 +11189,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-56",
       "Artículo 56. La sanidad vegetal."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
     ]
   ],
   "humo": [
@@ -11673,6 +11721,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "humanitaria": [
@@ -12437,6 +12491,54 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-130",
       "Artículo 130. Licencias para la participación en proyec"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de cooperación y solidaridad."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación para el desa"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-12",
+      "Artículo 12. Áreas de acción."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayudas y subvenciones a proyectos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-59",
+      "Artículo 59. Cooperación al desarrollo y proyectos de a"
     ]
   ],
   "huelgas": [
@@ -14199,6 +14301,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "articulo-primero-reforma-del-articulado-de-la-ley-organica-4",
       "Artículo primero. Reforma del articulado de la Ley Orgá"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "humanitario": [
@@ -14947,6 +15055,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios y valores."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-10",
+      "Artículo 10. Crímenes contra la humanidad y comparecenc"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "humillen": [
@@ -16311,6 +16449,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-55",
       "Artículo 55. Otras ayudas."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-14",
+      "Artículo 14. Deducción autonómica para familia numerosa"
     ]
   ],
   "humanizacion": [
@@ -17667,6 +17823,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-27",
       "Artículo 27. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-19",
+      "Artículo 19. Requisitos para ser titular de las persona"
     ]
   ],
   "huertos": [
@@ -17955,6 +18117,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title8",
       "art-108",
       "Artículo 108. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "huecos": [
@@ -19701,6 +19869,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "huertas": [
@@ -20199,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "huron": [
@@ -21713,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-32",
       "Artículo 32. Principios rectores del Sistema Público de"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "humectadores": [
@@ -21975,6 +22167,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "hunter": [

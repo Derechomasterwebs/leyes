@@ -11299,6 +11299,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-15",
       "Artículo 15. Plan de prevención y defensa contra los in"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-82",
+      "Artículo 82. Responsables de las infracciones."
     ]
   ],
   "negarse": [
@@ -12353,6 +12359,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 1/2011, de 21 de ene"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "negro": [
@@ -14331,6 +14343,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-48",
       "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "negociados": [
@@ -16263,6 +16281,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-60",
       "Artículo 60. Normas específicas en materia de retribuci"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-134",
+      "Artículo 134. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-44",
+      "Artículo 44. Negociación colectiva."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-41",
+      "Artículo 41. Negociación colectiva."
     ]
   ],
   "negociacion": [
@@ -23911,6 +23947,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-14",
       "Artículo 14. Personal del cuerpo de bomberos y de la po"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-118",
+      "Artículo 118. Contenido del Programa Integrado y Person"
     ]
   ],
   "negociador": [
@@ -24491,6 +24533,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-90",
       "Artículo 90. Situación de los fondos de las entidades p"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-145",
+      "Artículo 145. Acuerdos sociales sometidos a autorizació"
     ]
   ],
   "negociadores": [
@@ -24657,6 +24705,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-98",
       "Artículo 98. Régimen jurídico de los valores representa"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-102",
+      "Artículo 102. Suscripción y transmisión."
     ]
   ],
   "negara": [
@@ -25287,6 +25341,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación del texto refundido de la Ley "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-75",
+      "Artículo 75. Funciones de la Mesa de Diálogo Social."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-106",
+      "Artículo 106. Reasignación de efectivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección frente al acoso sexual y al aco"
     ]
   ],
   "negligentes": [
@@ -25343,6 +25415,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
     ]
   ],
   "neutral": [
@@ -26183,6 +26261,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-59",
       "Artículo 59. Obligaciones de la Administración regional"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Formación en el ámbito de los servicio"
     ]
   ],
   "neta": [
@@ -30353,6 +30437,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-21",
+      "Artículo 21. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-22",
+      "Artículo 22. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-75",
+      "Artículo 75. Extinción y reversión."
     ]
   ],
   "negada": [
@@ -31711,6 +31819,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-23",
       "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-35",
+      "Artículo 35. Inspección: Procedimiento."
     ]
   ],
   "negocial": [
@@ -31791,6 +31905,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-150",
       "Artículo 150. Mesas de negociación del personal funcion"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-132",
+      "Artículo 132. Principios generales."
     ]
   ],
   "necesitan": [
@@ -32501,6 +32621,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Formación."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-18",
+      "Artículo 18. Deducción autonómica por asistencia a pers"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title4",
+      "art-23",
+      "Artículo 23. Las personas usuarias."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "negar": [
@@ -32959,6 +33097,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
     ]
   ],
   "negociable": [
@@ -33081,6 +33225,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-35",
       "Artículo 35. Suscripción y transmisión."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-102",
+      "Artículo 102. Suscripción y transmisión."
     ]
   ],
   "negociadas": [
@@ -33293,6 +33443,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-58",
       "Artículo 58. Personal: aspectos generales."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "neutralizacion": [
@@ -34255,6 +34411,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. El Plan interdepartamental de salud pública"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-74",
+      "Artículo 74. Subsanación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-42",
+      "Artículo 42. Estudio ambiental estratégico."
     ]
   ],
   "negros": [
@@ -34741,6 +34909,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-39",
       "Artículo 39. Etiquetado y envasado."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "negociante": [
@@ -35525,6 +35699,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "neonatal": [
@@ -36741,6 +36927,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe de impacto de género."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-58",
+      "Artículo 58. Igualdad en las políticas de inclusión soc"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-11",
+      "Artículo 11. Deber de neutralizar el riesgo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-5",
+      "Artículo 5. Perspectiva de género y evaluación del impa"
     ]
   ],
   "negandoles": [
@@ -37179,6 +37389,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los Ingresos Tributarios d"
     ]
   ],
   "necesitado": [
@@ -37847,6 +38063,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title9",
       "art-231",
       "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
     ]
   ],
   "neea": [

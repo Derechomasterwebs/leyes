@@ -123,6 +123,12 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "yendo": [

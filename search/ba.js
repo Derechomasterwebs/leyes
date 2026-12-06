@@ -4931,6 +4931,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones de otorgamiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "bancarios": [
@@ -5689,6 +5713,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-74",
       "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title4",
+      "art-87",
+      "Artículo 87. Medios de pago e ingreso."
     ]
   ],
   "baja": [
@@ -8169,6 +8199,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-36",
       "Artículo 36. Clasificación de las empresas turísticas d"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "balizadas": [
@@ -19493,6 +19535,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-38",
+      "Artículo 38. Marco presupuestario a medio plazo."
     ]
   ],
   "bajas": [
@@ -22757,6 +22811,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-51",
       "Artículo 51. Otros locales habilitados para la instalac"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares públicos o de "
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividades reglamentadas."
     ]
   ],
   "bancaria": [
@@ -24165,6 +24249,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-164",
       "Artículo 164. Tarifa."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "barras": [
@@ -26187,6 +26277,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-17",
+      "Artículo 17. Accesibilidad en el transporte de personas"
     ]
   ],
   "basa": [
@@ -28781,6 +28913,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-74",
       "Artículo 74. Documentación social."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-165",
+      "Artículo 165. Auditoría operativa."
     ]
   ],
   "bancarias": [
@@ -31355,6 +31493,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-95",
       "Artículo 95. Planificación de la inspección ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "bastantes": [
@@ -31707,6 +31851,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-99",
       "Artículo 99. Modificación del índice de protección."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "bastante": [
@@ -33031,6 +33181,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Juegos prohibidos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-86",
+      "Artículo 86. Utilización de sistemas de inteligencia ar"
     ]
   ],
   "bandas": [
@@ -36643,6 +36799,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-77",
       "Artículo 77. Cuota."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-24",
+      "Artículo 24. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2018-4042",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de los grupos de clasificación de "
     ]
   ],
   "bachillerato": [
@@ -39045,6 +39213,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-59",
       "Artículo 59. El alquiler forzoso de la vivienda deshabi"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-129",
+      "Artículo 129. Disposiciones generales."
     ]
   ],
   "barrio": [
@@ -39245,6 +39419,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "balear": [
@@ -40117,6 +40297,36 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de viviendas de titularidad públi"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración con otros gobiernos y con ent"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-5",
+      "Artículo 5. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-14",
+      "Artículo 14. Cultura, ocio y deporte."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-20",
+      "Artículo 20. Medidas y actuaciones para la ocupación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
     ]
   ],
   "bandos": [
@@ -40931,6 +41141,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title4",
+      "art-22",
+      "Artículo 22. Personas transexuales. Medidas en el ámbit"
     ]
   ],
   "basicamente": [
@@ -41281,6 +41497,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Fines y usos de los espacios escénicos."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividades reglamentadas."
     ]
   ],
   "baile": [
@@ -41439,6 +41661,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-3",
       "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
     ]
   ],
   "bajos": [
@@ -42249,6 +42477,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares públicos o de "
     ]
   ],
   "barracas": [
@@ -44133,6 +44367,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-58",
       "Artículo 58. Intervención en los entornos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-51",
+      "Artículo 51. Definición."
     ]
   ],
   "basilea": [
@@ -45063,6 +45303,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-74",
       "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-13",
+      "Artículo 13. Cooperación técnica."
     ]
   ],
   "bar": [
@@ -45479,6 +45725,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. Venta de bebidas alcohólicas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "ballenera": [
@@ -46063,6 +46315,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-74",
+      "Artículo 74. Medidas para garantizar la seguridad en lo"
     ]
   ],
   "baremada": [
@@ -46545,6 +46815,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "bajura": [
@@ -46801,6 +47077,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13-bis",
       "Artículo 13 bis. Planes de contingencia para los servic"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-68",
+      "Artículo 68. Vertidos."
     ]
   ],
   "bastare": [
@@ -47965,6 +48247,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title9",
       "art-153",
       "Artículo 153. Condiciones de permanencia en el recinto."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "balancin": [
@@ -52551,6 +52845,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "bacchus": [
@@ -53405,6 +53705,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Proyecto de construcción y reformas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "balanceo": [
@@ -53995,6 +54301,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-66",
+      "Artículo 66. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-28",
+      "Artículo 28. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-59",
+      "Artículo 59. Fomento de la igualdad en los medios de co"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-61",
+      "Artículo 61. Los medios de comunicación social."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-62",
+      "Artículo 62. Publicidad."
     ]
   ],
   "baserca": [
@@ -54161,6 +54503,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "baratos": [
@@ -54711,6 +55059,14 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ]
+  ],
+  "bacara": [
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ]
 };

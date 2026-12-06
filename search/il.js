@@ -745,6 +745,30 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-36",
       "Artículo 36. Otros usos del fuego."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-105",
+      "Artículo 105. Objeto."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "ilicitas": [
@@ -1239,6 +1263,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección del consumidor vulnerable en la"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-16",
+      "Artículo 16. Prácticas comerciales agresivas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-141",
+      "Artículo 141. Medidas accesorias."
     ]
   ],
   "ilegal": [
@@ -4315,6 +4357,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-239",
       "Artículo 239. Infracciones en materia de patrimonios pú"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-170",
+      "Artículo 170. Responsabilidad de los interventores y or"
     ]
   ],
   "ilimitada": [
@@ -4521,6 +4569,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-42",
       "Artículo 42. Responsables de la obligación de reintegro"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
     ]
   ],
   "ilegalidades": [
@@ -5517,6 +5571,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
     ]
   ],
   "ilustrisima": [
@@ -7765,6 +7825,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-73",
       "Artículo 73. Causas que impiden o prohíben ser entidade"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
     ]
   ],
   "ilegitimos": [
@@ -7833,6 +7899,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ilustrado": [
@@ -7995,6 +8067,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-70",
       "Artículo 70. Funciones de los Agentes de la Autoridad p"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-13",
+      "Artículo 13. Protección contra los abusos contractuales"
     ]
   ],
   "ilicitamente": [
@@ -8279,6 +8357,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-105",
+      "Artículo 105. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
     ]
   ],
   "ilustrada": [
@@ -9169,6 +9259,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-24",
       "Artículo 24. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-71",
+      "Artículo 71. El procedimiento de desahucio."
     ]
   ],
   "ilegitimidad": [
@@ -10057,6 +10153,14 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-19",
       "Artículo 19. Categorías de protección del patrimonio cu"
+    ]
+  ],
+  "ilogicas": [
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
     ]
   ]
 };

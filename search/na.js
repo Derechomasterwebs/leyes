@@ -2531,6 +2531,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-16",
+      "Artículo 16. Usos en el dominio público portuario."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Reglas generales de determinación de l"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "nacional": [
@@ -3651,6 +3687,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-11",
       "Artículo 11. Exclusión de la renta derivada del transpo"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "nauticas": [
@@ -4445,6 +4493,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-148-bis",
       "Artículo 148 bis. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-2",
+      "Artículo 2. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-9",
+      "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-12",
+      "Artículo 12. Órganos competentes."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas provisionales."
     ]
   ],
   "navegaciones": [
@@ -9351,6 +9447,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-14",
       "Artículo 14. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "nacionalidad": [
@@ -11007,6 +11109,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-148-3",
       "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "naval": [
@@ -12103,6 +12211,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-30",
       "Artículo 30. Documentos de control."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "nacida": [
@@ -12333,6 +12459,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-29",
       "Artículo 29. Atención sanitaria a personas intersexuale"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "naufragados": [
@@ -13437,6 +13569,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-128",
       "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "nacimiento": [
@@ -16625,6 +16763,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-27",
       "Artículo 27. Personal laboral temporal."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-60",
+      "Artículo 60. Derecho y pago de las prestaciones económi"
     ]
   ],
   "navidad": [
@@ -19903,6 +20047,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de acceso a los puertos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "naciones": [
@@ -25675,6 +25849,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-43",
       "Artículo 43. Bancos de leche materna."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "nacionalizado": [
@@ -27203,6 +27383,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones económicas del Principado de "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de Lanbide-Ser"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-13",
+      "Artículo 13. Nacimiento, adquisición y extinción de los"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-26",
+      "Artículo 26. Fuentes de las obligaciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-26",
+      "Artículo 26. Fuentes y exigibilidad de las obligaciones"
     ]
   ],
   "naceran": [
@@ -27229,6 +27439,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-7",
       "Artículo 7. Duración de la protección."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-23",
+      "Artículo 23. Cambio de titulares."
     ]
   ],
   "name": [
@@ -29371,6 +29587,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-32",
       "Artículo 32. Planes de accesibilidad de espacios natura"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-15",
+      "Artículo 15. Medios de comunicación."
     ]
   ],
   "naturalistica": [
@@ -30315,6 +30537,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-23",
       "Artículo 23. Criterios para la zonificación demográfica"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
     ]
   ],
   "naoh": [
@@ -30449,6 +30677,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "nanotecnologia": [
@@ -30923,6 +31157,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-50",
       "Artículo 50. Modificación de la Ley 30/1984, de 2 de ag"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
     ]
   ],
   "nagusia": [

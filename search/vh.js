@@ -159,6 +159,24 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-2",
+      "Artículo 2. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la ayuda."
     ]
   ],
   "vhs": [

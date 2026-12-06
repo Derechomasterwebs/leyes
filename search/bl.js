@@ -2907,6 +2907,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-51",
+      "Artículo 51. Definición."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "bloqueo": [
@@ -5013,6 +5025,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-51",
       "Artículo 51. Hecho imponible."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
     ]
   ],
   "blandas": [
@@ -6107,6 +6125,14 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "blackjack": [
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ]
 };

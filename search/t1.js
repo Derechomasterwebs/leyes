@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["t1"] = {
       "art-2",
       "Artículo 2. Ámbito de aplicación."
     ]
+  ],
+  "t10": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-61",
+      "Artículo 61. T10: Tasa de servicios administrativos y p"
+    ]
   ]
 };

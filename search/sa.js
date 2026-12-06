@@ -13181,6 +13181,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-100",
+      "Artículo 100. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-101",
+      "Artículo 101. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
     ]
   ],
   "salido": [
@@ -22033,6 +22051,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "sala": [
@@ -27057,6 +27081,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Factores de riesgo de exclusión cultural."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
     ]
   ],
   "salariales": [
@@ -30617,6 +30653,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-60",
       "Artículo 60. Exenciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-31",
+      "Artículo 31. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-66",
+      "Artículo 66. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-112",
+      "Artículo 112. Reglas generales para las enajenaciones."
     ]
   ],
   "salario": [
@@ -32181,6 +32235,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-129",
+      "Artículo 129. Régimen sancionador."
     ]
   ],
   "satisfaga": [
@@ -38347,6 +38407,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-86",
       "Artículo 86. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title5",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones."
     ]
   ],
   "satisfactoria": [
@@ -43279,6 +43351,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-39",
       "Artículo 39. Condiciones generales de las edificaciones"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-129",
+      "Artículo 129. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-86",
+      "Artículo 86. Colaboración financiera para la gestión de"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-27",
+      "Artículo 27. Fomento de la formación e investigación en"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-24",
+      "Artículo 24. Contratación pública."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-98",
+      "Artículo 98. Obligaciones de los titulares de las insta"
     ]
   ],
   "satisfacerla": [
@@ -48949,6 +49069,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
     ]
   ],
   "salgan": [
@@ -49961,6 +50087,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-53",
+      "Artículo 53. Devengo."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-11",
+      "Artículo 11. Salones de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title3",
+      "art-20",
+      "Artículo 20. Empresas titulares de salones de juego."
     ]
   ],
   "sabia": [
@@ -51313,6 +51487,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-150",
       "Artículo 150. Criterios de formulación de la reparcelac"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Cumplimiento de obligaciones tributari"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "sano": [
@@ -54229,6 +54415,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-122-3",
       "Artículo 122 quinto. Tarifa."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-61",
+      "Artículo 61. Vacaciones."
     ]
   ],
   "sancione": [
@@ -54839,6 +55031,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-67",
       "Artículo 67. Información sobre las condiciones de subro"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "salientes": [
@@ -57309,6 +57507,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-76",
       "Artículo 76. Incumplimientos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-188",
+      "Artículo 188. Concepto de infracción."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title5",
+      "art-77",
+      "Artículo 77. Tipificación de sanciones."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto y clases de infracciones."
     ]
   ],
   "salvado": [
@@ -57659,6 +57875,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-62",
       "Artículo 62. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-170",
+      "Artículo 170. Responsabilidad de los interventores y or"
     ]
   ],
   "saneen": [
@@ -61197,6 +61419,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "saca": [
@@ -61675,6 +61903,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Titularidad."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-18",
+      "Artículo 18. Limites en la concesión de avales."
     ]
   ],
   "santidad": [
@@ -63891,6 +64125,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-77",
       "Artículo 77. Zonas turísticas saturadas o de reconversi"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas turísticas saturadas."
     ]
   ],
   "sandwich": [
@@ -64215,6 +64455,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-104",
       "Artículo 104. Concurrencia de infracciones o de accione"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "sanos": [
@@ -65567,6 +65813,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Del servicio de transporte público del taxi"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y principios rectores de la funció"
     ]
   ],
   "salvadas": [
@@ -65963,6 +66215,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-77",
       "Artículo 77. Zonas turísticas saturadas o de reconversi"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas turísticas saturadas."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "sargento": [
@@ -68387,6 +68657,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-50",
       "Artículo 50. Prescripción y caducidad."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "sastreria": [
@@ -68699,6 +68975,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-47",
       "Artículo 47. Tarifas."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "saliesen": [
@@ -73365,6 +73647,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-227",
       "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "sazonadores": [
@@ -75213,6 +75507,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-23",
       "Artículo 23. Productos no conformes."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title5",
+      "art-17",
+      "Artículo 17. Desechos de origen animal y residuos sanit"
     ]
   ],
   "salchicherias": [
@@ -77307,6 +77607,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "sancionesprevistas": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-92",
+      "Artículo 92. Órganos competentes y tramitación."
+    ]
+  ],
+  "sancionabilidad": [
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ]
 };

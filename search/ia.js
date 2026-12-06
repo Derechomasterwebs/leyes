@@ -105,6 +105,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-9",
       "Artículo 9. Autorizaciones municipales."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-15",
+      "Artículo 15. Deducción autonómica por gastos educativos"
     ]
   ],
   "ia2023": [
@@ -521,6 +527,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-1",
       "Artículo 1. Créditos iniciales y su financiación."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-35",
+      "Artículo 35. Del destino de los bienes adscritos a la C"
     ]
   ],
   "iass": [

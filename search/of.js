@@ -4209,6 +4209,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-52",
       "Artículo 52. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-34",
+      "Artículo 34. Limitaciones a la participación en el proc"
     ]
   ],
   "ofrecer": [
@@ -13889,6 +13895,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-2",
       "Artículo 2. Concepto y naturaleza."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-15",
+      "Artículo 15. Características de la renta de garantía de"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-52",
+      "Artículo 52. Características y compatibilidad con la pr"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "ofertadas": [
@@ -14785,6 +14809,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-42",
+      "Artículo 42. Personas con discapacidad o diversidad fun"
     ]
   ],
   "ofertada": [
@@ -18439,6 +18469,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-67",
       "Artículo 67. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-48",
+      "Artículo 48. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipo de gravamen reducido para determinada"
     ]
   ],
   "ofrecen": [
@@ -20949,6 +21003,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-33",
       "Artículo 33. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-48",
+      "Artículo 48. Extinción de la prestación."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos básicos y procedimientos de aut"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-63",
+      "Artículo 63. Valoración de las sanciones."
     ]
   ],
   "ofreceran": [
@@ -21587,6 +21659,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-92",
       "Artículo 92. Intranet corporativa."
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-4",
+      "Artículo 4. Programas de preparación para la vida indep"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
     ]
   ],
   "ofreciera": [
@@ -23077,6 +23161,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de medicamentos y productos sa"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-13",
+      "Artículo 13. Elaboración y dispensación de fórmulas mag"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-50",
+      "Artículo 50. Requisitos generales."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-75",
+      "Artículo 75. Infracciones graves."
     ]
   ],
   "oferte": [
@@ -23253,6 +23361,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-81",
       "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-22",
+      "Artículo 22. Precio o contraprestación."
     ]
   ],
   "ofendida": [
@@ -23635,6 +23749,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-12",
       "Artículo 12. De las personas adultas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
     ]
   ],
   "ofendido": [
@@ -25623,6 +25743,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-55",
       "Artículo 55. Establecimiento de instrumentos reguladore"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-110",
+      "Artículo 110. Procedimiento negociado."
     ]
   ],
   "ofreciese": [
@@ -26163,6 +26289,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del sistema."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ofrecerla": [
@@ -26425,6 +26563,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-13",
       "Artículo 13. Atención especializada."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-127",
+      "Artículo 127. Programas para la adquisición de competen"
     ]
   ],
   "ofrecerles": [
@@ -26565,6 +26709,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho a un nivel básico de bienestar."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title5",
+      "art-57-ter",
+      "Artículo 57 ter. Punto de coordinación de las órdenes d"
     ]
   ],
   "ofenda": [
@@ -26795,6 +26945,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title5",
+      "art-71",
+      "Artículo 71. Clasificación de las Infracciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "off": [
@@ -26967,6 +27135,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-28",
       "Artículo 28. Parque Público de Vivienda Social de Aragó"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-113",
+      "Artículo 113. Garantía."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-121",
+      "Artículo 121. Reglas generales de los contratos de expl"
     ]
   ],
   "ofrecieran": [
@@ -28185,6 +28365,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-41",
       "Artículo 41. Cuerpos y escalas del personal funcionario"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-24",
+      "Artículo 24. Grupos de clasificación profesional."
     ]
   ],
   "ofendan": [
@@ -28441,6 +28627,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-88",
       "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "oficioal": [
@@ -28703,6 +28895,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-37",
       "Artículo 37. Requisitos generales."
+    ]
+  ],
+  "ofertarla": [
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
     ]
   ]
 };

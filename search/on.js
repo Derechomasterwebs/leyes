@@ -3945,6 +3945,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title9",
       "art-113",
       "Artículo 113. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-47",
+      "Artículo 47. Suspensión cautelar de la prestación."
     ]
   ],
   "onda": [
@@ -4903,6 +4909,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ondeara": [
@@ -5195,6 +5207,42 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-15",
       "Artículo 15. Relaciones de colaboración entre el Regist"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación para el desa"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title3",
+      "art-18",
+      "Artículo 18. El Parlamento de La Rioja."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title3",
+      "art-21",
+      "Artículo 21. Consejo Regional de Cooperación para el De"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayudas y subvenciones a proyectos."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-29",
+      "Artículo 29. Registro de las Organizaciones No Gubernam"
     ]
   ],
   "ona2": [

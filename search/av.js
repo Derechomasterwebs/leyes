@@ -4317,6 +4317,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Avocación."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-77",
+      "Artículo 77. Modificaciones presupuestarias."
     ]
   ],
   "avocado": [
@@ -4935,6 +4941,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-59",
       "Artículo 59. Enajenación a título oneroso."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-107-bis",
+      "Artículo 107 bis. Información al Parlamento de Andalucí"
     ]
   ],
   "avalados": [
@@ -5315,6 +5327,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-44",
       "Artículo 44. Autorización legal."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-106",
+      "Artículo 106. Autorización para la concesión de avales."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-111",
+      "Artículo 111. Inspección de las inversiones avaladas."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-83",
+      "Artículo 83. Avales prestados por las agencias e instit"
     ]
   ],
   "avanza": [
@@ -5745,6 +5775,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-25",
       "Artículo 25. Conceptos no deducibles."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-107",
+      "Artículo 107. Avales autorizados por el Gobierno de La "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-111",
+      "Artículo 111. Inspección de las inversiones avaladas."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-54",
+      "Artículo 54. Participación accionarial."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y proclamación de candidatura"
     ]
   ],
   "avalar": [
@@ -5945,6 +5999,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-42",
       "Artículo 42. Beneficiarios."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-18",
+      "Artículo 18. Limites en la concesión de avales."
     ]
   ],
   "avanzadas": [
@@ -10581,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "avanzar": [
@@ -11291,6 +11357,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-72",
       "Artículo 72. Contribución para la educación y promoción"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejo Vasco de Cooperación y Solidaridad"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-23",
+      "Artículo 23. Enfoque de género en el presupuesto."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe de impacto de género en los antepro"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-68",
+      "Artículo 68. Prevención."
     ]
   ],
   "averiguacion": [
@@ -13941,6 +14067,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-63",
       "Artículo 63. Deberes en el acceso y uso de los servicio"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "avenencia": [
@@ -18173,6 +18305,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-81",
       "Artículo 81. Competencias de los Consejeros y de los Pr"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-77",
+      "Artículo 77. Modificaciones presupuestarias."
     ]
   ],
   "avocadas": [
@@ -19415,6 +19553,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-234",
       "Artículo 234. Flete de las mercancías perdidas o averia"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "avituallar": [
@@ -19923,6 +20067,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento de modalidades y especialid"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-82",
+      "Artículo 82. Límites y requisitos de las garantías."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-69",
+      "Artículo 69. Pago de las muestras."
     ]
   ],
   "avd": [
@@ -20473,6 +20629,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-72",
       "Artículo 72. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividades reglamentadas."
     ]
   ],
   "avalan": [
@@ -20585,6 +20747,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
     ]
   ],
   "avisador": [
@@ -21051,6 +21219,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "avestruces": [
@@ -21391,6 +21565,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "avap": [

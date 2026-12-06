@@ -7093,6 +7093,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-139",
       "Artículo 139. Devengo."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-12",
+      "Artículo 12. Áreas de acción."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-21",
+      "Artículo 21. Ámbito."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-15",
+      "Artículo 15. Loterías."
     ]
   ],
   "otorgue": [
@@ -10589,6 +10607,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-105",
       "Artículo 105. Protección de la legalidad urbanística."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de proyectos "
     ]
   ],
   "otorgaron": [
@@ -10693,6 +10717,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-56",
       "Artículo 56. Competencias inspectoras."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento y efectos de aprobación de l"
     ]
   ],
   "otorgante": [
@@ -11343,6 +11373,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-53",
       "Artículo 53. Concesión de la licencia de actividad."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-114",
+      "Artículo 114. Principios generales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-50",
+      "Artículo 50. Contenido mínimo del acto de otorgamiento."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "otorgandole": [
@@ -12229,6 +12277,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-12",
       "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-62",
+      "Artículo 62. Rescate de la concesión."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación de personal con cargo a los c"
     ]
   ],
   "otorgaran": [
@@ -14511,6 +14571,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-48",
       "Artículo 48. Viviendas protegidas de promoción pública "
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-193",
+      "Artículo 193. Régimen urbanístico de los inmuebles del "
     ]
   ],
   "otorgasen": [
@@ -15049,6 +15115,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-32",
       "Artículo 32. Procedimiento de adjudicación de las vivie"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-81",
+      "Artículo 81. Consultas de interés del mercado."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-111",
+      "Artículo 111. Oferta pública permanente."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-127",
+      "Artículo 127. Oferta pública permanente."
     ]
   ],
   "otorgaren": [
@@ -15481,6 +15565,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-18",
       "Artículo 18. Incentivos por implantación, sustitución y"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-48",
+      "Artículo 48. Procedimiento para el otorgamiento en régi"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-71",
+      "Artículo 71. Cesión de uso a otras entidades."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de otorgamiento."
     ]
   ],
   "otc": [

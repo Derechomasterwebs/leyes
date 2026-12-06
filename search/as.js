@@ -7005,6 +7005,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-36",
       "Artículo 36. Funcionarios en prácticas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-66",
+      "Artículo 66. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-40",
+      "Artículo 40. Retribuciones del personal interino y even"
+    ],
+    [
+      "BOE-A-2018-4042",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de los grupos de clasificación de "
     ]
   ],
   "asistencia": [
@@ -15365,6 +15383,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-20",
       "Artículo 20. Viviendas de protección pública."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
     ]
   ],
   "asegurar": [
@@ -27043,6 +27067,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-45",
       "Artículo 45. Cartas de servicios."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-115",
+      "Artículo 115. Definición y duración."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-121",
+      "Artículo 121. Contenido de las cuentas anuales del rest"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-162",
+      "Artículo 162. Definición."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title1",
+      "art-3",
+      "Artículo 3. Patrimonio de la Comunidad Autónoma de Anda"
     ]
   ],
   "asistencial": [
@@ -41269,6 +41317,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-50",
       "Artículo 50. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-24",
+      "Artículo 24. Fianza en arrendamientos urbanos."
     ]
   ],
   "asumiendo": [
@@ -55703,6 +55757,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-39",
       "Artículo 39. Acta de asamblea general."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-39",
+      "Artículo 39. Información y asesoramiento."
     ]
   ],
   "asistentes": [
@@ -63367,6 +63427,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-66",
       "Artículo 66. Finalidad."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "ascensores": [
@@ -64059,6 +64125,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad en las edificaciones existen"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones urbanísticas aplicables."
     ]
   ],
   "asesorara": [
@@ -71055,6 +71133,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-121",
       "Artículo 121. Obligación de auditar las cuentas y de di"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title7",
+      "art-68",
+      "Artículo 68. Funciones."
     ]
   ],
   "asociarse": [
@@ -71669,6 +71753,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-148",
       "Artículo 148. Agrupaciones de interés urbanístico. Conc"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-53",
+      "Artículo 53. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los consumidores y usuarios."
     ]
   ],
   "asume": [
@@ -75099,6 +75195,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-9",
       "Artículo 9. Modalidades de gestión y ejecución."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title2",
+      "art-11",
+      "Artículo 11. Evaluación de resultados del personal dire"
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title3",
+      "art-19",
+      "Art. 19."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "asamblearios": [
@@ -82859,6 +82973,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-91",
       "Artículo 91. Ejercicio de la actividad de vigilancia, c"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-34",
+      "Artículo 34. Comisión de Coordinación."
     ]
   ],
   "asegurables": [
@@ -86151,6 +86271,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-88",
       "Artículo 88. Funciones de la Comisión de Gobiernos Loca"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-52",
+      "Artículo 52. Actividades incompatibles."
     ]
   ],
   "asentadas": [
@@ -86345,6 +86471,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-67",
       "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-25",
+      "Artículo 25. Locales e instalaciones de las oficinas de"
     ]
   ],
   "asta": [
@@ -87955,6 +88093,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos para ser titular de las persona"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
     ]
   ],
   "ascendiente": [
@@ -88599,6 +88749,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-14-ter",
       "Artículo 14 ter. Deducción por adquisición de libros de"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-13",
+      "Artículo 13. Deducción autonómica para madre o padre de"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis. Mínimo personal y familiar."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "asegurarles": [
@@ -90415,6 +90583,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-19",
       "Artículo 19. Garantía y prestación de las competencias "
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-13",
+      "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-14",
+      "Artículo 14. El comité ejecutivo."
     ]
   ],
   "asistieren": [
@@ -91039,6 +91219,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-64",
       "Artículo 64. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-73",
+      "Artículo 73. Asesoramiento y apoyo técnico y administra"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-134",
+      "Artículo 134. Principios de actuación y prerrogativas."
     ]
   ],
   "ascienda": [
@@ -91799,6 +91991,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-141",
       "Artículo 141. Retribuciones del personal funcionario en"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-69",
+      "Artículo 69. Retribuciones del personal funcionario en "
     ]
   ],
   "aspirante": [
@@ -92937,6 +93135,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-69",
+      "Artículo 69. Retribuciones del personal funcionario en "
     ]
   ],
   "asignarle": [
@@ -93047,6 +93251,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-171",
       "Artículo 171. Efectos y reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-108",
+      "Artículo 108. Movilidad voluntaria entre administracion"
     ]
   ],
   "asignarles": [
@@ -93569,6 +93779,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
     ]
   ],
   "asumiendolas": [
@@ -93945,6 +94167,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y principios rectores de la funció"
     ]
   ],
   "asequible": [
@@ -94908,6 +95136,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
     ],
     [
       "BOE-A-2007-19744",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -96677,6 +96911,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-128",
       "Artículo 128. Exenciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "asemejaran": [
@@ -99203,6 +99443,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "asesoras": [
@@ -99625,6 +99871,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-217",
       "Artículo 217. Función inspectora. El deber de colaborac"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-134",
+      "Artículo 134. Constitución y composición de las mesas d"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-7-bis",
+      "Artículo 7 bis. Observatorio Andaluz de la Violencia de"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-22",
+      "Artículo 22. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-26",
+      "Art. 26."
     ]
   ],
   "asumirse": [
@@ -99687,6 +99957,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-79",
       "Artículo 79. Prestación de servicios en áreas empresari"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-23",
+      "Artículo 23. Cambio de titulares."
     ]
   ],
   "asumieran": [
@@ -100087,6 +100363,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-89",
       "Artículo 89. La denuncia, las quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-130",
+      "Artículo 130. Definición."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda habitual."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-31",
+      "Artículo 31. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
     ]
   ],
   "asistent": [
@@ -100913,6 +101213,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-20",
       "Artículo 20. Del personal que realiza su actividad en e"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades beneficiarias del mece"
     ]
   ],
   "ascendente": [
@@ -103747,6 +104053,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-70",
+      "Artículo 70. Recepción de residuos."
     ]
   ],
   "asimetricas": [
@@ -104191,6 +104503,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-93",
+      "Artículo 93. Control financiero."
     ]
   ],
   "asas": [
@@ -105925,6 +106243,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title10",
+      "art-195",
+      "Artículo 195. Funciones del secretario."
     ]
   ],
   "asocie": [
@@ -106635,6 +106959,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-68",
+      "Artículo 68. Retribuciones del personal eventual."
     ]
   ],
   "asc": [
@@ -107761,6 +108091,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-41",
       "Artículo 41. Colaboración con las comunidades autónomas"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Concepto de víctima de violencia de gén"
     ]
   ],
   "asumible": [
@@ -108015,6 +108351,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2-2",
       "Artículo 2. Definición de los sistemas de explotación d"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y finalidad."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "aspersores": [
@@ -108145,6 +108499,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-66",
       "Artículo 66. Servicios, Secciones y Negociados."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
     ]
   ],
   "asintomatica": [
@@ -108641,6 +109001,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-129",
       "Artículo 129. Cooperativas de transportes."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-53",
+      "Artículo 53. Requisitos de acceso."
     ]
   ],
   "asesorias": [
@@ -109209,6 +109575,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-9",
       "Artículo 9. De las policías locales ejerciendo funcione"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-55",
+      "Artículo 55. Programas integrales de activación laboral"
     ]
   ],
   "asociando": [
@@ -109303,6 +109675,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición y manifestaciones de la violenci"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "ascension": [
@@ -109489,6 +109873,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Titulares del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "asistieron": [
@@ -109953,6 +110343,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28. Políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
     ]
   ],
   "aseverara": [
@@ -111641,6 +112037,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-83",
       "Artículo 83. Usos y destino de los derechos, bienes y v"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "asifijados": [
@@ -111773,6 +112175,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "asociadamente": [
@@ -112267,6 +112675,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-115",
       "Artículo 115. Formas de obtención del suelo destinado a"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-192",
+      "Artículo 192. Ejecución de los instrumentos de ordenaci"
     ]
   ],
   "asincronos": [
@@ -112347,6 +112761,14 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-119",
       "Artículo 119. Régimen de las personas socias."
+    ]
+  ],
+  "asexualidad": [
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

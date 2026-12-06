@@ -5177,6 +5177,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title6",
       "art-66",
       "Artículo 66. Responsabilidad ante la Hacienda."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-170",
+      "Artículo 170. Responsabilidad de los interventores y or"
     ]
   ],
   "igualitaria": [
@@ -5503,6 +5509,54 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Lenguaje, comunicación e imagen no sexista"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-66",
+      "Artículo 66. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-68",
+      "Artículo 68. Publicidad ilícita."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-60",
+      "Artículo 60. Los medios de comunicación de titularidad "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-61",
+      "Artículo 61. Los medios de comunicación social."
     ]
   ],
   "igc": [
@@ -5785,6 +5839,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipos de gravamen en la modalidad de Actos "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-51",
+      "Artículo 51. Tipo de gravamen reducido para determinada"
     ]
   ],
   "ignorados": [
@@ -6579,6 +6639,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-33",
       "Artículo 33. Fomento de previsiones de índole social en"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title4",
+      "art-24",
+      "Artículo 24. Contratación pública."
     ]
   ],
   "igd": [
@@ -6667,6 +6733,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-15",
       "Artículo 15. Lengua gallega y accesibilidad."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
     ]
   ],
   "igualitarias": [
@@ -6759,6 +6831,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-12",
       "Artículo 12. Currículos educativos y materiales."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
     ]
   ],
   "igps": [

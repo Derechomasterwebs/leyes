@@ -10733,6 +10733,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-167",
       "Artículo 167. Tramitación del concurso para la adjudica"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-113",
+      "Artículo 113. Mejora de empleo."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-103",
+      "Artículo 103. Prescripción."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-68",
+      "Artículo 68. Régimen jurídico de los títulos-valores de"
     ]
   ],
   "llegue": [
@@ -14089,6 +14107,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-203",
       "Artículo 203. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "llegasen": [
@@ -15517,6 +15541,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-92",
       "Artículo 92. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-16",
+      "Artículo 16. Enajenación de bienes."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "llegado": [
@@ -17427,6 +17469,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-166",
       "Artículo 166. Contratación conjunta de proyecto y obra."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-37",
+      "Artículo 37. Adjudicación de los arrendamientos."
     ]
   ],
   "llegara": [
@@ -17825,6 +17873,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-13",
       "Artículo 13. Devengo."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-130",
+      "Artículo 130. Medidas provisionales."
     ]
   ],
   "llengua": [
@@ -19031,6 +19085,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-103",
+      "Artículo 103. Prescripción."
     ]
   ],
   "llamamientos": [
@@ -19315,6 +19375,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-561-15",
       "Artículo 561-15. Usufructos sucesivos."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-113",
+      "Artículo 113. Mejora de empleo."
     ]
   ],
   "llevados": [
@@ -20873,6 +20939,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-103",
+      "Artículo 103. Prescripción."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-68",
+      "Artículo 68. Régimen jurídico de los títulos-valores de"
     ]
   ],
   "llamando": [
@@ -21737,6 +21815,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "llamaran": [
@@ -22241,6 +22331,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
     ]
   ],
   "llevare": [
@@ -22273,6 +22369,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-11",
+      "Artículo 11. Adquisición gratuita."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "llegaran": [
@@ -22521,6 +22629,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-39",
       "Artículo 39. Funciones del inspector."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-25",
+      "Artículo 25. Permuta de cosa futura."
     ]
   ],
   "llevarlos": [
@@ -22709,6 +22823,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-15",
       "Artículo 15. Distribución competencial y deber de coope"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas complementarios para la mejora d"
     ]
   ],
   "llenado": [
@@ -24471,6 +24591,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-118",
       "Artículo 118. Cuota."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
     ]
   ],
   "llevo": [
@@ -24999,6 +25125,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-77",
       "Artículo 77. Procedimiento para el ejercicio del derech"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-21",
+      "Artículo 21. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-22",
+      "Artículo 22. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-75",
+      "Artículo 75. Extinción y reversión."
     ]
   ],
   "llegarse": [
@@ -25939,6 +26089,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Clases, competencia y ordenación."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "lleida": [
@@ -26961,6 +27117,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-113",
       "Artículo 113. Operaciones con terceras personas no soci"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-74",
+      "Artículo 74. Reducción voluntaria del complemento espec"
     ]
   ],
   "llevaba": [
@@ -27187,6 +27349,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-113",
       "Art. 113. Emergencias."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "llegaria": [
@@ -27685,6 +27853,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title11",
       "art-2-7",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "llodio": [
@@ -27941,6 +28115,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-86",
       "Artículo 86. Servicios educativos."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "lley": [
@@ -27957,6 +28137,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "llada": [
@@ -28073,6 +28259,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-56",
       "Artículo 56. Tarifas."
+    ]
+  ],
+  "llosias": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

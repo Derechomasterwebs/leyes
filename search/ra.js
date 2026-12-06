@@ -11771,6 +11771,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-109",
       "Artículo 109. Objeto y modalidades."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-46",
+      "Artículo 46. Observatorio Vasco de Empleo y de Formació"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
     ]
   ],
   "razonable": [
@@ -13553,6 +13565,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-56",
       "Artículo 56. Funciones y facultades de la inspección."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title7",
+      "art-75",
+      "Artículo 75. Árbitros."
     ]
   ],
   "racionalizacion": [
@@ -19507,6 +19525,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-106",
       "Artículo 106. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-38",
+      "Artículo 38. Medidas cautelares."
     ]
   ],
   "ratificar": [
@@ -25043,6 +25073,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-113",
       "Artículo 113. Medidas de carácter provisional."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-47",
+      "Artículo 47. Suspensión cautelar de la prestación."
     ]
   ],
   "ratifican": [
@@ -26279,6 +26315,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento y medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
     ]
   ],
   "ratificase": [
@@ -28005,6 +28047,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-41",
       "Artículo 41. Régimen de dispensa."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-152",
+      "Artículo 152. Reglas generales."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la instalación."
     ]
   ],
   "ratio": [
@@ -28895,6 +28949,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "ratios": [
@@ -29317,6 +29377,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido prestacional técnico de los serv"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-28",
+      "Artículo 28. Mapa de la Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-70",
+      "Artículo 70. Centros de atención y asistencia psicológi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-77",
+      "Artículo 77. Coordinación interinstitucional."
     ]
   ],
   "rangos": [
@@ -30305,6 +30389,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "racionalizar": [
@@ -30763,6 +30853,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-28",
+      "Artículo 28. Agrupaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "ramos": [
@@ -33819,6 +33927,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-93",
       "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "rapido": [
@@ -36487,6 +36601,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title9",
       "art-110",
       "Artículo 110. Principios de actuación de las haciendas "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-150",
+      "Artículo 150. Contenido y alcance del control financier"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-159",
+      "Artículo 159. Formas de ejercicio."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-132",
+      "Artículo 132. Principios de gestión de los edificios ad"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-33",
+      "Artículo 33. Objetivos de la formación y la educación."
     ]
   ],
   "radica": [
@@ -37283,6 +37421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-106",
       "Artículo 106. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-15",
+      "Artículo 15. Medios de comunicación."
     ]
   ],
   "radicado": [
@@ -40305,6 +40449,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido mínimo de la información al cons"
     ]
   ],
   "racionalmente": [
@@ -40829,6 +40979,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-11",
       "Artículo 11. Medios técnicos."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-25",
+      "Artículo 25. Permuta de cosa futura."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "ratificando": [
@@ -41515,6 +41677,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-52",
       "Artículo 52. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-140",
+      "Artículo 140. Miembros del consejo de administración."
     ]
   ],
   "ramon": [
@@ -45121,6 +45289,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rastreo": [
@@ -45839,6 +46013,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-49-bis",
+      "Artículo 49 bis. Reglas generales de determinación de l"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad en las edificaciones existen"
     ]
   ],
   "radios": [
@@ -46125,6 +46311,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-27",
       "Artículo 27. Modificación del anexo 1 de la Ley 5/1998,"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "radiofarmaceuticas": [
@@ -46601,6 +46799,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-79",
       "Artículo 79. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-112",
+      "Artículo 112. Competencias."
     ]
   ],
   "ramsar": [
@@ -47329,6 +47533,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-56",
       "Artículo 56. Finalización de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "radican": [
@@ -48373,6 +48583,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-162",
       "Artículo 162. Comunicaciones previas de obras, instalac"
+    ],
+    [
+      "BOE-A-2013-355",
+      "title3",
+      "art-10",
+      "Artículo 10. Construcción de nuevas instalaciones de te"
     ]
   ],
   "rasantes": [
@@ -50873,6 +51089,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-10",
       "Artículo 10. Estudio informativo o anteproyecto: defini"
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "ralentizaran": [
@@ -55419,6 +55641,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-41",
       "Artículo 41. Consulta a las Administraciones públicas a"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-67",
+      "Artículo 67. Consulta a las Administraciones Públicas a"
     ]
   ],
   "radionucleido": [
@@ -55697,6 +55925,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-113",
+      "Articulo 113. Red de Vigilancia Radiológica Ambiental d"
     ]
   ],
   "radiofisica": [
@@ -56295,6 +56529,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title10",
       "art-77",
       "Artículo 77. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-49",
+      "Artículo 49. Autorización de unidades de radiofarmacia."
     ]
   ],
   "rancio": [
@@ -57189,6 +57429,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-25",
       "Artículo 25. Fases."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-21",
+      "Artículo 21. Periodo de información o actuaciones previ"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "raro": [
@@ -58373,6 +58625,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "ralentizar": [
@@ -58579,6 +58837,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "radiobaliza": [
@@ -60755,6 +61019,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-126",
       "Artículo 126. El Jurado de Expropiación de Navarra."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-115",
+      "Artículo 115. Órganos competentes."
     ]
   ],
   "racializadas": [
@@ -60949,6 +61219,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-45",
       "Artículo 45. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-29",
+      "Artículo 29. Relaciones de puestos de trabajo."
     ]
   ],
   "rabiche": [
@@ -61145,6 +61421,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-29",
       "Artículo 29. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
     ]
   ],
   "racionalizara": [
@@ -61153,6 +61435,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ]
+  ],
+  "ralenticen": [
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-42",
+      "Artículo 42. Calidad en el empleo."
+    ]
+  ],
+  "ralentice": [
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-48",
+      "Artículo 48. Empleo en el sector público riojano."
     ]
   ]
 };

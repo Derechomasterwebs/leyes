@@ -256,5 +256,13 @@ window.BOE_SEARCH_SHARDS["pf"] = {
       "art-72",
       "Artículo 72. Planificación forestal."
     ]
+  ],
+  "pfea": [
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-120-bis",
+      "Artículo 120 bis. Procedimiento de gestión presupuestar"
+    ]
   ]
 };

@@ -12525,6 +12525,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title1",
       "art-8",
       "Artículo 8. Control de acceso."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "efectuara": [
@@ -18167,6 +18173,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-39",
+      "Artículo 39. Título habilitante."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimiento."
     ]
   ],
   "efectue": [
@@ -23155,6 +23173,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-11",
       "Artículo 11. Registro."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title4",
+      "art-15",
+      "Artículo 15. Devengo."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-114",
+      "Artículo 114. Aplazamiento del pago y pago en especie."
     ]
   ],
   "efectuarla": [
@@ -23727,6 +23757,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-13",
       "Artículo 13. Medidas relacionadas con la ordenación de "
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-71",
+      "Artículo 71. El procedimiento de desahucio."
     ]
   ],
   "eficazmente": [
@@ -24449,6 +24485,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title7",
       "art-68",
       "Artículo 68. Organismos delegados de control."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-30",
+      "Art. 30."
     ]
   ],
   "eficientes": [
@@ -26829,6 +26871,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title9",
       "art-66",
       "Artículo 66. Procedimiento para el ejercicio del tanteo"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificación en adquisiciones inter vivos."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-10",
+      "Artículo 10. Mandato."
     ]
   ],
   "efluente": [
@@ -28303,6 +28357,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-38",
       "Artículo 38. Espai de la Memòria i Llibertat."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
     ]
   ],
   "eft": [

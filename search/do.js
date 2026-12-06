@@ -157,6 +157,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-70",
       "Artículo 70. Acampada provisional para eventos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "doce": [
@@ -8537,6 +8543,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Tarifa del impuesto."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-10",
+      "Artículo 10. Coherencia de políticas para el desarrollo"
     ]
   ],
   "donaciones": [
@@ -15453,6 +15465,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-57",
       "Artículo 57. Canon de vivienda deshabitada."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-69",
+      "Artículo 69. Derecho a la protección efectiva."
     ]
   ],
   "doctorado": [
@@ -24735,6 +24753,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-70",
       "Artículo 70. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "dotados": [
@@ -28261,6 +28285,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-27",
       "Artículo 27. Captura y acogida de animales abandonados "
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "domestico": [
@@ -29771,6 +29813,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-35-bis",
       "Artículo 35 bis. Naturaleza y competencias."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2018-4042",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de los grupos de clasificación de "
     ]
   ],
   "documentales": [
@@ -31439,6 +31493,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-52",
       "Artículo 52. La inspección técnica de los edificios (IT"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de las entidades integrantes "
     ]
   ],
   "documentar": [
@@ -32323,6 +32383,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-81",
       "Artículo 81. Facultades."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "domiciliado": [
@@ -35707,6 +35773,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-85",
       "Artículo 85. La actuación inspectora."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-151",
+      "Artículo 151. Informes de control financiero permanente"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Informes de control financiero de subv"
     ]
   ],
   "doloso": [
@@ -39571,6 +39649,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-82",
       "Artículo 82. Controles."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "documentada": [
@@ -40317,6 +40407,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-106",
+      "Artículo 106. Prescripción de infracciones y sanciones."
     ]
   ],
   "dolosa": [
@@ -40973,6 +41069,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-102",
       "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-82",
+      "Artículo 82. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "dotandola": [
@@ -40999,6 +41113,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-140",
       "Artículo 140. Principio general."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-52",
+      "Artículo 52. La Junta Arbitral de Consumo de las Illes "
     ]
   ],
   "documentarios": [
@@ -41905,6 +42025,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-44",
       "Artículo 44. Exenciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22",
+      "Artículo 22. Deducción autonómica por donativos con fin"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title5",
+      "art-30",
+      "Artículo 30. Financiación."
     ]
   ],
   "documenten": [
@@ -42357,6 +42489,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-36",
       "Artículo 36. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-50",
+      "Artículo 50. Tipo de gravamen reducido para promover un"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-64",
+      "Artículo 64. Simplificación de obligaciones formales."
     ]
   ],
   "dominante": [
@@ -44775,6 +44919,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Situaciones de violencia de género."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-17",
+      "Artículo 17. Requisitos para ser titular de las persona"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-21",
+      "Artículo 21. Domicilio de las personas titulares unidas"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-26",
+      "Artículo 26. Unidades de convivencia excepcionales."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-34",
+      "Artículo 34. Complementos individuales y complementos v"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-6",
+      "Artículo 6. Consideración de víctima de violencia domés"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-10",
+      "Artículo 10. Deducción autonómica por cantidades invert"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-19",
+      "Artículo 19. Deducción autonómica por ayuda doméstica."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción propia por la donación de dinero"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen reducido para promover un"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-50",
+      "Artículo 50. Tipo de gravamen reducido para promover un"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "domicilios": [
@@ -45599,6 +45815,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-67",
       "Artículo 67. Cuota tributaria de la tasa por inspeccion"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-15",
+      "Artículo 15. Deducción autonómica por gastos educativos"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-27",
+      "Artículo 27. Promoción del voluntariado."
     ]
   ],
   "doctrinal": [
@@ -48029,6 +48263,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Derecho al disfrute de una vivienda digna y"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title1",
+      "art-4",
+      "Artículo 4. Representación y ejercicio de facultades so"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-15",
+      "Artículo 15. Concepto y bienes que lo integran."
     ]
   ],
   "dominada": [
@@ -48533,6 +48779,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Profesorado permanente laboral."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "doctoras": [
@@ -50547,6 +50799,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Tarifa del impuesto."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción propia por la donación de dinero"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-34",
+      "Artículo 34. Reducción propia por donación de dinero a "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificación en adquisiciones inter vivos."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "donativo": [
@@ -50827,6 +51127,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Tarifa del impuesto."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-34",
+      "Artículo 34. Reducción propia por donación de dinero a "
     ]
   ],
   "donataria": [
@@ -50943,6 +51255,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
     ]
   ],
   "doblemente": [
@@ -51421,6 +51745,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-21",
       "Artículo 21. Pago."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title4",
+      "art-87",
+      "Artículo 87. Medios de pago e ingreso."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-76",
+      "Artículo 76. Régimen de ingresos y pagos de la Tesorerí"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-59",
+      "Artículo 59. Ingreso de los tributos cedidos."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-77",
+      "Artículo 77. Lugar, forma y plazo del ingreso."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
     ]
   ],
   "dolencias": [
@@ -51761,6 +52115,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Urbanismo."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-154",
+      "Artículo 154. Deber de protección y defensa."
     ]
   ],
   "documentes": [
@@ -54227,6 +54587,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-51",
+      "Artículo 51. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-55",
+      "Artículo 55. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-51",
+      "Artículo 51. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-54",
+      "Artículo 54. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-102",
+      "Artículo 102. Ámbito de aplicación."
     ]
   ],
   "donantes": [
@@ -54937,6 +55351,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19-quater",
       "Artículo 19 quáter. Reducción de la base imponible por "
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de la cooperación para el desarro"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-34",
+      "Artículo 34. Reducción propia por donación de dinero a "
     ]
   ],
   "dote": [
@@ -55587,6 +56019,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-69",
       "Artículo 69. Fines."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-105-ter",
+      "Artículo 105 ter. Adscripción temporal."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-39",
+      "Artículo 39. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "dor": [
@@ -56541,6 +56997,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-13",
+      "Artículo 13. Domicilio."
     ]
   ],
   "doctoradas": [
@@ -57417,6 +57879,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-13",
+      "Artículo 13. Domicilio."
     ]
   ],
   "dorado": [
@@ -58847,6 +59315,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-16",
       "Artículo 16. Bienes y recursos integrantes."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22",
+      "Artículo 22. Deducción autonómica por donativos con fin"
     ]
   ],
   "domain": [
@@ -60365,6 +60839,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "dozava": [
@@ -61403,6 +61889,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-24",
       "Artículo 24. Reducción por donación de dinero a parient"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
     ]
   ],
   "dolores": [
@@ -62285,6 +62777,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-112",
+      "Artículo 112. Competencias."
     ]
   ],
   "dosimetria": [
@@ -63461,6 +63959,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-19-ter",
       "Artículo 19 ter. Reducción de la base imponible por la "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción propia por la donación de dinero"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-34",
+      "Artículo 34. Reducción propia por donación de dinero a "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
     ]
   ],
   "dona": [
@@ -63969,6 +64491,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "dosificadores": [

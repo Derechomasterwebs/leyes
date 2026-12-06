@@ -4215,6 +4215,60 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la cooperación para "
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-67",
+      "Artículo 67. Nuevas tecnologías."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-41",
+      "Artículo 41. Competencia de los municipios."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-31",
+      "Artículo 31. Ámbito universitario."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "eran": [
@@ -4493,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-54",
+      "Artículo 54. Desafectación."
     ]
   ],
   "erupciones": [
@@ -5215,6 +5275,30 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "eruptivos": [
@@ -5813,6 +5897,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-21",
       "Artículo 21. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-47",
+      "Artículo 47. Transmisión de la oficina de farmacia."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-35",
+      "Artículo 35. Persona denunciante."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "erasmus": [
@@ -7235,6 +7337,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-7",
       "Artículo 7. El Plan de Vivienda de la Región de Murcia."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-66",
+      "Artículo 66. Investigación."
     ]
   ],
   "erosionabilidad": [
@@ -8733,6 +8841,32 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Negocios patrimoniales de enajenación "
+    ]
+  ],
+  "erap": [
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-87",
+      "Artículo 87. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-88",
+      "Artículo 88. Plan de formación anual."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-89",
+      "Artículo 89. Derecho a la formación."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-90",
+      "Artículo 90. Deber de formación."
     ]
   ]
 };

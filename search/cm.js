@@ -381,6 +381,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title3",
       "art-35",
       "Artículo 35. Supresión de la Comisión de Medio Ambiente"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Modificaciones con motivo de la tramit"
     ]
   ],
   "cmd": [

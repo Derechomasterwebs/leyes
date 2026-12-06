@@ -266,5 +266,21 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "fn1i": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
+  ],
+  "fn1": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
   ]
 };

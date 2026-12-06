@@ -871,6 +871,30 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title1",
       "art-8",
       "Artículo 8. Actividades y trabajos de especial peligros"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-110",
+      "Artículo 110. Concepto."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-111",
+      "Artículo 111. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-112",
+      "Artículo 112. Competencias."
     ]
   ],
   "ion": [

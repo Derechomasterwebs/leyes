@@ -4539,6 +4539,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-10",
       "Artículo 10. De las competencias en materia de vivienda"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-16",
+      "Artículo 16. Compensación de deudas."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-19",
+      "Artículo 19. Derechos de las personas investigadas."
     ]
   ],
   "ostentada": [
@@ -7685,6 +7697,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-128",
       "Artículo 128. Atribución del aprovechamiento subjetivo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "ostensiblemente": [
@@ -8029,6 +8047,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-34",
       "Artículo 34. Tribunales de selección."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-44",
+      "Artículo 44. Órgano de selección."
     ]
   ],
   "ostentaban": [
@@ -8269,6 +8293,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-237",
       "Artículo 237. Infracciones en materia de edificación."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-75",
+      "Artículo 75. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-36",
+      "Artículo 36. Multas coercitivas."
     ]
   ],
   "ostentare": [
@@ -8489,6 +8525,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-109",
       "Artículo 109. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-73",
+      "Artículo 73. Tipos de medidas cautelares."
     ]
   ],
   "oscile": [
@@ -9101,6 +9143,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-100",
       "Artículo 100. Otros responsables."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-80",
+      "Artículo 80. Otros responsables."
     ]
   ],
   "osce": [
@@ -9999,6 +10047,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación."
+    ]
+  ],
+  "osalan": [
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-79",
+      "Artículo 79. Plan trienal de empleo de Euskadi."
     ]
   ]
 };

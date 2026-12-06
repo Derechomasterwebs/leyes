@@ -41167,6 +41167,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de los plazos para la presentaci"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-53",
+      "Artículo 53. Prórroga de los Presupuestos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-40",
+      "Artículo 40. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "firmeza": [
@@ -54681,6 +54699,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-105",
       "Artículo 105. Régimen de trabajo."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-32",
+      "Artículo 32. Oficinas de turismo."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-43",
+      "Artículo 43. Fiestas de interés turístico de la Comunid"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-32",
+      "Artículo 32. Participación en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-1",
+      "Artículo 1. Regulación de las fiestas y los espectáculo"
     ]
   ],
   "fijen": [
@@ -55957,6 +56005,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-27",
       "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-9",
+      "Artículo 9. Casinos de juego."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-29",
+      "Artículo 29. Incentivos de calidad."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-43",
+      "Artículo 43. Fiestas de interés turístico de la Comunid"
     ]
   ],
   "finalizara": [
@@ -58063,6 +58135,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-17",
       "Artículo 17. De las redes de servicios educativos y for"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-59",
+      "Artículo 59. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-36",
+      "Artículo 36. Políticas de empleo."
     ]
   ],
   "finalizadas": [
@@ -59863,6 +59947,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-36",
       "Artículo 36. Régimen financiero."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-38",
+      "Artículo 38. Determinación de los rendimientos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-39",
+      "Artículo 39. Especialidad cualitativa y cuantitativa de"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-41",
+      "Artículo 41. Incorporación de remanentes."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-45",
+      "Artículo 45. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y afectación del impuesto."
     ]
   ],
   "finalizo": [
@@ -60189,6 +60303,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-29",
       "Artículo 29. Normas de disciplina social."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-106",
+      "Artículo 106. Prescripción de infracciones y sanciones."
     ]
   ],
   "firmas": [
@@ -61747,6 +61867,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Artículo 22. Resolución."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "fijando": [
@@ -63083,6 +63209,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-87",
       "Artículo 87. Las actas de inspección."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title4",
+      "art-24",
+      "Artículo 24. Ayudas y subvenciones a proyectos."
     ]
   ],
   "ficheros": [
@@ -65447,6 +65579,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-77",
       "Artículo 77."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-93",
+      "Artículo 93. Control financiero."
     ]
   ],
   "financieramente": [
@@ -67441,6 +67585,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-95",
       "Artículo 95. Consorcios: naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-43",
+      "Artículo 43. Créditos extraordinarios y suplementos de "
     ]
   ],
   "financiarse": [
@@ -68259,6 +68409,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Articulo 18. Financiación de las ayudas."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-60",
+      "Artículo 60. Incorporaciones de crédito."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-52-bis",
+      "Artículo 52 bis. Ejecución del presupuesto de gastos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Financiación de las entidades del sect"
     ]
   ],
   "financie": [
@@ -69277,6 +69445,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-160",
       "Artículo 160. Sistema de concertación."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración con otros gobiernos y con ent"
     ]
   ],
   "fiscalizador": [
@@ -69815,6 +69995,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-57",
       "Artículo 57. Reparos de la Intervención General."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-6",
+      "Art. 6."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-8",
+      "Art. 8."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-12",
+      "Art. 12."
     ]
   ],
   "filosoficas": [
@@ -69883,6 +70081,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-12",
       "Artículo 12. Exhumaciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "fiscalidad": [
@@ -75601,6 +75805,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-64",
+      "Artículo 64. Medidas de control de la prescripción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "finalizados": [
@@ -76215,6 +76437,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-106",
+      "Artículo 106. Reasignación de efectivos."
     ]
   ],
   "fiabilidad": [
@@ -81739,6 +81967,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "fisicamente": [
@@ -90709,6 +90943,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "filosofia": [
@@ -90843,6 +91083,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-30",
+      "Artículo 30. Formación."
     ]
   ],
   "fijandose": [
@@ -93053,6 +93305,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-44",
       "Artículo 44. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-171",
+      "Artículo 171. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-174",
+      "Artículo 174. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-177",
+      "Artículo 177. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-180",
+      "Artículo 180. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-23",
+      "Artículo 23. Suspensión y finalización del procedimient"
     ]
   ],
   "fisonomicos": [
@@ -94255,6 +94537,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
     ]
   ],
   "ficticios": [
@@ -94367,6 +94655,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación de personal con cargo a los c"
     ]
   ],
   "financiaciones": [
@@ -95403,6 +95697,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-100",
       "Artículo 100. Suspensión del expediente."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title1",
+      "art-4",
+      "Art. 4."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección: Competencia."
     ]
   ],
   "finalizaran": [
@@ -95579,6 +95891,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Formas de finalización de los procedimient"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-155",
+      "Artículo 155. Del procedimiento de control financiero d"
     ]
   ],
   "fijase": [
@@ -96189,6 +96507,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Actuaciones financiables mediante el Fondo"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-86",
+      "Artículo 86. Colaboración financiera para la gestión de"
     ]
   ],
   "figueres": [
@@ -96411,6 +96735,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-36",
+      "Artículo 36. Los Consejeros."
     ]
   ],
   "fisiologia": [
@@ -98319,6 +98649,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los informes de fiscalización."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
     ]
   ],
   "fiscalizaciones": [
@@ -98387,6 +98723,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-56",
       "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title3",
+      "art-22",
+      "Art. 22."
     ]
   ],
   "fiscalizadas": [
@@ -98443,6 +98785,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-12",
       "Artículo 12. Audiencia."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-14",
+      "Art. 14."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "filtro": [
@@ -101733,6 +102087,36 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-50",
       "Artículo 50. Nombramiento de personal funcionario inter"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-52",
+      "Artículo 52. Características y compatibilidad con la pr"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-40",
+      "Artículo 40. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-52-bis",
+      "Artículo 52 bis. Ejecución del presupuesto de gastos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Financiación de las entidades del sect"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-41",
+      "Artículo 41. Ayudas para la promoción de la accesibilid"
     ]
   ],
   "fisionables": [
@@ -102065,6 +102449,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases y cuantía de las ayudas, medidas y r"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de otorgamiento."
     ]
   ],
   "fiscalizado": [
@@ -102253,6 +102643,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-41",
       "Artículo 41. Conservación y puesta en valor del patrimo"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-142",
+      "Artículo 142. No sujeción a la fiscalización previa."
     ]
   ],
   "fideicomisos": [
@@ -103145,6 +103541,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "fideicomitente": [
@@ -103423,6 +103825,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-58",
       "Artículo 58. Asignación o distribución de bienes determ"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ficticio": [
@@ -106869,6 +107277,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-56",
       "Artículo 56. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "fiduciaria": [
@@ -108927,6 +109341,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-25",
       "Artículo 25. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-7",
+      "Art. 7."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-9",
+      "Art. 9."
     ]
   ],
   "fidedignas": [
@@ -109685,6 +110111,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-569-41",
       "Artículo 569-41. Hipoteca en caso de sustitución fideic"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "fidelizar": [
@@ -110505,6 +110937,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-561-15",
       "Artículo 561-15. Usufructos sucesivos."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "fideicomisario": [
@@ -112599,6 +113037,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-136",
+      "Artículo 136. Órgano responsable de la gestión y admini"
     ]
   ],
   "filio": [
@@ -112989,6 +113433,14 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ]
+  ],
+  "fideicomitida": [
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-16",
+      "Artículo 16."
     ]
   ]
 };

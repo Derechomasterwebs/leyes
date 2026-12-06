@@ -9449,6 +9449,114 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-forma-duracion-y-modalidades-del-contrato-d",
       "Artículo primero. Forma, duración y modalidades del con"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-128",
+      "Artículo 128. Programas y servicios de las administraci"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Políticas públicas de empleo y trabajo dign"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho al diagnóstico personal sobre la e"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-18",
+      "Artículo 18. Confidencialidad."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-19",
+      "Artículo 19. Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicio de orientación para el empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-39",
+      "Artículo 39. Obligaciones de las personas, empresas y e"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso a la historia laboral única por las"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas complementarios para la mejora d"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-58",
+      "Artículo 58. Acuerdos de gestión concertada."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-65",
+      "Artículo 65. Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-71",
+      "Artículo 71. Funciones del Consejo Vasco de Políticas P"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-85",
+      "Artículo 85. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "ocupacional": [
@@ -10201,6 +10309,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-19",
       "Artículo 19. De la red de Centros Públicos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de los estudios turísticos."
     ]
   ],
   "ocupaciones": [
@@ -18087,6 +18213,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-44",
+      "Artículo 44. Traslados forzosos."
     ]
   ],
   "ocurra": [
@@ -18353,6 +18491,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-174",
       "Artículo 174. Itinerario y requisitos."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-95",
+      "Artículo 95. Distribución de competencias."
     ]
   ],
   "octavo": [
@@ -21169,6 +21313,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas de protección."
     ]
   ],
   "ocasionar": [
@@ -23953,6 +24103,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-50",
       "Artículo 50. Derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-101",
+      "Artículo 101. Adscripción provisional."
     ]
   ],
   "oculten": [
@@ -26421,6 +26577,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-97",
       "Artículo 97. Modificación de la Ley 2/2015, de 29 de ab"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-92",
+      "Artículo 92. Funciones."
     ]
   ],
   "occitano": [
@@ -26941,6 +27103,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-26",
       "Artículo 26. Precio y renta o canon en posteriores tran"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-21",
+      "Artículo 21. Procedimiento de adjudicación directa."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-71",
+      "Artículo 71. El procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-177",
+      "Artículo 177. Ejercicio de la potestad de recuperación."
     ]
   ],
   "ocde": [
@@ -27375,6 +27561,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-34",
       "Artículo 34. No exigibilidad del Impuesto Complementari"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de la cooperación para el desarro"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
     ]
   ],
   "ocurrencia": [
@@ -27677,6 +27875,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-12",
       "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-65",
+      "Artículo 65. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-74",
+      "Artículo 74. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "ocultas": [
@@ -27987,6 +28197,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-118",
       "Artículo 118. Régimen de adjudicación o cesión."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-92",
+      "Artículo 92. La comprobación material del gasto."
     ]
   ],
   "ocasionalmente": [
@@ -28391,6 +28607,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-102",
       "Artículo 102. Iniciación del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-74",
+      "Artículo 74. Situación de los caudales de la Tesorería "
     ]
   ],
   "octiesdecies": [
@@ -29489,6 +29711,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos de los locales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
     ]
   ],
   "ocuparan": [
@@ -31893,6 +32127,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-56",
       "Artículo 56. Objeto y Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-62",
+      "Artículo 62. Equipamiento y actuaciones para el tratami"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "ocultando": [
@@ -32117,6 +32363,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-78",
       "Artículo 78. Causas de pérdida del derecho al cobro y d"
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-6",
+      "Artículo 6. Pérdida de la ayuda y régimen sancionador."
     ]
   ],
   "ocultado": [
@@ -32275,6 +32527,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-125",
       "Artículo 125. Control de subvenciones y ayudas."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-155",
+      "Artículo 155. Del procedimiento de control financiero d"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Informes de control financiero de subv"
     ]
   ],
   "ocurrira": [
@@ -32337,6 +32601,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-15",
       "Artículo 15. Constitución del órgano de representación "
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
     ]
   ],
   "ocurridos": [
@@ -33207,6 +33477,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-43",
       "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de seguros."
     ]
   ],
   "ocupaba": [
@@ -34547,6 +34823,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-102",
       "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-101",
+      "Artículo 101. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-135",
+      "Artículo 135. Infracciones."
     ]
   ],
   "ocasionara": [
@@ -34997,6 +35309,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-29",
       "Artículo 29. Juegos de loterías y boletos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-39",
+      "Artículo 39. Políticas de empleo."
     ]
   ],
   "ocuparse": [
@@ -36665,6 +36983,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-45",
       "Artículo 45. Limitaciones al ejercicio de actividades p"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "octavilla": [
@@ -38679,6 +39003,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Retribuciones del personal funcionario."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-45",
+      "Artículo 45. Devengo de retribuciones."
     ]
   ],
   "ocuparon": [
@@ -38731,6 +39061,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-25",
       "Artículo 25. Acceso parcial a la información y a la doc"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-36",
+      "Artículo 36. Exacción de la fianza ocultada y de las sa"
     ]
   ],
   "ocultamientos": [
@@ -38859,6 +39195,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "ocomerciales": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de acceso a los puertos."
     ]
   ]
 };

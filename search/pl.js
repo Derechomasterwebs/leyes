@@ -20869,6 +20869,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-12",
       "Artículo 12. Actuaciones en materia hidráulica."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-146",
+      "Artículo 146. Discrepancias."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos de los informes de control financ"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-159",
+      "Artículo 159. Acceso a la información."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento y efectos de aprobación de l"
     ]
   ],
   "planteados": [
@@ -22043,6 +22067,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-93",
       "Artículo 93. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-132",
+      "Artículo 132. Principios generales."
     ]
   ],
   "planteamiento": [
@@ -23625,6 +23655,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. Resolución."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-146",
+      "Artículo 146. Discrepancias."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Informes de control financiero de subv"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la instalación."
     ]
   ],
   "pluralidad": [
@@ -25631,6 +25679,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-151-ter",
       "Artículo 151 ter. Proceso de supervisión continua."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-168-bis",
+      "Artículo 168 bis. Supervisión continua."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-96-ter",
+      "Artículo 96 ter. Proceso de supervisión continua."
     ]
   ],
   "plenipotenciario": [
@@ -26461,6 +26521,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-128",
       "Artículo 128. Sustitución del sistema de compensación."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-130",
+      "Artículo 130. Medidas provisionales."
     ]
   ],
   "plenaria": [
@@ -27581,6 +27647,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-36",
+      "Artículo 36. Denuncia con plenas garantías."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
     ]
   ],
   "pluralismo": [
@@ -31527,6 +31617,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-162",
       "Artículo 162. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "planos": [
@@ -32785,6 +32881,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-73",
       "Artículo 73. Concepto de los Caminos de Santiago."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "platino": [
@@ -41091,6 +41193,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title7",
+      "art-136",
+      "Artículo 136. Competencias del Gobierno Vasco."
     ]
   ],
   "pluripatologias": [
@@ -42773,6 +42881,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Representación y defensa por procurador no"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-106",
+      "Artículo 106. Bienes y derechos litigiosos."
     ]
   ],
   "plano": [
@@ -44477,6 +44591,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-82",
       "Artículo 82. Consultas ciudadanas abiertas de carácter "
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencia para alterar la calificación de"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de los servicios por las provincia"
     ]
   ],
   "plural": [
@@ -44977,6 +45103,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-28",
       "Artículo 28. El principio de igualdad entre mujeres y h"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-20",
+      "Artículo 20. Lenguaje, comunicación e imagen no sexista"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-66",
+      "Artículo 66. Medios de comunicación social."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-8",
+      "Artículo 8. Uso no sexista del lenguaje e imagen públic"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-60",
+      "Artículo 60. Los medios de comunicación de titularidad "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-61",
+      "Artículo 61. Los medios de comunicación social."
     ]
   ],
   "plenarias": [
@@ -45303,6 +45459,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-25",
       "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2018-4042",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de los grupos de clasificación de "
     ]
   ],
   "plenarios": [
@@ -45449,6 +45611,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-71",
       "Artículo 71. Regulación sobre el registro de entidades "
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title3",
+      "art-18",
+      "Artículo 18. Gestión de los servicios por las provincia"
     ]
   ],
   "plurianualidad": [
@@ -45511,6 +45679,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-50",
       "Artículo 50. Principios rectores de la política presupu"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-36",
+      "Artículo 36. Principios relativos a la estabilidad pres"
     ]
   ],
   "plagas": [
@@ -47717,6 +47891,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-35",
       "Artículo 35. Objeto, ámbito y funciones de los planes s"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Interinstitucional de Cooperación"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title3",
+      "art-14",
+      "Artículo 14. Planificación."
     ]
   ],
   "planificador": [
@@ -48671,6 +48863,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-64",
       "Artículo 64. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-112",
+      "Artículo 112. Reglas generales para las enajenaciones."
     ]
   ],
   "playa": [
@@ -49213,6 +49411,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-38",
       "Artículo 38. Tipos de establecimientos de alojamiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "plastica": [
@@ -49917,6 +50121,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-12",
       "Artículo 12. Perímetros de alto riesgo de incendio."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-129",
+      "Artículo 129. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-34",
+      "Artículo 34. Participación en el ámbito deportivo."
     ]
   ],
   "plurinacionales": [
@@ -50005,6 +50221,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Fomento de la participación de la ciudadaní"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "plurilingues": [
@@ -50177,6 +50405,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. De la información y la promoción de la rec"
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "plc": [
@@ -50247,6 +50481,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-5",
       "Artículo 5. Agentes que participan en la obra pública."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "plenipotenciarios": [
@@ -50711,6 +50951,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "platanos": [
@@ -51125,6 +51371,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title5",
+      "art-88",
+      "Artículo 88. Difusión."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial."
     ]
   ],
   "planificados": [
@@ -52261,6 +52519,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-59",
       "Artículo 59. Administración general de La Rioja."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-128",
+      "Artículo 128. Actuaciones de control."
     ]
   ],
   "plurirregional": [
@@ -52925,6 +53189,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-32",
+      "Artículo 32. Publicidad y actualización de las relacion"
     ]
   ],
   "planificado": [
@@ -53173,6 +53443,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-60",
       "Artículo 60. Apoyo a la actividad industrial y a la tra"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-87",
+      "Artículo 87. La formación en el empleo público."
     ]
   ],
   "plasencia": [
@@ -54245,6 +54521,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-40",
       "Artículo 40. Objeto, ámbito y funciones de los proyecto"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-8",
+      "Artículo 8. Accesibilidad en los espacios naturales de "
     ]
   ],
   "plasticidad": [
@@ -54687,6 +54969,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-73",
       "Artículo 73. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de inspección."
     ]
   ],
   "pluvio": [
@@ -54963,6 +55251,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-12",
+      "Artículo 12. Accesibilidad en las edificaciones de nuev"
     ]
   ],
   "plurilinguismo": [
@@ -55285,6 +55579,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-39",
       "Artículo 39. Autorizaciones."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "plantearen": [
@@ -56225,6 +56531,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-141",
       "Artículo 141. Fomento, iniciativas y proyectos empresar"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias del Gobierno y de la Administ"
     ]
   ],
   "plurimunicipal": [
@@ -56289,6 +56601,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-12",
+      "Artículo 12. Accesibilidad en las edificaciones de nuev"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "pluripersonal": [

@@ -855,6 +855,30 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-31",
+      "Artículo 31. Protocolo de atención policial ante delito"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-53",
+      "Artículo 53. Tipificación de las infracciones muy grave"
     ]
   ],
   "odontologo": [
@@ -1285,6 +1309,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title9",
       "art-62",
       "Artículo 62. Incompatibilidades profesionales."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title6",
+      "art-70",
+      "Artículo 70. Incompatibilidades de los farmacéuticos."
     ]
   ],
   "ods": [
@@ -1305,6 +1335,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-45",
+      "Artículo 45. Contribución de las empresas a la consecuc"
     ]
   ],
   "odorizacion": [

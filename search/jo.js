@@ -3753,6 +3753,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title4",
       "art-18",
       "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "joyeria": [

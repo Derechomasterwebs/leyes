@@ -963,6 +963,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-128",
       "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "amarre": [
@@ -1445,6 +1451,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-16",
+      "Artículo 16. Usos en el dominio público portuario."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-76",
+      "Artículo 76. Prerrogativas de la Administración."
     ]
   ],
   "ambiente": [
@@ -8831,6 +8867,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ampliación del plazo para solicitar la prór"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-120",
+      "Artículo 120. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-122",
+      "Artículo 122. Contenido de la Cuenta General de la Comu"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
     ]
   ],
   "ambientales": [
@@ -13229,6 +13283,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-105",
       "Artículo 105. Límites de las modificaciones y revisione"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-47",
+      "Artículo 47. Vigencia de la declaración ambiental estra"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-84",
+      "Artículo 84. Vigencia de la declaración de impacto ambi"
     ]
   ],
   "amistad": [
@@ -13465,6 +13531,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-58",
       "Artículo 58. Comité de recursos. Composición y funcione"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-31",
+      "Artículo 31. Personas al servicio de la Oficina."
     ]
   ],
   "ampliables": [
@@ -14361,6 +14439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-86",
       "Artículo 86. Financiación de la subvención para empresa"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-47",
+      "Artículo 47. Especificación de los presupuestos."
     ]
   ],
   "ampare": [
@@ -14759,6 +14843,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Obtención y materialización del derecho a "
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-40",
+      "Artículo 40. Sanciones correspondientes a las infraccio"
     ]
   ],
   "ampliaciones": [
@@ -15807,6 +15903,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-32",
       "Artículo 32. Prestaciones y ayudas familiares por nacim"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-54",
+      "Artículo 54. Participación accionarial."
     ]
   ],
   "ambulancias": [
@@ -16521,6 +16623,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-31",
+      "Artículo 31. Servicio de formación para el trabajo."
     ]
   ],
   "amarillo": [
@@ -17365,6 +17473,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Liquidación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-21",
+      "Artículo 21. Las familias LGTBI."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento."
     ]
   ],
   "ampliarse": [
@@ -20627,6 +20753,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-53",
       "Artículo 53. Anticipos de retribuciones."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-27",
+      "Artículo 27. Condiciones del acceso a la propiedad."
     ]
   ],
   "ambulancia": [
@@ -20779,6 +20911,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "ampliados": [
@@ -21015,6 +21153,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-45",
+      "Artículo 45. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-27",
+      "Artículo 27. Horarios de apertura y servicios de guardi"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-75",
+      "Artículo 75. Infracciones graves."
     ]
   ],
   "amortizaciones": [
@@ -23637,6 +23793,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Obligaciones de publicidad activa de los s"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la cooperación para "
     ]
   ],
   "amparandose": [
@@ -25419,6 +25587,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-20-1991-de-7-de-juni",
       "Artículo segundo. Modificación de la Ley 20/1991, de 7 "
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-24",
+      "Artículo 24. Fianza en arrendamientos urbanos."
     ]
   ],
   "ambulatoria": [
@@ -26583,6 +26757,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-34",
       "Artículo 34. Requisitos y ubicación de las máquinas de "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-86",
+      "Artículo 86. Utilización de sistemas de inteligencia ar"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
     ]
   ],
   "amortizado": [
@@ -27969,6 +28155,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-10",
       "Artículo 10. Complemento económico para perceptores de "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-43",
+      "Artículo 43. Créditos extraordinarios y suplementos de "
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title3",
+      "art-17",
+      "Artículo 17. Liquidación definitiva."
     ]
   ],
   "amenazados": [
@@ -28325,6 +28523,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-28",
       "Artículo 28. Deber de conservación y uso."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-114",
+      "Artículo 114. Excedencia."
     ]
   ],
   "amojonamiento": [
@@ -28717,6 +28921,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-126",
       "Artículo 126. Tarifas."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-174",
+      "Artículo 174. Procedimiento de deslinde."
     ]
   ],
   "amarres": [
@@ -28845,6 +29055,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "ambulante": [
@@ -29675,6 +29891,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-6",
+      "Artículo 6. Prohibiciones."
     ]
   ],
   "amenazada": [
@@ -30105,6 +30327,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Ampliación de los plazos para la presentaci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-4",
+      "Artículo 4. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "amparen": [
@@ -30401,6 +30635,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-68",
       "Artículo 68. Limitaciones."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-33",
+      "Artículo 33. El restablecimiento del orden jurídico per"
     ]
   ],
   "amateur": [
@@ -30421,6 +30661,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-6",
       "Artículo 6. Consejo Extremeño de las Artes Escénicas."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-37",
+      "Artículo 37. Igualdad en el deporte."
     ]
   ],
   "amonestacion": [
@@ -32153,6 +32399,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Agilización de trámites."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title7",
+      "art-140",
+      "Artículo 140. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-85",
+      "Artículo 85. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-43",
+      "Artículo 43. Ocupación de espacios en edificios destina"
     ]
   ],
   "amortizadas": [
@@ -33587,6 +33851,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-25",
       "Artículo 25. Contenido urbanístico de la propiedad del "
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de conservar y entregar la docu"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-58",
+      "Artículo 58. Servicios sociocomunitarios."
     ]
   ],
   "ambulatorio": [
@@ -34163,6 +34439,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-127",
       "Artículo 127. Cuota."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "ambulantes": [
@@ -34863,6 +35145,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
     ]
   ],
   "amenace": [
@@ -38083,6 +38371,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-51",
       "Artículo 51. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
     ]
   ],
   "amistosas": [
@@ -39821,6 +40115,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-115",
       "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "amarra": [
@@ -40141,6 +40441,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "ambientalmente": [
@@ -40629,6 +40935,48 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-85",
       "Artículo 85. Ecoinnovación."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-12",
+      "Artículo 12. Particularidades de la evaluación ambienta"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-40",
+      "Artículo 40. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-42",
+      "Artículo 42. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-50",
+      "Artículo 50. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-58",
+      "Artículo 58. Planes Generales Municipales."
     ]
   ],
   "amplificacion": [
@@ -40761,6 +41109,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-27",
       "Artículo 27. Beneficios fiscales aplicables a las coope"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-19",
+      "Artículo 19. Formalización y gestión de las operaciones"
     ]
   ],
   "amiga": [
@@ -41721,6 +42075,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-212",
       "Artículo 212. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-166",
+      "Artículo 166. Facultades y prerrogativas."
     ]
   ],
   "amuradas": [
@@ -42027,6 +42387,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-47",
       "Artículo 47. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-67-bis",
+      "Artículo 67 bis. Operaciones financieras que no increme"
     ]
   ],
   "amarillenta": [
@@ -42233,6 +42599,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "ampararon": [
@@ -44185,6 +44557,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-31",
       "Artículo 31. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
     ]
   ],
   "amenazantes": [
@@ -44999,6 +45377,14 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title12",
       "art-232",
       "Artículo 232. Tasa T-7. Aparcamiento."
+    ]
+  ],
+  "aminoren": [
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
     ]
   ]
 };

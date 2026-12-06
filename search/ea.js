@@ -309,6 +309,30 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "title1",
       "art-4",
       "Artículo 4. Datos en las listas de votación."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-29",
+      "Artículo 29. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-30",
+      "Artículo 30. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-47",
+      "Artículo 47. Transmisión de la oficina de farmacia."
     ]
   ],
   "eamg": [

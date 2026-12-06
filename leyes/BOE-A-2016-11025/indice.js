@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2016-11025 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2016-11025"] = {
+  "idBoe": "BOE-A-2016-11025",
+  "titulo": "Ley 14/2016, de 26 de octubre, por la que se establecen ayudas sociales a las personas con hemofilia u otras coagulopatías congénitas que hayan desarrollado la hepatitis C como consecuencia de haber recibido un tratamiento con concentrados de factores de coagulación en el ámbito sanitario público de las Illes Balears.",
+  "rango": "Ley",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20161026",
+  "fechaPublicacion": "20161123",
+  "fechaVigencia": "20161102",
+  "fechaActualizacionBoe": "20260115T105706Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-ib/l/2016/10/26/14",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Objeto de la ley.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Titularidad del derecho.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Requisitos para obtener la ayuda.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Pago de las ayudas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Procedimiento para el pago de las ayudas.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Pérdida de la ayuda y régimen sancionador.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2016-11025/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

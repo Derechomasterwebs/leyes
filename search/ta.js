@@ -4547,6 +4547,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "tasa": [
@@ -6959,6 +6965,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. El titular del derecho a la información asi"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "tareas": [
@@ -10515,6 +10533,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-65",
       "Artículo 65. Reclamaciones ante el órgano competente en"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-26",
+      "Artículo 26. Solicitantes."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-59",
+      "Artículo 59. Personas interesadas."
     ]
   ],
   "tablon": [
@@ -14121,6 +14163,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
     ]
   ],
   "tabaquica": [
@@ -17625,6 +17673,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-11",
       "Artículo 11. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-86",
+      "Artículo 86. Valoraciones."
     ]
   ],
   "tarifa": [
@@ -18823,6 +18877,48 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-55",
+      "Artículo 55. Reglas generales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-57",
+      "Artículo 57. Reglas generales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-71",
+      "Artículo 71. Cesión de uso a otras entidades."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-101",
+      "Artículo 101. Reglas generales de los arrendamientos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-121",
+      "Artículo 121. Reglas generales de los contratos de expl"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "tasador": [
@@ -19277,6 +19373,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-61",
+      "Artículo 61. Prescripción informatizada."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección: Competencia."
     ]
   ],
   "tanques": [
@@ -27037,6 +27145,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las políticas públ"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido prestacional técnico de los serv"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-4",
+      "Artículo 4. Subrogación."
     ]
   ],
   "tamanos": [
@@ -27201,6 +27339,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-89",
       "Artículo 89. Designación de los miembros del nivel inst"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "tacticos": [
@@ -28407,6 +28551,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-92",
+      "Artículo 92. La comprobación material del gasto."
     ]
   ],
   "tablados": [
@@ -28569,6 +28719,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-85",
       "Artículo 85. Ampliaciones de crédito."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-57",
+      "Artículo 57. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-39",
+      "Artículo 39. Especialidad cualitativa y cuantitativa de"
     ]
   ],
   "tapones": [
@@ -30307,6 +30469,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-69",
       "Artículo 69. Incorporación al sistema educativo."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-40",
+      "Artículo 40. Incentivos a la contratación de mujeres."
     ]
   ],
   "tacha": [
@@ -31019,6 +31187,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-30",
       "Artículo 30. Concesión de la calificación y contenido m"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "tasan": [
@@ -31673,6 +31847,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-76",
       "Artículo 76. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
     ]
   ],
   "tarifarios": [
@@ -31903,6 +32083,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "taurina": [
@@ -32203,6 +32389,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Explanación, calzada y arcén."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "talar": [
@@ -33283,6 +33481,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-312",
       "Artículo 312. Formación específica en materia de infanc"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "tangibles": [
@@ -35039,6 +35243,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "tallas": [
@@ -35273,6 +35483,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-12",
       "Artículo 12. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-2",
+      "Artículo 2. Competencias y tramitación."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación interadministrativa."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-4",
+      "Artículo 4. Embarque, transporte y desembarque."
     ]
   ],
   "tampon": [
@@ -37669,6 +37897,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-58",
       "Artículo 58. Museos."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-30",
+      "Artículo 30. Información a disposición del público."
     ]
   ],
   "tactica": [
@@ -39635,6 +39875,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades taurinas."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "tasables": [
@@ -41367,6 +41619,14 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-238",
       "Artículo 238. Infracciones en materia de medio ambiente"
+    ]
+  ],
+  "talentia": [
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-4",
+      "Artículo 4. Subrogación."
     ]
   ]
 };

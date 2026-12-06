@@ -895,6 +895,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-95",
       "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-43",
+      "Artículo 43. Infracciones muy graves."
     ]
   ],
   "vulnerar": [
@@ -1587,6 +1593,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title5",
+      "art-71",
+      "Artículo 71. Clasificación de las Infracciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title7",
+      "art-85",
+      "Artículo 85. Infracciones leves."
     ]
   ],
   "vulnerado": [
@@ -1973,6 +2003,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-228",
       "Artículo 228. Sujetos responsables de las infracciones "
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-16",
+      "Artículo 16. Libre acceso a los establecimientos turíst"
     ]
   ],
   "vuelva": [
@@ -3667,6 +3703,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-50",
+      "Artículo 50. Infracciones."
     ]
   ],
   "vulnerables": [
@@ -8271,6 +8313,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-22",
       "Artículo 22. Movilidad temporal del personal estatutari"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-35",
+      "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "vulnerada": [
@@ -8813,6 +8867,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-64",
       "Artículo 64. Uso y tenencia de perros de caza y aves de"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-15",
+      "Artículo 15. Medios de comunicación."
     ]
   ],
   "vuelvan": [
@@ -9851,6 +9917,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-15",
       "Artículo 15. Colaboración del tercer sector social."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-15",
+      "Artículo 15. Protección del consumidor vulnerable en la"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de actuación."
     ]
   ],
   "vui": [
@@ -10695,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-159",
       "Artículo 159. Infracciones cooperativas."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "vuelto": [
@@ -11183,6 +11273,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-462-4",
       "Artículo 462-4. Derecho de acrecer en los fideicomisos."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "vuela": [

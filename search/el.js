@@ -7025,6 +7025,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-38",
       "Artículo 38. Limitaciones a la utilización de explosivo"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-11",
+      "Artículo 11. Funcionamiento."
     ]
   ],
   "elaboracion": [
@@ -10749,6 +10761,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-85",
       "Artículo 85. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title2",
+      "art-14",
+      "Artículo 14. Competencias de las Consejerías."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias de las agencias administrativ"
     ]
   ],
   "elaboraran": [
@@ -30445,6 +30469,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-55",
       "Artículo 55. Códigos éticos y de conducta."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-129",
+      "Artículo 129. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-99",
+      "Artículo 99. Fines de la contabilidad pública."
     ]
   ],
   "electoral": [
@@ -37489,6 +37525,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de los entes públicos represe"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-130",
+      "Artículo 130. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Informes de control financiero de subv"
     ]
   ],
   "eluda": [
@@ -38241,6 +38289,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Parlamento de Andalucía."
     ]
   ],
   "elevada": [
@@ -40065,6 +40119,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-58",
       "Artículo 58. Transmisibilidad del arrendamiento y subro"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "elijan": [
@@ -40354,6 +40414,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
     ],
     [
       "BOE-A-2019-6777",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
@@ -43131,6 +43197,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-43",
       "Artículo 43. Derechos de las personas vecinas de un mun"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "elevaran": [
@@ -43937,6 +44009,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-108",
       "Artículo 108. Resultado e informes."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-145",
+      "Artículo 145. Acuerdos sociales sometidos a autorizació"
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias."
     ]
   ],
   "elevado": [
@@ -44973,6 +45057,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-152",
       "Artículo 152. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-57",
+      "Artículo 57. Acuerdos abiertos."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-16",
+      "Artículo 16. Los vicepresidentes y/o las vicepresidenta"
     ]
   ],
   "elija": [
@@ -45389,6 +45485,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-46",
       "Artículo 46. Gestión de la rehabilitación y regeneració"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "electivos": [
@@ -49049,6 +49151,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-31",
       "Artículo 31. Concurrencia de la licencia municipal de p"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-31",
+      "Artículo 31. Formalización de la concesión."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-38",
+      "Artículo 38. Formalización de la cesión."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-29",
+      "Artículo 29. Garantías."
     ]
   ],
   "elegidas": [
@@ -49807,6 +49927,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-104",
       "Artículo 104. Periodo de prueba."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title3",
+      "art-17",
+      "Art. 17."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-13",
+      "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-20",
+      "Artículo 20. Regulación del procedimiento electoral y d"
     ]
   ],
   "elevados": [
@@ -50583,6 +50721,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-88",
       "Artículo 88. Funciones de la Comisión de Gobiernos Loca"
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-12",
+      "Art. 12."
     ]
   ],
   "elevando": [
@@ -50939,6 +51083,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
     ]
   ],
   "electas": [
@@ -51061,6 +51211,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-35",
       "Artículo 35. Código de conducta de las entidades locale"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-70",
+      "Artículo 70. Composición del Consejo Vasco de Políticas"
     ]
   ],
   "electo": [
@@ -51507,6 +51663,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-37",
       "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección y nombramiento."
     ]
   ],
   "eliminatorias": [
@@ -53947,6 +54109,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-41",
       "Artículo 41. Del grupo de trabajo o comisión independie"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-131",
+      "Artículo 131. Anotación de sanciones."
     ]
   ],
   "elevaciones": [
@@ -54173,6 +54341,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-58",
       "Artículo 58. Modificaciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-11",
+      "Artículo 11. Prevención en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "eliminando": [
@@ -54577,6 +54763,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-88",
       "Artículo 88. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-64",
+      "Artículo 64. Mujer joven."
     ]
   ],
   "elegibilidad": [
@@ -57217,6 +57415,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias del Consejo de Administración."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente."
     ]
   ],
   "elevarla": [
@@ -57309,6 +57513,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-26",
       "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-13",
+      "Artículo 13. De la Comisión Permanente."
     ]
   ],
   "elevarlas": [
@@ -58793,6 +59003,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8",
       "Artículo 8. Procesos de estabilización de empleo tempor"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas de selección."
     ]
   ],
   "elaborandose": [
@@ -59153,6 +59369,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-20",
       "Artículo 20. Información para la venta."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-51",
+      "Artículo 51. Definición."
     ]
   ],
   "elevan": [
@@ -60131,6 +60353,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Planes municipales de vivienda y suelo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-40",
+      "Artículo 40. Planes de igualdad y presencia equilibrada"
     ]
   ],
   "eligiendo": [
@@ -60407,6 +60635,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43. Tasa de actividades y servicios relativos "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-34",
+      "Artículo 34. Participación en el ámbito deportivo."
     ]
   ],
   "elipsoide": [
@@ -62177,6 +62411,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-6-bis",
       "Artículo 6 bis."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-21",
+      "Artículo 21. Censo electoral general y específico."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-23",
+      "Artículo 23. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-24",
+      "Artículo 24. Juntas electorales: constitución y composi"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-27",
+      "Artículo 27. Voto no presencial."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title6",
+      "art-35",
+      "Artículo 35. Reclamaciones y recursos."
     ]
   ],
   "elisa": [
@@ -62871,6 +63141,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-16",
       "Artículo 16. Puesta en servicio y ejecución de sondeos "
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "eligiera": [
@@ -63323,6 +63599,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-73",
       "Artículo 73. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title3",
+      "art-20",
+      "Artículo 20. La Consejería competente en materia de coo"
     ]
   ],
   "elevador": [
@@ -63611,6 +63893,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-71",
       "Artículo 71. Igualdad de condiciones en el acceso a pro"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad en las edificaciones existen"
     ]
   ],
   "ela": [
@@ -63667,6 +63955,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-101",
       "Artículo 101. Tramitación prioritaria."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-29",
+      "Artículo 29. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-30",
+      "Artículo 30. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-47",
+      "Artículo 47. Transmisión de la oficina de farmacia."
     ]
   ],
   "elasticidad": [
@@ -64021,6 +64333,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-151",
       "Artículo 151."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-20",
+      "Artículo 20. Regulación del procedimiento electoral y d"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-24",
+      "Artículo 24. Juntas electorales: constitución y composi"
     ]
   ],
   "elaboraren": [
@@ -65187,6 +65511,56 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ]
+  ],
+  "elankidetza": [
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-9",
+      "Artículo 9. eLankidetza-Agencia Vasca de Cooperación y "
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-10",
+      "Artículo 10. Coherencia de políticas para el desarrollo"
+    ]
+  ],
+  "elejercicio": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-72",
+      "Artículo 72. Inspección y vigilancia."
+    ]
+  ],
+  "elcorrespondiente": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ]
+  ],
+  "elel": [
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-4",
+      "Artículo 4. Personas y entidades beneficiarias del mece"
     ]
   ]
 };

@@ -2995,6 +2995,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title10",
       "art-70",
       "Artículo 70. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-80",
+      "Artículo 80. Naturaleza jurídica de los ingresos deriva"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title1",
+      "art-3",
+      "Artículo 3. Patrimonio de la Comunidad Autónoma de Anda"
     ]
   ],
   "gozar": [
@@ -3837,6 +3849,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-156",
       "Artículo 156. Interés social, utilidad pública e inicia"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-28",
+      "Artículo 28. Las Organizaciones No Gubernamentales de D"
     ]
   ],
   "gobiernos": [
@@ -8119,6 +8137,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-84",
       "Artículo 84. Naturaleza del Consejo Vasco de Políticas "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-69",
+      "Artículo 69. Consejo Vasco de Políticas Públicas de Emp"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-110",
+      "Artículo 110. Servicio activo."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias del Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title5",
+      "art-26",
+      "Artículo 26. Actas de la inspección del juego."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "gocen": [
@@ -11701,6 +11755,30 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de adquisición."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-27",
+      "Artículo 27. Destino de los bienes cedidos."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-43",
+      "Artículo 43. Régimen de explotación de bienes comunales"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
     ]
   ],
   "gobernadores": [
@@ -12779,6 +12857,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "gotas": [
@@ -13173,6 +13263,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title4",
+      "art-22",
+      "Artículo 22. Personas transexuales. Medidas en el ámbit"
     ]
   ],
   "gorda": [
@@ -13511,6 +13607,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-16",
       "Artículo 16. Atención sanitaria de menores."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "goldenberg": [
@@ -13671,6 +13773,14 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "gobernabilidad": [
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ]
 };

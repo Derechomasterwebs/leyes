@@ -403,6 +403,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-41",
+      "Artículo 41. Servicios públicos portuarios."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-62",
+      "Artículo 62. Equipamiento y actuaciones para el tratami"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "frecuencias": [
@@ -4701,6 +4737,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "frontera": [
@@ -7697,6 +7745,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-114",
       "Artículo 114. Plazos, forma y lugar de presentación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-61",
+      "Artículo 61. Pago de las ayudas de emergencia social."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-114",
+      "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-14",
+      "Artículo 14. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "fraccionaria": [
@@ -8471,6 +8543,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-189",
+      "Artículo 189. Graduación de las sanciones."
     ]
   ],
   "francas": [
@@ -9099,6 +9177,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de suministro de información de enti"
     ]
   ],
   "fraudulentas": [
@@ -9293,6 +9377,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-13",
       "Artículo 13. Derechos y obligaciones de las empresas de"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de ordenación."
     ]
   ],
   "fraudes": [
@@ -10775,6 +10865,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-171",
       "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-30",
+      "Artículo 30. Información a disposición del público."
     ]
   ],
   "fraccionadas": [
@@ -10927,6 +11023,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-11",
       "Artículo 11. De los reintegros."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-116",
+      "Artículo 116. Persona o entidad beneficiaria."
     ]
   ],
   "fraccionarse": [
@@ -11319,6 +11421,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-64",
+      "Artículo 64. Reintegro de las prestaciones económicas i"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplazamiento o fraccionamiento de las cant"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-23",
+      "Artículo 23. Derechos de naturaleza privada de la Hacie"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-22-bis",
+      "Artículo 22 bis. Derechos de naturaleza privada de la H"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124-ter",
+      "Artículo 124 ter. Aplazamientos y fraccionamientos de r"
     ]
   ],
   "frecuentes": [
@@ -11845,6 +11977,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "francia": [
@@ -12511,6 +12649,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-92",
       "Artículo 92. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "frio": [
@@ -13113,6 +13263,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title2",
+      "art-2",
+      "Artículo 2. Utilidad pública."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-14",
+      "Artículo 14. Dispensación de medicamentos."
     ]
   ],
   "fronteriza": [
@@ -17947,6 +18109,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-45",
       "Artículo 45. Derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "fronterizas": [
@@ -18183,6 +18357,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-22",
       "Artículo 22. Circunstancias para la declaración de zona"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "fraudulenta": [
@@ -18863,6 +19043,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-64",
+      "Artículo 64. Reintegro de las prestaciones económicas i"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title5",
+      "art-20",
+      "Artículo 20. Extinción del derecho."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -21217,6 +21427,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-40",
       "Artículo 40. Delimitación de la zona de afección."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-12",
+      "Artículo 12. Base imponible."
     ]
   ],
   "frustrar": [
@@ -21309,6 +21525,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title10",
       "art-59",
       "Artículo 59. Actas e informes."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-57",
+      "Artículo 57. El personal inspector."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de inspección."
     ]
   ],
   "fraccionamiento": [
@@ -22875,6 +23103,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-22",
       "Artículo 22. Recaudación."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title4",
+      "art-83",
+      "Artículo 83. Funciones de la Tesorería de la Comunidad "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-24-bis",
+      "Artículo 24 bis. Derechos económicos de baja cuantía."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124-ter",
+      "Artículo 124 ter. Aplazamientos y fraccionamientos de r"
     ]
   ],
   "fraudulento": [
@@ -23099,6 +23345,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-40",
       "Artículo 40. Obligaciones de las empresas de juego."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-22",
+      "Artículo 22. Uso de la tarjeta."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-56",
+      "Artículo 56. Sanciones accesorias."
     ]
   ],
   "fracaso": [
@@ -23285,6 +23549,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-1-8",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "frigorificos": [
@@ -25023,6 +25293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-39",
       "Artículo 39. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "fracturacion": [
@@ -25213,6 +25489,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-169",
       "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-99",
+      "Artículo 99. Emisión de valores."
     ]
   ],
   "frob": [
@@ -26465,6 +26747,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-165",
       "Artículo 165. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "frustracion": [
@@ -28521,6 +28809,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones sobre las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-10",
+      "Artículo 10. Crímenes contra la humanidad y comparecenc"
     ]
   ],
   "franquistas": [
@@ -30215,6 +30533,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-58",
       "Artículo 58. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplazamiento o fraccionamiento de las cant"
     ]
   ],
   "franquear": [
@@ -30471,6 +30795,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-3",
       "Artículo 3. Información precontractual al potencial fra"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
     ]
   ],
   "frambuesa": [
@@ -30741,6 +31071,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-92",
       "Artículo 92. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-78",
+      "Artículo 78. Responsabilidad de las infracciones."
     ]
   ],
   "franquiciada": [
@@ -31747,6 +32083,22 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "fraile": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
+    ]
+  ],
+  "frecuenten": [
+    [
+      "BOE-A-1999-10364",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones de los usuarios."
     ]
   ]
 };

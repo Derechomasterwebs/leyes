@@ -11477,6 +11477,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-231",
       "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
     ]
   ],
   "utilizada": [
@@ -12597,6 +12603,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-227",
       "Artículo 227. Especialidades de los contratos de servic"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación del personal docente."
     ]
   ],
   "utilizadas": [
@@ -15911,6 +15923,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "articulo-51-concepto-y-ambito-de-aplicacion",
       "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del Sistema Vasco de Garantía de"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-16",
+      "Artículo 16. Enajenación de bienes."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-21",
+      "Artículo 21. Procedimiento de adjudicación directa."
     ]
   ],
   "utensilios": [
@@ -16339,6 +16375,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-112",
       "Artículo 112. Comiso."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas provisionales."
     ]
   ],
   "utilizo": [
@@ -16877,6 +16919,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "utiliza": [
@@ -19363,6 +19423,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-139",
+      "Artículo 139. Medidas provisionales."
     ]
   ],
   "uterinos": [
@@ -20047,6 +20125,22 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-85",
       "Artículo 85. Relación con entidades de crédito."
+    ]
+  ],
+  "utedlt": [
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-8",
+      "Artículo 8. Adaptación del Servicio Andaluz de Empleo."
+    ]
+  ],
+  "utilizaciondel": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-20",
+      "Artículo 20. Utilización del dominio público portuario."
     ]
   ]
 };

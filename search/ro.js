@@ -505,6 +505,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Organizaciones del Tercer Sector de Acción "
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "rol": [
@@ -2005,6 +2011,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-15",
       "Artículo 15. Pagos a las personas proveedoras."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "roles": [
@@ -2415,6 +2427,54 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-7",
       "Artículo 7. Participación activa y autonomía profesiona"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículo educativo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-7",
+      "Artículo 7. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "rodeado": [
@@ -2757,6 +2817,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-24",
       "Artículo 24. Usos compatibles en los suelos calificados"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-25-bis",
+      "Artículo 25 bis. Funcionario responsable de la tramitac"
     ]
   ],
   "robos": [
@@ -3837,6 +3903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-38",
       "Artículo 38. Tipo de gravamen aplicable a las escritura"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "ropas": [
@@ -4685,6 +4757,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-56",
       "Artículo 56. Agencias de viajes."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "roca": [
@@ -5751,6 +5835,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "rodeada": [
@@ -6253,6 +6343,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-14",
+      "Artículo 14. Nombre y publicidad."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-26",
+      "Artículo 26. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "rodadura": [
@@ -11075,6 +11195,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "roce": [
@@ -13343,6 +13469,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "rolacia": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ]
 };

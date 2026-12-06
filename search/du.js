@@ -1655,6 +1655,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-87",
       "Artículo 87. Formación profesional."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "duelo": [
@@ -1705,6 +1711,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-35",
       "Artículo 35. Derechos del enfermo afectado por un proce"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y a las personas cuidad"
     ]
   ],
   "dure": [
@@ -3469,6 +3481,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-18",
       "Artículo 18. Atribución de competencias municipales pro"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-8",
+      "Artículo 8. Colaboración entre administraciones."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-77",
+      "Artículo 77. Coordinación interinstitucional."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-65",
+      "Artículo 65. Estudio de impacto ambiental."
     ]
   ],
   "duplicidades": [
@@ -4119,6 +4161,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-100",
       "Artículo 100. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-28",
+      "Artículo 28. Mapa de la Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-13",
+      "Artículo 13. Comisión Interinstitucional de Cooperación"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la información clínica."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title4",
+      "art-26",
+      "Artículo 26. Consulta preceptiva al órgano ambiental de"
     ]
   ],
   "duplo": [
@@ -4421,6 +4487,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-46",
       "Artículo 46. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title5",
+      "art-76",
+      "Artículo 76. Daños en el dominio público."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-183",
+      "Artículo 183. Sanciones."
     ]
   ],
   "dudas": [
@@ -7297,6 +7375,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-104",
       "Artículo 104. Cuota."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección: Competencia."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-56",
+      "Artículo 56. Infracciones leves."
     ]
   ],
   "duda": [
@@ -8127,6 +8217,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-146",
       "Artículo 146. Objeto y características."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-15",
+      "Artículo 15. Información de medicamentos."
     ]
   ],
   "duren": [
@@ -10627,6 +10723,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-22",
       "Artículo 22. Recaudación."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
     ]
   ],
   "duraran": [
@@ -12629,6 +12731,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "duenos": [
@@ -15109,6 +15217,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-16",
       "Artículo 16. Servicios de apoyo."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "duros": [
@@ -15521,6 +15635,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-23",
       "Artículo 23. Modificación del título XVII del texto ref"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "duplicar": [

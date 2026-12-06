@@ -205,6 +205,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas beneficiarias."
     ]
   ],
   "ojiva": [

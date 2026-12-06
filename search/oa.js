@@ -264,5 +264,13 @@ window.BOE_SEARCH_SHARDS["oa"] = {
       "art-18",
       "Artículo 18. Confidencialidad de las investigaciones y "
     ]
+  ],
+  "oartefactos": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ]
   ]
 };

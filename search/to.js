@@ -547,6 +547,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-28",
       "Artículo 28. Endeudamiento."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-93",
+      "Artículo 93. Endeudamiento de la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-64",
+      "Artículo 64. Endeudamiento de la Junta de Andalucía."
     ]
   ],
   "totalidad": [
@@ -6591,6 +6603,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-66",
       "Artículo 66. Seguimiento del grado de cumplimiento de l"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-168-bis",
+      "Artículo 168 bis. Supervisión continua."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades de la cooperación riojana."
     ]
   ],
   "torax": [
@@ -9355,6 +9379,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-163",
       "Artículo 163. Residencias socioeducativas para personas"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-122",
+      "Artículo 122. Faltas muy graves."
     ]
   ],
   "toma": [
@@ -22477,6 +22507,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-57-bis",
+      "Artículo 57 bis. Cuota íntegra del Impuesto sobre el de"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "toponimia": [
@@ -26277,6 +26325,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-83",
       "Artículo 83. El Consejo Vasco de Políticas Públicas Loc"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "tolerancias": [
@@ -27295,6 +27349,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-116",
+      "Artículo 116. Persona o entidad beneficiaria."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas públicas."
     ]
   ],
   "torre": [
@@ -27659,6 +27731,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-11",
+      "Artículo 11. Ayudas públicas."
     ]
   ],
   "tornilleria": [
@@ -27759,6 +27837,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-54",
       "Artículo 54. Aprovisionamiento."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "totalizaran": [
@@ -29479,6 +29563,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-113",
       "Artículo 113. Cuota."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-1",
+      "Artículo 1. Regulación de las fiestas y los espectáculo"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-4",
+      "Artículo 4. Embarque, transporte y desembarque."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-12",
+      "Artículo 12. Menores de edad y sensibilización."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-14",
+      "Artículo 14. Régimen de seguros."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "totalizadas": [
@@ -30653,6 +30779,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-54",
+      "Artículo 54. Exenciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-55",
+      "Artículo 55. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "torremolinos": [
@@ -31455,6 +31623,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-130",
       "Artículo 130. Competencias."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-102",
+      "Artículo 102. Ámbito de aplicación."
     ]
   ],
   "totalitarismo": [
@@ -32301,6 +32475,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-4",
       "Artículo 4. Homogeneidad."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-34",
+      "Artículo 34. Ocupaciones del dominio público en precari"
     ]
   ],
   "tolva": [
@@ -33173,6 +33353,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "toreo": [
@@ -33241,6 +33427,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-350",
       "Artículo 350. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "torilero": [
@@ -33279,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title9",
       "art-92",
       "Artículo 92."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "tortilla": [
@@ -33727,6 +33925,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-106",
       "Artículo 106. Situación de riesgo prenatal."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "tomelloso": [
@@ -34395,6 +34599,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-73",
       "Artículo 73. Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
     ]
   ],
   "toc": [
@@ -34571,6 +34781,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14. Tipo de gravamen en la modalidad de transm"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-47",
+      "Artículo 47. Tipo de gravamen incrementado para las tra"
     ]
   ],
   "tonal": [
@@ -34689,6 +34905,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "topologicamente": [
@@ -34863,6 +35085,22 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ]
+  ],
+  "tokens": [
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ]
+  ],
+  "toreen": [
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ]
 };

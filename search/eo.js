@@ -367,6 +367,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-39-5",
       "Artículo 39 séptimo. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title2",
+      "art-2",
+      "Artículo 2. Utilidad pública."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen reducido para la adquisic"
     ]
   ],
   "eolicidad": [

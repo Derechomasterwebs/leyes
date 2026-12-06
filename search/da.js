@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "dara": [
@@ -11543,6 +11549,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-25",
       "Artículo 25. Supuestos de exención de los procedimiento"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación del desempeño del personal empl"
     ]
   ],
   "dada": [
@@ -14283,6 +14295,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-50",
       "Artículo 50. Modificación de la Ley 53/1997, de 27 de n"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-127",
+      "Artículo 127. Oferta pública permanente."
     ]
   ],
   "daninos": [
@@ -15651,6 +15669,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-69",
       "Artículo 69. Zonas de acampada de titularidad pública."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la com"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-27",
+      "Artículo 27. Formación del personal de atención al públ"
     ]
   ],
   "dacion": [
@@ -16115,6 +16145,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-24",
       "Artículo 24. Cesión y uso de viviendas desocupadas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-45",
+      "Artículo 45. Tipo de gravamen reducido para determinada"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-48",
+      "Artículo 48. Bonificaciones de la cuota tributaria en l"
     ]
   ],
   "danosa": [
@@ -16915,6 +16957,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-9",
       "Artículo 9. Deber de preservación y respeto medioambien"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124-bis",
+      "Artículo 124 bis. Comprobación de la adecuada justifica"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "danando": [
@@ -18311,6 +18371,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "danada": [
@@ -19115,6 +19181,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyectos excluidos y exceptuables de la e"
     ]
   ],
   "data": [
@@ -19745,6 +19817,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "dativo": [
@@ -21695,6 +21773,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-76",
+      "Artículo 76. Gestión y recaudación de tasas por máquina"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-77",
+      "Artículo 77. Lugar, forma y plazo del ingreso."
     ]
   ],
   "damnificada": [

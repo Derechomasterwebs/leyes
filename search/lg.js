@@ -1649,6 +1649,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title4",
       "art-93",
       "Artículo 93. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
     ]
   ],
   "lgtbifobicas": [

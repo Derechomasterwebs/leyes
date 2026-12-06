@@ -12609,6 +12609,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-44",
       "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-33",
+      "Artículo 33. Medidas para promover la igualdad."
     ]
   ],
   "afinidad": [
@@ -15959,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-23",
       "Artículo 23. Comunicación previa de cambios no esencial"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-106",
+      "Artículo 106. Reasignación de efectivos."
     ]
   ],
   "afiliado": [
@@ -16673,6 +16685,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-25",
+      "Artículo 25. Legitimación para la defensa del derecho a"
     ]
   ],
   "afirmativo": [
@@ -17137,6 +17155,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-93",
       "Artículo 93. Autorización previa a la formulación del p"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-71",
+      "Artículo 71. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-83",
+      "Artículo 83. Informe de impacto ambiental abreviado."
     ]
   ],
   "afectarse": [
@@ -17325,6 +17355,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-81",
       "Artículo 81. Remanentes de Tesorería."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-20",
+      "Artículo 20. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-21",
+      "Artículo 21. Mutación demanial externa."
     ]
   ],
   "afiliados": [
@@ -18301,6 +18343,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-30",
       "Artículo 30. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos de los consumidores y usuarios."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-44",
+      "Artículo 44. Acciones administrativas de protección."
     ]
   ],
   "afronta": [
@@ -19225,6 +19279,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-50",
       "Artículo 50. Ordenación urbanística."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title3",
+      "art-18",
+      "Artículo 18. Fianzas."
     ]
   ],
   "afectaran": [
@@ -20459,6 +20519,66 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-17",
       "Artículo 17. Definición de situación de vulnerabilidad "
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-32",
+      "Artículo 32. Formación del personal docente."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-64",
+      "Artículo 64. Mujer joven."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-30",
+      "Artículo 30. Formación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "afloren": [
@@ -20751,6 +20871,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-9",
       "Artículo 9. Afectación secundaria y competencia."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7",
+      "Artículo 7. Mutación demanial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-17",
+      "Artículo 17. Afectaciones concurrentes."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title2",
+      "art-5",
+      "Artículo 5. Competencias de la Administración de la com"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias ejercidas por los ayuntamiento"
     ]
   ],
   "afectarlo": [
@@ -22699,6 +22843,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-70",
       "Artículo 70. Acampada provisional para eventos."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-31",
+      "Artículo 31. Tipos de población."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-39",
+      "Artículo 39. Comarcas y municipios turísticos."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-43",
+      "Artículo 43. Fiestas de interés turístico de la Comunid"
     ]
   ],
   "afirmada": [
@@ -25627,6 +25789,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-60",
       "Artículo 60. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "afecciones": [
@@ -27211,6 +27379,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Consignación y afianzamiento."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-77",
+      "Artículo 77. Información sobre activos financieros, pas"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-28",
+      "Artículo 28. Información en materia de vivienda."
     ]
   ],
   "afirma": [
@@ -27965,6 +28145,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-171",
       "Artículo 171. Resolución del convenio del programa de a"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-82",
+      "Artículo 82. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-37",
+      "Artículo 37. Zonas turísticas saturadas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-142",
+      "Artículo 142. Graduación de las sanciones."
     ]
   ],
   "afianzar": [
@@ -28243,6 +28441,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-53",
       "Artículo 53. Los avales. Régimen."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-105",
+      "Artículo 105. Objeto de los avales."
     ]
   ],
   "afinidades": [
@@ -28883,6 +29087,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Situaciones de violencia de género."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-28",
+      "Artículo 28. Relación análoga a la conyugal."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
     ]
   ],
   "afectivas": [
@@ -29125,6 +29359,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-12",
       "Artículo 12. Currículos educativos y materiales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-15",
+      "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-21",
+      "Artículo 21. Las familias LGTBI."
     ]
   ],
   "afianzando": [
@@ -30579,6 +30843,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-149",
       "Artículo 149. Programa de reintegración familiar."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-58",
+      "Artículo 58. Igualdad en las políticas de inclusión soc"
     ]
   ],
   "afrontando": [
@@ -30608,6 +30878,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -30679,6 +30955,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-14",
       "Artículo 14. Situaciones de especial vulnerabilidad."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-105-ter",
+      "Artículo 105 ter. Adscripción temporal."
     ]
   ],
   "afrontado": [
@@ -31085,6 +31367,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-143",
       "Artículo 143. Actuaciones que comprende el control fina"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-21",
+      "Artículo 21. Consejo de Participación de las Mujeres."
     ]
   ],
   "afd612": [
@@ -31631,6 +31919,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-27",
       "Artículo 27. Del voluntariado."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-4",
+      "Artículo 4. Mapa de fosas."
     ]
   ],
   "afeitado": [
@@ -31889,6 +32183,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-82",
       "Artículo 82. Solar."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
     ]
   ],
   "afec": [

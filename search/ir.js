@@ -523,6 +523,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-17",
       "Artículo 17. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-74",
+      "Artículo 74. Procedimiento de actuación."
     ]
   ],
   "iran": [
@@ -3479,6 +3485,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-204",
       "Artículo 204. Funciones de garantía y protección de la "
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
     ]
   ],
   "irretroactividad": [
@@ -3649,6 +3661,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-87",
       "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-35",
+      "Artículo 35. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -4119,6 +4143,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los informes de fiscalización."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-14",
+      "Art. 14."
     ]
   ],
   "irregularidades": [
@@ -5179,6 +5209,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-48",
       "Artículo 48. Aportaciones privadas al Fondo de Recupera"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "irrevocabilidad": [
@@ -6161,6 +6197,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-74",
+      "Artículo 74. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-73",
+      "Artículo 73. Tipos de medidas cautelares."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "irrevocable": [
@@ -6721,6 +6775,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-79",
       "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-9",
+      "Artículo 9. Justificación de las donaciones."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "irse": [
@@ -7347,6 +7425,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-54",
       "Artículo 54. Exenciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen económico."
     ]
   ],
   "irroguen": [
@@ -7481,6 +7565,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-194",
       "Artículo 194. Régimen de la indemnización."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-175",
+      "Artículo 175. Régimen jurídico del importe de los perju"
     ]
   ],
   "irregularmente": [
@@ -7687,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-231",
       "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-183",
+      "Artículo 183. Sanciones."
     ]
   ],
   "irrecurribles": [
@@ -7795,6 +7891,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones de los usuarios."
     ]
   ],
   "irreversible": [
@@ -8289,6 +8391,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-77",
       "Artículo 77. Carrera horizontal del personal funcionari"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-142",
+      "Artículo 142. Graduación de las sanciones."
     ]
   ],
   "irrogarian": [
@@ -8365,6 +8479,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-13",
       "Artículo 13. Irrenunciabilidad de derechos."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-5",
+      "Artículo 5. Irrenunciabilidad de los derechos."
     ]
   ],
   "irreducibles": [
@@ -8589,6 +8709,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-105",
+      "Artículo 105. Graduación de las sanciones."
     ]
   ],
   "irrenunciables": [
@@ -9027,6 +9153,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title10",
       "art-80",
       "Artículo 80. Incoación de diligencias."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-175",
+      "Artículo 175. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-183",
+      "Artículo 183. Sanciones."
     ]
   ],
   "irresponsables": [
@@ -11069,6 +11207,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-37",
       "Artículo 37. Causas de inadmisión de las solicitudes."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-21",
+      "Artículo 21. Clasificación de las infracciones."
     ]
   ],
   "irion": [
@@ -11367,6 +11511,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title8",
       "art-105",
       "Artículo 105. Criterios para la intervención en el patr"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y finalidad."
     ]
   ],
   "irreformable": [
@@ -11423,6 +11573,14 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-42",
       "Artículo 42. Competencias y funciones del Instituto de "
+    ]
+  ],
+  "irreparabilidad": [
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-11",
+      "Artículo 11. Criterios de graduación."
     ]
   ]
 };

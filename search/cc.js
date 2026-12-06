@@ -331,6 +331,12 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "title2",
       "art-6",
       "Artículo 6. Tramitación del documento único electrónico"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de suministro de información de enti"
     ]
   ],
   "ccir": [

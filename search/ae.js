@@ -5785,6 +5785,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-11",
       "Artículo 11. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-9",
+      "Artículo 9. Ámbito de aplicación de la evaluación ambie"
     ]
   ],
   "aeroportuarias": [
@@ -14261,6 +14267,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aeepp": [
@@ -21155,6 +21167,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-21",
       "Artículo 21. La Dirección General competente en materia"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la política de cooperación"
     ]
   ],
   "aeroes": [

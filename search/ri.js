@@ -619,6 +619,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-148",
       "Artículo 148. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "rias": [
@@ -3871,6 +3877,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Sector público autonómico."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title2",
+      "art-7",
+      "Artículo 7. Personal laboral."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Financiación de las entidades del sect"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-5",
+      "Artículo 5. Adaptación y transformación de Ferrocarrile"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-13",
+      "Artículo 13. Supresión del Instituto Andaluz de Reforma"
     ]
   ],
   "rinones": [
@@ -5287,6 +5317,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
     ]
   ],
   "ritmo": [
@@ -10053,6 +10089,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-182",
       "Artículo 182. Facultades de la Comisión gestora para la"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-17",
+      "Artículo 17. Compensación de oficio de deudas de entida"
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "rite": [
@@ -10869,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-25",
+      "Artículo 25. Fianza en suministros y servicios."
     ]
   ],
   "rigurosa": [
@@ -15669,6 +15723,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-54",
+      "Artículo 54. Exenciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-55",
+      "Artículo 55. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "rinda": [
@@ -15743,6 +15839,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-107",
+      "Artículo 107. Formación de la Cuenta General."
     ]
   ],
   "ribadeo": [
@@ -17017,6 +17119,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines de la actuación pública con relación "
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title3",
+      "art-55",
+      "Artículo 55. El aprovechamiento de otras riquezas."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title4",
+      "art-23",
+      "Artículo 23. Derechos de los usuarios."
     ]
   ],
   "rioseco": [
@@ -17217,6 +17331,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-73",
       "Artículo 73. Devengo y exigibilidad."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
     ]
   ],
   "rindio": [
@@ -18307,6 +18427,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-109",
       "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Materiales curriculares y libros de texto."
     ]
   ],
   "riojanas": [
@@ -18513,6 +18651,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-241",
       "Artículo 241. Movilidad funcional."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-10",
+      "Artículo 10. Coordinación de la política de cooperación"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-43",
+      "Artículo 43. Planes de igualdad y presencia equilibrada"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-59",
+      "Artículo 59. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title5",
+      "art-73",
+      "Artículo 73. Sanciones."
     ]
   ],
   "riojana": [
@@ -18659,6 +18821,144 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-242",
       "Artículo 242. Selección."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Regional de Función Pública."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-87",
+      "Artículo 87. La formación en el empleo público."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title10",
+      "art-192",
+      "Artículo 192. Tribunal Económico-Administrativo de La R"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la cooperación para "
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-4",
+      "Artículo 4. Criterios de la cooperación para el desarro"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades de la cooperación riojana."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-11",
+      "Artículo 11. Modalidades de la cooperación para el desa"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-12",
+      "Artículo 12. Áreas de acción."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-16",
+      "Artículo 16. Educación para el desarrollo y sensibiliza"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title3",
+      "art-19",
+      "Artículo 19. El Gobierno de La Rioja."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title3",
+      "art-21",
+      "Artículo 21. Consejo Regional de Cooperación para el De"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-28",
+      "Artículo 28. Las Organizaciones No Gubernamentales de D"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-30",
+      "Artículo 30. El voluntariado."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Participación para la Iguald"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-19",
+      "Artículo 19. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-48",
+      "Artículo 48. Empleo en el sector público riojano."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-59",
+      "Artículo 59. Cooperación al desarrollo y proyectos de a"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-65",
+      "Artículo 65. Transporte."
     ]
   ],
   "riojano": [
@@ -18817,6 +19117,42 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-109",
       "Artículo 109. Funciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Regional de Función Pública."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisión de Coordinación de Función Públic"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-8",
+      "Artículo 8. Carencia de rentas."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-48",
+      "Artículo 48. Empleo en el sector público riojano."
     ]
   ],
   "rivadedeva": [

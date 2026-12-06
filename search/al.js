@@ -15133,6 +15133,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-87",
       "Artículo 87. Obligaciones de las personas operadoras al"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-19",
+      "Artículo 19. Custodia de las recetas dispensadas y otro"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-61",
+      "Artículo 61. Obligaciones de los ciudadanos en las actu"
     ]
   ],
   "alimenticios": [
@@ -19991,6 +20003,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-156",
       "Artículo 156. Medidas especiales en competiciones o enc"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-83",
+      "Artículo 83. Objeto e inicio del procedimiento de contr"
     ]
   ],
   "aleatorio": [
@@ -20307,6 +20325,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones generales."
     ]
   ],
   "alcanzado": [
@@ -22823,6 +22847,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-39",
       "Artículo 39. Obligaciones de la persona adjudicataria d"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-25",
+      "Artículo 25. Planificación de los recursos humanos. Obj"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-55",
+      "Artículo 55. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-93",
+      "Artículo 93. Concurso."
     ]
   ],
   "altas": [
@@ -30579,6 +30621,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-167",
       "Artículo 167. Tramitación del concurso para la adjudica"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-35",
+      "Artículo 35. Inspección: Procedimiento."
     ]
   ],
   "alertas": [
@@ -31337,6 +31385,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-56",
       "Artículo 56. Sistema de integridad institucional."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-35",
+      "Artículo 35. Servicio de información avanzada sobre el "
     ]
   ],
   "alteren": [
@@ -34549,6 +34603,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Delegación de firma."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-25",
+      "Artículo 25. Adscripción."
     ]
   ],
   "alegar": [
@@ -38073,6 +38139,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-16",
       "Artículo 16. Obligaciones generales de las personas ope"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-63",
+      "Artículo 63. Citaciones."
     ]
   ],
   "almacenaran": [
@@ -46065,6 +46137,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-42",
       "Artículo 42. Derechos preexistentes e indemnizaciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title4",
+      "art-115",
+      "Artículo 115. Actividades potencialmente contaminantes "
     ]
   ],
   "alcaldesa": [
@@ -46799,6 +46877,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-87",
       "Artículo 87. Comisión de Gobiernos Locales de Euskadi. "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title8",
+      "art-142",
+      "Artículo 142. Comisión Interinstitucional para la Inclu"
     ]
   ],
   "alcalde": [
@@ -49031,6 +49115,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-90",
       "Artículo 90. Transformación en cooperativas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-110",
+      "Artículo 110. Servicio activo."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alterado": [
@@ -49801,6 +49897,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-44",
       "Artículo 44. Acreditación de la recuperación de suelos "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-99",
+      "Artículo 99. Remoción y cese en los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-10",
+      "Artículo 10. Mandato."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-31",
+      "Artículo 31. Fianzas y seguros de responsabilidad civil"
     ]
   ],
   "alentara": [
@@ -50105,6 +50225,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-104",
       "Artículo 104. Auditorías y clases."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-71",
+      "Artículo 71. Obras de dragado."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-38",
+      "Artículo 38. Contenido de los planes."
     ]
   ],
   "alineados": [
@@ -54137,6 +54269,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-49",
       "Artículo 49. Condiciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-16",
+      "Artículo 16. Reserva de viviendas para personas con dis"
     ]
   ],
   "alzado": [
@@ -55789,6 +55933,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Investigación de la titularidad."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-30",
+      "Artículo 30. Inversión de la carga de la prueba."
     ]
   ],
   "alzara": [
@@ -58525,6 +58675,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-23",
       "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-33",
+      "Artículo 33. Plataforma de Publicidad Patrimonial de la"
     ]
   ],
   "alojarlos": [
@@ -58715,6 +58871,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "articulo-51-concepto-y-ambito-de-aplicacion",
       "Artículo. 51. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-6",
+      "Artículo 6. Bienes y derechos de dominio público o dema"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "alojados": [
@@ -58981,6 +59149,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-43",
       "Artículo 43. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-43",
+      "Artículo 43. Ocupación de espacios en edificios destina"
     ]
   ],
   "aland": [
@@ -61979,6 +62153,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-76",
       "Artículo 76. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-54",
+      "Artículo 54. Exenciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-55",
+      "Artículo 55. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "alcohol": [
@@ -65907,6 +66111,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-104",
       "Artículo 104. Exenciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-37",
+      "Artículo 37. Igualdad en el deporte."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58",
+      "Artículo 58. Elaboración y aprobación de los Programas "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-101",
+      "Artículo 101. Planes y programas de mejora de la calida"
     ]
   ],
   "aliviar": [
@@ -66077,6 +66299,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-35",
       "Artículo 35. Derechos del enfermo afectado por un proce"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alcantarillados": [
@@ -72087,6 +72315,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas en materia de vivienda."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-53",
+      "Artículo 53. Requisitos de acceso."
     ]
   ],
   "alegasen": [
@@ -73943,6 +74177,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-74",
       "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial."
     ]
   ],
   "alcaldes": [
@@ -74713,6 +74953,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-103",
       "Artículo 103. Mancomunidades de municipios pertenecient"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "alterados": [
@@ -75051,6 +75297,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-64",
       "Artículo 64. Obligación de reponer."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title4",
+      "art-116",
+      "Artículo 116. Suelos contaminados."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title4",
+      "art-117",
+      "Artículo 117. Obligación de reparar los daños."
     ]
   ],
   "alcaldias": [
@@ -76185,6 +76449,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-81",
       "Artículo 81. Consultas sectoriales o de ámbito territor"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title2",
+      "art-8",
+      "Artículo 8. Personal eventual."
     ]
   ],
   "aldea": [
@@ -78081,6 +78351,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-12",
       "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-51",
+      "Artículo 51. Definición."
     ]
   ],
   "alzar": [
@@ -78453,6 +78729,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-40",
       "Art. 40."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-73",
+      "Artículo 73. El allanamiento."
     ]
   ],
   "altamente": [
@@ -78881,6 +79163,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-47",
       "Artículo 47. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento de designación del personal "
     ]
   ],
   "alquilen": [
@@ -80759,6 +81047,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho al alivio del dolor y del sufrimie"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "almacenada": [
@@ -81753,6 +82047,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-18",
       "Artículo 18. Oficina de prevención de residuos e impuls"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
     ]
   ],
   "alveo": [
@@ -82705,6 +83023,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-37",
       "Artículo 37. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
     ]
   ],
   "almagro": [
@@ -83547,6 +83871,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-19",
       "Artículo 19. Fomento de la obtención de beneficios soci"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-28",
+      "Artículo 28. Información en materia de vivienda."
     ]
   ],
   "alzadas": [
@@ -84421,6 +84751,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-71",
       "Artículo 71. Áreas especiales de acogida para autocarav"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares públicos o de "
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-15",
+      "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "aljibes": [
@@ -84471,6 +84831,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "alcantarillas": [
@@ -84729,6 +85095,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-104",
       "Artículo 104. Financiación."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "almacenarse": [
@@ -85847,6 +86219,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-173",
       "Artículo 173. Prerrogativas."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-73",
+      "Artículo 73. El allanamiento."
     ]
   ],
   "allanadas": [
@@ -86879,6 +87257,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-18",
       "Artículo 18. Objetos de arte, antigüedades, joyas, piel"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "alienables": [
@@ -86893,6 +87277,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-6",
       "Artículo 6. Procedimiento de enajenación."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1986, de 5 de mayo, del Patrimonio de"
     ]
   ],
   "alimenticia": [
@@ -86967,6 +87357,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-58",
+      "Artículo 58. Igualdad en las políticas de inclusión soc"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-56",
+      "Artículo 56. Inclusión social."
     ]
   ],
   "allanase": [
@@ -87239,6 +87641,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "alimentaciones": [
@@ -87457,6 +87865,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-39",
       "Artículo 39. Tarifas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
     ]
   ],
   "alquitran": [
@@ -88469,6 +88883,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-20-bis",
       "Artículo 20 bis. Redes primarias de fajas de gestión de"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "alimentarias": [
@@ -90643,6 +91063,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title9",
       "art-231",
       "Artículo 231. Responsabilidades."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
     ]
   ],
   "aleatoria": [
@@ -91743,6 +92169,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-28",
       "Artículo 28. Acoso escolar."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-14",
+      "Artículo 14. Detección y atención a la violencia de gén"
     ]
   ],
   "alumnas": [
@@ -94043,6 +94475,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "alfabetico": [
@@ -94339,6 +94777,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-25",
       "Artículo 25. Homologaciones, inscripciones y modificaci"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "albacea": [
@@ -95073,6 +95517,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-10",
+      "Artículo 10. Adscripción de empresas públicas sanitaria"
     ]
   ],
   "almadraba": [
@@ -95123,6 +95573,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "algoritmo": [
@@ -95207,6 +95663,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-36",
       "Artículo 36. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de elaboración."
     ]
   ],
   "alojara": [
@@ -96593,6 +97055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "albufeira": [
@@ -96795,6 +97263,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Informes de situación del suelo."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-175",
+      "Artículo 175. Régimen jurídico del importe de los perju"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title8",
+      "art-112",
+      "Artículo 112. Régimen de los perjuicios causados."
     ]
   ],
   "alienacion": [
@@ -96881,6 +97361,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones de acceso a locales y portal"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "allegado": [
@@ -97973,6 +98459,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
     ]
   ],
   "aluden": [
@@ -98101,6 +98593,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-421-21",
       "Artículo 421-21. Memorias testamentarias."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-37",
+      "Artículo 37. Derechos de las asociaciones de consumidor"
     ]
   ],
   "aladas": [
@@ -98641,6 +99139,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-1",
       "Artículo 1. Concepto."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "alzadamente": [
@@ -99465,6 +99969,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-108",
       "Artículo 108. Los bienes inmuebles del patrimonio etnol"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "aludan": [
@@ -99991,6 +100501,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-77",
       "Artículo 77. Medidas de seguridad y defensa de los mont"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "alba": [
@@ -100703,6 +101219,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-21",
       "Artículo 21. Requisitos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
     ]
   ],
   "alcoholemia": [
@@ -102719,6 +103241,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "alhucemas": [
@@ -104313,6 +104841,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-50",
       "Artículo 50. Inteligencia artificial aplicada a la simp"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-86",
+      "Artículo 86. Utilización de sistemas de inteligencia ar"
     ]
   ],
   "alentaran": [
@@ -105217,6 +105751,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-33",
       "Artículo 33. Incumplimiento de la obligación de elimina"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-116",
+      "Artículo 116. Persona o entidad beneficiaria."
     ]
   ],
   "alternan": [
@@ -105967,6 +106507,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-95",
       "Artículo 95. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-90",
+      "Artículo 90. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-100",
+      "Artículo 100. Procedimiento."
     ]
   ],
   "alterarla": [
@@ -106363,6 +106915,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-18",
       "Artículo 18. Características jurídicas de los montes pa"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-2",
+      "Artículo 2. Ley 4/1986, de 5 de mayo, del Patrimonio de"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-112",
+      "Artículo 112. Reglas generales para las enajenaciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-127",
+      "Artículo 127. Oferta pública permanente."
     ]
   ],
   "alertar": [
@@ -106485,6 +107055,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-9",
       "Artículo 9. Detección de las situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "algebraica": [
@@ -109751,6 +110327,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-35",
       "Artículo 35. Consecuencias del incumplimiento del princ"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-25",
+      "Artículo 25. Recursos turísticos."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-56",
+      "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "alumbrada": [
@@ -110093,6 +110687,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title25",
       "art-747",
       "Artículo 747."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "alhajar": [
@@ -110163,6 +110763,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title18",
       "art-451",
       "Artículo 451."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "albardilla": [
@@ -110467,6 +111073,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-70",
       "Artículo 70. Ejercicio de acciones."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-23",
+      "Artículo 23. Atribuciones."
     ]
   ],
   "alquila": [
@@ -110881,6 +111493,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-75",
+      "Artículo 75. Medidas para garantizar el cobro de los in"
     ]
   ],
   "alholva": [
@@ -112399,6 +113017,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-160",
       "Artículo 160. Régimen jurídico de cada situación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-125",
+      "Artículo 125. Reutilización interna."
     ]
   ],
   "aluviales": [
@@ -112613,6 +113237,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-30",
       "Artículo 30. Estancia en habitación de uso individual e"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-26",
+      "Artículo 26. Estancia en habitación individual para per"
     ]
   ],
   "albaricoques": [
@@ -114655,6 +115285,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-103",
       "Artículo 103. Mancomunidades de municipios pertenecient"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "altipuertos": [
@@ -115581,6 +116217,46 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes de modernización, mejora e increment"
+    ]
+  ],
+  "alargue": [
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-123",
+      "Artículo 123. Principios e instrumentos de economía cir"
+    ]
+  ],
+  "alos": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-91",
+      "Artículo 91. Medidas de carácter no sancionador."
+    ]
+  ],
+  "aligere": [
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ]
+  ],
+  "alodio": [
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "alienen": [
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ]
 };

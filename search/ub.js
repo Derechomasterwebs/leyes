@@ -4209,6 +4209,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-155",
       "Artículo 155. Cooperativas mixtas."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title3",
+      "art-10",
+      "Artículo 10. Construcción de nuevas instalaciones de te"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-10",
+      "Artículo 10. Fraccionamiento y ampliación de proyectos "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-71",
+      "Artículo 71. Declaración de impacto ambiental."
     ]
   ],
   "ubicaciones": [
@@ -6261,6 +6279,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-8",
       "Artículo 8. Informes de situación del suelo."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificación de la instalación."
     ]
   ],
   "ubicada": [
@@ -8581,6 +8605,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title6",
       "art-79",
       "Artículo 79. Principios generales."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
     ]
   ],
   "ubicar": [
@@ -9015,6 +9045,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-4",
       "Artículo 4. Otorgamiento de autorizaciones administrati"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-49",
+      "Artículo 49. Ámbito de aplicación de la evaluación ambi"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-83",
+      "Artículo 83. Informe de impacto ambiental abreviado."
     ]
   ],
   "ubicara": [
@@ -9209,6 +9251,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-34",
       "Artículo 34. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
     ]
   ],
   "ubicuidad": [
@@ -9391,6 +9439,14 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios para el desarrollo del Plan Gene"
+    ]
+  ],
+  "ubicase": [
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-100",
+      "Artículo 100. Procedimiento."
     ]
   ]
 };

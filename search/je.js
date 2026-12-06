@@ -6825,6 +6825,30 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-68",
       "Artículo 68. Determinación del alcance de las evaluacio"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-92",
+      "Artículo 92. La comprobación material del gasto."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-51",
+      "Artículo 51. Inspectores de Turismo."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-52",
+      "Artículo 52. Visitas de inspección."
     ]
   ],
   "jefa": [
@@ -7927,6 +7951,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-80",
       "Artículo 80. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-27",
+      "Artículo 27. El puesto de trabajo."
     ]
   ],
   "jerez": [
@@ -8297,6 +8327,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title15",
       "art-23-11",
       "Artículo 23. Sistema Marina Alta."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title1",
+      "art-1",
+      "Artículo 1. De los créditos iniciales."
     ]
   ],
   "jerarquias": [

@@ -6609,6 +6609,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-135",
       "Artículo 135. Cooperativas de fomento empresarial."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la asistencia personalizada, con"
     ]
   ],
   "tutorizado": [
@@ -7297,6 +7309,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-17",
       "Artículo 17. Políticas públicas de igualdad y no discri"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tutora": [
@@ -7851,6 +7869,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-36",
       "Artículo 36. Funcionamiento."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "tutor": [
@@ -16977,6 +17001,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-37",
       "Artículo 37. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-142",
+      "Artículo 142. Graduación de las sanciones."
     ]
   ],
   "turistico": [
@@ -18555,6 +18609,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-39",
       "Artículo 39. Delimitación de la zona de servidumbre."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "turisticas": [
@@ -22923,6 +22983,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "turba": [
@@ -23611,6 +23677,72 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-42",
       "Artículo 42. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-13",
+      "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-14",
+      "Artículo 14. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-15",
+      "Artículo 15. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-19",
+      "Artículo 19. Reglamento de régimen interior y código de"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-24",
+      "Artículo 24. Juntas electorales: constitución y composi"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos de gobierno en funciones."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title5",
+      "art-30",
+      "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title6",
+      "art-34",
+      "Artículo 34. Tutela."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title6",
+      "art-35",
+      "Artículo 35. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title6",
+      "art-37",
+      "Artículo 37. Suspensión y disolución de los órganos de "
     ]
   ],
   "tutelantes": [
@@ -24115,6 +24247,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-13",
       "Artículo 13. Directrices en planes y proyectos educativ"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículo educativo."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
     ]
   ],
   "tutoras": [
@@ -24609,6 +24753,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-33",
       "Artículo 33. Acceso de las madres y padres o de las tut"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos generales para ser titular."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "turbinacion": [
@@ -25865,6 +26021,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-99",
       "Artículo 99. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-27",
+      "Artículo 27. Actuación administrativa."
     ]
   ],
   "tundido": [
@@ -26483,6 +26651,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-11",
       "Artículo 11. Destino turístico."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "turia": [
@@ -26989,6 +27163,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "tutoriales": [
@@ -27863,6 +28043,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "tutti": [

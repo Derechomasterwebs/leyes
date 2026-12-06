@@ -3235,6 +3235,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-10",
       "Artículo 10. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-122",
+      "Artículo 122. Coste de la actividad subvencionada."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen concertado."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "aislada": [
@@ -6483,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ],
   "aida": [
@@ -7279,6 +7303,14 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "aindemnizacion": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-31",
+      "Artículo 31."
     ]
   ]
 };

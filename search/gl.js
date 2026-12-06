@@ -523,6 +523,24 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-32",
       "Artículo 32. Libramiento de los créditos correspondient"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-63",
+      "Artículo 63. Determinación de las cuantías y de los inc"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-quater",
+      "Artículo 58 quater. Transferencias a entidades particip"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes especiales de ordenación de los pue"
     ]
   ],
   "globales": [
@@ -2587,6 +2605,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-19",
       "Artículo 19. Atención primaria."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes especiales de ordenación de los pue"
     ]
   ],
   "glp": [
@@ -4057,6 +4081,14 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "glorias": [
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

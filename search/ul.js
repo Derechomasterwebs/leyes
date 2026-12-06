@@ -4767,6 +4767,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-47",
       "Artículo 47. Compromisos de gasto de carácter pluri­anu"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-40-bis",
+      "Artículo 40 bis. Gastos de tramitación anticipada."
     ]
   ],
   "ulteriores": [
@@ -6021,6 +6027,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-6",
       "Artículo 6. De las bases reguladoras."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-62",
+      "Artículo 62. Información sobre valores."
     ]
   ],
   "ultimacion": [
@@ -7489,6 +7501,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title3",
       "art-44",
       "Artículo 44. Devolución del expediente al instructor."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ultraactividad": [
@@ -7885,6 +7903,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "ultimandose": [
@@ -7977,6 +8001,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-72",
       "Artículo 72. Tecnologías de la información y la comunic"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ultraligeros": [

@@ -406,5 +406,13 @@ window.BOE_SEARCH_SHARDS["lr"] = {
       "art-49",
       "Artículo 49. Procedimiento sancionador."
     ]
+  ],
+  "lrbrl": [
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-12",
+      "Artículo 12. Administraciones competentes."
+    ]
   ]
 };

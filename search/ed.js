@@ -3049,6 +3049,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-36",
       "Artículo 36. Representación."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-74",
+      "Artículo 74. Gestión censal de la tasa."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-75",
+      "Artículo 75. Gestión y recaudación de tasas por máquina"
     ]
   ],
   "editar": [
@@ -3201,6 +3213,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "educacion": [
@@ -10805,6 +10823,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-65",
       "Artículo 65. Derechos de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "edificar": [
@@ -13325,6 +13349,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-194",
       "Artículo 194. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-16",
+      "Artículo 16. Enajenación de bienes."
     ]
   ],
   "editores": [
@@ -17179,6 +17209,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-31",
       "Artículo 31. Tasa por servicio de reprografía de docume"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-12",
+      "Artículo 12. Currículo educativo."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "editara": [
@@ -18043,6 +18091,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-19",
       "Artículo 19. Sustitución de usos terciarios."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones urbanísticas aplicables."
     ]
   ],
   "editando": [
@@ -19505,6 +19559,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-13",
       "Artículo 13. De la participación."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-33",
+      "Artículo 33. Objetivos de la formación y la educación."
     ]
   ],
   "ede": [
@@ -21571,6 +21631,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-94",
+      "Artículo 94. Adquisición de edificios en construcción."
     ]
   ],
   "edifico": [
@@ -21815,6 +21881,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-48",
+      "Artículo 48. Funciones de las oficinas de información a"
     ]
   ],
   "edu": [
@@ -22341,6 +22413,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-6",
       "Artículo 6. De la renovación urbana."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "edafologia": [
@@ -23273,6 +23351,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "edic": [
@@ -23303,6 +23387,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "edi": [
@@ -23587,6 +23677,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-11",
+      "Artículo 11. Prevención en el ámbito educativo."
     ]
   ],
   "edulcorado": [
@@ -24123,6 +24225,22 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ]
+  ],
+  "educado": [
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
+    ]
+  ],
+  "edio": [
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ]
 };

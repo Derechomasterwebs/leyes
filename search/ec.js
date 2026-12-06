@@ -8315,6 +8315,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-19",
       "Artículo 19. Garantía y prestación de las competencias "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title7",
+      "art-136",
+      "Artículo 136. Competencias del Gobierno Vasco."
     ]
   ],
   "eco": [
@@ -8599,6 +8605,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-151",
       "Artículo 151. Contenido del control financiero perma­ne"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "ecologicas": [
@@ -9279,6 +9291,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-21",
       "Artículo 21. Contenido urbanístico legal de la propieda"
+    ],
+    [
+      "BOE-A-2003-10292",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "ecologicos": [
@@ -10275,6 +10293,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-56",
       "Artículo 56. Programas y acciones de protección del med"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-93",
+      "Artículo 93. Mantenimiento y mejora de la calidad atmos"
     ]
   ],
   "eclesiasticas": [
@@ -12309,6 +12333,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-33",
+      "Art. 33."
     ]
   ],
   "ecosistemicos": [
@@ -14703,6 +14733,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-67",
       "Artículo 67. Uso público."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title1",
+      "art-3",
+      "Artículo 3. Empresas turísticas."
     ]
   ],
   "ecirpfm": [
@@ -15811,6 +15847,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Educación sobre cambio climático y transic"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "echa": [
@@ -17109,6 +17157,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title6",
       "art-71",
       "Artículo 71. Promoción de sistemas de gestión ambiental"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title6",
+      "art-122",
+      "Artículo 122. Sistema comunitario de gestión y auditorí"
     ]
   ],
   "ecoeficiencia": [

@@ -1883,6 +1883,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title12",
       "art-231",
       "Artículo 231. Tasa T-6. Servicios de elevación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "bonificaciones": [
@@ -3525,6 +3537,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-59",
       "Artículo 59. Tasa por suministro de crotales."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-4",
+      "Artículo 4. Embarque, transporte y desembarque."
     ]
   ],
   "bonos": [
@@ -5293,6 +5311,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title10",
       "art-86",
       "Artículo 86. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-21",
+      "Artículo 21. Documentación en la entrega de viviendas."
     ]
   ],
   "bolsa": [
@@ -9921,6 +9945,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title3",
+      "art-56",
+      "Artículo 56. Normas sobre administración del patrimonio"
     ]
   ],
   "botanica": [
@@ -11633,6 +11663,48 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-57",
       "Artículo 57. Procedimiento de modificación no sustancia"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-39",
+      "Artículo 39. Trámites y plazos de la evaluación ambient"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-40",
+      "Artículo 40. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-41",
+      "Artículo 41. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-50",
+      "Artículo 50. Solicitud de inicio de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-51",
+      "Artículo 51. Consultas a las Administraciones Públicas "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-54",
+      "Artículo 54. Determinación de la necesidad de evaluació"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-58",
+      "Artículo 58. Planes Generales Municipales."
     ]
   ],
   "bonificara": [
@@ -11761,6 +11833,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Bonificación de la tasa fiscal sobre los ju"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "bombeo": [
@@ -12733,6 +12811,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-62",
       "Artículo 62. Incompatibilidades profesionales."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos de atención farmacéutica."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos básicos y procedimientos de aut"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title6",
+      "art-70",
+      "Artículo 70. Incompatibilidades de los farmacéuticos."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-75",
+      "Artículo 75. Infracciones graves."
     ]
   ],
   "bocas": [
@@ -13355,6 +13457,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación del Decreto Legislativo 1/2004"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "bomberos": [
@@ -14805,6 +14913,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-111",
       "Artículo 111. Actividades prohibidas e incompatibles."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "bombas": [
@@ -15441,6 +15567,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "boca": [
@@ -15665,6 +15797,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "bombeos": [
@@ -15825,6 +15963,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-6",
       "Artículo 6. Descripción de la condecoración correspondi"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "bocamangas": [
@@ -17697,6 +17841,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "bomba": [
@@ -18889,6 +19039,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-29",
       "Artículo 29. Juegos de loterías y boletos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-15",
+      "Artículo 15. Loterías."
     ]
   ],
   "boletos": [
@@ -19053,6 +19209,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-15",
+      "Artículo 15. Loterías."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "bocadillos": [
@@ -19769,6 +19955,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto de barco clásico, de época o tradi"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "botes": [
@@ -20459,6 +20657,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-59",
       "Artículo 59. Botiquines de urgencia de medicamentos vet"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos básicos y procedimientos de aut"
     ]
   ],
   "borrado": [
@@ -20557,6 +20767,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-132-2",
       "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-128",
+      "Artículo 128. Adjudicación directa de equipos electróni"
     ]
   ],
   "bovinas": [
@@ -21683,6 +21899,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-49",
       "Artículo 49. Garantías financieras."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "bombon": [
@@ -22077,6 +22305,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "borgona": [
@@ -22677,6 +22911,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-128",
       "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "bocanas": [
@@ -23049,6 +23289,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "bocaminas": [
@@ -23119,6 +23365,14 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-49",
       "Artículo 49. Concepto."
+    ]
+  ],
+  "bonificandose": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ]
 };

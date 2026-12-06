@@ -1197,6 +1197,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title3",
       "art-24",
       "Artículo 24. Cesión y uso de viviendas desocupadas."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-8",
+      "Artículo 8. Carencia de rentas."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title4",
+      "art-12",
+      "Artículo 12. Cuantía básica de la renta y complementos."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title4",
+      "art-14",
+      "Artículo 14. Cuantía máxima y mínima de la prestación."
     ]
   ],
   "ipeem": [

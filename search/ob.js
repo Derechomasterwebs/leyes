@@ -17793,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-168",
+      "Artículo 168. Ejecución forzosa."
     ]
   ],
   "obstaculizar": [
@@ -20753,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "obtendra": [
@@ -28787,6 +28799,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-186",
       "Artículo 186. Obtención del suelo y derechos destinados"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-8",
+      "Artículo 8. Dotación del Fondo en los ejercicios poster"
     ]
   ],
   "obran": [
@@ -32651,6 +32669,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-104",
       "Artículo 104. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-145",
+      "Artículo 145. Reparos."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de inspección."
     ]
   ],
   "obrantes": [
@@ -36639,6 +36669,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-21",
       "Artículo 21. Resolución."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-72",
+      "Artículo 72. Escrituras de cancelación hipotecaria."
     ]
   ],
   "objetividad": [
@@ -42857,6 +42899,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-44",
       "Artículo 44. Deberes y responsabilidades ciudadanas de "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title5",
+      "art-26",
+      "Artículo 26. Actas de la inspección del juego."
     ]
   ],
   "obsta": [
@@ -43093,6 +43147,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-23",
       "Artículo 23. Organización en consejerías."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "objetiva": [
@@ -45517,6 +45577,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-69",
       "Artículo 69. Finalidad de la participación ciudadana y "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-56",
+      "Artículo 56. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-28",
+      "Artículo 28. Decisiones del Consejo de Gobierno."
     ]
   ],
   "observado": [
@@ -50259,6 +50331,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-89",
       "Artículo 89. Condiciones."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-25",
+      "Artículo 25. La Dirección."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-28",
+      "Artículo 28. Cese de la Dirección."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-9",
+      "Artículo 9. Acceso a los espacios y terrenos afectados "
     ]
   ],
   "obtenerla": [
@@ -51079,6 +51169,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-117",
+      "Artículo 117. Reingreso al servicio activo."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-37",
+      "Artículo 37. Farmacéuticos adjudicatarios titulares de "
     ]
   ],
   "obtiene": [
@@ -53047,6 +53149,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-75",
       "Artículo 75. Vigilancia de la actividad cinegética."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de Lanbide-Ser"
     ]
   ],
   "obli": [
@@ -53843,6 +53951,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-12",
       "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124-bis",
+      "Artículo 124 bis. Comprobación de la adecuada justifica"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-29",
+      "Artículo 29. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
     ]
   ],
   "observen": [
@@ -57913,6 +58039,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-15",
       "Artículo 15. Registro general de subvenciones de la Com"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-52",
+      "Artículo 52. Tipificación de las infracciones graves."
     ]
   ],
   "obrase": [
@@ -57975,6 +58125,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Vigencia."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
     ]
   ],
   "obligase": [
@@ -58845,6 +59001,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-24",
       "Artículo 24. Registro de Empresas y Actividades Turísti"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title4",
+      "art-116",
+      "Artículo 116. Suelos contaminados."
     ]
   ],
   "obstaculizada": [
@@ -60535,6 +60697,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-34",
       "Artículo 34. Informes técnicos turísticos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-165",
+      "Artículo 165. Auditoría operativa."
     ]
   ],
   "obliterados": [
@@ -61231,6 +61405,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-73",
+      "Artículo 73. Tipos de medidas cautelares."
     ]
   ],
   "obstaculicen": [
@@ -61491,6 +61671,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-56",
       "Artículo 56. Retirada de objetos o elementos abandonado"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-29",
+      "Artículo 29. Infracciones graves."
     ]
   ],
   "obtuvo": [
@@ -61835,6 +62021,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-97",
+      "Artículo 97. Cobertura presupuestaria de los gastos der"
     ]
   ],
   "obteniendo": [
@@ -62615,6 +62807,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-123",
+      "Artículo 123. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-20",
+      "Artículo 20. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "obtuviere": [
@@ -63581,6 +63797,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-52",
+      "Artículo 52. Programa de valoración de competencias."
     ]
   ],
   "obesidad": [
@@ -63903,6 +64125,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-42",
       "Artículo 42. Las personas administradoras. Naturaleza y"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "observa": [
@@ -66445,6 +66679,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-93",
       "Artículo 93. Ejercicio de la actividad de inspección am"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "objetivadas": [
@@ -67419,6 +67659,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-217",
       "Artículo 217. Función inspectora. El deber de colaborac"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-95",
+      "Artículo 95. Competencia para la autorización y formali"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-108",
+      "Artículo 108. Formalización de los avales."
     ]
   ],
   "obtendria": [
@@ -68113,6 +68365,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-13",
       "Artículo 13. Ámbito de aplicación de la evaluación de i"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-9",
+      "Artículo 9. Ámbito de aplicación de la evaluación ambie"
     ]
   ],
   "obligarle": [
@@ -68263,6 +68521,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-129",
       "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "obstruir": [
@@ -68697,6 +68961,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-102",
       "Artículo 102. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-133",
+      "Artículo 133. Infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-135",
+      "Artículo 135. Infracciones."
     ]
   ],
   "observadora": [
@@ -70239,6 +70527,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-173",
       "Artículo 173. Autorizaciones en operaciones financieras"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-100",
+      "Artículo 100. Otras operaciones relativas a la deuda."
     ]
   ],
   "observandose": [
@@ -70565,6 +70859,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-42",
       "Artículo 42. Inspección."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-24",
+      "Artículo 24. Permuta de bienes."
     ]
   ],
   "obtenerlo": [
@@ -70819,6 +71119,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-45",
       "Artículo 45. Gestión anticipada de la rehabilitación de"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento."
     ]
   ],
   "obligacionista": [
@@ -72023,6 +72329,48 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-122",
+      "Artículo 122. Bienes muebles obsoletos, deteriorados, e"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-123",
+      "Artículo 123. Principios e instrumentos de economía cir"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-124",
+      "Artículo 124. Valoración económica."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-125",
+      "Artículo 125. Reutilización interna."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-126",
+      "Artículo 126. Restablecimiento del rendimiento o funcio"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-127",
+      "Artículo 127. Oferta pública permanente."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-129",
+      "Artículo 129. Cesión gratuita de la titularidad."
     ]
   ],
   "obvio": [
@@ -72347,6 +72695,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-74",
       "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-84",
+      "Artículo 84. Deberes."
     ]
   ],
   "obstruyan": [
@@ -72457,6 +72811,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-23",
+      "Artículo 23. Derechos de las personas titulares de la t"
     ]
   ],
   "obligadamente": [
@@ -74123,6 +74483,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-22",
       "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la adecuación de medida"
     ]
   ],
   "obte": [
@@ -74217,6 +74589,14 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-94-bis",
       "Artículo 94 bis. Procedimiento abreviado para los proye"
+    ]
+  ],
+  "obstruirlas": [
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
     ]
   ]
 };

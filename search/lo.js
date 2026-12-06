@@ -2917,6 +2917,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-47",
       "Artículo 47. Régimen específico de las intervenciones e"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad de inspección."
     ]
   ],
   "localizada": [
@@ -5133,6 +5139,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-17",
       "Artículo 17. Órganos competentes."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "lomo": [
@@ -8059,6 +8071,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-27",
       "Artículo 27. Sistema de certificación de la sostenibili"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-19",
+      "Artículo 19. Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de las entidades integrantes "
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-56",
+      "Artículo 56. Autorización simplificada."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-67",
+      "Artículo 67. Uso esporádico de bienes y derechos patrim"
     ]
   ],
   "localizara": [
@@ -8321,6 +8357,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Planes directores de un destino turístico."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "logicos": [
@@ -9821,6 +9863,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-97",
       "Artículo 97. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-10",
+      "Artículo 10. Prescripción de las sanciones."
     ]
   ],
   "lograrlos": [
@@ -9913,6 +9961,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-56",
       "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-168-bis",
+      "Artículo 168 bis. Supervisión continua."
     ]
   ],
   "logro": [
@@ -11297,6 +11351,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-156-7",
       "Artículo 156 noveno. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "localizarse": [
@@ -11853,6 +11913,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-17",
       "Artículo 17. Competencias propias de los municipios."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title1",
+      "art-4",
+      "Artículo 4. Funciones."
     ]
   ],
   "localizados": [
@@ -12317,6 +12395,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-61",
       "Artículo 61. Patrimonio Arqueológico."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
     ]
   ],
   "localizadas": [
@@ -12765,6 +12849,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Art. 2."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "lograrse": [
@@ -12959,6 +13049,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-142",
       "Artículo 142. Actuaciones de las administraciones de la"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-10",
+      "Artículo 10. Procedimiento de adquisición."
     ]
   ],
   "logisticas": [
@@ -13351,6 +13447,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-16",
+      "Artículo 16. Usos en el dominio público portuario."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "logren": [
@@ -13961,6 +14075,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-29",
       "Artículo 29. Juegos de loterías y boletos."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-15",
+      "Artículo 15. Loterías."
     ]
   ],
   "logopedas": [
@@ -15309,6 +15441,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-218",
       "Artículo 218. Servicios de inspección."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-4",
+      "Artículo 4. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-6",
+      "Artículo 6. Preservación de las fosas."
     ]
   ],
   "lograre": [
@@ -16157,6 +16301,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. De la actividad y la práctica escénica del "
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "locomocion": [
@@ -17611,6 +17761,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-162",
       "Artículo 162. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-137",
+      "Artículo 137. Solución extrajudicial de conflictos cole"
     ]
   ],
   "lograse": [
@@ -17655,6 +17811,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-222",
       "Artículo 222. Procedimiento de investigación."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos de gobierno en funciones."
     ]
   ],
   "localice": [
@@ -17999,6 +18161,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-8",
       "Artículo 8. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-13",
+      "Artículo 13. Ejecución de obras."
     ]
   ],
   "losas": [
@@ -18517,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas de investigación e innovación tecn"
+    ],
+    [
+      "BOE-A-2013-355",
+      "title5",
+      "art-18",
+      "Artículo 18. Lodos de estaciones depuradoras de aguas r"
     ]
   ],
   "logran": [
@@ -18725,6 +18899,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-31",
       "Artículo 31. Ordenación urbanística de las villas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
     ]
   ],
   "lo3": [
@@ -19497,6 +19677,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-131",
       "Artículo 131. Contenido y desarrollo de la actividad ad"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "logo": [
@@ -20241,6 +20427,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "logrono": [
@@ -21057,6 +21261,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-43",
       "Artículo 43. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "locucion": [
@@ -23245,6 +23455,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-18",
       "Artículo 18. Subcontratación de actividades."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-33",
+      "Artículo 33. Concepto de infracción."
     ]
   ],
   "longrinas": [
@@ -23771,6 +23987,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-33",
       "Artículo 33. Tramitación."
+    ]
+  ],
+  "losconsignatarios": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
+    ]
+  ],
+  "losprocedimientos": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-94",
+      "Artículo 94. Ejecución forzosa. Multas coercitivas."
+    ]
+  ],
+  "locals": [
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisión para la Igualdad de Género."
     ]
   ]
 };

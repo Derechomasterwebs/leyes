@@ -2351,6 +2351,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-49",
       "Artículo 49. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-55",
+      "Artículo 55. Reglas generales."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "uniformes": [
@@ -2965,6 +2977,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-33",
+      "Artículo 33. Planes de salud."
     ]
   ],
   "unicamente": [
@@ -14795,6 +14813,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Artículo 30. Supuestos especiales de responsabilidad so"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title5",
+      "art-33",
+      "Artículo 33. Contabilidad."
     ]
   ],
   "unilateral": [
@@ -15845,6 +15869,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-99",
       "Artículo 99. Concepto y cálculo."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-16",
+      "Artículo 16. Compensación de deudas."
     ]
   ],
   "unanime": [
@@ -21607,6 +21637,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Pluralidad y universalidad culturales."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del Sistema Vasco de Garantía de"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -22323,6 +22365,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-19",
+      "Artículo 19. Consejo Regional de Función Pública."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-45",
+      "Artículo 45. Fomento de los estudios turísticos."
     ]
   ],
   "unitario": [
@@ -23541,6 +23595,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Acreditación de la instalación de los equip"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "unicos": [
@@ -25899,6 +25959,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-102",
+      "Artículo 102. Cambio de puesto de trabajo por incapacid"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-32",
+      "Artículo 32. Inspección: Competencia."
     ]
   ],
   "unido": [
@@ -26567,6 +26645,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-50",
       "Artículo 50. Clases de áreas de rehabilitación integral"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-2",
+      "Artículo 2. Titularidad del derecho."
     ]
   ],
   "unipersonales": [
@@ -29191,6 +29281,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-118",
       "Artículo 118. Cuota."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-131",
+      "Artículo 131. Política de los edificios administrativos"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-136",
+      "Artículo 136. Órgano responsable de la gestión y admini"
     ]
   ],
   "univoca": [
@@ -29277,6 +29379,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-91",
+      "Artículo 91. Fines y principios de actuación."
     ]
   ],
   "undecimo": [
@@ -29693,6 +29801,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-60-9",
       "Artículo 60 undécimo. Exenciones."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-10",
+      "Artículo 10. Infracciones y sanciones."
     ]
   ],
   "unifamiliares": [
@@ -30187,6 +30301,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-12",
+      "Artículo 12. Accesibilidad en las edificaciones de nuev"
     ]
   ],
   "unir": [
@@ -31313,6 +31433,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-69",
       "Artículo 69. Impulso de servicios digitales a empresas "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-69",
+      "Artículo 69. Derecho a la protección efectiva."
     ]
   ],
   "unit": [
@@ -32591,6 +32717,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-119",
       "Artículo 119. Naturaleza del procedimiento de apremio."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "uniran": [
@@ -33863,6 +34007,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-16",
+      "Artículo 16. Disposiciones generales aplicables a las p"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-35",
+      "Artículo 35. Persona denunciante."
     ]
   ],
   "unicas": [
@@ -35127,6 +35283,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-48",
       "Artículo 48. Eficacia de los proyectos de interés auton"
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title3",
+      "art-19",
+      "Art. 19."
     ]
   ],
   "unira": [
@@ -35717,6 +35879,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-102",
       "Artículo 102. Omisiones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-106",
+      "Artículo 106. Documentación anexa a la Cuenta General."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-62",
+      "Artículo 62. Información sobre valores."
     ]
   ],
   "unidos": [
@@ -36379,6 +36553,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de la extinción."
     ]
   ],
   "unificadas": [
@@ -36801,6 +36981,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-102",
       "Artículo 102. Omisiones."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones de depósito."
     ]
   ],
   "unipersonal": [
@@ -38819,6 +39005,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-57",
       "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-31",
+      "Artículo 31. Los cooperantes."
     ]
   ],
   "unicliente": [
@@ -39197,6 +39389,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-72",
       "Artículo 72. Suelo para viviendas protegidas."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "uniformados": [
@@ -40139,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Símbolos de la Comunidad y fiesta oficial."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "uncion": [
@@ -40269,6 +40473,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-5",
       "Artículo 5. Características de la receta médica oficial"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-14",
+      "Artículo 14. Dispensación de medicamentos."
     ]
   ],
   "unifining": [
@@ -40401,6 +40611,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-13",
+      "Artículo 13. Universidades."
     ]
   ],
   "univocas": [
@@ -40573,6 +40789,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-87",
       "Artículo 87. Hecho imponible."
+    ]
+  ],
+  "unnuevo": [
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-13",
+      "Artículo 13. Ejecución de obras."
+    ]
+  ],
+  "unaconcesion": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-15",
+      "Artículo 15. Concepto y bienes que lo integran."
     ]
   ]
 };

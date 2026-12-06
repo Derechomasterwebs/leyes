@@ -11197,6 +11197,60 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-161",
       "Artículo 161. Descalificación de la cooperativa."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-27-bis",
+      "Artículo 27 bis. Redistribución de puestos de trabajo n"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-105",
+      "Artículo 105. Movilidad por necesidades organizativas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-107",
+      "Artículo 107. Asignación temporal de funciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-66",
+      "Artículo 66. Competencias en materia de gestión de gast"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-70",
+      "Artículo 70. Anticipos de caja fija."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-71",
+      "Artículo 71. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-77",
+      "Artículo 77. Modificaciones presupuestarias."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-128",
+      "Artículo 128. Cuentadantes."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-23",
+      "Artículo 23. Atribuciones."
     ]
   ],
   "geograficos": [
@@ -18799,6 +18853,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-94",
       "Artículo 94. Formas de gestión."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-18",
+      "Artículo 18. Regulación y aplicación de los tributos y "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-52-bis",
+      "Artículo 52 bis. Ejecución del presupuesto de gastos."
     ]
   ],
   "gestionan": [
@@ -19787,6 +19853,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "genetico": [
@@ -21707,6 +21785,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones de seguridad."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-4",
+      "Artículo 4. Embarque, transporte y desembarque."
     ]
   ],
   "gestor": [
@@ -24133,6 +24217,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Atención primaria."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
     ]
   ],
   "genericas": [
@@ -24693,6 +24783,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-66",
       "Artículo 66. Facultades de la Consejería de Economía y "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-27",
+      "Artículo 27. El puesto de trabajo."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-47",
+      "Artículo 47. Modificaciones presupuestarias que corresp"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-19",
+      "Artículo 19. Resguardo de depósito."
     ]
   ],
   "gestionado": [
@@ -26661,6 +26769,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-89",
       "Artículo 89. Revisión del parcelario y estado de las pa"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-55",
+      "Artículo 55. Derechos individuales."
     ]
   ],
   "generasen": [
@@ -26801,6 +26915,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-114",
+      "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-21",
+      "Artículo 21. Mutación demanial externa."
     ]
   ],
   "gestora": [
@@ -29649,6 +29775,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-88",
       "Artículo 88. Circunstancias agravantes."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-8",
+      "Artículo 8. Situaciones de protección especial."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-82",
+      "Artículo 82. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-83",
+      "Artículo 83. Criterios de graduación de las sanciones."
     ]
   ],
   "generada": [
@@ -35207,6 +35357,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
     ]
   ],
   "generado": [
@@ -36567,6 +36723,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-34",
       "Artículo 34. Contenido de la solicitud."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-106",
+      "Artículo 106. Ámbito de aplicación."
     ]
   ],
   "generadora": [
@@ -45237,6 +45399,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-38",
       "Artículo 38. Tipos de establecimientos de alojamiento."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto y naturaleza de la prestación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-122",
+      "Artículo 122. Bienes muebles obsoletos, deteriorados, e"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gestacion": [
@@ -46495,6 +46675,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-39",
+      "Artículo 39. Registro de Asociaciones de Consumidores y"
     ]
   ],
   "geograficamente": [
@@ -46985,6 +47171,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-6",
+      "Artículo 6. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "genocidio": [
@@ -49087,6 +49309,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio de competencias por las administr"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-47",
+      "Artículo 47. Principios informadores."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-56",
+      "Artículo 56. Entidades privadas colaboradoras de la Red"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-114",
+      "Artículo 114. Principios generales."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-32-bis",
+      "Artículo 32 bis. Plan integral personal de carácter soc"
     ]
   ],
   "gestoria": [
@@ -49487,6 +49733,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Incorporación de remanentes."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-8",
+      "Artículo 8. El sector público de la Administración gene"
     ]
   ],
   "generaria": [
@@ -49839,6 +50091,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-18",
+      "Artículo 18. Desafectación de los bienes y derechos."
     ]
   ],
   "genericamente": [
@@ -50057,6 +50315,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "geoportal": [
@@ -54837,6 +55101,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title4",
+      "art-23",
+      "Artículo 23. Las personas usuarias."
     ]
   ],
   "germenes": [
@@ -55399,6 +55669,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-15",
       "Artículo 15. Tipología de los estudios y proyectos."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-7",
+      "Artículo 7. Proyectos."
     ]
   ],
   "gestionarlos": [
@@ -56167,6 +56449,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-106",
       "Artículo 106. Situación de riesgo prenatal."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title4",
+      "art-22",
+      "Artículo 22. Personas transexuales. Medidas en el ámbit"
     ]
   ],
   "generalistas": [
@@ -56525,6 +56813,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-73",
+      "Artículo 73. Infracciones."
     ]
   ],
   "generalizaran": [
@@ -57411,6 +57705,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title2",
+      "art-2",
+      "Artículo 2. Utilidad pública."
     ]
   ],
   "geoquimicos": [
@@ -59197,6 +59497,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-33",
       "Artículo 33. Composición."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-158",
+      "Artículo 158. Obligación de formar inventario: finalida"
     ]
   ],
   "geologica": [
@@ -60651,6 +60957,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-14",
       "Artículo 14. Difusión de la información ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-65",
+      "Artículo 65. Estudio de impacto ambiental."
     ]
   ],
   "gea": [
@@ -62201,6 +62519,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-1",
+      "Artículo 1. Declaración y finalidad."
     ]
   ],
   "germoplasma": [
@@ -62761,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "genotipo": [
@@ -64607,6 +64937,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-70",
       "Artículo 70. Competencias comarcales."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-40",
+      "Artículo 40. Denominaciones geoturísticas."
     ]
   ],
   "geriatria": [
@@ -65025,6 +65361,28 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-99",
       "Artículo 99. Obligaciones de las beneficiarias."
+    ]
+  ],
+  "geopoliticos": [
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ]
+  ],
+  "geoturistica": [
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-40",
+      "Artículo 40. Denominaciones geoturísticas."
     ]
   ]
 };

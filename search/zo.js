@@ -2423,6 +2423,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares públicos o de "
     ]
   ],
   "zoologia": [
@@ -4223,6 +4229,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones sanitarias específicas para lo"
     ]
   ],
   "zootecnica": [

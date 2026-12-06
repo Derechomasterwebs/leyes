@@ -8683,6 +8683,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-26",
       "Artículo 26. Juego de la rifa."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-41",
+      "Artículo 41. Ayudas para la promoción de la accesibilid"
     ]
   ],
   "billetes": [
@@ -10217,6 +10229,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-12",
       "Artículo 12. Observatorio Andaluz del Tercer Sector de "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-83",
+      "Artículo 83. Objeto e inicio del procedimiento de contr"
     ]
   ],
   "biblioteca": [
@@ -14687,6 +14705,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-22",
       "Artículo 22. Control de admisión en locales de juego y "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-91",
+      "Artículo 91. Fines y principios de actuación."
     ]
   ],
   "biometricas": [
@@ -15779,6 +15803,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-52",
+      "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-8",
+      "Artículo 8. Establecimientos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-10",
+      "Artículo 10. Salas de bingo."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title3",
+      "art-22",
+      "Artículo 22. Titulares de salas de bingo."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-28",
+      "Artículo 28. Infracciones muy graves."
     ]
   ],
   "bisuteria": [
@@ -16261,6 +16327,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-5",
       "Artículo 5. Diálogo civil."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-9",
+      "Artículo 9. Funciones."
     ]
   ],
   "biotecnologia": [
@@ -17531,6 +17603,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicio de orientación para el empleo."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-25",
+      "Artículo 25. Locales e instalaciones de las oficinas de"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-14",
+      "Artículo 14. Cultura, ocio y deporte."
     ]
   ],
   "bibliotecaria": [
@@ -19993,6 +20083,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Personas jóvenes."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "bilateralmente": [
@@ -22163,6 +22271,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-63",
       "Artículo 63. Cooperación en investigación."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito de la salud."
     ]
   ],
   "bilingue": [
@@ -22787,6 +22901,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-19",
       "Artículo 19. Intervenciones o servicios de carácter téc"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito de la salud."
     ]
   ],
   "biopsicosociales": [
@@ -23381,6 +23501,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-31",
       "Artículo 31. Comités de bioética asistencial."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial."
     ]
   ],
   "bioliquido": [
@@ -24259,6 +24385,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-109",
       "Artículo 109. Cuota."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title4",
+      "art-23",
+      "Artículo 23. Las personas usuarias."
     ]
   ],
   "bioenergia": [
@@ -24869,6 +25013,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-12-ter",
       "Artículo 12 ter. Objetivos y funciones de la Oficina de"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen reducido para la adquisic"
     ]
   ],
   "biosfera": [
@@ -25153,6 +25309,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-83",
       "Artículo 83. Revisión de las reservas de la biosfera."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
     ]
   ],
   "bilbao": [
@@ -25945,6 +26107,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-49",
       "Artículo 49. Entidades acreditadas en investigación y r"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "bizkaia": [
@@ -27847,6 +28015,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-6",
       "Artículo 6. Estrategia Valenciana Integral de Prevenció"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
     ]
   ],
   "bisabuelo": [
@@ -28559,6 +28733,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bifobia": [
@@ -29041,6 +29221,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "biomedico": [
@@ -30701,6 +30887,14 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ]
+  ],
+  "binarismo": [
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ]
 };

@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines de la ley."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-23",
+      "Artículo 23. Atribuciones."
     ]
   ],
   "clasificacion": [
@@ -2899,6 +2905,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-27",
+      "Artículo 27. El puesto de trabajo."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-34",
+      "Artículo 34. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-46",
+      "Artículo 46. Estructura de los estados de ingresos."
     ]
   ],
   "clausulas": [
@@ -14907,6 +14931,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-28",
       "Artículo 28. Ejercicio profesional ilegal o clandestino"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-68",
+      "Artículo 68. El desahucio de bienes."
     ]
   ],
   "clubes": [
@@ -17337,6 +17367,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-24",
+      "Artículo 24. Ámbito y plazo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-25",
+      "Artículo 25. Procedimiento de otorgamiento."
     ]
   ],
   "climatica": [
@@ -20725,6 +20767,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title18",
       "art-259",
       "Artículo 259. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-46",
+      "Artículo 46. Régimen económico."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-189",
+      "Artículo 189. Libertad de estipulaciones."
     ]
   ],
   "claras": [
@@ -29227,6 +29281,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-74",
       "Artículo 74. Deberes y código de conducta."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-140",
+      "Artículo 140. Miembros del consejo de administración."
     ]
   ],
   "clima": [
@@ -33103,6 +33163,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y clases de personal empleado públ"
     ]
   ],
   "clasifiquen": [
@@ -33405,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-83",
       "Artículo 83. Mantenimiento de densidades y estándares."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-24",
+      "Artículo 24. Grupos de clasificación profesional."
     ]
   ],
   "clasifique": [
@@ -33665,6 +33737,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-113",
       "Artículo 113. Bienes y recursos integrantes de los patr"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-26",
+      "Artículo 26. Plantillas presupuestarias."
     ]
   ],
   "climaticos": [
@@ -34375,6 +34453,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-75",
       "Artículo 75. Ordenanzas municipales complementarias de "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cloro": [
@@ -35577,6 +35661,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18. Entradas."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de acceso a lugares y espacios pri"
     ]
   ],
   "clasificando": [
@@ -35703,6 +35793,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Órgano de Coordinación de Residuos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-83",
+      "Artículo 83. Foro Vasco de Empleo."
     ]
   ],
   "clinometrico": [
@@ -35977,6 +36073,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-12",
+      "Artículo 12. Oferta turística."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "clausurar": [
@@ -36021,6 +36129,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-67",
       "Artículo 67. Tipos de medidas de corrección del mercado"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-73",
+      "Artículo 73. Tipos de medidas cautelares."
     ]
   ],
   "clasicos": [
@@ -37149,6 +37263,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Deberes respecto a quienes pueden hallarse"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "cloracion": [

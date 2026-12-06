@@ -12817,6 +12817,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-62",
       "Artículo 62. Gestión."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-30",
+      "Artículo 30. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-101",
+      "Artículo 101. La Intervención General de la Junta de An"
     ]
   ],
   "criticos": [
@@ -15193,6 +15211,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19. Información patrimonial."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title4",
+      "art-89",
+      "Artículo 89. Operaciones para facilitar la gestión de l"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-100",
+      "Artículo 100. Otras operaciones relativas a la deuda."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-67",
+      "Artículo 67. Emisión de Deuda Pública."
     ]
   ],
   "criterio": [
@@ -16937,6 +16973,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-15",
       "Artículo 15. Respuesta educativa."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "crearse": [
@@ -22807,6 +22849,48 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento de los pacientes."
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-7",
+      "Artículo 7. Confidencialidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación y solidaridad."
     ]
   ],
   "creatividad": [
@@ -23529,6 +23613,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-99",
       "Artículo 99. 1 por 100 cultural."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido prestacional técnico de los serv"
     ]
   ],
   "crimen": [
@@ -24867,6 +24957,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-26",
+      "Artículo 26. Plantillas presupuestarias."
     ]
   ],
   "criticas": [
@@ -25739,6 +25835,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-9",
       "Artículo 9. La infraestructura verde."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyectos excluidos y exceptuables de la e"
     ]
   ],
   "criados": [
@@ -27921,6 +28023,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "criminales": [
@@ -28853,6 +28961,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-184",
       "Artículo 184. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
     ]
   ],
   "credenciales": [
@@ -30395,6 +30509,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "cruzadas": [
@@ -30771,6 +30891,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-98",
       "Artículo 98. Fomento de la creación."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title2",
+      "art-6",
+      "Artículo 6. Declaración de interés social a instancia d"
     ]
   ],
   "critica": [
@@ -31535,6 +31661,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-56",
       "Artículo 56. Función interventora."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title3",
+      "art-15",
+      "Artículo 15. Modalidades de cooperación y solidaridad."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-68",
+      "Artículo 68. Publicidad ilícita."
     ]
   ],
   "crecidas": [
@@ -32087,6 +32225,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-103",
       "Artículo 103. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-89",
+      "Artículo 89. Deber de suministro de información de las "
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-17",
+      "Artículo 17. Potestad de investigación."
     ]
   ],
   "criptografica": [
@@ -33725,6 +33875,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-44",
       "Artículo 44. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-37",
+      "Artículo 37. Incremento de retribuciones del personal a"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-52",
+      "Artículo 52. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -37383,6 +37545,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title12",
       "art-227",
       "Artículo 227. Tasa T-2. Pasaje."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-7",
+      "Artículo 7. Responsables subsidiarios y solidarios."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-9",
+      "Artículo 9. Devengo."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-12",
+      "Artículo 12. Base imponible."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
     ]
   ],
   "creo": [
@@ -38119,6 +38317,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "creativos": [
@@ -38503,6 +38707,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas de fomento de Redes y circuitos. F"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-32",
+      "Artículo 32. Participación en el ámbito cultural."
     ]
   ],
   "cristalizacion": [
@@ -40171,6 +40381,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-10",
+      "Artículo 10. Crímenes contra la humanidad y comparecenc"
     ]
   ],
   "crearla": [
@@ -40297,6 +40531,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "criptograficas": [
@@ -40355,6 +40595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "crian": [
@@ -41045,6 +41291,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-54",
       "Artículo 54. Estrategias regionales de salud y programa"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cristianas": [
@@ -42133,6 +42385,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Programa de control de vigilancia."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "cri": [
@@ -43613,6 +43871,14 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "cristaleras": [
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ]
 };

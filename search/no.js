@@ -13363,6 +13363,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-101",
+      "Artículo 101. La Intervención General de la Junta de An"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title8",
+      "art-109",
+      "Artículo 109. Infracciones."
     ]
   ],
   "notorio": [
@@ -13875,6 +13887,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-95",
       "Artículo 95. Auxiliares de Policía local."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-28",
+      "Artículo 28. Relación análoga a la conyugal."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "normalidad": [
@@ -25357,6 +25381,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-126",
       "Artículo 126. Diligencias previas."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title8",
+      "art-172",
+      "Artículo 172. Diligencias previas."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-96",
+      "Artículo 96. Reglas generales para las adquisiciones a "
     ]
   ],
   "notaria": [
@@ -29413,6 +29449,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "noche": [
@@ -35507,6 +35549,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-32",
       "Artículo 32. Libramiento de los créditos correspondient"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-39",
+      "Artículo 39. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title2",
+      "art-16",
+      "Artículo 16. Subvenciones."
     ]
   ],
   "notificaciones": [
@@ -41635,6 +41689,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-17",
       "Artículo 17. Transmisión de suelos."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-63",
+      "Artículo 63. Suministro de información a efectos tribut"
     ]
   ],
   "nombren": [
@@ -47117,6 +47177,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-20",
       "Artículo 20. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
     ]
   ],
   "nombraron": [
@@ -47439,6 +47505,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-42-bis",
       "Artículo 42 bis. Licencia en materia de espectáculos pú"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-53",
+      "Artículo 53. Deber de abstención."
     ]
   ],
   "notoriamente": [
@@ -48719,6 +48791,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-59",
       "Artículo 59. Cuota del canon de gestión de redes de col"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-71",
+      "Artículo 71. Obras de dragado."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-31",
+      "Artículo 31. Devolución en el régimen concertado."
     ]
   ],
   "notificados": [
@@ -49899,6 +49983,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-59",
       "Artículo 59. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "norte": [
@@ -50465,6 +50561,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "noches": [
@@ -50539,6 +50641,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-54",
       "Artículo 54. Jornadas y horarios."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "notas": [
@@ -53485,6 +53593,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-10",
       "Artículo 10. De los pagos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-183",
+      "Artículo 183. Publicidad de las subvenciones concedidas"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Financiación de las entidades del sect"
     ]
   ],
   "notoria": [
@@ -54267,6 +54387,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-83",
       "Artículo 83."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-15",
+      "Artículo 15. Afectación de bienes y derechos."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-28",
+      "Artículo 28. Cese de la Dirección."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "nombrarse": [
@@ -54581,6 +54725,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-36",
       "Artículo 36. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-22",
+      "Artículo 22. La Defensora o el Defensor de la igualdad "
     ]
   ],
   "nombradas": [
@@ -56231,6 +56381,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-85",
       "Artículo 85. Composición del Consejo Vasco de Políticas"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-53",
+      "Artículo 53. Deber de abstención."
     ]
   ],
   "nombrada": [
@@ -58137,6 +58293,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-74",
       "Artículo 74. Liquidación y documentación justificativa "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Cumplimiento de obligaciones tributari"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación de personal con cargo a los c"
     ]
   ],
   "notificandolo": [
@@ -58499,6 +58667,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-85",
       "Artículo 85. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos de los informes de control financ"
     ]
   ],
   "nomenclator": [
@@ -59397,6 +59571,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-21",
       "Artículo 21. Comprobación administrativa."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-44",
+      "Artículo 44. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-70",
+      "Artículo 70. Análisis técnico del expediente."
     ]
   ],
   "notificarla": [
@@ -59633,6 +59819,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-26",
+      "Artículo 26. Solicitantes."
     ]
   ],
   "nocivos": [
@@ -62025,6 +62217,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-97",
       "Artículo 97. Tasación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-99",
+      "Artículo 99. Órganos competentes."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-51",
+      "Artículo 51. Tipo de gravamen reducido para determinada"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-19",
+      "Artículo 19. Formalización y gestión de las operaciones"
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
     ]
   ],
   "notoriedad": [
@@ -63179,6 +63395,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-62",
       "Artículo 62. Aplicación de medidas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-74",
+      "Artículo 74. Reducción voluntaria del complemento espec"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Cumplimiento de obligaciones tributari"
     ]
   ],
   "notifico": [
@@ -63289,6 +63523,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-27",
       "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la condición de perro de asi"
     ]
   ],
   "notarialmente": [
@@ -64187,6 +64427,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-86",
       "Artículo 86. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "novedosos": [
@@ -65609,6 +65855,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-113",
       "Artículo 113. Norma Técnica de Planeamiento."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-22",
+      "Artículo 22. Parcelas sobrantes."
     ]
   ],
   "notificarselo": [
@@ -65759,6 +66011,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-75",
       "Artículo 75. Áreas protegidas por instrumentos internac"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "nocturna": [
@@ -66345,6 +66603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "nomenclaturas": [
@@ -69057,6 +69321,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-35-quater",
       "Artículo 35 quater. Duración del mandato, garantías e i"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "notificandolas": [
@@ -70403,6 +70673,14 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-156-2",
       "Artículo 156 cuarto. Tarifas."
+    ]
+  ],
+  "nose": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-88",
+      "Artículo 88. Graduación de las sanciones."
     ]
   ]
 };

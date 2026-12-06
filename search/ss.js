@@ -270,5 +270,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-19",
       "Artículo 19. Capacitación profesional de la persona adi"
     ]
+  ],
+  "sspa": [
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-quater",
+      "Artículo 22 quater. Deducción para familias con enferme"
+    ]
   ]
 };

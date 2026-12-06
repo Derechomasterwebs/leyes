@@ -4863,6 +4863,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-7",
       "Artículo 7. Excepciones a la exigencia del consentimien"
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-5",
+      "Artículo 5. Características y reconocimiento previos y "
     ]
   ],
   "psiquicamente": [
@@ -5293,6 +5299,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-48",
       "Artículo 48. Actuaciones en salud laboral."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-69",
+      "Artículo 69. Derecho a la protección efectiva."
     ]
   ],
   "psiquicas": [
@@ -5877,6 +5895,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-13",
       "Artículo 13. Titularidad y recursos humanos de las ofic"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-30",
+      "Artículo 30. Deber de comparecencia."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-31",
+      "Artículo 31. Exención de obligaciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-39",
+      "Artículo 39. Requisitos para participar en los procesos"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-70",
+      "Artículo 70. Centros de atención y asistencia psicológi"
     ]
   ],
   "psiquicos": [
@@ -6395,6 +6437,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-114",
+      "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-33",
+      "Artículo 33. Planes de salud."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "psicotecnicas": [
@@ -9151,6 +9211,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito de la salud."
     ]
   ],
   "psicofisico": [
@@ -10023,6 +10089,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "psicopedagogia": [
@@ -10557,6 +10635,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-37",
+      "Artículo 37. Unidades de valoración integral de la viol"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-70",
+      "Artículo 70. Centros de atención y asistencia psicológi"
     ]
   ],
   "psicofarmacos": [
@@ -11305,6 +11395,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-11",
+      "Artículo 11. Adquisición de medicamentos y productos sa"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-12",
+      "Artículo 12. Custodia y conservación de medicamentos y "
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-14",
+      "Artículo 14. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-19",
+      "Artículo 19. Custodia de las recetas dispensadas y otro"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los farmacéuticos."
     ]
   ],
   "psitacidas": [
@@ -11795,6 +11915,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-6",
+      "Artículo 6. Prolongación de estancias en los centros de"
     ]
   ],
   "psicotecnico": [

@@ -3639,6 +3639,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-43",
       "Artículo 43. Incumplimiento de las condiciones y de las"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-151",
+      "Artículo 151. Competencia."
     ]
   ],
   "pierdan": [
@@ -5057,6 +5063,36 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-53",
       "Artículo 53. Las viviendas para uso turístico: concepto"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
     ]
   ],
   "pignoraticios": [
@@ -6029,6 +6065,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-32-bis",
       "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda habitual."
     ]
   ],
   "pignoracion": [
@@ -7627,6 +7669,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "pinos": [
@@ -8577,6 +8631,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-45",
+      "Artículo 45. Atención a colectivos especialmente vulner"
     ]
   ],
   "pirineos": [
@@ -9091,6 +9151,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-87",
       "Artículo 87. Decomiso."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title3",
+      "art-55",
+      "Artículo 55. El aprovechamiento de otras riquezas."
     ]
   ],
   "piedra": [
@@ -10035,6 +10101,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda habitual."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación de los lugares públicos o de "
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "pivat": [
@@ -14459,6 +14543,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-118",
+      "Artículo 118. Normas reguladoras."
     ]
   ],
   "pipa": [
@@ -14645,6 +14735,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-59",
       "Artículo 59. Bibliotecas."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pictograma": [
@@ -14781,6 +14877,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-53",
       "Artículo 53. Aprovechamiento de los grandes aparcamient"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "pilar": [
@@ -15603,6 +15705,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-20",
       "Artículo 20. Redes de fajas de gestión de biomasa."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "pignorado": [
@@ -17523,6 +17631,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "piara": [
@@ -19499,6 +19613,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-51",
       "Artículo 51. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
     ]
   ],
   "piezometrica": [
@@ -20451,6 +20571,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-9",
+      "Artículo 9. Sanciones."
     ]
   ],
   "piraguista": [
@@ -20859,6 +21003,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-35",
       "Artículo 35. Pérdida de la condición de Consejero."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title4",
+      "art-46-bis",
+      "Artículo 46 bis. Prestación económica a los hijos e hij"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
     ]
   ],
   "piadosas": [
@@ -21827,6 +21983,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "pignoraticias": [
@@ -23383,6 +23545,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-61",
       "Artículo 61. Concepto."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "pias": [
@@ -23815,6 +23983,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title9",
       "art-333",
       "Artículo 333. Actuaciones exentas."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "piat": [
@@ -23847,6 +24021,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-89",
       "Artículo 89. Excepción a la disposición general."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "pistrvc": [
@@ -24005,6 +24185,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-86",
       "Artículo 86. Patrimonio artístico de la Xunta de Galici"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-5",
+      "Artículo 5. Consumo cultural."
     ]
   ],
   "pirotecnias": [
@@ -24029,6 +24215,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-56",
       "Artículo 56. Tarifas."
+    ]
+  ],
+  "piurianual": [
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-79",
+      "Artículo 79. Programa de actuación plurianual."
     ]
   ]
 };

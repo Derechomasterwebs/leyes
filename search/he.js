@@ -11801,6 +11801,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-18",
       "Artículo 18. De la asistencia sanitaria pública."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-2",
+      "Artículo 2. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la ayuda."
     ]
   ],
   "hemofilia": [
@@ -11845,6 +11863,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-80",
       "Artículo 80. Ayudas sociales a los afectados por la hep"
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la ayuda."
     ]
   ],
   "heredad": [
@@ -13659,6 +13689,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title10",
       "art-95",
       "Artículo 95. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-98",
+      "Artículo 98. Normas especiales para adquisiciones hered"
     ]
   ],
   "hereditaria": [
@@ -14057,6 +14093,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-18-quater",
       "Artículo 18 quáter. Reducción de la base imponible por "
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-54",
+      "Artículo 54. Participación accionarial."
     ]
   ],
   "hereditario": [
@@ -14611,6 +14653,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-165",
       "Artículo 165. Aprobación de la cuenta general de liquid"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "heredera": [
@@ -15271,6 +15319,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-162",
       "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "hermanas": [
@@ -17257,6 +17311,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "heladas": [
@@ -19005,6 +19065,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-154",
       "Artículo 154. Instrucción."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "hermetica": [
@@ -19775,6 +19847,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-441",
       "Artículo 441-1. Apertura de la sucesión intestada."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "heredamientos": [
@@ -19843,6 +19921,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "heredades": [
@@ -20003,6 +20087,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title25",
       "art-950",
       "Artículo 950."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "heredare": [
@@ -20075,6 +20171,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-161",
       "Artículo 161. Administración y gestión."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "heredado": [
@@ -20919,6 +21027,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-26",
       "Artículo 26. Información y marcado de precios en los es"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-29",
+      "Artículo 29. Información de los precios."
     ]
   ],
   "heterosexual": [
@@ -21317,6 +21431,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-12",
+      "Artículo 12. Menores de edad y sensibilización."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "hematopoyeticas": [
@@ -21581,6 +21707,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-1",
       "Artículo 1. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-2",
+      "Artículo 2. Titularidad del derecho."
     ]
   ],
   "heroicos": [
@@ -21631,6 +21763,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificación del artículo 72.9 del texto r"
+    ],
+    [
+      "BOE-A-2013-355",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento de concesiones de aguas subte"
     ]
   ],
   "hepatologos": [
@@ -21725,6 +21863,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-159",
       "Artículo 159. Aparición de herederos y herederas prefer"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-32",
+      "Artículo 32. Transmisión mortis causa de la explotación"
     ]
   ],
   "heniles": [
@@ -21827,6 +21971,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-431-28",
       "Artículo 431-28. Efectos del heredamiento en la apertur"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "heterosexualidad": [
@@ -22351,6 +22501,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "hechoimponible": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-53",
+      "Artículo 53. T2: Tasa al pasaje."
+    ]
+  ],
+  "hegemonicas": [
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-6",
+      "Artículo 6. Líneas de investigación."
+    ]
+  ],
+  "heteronormativismo": [
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

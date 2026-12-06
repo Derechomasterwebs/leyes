@@ -7251,6 +7251,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Negocios patrimoniales de enajenación "
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-25",
+      "Artículo 25. Falta de emisión de las declaraciones y lo"
     ]
   ],
   "eqar": [
@@ -8787,6 +8793,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del sistema."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-46",
+      "Artículo 46. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-31",
+      "Artículo 31. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
     ]
   ],
   "equivalentes": [
@@ -10075,6 +10099,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-50",
       "Artículo 50. Derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y proclamación de candidatura"
     ]
   ],
   "equipajes": [
@@ -12619,6 +12649,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definición de conceptos"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-55",
+      "Artículo 55. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-54",
+      "Artículo 54. Conciliación en el empleo público."
     ]
   ],
   "equilibrio": [
@@ -13655,6 +13715,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-29",
       "Artículo 29. Facultades de comprobación."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-115",
+      "Artículo 115. Expectativa de destino."
     ]
   ],
   "equipararan": [
@@ -14167,6 +14233,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. Tipo de gravamen aplicable a las trans"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-26",
+      "Artículo 26. Mejora de las reducciones de la base impon"
     ]
   ],
   "equitativo": [
@@ -15101,6 +15173,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos de familia monoparental y de fami"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-30",
+      "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
     ]
   ],
   "equipararse": [
@@ -16811,6 +16895,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-74",
+      "Artículo 74. Reducción voluntaria del complemento espec"
     ]
   ],
   "equiparado": [
@@ -17739,6 +17829,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-76",
       "Artículo 76. Acuerdos de deliberación participativa."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Financiación de las entidades del sect"
     ]
   ],
   "equitativos": [
@@ -18545,6 +18641,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Situaciones equiparadas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-27",
+      "Artículo 27. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-32",
+      "Artículo 32. Reducción propia por la donación de dinero"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-33",
+      "Artículo 33. Reducción propia por la donación de vivien"
     ]
   ],
   "equiparen": [
@@ -19175,6 +19289,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-42",
       "Artículo 42. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "equipan": [
@@ -19841,6 +19961,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-34",
+      "Artículo 34. Estructura de los estados de gastos y de i"
     ]
   ],
   "equitativas": [
@@ -20089,6 +20215,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicación."
     ]
   ],
   "equivaldria": [
@@ -20897,6 +21041,66 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen de equiparaciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-26",
+      "Artículo 26. Mejora de las reducciones de la base impon"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-28",
+      "Artículo 28. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-30",
+      "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-31",
+      "Artículo 31. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-34",
+      "Artículo 34. Reducción propia por donación de dinero a "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-39",
+      "Artículo 39. Bonificación en adquisiciones «mortis caus"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificación en adquisiciones inter vivos."
     ]
   ],
   "equilibrados": [
@@ -21137,6 +21341,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "equipada": [
@@ -21813,6 +22023,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-10",
       "Artículo 10. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
     ]
   ],
   "equidos": [
@@ -23017,6 +23233,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-51",
       "Artículo 51. División de viviendas existentes."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-192",
+      "Artículo 192. Ejecución de los instrumentos de ordenaci"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-193",
+      "Artículo 193. Régimen urbanístico de los inmuebles del "
     ]
   ],
   "equitativamente": [

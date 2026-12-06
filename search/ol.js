@@ -1593,6 +1593,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "olvido": [
@@ -3267,6 +3273,12 @@ window.BOE_SEARCH_SHARDS["ol"] = {
       "title7",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de ordenación."
     ]
   ],
   "olaberria": [

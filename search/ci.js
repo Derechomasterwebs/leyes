@@ -4817,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de gravamen en la modalidad de Transm"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-44",
+      "Artículo 44. Tipo de gravamen reducido para la adquisic"
     ]
   ],
   "ciudadano": [
@@ -23815,6 +23821,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-120",
+      "Artículo 120. Firma del Programa Integrado y Personal d"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-52",
+      "Artículo 52. Visitas de inspección."
     ]
   ],
   "ciertas": [
@@ -24639,6 +24657,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-81",
       "Artículo 81. Requisitos de la oferta en subasta pública"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-101",
+      "Artículo 101. Planes y programas de mejora de la calida"
     ]
   ],
   "circunscrita": [
@@ -29383,6 +29407,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-32",
+      "Artículo 32. Accesibilidad en la comunicación en activi"
     ]
   ],
   "cigarritos": [
@@ -34103,6 +34133,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-44",
       "Artículo 44. Infracciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-50",
+      "Artículo 50. Tramitación de denuncias y reclamaciones."
     ]
   ],
   "circular": [
@@ -38353,6 +38389,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-49",
       "Artículo 49. Régimen de traslados en el interior de Nav"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-47",
+      "Artículo 47. Principios informadores."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "cinematograficas": [
@@ -40207,6 +40267,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-91",
       "Artículo 91. Funciones de la inspección."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title5",
+      "art-60",
+      "Artículo 60. Protocolos de actuación."
     ]
   ],
   "cigarrillos": [
@@ -44463,6 +44529,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-136",
       "Artículo 136. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen reducido para la adquisic"
     ]
   ],
   "cinegeticas": [
@@ -47135,6 +47207,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-41",
       "Artículo 41. Fase inicial."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-30",
+      "Artículo 30. Deber de comparecencia."
     ]
   ],
   "cincos": [
@@ -47439,6 +47517,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-77",
       "Artículo 77. Letrado o letrada asesora."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-27",
+      "Art. 27."
     ]
   ],
   "cia": [
@@ -48041,6 +48125,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-20",
       "Artículo 20. Concepto."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-32",
+      "Artículo 32. Definición."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title4",
+      "art-12",
+      "Artículo 12. Cuantía básica de la renta y complementos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-31",
+      "Artículo 31. Concepto de Presupuesto de la Junta de And"
     ]
   ],
   "circulo": [
@@ -49017,6 +49119,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-65",
       "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-20",
+      "Artículo 20. Personalidad, adscripción, régimen jurídic"
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "circunscriban": [
@@ -49661,6 +49775,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-20",
+      "Artículo 20. Ámbito de aplicación."
     ]
   ],
   "circunscribiran": [
@@ -51653,6 +51773,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-2",
       "Artículo 2. Hecho imponible."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "cisterna": [
@@ -53067,6 +53193,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-20",
       "Artículo 20. Información sobre contratación pública."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-145",
+      "Artículo 145. Reparos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-146",
+      "Artículo 146. Discrepancias."
     ]
   ],
   "cite": [
@@ -55635,6 +55773,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-26",
       "Artículo 26. Consejo Andaluz del Clima."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación superior e investigación."
     ]
   ],
   "cin": [
@@ -56131,6 +56275,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-42-ter",
       "Artículo 42 ter. Infracciones graves en materia de viol"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "cinta": [
@@ -56373,6 +56523,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "circundado": [
@@ -57673,6 +57829,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-50",
       "Artículo 50. Actuaciones preventivas en el entorno digi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "cisa": [
@@ -58701,6 +58863,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-101",
       "Artículo 101. Régimen jurídico de las edificaciones, co"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-107",
+      "Artículo 107. Asignación temporal de funciones."
     ]
   ],
   "cinegetico": [
@@ -62809,6 +62977,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "ciclologistica": [
@@ -64717,6 +64891,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-44",
       "Artículo 44. Unidad Central de Juego."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-72",
+      "Artículo 72. Comunicaciones y notificaciones por medios"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "ciertamente": [
@@ -65701,6 +65887,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-6",
       "Artículo 6. Académicos de Número."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-64",
+      "Artículo 64. Sustitución en la prestación de servicios."
     ]
   ],
   "citaran": [
@@ -66675,6 +66867,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "cimera": [
@@ -66975,6 +67173,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-126",
       "Artículo 126. Seguimiento de la situación de desequili­"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-82",
+      "Artículo 82. Responsables de las infracciones."
     ]
   ],
   "circundada": [
@@ -67219,6 +67423,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cidef": [
@@ -68015,6 +68225,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-40",
       "Artículo 40. Usos autorizables en la zona de dominio pú"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "cief": [
@@ -68359,6 +68575,14 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-9",
       "Artículo 9. Justificación y pago de las subvenciones."
+    ]
+  ],
+  "ciberdifamacion": [
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ]
 };

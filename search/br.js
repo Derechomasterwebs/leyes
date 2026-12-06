@@ -1837,6 +1837,42 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Brecha digital."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las políticas públ"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-12",
+      "Artículo 12. El Consejo de Participación para la Iguald"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-42",
+      "Artículo 42. Calidad en el empleo."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-61",
+      "Artículo 61. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-39",
+      "Artículo 39. Calidad en el empleo."
     ]
   ],
   "breve": [
@@ -6261,6 +6297,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-67",
       "Artículo 67. Configuración digital de los procedimiento"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "breves": [
@@ -6415,6 +6457,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "brechas": [
@@ -6645,6 +6693,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
     ]
   ],
   "brinden": [
@@ -7401,6 +7467,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-7",
       "Artículo 7. Colectivos de protección especial."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "brea": [
@@ -7441,6 +7513,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-10",
       "Artículo 10. Escalas y especialidades de los cuerpos de"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "brezales": [
@@ -9867,6 +9945,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ]
+  ],
+  "brenia": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ]
 };

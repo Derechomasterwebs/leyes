@@ -21673,6 +21673,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-48",
       "Artículo 48. Salones recreativos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-11",
+      "Artículo 11. Salones de juego."
     ]
   ],
   "publicitarias": [
@@ -26025,6 +26037,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-80",
       "Artículo 80. Contrato plurianual de gestión."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-71",
+      "Artículo 71. El procedimiento de desahucio."
     ]
   ],
   "publicado": [
@@ -29875,6 +29893,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-56",
+      "Artículo 56. Generaciones de crédito."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-24",
+      "Art. 24."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "puntual": [
@@ -31975,6 +32011,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title4",
+      "art-53",
+      "Artículo 53. Derechos de las trabajadoras."
     ]
   ],
   "publicandose": [
@@ -33499,6 +33541,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-162",
       "Artículo 162. Enajenación onerosa."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-150",
+      "Artículo 150. Contenido y alcance del control financier"
     ]
   ],
   "publicarlos": [
@@ -36089,6 +36137,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la cooperación para "
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pueblo": [
@@ -38393,6 +38489,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-80",
       "Artículo 80. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-80",
+      "Artículo 80. Efectos de la declaración responsable."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-84",
+      "Artículo 84. Finalización del procedimiento de control."
     ]
   ],
   "publicarlo": [
@@ -38723,6 +38831,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-79",
       "Artículo 79. Concepto."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-84",
+      "Artículo 84. Procedimientos de adjudicación."
     ]
   ],
   "pujar": [
@@ -40223,6 +40337,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-87",
       "Artículo 87. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la declaración ambiental e"
     ]
   ],
   "publicandolos": [
@@ -41105,6 +41225,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "publicitarios": [
@@ -42585,6 +42711,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Publicidad, promoción, patrocinio y comunic"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-16",
+      "Artículo 16. Prácticas comerciales agresivas."
     ]
   ],
   "puros": [
@@ -42755,6 +42887,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "puritos": [
@@ -43683,6 +43821,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-45",
       "Artículo 45. Establecimientos de juego."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "puntuales": [
@@ -47703,6 +47847,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-34",
       "Artículo 34. Administración y cobro de los precios públ"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-19",
+      "Artículo 19. Prescripción de los derechos de la Haciend"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-31",
+      "Artículo 31. Prescripción de las obligaciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-24",
+      "Artículo 24. Prescripción de los derechos."
     ]
   ],
   "puso": [
@@ -48521,6 +48683,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-182",
       "Artículo 182. Enajenación de títulos representativos de"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-152",
+      "Artículo 152. Reglas generales."
     ]
   ],
   "puerperio": [
@@ -48927,6 +49095,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-36",
       "Artículo 36. Listas de empleo adicionales por concurso "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-67",
+      "Artículo 67. Tasación pericial contradictoria y suspens"
     ]
   ],
   "pujas": [
@@ -49489,6 +49663,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-17",
+      "Artículo 17.Trámites, documentación y plazos de la eval"
     ]
   ],
   "publiciten": [
@@ -49769,6 +49967,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-80",
       "Artículo 80. Acuerdos medioambientales."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "publicandolas": [
@@ -50075,6 +50279,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-48",
       "Artículo 48. Aportaciones privadas al Fondo de Recupera"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de las donaciones."
+    ],
+    [
+      "BOE-A-2015-4791",
+      "title3",
+      "art-7",
+      "Artículo 7. Requisitos de las donaciones."
     ]
   ],
   "puntualmente": [
@@ -52077,6 +52299,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-44",
       "Artículo 44. Tasa por servicios de extinción de incendi"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "pugna": [
@@ -53921,6 +54149,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-20",
       "Artículo 20. Infracciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-63",
+      "Artículo 63. Valoración de las sanciones."
     ]
   ],
   "pusiesen": [
@@ -54319,6 +54553,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-444",
       "Artículo 444-1. Carácter troncal de los bienes."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "puigmoreno": [
@@ -54545,6 +54785,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-97",
+      "Artículo 97. Convocatorias de los procedimientos de pro"
     ]
   ],
   "publicitaren": [
@@ -55629,6 +55875,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-43",
       "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-12",
+      "Artículo 12. Oferta turística."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "putt": [
@@ -55827,6 +56085,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "publicoportuario": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-46",
+      "Artículo 46. Creación, contenido y funcionamiento."
+    ]
+  ],
+  "puertobase": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ]
+  ],
+  "puedanmotivar": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ]
 };

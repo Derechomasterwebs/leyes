@@ -6459,6 +6459,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "garantizan": [
@@ -22331,6 +22349,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-31",
       "Artículo 31. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "gases": [
@@ -26769,6 +26793,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-23",
       "Artículo 23. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-27",
+      "Artículo 27. Información previa a la contratación de se"
     ]
   ],
   "garantes": [
@@ -30001,6 +30031,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32-bis",
       "Artículo 32 bis. Tipo de gravamen aplicable a la adquis"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda habitual."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-43",
+      "Artículo 43. Tipo de gravamen reducido para promover un"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-44",
+      "Artículo 44. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-50",
+      "Artículo 50. Tipo de gravamen reducido para promover un"
     ]
   ],
   "gaseosas": [
@@ -34601,6 +34655,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-44",
       "Artículo 44. Entidad de inversión o entidad de inversió"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-9",
+      "Artículo 9. Deducción autonómica por inversión en vivie"
     ]
   ],
   "gama": [
@@ -39861,6 +39921,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-24",
       "Artículo 24. Principios de actuación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
     ]
   ],
   "gastar": [
@@ -40141,6 +40207,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "gaceta": [
@@ -41049,6 +41121,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-70",
       "Artículo 70. La distribución y dispensación de medicame"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gala": [
@@ -42621,6 +42699,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-77",
       "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-90",
+      "Artículo 90. Naturaleza, sede y régimen jurídico."
     ]
   ],
   "gamiento": [
@@ -43707,6 +43791,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25-bis",
       "Artículo 25 bis. Derechos en relación con la atención s"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gazapos": [
@@ -43969,6 +44065,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-29",
+      "Artículo 29. Incentivos de calidad."
     ]
   ],
   "gargantillo": [
@@ -45053,6 +45155,20 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ]
+  ],
+  "gay": [
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

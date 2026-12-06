@@ -6501,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-39",
       "Artículo 39. Expropiación."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "beneficas": [
@@ -6989,6 +6995,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-56",
+      "Artículo 56. Compatibilidad con actividades privadas."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "benefico": [
@@ -10293,6 +10311,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-5",
       "Artículo 5. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-4",
+      "Artículo 4. Modelo de atención."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-136",
+      "Artículo 136. Órgano responsable de la gestión y admini"
     ]
   ],
   "beneficiarse": [
@@ -11863,6 +11893,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Requisitos específicos de las personas ben"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Cumplimiento de obligaciones tributari"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-38",
+      "Artículo 38. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-132",
+      "Artículo 132. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -14379,6 +14427,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-72",
       "Artículo 72. Exenciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-54",
+      "Artículo 54. Exenciones."
     ]
   ],
   "beca": [
@@ -15203,6 +15257,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-16",
       "Artículo 16. Comedores escolares."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title4",
+      "art-17",
+      "Artículo 17. Personas de Euskadi que participan en actu"
     ]
   ],
   "becarios": [
@@ -15597,6 +15657,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-45",
       "Artículo 45. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
     ]
   ],
   "belicismo": [
@@ -16011,6 +16077,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-99",
       "Artículo 99. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-183",
+      "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-6",
+      "Artículo 6. Interpretación a favor del consumidor."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-83",
+      "Artículo 83. Criterios de graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -16277,6 +16379,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-27",
       "Artículo 27. Oferta, promoción y publicidad."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-14",
+      "Artículo 14. Oferta, promoción y publicidad."
     ]
   ],
   "belleza": [
@@ -18667,6 +18775,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-27",
       "Artículo 27. Registro de entidades de memoria democráti"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "beps": [
@@ -19895,6 +20009,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-38",
       "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
     ]
   ],
   "betunes": [
@@ -19935,6 +20055,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ]
+  ],
+  "bestreta": [
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ]
 };

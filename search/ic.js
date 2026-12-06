@@ -2071,6 +2071,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "icjce": [

@@ -1977,6 +1977,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-34",
       "Artículo 34. Comunicaciones y autorizaciones de quemas "
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "jaen": [

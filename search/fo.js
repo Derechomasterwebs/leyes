@@ -661,6 +661,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-76",
+      "Artículo 76. Prerrogativas de la Administración."
     ]
   ],
   "fondeados": [
@@ -765,6 +795,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title12",
       "art-229",
       "Artículo 229. Tasa T-4. Pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-73",
+      "Artículo 73. Abandono de barcos, vehículos y otros ense"
     ]
   ],
   "forma": [
@@ -18343,6 +18385,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-7",
       "Artículo 7. Medidas de promoción del Tercer Sector de A"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "fondo": [
@@ -27869,6 +27935,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-61",
       "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad y promoción."
     ]
   ],
   "formados": [
@@ -28579,6 +28651,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-20",
+      "Artículo 20. Formación de profesionales y del personal "
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title2",
+      "art-14",
+      "Artículo 14. Liquidación del presupuesto."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-19",
+      "Artículo 19. Unidades para la igualdad."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-12",
+      "Artículo 12. Accesibilidad en las edificaciones de nuev"
     ]
   ],
   "foro": [
@@ -47139,6 +47235,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisiones de seguimiento del Fondo de Rec"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-26",
+      "Artículo 26. Unidades de convivencia excepcionales."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-21",
+      "Artículo 21. Las familias LGTBI."
     ]
   ],
   "formal": [
@@ -48841,6 +48949,36 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-21",
       "Artículo 21. Comprobación administrativa."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title9",
+      "art-150",
+      "Artículo 150. Estatuto personal del titular o de la tit"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-117-bis",
+      "Artículo 117 bis. Colaboración social en la gestión de "
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-44",
+      "Artículo 44. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title5",
+      "art-26",
+      "Artículo 26. Actas de la inspección del juego."
     ]
   ],
   "formularan": [
@@ -49991,6 +50129,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-35",
       "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-48",
+      "Artículo 48. Procedimiento para el otorgamiento en régi"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-71",
+      "Artículo 71. Cesión de uso a otras entidades."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-20",
+      "Artículo 20. Inicio del procedimiento de investigación "
     ]
   ],
   "fomente": [
@@ -50449,6 +50605,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-123",
+      "Artículo 123. Principios e instrumentos de economía cir"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-14",
+      "Artículo 14. Cultura, ocio y deporte."
     ]
   ],
   "formalizados": [
@@ -54431,6 +54605,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-74",
       "Artículo 74. Información para la efectividad de la part"
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title2",
+      "art-5",
+      "Art. 5."
     ]
   ],
   "forense": [
@@ -55159,6 +55339,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-66",
       "Artículo 66. Especialización del personal funcionario y"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-37",
+      "Artículo 37. Unidades de valoración integral de la viol"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
     ]
   ],
   "foros": [
@@ -60597,6 +60789,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-99",
       "Artículo 99. Redes de cooperación municipal y local."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-31",
+      "Artículo 31. Formalización de la concesión."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-85",
+      "Artículo 85. Formalización."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-96",
+      "Artículo 96. Reglas generales para las adquisiciones a "
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación de personal con cargo a los c"
     ]
   ],
   "formulasen": [
@@ -61579,6 +61795,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de inspección."
     ]
   ],
   "formularse": [
@@ -64903,6 +65125,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-99",
       "Artículo 99. Redes de cooperación municipal y local."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-65",
+      "Artículo 65. Operaciones para cubrir necesidades transi"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-67-bis",
+      "Artículo 67 bis. Operaciones financieras que no increme"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-ter",
+      "Artículo 22 ter. Deducción por gastos veterinarios deri"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-70",
+      "Artículo 70. Ratificación de las actuaciones."
     ]
   ],
   "forzoso": [
@@ -67161,6 +67407,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principio de desarrollo sostenible."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
     ]
   ],
   "fotografia": [
@@ -67745,6 +68003,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-10",
       "Artículo 10. Acreditación profesional."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "formulase": [
@@ -68061,6 +68325,24 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
     ]
   ],
   "forzada": [
@@ -68363,6 +68645,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "forenses": [
@@ -69259,6 +69565,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-17",
       "Artículo 17. Composición y constitución."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-21",
+      "Artículo 21. Formación en el ámbito judicial."
     ]
   ],
   "formasen": [
@@ -69755,6 +70067,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-50",
       "Artículo 50. Derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-105",
+      "Artículo 105. Movilidad por necesidades organizativas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-44",
+      "Artículo 44. Traslados forzosos."
     ]
   ],
   "formalizando": [
@@ -70509,6 +70833,60 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Compensación económica extraordinaria en la"
+    ],
+    [
+      "BOE-A-2013-355",
+      "title2",
+      "art-2",
+      "Artículo 2. Utilidad pública."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-71",
+      "Artículo 71. Centros de acogida y servicios de urgencia"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-13",
+      "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-14",
+      "Artículo 14. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-21",
+      "Artículo 21. Competencias de las administraciones públi"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "fomentando": [
@@ -71575,6 +71953,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-105",
       "Artículo 105. Acuerdo de iniciación de procedimiento."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-9",
+      "Artículo 9. Obligaciones de los titulares de proyectos "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-48",
+      "Artículo 48. Modificación de la declaración ambiental e"
     ]
   ],
   "fotocopia": [
@@ -72093,6 +72483,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124",
+      "Artículo 124. Pago y justificación."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title1",
+      "art-4",
+      "Art. 4."
     ]
   ],
   "fortalecimiento": [
@@ -74331,6 +74733,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-75",
       "Artículo 75. Procedimiento expropiatorio y declaración "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-19",
+      "Artículo 19. Derechos legales de tanteo y retracto de l"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-96",
+      "Artículo 96. Red de vigilancia y control de la contamin"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-113",
+      "Articulo 113. Red de Vigilancia Radiológica Ambiental d"
     ]
   ],
   "fotovoltaicas": [
@@ -75391,6 +75817,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-19",
       "Artículo 19. Personas que pueden ser socios o socias."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen de los servicios públicos portuari"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-26",
+      "Artículo 26. Obligaciones de depósito."
     ]
   ],
   "forestalmente": [
@@ -75839,6 +76277,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-30",
       "Artículo 30. Reconstrucción de caseríos y su autorizaci"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
     ]
   ],
   "forjado": [
@@ -76135,6 +76579,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-39",
       "Artículo 39. La potestad sancionadora."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-37",
+      "Artículo 37. La potestad sancionadora."
     ]
   ],
   "formarlo": [
@@ -76783,6 +77233,48 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-66",
       "Artículo 66. Liquidaciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-4",
+      "Artículo 4. Mapa de fosas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones sobre las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-6",
+      "Artículo 6. Preservación de las fosas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-7",
+      "Artículo 7. Intervenciones en las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-10",
+      "Artículo 10. Crímenes contra la humanidad y comparecenc"
     ]
   ],
   "fomentandose": [
@@ -78111,6 +78603,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-22",
       "Artículo 22. Del personal formador."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-21",
+      "Artículo 21. Las familias LGTBI."
     ]
   ],
   "formadoras": [
@@ -78661,6 +79159,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-67",
       "Artículo 67. Cierre de la instalación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-97",
+      "Artículo 97. Actividades potencialmente contaminantes d"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-107",
+      "Artículo 107. Criterios generales de competencia munici"
     ]
   ],
   "foco": [
@@ -79119,6 +79629,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "fortaleciendo": [
@@ -79453,6 +79969,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-57",
       "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-67",
+      "Artículo 67. Diligencias de inspección."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-34",
+      "Artículo 34. Medios de ejecución forzosa."
     ]
   ],
   "foliado": [
@@ -79753,6 +80281,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "fotovoltaicos": [
@@ -80121,6 +80655,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos."
     ]
   ],
   "forestadas": [
@@ -80165,6 +80705,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-283",
       "Artículo 283. Incentivos económicos en montes."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-25",
+      "Artículo 25. Del acceso a la propiedad."
     ]
   ],
   "follaje": [
@@ -82355,6 +82901,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Negocios jurídicos excluidos."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-20",
+      "Artículo 20. Personalidad, adscripción, régimen jurídic"
     ]
   ],
   "fotografiarse": [
@@ -82683,6 +83235,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title7",
       "art-129",
       "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "fosos": [
@@ -83783,6 +84341,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "foraneas": [
@@ -83933,6 +84497,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title9",
       "art-72",
       "Artículo 72. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-20",
+      "Artículo 20. Personalidad, adscripción, régimen jurídic"
     ]
   ],
   "formalizasen": [
@@ -84649,6 +85219,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-25",
+      "Artículo 25. Del acceso a la propiedad."
     ]
   ],
   "forppa": [
@@ -84761,6 +85337,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-95",
       "Artículo 95. Tarifas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-5",
+      "Artículo 5. Actuaciones sobre las fosas de la Guerra Ci"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-6",
+      "Artículo 6. Preservación de las fosas."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
     ]
   ],
   "formol": [
@@ -84803,6 +85403,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-20",
       "Artículo 20. Contratación eficiente y centralizada."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-24",
+      "Artículo 24. Grupos de clasificación profesional."
+    ],
+    [
+      "BOE-A-2018-4042",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación de los grupos de clasificación de "
     ]
   ],
   "fotogeologicos": [
@@ -85263,6 +85875,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-64",
       "Artículo 64. Guías de turismo."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-14",
+      "Artículo 14. Apuestas."
     ]
   ],
   "fogasa": [
@@ -85755,6 +86373,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-5",
       "Artículo 5. Custodia de la pureza genética, calidad y g"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-27",
+      "Artículo 27. Actuación administrativa."
     ]
   ],
   "fosilizados": [
@@ -85951,6 +86575,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-119",
       "Artículo 119. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
     ]
   ],
   "formalizandolas": [
@@ -86141,6 +86777,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-28",
       "Artículo 28. Derecho a la integridad física y moral."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-36",
+      "Artículo 36. Infracciones."
     ]
   ],
   "fobica": [
@@ -86221,6 +86863,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title4",
       "art-114",
       "Artículo 114. Asistencia integral y especializada a las"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "fobicos": [
@@ -86647,6 +87295,30 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-56",
       "Artículo 56. Agencias de viajes."
+    ]
+  ],
+  "fondoa": [
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "form": [
+    [
+      "BOE-A-2013-355",
+      "title5",
+      "art-24",
+      "Artículo 24. Fracción orgánica de residuo municipal (FO"
+    ]
+  ],
+  "formosa": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

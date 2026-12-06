@@ -703,6 +703,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-54",
       "Artículo 54. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-74",
+      "Artículo 74. Embargo de bienes y derechos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-60",
+      "Artículo 60. Derechos reales sobre las obras."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-72",
+      "Artículo 72. Escrituras de cancelación hipotecaria."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-28",
+      "Artículo 28. Transmisión y gravamen."
     ]
   ],
   "historico": [
@@ -8191,6 +8215,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-51",
       "Artículo 51. Desarrollo profesional."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-26",
+      "Artículo 26. Unidades de convivencia excepcionales."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-114",
+      "Artículo 114. Excedencia."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-55",
+      "Artículo 55. Permiso de paternidad."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "historica": [
@@ -10699,6 +10747,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-12",
       "Artículo 12. Entidades locales y competencias de los te"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
     ]
   ],
   "hidraulicos": [
@@ -13185,6 +13239,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-65",
       "Artículo 65. Selecciones deportivas gallegas."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "historia": [
@@ -24185,6 +24275,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-86",
       "Artículo 86. Convenios con la Administración general de"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-79",
+      "Artículo 79. Programa de actuación plurianual."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-62",
+      "Artículo 62. Convenios."
     ]
   ],
   "hipotecados": [
@@ -24715,6 +24817,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-54",
       "Artículo 54. Transmisión de derechos reales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-60",
+      "Artículo 60. Derechos reales sobre las obras."
     ]
   ],
   "historial": [
@@ -27277,6 +27385,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-18",
       "Artículo 18. Consideración de la buena fe."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-61",
+      "Artículo 61. Titulización de derechos de cobro."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-62",
+      "Artículo 62. Rescate de la concesión."
     ]
   ],
   "hipotecado": [
@@ -28777,6 +28897,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-14",
       "Artículo 14. Derecho de acceso a la información territo"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-126",
+      "Artículo 126. Responsables de la obligación de reintegr"
     ]
   ],
   "hitos": [
@@ -31743,6 +31869,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-55",
       "Artículo 55. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-15",
+      "Artículo 15. Condiciones sanitarias específicas para lo"
     ]
   ],
   "hidrologico": [
@@ -34329,6 +34473,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos en la prestación de los servicio"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-22",
+      "Artículo 22. Personalidad, adscripción, régimen jurídic"
     ]
   ],
   "hidrogeologicas": [
@@ -34409,6 +34559,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-96",
       "Artículo 96. Hecho imponible."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento de concesiones de aguas subte"
     ]
   ],
   "hidrogeologico": [
@@ -39585,6 +39741,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-14",
       "Artículo 14. Derechos en relación con el contenido de l"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "hincapie": [
@@ -39737,6 +39899,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-20",
       "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "hito": [
@@ -40849,6 +41017,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title12",
       "art-235",
       "Artículo 235. Tasa por ocupación privativa y utilizació"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-65",
+      "Artículo 65. Bonificaciones en tasas por ocupación priv"
     ]
   ],
   "hibridado": [
@@ -43087,6 +43273,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-34",
       "Artículo 34. Carácter estratégico del sector agrario y "
+    ],
+    [
+      "BOE-A-2013-355",
+      "title6",
+      "art-25",
+      "Artículo 25. Otorgamiento de concesiones de aguas subte"
     ]
   ],
   "hidronivel": [
@@ -43497,6 +43689,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-52",
       "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-65",
+      "Artículo 65. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-71",
+      "Artículo 71. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-74",
+      "Artículo 74. Solicitud de inicio de la evaluación de im"
     ]
   ],
   "hidrogenadas": [
@@ -45023,6 +45233,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-35",
       "Artículo 35. Juego de las apuestas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-55",
+      "Artículo 55. Base imponible."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-56",
+      "Artículo 56. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "histidina": [

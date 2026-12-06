@@ -2243,6 +2243,36 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-116",
       "Artículo 116. Estructura económica."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-95",
+      "Artículo 95. Competencia para la autorización y formali"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-108",
+      "Artículo 108. Formalización de los avales."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber general de garantizar la seguridad."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-16",
+      "Artículo 16. Libre acceso a los establecimientos turíst"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title4",
+      "art-24",
+      "Artículo 24. Obligaciones de los usuarios."
     ]
   ],
   "uso": [
@@ -7947,6 +7977,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-49",
       "Artículo 49. Ámbito de aplicación de las normas del pre"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "usufructo": [
@@ -11261,6 +11297,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-9",
+      "Artículo 9. Compatibilidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-68",
+      "Artículo 68. Plazo de presentación de la autoliquidació"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-69",
+      "Artículo 69. Plazo de presentación de la autoliquidació"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "usufructos": [
@@ -11517,6 +11577,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-109",
       "Artículo 109. Concentraciones de fincas rústicas."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title3",
+      "art-46",
+      "Artículo 46. Tipo de gravamen reducido para la adquisic"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "usado": [
@@ -12011,6 +12083,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-52",
       "Artículo 52. Homologación de material de juego."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-39",
+      "Artículo 39. Determinación del patrimonio."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-50",
+      "Artículo 50. Contenido mínimo del acto de otorgamiento."
     ]
   ],
   "usual": [
@@ -12325,6 +12409,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-37",
       "Artículo 37. Competencia y atribuciones del Consejero d"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-26",
+      "Artículo 26. Contenido mínimo de la información al cons"
     ]
   ],
   "usura": [
@@ -12917,6 +13007,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-21",
       "Artículo 21. Accesibilidad y claridad de la identificac"
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-3",
+      "Artículo 3. Censo de personas desaparecidas."
     ]
   ],
   "usurarios": [
@@ -13035,6 +13131,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-28",
       "Artículo 28. Principios rectores de la calidad de las v"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido prestacional técnico de los serv"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-30",
+      "Artículo 30. Servicio de orientación para el empleo."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "usada": [
@@ -13361,6 +13475,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title8",
       "art-108",
       "Artículo 108. Desahucio administrativo."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-66",
+      "Artículo 66. La recuperación de los bienes."
     ]
   ],
   "usarlas": [
@@ -13875,6 +13995,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-157",
+      "Artículo 157. Seguros."
     ]
   ],
   "usufructuaria": [
@@ -14253,6 +14379,42 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-232",
       "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-65",
+      "Artículo 65. La facultad de deslinde."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-66",
+      "Artículo 66. La recuperación de los bienes."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-172",
+      "Artículo 172. Objeto."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-175",
+      "Artículo 175. Objeto."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-177",
+      "Artículo 177. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-182",
+      "Artículo 182. Infracciones."
     ]
   ],
   "usurpados": [
@@ -14261,6 +14423,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-56",
       "Artículo 56. Ejercicio de la potestad de recuperación."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-68",
+      "Artículo 68. El desahucio de bienes."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-177",
+      "Artículo 177. Ejercicio de la potestad de recuperación."
     ]
   ],
   "usucapion": [
@@ -14449,6 +14623,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-32",
       "Artículo 32. Ingresos de los fondos Museísticos."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencia para alterar la calificación de"
     ]
   ],
   "usuj": [
@@ -14727,6 +14907,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title9",
       "art-232",
       "Artículo 232. Infracciones."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title5",
+      "art-76",
+      "Artículo 76. Daños en el dominio público."
     ]
   ],
   "usucapir": [
@@ -14945,6 +15131,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-522-7",
       "Artículo 522-7. Protección."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencia para acordar el desahucio."
     ]
   ],
   "usucapido": [

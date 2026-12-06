@@ -8063,6 +8063,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-28",
+      "Artículo 28. Mapa de la Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "evaluara": [
@@ -15549,6 +15567,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-73",
       "Artículo 73. Evaluación de la participación ciudadana."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title5",
+      "art-89",
+      "Artículo 89. Evaluación."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title5",
+      "art-27",
+      "Artículo 27. Procedimiento."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title5",
+      "art-28",
+      "Artículo 28. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-42",
+      "Artículo 42. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-58",
+      "Artículo 58. Planes Generales Municipales."
     ]
   ],
   "evaluaciones": [
@@ -17943,6 +17997,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-130",
       "Artículo 130. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-15",
+      "Artículo 15. Información de medicamentos."
     ]
   ],
   "evita": [
@@ -18169,6 +18229,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-41",
       "Artículo 41. Niveles de protección."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "evaluen": [
@@ -19423,6 +19489,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-67-octies",
       "Artículo 67 octies. Tramitación urgente."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title4",
+      "art-26",
+      "Artículo 26. Consulta preceptiva al órgano ambiental de"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-13",
+      "Artículo 13. Procedimiento para el otorgamiento de la a"
     ]
   ],
   "evaluadas": [
@@ -19959,6 +20037,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-66",
       "Artículo 66. Comisión de Valoración."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-120",
+      "Artículo 120. Procedimiento de concesión."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-25",
+      "Artículo 25. La Dirección."
     ]
   ],
   "evaluables": [
@@ -20309,6 +20399,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la ley."
     ]
   ],
   "evacuados": [
@@ -20677,6 +20779,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-41",
       "Artículo 41. Informes."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-15",
+      "Artículo 15. Otras disposiciones."
     ]
   ],
   "evacuara": [
@@ -21539,6 +21647,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-37",
       "Artículo 37. Limitaciones al consumo, venta, suministro"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-22",
+      "Artículo 22. Derechos y deberes de los farmacéuticos."
     ]
   ],
   "evaporada": [
@@ -27861,6 +27975,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-61",
       "Artículo 61. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "evitan": [
@@ -27911,6 +28031,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "evaluando": [
@@ -28981,6 +29107,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-39",
       "Artículo 39. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-11",
+      "Artículo 11. Consejo Vasco de Cooperación y Solidaridad"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-ter",
+      "Artículo 95 ter. Control de los fondos europeos."
     ]
   ],
   "evaluadoras": [
@@ -29281,6 +29419,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-34",
       "Artículo 34. Informes técnicos turísticos."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title7",
+      "art-132",
+      "Artículo 132. Principios de gestión de los edificios ad"
     ]
   ],
   "evitaran": [
@@ -29697,6 +29841,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-28",
       "Artículo 28. Control de poblaciones de animales en zona"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-19",
+      "Artículo 19. Comunicación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-28",
+      "Artículo 28. Materiales didácticos."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-47",
+      "Artículo 47. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title1",
+      "art-3",
+      "Artículo 3. Cooperación interadministrativa."
     ]
   ],
   "eventualidad": [
@@ -29825,6 +29999,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-26",
       "Artículo 26. Garantías para el efectivo respeto de los "
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "evacuarse": [
@@ -30003,6 +30183,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
     ]
   ],
   "evitarlos": [
@@ -30137,6 +30323,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-17",
       "Artículo 17. Sistema de autocontrol."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-46",
+      "Artículo 46. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "evacuada": [
@@ -30309,6 +30501,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-88",
       "Artículo 88. Contenido del patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-42",
+      "Artículo 42. Actuaciones de responsabilidad social de l"
     ]
   ],
   "evidenciase": [
@@ -30627,6 +30825,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-186",
       "Artículo 186. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-123",
+      "Artículo 123. Faltas graves."
     ]
   ],
   "evalua": [
@@ -30905,6 +31109,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-20",
       "Artículo 20. Procedimiento de elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evisceracion": [
@@ -31689,6 +31899,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-19",
       "Artículo 19. Menores de edad."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "evolucionen": [
@@ -32761,6 +32977,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la condición de perro de asi"
     ]
   ],
   "evaluandose": [

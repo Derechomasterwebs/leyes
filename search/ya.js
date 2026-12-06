@@ -1209,6 +1209,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title9",
       "art-57",
       "Artículo 57. Canon de vivienda deshabitada."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-82",
+      "Artículo 82. Responsables de las infracciones."
     ]
   ],
   "yacente": [

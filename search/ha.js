@@ -15407,6 +15407,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisitos generales."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-16",
+      "Artículo 16. Enajenación de bienes."
     ]
   ],
   "hacerlo": [
@@ -23791,6 +23797,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-204",
       "Artículo 204. Control de inscripción en el Inventario g"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-103",
+      "Artículo 103. Prescripción."
     ]
   ],
   "haciendose": [
@@ -24633,6 +24645,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-20",
       "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-68",
+      "Artículo 68. Frutos y rentas."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "habilitadas": [
@@ -32389,6 +32413,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-4",
       "Artículo 4. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-22",
+      "Artículo 22. Cuerpos generales y cuerpos especiales de "
     ]
   ],
   "habilita": [
@@ -36189,6 +36219,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-91",
       "Artículo 91. Catálogo gallego de especies amenazadas."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-32",
+      "Artículo 32. Transmisión mortis causa de la explotación"
     ]
   ],
   "habituales": [
@@ -39787,6 +39823,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-65",
       "Artículo 65. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-120",
+      "Artículo 120. Contenido de las cuentas anuales de las e"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-62",
+      "Artículo 62. Convenios."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title3",
+      "art-60",
+      "Artículo 60. Rectificación del inventario."
     ]
   ],
   "haberle": [
@@ -42319,6 +42373,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-8",
+      "Artículo 8. Comisión técnica de desaparecidos y fosas."
     ]
   ],
   "habilitada": [
@@ -44365,6 +44425,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-73",
       "Artículo 73. Sistemas de firma del personal empleado pú"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
     ]
   ],
   "habitaciones": [
@@ -44763,6 +44829,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-54",
       "Artículo 54. El alojamiento en habitaciones de vivienda"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "haciendas": [
@@ -46489,6 +46561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-49",
       "Artículo 49. Composición y estatuto personal."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "hallarse": [
@@ -50073,6 +50157,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-34",
       "Artículo 34. Resolución."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title5",
+      "art-29",
+      "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "hacerlas": [
@@ -51551,6 +51647,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-26",
       "Artículo 26. Reglas especiales."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-38",
+      "Artículo 38. Determinación de los rendimientos."
     ]
   ],
   "habrian": [
@@ -52057,6 +52159,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-46",
       "Artículo 46. Revocación y caducidad."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-33",
+      "Artículo 33. La revocación de la concesión."
     ]
   ],
   "habida": [
@@ -53513,6 +53621,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-68",
       "Artículo 68. Suspensión cautelar de obras."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124",
+      "Artículo 124. Pago y justificación."
     ]
   ],
   "hayanse": [
@@ -54887,6 +55007,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-191",
       "Artículo 191. Venta forzosa."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-120",
+      "Artículo 120. Contenido de las cuentas anuales de las e"
     ]
   ],
   "habria": [
@@ -56713,6 +56839,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-223",
       "Artículo 223. Denuncia y premio en el procedimiento de "
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-174",
+      "Artículo 174. Procedimiento de deslinde."
     ]
   ],
   "habla": [
@@ -57341,6 +57473,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-110",
+      "Artículo 110. Servicio activo."
     ]
   ],
   "habitan": [
@@ -58625,6 +58763,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-72",
       "Artículo 72. Seguimiento de los procesos de participaci"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-97",
+      "Artículo 97. Cobertura presupuestaria de los gastos der"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-117-bis",
+      "Artículo 117 bis. Colaboración social en la gestión de "
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title1",
+      "art-6",
+      "Artículo 6. Uso de medios telemáticos."
     ]
   ],
   "habilitaba": [
@@ -60971,6 +61133,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los servicios de justicia próxima"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de Lanbide-Ser"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-66",
+      "Artículo 66. Presentación de autoliquidación complement"
     ]
   ],
   "habiten": [
@@ -61857,6 +62031,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-57",
       "Artículo 57. Sustitución de las sanciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
     ]
   ],
   "hablantes": [
@@ -62383,6 +62563,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-31",
       "Artículo 31. Derecho a la información y participación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title8",
+      "art-145",
+      "Artículo 145. Funciones del Consejo Vasco para la Inclu"
     ]
   ],
   "haberlas": [
@@ -63207,6 +63393,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-19-ter",
       "Artículo 19 ter. Reducción de la base imponible por la "
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-15",
+      "Artículo 15. Régimen sancionador."
     ]
   ],
   "habitacional": [
@@ -63773,6 +63965,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-8",
       "Artículo 8. Necesidad de vivienda."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "habilitare": [
@@ -64607,6 +64811,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la actividad de jueg"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de los órganos de la comunidad"
     ]
   ],
   "hacerle": [
@@ -65223,6 +65433,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-63",
       "Artículo 63. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-10",
+      "Artículo 10. Crímenes contra la humanidad y comparecenc"
     ]
   ],
   "hablen": [
@@ -65757,6 +65973,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-23",
       "Artículo 23. Alojamientos dotacionales."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de vivienda habitual."
     ]
   ],
   "hac": [
@@ -66327,6 +66549,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Instrumentos de financiación."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen y publicidad de los precios."
     ]
   ],
   "habilitarla": [
@@ -68693,6 +68921,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-38",
       "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
     ]
   ],
   "habilitadoras": [
@@ -68871,6 +69105,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-119",
       "Artículo 119. Museos arqueológicos y de sitio."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-71",
+      "Artículo 71. El procedimiento de desahucio."
     ]
   ],
   "hable": [
@@ -69931,6 +70171,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones generales."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "hangares": [
@@ -70205,6 +70451,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "harmonizacion": [
@@ -70403,6 +70655,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ]
+  ],
+  "haza": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ]
+  ],
+  "hazana": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

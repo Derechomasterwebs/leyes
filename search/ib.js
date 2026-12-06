@@ -1247,6 +1247,30 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title3",
       "art-62",
       "Artículo 62. Contenido."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title2",
+      "art-7",
+      "Artículo 7. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-13",
+      "Artículo 13. El pleno."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-14",
+      "Artículo 14. El comité ejecutivo."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "ibc": [
@@ -2725,6 +2749,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
     ]
   ],
   "ibjove": [

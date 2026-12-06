@@ -7489,6 +7489,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-148-3",
       "Artículo 148 quinto. Tarifas."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-4",
+      "Artículo 4. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-9",
+      "Artículo 9. Sanciones."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas provisionales."
     ]
   ],
   "bursatil": [
@@ -7919,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-19",
       "Artículo 19. Programas y actuaciones complementarias a "
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-11",
+      "Artículo 11. Prevención en el ámbito educativo."
     ]
   ],
   "buscador": [
@@ -9155,6 +9191,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "butlleti": [
@@ -9799,6 +9841,72 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-94",
       "Artículo 94. Sanciones."
+    ],
+    [
+      "BOE-A-2013-355",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimiento para la declaración de utilid"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-10",
+      "Artículo 10. Trámites, documentación y plazos de la eva"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-15",
+      "Artículo 15. Proyectos excluidos y exceptuables de la e"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title3",
+      "art-17",
+      "Artículo 17.Trámites, documentación y plazos de la eval"
+    ],
+    [
+      "BOE-A-2016-11024",
+      "title1",
+      "art-5",
+      "Artículo 5. Baja y cancelación de asientos en el Regist"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title2",
+      "art-9",
+      "Artículo 9. Integración y extinción de cámaras."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-19",
+      "Artículo 19. Reglamento de régimen interior y código de"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-23",
+      "Artículo 23. Convocatoria de elecciones."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-26",
+      "Artículo 26. Presentación y proclamación de candidatura"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "busquedas": [
@@ -9951,6 +10059,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-58",
+      "Artículo 58. Infracciones muy graves."
     ]
   ],
   "bursatiles": [
@@ -11051,6 +11171,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-42",
+      "Artículo 42. Principios de la promoción turística."
     ]
   ],
   "buscaran": [
@@ -11537,6 +11681,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-51",
       "Artículo 51. Contratación del servicio."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "burgos": [
@@ -11737,6 +11893,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-8",
+      "Artículo 8. Administración del Parque."
     ]
   ],
   "burlon": [
@@ -12205,6 +12373,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-42",
       "Artículo 42. Fase intermedia."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title2",
+      "art-7",
+      "Artículo 7. El sector público vasco como agente de coop"
     ]
   ],
   "burocraticas": [
@@ -12479,6 +12653,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-49",
       "Artículo 49. Plan de ordenación cinegética."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-26",
+      "Artículo 26. Desarrollo del recurso turístico."
     ]
   ],
   "buzon": [
@@ -14471,6 +14651,14 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-96",
       "Artículo 96. Cuota líquida."
+    ]
+  ],
+  "bustarejo": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

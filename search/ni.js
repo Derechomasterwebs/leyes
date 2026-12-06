@@ -4715,6 +4715,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-137",
       "Artículo 137. Enajenación de parcelas sobrantes."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title5",
+      "art-26",
+      "Artículo 26. Actas de la inspección del juego."
     ]
   ],
   "niegue": [
@@ -4987,6 +4993,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-22",
+      "Artículo 22. Parcelas sobrantes."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title5",
+      "art-26",
+      "Artículo 26. Actas de la inspección del juego."
     ]
   ],
   "ninos": [
@@ -7177,6 +7195,42 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-119",
       "Artículo 119. Contenido."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-16",
+      "Artículo 16. Recursos de la Hacienda Pública de la Junt"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación del Fondo en los ejercicios 2012, "
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-11",
+      "Artículo 11. Distribución del Fondo para los ejercicios"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-12",
+      "Artículo 12. Distribución del Fondo para los ejercicios"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-14",
+      "Artículo 14. Cláusula de garantía."
     ]
   ],
   "niquel": [
@@ -11879,6 +11933,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-28",
       "Artículo 28. Ámbito educativo."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "niepi": [
@@ -13597,6 +13657,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "nitritos": [
@@ -14063,6 +14129,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-137",
       "Artículo 137. Deberes y facultades del personal control"
+    ],
+    [
+      "BOE-A-2003-10292",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos y funciones."
     ]
   ],
   "nio": [

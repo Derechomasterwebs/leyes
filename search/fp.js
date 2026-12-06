@@ -81,6 +81,12 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "title3",
       "art-29",
       "Artículo 29. Creación de Escalas en el Instituto de Tox"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
     ]
   ],
   "fp2": [
@@ -97,6 +103,30 @@ window.BOE_SEARCH_SHARDS["fp"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "fpji": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
+  ],
+  "fpj": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
+  ],
+  "fp1i": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
     ]
   ]
 };

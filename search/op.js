@@ -18571,6 +18571,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-92",
       "Artículo 92. Eficacia de las causas de disolución."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-40",
+      "Artículo 40. Gastos de carácter plurianual."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "optara": [
@@ -18909,6 +18921,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-65",
       "Artículo 65. Contenido de los planes de sectorización."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "optar": [
@@ -22427,6 +22445,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-63",
       "Artículo 63. Instrumentos públicos de intervención admi"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-20",
+      "Artículo 20. Regulación del procedimiento electoral y d"
     ]
   ],
   "opte": [
@@ -32355,6 +32379,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades de la cooperación riojana."
     ]
   ],
   "operarse": [
@@ -33239,6 +33269,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-70",
       "Artículo 70. Historia social única electrónica."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "oportunamente": [
@@ -34069,6 +34111,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-76",
       "Artículo 76. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-80",
+      "Artículo 80. Tramitación."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-58",
+      "Artículo 58. Elaboración y aprobación de los Programas "
     ]
   ],
   "optase": [
@@ -34607,6 +34661,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-52",
       "Artículo 52. Tipo de gravamen cero."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "optico": [
@@ -34747,6 +34807,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "opalo": [
@@ -34907,6 +34973,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-21",
       "Artículo 21. Recaudación de ingresos de derecho público"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-14",
+      "Artículo 14. Providencia de apremio y suspensión del pr"
     ]
   ],
   "opongan": [
@@ -39277,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-14",
       "Artículo 14. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-12",
+      "Artículo 12. Planes especiales de ordenación de los pue"
     ]
   ],
   "optimicen": [
@@ -40031,6 +40109,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title9",
       "art-171",
       "Artículo 171. Deducciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title3",
+      "art-21",
+      "Artículo 21. Empresas operadoras de máquinas."
     ]
   ],
   "operadora": [
@@ -40669,6 +40753,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title12",
       "art-228",
       "Artículo 228. Tasa T-3. Mercancías."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title3",
+      "art-21",
+      "Artículo 21. Empresas operadoras de máquinas."
     ]
   ],
   "optima": [
@@ -41355,6 +41445,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-28",
+      "Artículo 28. Mapa de la Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title3",
+      "art-20",
+      "Artículo 20. Comisión de Coordinación de Función Públic"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-140",
+      "Artículo 140. Miembros del consejo de administración."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-76",
+      "Artículo 76. Prerrogativas de la Administración."
     ]
   ],
   "oponible": [
@@ -42393,6 +42513,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios del Sistema Vasco de Garantía de"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-3",
+      "Artículo 3. Políticas públicas de empleo y trabajo dign"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-34",
+      "Artículo 34. Servicio de asesoramiento a personas, empr"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-78",
+      "Artículo 78. Contenido de la Estrategia Vasca de Empleo"
     ]
   ],
   "opusieron": [

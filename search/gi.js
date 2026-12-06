@@ -127,6 +127,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-61",
       "Artículo 61. Minorías culturales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
     ]
   ],
   "giro": [
@@ -923,6 +929,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-57",
       "Artículo 57. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title3",
+      "art-14",
+      "Artículo 14. Gestión."
     ]
   ],
   "giros": [
@@ -1081,6 +1093,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-91",
       "Artículo 91. Ingresos y medios de pago."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-76",
+      "Artículo 76. Régimen de ingresos y pagos de la Tesorerí"
     ]
   ],
   "gitana": [
@@ -1509,6 +1527,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title10",
       "art-208",
       "Artículo 208. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-78",
+      "Artículo 78. Declaración, liquidación y pago."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "girada": [
@@ -3505,6 +3535,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-bis",
+      "Artículo 22 bis. Deducción para fomentar el ejercicio f"
     ]
   ],
   "gimnasia": [
@@ -3971,6 +4007,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title6",
       "art-65-ter",
       "Artículo 65 ter. Deducción por inversiones en espectácu"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "girandose": [

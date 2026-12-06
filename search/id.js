@@ -14323,6 +14323,42 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de suministro de información de enti"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-21",
+      "Artículo 21. Obligaciones de las entidades integrantes "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-91",
+      "Artículo 91. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-46",
+      "Artículo 46. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-59",
+      "Artículo 59. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-24",
+      "Artículo 24. Deberes de las personas titulares de la ta"
     ]
   ],
   "ideas": [
@@ -18443,6 +18479,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-94",
       "Artículo 94. Actas e informes de inspección ambiental."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones accesorias."
     ]
   ],
   "identificativa": [
@@ -19171,6 +19213,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title8",
       "art-225",
       "Artículo 225. Procedimiento de deslinde."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-30",
+      "Artículo 30. El voluntariado."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-126",
+      "Artículo 126. Inspecciones ambientales."
     ]
   ],
   "idoneo": [
@@ -20225,6 +20279,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-15",
       "Artículo 15. Obligación de suministrar información."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración con otros gobiernos y con ent"
     ]
   ],
   "idae": [
@@ -21705,6 +21765,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-12",
       "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-64",
+      "Artículo 64. Sustitución en la prestación de servicios."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-112",
+      "Artículo 112. Competencias."
     ]
   ],
   "identifique": [
@@ -23131,6 +23203,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Bienes inmuebles: Tipos."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-39",
+      "Artículo 39. Publicidad de la información relativa a la"
     ]
   ],
   "idiomas": [
@@ -24215,6 +24293,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-17",
       "Artículo 17. Especificidades de los concursos de ideas "
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "identidades": [
@@ -24487,6 +24571,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de la Educación y Formación Perma"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
     ]
   ],
   "identificadores": [
@@ -26077,6 +26179,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-46-quinquies",
       "Artículo 46 quinquies. Asignación presupuestaria y gest"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-43",
+      "Artículo 43. Los programas de gasto."
     ]
   ],
   "ida": [
@@ -28149,6 +28257,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-41",
       "Artículo 41. Sitios utilizados bajo la denominación «.e"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "identificandose": [
@@ -28259,6 +28385,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-132",
       "Artículo 132. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "idiomaticos": [
@@ -28971,6 +29103,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Clasificación del suelo urbano."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan Estratégico para la Igualdad de Mujer"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-25",
+      "Artículo 25. La Dirección."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "ideales": [
@@ -29509,6 +29659,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-76",
       "Artículo 76. Catálogos. Documentación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title4",
+      "art-48",
+      "Artículo 48. Viviendas protegidas."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-28",
+      "Artículo 28. Información en materia de vivienda."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title4",
+      "art-22",
+      "Artículo 22. Personas transexuales. Medidas en el ámbit"
     ]
   ],
   "identification": [
@@ -30393,6 +30573,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "identificarlas": [
@@ -30963,6 +31161,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "ido": [
@@ -31101,6 +31305,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios de la acción voluntaria."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "ideologicos": [
@@ -31545,6 +31755,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-27",
       "Artículo 27. Comunidades castellanas y leonesas en el e"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-17",
+      "Artículo 17. Integración del enfoque de interseccionali"
     ]
   ],
   "identitaria": [

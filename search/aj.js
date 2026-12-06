@@ -3699,6 +3699,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-42",
       "Artículo 42. Calidad de vida y cohesión social."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-4",
+      "Artículo 4. Dimensión local de las políticas públicas d"
     ]
   ],
   "ajustadas": [
@@ -4121,6 +4127,36 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-18",
       "Artículo 18. Subvenciones de las actividades de prevenc"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-51",
+      "Artículo 51. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-57",
+      "Artículo 57. Derechos de los pacientes."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-64",
+      "Artículo 64. Medidas de control de la prescripción."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-51",
+      "Artículo 51. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-109",
+      "Artículo 109. Régimen de intervención."
     ]
   ],
   "ajena": [
@@ -16071,6 +16107,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-69",
       "Artículo 69. Patrimonio Etnográfico."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-39",
+      "Artículo 39. Determinación del patrimonio."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "ajustaren": [
@@ -16713,6 +16761,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-12",
       "Artículo 12. Aplicación del estándar de densidad en sue"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "ajos": [

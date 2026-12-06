@@ -12161,6 +12161,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-103",
       "Artículo 103. Tarifas."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de las políticas públic"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en las políticas públ"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-76",
+      "Artículo 76. Planificación."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "vinculado": [
@@ -15543,6 +15591,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-11",
       "Artículo 11. Criterios generales de publicación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-34",
+      "Artículo 34. Participación en el ámbito deportivo."
     ]
   ],
   "violencia": [
@@ -25229,6 +25283,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-41",
       "Artículo 41. Devengo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "virtuales": [
@@ -25747,6 +25807,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-69",
       "Artículo 69. Finalidad de la participación ciudadana y "
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-14",
+      "Artículo 14. Apuestas."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title3",
+      "art-12",
+      "Artículo 12. Oferta turística."
     ]
   ],
   "viabilidad": [
@@ -28069,6 +28141,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-3",
       "Artículo 3. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title1",
+      "art-4",
+      "Artículo 4. Concepto de familia monoparental."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-13",
+      "Artículo 13. Accesibilidad en las edificaciones existen"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "viceversa": [
@@ -28833,6 +28929,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-13",
       "Artículo 13. Titularidad y recursos humanos de las ofic"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-79",
+      "Artículo 79. Promoción interna del personal funcionario"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "vinculos": [
@@ -29941,6 +30055,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-71",
       "Artículo 71. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-55",
+      "Artículo 55. Derechos individuales."
     ]
   ],
   "victima": [
@@ -37941,6 +38061,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-118",
       "Artículo 118. Régimen de adjudicación o cesión."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-92",
+      "Artículo 92. La comprobación material del gasto."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-29",
+      "Artículo 29. Garantías."
     ]
   ],
   "videoconferencias": [
@@ -42989,6 +43121,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-27",
       "Artículo 27. Actividad clandestina, oferta ilegal e int"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-168-bis",
+      "Artículo 168 bis. Supervisión continua."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas denunciantes."
     ]
   ],
   "vinieran": [
@@ -44403,6 +44547,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-48",
       "Artículo 48. Funcionamiento del consejo rector."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-92",
+      "Artículo 92. La comprobación material del gasto."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title8",
+      "art-146",
+      "Artículo 146. Sesiones."
     ]
   ],
   "viajeros": [
@@ -49129,6 +49285,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-29",
       "Artículo 29. Planes y programas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto de mutación demanial."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-89",
+      "Artículo 89. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-3331",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación con el orden jurisdiccional pen"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "viviendas": [
@@ -52931,6 +53117,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-78",
       "Artículo 78. Régimen retributivo."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-12",
+      "Artículo 12. Vinculación a los servicios de inclusión."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-156",
+      "Artículo 156. Efectos de los informes de control financ"
     ]
   ],
   "viniendo": [
@@ -54139,6 +54337,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-40",
       "Artículo 40. Provisión de los puestos de personal direc"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-5",
+      "Artículo 5. Cláusula general antidiscriminatoria."
     ]
   ],
   "vital": [
@@ -57165,6 +57375,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-21",
       "Artículo 21. Efectos de la autorización."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-52",
+      "Artículo 52. Extinción."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title9",
+      "art-157",
+      "Artículo 157. Seguros."
     ]
   ],
   "viables": [
@@ -58515,6 +58737,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-170",
       "Artículo 170. Fuerza mayor."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-11",
+      "Artículo 11. Colaboración con otros gobiernos y con ent"
     ]
   ],
   "vigas": [
@@ -59227,6 +59461,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4-sexies",
       "Artículo 4 sexies. Subvenciones gestionadas."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-5",
+      "Artículo 5. Adaptación y transformación de Ferrocarrile"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-104",
+      "Artículo 104. Calidad acústica en áreas protegidas."
     ]
   ],
   "visitas": [
@@ -62515,6 +62761,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-76",
       "Artículo 76. Patrimonio Histórico-Industrial."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "viajes": [
@@ -67303,6 +67555,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación y definiciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-39",
+      "Artículo 39. Comarcas y municipios turísticos."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-43",
+      "Artículo 43. Fiestas de interés turístico de la Comunid"
     ]
   ],
   "visuales": [
@@ -67935,6 +68199,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-10",
       "Artículo 10. Financiación."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "vistos": [
@@ -68003,6 +68279,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title10",
+      "art-197",
+      "Artículo 197. Constitución y adopción de acuerdos."
     ]
   ],
   "videojuegos": [
@@ -68155,6 +68437,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-38",
       "Artículo 38. Condiciones relativas a la venta de videoj"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "vidrio": [
@@ -71253,6 +71541,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title5",
+      "art-30",
+      "Artículo 30. El voluntariado."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-53",
+      "Artículo 53. Deber de abstención."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-181",
+      "Artículo 181. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "viajen": [
@@ -71387,6 +71699,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-105",
       "Artículo 105. Bonificaciones y recargos."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-8",
+      "Artículo 8. Ejercicio del derecho."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-41",
+      "Artículo 41. Ayudas para la promoción de la accesibilid"
     ]
   ],
   "viajado": [
@@ -71739,6 +72063,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del sistema."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "viven": [
@@ -72395,6 +72737,54 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-77",
       "Artículo 77. Valorización del medio rural y costero no "
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las personas usuarias, pro"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-13",
+      "Artículo 13. Reconocimiento."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title3",
+      "art-16",
+      "Artículo 16. Suspensión de la condición de perro de asi"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-17",
+      "Artículo 17. Acción social."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-1",
+      "Artículo 1. Regulación de las fiestas y los espectáculo"
     ]
   ],
   "violencias": [
@@ -73105,6 +73495,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-13",
       "Artículo 13. Contenido mínimo de los estatutos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-10-bis",
+      "Artículo 10 bis. Programas dirigidos a hombres para la "
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-35-bis",
+      "Artículo 35 bis. Atención integral."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-29",
+      "Artículo 29. Derecho a la atención y al asesoramiento j"
     ]
   ],
   "vizcaya": [
@@ -73315,6 +73735,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-4",
+      "Artículo 4. Hecho imponible."
     ]
   ],
   "vigila": [
@@ -74443,6 +74869,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
     ]
   ],
   "vinieren": [
@@ -75517,6 +75949,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-85",
+      "Artículo 85. Concurrencia de normas. Vinculaciones con "
     ]
   ],
   "vinculandose": [
@@ -76295,6 +76733,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-9",
       "Artículo 9. Limitación y vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-46",
+      "Artículo 46. Convocatorias de pruebas selectivas."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-39",
+      "Artículo 39. Especialidad cualitativa y cuantitativa de"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-8",
+      "Artículo 8. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-130",
+      "Artículo 130. Concurrencia de sanciones."
     ]
   ],
   "viese": [
@@ -76575,6 +77037,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-38",
       "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
     ]
   ],
   "vive": [
@@ -76823,6 +77291,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos generales para ser titular."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-14",
+      "Artículo 14. Detección y atención a la violencia de gén"
     ]
   ],
   "violentos": [
@@ -77347,6 +77827,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-15",
       "Artículo 15. Derecho de acceso a los establecimientos."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-27",
+      "Artículo 27. Currículum."
     ]
   ],
   "virus": [
@@ -77799,6 +78285,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2016-11025",
+      "title1",
+      "art-3",
+      "Artículo 3. Requisitos para obtener la ayuda."
     ]
   ],
   "visibilidad": [
@@ -79785,6 +80283,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-44",
       "Artículo 44. Deberes y responsabilidades ciudadanas de "
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "vision": [
@@ -81681,6 +82185,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-25",
       "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "videos": [
@@ -82217,6 +82733,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-81",
       "Artículo 81. Facultades."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-30",
+      "Artículo 30. Información a disposición del público."
     ]
   ],
   "victimizacion": [
@@ -82507,6 +83029,36 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-59",
       "Artículo 59. Calidad de los espacios de atención."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-6",
+      "Artículo 6. Líneas de investigación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-77",
+      "Artículo 77. Coordinación interinstitucional."
     ]
   ],
   "visibilizando": [
@@ -82533,6 +83085,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-55",
       "Artículo 55. Políticas de ordenación territorial, urban"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title3",
+      "art-17",
+      "Artículo 17. Integración del enfoque de interseccionali"
     ]
   ],
   "violaciones": [
@@ -82895,6 +83453,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-24",
+      "Artículo 24. Tutela judicial y administrativa del derec"
     ]
   ],
   "viera": [
@@ -83217,6 +83787,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Registro de personas excluidas de acceso al"
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title1",
+      "art-5",
+      "Artículo 5. Concepto de unidad familiar o de convivenci"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-10",
+      "Artículo 10. Procedimiento y efectos de aprobación de l"
     ]
   ],
   "vitalicios": [
@@ -83839,6 +84421,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-14",
       "Artículo 14. Transformación de las oficinas que prestan"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title4",
+      "art-28",
+      "Artículo 28. Órganos de gobierno en funciones."
     ]
   ],
   "vicerrectoras": [
@@ -85809,6 +86397,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-39",
       "Artículo 39. Reducciones propias de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-125",
+      "Artículo 125. Reintegro."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-5",
+      "Artículo 5. Competencia para alterar la calificación de"
     ]
   ],
   "viudo": [
@@ -86243,6 +86843,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-60",
       "Artículo 60. Tratamiento fiscal de las parejas estables"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-32",
+      "Artículo 32. Transmisión mortis causa de la explotación"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-34",
+      "Artículo 34."
     ]
   ],
   "viuda": [
@@ -87991,6 +88615,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Deberes de las personas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-104",
+      "Artículo 104. Calidad acústica en áreas protegidas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-135",
+      "Artículo 135. Infracciones."
     ]
   ],
   "vientos": [
@@ -89115,6 +89763,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-54",
       "Artículo 54. Tasa por la prestación de servicios de aná"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "vivero": [
@@ -90285,6 +90939,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-80",
       "Artículo 80. Funciones de la Inspección de Turismo."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title4",
+      "art-23",
+      "Artículo 23. Derechos de los usuarios."
     ]
   ],
   "vigesimotercera": [
@@ -92409,6 +93069,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-12",
+      "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-45",
+      "Artículo 45. Seguridad y salud laboral."
     ]
   ],
   "viesen": [
@@ -92649,6 +93321,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Integración del contenido urbanístico del "
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-65",
+      "Artículo 65. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-81",
+      "Artículo 81. Consultas de interés del mercado."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2015-4792",
+      "title1",
+      "art-5",
+      "Artículo 5. Ámbitos de actuación."
     ]
   ],
   "violento": [
@@ -92807,6 +93503,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-19",
       "Artículo 19. Prohibiciones de acceso a locales y portal"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Concepto de víctima de violencia de gén"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-29-ter",
+      "Artículo 29 ter. Protección a personas mayores, con dis"
     ]
   ],
   "visitara": [
@@ -95287,6 +95995,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Sensibilización y difusión."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-61",
+      "Artículo 61. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "vitoria": [
@@ -95415,6 +96141,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-77",
       "Artículo 77. Límites a la edificabilidad urbanística."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-90",
+      "Artículo 90. Naturaleza, sede y régimen jurídico."
     ]
   ],
   "vigo": [
@@ -95923,6 +96655,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-43",
       "Artículo 43. Ocupación de espacios en edificios adminis"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-43",
+      "Artículo 43. Ocupación de espacios en edificios destina"
     ]
   ],
   "viceconsejeria": [
@@ -96135,6 +96873,30 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title8",
+      "art-142",
+      "Artículo 142. Comisión Interinstitucional para la Inclu"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-95-bis",
+      "Artículo 95 bis. Informes de control financiero de subv"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas de protección."
     ]
   ],
   "visceras": [
@@ -98659,6 +99421,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "viejo": [
@@ -101219,6 +101987,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-57",
       "Artículo 57. Jóvenes e igualdad entre hombres y mujeres"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
     ]
   ],
   "vibracion": [
@@ -104067,6 +104847,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-62",
       "Artículo 62. Competencias."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-23",
+      "Artículo 23. Atribuciones."
     ]
   ],
   "viroides": [
@@ -104709,6 +105495,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Composición."
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title3",
+      "art-16",
+      "Artículo 16. Los vicepresidentes y/o las vicepresidenta"
     ]
   ],
   "virtualidad": [
@@ -106351,6 +107143,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "articulo-23-libertad-de-expresion-y-de-catedra",
       "Artículo. 23 Libertad de expresión y de cátedra."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "violoncello": [
@@ -107501,6 +108299,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vinateros": [
@@ -108879,6 +109683,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-231-15",
       "Artículo 231-15. Régimen de los bienes adquiridos con p"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "viduales": [
@@ -108919,6 +109729,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-63",
+      "Artículo 63. Participación social de las mujeres."
     ]
   ],
   "visibilizara": [
@@ -109181,6 +109997,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-17",
+      "Artículo 17. Accesibilidad en el transporte de personas"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-36",
+      "Artículo 36. Mantenimiento de los medios de transporte "
     ]
   ],
   "vincularlos": [
@@ -109693,6 +110527,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-40",
       "Artículo 40. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
     ]
   ],
   "viceconsejeros": [
@@ -109767,6 +110607,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-40",
       "Artículo 40. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
     ]
   ],
   "viajera": [
@@ -109781,6 +110627,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "vivac": [
@@ -110005,6 +110857,46 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ]
+  ],
+  "visibiliza": [
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ]
+  ],
+  "vinculasen": [
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-15",
+      "Artículo 15. Afectación de bienes y derechos."
+    ]
+  ],
+  "viandantes": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de acceso a los puertos."
+    ]
+  ],
+  "videodiscos": [
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
+    ]
+  ],
+  "visitarse": [
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-50",
+      "Artículo 50. Funciones de control e inspección turístic"
     ]
   ]
 };

@@ -667,6 +667,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-72",
       "Artículo 72. Concepto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-41",
+      "Artículo 41. Ayudas para la promoción de la accesibilid"
     ]
   ],
   "rural": [
@@ -3659,6 +3671,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-24",
       "Artículo 24. Contratación documentalmente simplificada."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-50",
+      "Artículo 50. Fondo de contingencia de ejecución presupu"
     ]
   ],
   "rurales": [
@@ -6835,6 +6853,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Deber de preservación y respeto medioambien"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "ruinosas": [
@@ -8683,6 +8707,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-22",
       "Artículo 22. Procedimiento para la gestión de la biomas"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
     ]
   ],
   "ruedas": [
@@ -9787,6 +9817,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-50",
       "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "rubricado": [
@@ -11487,6 +11523,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-120",
       "Artículo 120. Delimitación de reservas."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-21",
+      "Artículo 21. Procedimiento de adjudicación directa."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-35",
+      "Artículo 35. Del destino de los bienes adscritos a la C"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-108",
+      "Artículo 108. Procedimiento."
     ]
   ],
   "ruinas": [
@@ -12411,6 +12465,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-72",
       "Artículo 72. Presentación de la declaración responsable"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-94",
+      "Artículo 94. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-104",
+      "Artículo 104. Calidad acústica en áreas protegidas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-135",
+      "Artículo 135. Infracciones."
     ]
   ],
   "rumania": [
@@ -13585,6 +13663,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos y Apuestas."
     ]
   ],
   "rutina": [
@@ -14533,6 +14617,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "ruidosas": [
@@ -14555,6 +14645,14 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-25",
       "Artículo 25. Criterios para la tipificación de las zona"
+    ]
+  ],
+  "ruesga": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ]
 };

@@ -155,6 +155,12 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "title5",
       "art-89",
       "Artículo 89. Excepción a la disposición general."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "ptgas": [

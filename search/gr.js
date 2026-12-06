@@ -6223,6 +6223,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-92",
       "Artículo 92. Documentos y bienes bibliográficos de cará"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas de selección."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-23",
+      "Artículo 23. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-81",
+      "Artículo 81. Tipificación de infracciones."
     ]
   ],
   "gravemente": [
@@ -11895,6 +11919,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-81",
       "Artículo 81. Fomento de la participación en el Sistema "
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "grafica": [
@@ -13131,6 +13161,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-23",
+      "Artículo 23. Constancia de las condiciones de las ofert"
     ]
   ],
   "grabacion": [
@@ -15417,6 +15453,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-134",
       "Artículo 134. Composición de la Mesa de Contratación."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
     ]
   ],
   "grados": [
@@ -19319,6 +19361,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-58",
       "Artículo 58. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-121",
+      "Artículo 121. Faltas disciplinarias."
     ]
   ],
   "gravedad": [
@@ -20595,6 +20643,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-84",
       "Artículo 84."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-183",
+      "Artículo 183. Sanciones."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-55",
+      "Artículo 55. Criterios de graduación de las sanciones."
     ]
   ],
   "graduaran": [
@@ -21167,6 +21233,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-59",
       "Artículo 59. Graduación."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-189",
+      "Artículo 189. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title4",
+      "art-47",
+      "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-83",
+      "Artículo 83. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-40",
+      "Artículo 40. Sanciones correspondientes a las infraccio"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title6",
+      "art-56",
+      "Artículo 56. Sanciones accesorias."
     ]
   ],
   "grandes": [
@@ -22413,6 +22509,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title3",
+      "art-22",
+      "Artículo 22. La Defensora o el Defensor de la igualdad "
     ]
   ],
   "gravamen": [
@@ -26797,6 +26899,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "gratuitos": [
@@ -27603,6 +27711,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-47",
+      "Artículo 47. Principios informadores."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-58",
+      "Artículo 58. Acuerdos de gestión concertada."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-40",
+      "Artículo 40. Bonificación en adquisiciones inter vivos."
     ]
   ],
   "gramos": [
@@ -30859,6 +30991,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-70",
+      "Artículo 70. Recepción de residuos."
     ]
   ],
   "grano": [
@@ -31847,6 +31985,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-85",
       "Artículo 85. Contribuyentes."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-54",
+      "Artículo 54. T3: Tasa a las mercancías."
     ]
   ],
   "gravado": [
@@ -32203,6 +32353,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-18",
       "Artículo 18. Simulación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "graven": [
@@ -33009,6 +33165,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-86",
       "Artículo 86. Fiscalidad ambiental."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title4",
+      "art-73",
+      "Artículo 73. Acuerdo de cesión."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-96",
+      "Artículo 96. Reglas generales para las adquisiciones a "
     ]
   ],
   "granalla": [
@@ -34217,6 +34385,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-44",
       "Artículo 44. Actividades en las que se permita el acces"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones para la mejora de la empleabi"
     ]
   ],
   "grabara": [
@@ -35987,6 +36161,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-164",
       "Artículo 164. Objeto."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-9",
+      "Artículo 9. Límites a que están sujetos los derechos de"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title3",
+      "art-21",
+      "Artículo 21. Régimen de los derechos económicos de la H"
+    ],
+    [
+      "BOE-A-2003-10292",
+      "title3",
+      "art-12",
+      "Artículo 12. Patrimonio."
     ]
   ],
   "gravimetrica": [
@@ -36621,6 +36813,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-113",
       "Artículo 113. Desarrollo."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-8",
+      "Artículo 8. Accesibilidad en los espacios naturales de "
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-26",
+      "Artículo 26. Condiciones básicas de accesibilidad y no "
     ]
   ],
   "granjas": [
@@ -37429,6 +37633,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-26",
       "Artículo 26. Información y marcado de precios en los es"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-29",
+      "Artículo 29. Información de los precios."
     ]
   ],
   "grad": [
@@ -37753,6 +37963,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-63",
       "Artículo 63. Instrumentos públicos de intervención admi"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-17",
+      "Artículo 17. Potestad de investigación."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-18",
+      "Artículo 18. Potestad de inspección."
     ]
   ],
   "gravosas": [
@@ -39185,6 +39407,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-57",
       "Artículo 57. Información económico-financiera y presupu"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "granada": [
@@ -40227,6 +40461,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-13",
+      "Artículo 13. Máquinas de juego."
     ]
   ],
   "grua": [
@@ -40391,6 +40637,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-231",
       "Artículo 231. Tasa T-6. Servicios de elevación."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
     ]
   ],
   "grada": [
@@ -41385,6 +41637,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-130",
       "Artículo 130. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y definiciones."
     ]
   ],
   "gravosos": [
@@ -41983,6 +42241,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-8",
       "Artículo 8. Intensidad del servicio de ayuda a domicili"
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación del Fondo en los ejercicios 2012, "
     ]
   ],
   "granollers": [
@@ -43287,6 +43551,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-15",
       "Artículo 15. La prevención en el ámbito comunitario."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-57",
+      "Artículo 57. Actuaciones en el ámbito de la salud."
     ]
   ],
   "grafes": [
@@ -43447,6 +43717,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-47",
+      "Artículo 47. Transmisión de la oficina de farmacia."
     ]
   ],
   "gravasen": [
@@ -43499,6 +43775,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-236-27",
       "Artículo 236-27. Actos que requieren autorización judic"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "gravare": [
@@ -44059,6 +44341,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title32",
       "art-682",
       "Artículo 682."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-23",
+      "Artículo 23. Constancia de las condiciones de las ofert"
     ]
   ],
   "gramaticales": [
@@ -48305,6 +48593,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-109-3",
       "Artículo 109 quinto. Tarifas."
+    ]
+  ],
+  "grabando": [
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-23",
+      "Artículo 23. Constancia de las condiciones de las ofert"
+    ]
+  ],
+  "gritemos": [
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ]
 };

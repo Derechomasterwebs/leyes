@@ -517,6 +517,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "municipal": [
@@ -9567,6 +9591,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-78",
       "Artículo 78. Reparación del daño causado e indemnizació"
+    ],
+    [
+      "BOE-A-2013-355",
+      "title5",
+      "art-17",
+      "Artículo 17. Desechos de origen animal y residuos sanit"
     ]
   ],
   "muladares": [
@@ -10021,6 +10051,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "muestreo": [
@@ -12265,6 +12307,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-44",
       "Artículo 44. Funciones de los servicios de farmacia hos"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-59",
+      "Artículo 59. Medicamentos y productos sanitarios inclui"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-44",
+      "Artículo 44. Requisitos y tipología de los centros de a"
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title2",
+      "art-7",
+      "Artículo 7. Determinación y estructura."
     ]
   ],
   "multilingues": [
@@ -12701,6 +12773,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-8",
       "Artículo 8. Limitaciones de la publicidad, promoción, p"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-15",
+      "Artículo 15. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas beneficiarias."
     ]
   ],
   "multidisciplinares": [
@@ -13033,6 +13117,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-5",
       "Artículo 5. Medidas de carácter general para la prevenc"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title3",
+      "art-64",
+      "Artículo 64. Medidas de control de la prescripción."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-41-bis",
+      "Artículo 41 bis. Centros municipales de información a l"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
     ]
   ],
   "mundial": [
@@ -24503,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "multilaterales": [
@@ -30317,6 +30425,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Declaración de emergencia en materia de viv"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuota tributaria."
     ]
   ],
   "mutual": [
@@ -32245,6 +32359,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-233",
       "Artículo 233. Tasa T-8. Tasa de suministros de agua y e"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-33",
+      "Artículo 33. Rescate de las concesiones."
     ]
   ],
   "multiplo": [
@@ -32675,6 +32795,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "murales": [
@@ -34307,6 +34433,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-6",
+      "Artículo 6. De la Administración de la Comunidad Autóno"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad y medios de comunicación."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-43",
+      "Artículo 43. Atención integral especializada."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "mutualismo": [
@@ -38427,6 +38583,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-93",
       "Artículo 93. Funciones de las Bibliotecas, Archivos y M"
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-16",
+      "Artículo 16. Rifas y tómbolas."
     ]
   ],
   "mutualista": [
@@ -41449,6 +41611,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-24",
       "Artículo 24. Régimen de equiparaciones."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-26",
+      "Artículo 26. Mejora de las reducciones de la base impon"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-38",
+      "Artículo 38. Cuota tributaria."
     ]
   ],
   "multigrupo": [
@@ -42047,6 +42221,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación del Reglamento de Juego del Bi"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "mutagenicas": [
@@ -42815,6 +42995,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-59",
+      "Artículo 59. T8: Tasa de suministros."
     ]
   ],
   "multiplicacion": [
@@ -45949,6 +46141,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "multiplicaran": [
@@ -50495,6 +50699,60 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-180",
       "Artículo 180. Bienes de dominio y uso o servicio públic"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7",
+      "Artículo 7. Mutación demanial."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7-bis",
+      "Artículo 7 bis. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title1",
+      "art-7-ter",
+      "Artículo 7 ter. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-9",
+      "Artículo 9. Adquisiciones derivadas del ejercicio de la"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-19",
+      "Artículo 19. Concepto de mutación demanial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-20",
+      "Artículo 20. Mutación demanial interna."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-21",
+      "Artículo 21. Mutación demanial externa."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-22",
+      "Artículo 22. Mutación demanial subjetiva."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-23",
+      "Artículo 23. Depuración física y jurídica de bienes inm"
     ]
   ],
   "mutilado": [
@@ -51117,6 +51375,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-19",
       "Artículo 19. Funciones de los equipos multiprofesionale"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas beneficiarias."
     ]
   ],
   "mutagenos": [
@@ -51425,6 +51689,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "muere": [
@@ -52451,6 +52721,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-30",
       "Artículo 30. Adscripción y mutación demanial."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-24",
+      "Artículo 24. Aceptación de mutaciones demaniales."
     ]
   ],
   "musicas": [
@@ -53025,6 +53301,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-88",
       "Artículo 88. Venta multinivel. Concepto."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-6",
+      "Artículo 6. Enfoques prioritarios."
     ]
   ],
   "multiprofesional": [
@@ -54887,6 +55169,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-92",
       "Artículo 92. Sostenibilidad de las actividades agrofore"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
     ]
   ],
   "multirriesgo": [
@@ -55905,6 +56193,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-45",
       "Artículo 45. Otros documentos a bordo."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-56",
+      "Artículo 56. T5: Tasa a embarcaciones deportivas y de r"
     ]
   ],
   "murcielago": [
@@ -56159,6 +56453,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "muskiz": [
@@ -56967,6 +57267,22 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-156-7",
       "Artículo 156 noveno. Tarifas."
+    ]
+  ],
+  "mundialista": [
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-6",
+      "Artículo 6. Prioridades geográficas."
+    ]
+  ],
+  "muygraves": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-90",
+      "Artículo 90. Prescripción de las sanciones."
     ]
   ]
 };

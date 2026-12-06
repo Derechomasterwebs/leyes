@@ -7795,6 +7795,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-16",
       "Artículo 16. Funciones propias."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title7",
+      "art-75",
+      "Artículo 75. Árbitros."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title7",
+      "art-76",
+      "Artículo 76. Laudo arbitral."
     ]
   ],
   "laudos": [
@@ -9903,6 +9915,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-43",
+      "Artículo 43. Régimen de los servicios públicos portuari"
     ]
   ],
   "laborable": [
@@ -12113,6 +12131,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-41",
       "Artículo 41. Cotos de pesca."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-57",
+      "Artículo 57. Acuerdos abiertos."
     ]
   ],
   "laboratorio": [
@@ -14849,6 +14873,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "lamina": [
@@ -15085,6 +15121,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-63",
+      "Artículo 63. Tasa por ocupación privativa."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-64",
+      "Artículo 64. Tasa por aprovechamiento especial para la "
     ]
   ],
   "lateral": [
@@ -17159,6 +17207,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-75",
       "Artículo 75. Tarifas."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "lapso": [
@@ -17609,6 +17663,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-64",
       "Artículo 64. Obligación de reponer."
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-29-bis",
+      "Artículo 29 bis."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title10",
+      "art-187",
+      "Artículo 187. Ejecución."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-75",
+      "Artículo 75. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-36",
+      "Artículo 36. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-145",
+      "Artículo 145. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -21419,6 +21503,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-6",
       "Artículo 6. Consejeros."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-8",
+      "Artículo 8. Los Vocales."
     ]
   ],
   "lactosa": [
@@ -22507,6 +22597,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-31",
       "Art. 31."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "last": [
@@ -22813,6 +22909,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-568-31",
       "Artículo 568-31. Ejercicio."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "labial": [
@@ -23109,6 +23211,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-90",
       "Artículo 90. Gestión de los contratos de servicios con "
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-54",
+      "Artículo 54. Responsabilidad."
     ]
   ],
   "lavadero": [
@@ -25115,6 +25223,606 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-100",
       "Artículo 100. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición y estructura del Sistema Vasco d"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas titulares y benefi"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-16",
+      "Artículo 16. Requisitos generales para ser titular."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones de las personas titulares y b"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-30",
+      "Artículo 30. Deber de comparecencia."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-45",
+      "Artículo 45. Suspensión por incumplimiento de obligacio"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-46",
+      "Artículo 46. Efectos de la suspensión."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-48",
+      "Artículo 48. Extinción de la prestación."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-64",
+      "Artículo 64. Reintegro de las prestaciones económicas i"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-66",
+      "Artículo 66. Prescripción."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-67",
+      "Artículo 67. Competencia."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-68",
+      "Artículo 68. Principios informadores."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-69",
+      "Artículo 69. Derechos de las personas."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-70",
+      "Artículo 70. Derecho a relacionarse por medios electrón"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-71",
+      "Artículo 71. Tramitación por medios electrónicos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-72",
+      "Artículo 72. Comunicaciones y notificaciones por medios"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-73",
+      "Artículo 73. Inicio del procedimiento de reconocimiento"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-76",
+      "Artículo 76. Resolución."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-78",
+      "Artículo 78. Modelos normalizados de solicitud."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-79",
+      "Artículo 79. Declaraciones responsables en la renta de "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-80",
+      "Artículo 80. Efectos de la declaración responsable."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-82",
+      "Artículo 82. Actualización de la cuantía de la renta de"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-83",
+      "Artículo 83. Objeto e inicio del procedimiento de contr"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-85",
+      "Artículo 85. Control del ingreso mínimo vital."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-87",
+      "Artículo 87. Protección de datos y confidencialidad."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-88",
+      "Artículo 88. Deber de suministro de información de enti"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-89",
+      "Artículo 89. Deber de suministro de información de las "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-90",
+      "Artículo 90. Ejercicio de la potestad de inspección."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-92",
+      "Artículo 92. La inspección de Lanbide-Servicio Vasco de"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-93",
+      "Artículo 93. Funciones de la inspección de Lanbide-Serv"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de Lanbide-Ser"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-96",
+      "Artículo 96. Plan anual de asistencia, inspección y con"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-98",
+      "Artículo 98. Ejercicio de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-99",
+      "Artículo 99. Responsabilidades."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-101",
+      "Artículo 101. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-107",
+      "Artículo 107. Instrumentos y servicios orientados a la "
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-109",
+      "Artículo 109. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-112",
+      "Artículo 112. Valoración inicial de situación y de nece"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-113",
+      "Artículo 113. Valoración y diagnóstico social."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-114",
+      "Artículo 114. Diagnóstico personal sobre empleabilidad."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-116",
+      "Artículo 116. Relación del Programa Integrado y Persona"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-117",
+      "Artículo 117. Partes intervinientes."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-118",
+      "Artículo 118. Contenido del Programa Integrado y Person"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-119",
+      "Artículo 119. Profesional de referencia para el Program"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-120",
+      "Artículo 120. Firma del Programa Integrado y Personal d"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-121",
+      "Artículo 121. Obligaciones de las partes intervinientes"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-122",
+      "Artículo 122. Seguimiento y evaluación del Programa Int"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-125",
+      "Artículo 125. Intercambio de información."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title5",
+      "art-127",
+      "Artículo 127. Programas para la adquisición de competen"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-131",
+      "Artículo 131. Plan Vasco de Inclusión."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-135",
+      "Artículo 135. Formación de profesionales e investigació"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title7",
+      "art-138",
+      "Artículo 138. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title7",
+      "art-139",
+      "Artículo 139. Competencias de Lanbide-Servicio Vasco de"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title9",
+      "art-146",
+      "Artículo 146. Evaluación del Sistema Vasco de Garantía "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos para la mejora de la empleabilida"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a la asistencia personalizada, con"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho al diagnóstico personal sobre la e"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la elaboración de un plan integr"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones para la mejora de la empleabi"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-16",
+      "Artículo 16. Incumplimiento de obligaciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-17",
+      "Artículo 17. Efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-19",
+      "Artículo 19. Red Vasca de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-22",
+      "Artículo 22. Ventanilla única."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración para el desarrollo de las pol"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-26",
+      "Artículo 26. Suficiencia de recursos para la cartera de"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-29",
+      "Artículo 29. Garantía de prestación de la cartera de se"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-31",
+      "Artículo 31. Servicio de formación para el trabajo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos de las personas, empresas y entid"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-41",
+      "Artículo 41. Aprobación, diseño y mantenimiento de los "
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-42",
+      "Artículo 42. Instrumento común para la atención y segui"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-44",
+      "Artículo 44. Instrumento de información y gestión de of"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-46",
+      "Artículo 46. Observatorio Vasco de Empleo y de Formació"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-48",
+      "Artículo 48. Gestión exclusiva por Lanbide-Servicio Púb"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-51",
+      "Artículo 51. Programas complementarios para la mejora d"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-54",
+      "Artículo 54. Programas de empleo con apoyo y acompañami"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-55",
+      "Artículo 55. Programas integrales de activación laboral"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-56",
+      "Artículo 56. Entidades privadas colaboradoras de la Red"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-64",
+      "Artículo 64. Sustitución en la prestación de servicios."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-65",
+      "Artículo 65. Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-70",
+      "Artículo 70. Composición del Consejo Vasco de Políticas"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-71",
+      "Artículo 71. Funciones del Consejo Vasco de Políticas P"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-79",
+      "Artículo 79. Plan trienal de empleo de Euskadi."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title4",
+      "art-83",
+      "Artículo 83. Foro Vasco de Empleo."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title5",
+      "art-87",
+      "Artículo 87. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title5",
+      "art-88",
+      "Artículo 88. Difusión."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title5",
+      "art-89",
+      "Artículo 89. Evaluación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-90",
+      "Artículo 90. Naturaleza, sede y régimen jurídico."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-91",
+      "Artículo 91. Fines y principios de actuación."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-92",
+      "Artículo 92. Funciones."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-93",
+      "Artículo 93. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-94",
+      "Artículo 94. Composición del consejo de administración."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-95",
+      "Artículo 95. Estatutos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-96",
+      "Artículo 96. Contrato programa."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-97",
+      "Artículo 97. Régimen jurídico en relación con las mater"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-98",
+      "Artículo 98. Recursos económicos."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title6",
+      "art-99",
+      "Artículo 99. Personal."
     ]
   ],
   "lapuebla": [
@@ -25383,6 +26091,86 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ]
+  ],
+  "lasinfracciones": [
+    [
+      "BOE-A-2008-3178",
+      "title1",
+      "art-6",
+      "Artículo 6. Competencias de la Agencia Pública de Puert"
+    ]
+  ],
+  "ladeclaracion": [
+    [
+      "BOE-A-2008-3178",
+      "title2",
+      "art-8",
+      "Artículo 8. Efectos de la aprobación de los proyectos."
+    ]
+  ],
+  "latransmision": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-28",
+      "Artículo 28. Transmisión y gravamen."
+    ]
+  ],
+  "lasobras": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-32",
+      "Artículo 32. Caducidad."
+    ]
+  ],
+  "laagencia": [
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-46",
+      "Artículo 46. Creación, contenido y funcionamiento."
+    ]
+  ],
+  "lacomunidad": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-47",
+      "Artículo 47. Concepto, objeto y régimen jurídico."
+    ]
+  ],
+  "latasa": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
+    ]
+  ],
+  "lasoperaciones": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
+    ]
+  ],
+  "laadopcion": [
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-93",
+      "Artículo 93. Medidas provisionales."
+    ]
+  ],
+  "lavin": [
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

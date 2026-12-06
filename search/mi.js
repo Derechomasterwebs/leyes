@@ -2857,6 +2857,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-83",
       "Artículo 83. Concepto y principios inspiradores."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación del desempeño del personal empl"
     ]
   ],
   "millas": [
@@ -13033,6 +13039,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-28",
       "Artículo 28. Financiación."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-29",
+      "Artículo 29. Seguimiento de las declaraciones ambiental"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title5",
+      "art-30",
+      "Artículo 30. Financiación."
     ]
   ],
   "mientras": [
@@ -27917,6 +27935,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-29",
       "Artículo 29. Gastos plurianuales."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-102",
+      "Artículo 102. Contratos mixtos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-36",
+      "Artículo 36. Juzgados de Violencia sobre la Mujer."
+    ],
+    [
+      "BOE-A-2003-10292",
+      "title3",
+      "art-8",
+      "Artículo 8. Convenios de colaboración y participación i"
     ]
   ],
   "mixta": [
@@ -29673,6 +29709,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Grupos políticos municipales."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-24",
+      "Art. 24."
     ]
   ],
   "minoraran": [
@@ -30173,6 +30215,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-34",
       "Artículo 34. Transferencias de créditos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-55",
+      "Artículo 55. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-45",
+      "Artículo 45. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-9",
+      "Artículo 9. Deducción autonómica por inversión en vivie"
     ]
   ],
   "minusvalias": [
@@ -33909,6 +33969,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. Bonificación para contribuyentes discapaci"
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minorias": [
@@ -34331,6 +34397,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-25",
       "Artículo 25. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-7",
+      "Artículo 7. Prioridades sectoriales."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-27",
+      "Artículo 27. Derecho a la atención especializada."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title3",
+      "art-33",
+      "Artículo 33. Planes de salud."
     ]
   ],
   "microfilmes": [
@@ -35663,6 +35753,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-34",
       "Artículo 34. Transferencias de créditos."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Cumplimiento de obligaciones tributari"
     ]
   ],
   "mineralogia": [
@@ -38895,6 +38991,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-38",
       "Artículo 38. Importe y pago de las ayudas."
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-7",
+      "Artículo 7. Dotación del Fondo en los ejercicios 2012, "
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title2",
+      "art-13",
+      "Artículo 13. Cuota tributaria."
     ]
   ],
   "migracion": [
@@ -40147,6 +40255,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-76",
       "Artículo 76. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
     ]
   ],
   "miras": [
@@ -40311,6 +40425,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Intercambio de información."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ministras": [
@@ -43127,6 +43247,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4-bis",
       "Artículo 4 bis. Planes estratégicos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-178",
+      "Artículo 178. Principios generales."
     ]
   ],
   "microempresa": [
@@ -45365,6 +45491,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-92",
       "Artículo 92. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-74",
+      "Artículo 74. Liquidación de los presupuestos."
     ]
   ],
   "milla": [
@@ -45871,6 +46003,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-53",
       "Artículo 53. Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-45",
+      "Artículo 45. Devengo de retribuciones."
     ]
   ],
   "miradores": [
@@ -46157,6 +46295,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Reducción de la base imponible por la adqu"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title3",
+      "art-57",
+      "Artículo 57. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-31",
+      "Artículo 31. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-36",
+      "Artículo 36. Mejora de la reducción estatal de la base "
     ]
   ],
   "microbuses": [
@@ -49133,6 +49289,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-59",
       "Artículo 59. Financiación de enseñanzas regladas no obl"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title4",
+      "art-49",
+      "Artículo 49. Minoración de créditos."
     ]
   ],
   "miercoles": [
@@ -49689,6 +49851,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-15",
       "Artículo 15. Planes municipales contra el cambio climát"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title6",
+      "art-123",
+      "Artículo 123. Principios e instrumentos de economía cir"
     ]
   ],
   "minuto": [
@@ -50329,6 +50497,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-109",
       "Artículo 109. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-52",
+      "Artículo 52. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title7",
+      "art-142",
+      "Artículo 142. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -50489,6 +50669,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-170",
       "Artículo 170. Modificación de las condiciones de adjudi"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-36",
+      "Artículo 36. Igualdad en la cultura."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-32",
+      "Artículo 32. Participación en el ámbito cultural."
     ]
   ],
   "mida": [
@@ -52273,6 +52465,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-10-ter",
       "Artículo 10 ter. Medidas en el ámbito de la educación m"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "minera": [
@@ -53521,6 +53719,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-149",
       "Artículo 149. El control contable y los principios cont"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title6",
+      "art-115",
+      "Artículo 115. Principios contables públicos."
     ]
   ],
   "mitigarlos": [
@@ -54897,6 +55101,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-71",
+      "Artículo 71. Declaración de impacto ambiental."
     ]
   ],
   "minuciosamente": [
@@ -57253,6 +57463,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "miteco": [
@@ -57511,6 +57727,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title15",
       "art-12-2",
       "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-3",
+      "Artículo 3. Delimitación del perímetro del Parque."
     ]
   ],
   "mirame": [
@@ -58751,6 +58973,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-181",
       "Artículo 181. Principios."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-101",
+      "Artículo 101. Planes y programas de mejora de la calida"
     ]
   ],
   "mitma": [
@@ -60223,6 +60451,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-92",
       "Artículo 92. Compatibilidad de derechos."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "mimetismo": [
@@ -60265,6 +60499,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-54",
       "Artículo 54. Justicia."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "minusvalore": [
@@ -60455,6 +60695,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-41",
       "Artículo 41. Financiación de las restauraciones."
+    ],
+    [
+      "BOE-A-2015-4331",
+      "title1",
+      "art-2",
+      "Artículo 2. Conceptos de mecenazgo cultural, científico"
     ]
   ],
   "misoginos": [
@@ -61439,6 +61685,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-89",
       "Artículo 89. Transformación de cooperativas."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-92",
+      "Artículo 92. Cargas y gravámenes."
     ]
   ],
   "miseria": [
@@ -61471,6 +61723,14 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ]
+  ],
+  "misms": [
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-41",
+      "Artículo 41. Retribuciones de los funcionarios que dese"
     ]
   ]
 };

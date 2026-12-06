@@ -6549,6 +6549,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-57",
       "Artículo 57. Reparos de la Intervención General."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-38",
+      "Artículo 38. Determinación de los rendimientos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title2",
+      "art-15",
+      "Artículo 15. Aplazamiento o fraccionamiento de las cant"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-80",
+      "Artículo 80. Naturaleza jurídica de los ingresos deriva"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-81",
+      "Artículo 81. Quebranto de la garantía."
     ]
   ],
   "quedara": [
@@ -8881,6 +8905,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los Ingresos Tributarios d"
     ]
   ],
   "quality": [
@@ -9203,6 +9233,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "quinientos": [
@@ -9691,6 +9739,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-40",
       "Artículo 40. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-30",
+      "Artículo 30. Criterios de planificación en relación con"
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-45",
+      "Artículo 45. Traslado de farmacias de núcleo."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title1",
+      "art-3",
+      "Artículo 3. Autorizaciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-60",
+      "Artículo 60. Sanciones para las infracciones leves."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title6",
+      "art-61",
+      "Artículo 61. Sanciones para las infracciones graves."
     ]
   ],
   "quorum": [
@@ -14745,6 +14823,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-49",
       "Artículo 49. Composición y estatuto personal."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-25",
+      "Artículo 25. La Dirección."
+    ],
+    [
+      "BOE-A-1988-8592",
+      "title4",
+      "art-24",
+      "Art. 24."
     ]
   ],
   "queja": [
@@ -16865,6 +16955,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-34",
       "Artículo 34. Informes técnicos turísticos."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-131",
+      "Artículo 131. Plan Vasco de Inclusión."
     ]
   ],
   "quintos": [
@@ -18281,6 +18377,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-123",
       "Artículo 123. Reparos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-145",
+      "Artículo 145. Reparos."
     ]
   ],
   "quebrados": [
@@ -24855,6 +24957,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-144",
       "Artículo 144. Resolución."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title3",
+      "art-34",
+      "Artículo 34. Efectos de la extinción."
     ]
   ],
   "quebrantado": [
@@ -25085,6 +25193,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-73",
       "Artículo 73. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-80",
+      "Artículo 80. Promoción interna vertical."
     ]
   ],
   "quorums": [
@@ -28113,6 +28227,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title10",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title8",
+      "art-77",
+      "Artículo 77. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title6",
+      "art-32",
+      "Artículo 32. Graduación de las sanciones."
     ]
   ],
   "quincena": [
@@ -28343,6 +28469,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Texto Refundido de la Ley "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-65",
+      "Artículo 65. Suministro de información por los registra"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-71",
+      "Artículo 71. Suministro de información por las entidade"
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title4",
+      "art-74",
+      "Artículo 74. Gestión censal de la tasa."
     ]
   ],
   "quirurgicos": [
@@ -28681,6 +28825,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title5",
+      "art-23",
+      "Artículo 23. Protocolo de atención integral a personas "
     ]
   ],
   "quirurgicas": [
@@ -28977,6 +29127,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-6",
       "Artículo 6. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "queriendo": [
@@ -29489,6 +29645,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Actualización de la fianza."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y a las personas cuidad"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "quedare": [
@@ -29863,6 +30031,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
     ]
   ],
   "qualifications": [
@@ -30369,6 +30543,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
     ]
   ],
   "quemador": [
@@ -30647,6 +30827,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13. No discriminación en el trabajo."
+    ],
+    [
+      "BOE-A-2017-10542",
+      "title1",
+      "art-10",
+      "Artículo 10. Dispositivos de asistencia sanitaria duran"
     ]
   ],
   "quedaria": [
@@ -33953,6 +34139,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-85",
+      "Artículo 85. Cuantía de las sanciones."
     ]
   ],
   "quebraren": [
@@ -34413,6 +34605,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1999-5942",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "quina": [
@@ -34969,6 +35167,22 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "quiensolicite": [
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-58",
+      "Artículo 58. T7: Tasa por ocupación de superficie."
+    ]
+  ],
+  "queer": [
+    [
+      "BOE-A-2016-6310",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

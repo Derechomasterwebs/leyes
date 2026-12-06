@@ -211,6 +211,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title8",
       "art-102",
       "Artículo 102. Definición."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-71",
+      "Artículo 71. Obras de dragado."
     ]
   ],
   "drogas": [
@@ -2025,6 +2031,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-35",
       "Artículo 35. Usos y actividades en suelo rústico."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title5",
+      "art-71",
+      "Artículo 71. Obras de dragado."
     ]
   ],
   "dramaticas": [
@@ -3257,6 +3269,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-12",
       "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-18",
+      "Artículo 18. Personalidad, adscripción, régimen jurídic"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-19",
+      "Artículo 19. Subrogación."
     ]
   ],
   "drogodependientes": [
@@ -4303,6 +4327,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "drenando": [
@@ -4481,6 +4511,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-91",
       "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "drenes": [

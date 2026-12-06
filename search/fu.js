@@ -7191,6 +7191,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title9",
+      "art-181",
+      "Artículo 181. Beneficiarios."
     ]
   ],
   "futuro": [
@@ -23543,6 +23555,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-74",
       "Artículo 74. Información para la efectividad de la part"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title3",
+      "art-80",
+      "Artículo 80. Efectos de la declaración responsable."
     ]
   ],
   "fundamentada": [
@@ -24145,6 +24163,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-60",
       "Artículo 60. Información, promoción y publicidad de med"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title9",
+      "art-120",
+      "Artículo 120. Ejercicio de la potestad disciplinaria."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title2",
+      "art-9",
+      "Artículo 9. Limitaciones del derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-11",
+      "Artículo 11. Deber de intervención."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales."
     ]
   ],
   "fundamento": [
@@ -36199,6 +36241,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-30",
       "Artículo 30. Casinos."
+    ],
+    [
+      "BOE-A-1999-10362",
+      "title2",
+      "art-11",
+      "Artículo 11. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -37559,6 +37607,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-58",
       "Artículo 58. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-86",
+      "Artículo 86. Valoraciones."
+    ],
+    [
+      "BOE-A-2014-8888",
+      "title2",
+      "art-14",
+      "Artículo 14. Apuestas."
     ]
   ],
   "funciona": [
@@ -40071,6 +40137,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-105",
       "Artículo 105. Exenciones."
+    ],
+    [
+      "BOE-A-2016-6312",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fundamentar": [
@@ -41569,6 +41641,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-109",
       "Artículo 109. El procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2008-3179",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de adjudicación de nuevas of"
     ]
   ],
   "fundadamente": [
@@ -41937,6 +42015,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title2",
+      "art-15",
+      "Artículo 15. Expedición de órdenes de pago."
     ]
   ],
   "fundamente": [
@@ -43177,6 +43261,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-27",
       "Artículo 27. Participación de las asociaciones y fundac"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title5",
+      "art-106",
+      "Artículo 106. Autorización para la concesión de avales."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-162",
+      "Artículo 162. Definición."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title6",
+      "art-83",
+      "Artículo 83. Avales prestados por las agencias e instit"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-13",
+      "Artículo 13. Adquisición de bienes y derechos derivada "
     ]
   ],
   "fusionadas": [
@@ -48221,6 +48329,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-6",
       "Artículo 6. Reglas relativas a las aportaciones dinerar"
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-34",
+      "Artículo 34. Educación superior e investigación."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title2",
+      "art-4",
+      "Artículo 4. Representación equilibrada de mujeres y hom"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title7",
+      "art-67",
+      "Artículo 67. Composición."
     ]
   ],
   "fundamentarlo": [
@@ -50829,6 +50955,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-98",
       "Artículo 98. Licitud del tratamiento de datos personale"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-94",
+      "Artículo 94. Facultades de la inspección de Lanbide-Ser"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligaciones para la mejora de la empleabi"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title2",
+      "art-33",
+      "Artículo 33. La revocación de la concesión."
     ]
   ],
   "funcionado": [
@@ -52055,6 +52205,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-40",
       "Artículo 40. Provisión de los puestos de personal direc"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-23",
+      "Artículo 23. Creación, modificación y supresión de los "
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title8",
+      "art-113",
+      "Artículo 113. Mejora de empleo."
     ]
   ],
   "fundamentaron": [
@@ -53719,6 +53881,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Jurado de Expropiación de Galicia."
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-30",
+      "Artículo 30. Inversión de la carga de la prueba."
     ]
   ],
   "funebres": [
@@ -55137,6 +55305,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-21",
       "Artículo 21. Redes secundarias de fajas de gestión de b"
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title1",
+      "art-3",
+      "Artículo 3. Características."
     ]
   ],
   "funerarios": [
@@ -56235,6 +56409,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-43",
       "Artículo 43. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title3",
+      "art-100",
+      "Artículo 100. Contenido de la autorización de emisiones"
     ]
   ],
   "fungible": [
@@ -58581,6 +58761,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto, ámbito y finalidades de la Ley."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-31",
+      "Artículo 31. Servicio de información turística."
     ]
   ],
   "fusiona": [
@@ -60423,6 +60609,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-10",
       "Artículo 10. Aplicación de los importes de la cobertura"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "fumador": [
@@ -61787,6 +61979,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-46",
       "Artículo 46. Principios básicos."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title4",
+      "art-27",
+      "Artículo 27. El puesto de trabajo."
     ]
   ],
   "fustes": [
@@ -61859,6 +62057,14 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-56",
       "Artículo 56. Funciones y facultades de la inspección."
+    ]
+  ],
+  "fustada": [
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ]
 };

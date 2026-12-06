@@ -76,5 +76,21 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "art-132",
       "Artículo 132. Educación en materia de consumo."
     ]
+  ],
+  "cfji": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
+  ],
+  "cf1i": [
+    [
+      "BOE-A-2010-11492",
+      "title2",
+      "art-10",
+      "Artículo 10. Variables que determinan la distribución d"
+    ]
   ]
 };

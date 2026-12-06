@@ -3227,6 +3227,12 @@ window.BOE_SEARCH_SHARDS["cn"] = {
       "title3",
       "art-14-7",
       "Artículo 14 novodecies. Deducción por gastos derivados "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-quater",
+      "Artículo 22 quater. Deducción para familias con enferme"
     ]
   ]
 };

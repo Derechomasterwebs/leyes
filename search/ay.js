@@ -3759,6 +3759,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-50",
       "Artículo 50. Publicidad activa. Principios generales."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-117-bis",
+      "Artículo 117 bis. Colaboración social en la gestión de "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-123",
+      "Artículo 123. Publicidad y Base de Datos de Subvencione"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title6",
+      "art-41",
+      "Artículo 41. Garantía estadística."
     ]
   ],
   "ayuntamiento": [
@@ -5673,6 +5691,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title7",
       "art-55",
       "Artículo 55. De la calidad."
+    ],
+    [
+      "BOE-A-2024-4866",
+      "title5",
+      "art-18",
+      "Artículo 18. Gestión del conocimiento y el aprendizaje."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-27",
+      "Artículo 27. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-26",
+      "Artículo 26. Disposiciones generales."
     ]
   ],
   "ayude": [

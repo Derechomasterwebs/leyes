@@ -4543,6 +4543,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos y deberes del personal de administ"
+    ],
+    [
+      "BOE-A-2017-6423",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
     ]
   ],
   "guardadoras": [
@@ -5055,6 +5061,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-54",
       "Artículo 54. Responsables."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-34",
+      "Artículo 34. Complementos individuales y complementos v"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-45",
+      "Artículo 45. Suspensión por incumplimiento de obligacio"
     ]
   ],
   "guardadores": [
@@ -5943,6 +5961,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-29",
       "Artículo 29. Limitaciones al acceso de personas menores"
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title2",
+      "art-34",
+      "Artículo 34. Complementos individuales y complementos v"
     ]
   ],
   "guardara": [
@@ -6437,6 +6461,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-121",
       "Artículo 121. Orden de prelación."
+    ],
+    [
+      "BOE-A-2016-8518",
+      "title6",
+      "art-42",
+      "Artículo 42. La prestación ambiental sustitutoria."
     ]
   ],
   "guardar": [
@@ -9289,6 +9319,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-30",
       "Artículo 30. Medidas para la prevención, detección y tr"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-20",
+      "Artículo 20. Inicio del procedimiento de investigación "
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title6",
+      "art-39",
+      "Artículo 39. Retribuciones de los funcionarios al servi"
     ]
   ],
   "guie": [
@@ -11837,6 +11885,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-45",
       "Artículo 45. Número de ejemplares del Depósito Patrimon"
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title2",
+      "art-3",
+      "Artículo 3. Derechos inherentes al cargo."
     ]
   ],
   "guarderia": [
@@ -14323,6 +14377,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-29",
       "Artículo 29. Objeto."
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-40",
+      "Artículo 40. Acceso a la historia laboral única por las"
     ]
   ],
   "guiara": [
@@ -14851,6 +14911,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-55",
       "Artículo 55. De la calidad."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "guardas": [
@@ -15267,6 +15333,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-118",
       "Artículo 118. Cuota."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-24",
+      "Artículo 24. Fianza en arrendamientos urbanos."
     ]
   ],
   "guinovart": [
@@ -16561,6 +16633,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-10",
+      "Artículo 10. Adscripción de empresas públicas sanitaria"
     ]
   ],
   "guardan": [
@@ -16793,6 +16871,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title25",
       "art-598",
       "Artículo 598."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-83",
+      "Artículo 83. Criterios de graduación de las sanciones."
     ]
   ],
   "guadalajara": [
@@ -18219,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-59",
       "Artículo 59. Centrales de reservas y mediadoras turísti"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title3",
+      "art-32",
+      "Artículo 32. Accesibilidad en la comunicación en activi"
     ]
   ],
   "guardada": [
@@ -18717,6 +18807,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "guardasen": [
@@ -18757,6 +18853,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title1",
+      "art-3",
+      "Artículo 3. Clasificación."
     ]
   ],
   "guardabarros": [
@@ -19103,6 +19205,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los Entes referidos "
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title3",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "guarnecidas": [
@@ -19217,6 +19325,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title2",
+      "art-15",
+      "Artículo 15. Ayuda humanitaria y ayuda de emergencia."
     ]
   ],
   "guaguas": [

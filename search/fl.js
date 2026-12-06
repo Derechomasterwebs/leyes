@@ -1245,6 +1245,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-230",
       "Artículo 230. Tasa T-5. Embarcaciones de listas sexta y"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
     ]
   ],
   "fletes": [
@@ -1897,6 +1903,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title6",
       "art-80",
       "Artículo 80. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-78",
+      "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-79",
+      "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-80",
+      "Artículo 80. Infracciones muy graves."
     ]
   ],
   "flote": [
@@ -2073,6 +2097,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-36",
       "Artículo 36. Inspecciones y reconocimientos programados"
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-51",
+      "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-52",
+      "Artículo 52. T1: Tasa al buque."
     ]
   ],
   "flujos": [
@@ -6237,6 +6273,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-108",
       "Artículo 108."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title2",
+      "art-5",
+      "Artículo 5. Responsabilidad penal."
     ]
   ],
   "fluvial": [
@@ -10243,6 +10285,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-2-bis",
       "Artículo 2 bis. Definición de otros conceptos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-55",
+      "Artículo 55. Conciliación en el empleo público."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-54",
+      "Artículo 54. Conciliación en el empleo público."
     ]
   ],
   "flexibles": [
@@ -10677,6 +10731,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Medidas extraordinarias en materia de selec"
+    ],
+    [
+      "BOE-A-2024-899",
+      "title3",
+      "art-53",
+      "Artículo 53. Programa de actualización de competencias."
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title5",
+      "art-58",
+      "Artículo 58. Servicios sociocomunitarios."
     ]
   ],
   "fluye": [
@@ -11421,6 +11487,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-19",
       "Artículo 19. Constitución de la fianza."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-57",
+      "Artículo 57. T6: Tasa de uso de equipo e instalaciones."
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title5",
+      "art-28",
+      "Artículo 28. Régimen concertado."
     ]
   ],
   "flexibilizarse": [
@@ -12183,6 +12261,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-51",
       "Artículo 51. Régimen de las operaciones de endeudamient"
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title5",
+      "art-67-bis",
+      "Artículo 67 bis. Operaciones financieras que no increme"
+    ],
+    [
+      "BOE-A-1993-21443",
+      "title3",
+      "art-19",
+      "Artículo 19. Formalización y gestión de las operaciones"
     ]
   ],
   "fluctuacion": [
@@ -12653,6 +12743,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-110",
       "Artículo 110. Los bienes del patrimonio cultural inmate"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title2",
+      "art-20",
+      "Artículo 20. Personalidad, adscripción, régimen jurídic"
     ]
   ],
   "flegt": [
@@ -12809,6 +12905,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title5",
+      "art-60",
+      "Artículo 60. Protocolos de actuación."
     ]
   ],
   "flexibilizada": [
@@ -14586,6 +14688,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-1985-5019",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-18840",
       "title1",
       "art-3",
       "Artículo 3."

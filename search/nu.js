@@ -4607,6 +4607,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Coordinación de las competencias en materi"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "numeracion": [
@@ -7249,6 +7255,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title10",
+      "art-134",
+      "Artículo 134. Constitución y composición de las mesas d"
     ]
   ],
   "nulo": [
@@ -17873,6 +17885,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-67",
       "Artículo 67. Ineficacia por nulidad, separación legal y"
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "nuestro": [
@@ -18667,6 +18685,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-5",
       "Artículo 5. Calidad estadística."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan integral de sensibilización y prevenci"
     ]
   ],
   "nucleares": [
@@ -19847,6 +19871,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-23",
       "Artículo 23. Remisión a la Junta General."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-22-quater",
+      "Artículo 22 quater. Deducción para familias con enferme"
     ]
   ],
   "num": [
@@ -20263,6 +20293,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-25",
       "Artículo 25. Entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-120-bis",
+      "Artículo 120 bis. Procedimiento de gestión presupuestar"
     ]
   ],
   "nutren": [
@@ -21025,6 +21061,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-19",
       "Artículo 19. Derechos reales."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-30",
+      "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
     ]
   ],
   "nudo": [
@@ -21459,6 +21507,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "numeral": [
@@ -22867,6 +22921,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2002-14082",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title2",
+      "art-9",
+      "Artículo 9. El Instituto para la Igualdad."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-28",
+      "Artículo 28. Currículos."
+    ],
+    [
+      "BOE-A-2023-11337",
+      "title4",
+      "art-46",
+      "Artículo 46. Marca de Excelencia en Igualdad."
     ]
   ],
   "nube": [
@@ -24555,6 +24633,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-65",
+      "Artículo 65. Actas de inspección."
     ]
   ],
   "numerado": [
@@ -24945,6 +25029,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-14",
       "Artículo 14. Formación, sensibilización, educación y co"
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "numeraciones": [
@@ -26145,6 +26235,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title10",
       "art-162",
       "Artículo 162. Titularidad compartida."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-19",
+      "Artículo 19. Fondo para Favorecer el Turismo Sostenible"
     ]
   ],
   "nucleido": [
@@ -26219,6 +26315,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-65",
       "Artículo 65. Contenido."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "nucleotidasa": [

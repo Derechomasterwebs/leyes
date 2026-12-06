@@ -12617,6 +12617,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title8",
       "art-63",
       "Artículo 63. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title5",
+      "art-74",
+      "Artículo 74. Prescripción."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title6",
+      "art-90",
+      "Artículo 90. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2014-3754",
+      "title4",
+      "art-27",
+      "Artículo 27. Prescripción de infracciones y sanciones."
     ]
   ],
   "votado": [
@@ -17171,6 +17189,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-88",
       "Artículo 88."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title7",
+      "art-105",
+      "Artículo 105. Movilidad por necesidades organizativas."
     ]
   ],
   "volado": [
@@ -17963,6 +17987,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-95",
       "Artículo 95. Tramitación de los planes parciales."
+    ],
+    [
+      "BOE-A-2016-4175",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión de Impulso del Turismo Sostenible"
     ]
   ],
   "voluntarios": [
@@ -19775,6 +19805,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-51",
       "Artículo 51. Acciones de responsabilidad contra las per"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title10",
+      "art-197",
+      "Artículo 197. Constitución y adopción de acuerdos."
     ]
   ],
   "votarse": [
@@ -23683,6 +23719,30 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-78",
       "Artículo 78. Interconexión del Registro de Autorizacion"
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-11",
+      "Artículo 11. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-14",
+      "Artículo 14. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-29",
+      "Artículo 29. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title2",
+      "art-35",
+      "Articulo 35. Procedimiento."
     ]
   ],
   "voltio": [
@@ -24037,6 +24097,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-12",
       "Artículo 12. Conservación de la historia clínica."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-16",
+      "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "volviesen": [
@@ -25125,6 +25215,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title9",
       "art-179",
       "Artículo 179. Cuota."
+    ],
+    [
+      "BOE-A-2017-10539",
+      "title1",
+      "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
+      "Artículo único. Modificación de la Ley 8/2012, de 19 de"
     ]
   ],
   "voladizos": [
@@ -25163,6 +25259,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-45",
       "Artículo 45. Régimen de intervenciones en el entorno de"
+    ],
+    [
+      "BOE-A-2017-10541",
+      "title4",
+      "art-43",
+      "Artículo 43. Condiciones urbanísticas aplicables."
     ]
   ],
   "volcanicos": [
@@ -26167,6 +26269,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title12",
       "art-126",
       "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-1985-18840",
+      "title2",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "voltreg": [
@@ -26289,6 +26397,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-11",
       "Artículo 11. Cese."
+    ],
+    [
+      "BOE-A-2008-3178",
+      "title4",
+      "art-55",
+      "Artículo 55. T4: Tasa a la pesca fresca."
     ]
   ],
   "von": [

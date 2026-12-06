@@ -862,5 +862,13 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "art-4",
       "Artículo 4. Planificación de la cooperación internacion"
     ]
+  ],
+  "ebap": [
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-10",
+      "Artículo 10. Formación y sensibilización."
+    ]
   ]
 };

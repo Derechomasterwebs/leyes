@@ -3707,6 +3707,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-126",
       "Artículo 126. Notificación a la administración de la tr"
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-145",
+      "Artículo 145. Reparos."
+    ],
+    [
+      "BOE-A-2013-11692",
+      "title7",
+      "art-147",
+      "Artículo 147. Omisión de fiscalización."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title9",
+      "art-124-bis",
+      "Artículo 124 bis. Comprobación de la adecuada justifica"
     ]
   ],
   "omitida": [

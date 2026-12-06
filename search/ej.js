@@ -4607,6 +4607,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-30",
+      "Artículo 30. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2021-17915",
+      "title2",
+      "art-35",
+      "Artículo 35. Mejora de la reducción estatal de la base "
     ]
   ],
   "ejecucion": [
@@ -14045,6 +14057,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-110",
       "Artículo 110. Ejecutividad de las sanciones."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title4",
+      "art-106",
+      "Artículo 106. Prescripción de infracciones y sanciones."
     ]
   ],
   "ejes": [
@@ -14755,6 +14773,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-7",
       "Artículo 7. Ayudas de urgencia."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-129",
+      "Artículo 129. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2023-1405",
+      "title6",
+      "art-131",
+      "Artículo 131. Plan Vasco de Inclusión."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title1",
+      "art-1",
+      "Artículo 1. Principios generales y Ley 9/2007, de 22 de"
+    ],
+    [
+      "BOE-A-2016-6310",
+      "title3",
+      "art-18",
+      "Artículo 18. Participación y solidaridad."
     ]
   ],
   "eje": [
@@ -15537,6 +15579,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios de la Educación y Formación Perm"
+    ],
+    [
+      "BOE-A-1991-10293",
+      "title3",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title2",
+      "art-5",
+      "Artículo 5. Fomento de las investigaciones."
     ]
   ],
   "ejecutiva": [
@@ -24975,6 +25029,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-48",
       "Artículo 48. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-32",
+      "Artículo 32. Educación y formación de los consumidores."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title2",
+      "art-33",
+      "Artículo 33. Objetivos de la formación y la educación."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-44",
+      "Artículo 44. Acciones administrativas de protección."
     ]
   ],
   "ejercerla": [
@@ -25319,6 +25391,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-20",
       "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title5",
+      "art-89",
+      "Artículo 89. Órganos competentes."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title11",
+      "art-190",
+      "Artículo 190. Órganos competentes."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-77",
+      "Artículo 77. Atribución de la potestad sancionadora."
     ]
   ],
   "ejecutarse": [
@@ -36443,6 +36533,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-120",
       "Artículo 120. Ejecución de la garantía."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title3",
+      "art-74",
+      "Artículo 74. Procedimiento de actuación."
     ]
   ],
   "ejecutando": [
@@ -40113,6 +40209,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-47",
       "Artículo 47. Obligación de información."
+    ],
+    [
+      "BOE-A-2003-21619",
+      "title3",
+      "art-23",
+      "Artículo 23. Atribuciones."
     ]
   ],
   "ejercio": [
@@ -40711,6 +40813,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-69",
       "Artículo 69. Finalidad de la participación ciudadana y "
+    ],
+    [
+      "BOE-A-2010-5303",
+      "title7",
+      "art-90",
+      "Artículo 90. La fiscalización previa."
     ]
   ],
   "ejerciten": [
@@ -41439,6 +41547,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-49",
       "Artículo 49. Deberes de las personas administradoras."
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-73",
+      "Artículo 73. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-35",
+      "Artículo 35. Del destino de los bienes adscritos a la C"
+    ],
+    [
+      "BOE-A-2015-4332",
+      "title4",
+      "art-28",
+      "Artículo 28. Comités de Ética Asistencial."
     ]
   ],
   "ejercerlo": [
@@ -41743,6 +41869,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-36",
       "Artículo 36. Vinculación."
+    ],
+    [
+      "BOE-A-2015-5490",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ejecutoria": [
@@ -42405,6 +42537,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-114",
       "Artículo 114. Notificación de las liquidaciones tributa"
+    ],
+    [
+      "BOE-A-2023-12918",
+      "title6",
+      "art-57",
+      "Artículo 57. Derechos individuales ejercidos colectivam"
+    ],
+    [
+      "BOE-A-2008-2493",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto, tipología y manifestaciones de vi"
+    ],
+    [
+      "BOE-A-2016-7994",
+      "title6",
+      "art-65",
+      "Artículo 65. Definición."
     ]
   ],
   "ejemplaridad": [
@@ -42647,6 +42797,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-54",
       "Artículo 54. Principios de actuación."
+    ],
+    [
+      "BOE-A-2014-8820",
+      "title4",
+      "art-86",
+      "Artículo 86. Sanciones accesorias."
     ]
   ],
   "ejercientes": [
@@ -44171,6 +44327,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-38",
       "Artículo 38. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2017-5627",
+      "title2",
+      "art-7",
+      "Artículo 7. Requisitos del titular."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-12",
+      "Artículo 12. Adquisición en procedimientos administrati"
+    ],
+    [
+      "BOE-A-2026-944",
+      "title3",
+      "art-36",
+      "Artículo 36. Necesidad de título habilitante."
     ]
   ],
   "ejercitasen": [
@@ -44683,6 +44857,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-49",
       "Artículo 49. Ejercicio de las opciones."
+    ],
+    [
+      "BOE-A-1999-10364",
+      "title5",
+      "art-41",
+      "Artículo 41. Promoción y comercialización del turismo."
     ]
   ],
   "ejecutoriados": [
@@ -45913,6 +46093,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Precio máximo de referencia."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-25",
+      "Artículo 25. Adscripción."
     ]
   ],
   "ejercitados": [
@@ -47009,6 +47195,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-30",
       "Artículo 30. Funciones."
+    ],
+    [
+      "BOE-A-2026-944",
+      "title2",
+      "art-25",
+      "Artículo 25. Adscripción."
     ]
   ],
   "ejecutor": [
@@ -47771,6 +47963,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-244-bis",
       "Artículo 244 bis. Clasificación de los puestos de Inter"
+    ],
+    [
+      "BOE-A-1999-21488",
+      "title4",
+      "art-72",
+      "Artículo 72. Obligación del ejercicio de acciones."
     ]
   ],
   "ejercitos": [
@@ -50179,6 +50377,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2021-11380",
+      "title2",
+      "art-27",
+      "Artículo 27. Incompatibilidades de la Dirección."
     ]
   ],
   "ejecutarlos": [
@@ -50381,6 +50585,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-226-bis",
       "Artículo 226 bis. Constitución mediante fusión de una s"
+    ],
+    [
+      "BOE-A-2011-4039",
+      "title3",
+      "art-34",
+      "Artículo 34. Bienes no solicitados por sus ocupantes no"
     ]
   ],
   "ejemplarizante": [
@@ -50513,6 +50723,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-425-11",
       "Artículo 425-11. Concurrencia de sustituciones."
+    ],
+    [
+      "BOE-A-2017-10540",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ejemplificacion": [
