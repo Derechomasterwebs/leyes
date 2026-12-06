@@ -5681,6 +5681,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-141",
       "Artículo 141. Atención educativa inclusiva."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-13",
+      "Artículo 13. Reservas Regionales de Caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-21",
+      "Artículo 21. Cotos regionales."
     ]
   ],
   "beneficioso": [
@@ -6851,6 +6863,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-61",
       "Artículo 61. Prohibiciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-160",
+      "Artículo 160. Personas socias."
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title3",
+      "art-17",
+      "Artículo 17. Cuantía."
     ]
   ],
   "benefico": [
@@ -7135,6 +7159,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title12",
       "art-145",
       "Artículo 145. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-41",
+      "Artículo 41. Obra benéfico-social de las cajas de ahorr"
     ]
   ],
   "becas": [
@@ -8891,6 +8921,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-47",
       "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-44",
+      "Artículo 44. Asignación de recursos."
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de tasa."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-16",
+      "Artículo 16. Contribuciones especiales."
     ]
   ],
   "bebidas": [
@@ -11545,6 +11593,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-40",
       "Artículo 40. Sujetos responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "beneficencia": [
@@ -12371,6 +12431,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "beneficiar": [
@@ -12981,6 +13047,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-553-45",
       "Artículo 553-44. Conservación y mantenimiento de los el"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-162",
+      "Artículo 162. Objeto."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-113",
+      "Artículo 113. Concepto y enumeración de los servicios g"
     ]
   ],
   "beneficiara": [
@@ -13177,6 +13261,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-44",
       "Artículo 44. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-24",
+      "Artículo 24. Deberes de las personas usuarias del taxi."
     ]
   ],
   "beneficiados": [
@@ -13431,6 +13521,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-184",
       "Artículo 184. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-44",
+      "Artículo 44. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-100",
+      "Artículo 100. Creación, naturaleza y regulación."
     ]
   ],
   "beneficiadas": [
@@ -13595,6 +13697,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-30",
       "Artículo 30. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-7",
+      "Artículo 7. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-16",
+      "Artículo 16. Contribuciones especiales."
     ]
   ],
   "benefactores": [
@@ -13633,6 +13747,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-10",
       "Artículo 10. Establecimientos de alojamiento."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-131",
+      "Artículo 131. Rentas exentas."
     ]
   ],
   "benevolos": [
@@ -15249,6 +15369,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-38",
+      "Artículo 38. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-148",
+      "Artículo 148. Confederación de Cooperativas de Cataluña"
     ]
   ],
   "beneficiosas": [
@@ -16003,6 +16141,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-34",
       "Artículo 34. Conservación de otras medidas."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-17",
+      "Artículo 17. Conservación de otras medidas."
     ]
   ],
   "betillas": [
@@ -17387,6 +17531,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "beneficiarlos": [
@@ -17815,6 +17965,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "belicos": [
@@ -17957,6 +18113,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "beire": [
@@ -17997,6 +18159,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "benaudalla": [
@@ -18061,6 +18229,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "berrellen": [
@@ -18161,6 +18335,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "benalup": [
@@ -18239,6 +18419,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "bergantinos": [
@@ -18445,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "benegiles": [
@@ -18625,6 +18817,70 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ]
+  ],
+  "berriatua": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "berrobi": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "bernedo": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "beizama": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "berastegi": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "belaunza": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "bedia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "benefited": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

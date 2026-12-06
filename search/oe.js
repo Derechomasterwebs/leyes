@@ -613,6 +613,18 @@ window.BOE_SEARCH_SHARDS["oe"] = {
       "title3",
       "art-21",
       "Artículo 21. Creación de registros y sistemas de inform"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-20",
+      "Artículo 20. Planificación."
     ]
   ]
 };

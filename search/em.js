@@ -1901,6 +1901,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Glosario de términos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-68",
+      "Artículo 68. Iniciación del procedimiento de otorgamien"
     ]
   ],
   "embarcacion": [
@@ -2967,6 +2973,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-183",
       "Artículo 183. Compañías suministradoras de servicios pú"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención y lucha contra la contaminación"
     ]
   ],
   "empresario": [
@@ -16191,6 +16203,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. El Instituto Vasco de Administración Públi"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones y competencias de las personas t"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-116",
+      "Artículo 116. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-18",
+      "Artículo 18. Representación y defensa en juicio y aseso"
     ]
   ],
   "emanadas": [
@@ -16997,6 +17027,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-289",
       "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-324",
+      "Artículo 324."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title4",
+      "art-10-2",
+      "Artículo 10. Funciones del Director Gerente."
     ]
   ],
   "embargo": [
@@ -18549,6 +18591,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-42",
+      "Artículo 42. Informes de la Administración hidraúlica."
     ]
   ],
   "empleados": [
@@ -22327,6 +22381,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-22",
       "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "empleabilidad": [
@@ -23867,6 +23933,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-29",
       "Artículo 29. Medidas para la ejecución de los programas"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-162",
+      "Artículo 162. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-164",
+      "Artículo 164. Objeto."
     ]
   ],
   "emprendedoras": [
@@ -24115,6 +24193,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-178",
+      "Artículo 178. Formación en el cooperativismo."
     ]
   ],
   "emprendimiento": [
@@ -27069,6 +27153,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-100",
       "Artículo 100. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "embutida": [
@@ -27523,6 +27613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-73",
+      "Artículo 73. Ética asistencial."
     ]
   ],
   "empleen": [
@@ -33179,6 +33275,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones propias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68-bis",
+      "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudios y proyectos."
     ]
   ],
   "empleara": [
@@ -34069,6 +34189,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63-ter",
+      "Artículo 63 ter. Contratos de cesión de derechos al uso"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-5",
+      "Artículo 5. El fomento de la solidaridad y la equidad."
     ]
   ],
   "emitidos": [
@@ -36661,6 +36793,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-73",
       "Artículo 73. Clases."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-34",
+      "Artículo 34. Comprobación de valores."
     ]
   ],
   "emitio": [
@@ -40309,6 +40447,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-148",
       "Artículo 148. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "embriaguez": [
@@ -44735,6 +44879,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-29",
+      "Artículo 29. Normas en materia de subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title1",
+      "art-3",
+      "Artículo 3. Titulares de derechos."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulares del derecho."
     ]
   ],
   "emitan": [
@@ -47449,6 +47611,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "emprendedor": [
@@ -48545,6 +48713,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-37",
       "Artículo 37. Competencias."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración con organizaciones profesiona"
     ]
   ],
   "embalaje": [
@@ -51783,6 +51957,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-76",
       "Artículo 76. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-101",
+      "Artículo 101. Prescripción."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-36",
+      "Artículo 36. Disciplina social."
     ]
   ],
   "emiten": [
@@ -52133,6 +52325,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-238",
       "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "embargables": [
@@ -53909,6 +54119,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "emisor": [
@@ -57211,6 +57433,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title10",
       "art-314",
       "Artículo 314. Procedimientos y requisitos para el acces"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal laboral."
     ]
   ],
   "empatado": [
@@ -58823,6 +59051,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-2",
+      "Artículo 2. El objeto de la fiscalización."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "eminentemente": [
@@ -60119,6 +60365,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-75",
       "Artículo 75. Prescripción de las faltas."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-342",
+      "Artículo 342."
     ]
   ],
   "emitiendose": [
@@ -60187,6 +60439,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen presupuestario de la educación."
     ]
   ],
   "emocional": [
@@ -60813,6 +61071,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
     ]
   ],
   "emana": [
@@ -61257,6 +61539,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-44",
       "Artículo 44. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-20",
+      "Artículo 20. Persona socia usuaria."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-117",
+      "Artículo 117. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
     ]
   ],
   "empresarias": [
@@ -62257,6 +62557,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-14",
       "Artículo 14. Examen del cazador."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-67",
+      "Artículo 67. Incapacidades, inhabilitaciones e incompat"
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de acceso y mantenimiento de la "
     ]
   ],
   "empadronamiento": [
@@ -63021,6 +63333,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-4-bis",
       "Artículo 4 bis. Reconocimiento a las personas residente"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-30",
+      "Artículo 30. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-44",
+      "Artículo 44. Unidad perceptora."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "empadronada": [
@@ -63311,6 +63641,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho a la intimidad."
     ]
   ],
   "emitiera": [
@@ -63451,6 +63793,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-40",
+      "Artículo 40. Relaciones y medidas de coordinación entre"
     ]
   ],
   "emergente": [
@@ -64239,6 +64587,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "emblema": [
@@ -64499,6 +64865,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-57",
       "Artículo 57. Denominación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-22",
+      "Artículo 22. Acreditación profesional."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "emprestito": [
@@ -66345,6 +66723,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "embalsadas": [
@@ -66531,6 +66921,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-78",
       "Artículo 78. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-80",
+      "Artículo 80. Transmisión de las aportaciones sociales y"
     ]
   ],
   "empaquetado": [
@@ -67053,6 +67449,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-148",
       "Artículo 148. Plan individualizado de protección."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-42",
+      "Artículo 42. Consentimiento informado."
     ]
   ],
   "empadronado": [
@@ -67651,6 +68059,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-23-bis",
       "Artículo 23 bis. Prohibición de disposición sobre biene"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "embarguen": [
@@ -67869,6 +68283,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-1-2000-de-7-de-enero-",
       "Artículo cuarto. Modificación de la Ley 1/2000, de 7 de"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "emplazado": [
@@ -68297,6 +68717,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-98",
       "Artículo 98. Faltas graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-52",
+      "Artículo 52. Delimitación de la utilización de los espa"
     ]
   ],
   "emplazara": [
@@ -69253,6 +69679,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-31",
+      "Artículo 31. Destinatarios del derecho a la información"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-40",
+      "Artículo 40. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos de las personas menores de edad e"
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidad de convivencia."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-63",
+      "Artículo 63. Prohibiciones e incompatibilidades comunes"
     ]
   ],
   "emplazando": [
@@ -69881,6 +70343,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-28",
+      "Artículo 28. El empoderamiento de la ciudadanía en salu"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-87",
+      "Artículo 87. Profesionales y salud pública."
     ]
   ],
   "empadronadas": [
@@ -70147,6 +70627,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-5",
       "Artículo 5. Titulares del derecho de acceso a los servi"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-6",
+      "Artículo 6. Requisitos de acceso y mantenimiento de la "
     ]
   ],
   "emprendidas": [
@@ -70493,6 +70985,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-5",
       "Artículo 5. Inicio."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-13",
+      "Artículo 13. Inscripción de la cooperativa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-31",
+      "Artículo 31. Tipicidad y prescripción."
     ]
   ],
   "embarazos": [
@@ -71259,6 +71763,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos medioambientales en materia de ag"
     ]
   ],
   "embajador": [
@@ -71515,6 +72025,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-14",
       "Artículo 14. Objetivos y características de la educació"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "emocionalmente": [
@@ -71565,6 +72081,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-30",
       "Artículo 30. Autonomía del paciente menor de edad."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-17",
+      "Artículo 17. Derechos de las personas menores de edad e"
     ]
   ],
   "empatica": [
@@ -72071,6 +72593,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-48",
       "Artículo 48. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "empeorado": [
@@ -72231,6 +72765,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-169",
       "Artículo 169. Plazo para resolución de planes y proyect"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
     ]
   ],
   "embarcado": [
@@ -72389,6 +72929,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-10",
       "Artículo 10. Gratuidad de determinados servicios de com"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "embarcada": [
@@ -73701,6 +74247,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-126",
       "Artículo 126. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-72",
+      "Artículo 72. Régimen sancionador."
     ]
   ],
   "empiricas": [
@@ -73807,6 +74365,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-6",
       "Artículo 6. Integración de ventanillas electrónicas."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "emeticos": [
@@ -74801,6 +75371,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "emprendida": [
@@ -74999,6 +75575,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-45",
       "Artículo 45. Objetivos y áreas de conocimiento."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a realizar la declaración de volun"
     ]
   ],
   "emprenderse": [
@@ -76385,6 +76967,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title11",
       "art-50",
       "Artículo 50. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-34",
+      "Artículo 34. La expresión de la voluntad con carácter p"
     ]
   ],
   "embragarlo": [
@@ -77985,6 +78579,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ]
+  ],
+  "emprendiendo": [
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ]
+  ],
+  "ematen": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ]
+  ],
+  "emparejamiento": [
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ]
 };

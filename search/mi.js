@@ -12865,6 +12865,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-269-2",
       "Artículo 269 nonies. Registro."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto de pequeña empresa y de microempr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-24",
+      "Artículo 24. Limitación en la deducibilidad de determin"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-43",
+      "Artículo 43. Reducción de bases liquidables negativas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
     ]
   ],
   "mientras": [
@@ -15669,6 +15699,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
     ]
   ],
   "migratoria": [
@@ -27239,6 +27275,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title11",
       "art-122-bis",
       "Artículo 122 bis. Objeto de las agrupaciones forestales"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-67",
+      "Artículo 67. Expedientes y documentos electrónicos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-5",
+      "Artículo 5. Clasificación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "mixta": [
@@ -28863,6 +28923,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-135",
       "Artículo 135. Planes Especiales de ordenación de áreas "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-155",
+      "Artículo 155. Objeto, ámbito de actuación y operaciones"
     ]
   ],
   "minoraran": [
@@ -29303,6 +29369,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-45",
       "Artículo 45. Limitaciones de las transferencias de créd"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-25",
+      "Artículo 25. Regla general y reglas especiales de valor"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-97",
+      "Artículo 97. Tributación de los socios o partícipes de "
     ]
   ],
   "minusvalias": [
@@ -33287,6 +33371,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-29",
+      "Artículo 29. Normas en materia de subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "microfilmes": [
@@ -33883,6 +33985,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-80",
       "Artículo 80. Competencias del titular de la Consejería "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-53",
+      "Artículo 53. Tributación mínima."
     ]
   ],
   "milesimas": [
@@ -34523,6 +34631,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-63",
       "Artículo 63. Compromisos de gastos de carácter plurianu"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-93",
+      "Artículo 93. Régimen de tributación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-118",
+      "Artículo 118. Régimen de las rentas derivadas de la tra"
     ]
   ],
   "mineralogia": [
@@ -37689,6 +37815,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-35",
       "Artículo 35. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-43",
+      "Artículo 43. Reducción de bases liquidables negativas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-44",
+      "Artículo 44. Reserva especial para inversiones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-68",
+      "Artículo 68. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-107",
+      "Artículo 107. Reducciones de la base imponible del grup"
     ]
   ],
   "migracion": [
@@ -38183,6 +38333,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-26",
+      "Artículo 26. Comisión de Evaluación Documental."
     ]
   ],
   "minoria": [
@@ -38821,6 +38977,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-13",
       "Artículo 13. Formulación del derecho."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "miras": [
@@ -40443,6 +40611,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-15",
       "Artículo 15. Jóvenes emprendedores."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-35",
+      "Artículo 35. Obligación de financiación de productos au"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto de pequeña empresa y de microempr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipos de gravamen."
     ]
   ],
   "miento": [
@@ -41519,6 +41705,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-74",
       "Artículo 74. Transferencia de documentos por traspaso d"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
     ]
   ],
   "microempresa": [
@@ -41689,6 +41881,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto de pequeña empresa y de microempr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-44",
+      "Artículo 44. Reserva especial para inversiones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipos de gravamen."
     ]
   ],
   "minimizacion": [
@@ -42279,6 +42489,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-104",
       "Artículo 104. Comercio responsable de productos foresta"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-25",
+      "Artículo 25. Minimización de la intervención."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-76",
+      "Artículo 76. Principios informadores de la intervención"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección de datos personales."
     ]
   ],
   "microrredes": [
@@ -42287,6 +42515,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-82",
       "Artículo 82. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "mineria": [
@@ -43531,6 +43765,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5-bis",
       "Artículo 5 bis."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minore": [
@@ -43605,6 +43845,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-98",
       "Artículo 98. Políticas y actuaciones de fomento para pr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-24",
+      "Artículo 24. Limitación en la deducibilidad de determin"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-106",
+      "Artículo 106. Reglas especiales de incorporación de ent"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-125",
+      "Artículo 125. Limitación en la deducibilidad de gastos "
     ]
   ],
   "minusvalido": [
@@ -44355,6 +44613,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "mililitros": [
@@ -45909,6 +46173,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "mililitro": [
@@ -46907,6 +47177,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-55",
       "Artículo 55. Cierre del ejercicio del sector público in"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-6",
+      "Artículo 6. Presunción de obtención de rentas no declar"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-16",
+      "Artículo 16. Amortización del inmovilizado material y d"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-18",
+      "Artículo 18. Libertad de amortización."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-52",
+      "Artículo 52. Cuotas íntegra, líquida y efectiva."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "miercoles": [
@@ -47415,6 +47715,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-40",
       "Artículo 40. Alumbrado público."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "minuto": [
@@ -47989,6 +48295,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-32",
       "Artículo 32. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "minimizados": [
@@ -47997,6 +48309,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-18",
       "Artículo 18. Integración de la protección de la atmósfe"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "minoritaria": [
@@ -48107,6 +48425,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-220",
       "Artículo 220. Retribución y otros derechos del urbaniza"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-2",
+      "Artículo 2. El objeto de la fiscalización."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "mida": [
@@ -48163,6 +48493,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-21",
+      "Artículo 21. Participación."
     ]
   ],
   "miden": [
@@ -48201,6 +48537,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonas de ruido."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "microfragmentos": [
@@ -48543,6 +48885,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "minoritarias": [
@@ -48963,6 +49311,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "mimeticas": [
@@ -49291,6 +49645,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-85",
       "Artículo 85. Renovación y vacantes."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-24",
+      "Artículo 24. Órgano de gobierno."
     ]
   ],
   "milimetro": [
@@ -49637,6 +49997,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-29",
+      "Artículo 29. Normas en materia de subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-13",
+      "Artículo 13. Campañas de información."
     ]
   ],
   "mitos": [
@@ -50433,6 +50805,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-71",
       "Artículo 71. Reparación de daños."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-76",
+      "Artículo 76. Renovación de determinadas concesiones."
     ]
   ],
   "mino": [
@@ -51223,6 +51601,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-34-bis",
       "Artículo 34 bis. Recargo para la ciudad de Barcelona"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-15",
+      "Artículo 15. Imputación temporal. Inscripción contable "
     ]
   ],
   "midad": [
@@ -52359,6 +52743,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-59",
       "Artículo 59. Censos, estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-46",
+      "Artículo 46. Orden Anual de Caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "minos": [
@@ -54295,6 +54691,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "mitigarlo": [
@@ -55067,6 +55469,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-126",
       "Artículo 126. Contabilidad reglamentaria."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas autorizaciones."
     ]
   ],
   "militarmente": [
@@ -55211,6 +55619,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-69",
+      "Artículo 69."
     ]
   ],
   "mitigue": [
@@ -56063,6 +56477,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Criterios generales."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-23",
+      "Artículo 23. Reutilización y apertura de datos."
     ]
   ],
   "mitigation": [
@@ -56215,6 +56647,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Valores límite de emisión de las instalacio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "mineco": [
@@ -56915,6 +57353,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-109",
       "Artículo 109. Deber de conservación y protección."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-75",
+      "Artículo 75. Conservación y restauración de los documen"
     ]
   ],
   "milloraments": [
@@ -57121,6 +57565,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-44",
       "Artículo 44. Fomento de la actividad asociativa."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "mios": [
@@ -57709,6 +58159,38 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Clases de usos."
+    ]
+  ],
+  "mitines": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "miraballes": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "millan": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "microviolencias": [
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-10",
+      "Artículo 10. Formación del profesorado y del personal s"
     ]
   ]
 };

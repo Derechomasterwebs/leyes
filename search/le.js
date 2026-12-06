@@ -439,6 +439,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-19",
       "Artículo 19. Principios."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-24",
+      "Artículo 24. Principios de actuación."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-62",
+      "Artículo 62. Deberes en relación con los profesionales "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-48",
+      "Artículo 48. Deber de identificación leal de la filiaci"
     ]
   ],
   "lecho": [
@@ -789,6 +813,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-52",
       "Artículo 52. Formalización de la comunicación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución de obras e instalaciones."
     ]
   ],
   "les": [
@@ -14055,6 +14085,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-87",
       "Artículo 87. Actas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-47",
+      "Artículo 47. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-51",
+      "Artículo 51. Acta."
     ]
   ],
   "lenguaje": [
@@ -20021,6 +20069,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-255",
       "Artículo 255. Principios de la intervención administrat"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-56",
+      "Artículo 56. Gobernanza colaborativa."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación y principios de los procesos pa"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-353",
+      "Artículo 353. Potestades de las comarcas."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-37",
+      "Artículo 37. Derechos relacionados con la confidenciali"
     ]
   ],
   "legitimacion": [
@@ -26633,6 +26705,48 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-32",
       "Artículo 32. Invalidez de la resolución de concesión."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-26",
+      "Artículo 26. Titulares de las Consejerías."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-116",
+      "Artículo 116. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-16",
+      "Artículo 16. Actos administrativos de la entidad públic"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title5",
+      "art-20",
+      "Artículo 20. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title11",
+      "art-43",
+      "Artículo 43. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title8",
+      "art-30",
+      "Artículo 30. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-37",
+      "Artículo 37. Invalidez de la resolución de concesión."
     ]
   ],
   "legados": [
@@ -29883,6 +29997,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-52",
+      "Artículo 52. Programa de gobierno."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "legitimos": [
@@ -33501,6 +33645,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-91",
+      "Artículo 91. Documentación social y contabilidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-86",
+      "Artículo 86. Documentación social y contable."
     ]
   ],
   "lege": [
@@ -34107,6 +34263,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-39",
       "Artículo 39. Retención de pagos."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-101",
+      "Artículo 101. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de pagos."
     ]
   ],
   "levantandose": [
@@ -35181,6 +35349,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title10",
       "art-253",
       "Artículo 253. Culminación del proceso de ejecución de l"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
     ]
   ],
   "leyendas": [
@@ -35357,6 +35531,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "legumbres": [
@@ -40535,6 +40721,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-48",
       "Artículo 48. Derechos individuales."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos específicos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-41",
+      "Artículo 41. Naturaleza."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios de actuación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-44",
+      "Artículo 44. Defensa de autoridades y personal."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "leera": [
@@ -40675,6 +40891,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "legitimas": [
@@ -41621,6 +41855,36 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-49",
+      "Artículo 49. Impugnación de acuerdos de la asamblea gen"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones de cooperativa."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-60",
+      "Artículo 60. Efectos de la acción de responsabilidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-61",
+      "Artículo 61. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "legitime": [
@@ -43021,6 +43285,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-561-9",
       "Artículo 561-9. Disposición."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones muy graves."
     ]
   ],
   "levantadas": [
@@ -43533,6 +43803,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-141",
       "Artículo 141. Medidas preventivas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-28",
+      "Artículo 28. Inspección."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas cautelares por la comisión de las "
     ]
   ],
   "legalizada": [
@@ -43791,6 +44079,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
     ]
   ],
   "leido": [
@@ -44275,6 +44575,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-54",
       "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-51",
+      "Artículo 51. Acta."
     ]
   ],
   "legatarios": [
@@ -45579,6 +45885,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-30",
       "Artículo 30. Compostaje doméstico y comunitario."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "levantarla": [
@@ -47705,6 +48017,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-285",
       "Artículo 285. Criterios para la reparcelación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "lento": [
@@ -48131,6 +48449,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-112",
       "Artículo 112. Régimen de fuera de ordenación o de norma"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-8",
+      "Artículo 8. Daños en viviendas."
     ]
   ],
   "legitiman": [
@@ -48277,6 +48601,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title11",
       "art-289",
       "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "lesbianas": [
@@ -48435,6 +48765,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Derechos en relación con la atención s"
     ]
   ],
   "legatario": [
@@ -49721,6 +50057,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-79",
       "Artículo 79. Establecimientos comerciales detallistas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "ler": [
@@ -50099,6 +50441,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title13",
       "art-135",
       "Artículo 135. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-166",
+      "Artículo 166."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-167",
+      "Artículo 167."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-169",
+      "Artículo 169."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "lenosas": [
@@ -50469,6 +50835,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-68",
       "Artículo 68. Accesibilidad de los servicios de atención"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-39",
+      "Artículo 39. Restricciones a las comunicaciones comerci"
     ]
   ],
   "lenguajes": [
@@ -50669,6 +51041,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-87",
+      "Artículo 87. Profesionales y salud pública."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-23",
+      "Artículo 23. Reutilización y apertura de datos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "lecto": [
@@ -50883,6 +51273,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-57",
+      "Artículo 57. Responsabilidad por daños. Presupuestos y "
     ]
   ],
   "lecciones": [
@@ -51221,6 +51617,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-45",
       "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
     ]
   ],
   "leidos": [
@@ -51283,6 +51703,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "legitimara": [
@@ -51685,6 +52117,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-60",
       "Artículo 60. Procedimiento de inspección de la segurida"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-31",
+      "Artículo 31. Justificación de las subvenciones públicas"
     ]
   ],
   "leader": [
@@ -52067,6 +52505,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-81",
       "Artículo 81. Procedimiento."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-28",
+      "Artículo 28. Inspección."
     ]
   ],
   "leyendo": [
@@ -52289,6 +52733,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "ley38": [
@@ -52457,6 +52907,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-115",
       "Artículo 115. Modificación de la Ley 50/1998, de 30 de "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "lepidopteros": [
@@ -52855,6 +53311,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones específicas en materia de ins"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "lea": [
@@ -53101,6 +53563,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-116",
       "Artículo 116. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas cautelares por la comisión de las "
     ]
   ],
   "legalizan": [
@@ -53165,6 +53633,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title12",
       "art-64",
       "Artículo 64. Eficacia."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "letristas": [
@@ -53377,6 +53851,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-49",
       "Artículo 49. Adopción de medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-52",
+      "Artículo 52. Del procedimiento de control financiero de"
     ]
   ],
   "letal": [
@@ -53525,6 +54005,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-57",
       "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "lema": [
@@ -53983,6 +54469,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-53",
       "Artículo 53. Solicitud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "leanse": [
@@ -54391,6 +54883,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos personales en el ámbit"
     ]
   ],
   "legitimando": [
@@ -54881,6 +55379,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-332-11",
       "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-59",
+      "Artículo 59. Acción individual de responsabilidad."
     ]
   ],
   "legitimaban": [
@@ -56927,6 +57431,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "lexica": [
@@ -57219,6 +57729,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-34",
       "Artículo 34. La marca «Comunitat Valenciana»."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-71",
+      "Artículo 71. Condición de autoridad, uniformidad, acred"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "lesionada": [
@@ -57813,6 +58341,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-14",
       "Artículo 14. Confidencialidad de los nombres químicos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
     ]
   ],
   "lexicos": [
@@ -57965,6 +58499,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title3",
+      "art-10",
+      "Artículo 10. Piezas de caza."
     ]
   ],
   "legar": [
@@ -58135,6 +58675,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "leioa": [
@@ -58143,6 +58689,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "lekeitio": [
@@ -58151,6 +58703,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "lerma": [
@@ -58533,6 +59091,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-61",
       "Artículo 61. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-139",
+      "Artículo 139. Personas socias."
     ]
   ],
   "leucemia": [
@@ -58697,6 +59261,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title8",
       "art-153",
       "Artículo 153. Servicios en régimen de monopolio."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-209",
+      "Artículo 209."
     ]
   ],
   "leco": [
@@ -58775,6 +59345,24 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-52",
+      "Artículo 52. Programa de gobierno."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-74",
+      "Artículo 74. Creación de la Autoridad Vasca de Transpar"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "legem": [
@@ -58783,6 +59371,78 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title4",
       "art-81",
       "Artículo 81. Aprobación y efectos de los instrumentos d"
+    ]
+  ],
+  "legorreta": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "leintz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lemoa": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lezama": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lemoniz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "legutiano": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "leaburu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "legazpia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "legean": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

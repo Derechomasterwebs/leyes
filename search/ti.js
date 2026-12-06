@@ -14203,6 +14203,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación parcial de la Ley 2/2002, de "
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
     ]
   ],
   "titulados": [
@@ -16503,6 +16515,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title13",
       "art-174",
       "Artículo 174. Principios del régimen disciplinario."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-68",
+      "Artículo 68. Criterios generales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-31",
+      "Artículo 31. Tipicidad y prescripción."
     ]
   ],
   "tipificar": [
@@ -16679,6 +16703,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-64",
       "Artículo 64. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112",
+      "Artículo 112. Potestad sancionadora de los Entes Locale"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title6",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
     ]
   ],
   "tir": [
@@ -17681,6 +17729,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-23",
       "Artículo 23. Definición."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-36",
+      "Artículo 36. Exención de las rentas obtenidas en el ext"
     ]
   ],
   "tiendan": [
@@ -18121,6 +18175,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes Hidrológicos Específicos y Programa"
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-111",
+      "Artículo 111. Tramitación de los procedimientos adminis"
     ]
   ],
   "ticu": [
@@ -20807,6 +20879,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-20",
       "Artículo 20. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
     ]
   ],
   "tipifique": [
@@ -23277,6 +23361,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-53",
       "Artículo 53. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "ticulo": [
@@ -26125,6 +26215,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-11",
+      "Artículo 11. Construcción y conservación."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-13",
+      "Artículo 13. Gestión."
     ]
   ],
   "ticket": [
@@ -26467,6 +26569,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-45",
       "Artículo 45. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "tipologicas": [
@@ -26855,6 +26975,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-32",
       "Artículo 32. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "titularidades": [
@@ -27397,6 +27547,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-148",
+      "Artículo 148. Personas socias."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
     ]
   ],
   "tireostatico": [
@@ -27481,6 +27643,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-191",
       "Artículo 191. Acreditación y exigibilidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "tickets": [
@@ -28141,6 +28309,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "titeres": [
@@ -28699,6 +28879,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-18",
       "Artículo 18. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title3",
+      "art-32",
+      "Artículo 32. Responsabilidad disciplinaria."
     ]
   ],
   "tipograficamente": [
@@ -29377,6 +29563,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-93",
       "Artículo 93. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-33",
+      "Artículo 33. Baja disciplinaria por expulsión."
     ]
   ],
   "tiflotecnico": [
@@ -29977,6 +30175,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-77",
       "Artículo 77. Sujetos responsables y concurrencia con ot"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-31",
+      "Artículo 31. Baja voluntaria."
     ]
   ],
   "tirfaa": [

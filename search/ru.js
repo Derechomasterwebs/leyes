@@ -2117,6 +2117,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-63",
+      "Artículo 63. La estrategia de gobernanza de los activos"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 20/1998, de"
     ]
   ],
   "ruct": [
@@ -2661,6 +2673,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-95",
       "Artículo 95. Ruegos y preguntas."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-94",
+      "Artículo 94. Miembros."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-25",
+      "Artículo 25. Orden del día."
     ]
   ],
   "rubrica": [
@@ -3371,6 +3407,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-39",
       "Artículo 39. Reconocimiento extrajudicial de créditos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-323",
+      "Artículo 323."
     ]
   ],
   "rurales": [
@@ -6211,6 +6253,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "ruinosas": [
@@ -6989,6 +7037,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-29",
       "Artículo 29. Condiciones de posición e implantación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "rusticos": [
@@ -7747,6 +7801,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-69",
       "Artículo 69. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-16",
+      "Artículo 16. Procedimiento de constitución."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-83",
+      "Artículo 83. Rentas imputables."
     ]
   ],
   "ruedas": [
@@ -8577,6 +8643,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-63",
       "Artículo 63. Establecimientos comerciales de venta o su"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "rubi": [
@@ -8773,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-426-14",
       "Artículo 426-14. Interpretación restrictiva."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
     ]
   ],
   "rubricado": [
@@ -11127,6 +11229,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias de las entidades locales."
     ]
   ],
   "rumania": [
@@ -11759,6 +11873,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-43",
       "Artículo 43. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "rutinarios": [
@@ -11803,6 +11923,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "rumbo": [
@@ -12215,6 +12341,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title13",
       "art-254",
       "Artículo 254."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "rusa": [

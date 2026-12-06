@@ -2627,6 +2627,54 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-63",
+      "Artículo 63. Extensión de responsabilidad."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-25",
+      "Artículo 25. Ordenación jerárquica."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-7",
+      "Artículo 7. Unidades administrativas."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-8",
+      "Artículo 8. Creación de órganos y unidades."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-17",
+      "Artículo 17. Concepto y Régimen Jurídico."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-25",
+      "Artículo 25. Estatutos."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-59",
+      "Artículo 59. Estatutos."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "jerarquicamente": [
@@ -6681,6 +6729,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title12",
       "art-167",
       "Artículo 167. Responsabilidad del personal empleado púb"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-25",
+      "Artículo 25. Ordenación jerárquica."
     ]
   ],
   "jefa": [
@@ -7001,6 +7061,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "jefaturas": [
@@ -7555,6 +7621,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title12",
       "art-104",
       "Artículo 104. Equipos técnicos de valoración."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-38",
+      "Artículo 38. Permutas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "jerez": [
@@ -7941,6 +8019,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza y denominación de los Cuerpos d"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-84",
+      "Artículo 84. Redes de cooperación territorial."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "jers": [
@@ -8109,6 +8205,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "jeremie": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ]
 };

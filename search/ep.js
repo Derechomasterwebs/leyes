@@ -379,6 +379,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "epoca": [
@@ -849,6 +861,48 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-35",
+      "Artículo 35. De los perros."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-46",
+      "Artículo 46. Orden Anual de Caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-61",
+      "Artículo 61. Transporte de la caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-62",
+      "Artículo 62. Comercialización de la caza."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "epidemiologica": [
@@ -1499,6 +1553,66 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-29",
+      "Artículo 29. Derechos de información."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-60",
+      "Artículo 60. Obligaciones de los profesionales en mater"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-69",
+      "Artículo 69. La prevención de las enfermedades epidémic"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Fines y funciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-23",
+      "Artículo 23. Principios generales."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title4",
+      "art-59",
+      "Artículo 59. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-64",
+      "Artículo 64. Actuaciones relacionadas con la salud públ"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-68",
+      "Artículo 68. Actuaciones relacionadas con el uso de los"
     ]
   ],
   "epigrafes": [
@@ -3809,6 +3923,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-35",
+      "Artículo 35. De los perros."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "epidemiologicas": [
@@ -3961,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-54",
+      "Artículo 54. Gestión y conservación de la historia clín"
     ]
   ],
   "epidemiologicos": [
@@ -4221,6 +4353,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-90",
       "Artículo 90. Zonas básicas de salud."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-55",
+      "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-9",
+      "Artículo 9. Áreas de Salud."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-66",
+      "Artículo 66. Actuaciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-71",
+      "Artículo 71. Utilización de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-72",
+      "Artículo 72. Conservación de la historia clínica."
     ]
   ],
   "epizootias": [
@@ -4613,6 +4781,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-58",
       "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-48",
+      "Artículo 48. Autorizaciones excepcionales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanidad. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "episiotomia": [
@@ -4793,6 +4991,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-104",
       "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "epidemiologia": [
@@ -4873,6 +5083,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-66",
       "Artículo 66. Competencias."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-66",
+      "Artículo 66. Sistema Integral de Alerta en Salud Públic"
     ]
   ],
   "epidemiologico": [
@@ -5025,6 +5253,24 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de protección de la salud públ"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-11",
+      "Artículo 11. El derecho a conocer en relación con la sa"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-63",
+      "Artículo 63. Sistema de Información de Vigilancia en Sa"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-67",
+      "Artículo 67. La salud laboral."
     ]
   ],
   "epresa": [
@@ -5091,6 +5337,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-13",
       "Artículo 13. Devolución de gastos y concesión de ayudas"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-7",
+      "Artículo 7. Naturaleza y personalidad."
     ]
   ],
   "epizootica": [
@@ -5467,6 +5719,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title7",
       "art-58",
       "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanidad. Enfermedades y epizootias."
     ]
   ],
   "epizootico": [
@@ -5655,6 +5913,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "epitome": [
@@ -6143,6 +6413,18 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Generalitat."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-64",
+      "Artículo 64. Actuaciones relacionadas con la salud públ"
     ]
   ],
   "epidemica": [
@@ -6493,6 +6775,42 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ]
+  ],
+  "epidemicas": [
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a las acciones preventivas de s"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-69",
+      "Artículo 69. La prevención de las enfermedades epidémic"
+    ]
+  ],
+  "epgasa": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ]
+  ],
+  "epk": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

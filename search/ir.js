@@ -349,6 +349,48 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-50",
       "Artículo 50. Reparación de daños."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-undecies",
+      "Artículo 112 undecies. Daños irreparables por infraccio"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-136",
+      "Artículo 136. Principios generales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-142",
+      "Artículo 142. Restitución, reposición e indemnización."
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title3",
+      "art-17",
+      "Artículo 17. Cuantía."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-29",
+      "Artículo 29. Sanciones."
     ]
   ],
   "iran": [
@@ -3421,6 +3463,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-174",
       "Artículo 174. Principios del régimen disciplinario."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-68",
+      "Artículo 68. Criterios generales."
     ]
   ],
   "irregulares": [
@@ -3789,6 +3837,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-23",
       "Artículo 23. La Inspección General de Personal y Servic"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
     ]
   ],
   "irregularidades": [
@@ -5741,6 +5795,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-49",
       "Artículo 49. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108-bis",
+      "Artículo 108 bis. Infracciones en materia de calidad de"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación parcial de la Ley 6/2001, de "
     ]
   ],
   "irrevocable": [
@@ -6247,6 +6319,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-130",
       "Artículo 130. Mutación demanial."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-91",
+      "Artículo 91. Fianza provisional."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-86",
+      "Artículo 86. Disposiciones comunes a las garantías."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-22",
+      "Artículo 22. Contribuciones a planes de pensiones y par"
     ]
   ],
   "irse": [
@@ -6517,6 +6607,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-131",
       "Artículo 131. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quinquies",
+      "Artículo 112 quinquies. Medidas de carácter provisional"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de los actos dictados por "
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Vasco de la Competen"
     ]
   ],
   "irrelevante": [
@@ -6705,6 +6819,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-94",
+      "Artículo 94. Prescripción de las infracciones."
     ]
   ],
   "irroguen": [
@@ -7527,6 +7647,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-3",
       "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "irrogarian": [
@@ -7579,6 +7717,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-5",
       "Artículo 5. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-99",
+      "Artículo 99. Irrenunciabilidad de la competencia."
     ]
   ],
   "irreducibles": [
@@ -7761,6 +7905,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
     ]
   ],
   "irrenunciables": [
@@ -8719,6 +8869,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-45",
+      "Artículo 45. Límites y excepciones al consentimiento in"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-33",
+      "Artículo 33. Excepciones al derecho al consentimiento i"
     ]
   ],
   "irrecuperable": [
@@ -8937,6 +9099,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "irnportacion": [
@@ -9693,6 +9861,54 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-77",
       "Artículo 77. Fondo de reserva obligatorio."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-88",
+      "Artículo 88. Fondo de reserva obligatorio."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-89",
+      "Artículo 89. Fondo de educación y promoción cooperativa"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-90",
+      "Artículo 90. Reservas voluntarias."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-84",
+      "Artículo 84. Destino y disponibilidad del fondo de rese"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-85",
+      "Artículo 85. Fondo de educación y promoción cooperativa"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-144",
+      "Artículo 144. Condición de cooperativa como entidad sin"
     ]
   ],
   "iris": [
@@ -9811,6 +10027,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-84",
       "Artículo 84. Transformación de la sociedad cooperativa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-87",
+      "Artículo 87. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones."
     ]
   ],
   "irreemplazable": [
@@ -10043,6 +10271,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "irixo": [
@@ -10225,6 +10459,38 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ]
+  ],
+  "irracionales": [
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ]
+  ],
+  "irura": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "iruerrieta": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "iruraiz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

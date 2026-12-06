@@ -2053,6 +2053,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title6",
       "art-66",
       "Artículo 66. Condiciones de publicidad."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "icjce": [
@@ -2757,6 +2763,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title4",
       "art-67",
       "Artículo 67. Señalización turística."
+    ]
+  ],
+  "icaf": [
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ]
 };

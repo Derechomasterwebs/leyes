@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ez"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "ezkio": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
   ]
 };

@@ -9655,6 +9655,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-3",
       "Artículo 3. Principios de la acción concertada."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-78",
+      "Artículo 78. Condiciones de otorgamiento del título."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115-bis",
+      "Artículo 115 bis. Embarcaciones, vehículos y objetos ab"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-31",
+      "Artículo 31. La gestión económica."
     ]
   ],
   "busquedas": [
@@ -10437,6 +10467,36 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la denominación de categor"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-26",
+      "Artículo 26. Modificación parcial de la Ley 12/2001, de"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "buscando": [
@@ -10751,6 +10811,24 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-10",
       "Artículo 10. Fomento de la formación y sensibilización "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a realizar la declaración de volun"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de las personas en situación de in"
     ]
   ],
   "buscaran": [
@@ -11183,6 +11261,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-97",
       "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-101",
+      "Artículo 101. La calidad y excelencia de las actividade"
     ]
   ],
   "burgos": [
@@ -12035,6 +12119,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title5",
       "art-62",
       "Artículo 62. Cobertura de necesidades."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
     ]
   ],
   "buzon": [
@@ -12139,6 +12229,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-43",
       "Artículo 43. El portal turístico de la Comunitat Valenc"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre la actividad pública."
     ]
   ],
   "buscadores": [
@@ -13813,6 +13909,22 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ]
+  ],
+  "bukatzera": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ]
+  ],
+  "busturia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

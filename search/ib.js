@@ -1205,6 +1205,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos de los residentes empadronados en"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "ibc": [
@@ -2189,6 +2195,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title4",
       "art-13",
       "Artículo 13. Ámbito de gestión y apoyo técnico."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "iba": [
@@ -2497,6 +2509,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ibarreno": [
@@ -2619,6 +2637,14 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los consejos insulares."
+    ]
+  ],
+  "ibarrangelua": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

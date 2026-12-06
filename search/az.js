@@ -375,6 +375,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "azar": [
@@ -1657,6 +1663,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title11",
       "art-54-bis",
       "Artículo 54 bis. Tipo de gravamen reducido del 5 %."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "azul": [
@@ -3107,6 +3119,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayuda a la diversificación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "azarbe": [
@@ -3433,6 +3451,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "azpeitia": [
@@ -3441,6 +3465,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "azuqueca": [

@@ -7065,6 +7065,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios informadores de los servicios l"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas beneficiarias"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de revocación y reintegro."
     ]
   ],
   "futuro": [
@@ -23345,6 +23369,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-22",
       "Artículo 22. Usos y actividades permitidas en la Huerta"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-89-bis",
+      "Artículo 89 bis. Rectificación de las cuotas impositiva"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "fundamentada": [
@@ -23851,6 +23887,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-54",
       "Artículo 54. Del procedimiento de deslinde de montes ve"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-73",
+      "Artículo 73. Ética asistencial."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-71",
+      "Artículo 71. Control y verificación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-104",
+      "Artículo 104. Resolución."
     ]
   ],
   "fundamento": [
@@ -26141,6 +26195,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-114",
       "Artículo 114. Impugnación de actos y de acuerdos locale"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-343",
+      "Artículo 343."
     ]
   ],
   "funcionalmente": [
@@ -28181,6 +28241,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "fundacion": [
@@ -30295,6 +30361,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-25",
       "Artículo 25. Fondo Específico para Municipios Rurales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-101",
+      "Artículo 101. Gobierno de los municipios creados por fu"
     ]
   ],
   "fusionarse": [
@@ -30411,6 +30483,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-86",
       "Artículo 86. Modalidades y efectos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-96",
+      "Artículo 96. Clases y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-101",
+      "Artículo 101. Fusión especial."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-90",
+      "Artículo 90. Fusión."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-98",
+      "Artículo 98. Fusión especial."
     ]
   ],
   "futuros": [
@@ -32307,6 +32403,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-99",
       "Artículo 99. Sistema de compensación."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title3",
+      "art-42",
+      "Artículo 42. Régimen jurídico de la fundación pública l"
     ]
   ],
   "funcionalidades": [
@@ -32795,6 +32897,42 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-42",
       "Artículo 42. Modelos y formularios integrados en proced"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas y entidades t"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-36",
+      "Artículo 36. El archivo digital seguro."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistema de archivo y procesos e instrument"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-42",
+      "Artículo 42. Dirección del sistema de archivo de la Adm"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-45",
+      "Artículo 45. Archivo Contemporáneo de Navarra."
     ]
   ],
   "funcionar": [
@@ -33535,6 +33673,48 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-116",
+      "Artículo 116. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-118",
+      "Artículo 118. Objeto y requisitos."
     ]
   ],
   "fumando": [
@@ -34303,6 +34483,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-25",
       "Artículo 25. Obligaciones del público."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-24",
+      "Artículo 24. Deberes de las personas usuarias del taxi."
     ]
   ],
   "funiculares": [
@@ -34565,6 +34751,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-18",
       "Artículo 18. Bienes inmuebles, muebles e inmateriales."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-47",
+      "Artículo 47. Fuero territorial."
     ]
   ],
   "funcionara": [
@@ -35401,6 +35593,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de pacientes en lista de espera d"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-55",
+      "Artículo 55. Plataforma de gobierno abierto."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title2",
+      "art-8",
+      "Artículo 8. Funcionamiento."
     ]
   ],
   "fuesen": [
@@ -36695,6 +36905,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-33",
       "Artículo 33. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de revocación y reintegro."
     ]
   ],
   "funciona": [
@@ -39875,6 +40103,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-56",
       "Artículo 56. Aportaciones de las personas usuarias."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-72",
+      "Artículo 72. Ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-29",
+      "Artículo 29. Límites al derecho de acceso a la informac"
     ]
   ],
   "funde": [
@@ -40573,6 +40813,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-148",
       "Artículo 148. Investigación de la propiedad."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-89-bis",
+      "Artículo 89 bis. Rectificación de las cuotas impositiva"
     ]
   ],
   "fundadamente": [
@@ -40893,6 +41139,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-61",
       "Artículo 61. Áreas Arqueológicas de Cautela."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-61",
+      "Artículo 61. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-102",
+      "Artículo 102. Solicitudes."
     ]
   ],
   "fundamente": [
@@ -41905,6 +42163,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-83",
       "Artículo 83. Tramitación."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title3",
+      "art-41",
+      "Artículo 41. Creación, modificación y extinción de la f"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
     ]
   ],
   "fusionadas": [
@@ -42051,6 +42321,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "fundados": [
@@ -44091,6 +44373,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-72",
       "Artículo 72. Plan forestal de Galicia."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-51",
+      "Artículo 51. Contribución de las personas usuarias en l"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-34",
+      "Artículo 34. Acuerdos de valoración."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-39",
+      "Artículo 39. Reducción de las rentas procedentes de det"
     ]
   ],
   "funerales": [
@@ -44647,6 +44947,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title9",
       "art-181",
       "Artículo 181. Órganos de gestión urbanística."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-13",
+      "Artículo 13. Constitución de la sociedad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-15",
+      "Artículo 15. Asamblea constituyente."
     ]
   ],
   "fundicion": [
@@ -45995,6 +46307,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-21",
       "Artículo 21. Comisión de Valoraciones de Canarias."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura funcional."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "fundamentaran": [
@@ -46087,6 +46411,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de los servicios social"
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración del Princi"
     ]
   ],
   "fundamenten": [
@@ -46709,6 +47039,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-173",
       "Artículo 173. Modificación de los planes."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejo de administración."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-16",
+      "Artículo 16. Disposiciones comunes a la transferencia y"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
     ]
   ],
   "fundamentarlo": [
@@ -47729,6 +48077,60 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title15",
       "art-198",
       "Artículo 198. Unidades electorales."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza y denominación de los Cuerpos d"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-38",
+      "Artículo 38. Permutas."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-59",
+      "Artículo 59. Principios."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-111",
+      "Artículo 111. Denuncias."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de las trabajadoras y empleadas p"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-68",
+      "Artículo 68. El personal inspector."
     ]
   ],
   "funcionarial": [
@@ -48613,6 +49015,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-9",
       "Artículo 9. Fines."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza y denominación de los Cuerpos d"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-70",
+      "Artículo 70. Auxiliares de policía."
     ]
   ],
   "fundarse": [
@@ -49143,6 +49563,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-72",
       "Artículo 72. Acceso a la información."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-106",
+      "Artículo 106. Causas de la alteración de la capitalidad"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-337",
+      "Artículo 337."
     ]
   ],
   "funcionado": [
@@ -49423,6 +49855,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-11",
       "Artículo 11. Obligaciones de los beneficiarios."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "fusionado": [
@@ -49613,6 +50051,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-89",
       "Artículo 89. Derecho de separación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-97",
+      "Artículo 97. Preparación de la fusión, contenido del pr"
     ]
   ],
   "funcionen": [
@@ -49987,6 +50431,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-89",
       "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "funerarias": [
@@ -50213,6 +50675,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuerpos, escalas y especialidades funcionar"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-371",
+      "Artículo 371. Garantías legales para el proceso de inte"
     ]
   ],
   "fundamentaron": [
@@ -51367,6 +51841,24 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-21",
       "Artículo 21. Contenido."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-84",
+      "Artículo 84. Actos de transmisión y de gravamen."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-118",
+      "Artículo 118. Régimen de las rentas derivadas de la tra"
     ]
   ],
   "funcionariado": [
@@ -51697,6 +52189,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title7",
       "art-148",
       "Artículo 148. Aprendizaje-servicio."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-78",
+      "Artículo 78. Contabilidad y determinación de los result"
     ]
   ],
   "funebres": [
@@ -53007,6 +53511,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-39",
+      "Artículo 39. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-33",
+      "Artículo 33. Baja disciplinaria por expulsión."
     ]
   ],
   "funerarios": [
@@ -53171,6 +53687,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-123",
+      "Artículo 123. Competencias propias de las entidades loc"
     ]
   ],
   "fuertes": [
@@ -54039,6 +54567,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
     ]
   ],
   "fungible": [
@@ -54323,6 +54857,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen aplicable a las donaciones que se "
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen patrimonial."
     ]
   ],
   "fumadoras": [
@@ -54477,6 +55017,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-45",
       "Artículo 45. Taxis adaptados para personas con discapac"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "fuerteventura": [
@@ -55143,6 +55689,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-18",
       "Artículo 18. Transferencia de derechos de tráfico."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-24",
+      "Artículo 24. Limitación en la deducibilidad de determin"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-125",
+      "Artículo 125. Limitación en la deducibilidad de gastos "
     ]
   ],
   "fuga": [
@@ -55523,6 +56081,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
     ]
   ],
   "fuerte": [
@@ -56011,6 +56575,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-82",
       "Artículo 82. Escritura de fusión."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-96",
+      "Artículo 96. Clases y efectos de la fusión."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-99",
+      "Artículo 99. Derecho a la baja justificada y derecho de"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-100",
+      "Artículo 100. Escritura pública de fusión e inscripción"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-94",
+      "Artículo 94. Acuerdo de fusión."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-97",
+      "Artículo 97. Escritura e inscripción de la fusión."
     ]
   ],
   "funcione": [
@@ -58717,6 +59311,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-27",
+      "Artículo 27. Medidas relativas al personal de la Empres"
     ]
   ],
   "fuencarral": [
@@ -59179,6 +59779,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ]
+  ],
+  "fume": [
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ]
+  ],
+  "fusionara": [
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-60",
+      "Artículo 60. Duración de los conciertos."
+    ]
+  ],
+  "funcionarialmente": [
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-253",
+      "Artículo 253. Retribuciones complementarias."
     ]
   ]
 };

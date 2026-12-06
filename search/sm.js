@@ -171,6 +171,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title3",
       "art-4",
       "Artículo 4. Condiciones básicas de accesibilidad al ser"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "smjera": [

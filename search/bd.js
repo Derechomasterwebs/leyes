@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title2",
       "art-4",
       "Artículo 4. Identificación y seguimiento de los crédito"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-16",
+      "Artículo 16. Bases reguladoras de la concesión de las s"
     ]
   ],
   "bda": [
@@ -393,6 +399,14 @@ window.BOE_SEARCH_SHARDS["bd"] = {
       "title5",
       "art-32",
       "Artículo 32. Vigilancia individual."
+    ]
+  ],
+  "bdsgc": [
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre la gestión de subvencion"
     ]
   ]
 };

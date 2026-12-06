@@ -3221,6 +3221,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title6",
       "art-45",
       "Artículo 45. Estrategia de la Caza de Castilla y León."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-59",
+      "Artículo 59. Zonificación del riesgo de inundación."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-46-bis",
+      "Artículo 46 bis. Planes de gestión de especies cinegéti"
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-36",
+      "Artículo 36. Planes Contra la Exclusión."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title4",
+      "art-39",
+      "Artículo 39. Competencias de los Ayuntamientos."
     ]
   ],
   "zonificaran": [
@@ -3803,6 +3827,24 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-151",
       "Artículo 151. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-64",
+      "Artículo 64. Actuaciones relacionadas con la salud públ"
     ]
   ],
   "zootecnica": [
@@ -4239,6 +4281,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title9",
       "art-72",
       "Artículo 72. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-57",
+      "Artículo 57. Granjas cinegéticas."
     ]
   ],
   "zootecnicos": [

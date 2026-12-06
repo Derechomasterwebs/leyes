@@ -1185,6 +1185,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-43",
       "Artículo 43. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-34",
+      "Artículo 34. Expulsión."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "ilegal": [
@@ -4395,6 +4407,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-14",
       "Artículo 14. Modificación de la Ley 13/2007, de 17 de m"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-14",
+      "Artículo 14. Sociedad cooperativa irregular."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsables de la obligación de reintegro"
     ]
   ],
   "ilegalidades": [
@@ -5301,6 +5325,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title11",
       "art-92",
       "Artículo 92. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
     ]
   ],
   "ilustrisima": [
@@ -7301,6 +7331,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-40",
       "Artículo 40. Impugnación de acuerdos de la Asamblea gen"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-61",
+      "Artículo 61. Impugnación de los acuerdos del consejo re"
     ]
   ],
   "ilicitud": [
@@ -7495,6 +7543,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "ilegitimos": [
@@ -7551,6 +7605,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "ilustrado": [
@@ -7937,6 +7997,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title6",
       "art-107",
       "Artículo 107. Cuantía de las sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-102",
+      "Artículo 102. Principios generales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-178",
+      "Artículo 178."
     ]
   ],
   "ilustrada": [
@@ -8605,6 +8677,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-86",
       "Artículo 86. Actuaciones para la promoción del derecho "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "ilegalizacion": [
@@ -8813,6 +8891,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-6",
+      "Artículo 6. El Consejo Rector."
     ]
   ],
   "ilesas": [
@@ -8893,6 +8977,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "ilevadas": [
@@ -9397,6 +9493,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-34",
       "Artículo 34. Entrega de envíos postales mediante depósi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
     ]
   ],
   "iluminarlos": [

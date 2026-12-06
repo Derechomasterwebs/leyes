@@ -389,6 +389,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "zumarraga": [
@@ -397,6 +403,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "zuera": [
@@ -429,6 +441,14 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title3",
       "art-56-quinquies",
       "Artículo 56 quinquies. Zonificación de la Red Natura 20"
+    ]
+  ],
+  "zuya": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

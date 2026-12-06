@@ -847,6 +847,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title12",
       "art-129",
       "Artículo 129. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "psicologicos": [
@@ -1209,6 +1215,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-41",
+      "Artículo 41. Publicidad y protecciones específicas."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "psicologica": [
@@ -2015,6 +2045,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-91",
       "Artículo 91. Asistencia a niños, niñas y adolescentes."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-24",
+      "Artículo 24. Atención específica a hijas e hijos menore"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de las trabajadoras y empleadas p"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de prestaciones asistenciales."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación psicológica."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title4",
+      "art-20",
+      "Artículo 20. Subvenciones a entidades sin ánimo de lucr"
     ]
   ],
   "psiquiatricos": [
@@ -2095,6 +2161,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-114",
       "Artículo 114. Atención sociosanitaria."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención a la salud mental y los trastorno"
     ]
   ],
   "psiquica": [
@@ -3173,6 +3245,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-16",
+      "Artículo 16. Prestación psicopedagógica."
     ]
   ],
   "psicologico": [
@@ -4051,6 +4129,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho a la protección de la salud de las"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "psiquico": [
@@ -4527,6 +4629,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho de las personas en situación de in"
     ]
   ],
   "psiquicamente": [
@@ -5385,6 +5511,36 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-59",
       "Artículo 59. Por insuficiencia de las aptitudes psicofí"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-53",
+      "Artículo 53. Segunda actividad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-55",
+      "Artículo 55. Segunda actividad por razón de las condici"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-56",
+      "Artículo 56. Segunda actividad con destino en el propio"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-131",
+      "Artículo 131. Límites a la contratación."
     ]
   ],
   "psiquicos": [
@@ -5783,6 +5939,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-35",
       "Artículo 35. Derecho a la prevención y la protección co"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de ayudas y medidas contempladas en "
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-6",
+      "Artículo 6. Indemnizaciones por daños físicos o psíquic"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title7",
+      "art-27",
+      "Artículo 27. Iniciación."
     ]
   ],
   "psicotecnicas": [
@@ -6089,6 +6287,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-61",
       "Artículo 61. Otros profesionales educativos."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-13",
+      "Artículo 13. Clases de prestaciones asistenciales."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-16",
+      "Artículo 16. Prestación psicopedagógica."
     ]
   ],
   "psicofisica": [
@@ -6721,6 +6931,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-68",
       "Artículo 68. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-53",
+      "Artículo 53. Segunda actividad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-55",
+      "Artículo 55. Segunda actividad por razón de las condici"
     ]
   ],
   "psicofisicas": [
@@ -7871,6 +8093,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-7",
       "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "psicosocial": [
@@ -8299,6 +8527,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-170",
       "Artículo 170. Clasificación y tipo de centros de acogid"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "psicofisico": [
@@ -8725,6 +8959,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "psicologicas": [
@@ -9039,6 +9285,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-27",
       "Artículo 27. Promoción de la cultura y el deporte."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-18",
+      "Artículo 18. Prestación laboral."
     ]
   ],
   "psicopedagogia": [
@@ -9765,6 +10017,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención a la salud mental y los trastorno"
     ]
   ],
   "psiquiatria": [
@@ -9907,6 +10165,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-21",
       "Artículo 21. Actuaciones en materia de identidad de gén"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación en materia de estudios."
     ]
   ],
   "psicoterapia": [
@@ -9991,6 +10255,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-164",
       "Artículo 164. Supuestos en que es procedente el acogimi"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "psics": [
@@ -10025,6 +10295,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones y niveles de cualificación"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Fines y funciones."
     ]
   ],
   "psicotropos": [
@@ -10681,6 +10963,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-72",
+      "Artículo 72. Proceso selectivo de los auxiliares de pol"
     ]
   ],
   "psicometrico": [
@@ -10709,6 +11003,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Armamento."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "psicopatologia": [
@@ -11229,6 +11529,22 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ]
+  ],
+  "psicosomaticas": [
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación psicológica."
+    ]
+  ],
+  "psicopedagogos": [
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-16",
+      "Artículo 16. Prestación psicopedagógica."
     ]
   ]
 };

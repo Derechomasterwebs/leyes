@@ -472,5 +472,13 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "art-46",
       "Artículo 46. Profesionalización del sector turístico."
     ]
+  ],
+  "cdn": [
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ]
   ]
 };

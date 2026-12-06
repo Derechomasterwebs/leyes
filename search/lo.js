@@ -1569,6 +1569,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-86",
       "Artículo 86. Logística urbana."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "lograr": [
@@ -6385,6 +6391,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-36",
       "Artículo 36. Normas en materia de publicidad."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68-bis",
+      "Artículo 68 bis."
     ]
   ],
   "lotes": [
@@ -7891,6 +7909,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho al patrocinio."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "localizara": [
@@ -9605,6 +9629,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title15",
       "art-199",
       "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-107",
+      "Artículo 107. Proceso de disolución."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-97",
+      "Artículo 97. Graduación de las sanciones."
     ]
   ],
   "lograrlos": [
@@ -9679,6 +9715,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Plan director de la Red de espacios marino"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-60",
+      "Artículo 60. Disolución, liquidación y extinción."
     ]
   ],
   "logro": [
@@ -11003,6 +11045,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones legales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-66",
+      "Artículo 66. Sistema Integral de Alerta en Salud Públic"
     ]
   ],
   "localizarse": [
@@ -11065,6 +11113,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "lonjas": [
@@ -11391,6 +11445,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title12",
       "art-125",
       "Artículo 125. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-30",
+      "Artículo 30. Atribuciones de la consejería competente e"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-124",
+      "Artículo 124. Régimen general aplicable a las actividad"
     ]
   ],
   "localizados": [
@@ -11771,6 +11837,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-184",
       "Artículo 184. Interés social a efectos expropiatorios y"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-45",
+      "Artículo 45. Valoración de los recursos."
     ]
   ],
   "localizadas": [
@@ -12091,6 +12163,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-109",
+      "Artículo 109. Competencia."
     ]
   ],
   "logra": [
@@ -12667,6 +12751,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-26",
       "Artículo 26. Seguridad y respuesta ante las emergencias"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-33",
+      "Artículo 33. Intermodalidad y áreas logísticas."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
     ]
   ],
   "logren": [
@@ -13217,6 +13313,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-79",
+      "Artículo 79. Retenciones e ingresos a cuenta."
     ]
   ],
   "logopedas": [
@@ -14463,6 +14565,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-39",
       "Artículo 39. Evaluación de repercusiones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
     ]
   ],
   "lograre": [
@@ -14707,6 +14815,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-48",
       "Artículo 48. Estimulo de la formación y la investigació"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-61",
+      "Artículo 61. Organización y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-58",
+      "Artículo 58. Coordinación administrativa."
     ]
   ],
   "longitudinal": [
@@ -15033,6 +15153,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "logros": [
@@ -15203,6 +15335,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-92",
+      "Artículo 92. Las responsabilidades."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68-bis",
+      "Artículo 68 bis."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "locomocion": [
@@ -15651,6 +15807,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "longitud": [
@@ -16937,6 +17099,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-98",
       "Artículo 98. Deberes vinculados a la transformación urb"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
     ]
   ],
   "losas": [
@@ -17567,6 +17735,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planeamiento en los munici"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "lo3": [
@@ -18195,6 +18369,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
     ]
   ],
   "logo": [
@@ -19347,6 +19527,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-53",
       "Artículo 53. Repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "locomotores": [
@@ -19533,6 +19719,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-89",
+      "Artículo 89. Concepto de término municipal."
     ]
   ],
   "locucion": [
@@ -21245,6 +21437,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-15",
       "Artículo 15. Arbitraje."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-73",
+      "Artículo 73. Incrementos transitorios de personal."
     ]
   ],
   "loe": [
@@ -22029,6 +22227,14 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ]
+  ],
+  "loiu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

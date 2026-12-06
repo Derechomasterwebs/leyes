@@ -825,6 +825,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title6",
       "art-94",
       "Artículo 94. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "odontologo": [

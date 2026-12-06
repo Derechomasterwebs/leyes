@@ -278,5 +278,13 @@ window.BOE_SEARCH_SHARDS["ug"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "ugao": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
   ]
 };

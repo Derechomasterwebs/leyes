@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["ts"] = {
       "title3",
       "art-19",
       "Artículo 19. Documentos de identificación y acreditació"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "tshrh": [

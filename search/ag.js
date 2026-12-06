@@ -3031,6 +3031,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-148",
       "Artículo 148. Recurso de alzada."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-16",
+      "Artículo 16. Actos administrativos de la entidad públic"
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-15",
+      "Artículo 15. Impugnación."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
     ]
   ],
   "agrupar": [
@@ -3513,6 +3537,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-15",
+      "Artículo 15. Servicios administrativos con gestión dife"
     ]
   ],
   "agente": [
@@ -6413,6 +6449,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-39",
       "Artículo 39. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
     ]
   ],
   "agencias": [
@@ -9639,6 +9681,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-118",
+      "Artículo 118. Órganos sociales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-167",
+      "Artículo 167."
     ]
   ],
   "agroalimentaria": [
@@ -16011,6 +16065,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-20",
       "Artículo 20. Asociaciones de propietarios."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
     ]
   ],
   "agilidad": [
@@ -16739,6 +16799,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas especiales de información y agilid"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-68",
+      "Artículo 68. Criterios generales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-20",
+      "Artículo 20. El acceso a la información."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-16",
+      "Artículo 16. Agilidad en la tramitación de informes sec"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de organización y func"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title6",
+      "art-49",
+      "Artículo 49. Organización y funcionamiento."
     ]
   ],
   "agrupen": [
@@ -17413,6 +17503,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-6-ter",
       "Artículo 6 ter. Procedimiento de elaboración."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-14",
+      "Artículo 14. Los Entes Supramunicipales del Agua."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
     ]
   ],
   "agoten": [
@@ -17781,6 +17901,48 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-12",
       "Artículo 12. Recursos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-10",
+      "Artículo 10. Recursos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido de los estatutos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-64",
+      "Artículo 64. Régimen de impugnación y reclamaciones."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-112",
+      "Artículo 112. Actos que agotan la vía administrativa."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-115",
+      "Artículo 115. Resolución de recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-24",
+      "Artículo 24. Creación."
     ]
   ],
   "agrupaciones": [
@@ -19021,6 +19183,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-35",
+      "Artículo 35. Recursos contra el acuerdo de expulsión."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-67",
+      "Artículo 67. Plazo de las concesiones."
     ]
   ],
   "agrupacion": [
@@ -21313,6 +21487,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-144",
       "Artículo 144. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title7",
+      "art-29",
+      "Artículo 29. Resolución."
     ]
   ],
   "agrupadas": [
@@ -22005,6 +22185,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-117",
+      "Artículo 117. Objeto, entidades socias y aportaciones a"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-120",
+      "Artículo 120. Definición."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-23",
+      "Artículo 23. Área de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-118",
+      "Artículo 118. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-137",
+      "Artículo 137. Objeto."
     ]
   ],
   "agregada": [
@@ -23011,6 +23221,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-148",
       "Artículo 148. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-56",
+      "Artículo 56. Deducción para evitar la doble imposición "
     ]
   ],
   "agregado": [
@@ -23547,6 +23763,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1-16",
       "Artículo 1.3-7 Elementos cuantitativos de la tasa."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
     ]
   ],
   "agravamiento": [
@@ -24945,6 +25173,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios de selección del personal funcio"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
     ]
   ],
   "agregadas": [
@@ -25477,6 +25711,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title12",
       "art-104",
       "Artículo 104. Equipos técnicos de valoración."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-18",
+      "Artículo 18. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-7",
+      "Artículo 7. Iniciativas de simplificación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-7",
+      "Artículo 7. Administración electrónica."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-21",
+      "Artículo 21. Modificación parcial del artículo 13.Dos d"
     ]
   ],
   "agrupa": [
@@ -25695,6 +25953,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-57",
       "Artículo 57. Cuerpos de personal funcionario de la Admi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title4",
+      "art-158",
+      "Artículo 158. Conciliación, mediación y arbitraje."
     ]
   ],
   "agenda": [
@@ -28833,6 +29103,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-118",
+      "Artículo 118. Objeto y requisitos."
     ]
   ],
   "agrupan": [
@@ -29177,6 +29453,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-77",
       "Artículo 77. Publicidad de los planes."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
     ]
   ],
   "agricultores": [
@@ -30349,6 +30631,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "agresiones": [
@@ -30843,6 +31131,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-98",
+      "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-10",
+      "Artículo 10. Formación del profesorado y del personal s"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de los medios de comu"
     ]
   ],
   "agotaren": [
@@ -31749,6 +32061,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-95",
       "Artículo 95. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "agrupado": [
@@ -32103,6 +32427,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-2",
       "Art. 2."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "agregarlo": [
@@ -32605,6 +32941,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-31",
       "Artículo 31. Venta de entradas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Administración Andaluza de"
     ]
   ],
   "agregar": [
@@ -32945,6 +33287,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title6",
+      "art-136",
+      "Artículo 136."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "agilizar": [
@@ -33631,6 +33985,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-92",
       "Artículo 92. De los aprovechamientos madereros sujetos "
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen presupuestario de la educación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-7",
+      "Artículo 7. Administración electrónica."
     ]
   ],
   "agregaciones": [
@@ -33729,6 +34095,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras entidades locales."
     ]
   ],
   "agil": [
@@ -34277,6 +34649,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-16",
       "Artículo 16. Datos de origen administrativo."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-16",
+      "Artículo 16. Datos de origen estadístico, administrativ"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-55",
+      "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-24",
+      "Artículo 24. Unidad Aceleradora de Proyectos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-20",
+      "Artículo 20. Información sobre la actividad pública."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción, prevención y sensibil"
     ]
   ],
   "agotamiento": [
@@ -36581,6 +36983,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-70",
       "Artículo 70. Régimen jurídico y de recursos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-29",
+      "Artículo 29. Impugnación de actos."
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-81",
+      "Artículo 81. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-112",
+      "Artículo 112. Actos que agotan la vía administrativa."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gobierno."
     ]
   ],
   "agruparan": [
@@ -37595,6 +38027,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Deducciones autonómicas."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de los actos dictados por "
     ]
   ],
   "agricultora": [
@@ -38911,6 +39349,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-119",
+      "Artículo 119. Disolución."
     ]
   ],
   "agraviada": [
@@ -39637,6 +40081,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines generales."
     ]
   ],
   "agro": [
@@ -41795,6 +42245,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-32",
       "Artículo 32. Estructura de los estados de gastos e ingr"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-33",
+      "Artículo 33. El personal de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "age": [
@@ -42257,6 +42719,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title11",
       "art-289",
       "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-140",
+      "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-75",
+      "Artículo 75. Graduación de las sanciones."
     ]
   ],
   "agonistas": [
@@ -42465,6 +42945,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-5",
       "Artículo 5. Deberes de los poderes públicos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
     ]
   ],
   "agregara": [
@@ -43359,6 +43845,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-63",
       "Artículo 63. Compromisos de gastos de carácter plurianu"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108",
+      "Artículo 108. Sanciones e indemnizaciones."
     ]
   ],
   "agravan": [
@@ -44361,6 +44853,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-67",
+      "Artículo 67. La salud laboral."
     ]
   ],
   "aguda": [
@@ -45447,6 +45945,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-8",
       "Artículo 8. Actuaciones del Sistema Valenciano de Salud"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
     ]
   ],
   "agotaron": [
@@ -45755,6 +46259,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-20",
       "Artículo 20. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
     ]
   ],
   "agrios": [
@@ -46199,6 +46709,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-4",
       "Artículo 4. Organización."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-44",
+      "Artículo 44. La Consejería competente en materia de sal"
     ]
   ],
   "agraciados": [
@@ -48383,6 +48899,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-21",
       "Artículo 21. Recogida de animales de compañía perdidos,"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "aglo": [
@@ -48583,6 +49105,20 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de los planes."
+    ]
+  ],
+  "agradecimientos": [
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-37",
+      "Artículo 37. Servicios de Información y Atención al Ciu"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-40",
+      "Artículo 40. Participación individual y derecho de opin"
     ]
   ]
 };

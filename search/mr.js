@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title3",
       "art-18",
       "Artículo 18. Formación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
     ]
   ],
   "mrem": [

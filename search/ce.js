@@ -307,6 +307,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-10",
       "Artículo 10. Cultura."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-147",
+      "Artículo 147. Federaciones de cooperativas."
     ]
   ],
   "ceuta": [
@@ -13813,6 +13825,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-13",
       "Artículo 13. Prestación de servicios municipales por lo"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-3",
+      "Artículo 3. Domicilio social y página web corporativa."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización del servicio de taxi."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
     ]
   ],
   "cerdas": [
@@ -18991,6 +19027,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-238",
       "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-112",
+      "Artículo 112. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
     ]
   ],
   "certificara": [
@@ -20947,6 +21001,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-48",
+      "Artículo 48. Asamblea general de personas delegadas."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-68",
+      "Artículo 68. Contenido del registro."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-144",
+      "Artículo 144."
     ]
   ],
   "cedidas": [
@@ -26649,6 +26727,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Ampliación, segregación y extinción."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre la gestión de subvencion"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-20",
+      "Artículo 20. Información sobre la gestión de subvencion"
     ]
   ],
   "celeridad": [
@@ -28063,6 +28159,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-122-ter",
       "Artículo 122 ter a). Requisitos, facultades y obligacio"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión global de activos y pasivos."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-78",
+      "Artículo 78. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-78",
+      "Artículo 78. Cesión del uso parcial de las concesiones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
     ]
   ],
   "cedente": [
@@ -29099,6 +29219,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesionario": [
@@ -30669,6 +30795,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-6",
       "Artículo 6. Publicaciones en la web corporativa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-42",
+      "Artículo 42. Lugar de reunión de la asamblea."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-61",
+      "Artículo 61. Organización y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-245",
+      "Artículo 245. Convocatorias para obtención habilitación"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicaciones en el sitio web corporativo."
     ]
   ],
   "cesar": [
@@ -32071,6 +32227,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del presidente o de la presidenta"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-23",
+      "Artículo 23. Ceses y tomas de posesión del personal est"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title4",
+      "art-17",
+      "Artículo 17. Personal."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title10",
+      "art-40",
+      "Artículo 40. Personal."
     ]
   ],
   "cerradas": [
@@ -32583,6 +32763,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "cerrado": [
@@ -34917,6 +35103,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-5",
+      "Artículo 5. Agencia Madrileña de Atención Social."
     ]
   ],
   "cesado": [
@@ -36163,6 +36355,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-124",
       "Artículo 124. Régimen económico."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-147",
+      "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-148",
+      "Artículo 148. Personas socias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-152",
+      "Artículo 152. Régimen económico."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-111",
+      "Artículo 111. Regulaciones especiales."
     ]
   ],
   "cesionarias": [
@@ -36369,6 +36591,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-35",
       "Artículo 35. Establecimientos de alojamiento turístico "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión global de activos y pasivos."
     ]
   ],
   "cerrada": [
@@ -37309,6 +37537,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-51",
       "Artículo 51. Organización y funcionamiento del consejo "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-9",
+      "Artículo 9. Modalidad de constitución."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-47",
+      "Artículo 47. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-57",
+      "Artículo 57. Funcionamiento."
     ]
   ],
   "celebrarlo": [
@@ -39755,6 +40007,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
     ]
   ],
   "cesa": [
@@ -40423,6 +40681,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-151",
+      "Artículo 151. Aportaciones al capital social."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-126",
+      "Artículo 126. La titularidad de la presidencia de las e"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-13",
+      "Artículo 13. Constitución de la sociedad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-135",
+      "Artículo 135. Continuidad de los socios trabajadores en"
     ]
   ],
   "cedido": [
@@ -42035,6 +42317,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "certificaran": [
@@ -43379,6 +43667,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-146",
       "Artículo 146. Defensa de las infraestructuras ferroviar"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "certificada": [
@@ -44445,6 +44739,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-44",
+      "Artículo 44. Adopción de acuerdos."
     ]
   ],
   "certificarse": [
@@ -44797,6 +45097,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-69",
       "Artículo 69. Consorcios y Convenios de reforestación y/"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-36",
+      "Artículo 36. De la movilidad."
     ]
   ],
   "cederan": [
@@ -47279,6 +47585,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-84",
       "Artículo 84. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
     ]
   ],
   "celebro": [
@@ -47371,6 +47683,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-232-2",
       "Artículo 232-2. Bienes propios."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-51",
+      "Artículo 51. Acta."
     ]
   ],
   "ceda": [
@@ -47823,6 +48141,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Normas subsidiarias y complementarias de pl"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión global de activos y pasivos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-123",
+      "Artículo 123. Características."
     ]
   ],
   "cedulas": [
@@ -49983,6 +50313,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-45",
+      "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title2",
+      "art-9",
+      "Artículo 9. Nombramiento de los miembros del Pleno y de"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-7-2",
+      "Artículo 7. Composición."
     ]
   ],
   "cerramientos": [
@@ -50585,6 +50933,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "cerveza": [
@@ -51833,6 +52187,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-29",
       "Artículo 29. Competencias."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias de las entidades locales."
     ]
   ],
   "centralicen": [
@@ -52607,6 +52985,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-124",
       "Artículo 124. Deducciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-93",
+      "Artículo 93. Régimen de tributación."
     ]
   ],
   "cesionarios": [
@@ -53343,6 +53733,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-228",
       "Artículo 228. Bienes integrantes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de elementos patrimoniales afectos"
     ]
   ],
   "cero": [
@@ -57209,6 +57611,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "centrara": [
@@ -58965,6 +59379,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-61",
       "Artículo 61. Normas relativas al desarrollo de la activ"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-211",
+      "Artículo 211."
     ]
   ],
   "cedera": [
@@ -59427,6 +59847,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-64",
       "Artículo 64. Movilidad entre cuerpos de policía local."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-252",
+      "Artículo 252. Adjudicaciones y tomas de posesión."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title2",
+      "art-9",
+      "Artículo 9. Nombramiento de los miembros del Pleno y de"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-7-2",
+      "Artículo 7. Composición."
     ]
   ],
   "cesaron": [
@@ -60291,6 +60729,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-47",
       "Artículo 47. Valor probatorio de las actas de inspecció"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-24",
+      "Artículo 24. Precaución interventora."
     ]
   ],
   "censales": [
@@ -60659,6 +61103,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-40",
       "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-127",
+      "Artículo 127."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "centrarse": [
@@ -61097,6 +61571,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-104",
+      "Artículo 104. Nombramiento de liquidadores."
     ]
   ],
   "centralizara": [
@@ -61967,6 +62447,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-35",
       "Artículo 35. Competencia municipal sobre horarios."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-47",
+      "Artículo 47. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones."
     ]
   ],
   "cef": [
@@ -62121,6 +62613,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title9",
       "art-117",
       "Artículo 117. Movilidad por sanción disciplinaria de tr"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
     ]
   ],
   "centraran": [
@@ -62947,6 +63451,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17. Cesión de la información estadística."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-17",
+      "Artículo 17. Cesión de la información estadística."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-17",
+      "Artículo 17. Protección de datos personales en el ámbit"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación parcial de la Ley 15/2001, de"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "cercanas": [
@@ -63183,6 +63711,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-bis",
+      "Artículo 57 bis. Finalidad."
     ]
   ],
   "centenario": [
@@ -65559,6 +66093,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-46",
       "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "cercarlo": [
@@ -66033,6 +66573,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-293",
       "Artículo 293. Publicidad de los convenios: registro cen"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-45",
+      "Artículo 45. Inscripción del documento de voluntades an"
     ]
   ],
   "celestes": [
@@ -67225,6 +67777,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-57",
       "Artículo 57. Cerramientos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-49",
+      "Artículo 49. De la caza en terrenos con cerramiento."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "certificadoras": [
@@ -67929,6 +68499,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "certificable": [
@@ -68213,6 +68789,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-4",
       "Artículo 4. Planificación de la cooperación internacion"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-19",
+      "Artículo 19. Centralidad de la ciudadanía."
     ]
   ],
   "celebrandose": [
@@ -68639,6 +69221,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-69",
       "Artículo 69. Estructura y organización."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-179",
+      "Artículo 179. Naturaleza y funciones."
     ]
   ],
   "celebrase": [
@@ -68707,6 +69295,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-23",
       "Artículo 23. Derecho de información."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-77",
+      "Artículo 77."
     ]
   ],
   "certidumbre": [
@@ -68853,6 +69447,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión coordinada de procedimientos."
     ]
   ],
   "cercana": [
@@ -69247,6 +69847,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-122",
+      "Artículo 122. Objeto."
     ]
   ],
   "cederlo": [
@@ -69635,6 +70241,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-72",
+      "Artículo 72. Descripción de sanciones."
     ]
   ],
   "centralizando": [
@@ -70163,6 +70775,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "centralizadamente": [
@@ -70459,6 +71077,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-202",
       "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-19",
+      "Artículo 19. Centralidad de la ciudadanía."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-51",
+      "Artículo 51. La cooperación entre los profesionales de "
     ]
   ],
   "centesimas": [
@@ -70927,6 +71557,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-53",
+      "Artículo 53."
     ]
   ],
   "cerqueros": [
@@ -71935,6 +72571,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-72",
+      "Artículo 72. Régimen sancionador."
     ]
   ],
   "ceguera": [
@@ -72509,6 +73151,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "cerraran": [
@@ -73799,6 +74447,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-73",
+      "Artículo 73. Comisos."
     ]
   ],
   "cer": [
@@ -74009,6 +74681,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-38",
       "Artículo 38. Fiscalización."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-19",
+      "Artículo 19. Actos inscribibles."
     ]
   ],
   "cevhc": [
@@ -76047,6 +76725,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
     ]
   ],
   "cehipar": [
@@ -76829,6 +77513,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones específicas en materia de for"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-38",
+      "Artículo 38. Régimen de personal."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-52",
+      "Artículo 52. Deberes de colaboración."
     ]
   ],
   "cerrarlas": [
@@ -77163,6 +77859,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-65",
       "Artículo 65. Viviendas de uso turístico."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-147",
+      "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-148",
+      "Artículo 148. Personas socias."
     ]
   ],
   "centrar": [
@@ -78615,6 +79323,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-126",
       "Artículo 126. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
     ]
   ],
   "cepe": [
@@ -78919,6 +79633,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title10",
       "art-81",
       "Artículo 81. Vigilancia de los cotos de caza."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "ceacog": [
@@ -78981,6 +79701,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "cesario": [
@@ -79217,6 +79943,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-74",
       "Artículo 74. Tasas."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-95",
+      "Artículo 95. Sanciones administrativas."
     ]
   ],
   "centralizan": [
@@ -79849,6 +80581,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "cercara": [
@@ -81441,6 +82179,46 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-62",
       "Artículo 62. Supuestos especiales de cambio de activida"
+    ]
+  ],
+  "cetursa": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ]
+  ],
+  "cetreros": [
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
+    ]
+  ],
+  "cetrero": [
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
+    ]
+  ],
+  "ceanuri": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "celadoras": [
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ]
 };

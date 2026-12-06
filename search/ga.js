@@ -6387,6 +6387,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujeción a licencia."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-37",
+      "Artículo 37. Clases de sanciones."
     ]
   ],
   "garantizan": [
@@ -11745,6 +11781,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones generales para el otorgamiento"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-5",
+      "Artículo 5. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-82",
+      "Artículo 82. Registro Electrónico Único."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la toma de decisiones y al consen"
     ]
   ],
   "garantizando": [
@@ -22151,6 +22205,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-75",
       "Artículo 75. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Derechos en relación con la atención s"
     ]
   ],
   "gases": [
@@ -26829,6 +26889,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-211-13",
       "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-60",
+      "Artículo 60. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-80",
+      "Artículo 80. Resolución de los concursos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
     ]
   ],
   "ganadores": [
@@ -29587,6 +29665,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-108",
       "Artículo 108. Inmovilización."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-45",
+      "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "gaseosas": [
@@ -31113,6 +31203,132 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-25",
       "Artículo 25. Modificaciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-3",
+      "Artículo 3. Periodo de aplicación."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-10",
+      "Artículo 10. Aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-11",
+      "Artículo 11. Seguimiento."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-16",
+      "Artículo 16. Datos de origen estadístico, administrativ"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-17",
+      "Artículo 17. Cesión de la información estadística."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-20",
+      "Artículo 20. Planificación."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-21",
+      "Artículo 21. Creación y modificación de registros y sis"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-22",
+      "Artículo 22. Inventario de operaciones y actividades es"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales de gestión y actuación"
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "gallega": [
@@ -31505,6 +31721,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-49",
+      "Artículo 49. Planes de emergencia y seguridad."
     ]
   ],
   "gallegos": [
@@ -32351,6 +32591,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-22",
       "Artículo 22. Regulación de los centros de acogida."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-85",
+      "Artículo 85. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
     ]
   ],
   "gama": [
@@ -36401,6 +36653,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-24",
       "Artículo 24. Red de puntos de encuentro familiar."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-43",
+      "Artículo 43. Información previa al consentimiento infor"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
     ]
   ],
   "gasificacion": [
@@ -37317,6 +37587,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-24",
+      "Artículo 24. Principios de actuación."
     ]
   ],
   "gastar": [
@@ -38471,6 +38747,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Reglamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
     ]
   ],
   "garros": [
@@ -39163,6 +39445,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-41",
       "Artículo 41. Innovación y tecnología."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-73",
+      "Artículo 73. Uso de tecnologías de inteligencia artific"
     ]
   ],
   "ganaderias": [
@@ -39909,6 +40197,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "gamiento": [
@@ -40893,6 +41187,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-42",
       "Artículo 42. Regulación de las infracciones y de la con"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Derechos en relación con la atención s"
     ]
   ],
   "gazapos": [
@@ -40917,6 +41217,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "garachico": [
@@ -40971,6 +41277,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "garinoain": [
@@ -41725,6 +42037,258 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-32",
       "Artículo 32. Sistemas de identificación."
+    ]
+  ],
+  "gardena": [
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-12",
+      "Artículo 12. Control del cumplimiento de las obligacion"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-38",
+      "Artículo 38. Formalización del acceso y entrega de la i"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de impugnación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-40",
+      "Artículo 40. Reclamación potestativa ante la Autoridad "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-47",
+      "Artículo 47. Infracciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-74",
+      "Artículo 74. Creación de la Autoridad Vasca de Transpar"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-75",
+      "Artículo 75. Naturaleza de la Autoridad Vasca de Transp"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-76",
+      "Artículo 76. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen económico y presupuestario."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de personal."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-79",
+      "Artículo 79. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-80",
+      "Artículo 80. Régimen de asistencia jurídica."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-81",
+      "Artículo 81. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-82",
+      "Artículo 82. Circulares y recomendaciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-83",
+      "Artículo 83. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-84",
+      "Artículo 84. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-85",
+      "Artículo 85. Presidencia de la Autoridad Vasca de Trans"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-88",
+      "Artículo 88. Memoria anual de actividad de la Autoridad"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-89",
+      "Artículo 89. Control parlamentario."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-90",
+      "Artículo 90. Transparencia."
+    ]
+  ],
+  "gauteguiz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gatzaga": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gamiz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gauna": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gatica": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "garay": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gainza": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gabiria": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gaztelu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "galdames": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gaineko": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

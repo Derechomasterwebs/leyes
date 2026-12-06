@@ -2111,6 +2111,12 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbito de aplicación específico."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "xiphias": [

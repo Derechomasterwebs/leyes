@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ok"] = {
       "art-3",
       "Artículo 3. Definición de los sistemas de explotación d"
     ]
+  ],
+  "okondo": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
   ]
 };

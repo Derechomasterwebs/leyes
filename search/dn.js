@@ -643,6 +643,18 @@ window.BOE_SEARCH_SHARDS["dn"] = {
       "title3",
       "art-17",
       "Artículo 17. Expedición y registro de diplomas."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-8-bis",
+      "Artículo 8 bis. Declaración responsable."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-11",
+      "Artículo 11. Licencia de apertura."
     ]
   ],
   "dnsh": [

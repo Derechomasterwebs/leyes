@@ -4805,6 +4805,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-26",
+      "Artículo 26. Efectos de la valoración contable diferent"
     ]
   ],
   "ciudadano": [
@@ -22961,6 +22967,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
     ]
   ],
   "citara": [
@@ -24513,6 +24525,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-86",
       "Artículo 86. Deberes de los propietarios de suelo urban"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title4",
+      "art-42",
+      "Artículo 42. Eficacia en la Comunidad Autónoma de Canta"
     ]
   ],
   "circunscrita": [
@@ -25647,6 +25671,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-46",
       "Artículo 46. Del personal controlador."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-45",
+      "Artículo 45. Notificaciones, citaciones, emplazamientos"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-95",
+      "Artículo 95. Titular de la Secretaría."
     ]
   ],
   "ciencia": [
@@ -29125,6 +29161,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Información y comunicación accesibles."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de la cultura cinematográfica y au"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración con la Agencia Pública Empres"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción de la marca «Cine andaluz»."
     ]
   ],
   "cigarritos": [
@@ -30163,6 +30223,114 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-7",
       "Artículo 7. Composición y competencia."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-109",
+      "Artículo 109. Organización territorial del municipio."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-111",
+      "Artículo 111. Órganos de gestión desconcentrada."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-48",
+      "Artículo 48."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-3",
+      "Artículo 3. Distribución por circunscripciones electora"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-10",
+      "Artículo 10. Juntas Electorales."
     ]
   ],
   "circunscripcion": [
@@ -33017,6 +33185,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de la cultura cinematográfica y au"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración de la Radio y Televisión públ"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración con la Agencia Pública Empres"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "circo": [
@@ -33145,6 +33343,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas y entidades beneficiarias del mece"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "cibir": [
@@ -37615,6 +37819,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-20",
+      "Artículo 20. Correcciones de valor: pérdida por deterio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-131",
+      "Artículo 131. Rentas exentas."
     ]
   ],
   "cinematograficas": [
@@ -40885,6 +41107,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "cientificas": [
@@ -42599,6 +42827,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-115",
+      "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios rectores de la publicidad activ"
     ]
   ],
   "circos": [
@@ -43365,6 +43605,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Tipos de gravamen específicos en las trans"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-37",
+      "Artículo 37. Exención por reinversión de beneficios ext"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-45",
+      "Artículo 45. Importe y materialización."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-58",
+      "Artículo 58. Deducciones por inversiones en elementos n"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "cinegeticas": [
@@ -44679,6 +44949,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los productores de residuo"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones municipales."
     ]
   ],
   "cios": [
@@ -46113,6 +46395,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-22",
       "Artículo 22. Derecho de asociación y de participación."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-3",
+      "Artículo 3. Finalidad."
     ]
   ],
   "cia": [
@@ -46625,6 +46919,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-29",
       "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title9",
+      "art-267",
+      "Artículo 267."
     ]
   ],
   "circulo": [
@@ -47583,6 +47883,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "circunscriban": [
@@ -49401,6 +49707,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración con la Agencia Pública Empres"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "cisternas": [
@@ -51441,6 +51765,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-63",
+      "Artículo 63. Deberes en el acceso y uso de los servicio"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-127",
+      "Artículo 127. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title1",
+      "art-5",
+      "Artículo 5. Régimen de personal."
     ]
   ],
   "cite": [
@@ -52203,6 +52557,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8",
       "Artículo 8. Partes de la carretera: explanación, calzad"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "cictiap": [
@@ -53293,6 +53653,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito material y personal de aplicación de"
     ]
   ],
   "circulados": [
@@ -53859,6 +54225,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
     ]
   ],
   "cin": [
@@ -54585,6 +54957,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "circundado": [
@@ -55149,6 +55527,36 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-17",
+      "Artículo 17. Zonas de influencia."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-83",
+      "Artículo 83. Cierres, suspensiones de funcionamiento y "
     ]
   ],
   "ciemat": [
@@ -56017,6 +56425,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-63",
       "Artículo 63. Establecimientos comerciales de venta o su"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-104",
+      "Artículo 104."
     ]
   ],
   "cibelina": [
@@ -57545,6 +57965,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title11",
       "art-93",
       "Artículo 93. Percepción y destino."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de ejercicio de la caza."
     ]
   ],
   "citandoles": [
@@ -57899,6 +58325,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title9",
       "art-47",
       "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de la cultura cinematográfica y au"
     ]
   ],
   "circunscritos": [
@@ -58625,6 +59057,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones a efectos de esta ley."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
     ]
   ],
   "ciprian": [
@@ -60475,6 +60913,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "ciclologistica": [
@@ -62161,6 +62605,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-51",
       "Artículo 51. Supuestos autorizables."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "ciberdefensa": [
@@ -64451,6 +64901,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "cirauqui": [
@@ -65125,6 +65581,22 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-86",
       "Artículo 86. Iniciación."
+    ]
+  ],
+  "cinica": [
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ]
+  ],
+  "cigoitia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

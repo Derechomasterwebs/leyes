@@ -1941,6 +1941,12 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "umca": [

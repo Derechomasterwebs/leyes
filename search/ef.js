@@ -12477,6 +12477,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-20",
       "Artículo 20. Expropiaciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-124",
+      "Artículo 124. Régimen fiscal del canje de valores."
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "efectuara": [
@@ -23553,6 +23565,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-13",
+      "Artículo 13. Asistencia económica de la provincia al mu"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
     ]
   ],
   "eficazmente": [
@@ -24215,6 +24239,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-58",
       "Artículo 58. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "eficientes": [
@@ -25665,6 +25707,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title12",
       "art-100",
       "Artículo 100. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-38",
+      "Artículo 38. Extinción del derecho."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del presidente o de la presidenta"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
     ]
   ],
   "efectuarlas": [
@@ -26481,6 +26547,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Encargos de los poderes adjudicadores "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-107",
+      "Artículo 107. Reducciones de la base imponible del grup"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-52",
+      "Artículo 52. Del procedimiento de control financiero de"
     ]
   ],
   "efluente": [
@@ -26621,6 +26705,30 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-sexies",
+      "Artículo 57 sexies. Autorización de vertido."
     ]
   ],
   "efluentes": [
@@ -27013,6 +27121,24 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title5",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-septies",
+      "Artículo 57 septies. Limitaciones a las actuaciones ind"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108-bis",
+      "Artículo 108 bis. Infracciones en materia de calidad de"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-46",
+      "Artículo 46. Prevención y lucha contra la contaminación"
     ]
   ],
   "efectuarle": [
@@ -27163,6 +27289,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-96",
       "Artículo 96. Contenido."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "efe": [
@@ -27869,6 +28001,14 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Ventas ocasionales o efímeras."
+    ]
+  ],
+  "efectuandola": [
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-361",
+      "Artículo 361."
     ]
   ]
 };

@@ -2785,6 +2785,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-56",
       "Artículo 56. Adquisición de terrenos por la administrac"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
     ]
   ],
   "onzas": [
@@ -3521,6 +3533,48 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-21",
+      "Artículo 21. Tanteo y retracto."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-37",
+      "Artículo 37. Exención por reinversión de beneficios ext"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-131",
+      "Artículo 131. Rentas exentas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-133",
+      "Artículo 133. Rentas exentas."
     ]
   ],
   "onomastica": [
@@ -3645,6 +3699,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-251",
       "Artículo 251. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-145",
+      "Artículo 145. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-78",
+      "Artículo 78. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -4555,6 +4621,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-24",
       "Artículo 24. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen jurídico del servicio de comunicac"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "ondeara": [
@@ -5355,6 +5433,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ondarroa": [
@@ -5363,6 +5447,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ona": [

@@ -4385,6 +4385,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-95",
       "Artículo 95. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "tasa": [
@@ -6719,6 +6743,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-31",
+      "Artículo 31. Destinatarios del derecho a la información"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-173",
+      "Artículo 173."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos relacionados con la información a"
     ]
   ],
   "tareas": [
@@ -10173,6 +10215,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-89",
       "Artículo 89. Personas interesadas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "tablon": [
@@ -11347,6 +11395,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-49",
       "Artículo 49. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-70",
+      "Artículo 70. Información pública e informes."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-97",
+      "Artículo 97. De las potestades de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-98",
+      "Artículo 98. De las potestades de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-213",
+      "Artículo 213. Mancomunidades de planificación general."
     ]
   ],
   "tasacion": [
@@ -13321,6 +13399,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-43",
       "Artículo 43. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-41",
+      "Artículo 41. El Plan Local de Salud."
     ]
   ],
   "taxis": [
@@ -13563,6 +13647,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-45",
       "Artículo 45. Taxis adaptados para personas con discapac"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas autorizaciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-20",
+      "Artículo 20. Áreas de prestación conjunta."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de prestación de los servicios del"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de prestación del servicio del tax"
     ]
   ],
   "tabaquica": [
@@ -14559,6 +14673,36 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-182",
       "Artículo 182. Objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-47",
+      "Artículo 47. Obligaciones de servicio público."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title3",
+      "art-17",
+      "Artículo 17. El Observatorio del Agua."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización del servicio de taxi."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-117",
+      "Artículo 117. Obligaciones de servicio público."
     ]
   ],
   "tardar": [
@@ -16535,6 +16679,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-71",
+      "Artículo 71. Concursos."
     ]
   ],
   "tasadora": [
@@ -18019,6 +18169,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "tasador": [
@@ -18195,6 +18351,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-28",
       "Artículo 28. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-31",
+      "Artículo 31. Justificación de las subvenciones públicas"
     ]
   ],
   "talonarios": [
@@ -22301,6 +22463,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-16",
       "Artículo 16. Autorizaciones especiales."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-74",
+      "Artículo 74. Modificación del Decreto 65/2004, de 8 de "
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorizaciones."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "tarjeta": [
@@ -24337,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-23",
       "Artículo 23. Escrutinio general y actas de escrutinio y"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "tardanza": [
@@ -25813,6 +25999,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-42",
       "Artículo 42. Tipos de actividades."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-100",
+      "Artículo 100. La innovación social en la salud pública."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
     ]
   ],
   "tamanos": [
@@ -27813,6 +28011,54 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-104",
       "Artículo 104. Retirada del taxímetro y depósito de la d"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-10",
+      "Artículo 10. Visado, rehabilitación y reactivación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-29",
+      "Artículo 29. Reglas sobre la responsabilidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "taxi": [
@@ -28409,6 +28655,204 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-45",
       "Artículo 45. Taxis adaptados para personas con discapac"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-5",
+      "Artículo 5. Del servicio de transporte público del taxi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización del servicio de taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-7",
+      "Artículo 7. Nuevas autorizaciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-9",
+      "Artículo 9. Vigencia y suspensión de las autorizaciones"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-10",
+      "Artículo 10. Visado, rehabilitación y reactivación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de la administración."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación de servicios concertados."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-18",
+      "Artículo 18. Tarifas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-20",
+      "Artículo 20. Áreas de prestación conjunta."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de prestación de los servicios del"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de prestación del servicio del tax"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-24",
+      "Artículo 24. Deberes de las personas usuarias del taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title6",
+      "art-26",
+      "Artículo 26. Mecanismos de consulta y participación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-29",
+      "Artículo 29. Reglas sobre la responsabilidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-30",
+      "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-35",
+      "Artículo 35. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-36",
+      "Artículo 36. Competencia para la imposición de sancione"
     ]
   ],
   "tardia": [
@@ -29017,6 +29461,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-245",
       "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-217",
+      "Artículo 217."
     ]
   ],
   "taras": [
@@ -29861,6 +30311,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-50",
       "Artículo 50. Creación de la Comissió d’Investigació d’A"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de las personas prestadoras d"
     ]
   ],
   "tarifarios": [
@@ -30343,6 +30799,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "talar": [
@@ -31199,6 +31661,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-6",
+      "Artículo 6. Extinción de las Empresas Públicas Hospital"
     ]
   ],
   "taibilla": [
@@ -31737,6 +32205,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "tado": [
@@ -32267,6 +32741,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-71",
       "Artículo 71. Tipo de gravamen aplicable a juegos practi"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ],
   "tasarse": [
@@ -32663,6 +33143,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-46",
       "Artículo 46. Recursos administrativos y jurisdiccionale"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-21",
+      "Artículo 21. Provisiones."
     ]
   ],
   "tangones": [
@@ -33491,6 +33977,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-setenta-y-ocho",
       "Artículo setenta y ocho"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
     ]
   ],
   "tandas": [
@@ -35187,6 +35685,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas para la reducción de la contaminaci"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
     ]
   ],
   "tangil": [
@@ -36069,6 +36573,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-104",
       "Artículo 104. Comercio responsable de productos foresta"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "tablero": [
@@ -37527,6 +38037,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-38-2015-de-29-de-sep",
       "Artículo segundo. Modificación de la Ley 38/2015, de 29"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "taximetros": [
@@ -37553,6 +38069,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-49",
       "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
     ]
   ],
   "taradas": [
@@ -37601,6 +38123,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-58-2003-de-17-de-dicie",
       "Artículo único. Modificación de la Ley 58/2003, de 17 d"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "taxonomico": [
@@ -38131,6 +38659,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-56",
       "Artículo 56. Permiso municipal o insular de taxista."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de la administración."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-20",
+      "Artículo 20. Áreas de prestación conjunta."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title6",
+      "art-26",
+      "Artículo 26. Mecanismos de consulta y participación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
     ]
   ],
   "tados": [
@@ -38509,6 +39061,42 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-111",
       "Artículo 111. Revocación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-29",
+      "Artículo 29. Reglas sobre la responsabilidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "talarse": [

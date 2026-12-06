@@ -3025,6 +3025,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-39",
       "Artículo 39. Normas para las modalidades de caza menor."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones de las personas prestadoras p"
     ]
   ],
   "fresco": [
@@ -7173,6 +7185,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-36",
+      "Artículo 36. De la movilidad."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "fraccionada": [
@@ -7415,6 +7439,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-144",
       "Artículo 144. Excedencia voluntaria por cuidado de fami"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-43",
+      "Artículo 43. Concesión y pago."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "fraccionaria": [
@@ -8123,6 +8159,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-58",
       "Artículo 58. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "francas": [
@@ -10767,6 +10809,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-27",
       "Artículo 27. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-30",
+      "Artículo 30. Subcontratación de las actividades subvenc"
     ]
   ],
   "frecuentes": [
@@ -11093,6 +11141,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-13",
       "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-43",
+      "Artículo 43. Información previa al consentimiento infor"
     ]
   ],
   "francesa": [
@@ -18011,6 +18065,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-16",
+      "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-26",
+      "Artículo 26. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "fraccionados": [
@@ -19017,6 +19095,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-39",
       "Artículo 39. Retención de pagos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de pagos."
     ]
   ],
   "fraccionado": [
@@ -19661,6 +19751,42 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-68",
+      "Artículo 68. El pago fraccionado."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-69",
+      "Artículo 69. Deducción de las retenciones, ingresos a c"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-87",
+      "Artículo 87. Agrupaciones españolas de interés económic"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-88",
+      "Artículo 88. Agrupaciones europeas de interés económico"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-115",
+      "Artículo 115. Declaración, autoliquidación e ingreso de"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-136",
+      "Artículo 136. Cooperativa integral."
     ]
   ],
   "franjas": [
@@ -20185,6 +20311,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos de los residentes empadronados en"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 8/2005, de "
     ]
   ],
   "frustrar": [
@@ -21463,6 +21595,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-122",
       "Artículo 122. Obligación de pago de los gastos de urban"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-10",
+      "Artículo 10. Pago."
     ]
   ],
   "fraccionamientos": [
@@ -22539,6 +22683,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-53",
       "Artículo 53. Creación, naturaleza y finalidades."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
     ]
   ],
   "frenado": [
@@ -23667,6 +23817,36 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-100",
+      "Artículo 100. Transformación de una sociedad cooperativ"
     ]
   ],
   "fracturacion": [
@@ -25113,6 +25293,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Entidades adheridas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
     ]
   ],
   "fragilidad": [
@@ -25795,6 +25981,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-145",
       "Artículo 145. Sostenibilidad de las actividades recreat"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-146",
+      "Artículo 146."
     ]
   ],
   "fregeneda": [
@@ -25817,6 +26009,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-28",
       "Artículo 28. De la Deuda pública."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-35",
+      "Artículo 35. Operaciones de endeudamiento financiero a "
     ]
   ],
   "frasco": [
@@ -26077,6 +26275,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-202",
       "Artículo 202. Disponibilidad de medios y recursos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-22",
+      "Artículo 22. Otra información de interés general a publ"
     ]
   ],
   "fraccionandose": [
@@ -29155,6 +29359,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-100",
       "Artículo 100. Devolución de ayudas."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Modificación posterior de los términos"
     ]
   ],
   "frrom": [
@@ -29593,6 +29803,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Restauración ambiental de las zonas degrada"
+    ]
+  ],
+  "fruniz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "from": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "fro": [
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

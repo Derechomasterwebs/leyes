@@ -4345,6 +4345,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-40",
       "Artículo 40. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-46",
+      "Artículo 46. Legitimación para asistir y ejercicio del "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-73",
+      "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "iglesia": [
@@ -5033,6 +5057,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title8",
       "art-106",
       "Artículo 106. Responsabilidad por daños y perjuicios."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-16",
+      "Artículo 16. Principios registrales y eficacia."
     ]
   ],
   "igualitaria": [
@@ -5281,6 +5311,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-17",
+      "Artículo 17. Apoyo a las manifestaciones culturales y a"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "igc": [
@@ -6367,6 +6409,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-30",
       "Artículo 30. Deportes."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "igualitarias": [
@@ -7713,6 +7761,48 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-19",
       "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-16",
+      "Artículo 16. Datos de origen estadístico, administrativ"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
     ]
   ],
   "igrt": [
@@ -7753,6 +7843,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ]
+  ],
+  "igorre": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

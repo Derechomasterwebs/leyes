@@ -305,6 +305,12 @@ window.BOE_SEARCH_SHARDS["cg"] = {
       "title3",
       "art-13",
       "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ]
 };

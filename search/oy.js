@@ -247,6 +247,12 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title2",
       "art-32",
       "Artículo 32. Funciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-343",
+      "Artículo 343."
     ]
   ],
   "oyente": [
@@ -307,6 +313,30 @@ window.BOE_SEARCH_SHARDS["oy"] = {
       "title1",
       "art-3",
       "Artículo 3. Niveles de competencia lingüística acredita"
+    ]
+  ],
+  "oyambre": [
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-89",
+      "Artículo 89. Modificación del Decreto 89/2010, de 16 de"
+    ]
+  ],
+  "oyarzun": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "oyon": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

@@ -615,6 +615,12 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "izado": [
@@ -721,6 +727,24 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title3",
       "art-8",
       "Artículo 8. Aprobación de contenedores existentes que n"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "izar": [
@@ -893,6 +917,14 @@ window.BOE_SEARCH_SHARDS["iz"] = {
       "title5",
       "art-35",
       "Artículo 35. Derechos, honores y distinciones."
+    ]
+  ],
+  "izurza": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

@@ -1651,6 +1651,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acompañamiento de las personas al final de"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del enfermo afectado por un proce"
     ]
   ],
   "dure": [
@@ -2825,6 +2837,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-74",
       "Artículo 74. Creación, modificación y supresión."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-50",
+      "Artículo 50. Delimitación."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-8",
+      "Artículo 8. Creación de órganos y unidades."
     ]
   ],
   "duplicidad": [
@@ -3313,6 +3337,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-64",
+      "Artículo 64. Principios generales."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber general de promoción de la simplifica"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-40",
+      "Artículo 40. Estructura de las Delegaciones Provinciale"
     ]
   ],
   "duplicidades": [
@@ -3843,6 +3885,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-43",
       "Artículo 43. Compatibilidad entre controles realizados "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-366",
+      "Artículo 366."
     ]
   ],
   "duplo": [
@@ -4121,6 +4169,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-17",
       "Artículo 17. Graduación de las multas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "dudas": [
@@ -6757,6 +6811,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-59",
       "Artículo 59. Tasa por suministro de crotales."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "duda": [
@@ -7521,6 +7581,48 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-117",
+      "Artículo 117. Objeto, entidades socias y aportaciones a"
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones con la Administración del Princi"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title3",
+      "art-10",
+      "Artículo 10. Piezas de caza."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "duren": [
@@ -10727,6 +10829,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-28",
       "Artículo 28. Modificación de la Ley 2/1987, de 30 de ma"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-255",
+      "Artículo 255. Situaciones administrativas."
     ]
   ],
   "duplicadas": [
@@ -11679,6 +11787,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "duchas": [
@@ -12403,6 +12517,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-74",
+      "Artículo 74. Retirada y rescate de armas."
     ]
   ],
   "duplicaran": [
@@ -13091,6 +13211,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-106",
       "Artículo 106. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-132",
+      "Artículo 132. Suspensión de la relación de trabajo."
     ]
   ],
   "dura": [
@@ -13279,6 +13405,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title3",
+      "art-13",
+      "Artículo 13. Venta en puestos en la vía pública."
     ]
   ],
   "durabilidad": [
@@ -13721,6 +13853,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-21",
       "Artículo 21. Conservación de la vivienda."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-109",
+      "Artículo 109. Nombramiento de personas liquidadoras."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "duero": [
@@ -14137,6 +14281,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-10",
+      "Artículo 10. Información pública."
     ]
   ],
   "duros": [
@@ -14911,6 +15061,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-104",
       "Artículo 104. Comercio responsable de productos foresta"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la denominación de categor"
     ]
   ],
   "dudan": [
@@ -15259,6 +15415,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-3",
       "Artículo 3. Función pública de secretaría."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-239-bis",
+      "Artículo 239 bis."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240-bis",
+      "Artículo 240 bis."
     ]
   ],
   "dupliquen": [
@@ -15300,6 +15468,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title2",
       "art-7",
       "Artículo 7. Objetivos instrumentales."
@@ -15567,6 +15741,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "dunas": [
@@ -15805,6 +15985,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes de las empresas turísticas."
+    ]
+  ],
+  "dulantzi": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

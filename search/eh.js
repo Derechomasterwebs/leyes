@@ -205,6 +205,18 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title5",
       "art-79",
       "Artículo 79. Documentación catastral."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-58",
+      "Artículo 58. Deducciones por inversiones en elementos n"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-59",
+      "Artículo 59. Requisitos."
     ]
   ],
   "ehm": [

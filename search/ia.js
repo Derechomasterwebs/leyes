@@ -87,6 +87,24 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de actividad."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones municipales."
     ]
   ],
   "ia2023": [

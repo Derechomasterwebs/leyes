@@ -12539,6 +12539,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-51",
       "Artículo 51. Prescripción."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-98",
+      "Artículo 98. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -13351,6 +13357,96 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title11",
       "art-282",
       "Artículo 282. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-50",
+      "Artículo 50. Acción de impugnación de acuerdos de la as"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-113",
+      "Artículo 113. Balance final de liquidación."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-126",
+      "Artículo 126. La titularidad de la presidencia de las e"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-61",
+      "Artículo 61. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-70",
+      "Artículo 70. Capital social."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-71",
+      "Artículo 71. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-95",
+      "Artículo 95. Derecho de separación de los socios."
     ]
   ],
   "vote": [
@@ -13679,6 +13775,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "voluntariado": [
@@ -19013,6 +19127,90 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-122-bis",
       "Artículo 122 bis. Participación ciudadana en las sesion"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-46",
+      "Artículo 46. Legitimación para asistir y ejercicio del "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-108",
+      "Artículo 108."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-octies",
+      "Artículo 132 octies."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-47",
+      "Artículo 47. Adopción de acuerdos."
     ]
   ],
   "votarse": [
@@ -19209,6 +19407,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "votara": [
@@ -19325,6 +19541,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-34",
       "Artículo 34. Moción de censura."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "votaron": [
@@ -19521,6 +19743,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-131",
       "Artículo 131. Desafectación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-140",
+      "Artículo 140."
     ]
   ],
   "votantes": [
@@ -19763,6 +19991,72 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-124-bis",
+      "Artículo 124 bis."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "volantes": [
@@ -22169,6 +22463,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
     ]
   ],
   "voluminosos": [
@@ -22231,6 +22531,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-29",
       "Artículo 29. Recogida de residuos, preparación para la "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-361",
+      "Artículo 361."
     ]
   ],
   "volviendose": [
@@ -22691,6 +22997,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-11",
       "Artículo 11. Procedimiento para posibilitar la gratuida"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "voluntades": [
@@ -22831,6 +23155,48 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a realizar la declaración de volun"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las voluntades anticipa"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-29",
+      "Artículo 29. Información y asesoramiento en decisiones "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-44",
+      "Artículo 44. Formalización del documento de voluntades "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-45",
+      "Artículo 45. Inscripción del documento de voluntades an"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-34",
+      "Artículo 34. La expresión de la voluntad con carácter p"
     ]
   ],
   "volviesen": [
@@ -22969,6 +23335,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title15",
       "art-521",
       "Artículo 521. Participación a distancia."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "volviese": [
@@ -23253,6 +23631,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-50",
       "Artículo 50. Criterios de intervención en bienes inmueb"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-25",
+      "Artículo 25. Programas de Medidas."
     ]
   ],
   "volverse": [
@@ -23507,6 +23891,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-12",
       "Artículo 12. Adopción de acuerdos y secreto de las deli"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-126",
+      "Artículo 126. La titularidad de la presidencia de las e"
     ]
   ],
   "votasen": [
@@ -24235,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title14",
       "art-95",
       "Artículo 95. Elecciones y mandato."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-3",
+      "Artículo 132 nonies."
     ]
   ],
   "vocablos": [
@@ -24769,6 +25165,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-169",
+      "Artículo 169."
     ]
   ],
   "volumetrias": [
@@ -24889,6 +25291,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title12",
       "art-126",
       "Artículo 126. Sistema registral forestal de Galicia."
+    ]
+  ],
+  "voladas": [
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
     ]
   ]
 };

@@ -17103,6 +17103,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-62",
       "Artículo 62. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-20",
+      "Artículo 20. Cotos deportivos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-71",
+      "Artículo 71. Concursos."
     ]
   ],
   "climatica": [
@@ -20233,6 +20251,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title13",
       "art-13-6",
       "Artículo 13.1-6 Base liquidable."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
     ]
   ],
   "claras": [
@@ -20559,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-74-sexies",
       "Artículo 74 sexies. Condiciones a cumplir por las empre"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-80",
+      "Artículo 80. Derecho a la información."
     ]
   ],
   "clasificaciones": [
@@ -21377,6 +21407,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas especiales en materia de financiaci"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-11",
+      "Artículo 11. Clasificaciones, señalización y registro."
     ]
   ],
   "clemencia": [
@@ -23685,6 +23733,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-11",
+      "Artículo 11. Clasificaciones, señalización y registro."
     ]
   ],
   "claros": [
@@ -24341,6 +24395,36 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-43",
+      "Artículo 43. Evaluación de la transparencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-53",
+      "Artículo 53. Rendición social de cuentas."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-39",
+      "Artículo 39. Restricciones a las comunicaciones comerci"
     ]
   ],
   "claro": [
@@ -26579,6 +26663,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-100",
       "Artículo 100. Implantación y renovación del plan de cir"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "clinicas": [
@@ -30899,6 +30989,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-93",
       "Artículo 93. Situaciones de intervención social inmedia"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes Hidrológicos de Demarcación."
     ]
   ],
   "climaticamente": [
@@ -32005,6 +32107,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-16",
       "Artículo 16. Clasificación de los terrenos a efectos ci"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-70",
+      "Artículo 70. Auxiliares de policía."
     ]
   ],
   "clasifiquen": [
@@ -32241,6 +32349,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos para la delimitación de las áre"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-36",
+      "Artículo 36. De las operaciones de endeudamiento de las"
     ]
   ],
   "clasifique": [
@@ -33049,6 +33163,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title5",
       "art-81",
       "Artículo 81. Zonas costeras."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
     ]
   ],
   "cloro": [
@@ -34149,6 +34269,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho de acceso a lugares y espacios pri"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
     ]
   ],
   "clasificando": [
@@ -34733,6 +34859,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-12",
+      "Artículo 12. Revocación de la licencia de apertura."
     ]
   ],
   "cltm": [
@@ -34907,6 +35039,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-18",
       "Artículo 18. Responsabilidad disciplinaria."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title3",
+      "art-32",
+      "Artículo 32. Responsabilidad disciplinaria."
     ]
   ],
   "climas": [
@@ -35493,6 +35631,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones y clasificación."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes respecto a quienes pueden hallarse"
     ]
   ],
   "cloracion": [
@@ -36353,6 +36503,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title1",
+      "art-4",
+      "Artículo 4. Catálogo."
     ]
   ],
   "cl2012m": [

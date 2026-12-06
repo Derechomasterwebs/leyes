@@ -3927,6 +3927,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-18",
       "Artículo 18. Agenda 2030 y los objetivos de desarrollo "
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción, prevención y sensibil"
     ]
   ],
   "eran": [
@@ -5393,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-115",
+      "Artículo 115. Extinción. Activo y pasivo sobrevenidos."
     ]
   ],
   "erasmus": [
@@ -5491,6 +5509,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-28",
       "Artículo 28. Calidad de la formación profesional."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-30",
+      "Artículo 30. Normas especiales en materia de financiaci"
     ]
   ],
   "erroneo": [
@@ -5669,6 +5693,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-7",
       "Artículo 7. Inscripción de entidades creadas por una Ig"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title2",
+      "art-6",
+      "Artículo 6. El Presidente del Instituto de Finanzas de "
     ]
   ],
   "erroneamente": [
@@ -5767,6 +5797,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-427-31",
       "Artículo 427-31. Legados de crédito y de deuda."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-181",
+      "Artículo 181."
     ]
   ],
   "erha": [
@@ -6317,6 +6353,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ergonomia": [
@@ -6523,6 +6565,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-11",
       "Artículo 11. Condiciones básicas de accesibilidad a la "
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y funciones."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-2-2",
+      "Artículo 2. Fines y funciones."
     ]
   ],
   "erratica": [
@@ -6771,6 +6825,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-88",
       "Artículo 88. Carrera profesional horizontal. Desarrollo"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-69",
+      "Artículo 69."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "eresma": [
@@ -7433,6 +7505,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "errenteria": [
@@ -7867,6 +7945,22 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ]
+  ],
+  "errigoiti": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ereno": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

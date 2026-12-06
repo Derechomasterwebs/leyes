@@ -168,5 +168,21 @@ window.BOE_SEARCH_SHARDS["lx"] = {
       "art-32",
       "Artículo 32."
     ]
+  ],
+  "lxxxvi": [
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
+    ]
+  ],
+  "lxxxiii": [
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
+    ]
   ]
 };

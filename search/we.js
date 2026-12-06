@@ -1047,6 +1047,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-21",
       "Artículo 21. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-97",
+      "Artículo 97. Las tecnologías de la información y comuni"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "western": [

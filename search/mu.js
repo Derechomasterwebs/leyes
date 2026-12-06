@@ -427,6 +427,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-53",
       "Artículo 53. Lugares de desembarco y descarga."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-47",
+      "Artículo 47. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-92",
+      "Artículo 92. Contrato de concesión de obras públicas po"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-129",
+      "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones leves."
     ]
   ],
   "municipal": [
@@ -11171,6 +11195,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-35",
       "Artículo 35. Memorias de accesibilidad para la implanta"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-32",
+      "Artículo 32. Excepciones al derecho a la información as"
+    ],
+    [
+      "BOE-A-2021-757",
+      "title3",
+      "art-5",
+      "Artículo 5. Regulación de la modalidad de control poste"
     ]
   ],
   "multidisciplinar": [
@@ -11911,6 +11947,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-73",
+      "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Recursos para víctimas de violencia"
     ]
   ],
   "multilingues": [
@@ -12293,6 +12341,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
     ]
   ],
   "multidisciplinares": [
@@ -12571,6 +12625,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-11",
       "Artículo 11. Modificaciones de las actividades."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención a la salud mental y los trastorno"
     ]
   ],
   "mundial": [
@@ -14111,6 +14177,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Información y comunicación accesibles."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65-ter",
+      "Artículo 65 ter. Deducción por inversiones en espectácu"
     ]
   ],
   "mutuo": [
@@ -23813,6 +23891,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "multilaterales": [
@@ -31835,6 +31925,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
     ]
   ],
   "murales": [
@@ -33425,6 +33521,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "mutualismo": [
@@ -35433,6 +35535,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-205",
+      "Artículo 205."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-207",
+      "Artículo 207."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-212",
+      "Artículo 212. Consorcios."
     ]
   ],
   "muestra": [
@@ -37143,6 +37263,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "mutualista": [
@@ -40281,6 +40407,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-106",
       "Artículo 106. Modificación del Código de Comercio, publ"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-82",
+      "Artículo 82. Concepto y condiciones para su aplicación."
     ]
   ],
   "multado": [
@@ -41309,6 +41441,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-163",
       "Artículo 163. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "multiplicacion": [
@@ -43759,6 +43909,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-42",
       "Artículo 42. Fomento de la internacionalización en las "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan Estratégico Audiovisual de Andalucía."
     ]
   ],
   "muestrales": [
@@ -44085,6 +44241,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-tercero-modificacion-de-la-ley-40-1998-de-9-de-dici",
       "Artículo tercero. Modificación de la Ley 40/1998, de 9 "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-102",
+      "Artículo 102. Determinación del dominio y de los derech"
     ]
   ],
   "mutilados": [
@@ -45559,6 +45721,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-57",
+      "Artículo 57. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-61",
+      "Artículo 61. Transporte de la caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-62",
+      "Artículo 62. Comercialización de la caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-73",
+      "Artículo 73. Comisos."
     ]
   ],
   "multidivisa": [
@@ -46641,6 +46833,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-13",
       "Artículo 13. Justificación de la inversión en acuerdos "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
     ]
   ],
   "multiplicadas": [
@@ -46839,6 +47037,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "mutuales": [
@@ -47691,6 +47895,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "mutacion": [
@@ -48171,6 +48393,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "multipunto": [
@@ -48495,6 +48729,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-18",
       "Artículo 18. Personal docente."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-13",
+      "Artículo 13. Servicios Sociales de Atención Primaria."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-19",
+      "Artículo 19. Funciones de los equipos multiprofesionale"
     ]
   ],
   "mutagenos": [
@@ -48614,6 +48860,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
     ],
     [
       "BOE-A-2026-13373",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de acceso a la atención sanitaria "
+    ],
+    [
+      "BOE-A-2011-2550",
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
@@ -49547,6 +49805,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-73",
+      "Artículo 73. Comisos."
     ]
   ],
   "muda": [
@@ -50049,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-206",
+      "Artículo 206."
     ]
   ],
   "mutandi": [
@@ -50279,6 +50549,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-46",
       "Artículo 46. Formas de provisión de los puestos singula"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-18",
+      "Artículo 18. Centros Territoriales de Servicios Sociale"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona Básica de Servicios Sociales."
     ]
   ],
   "muestreado": [
@@ -50505,6 +50787,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-86",
       "Artículo 86. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "muera": [
@@ -50773,6 +51061,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9. Consejo de Infancia y Familia de las Illes "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-44",
+      "Artículo 44. La Consejería competente en materia de sal"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-50",
+      "Artículo 50. La transversalidad de la salud."
     ]
   ],
   "musico": [
@@ -51153,6 +51453,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-38",
       "Artículo 38. La Red de Información Juvenil."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-20",
+      "Artículo 20. El acceso a la información."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de funcionamiento e in"
     ]
   ],
   "museografica": [
@@ -51965,6 +52277,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-27",
       "Artículo 27. Gestión de seguridad por los Centros de Op"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "multirrepresentacion": [
@@ -52509,6 +52827,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "mugardos": [
@@ -52555,6 +52879,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "mudela": [
@@ -52775,6 +53105,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-62",
       "Artículo 62. Investigación sanitaria."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title8",
+      "art-93",
+      "Artículo 93. La investigación en el Sistema Autonómico "
     ]
   ],
   "mucosa": [
@@ -53049,6 +53385,78 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ]
+  ],
+  "multicanales": [
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-80",
+      "Artículo 80. Derecho a la información."
+    ]
+  ],
+  "mupis": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "munitibar": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "muxika": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "mundaka": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "mutriku": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "mutiloa": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "multidimensionalidad": [
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-12",
+      "Artículo 12. Campañas de sensibilización."
+    ]
+  ],
+  "municipalizaciones": [
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-218",
+      "Artículo 218."
     ]
   ]
 };

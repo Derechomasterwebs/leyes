@@ -805,6 +805,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-36",
       "Artículo 36. Procedimiento para aprobar los estatutos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-185",
+      "Artículo 185. Descalificación de cooperativas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-58",
+      "Artículo 58. Informe de evaluación del impacto en salud"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-15",
+      "Artículo 15. Plazo para la emisión de informes y dictám"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución de obras e instalaciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-42",
+      "Artículo 42. Construcción de nuevos puertos o instalaci"
     ]
   ],
   "evaluacion": [
@@ -7895,6 +7931,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-56",
+      "Artículo 56. Deberes de diligencia y lealtad de las per"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
     ]
   ],
   "evaluara": [
@@ -11559,6 +11607,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de la ciudadanía en materia d"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68-bis",
+      "Artículo 68 bis."
     ]
   ],
   "evaluado": [
@@ -15261,6 +15321,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-38",
       "Artículo 38. Responsabilidad por la gestión: evaluación"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes Hidrológicos de Demarcación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-102",
+      "Artículo 102. La evaluación de las actividades de salud"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación y principios de los procesos pa"
     ]
   ],
   "evaluaciones": [
@@ -16987,6 +17065,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-97",
       "Artículo 97. Derechos específicos con una medida de pro"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-53",
+      "Artículo 53. Pozos abandonados."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
     ]
   ],
   "evaluada": [
@@ -17523,6 +17619,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title11",
       "art-123",
       "Artículo 123. Contratos temporales de gestión pública."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-26",
+      "Artículo 26. Comisión de Evaluación Documental."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-23",
+      "Artículo 23. Deberes respecto a quienes pueden hallarse"
     ]
   ],
   "evita": [
@@ -17603,6 +17723,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-18",
       "Artículo 18. Delimitación y funciones del parque agrari"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-27",
+      "Artículo 27. Modalidad de acceso a la información públi"
     ]
   ],
   "evidentes": [
@@ -18889,6 +19015,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-92",
       "Artículo 92. De los aprovechamientos madereros sujetos "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
     ]
   ],
   "evaluadas": [
@@ -19359,6 +19491,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Instrucción."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-40",
+      "Artículo 40. Participación individual y derecho de opin"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes Hidrológicos de Demarcación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-21",
+      "Artículo 21. Participación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-24",
+      "Artículo 24. Instrucción."
     ]
   ],
   "evaluables": [
@@ -19679,6 +19841,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-119",
       "Artículo 119. Principios y requisitos generales del sis"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title5",
+      "art-22",
+      "Artículo 22. Ayudas extraordinarias."
     ]
   ],
   "evacuados": [
@@ -20801,6 +20969,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-38",
       "Artículo 38. Criterios generales de intervención."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title4",
+      "art-22",
+      "Artículo 22. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan de gestión de riesgos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "evaporada": [
@@ -21975,6 +22161,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-297",
       "Artículo 297. Hechos constitutivos de infracción discip"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-129",
+      "Artículo 129. Aplicación del régimen fiscal."
     ]
   ],
   "eviten": [
@@ -24021,6 +24213,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-22",
       "Artículo 22. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-37",
+      "Artículo 37. Invalidez de la resolución de concesión."
     ]
   ],
   "evitable": [
@@ -24943,6 +25141,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-56",
       "Artículo 56. Facultades."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evolucionar": [
@@ -25041,6 +25245,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-104",
       "Artículo 104. Concepto y situaciones de riesgo."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "evidencien": [
@@ -25847,6 +26057,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones técnicas de los establecimiento"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "evacuen": [
@@ -26275,6 +26491,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-54",
       "Artículo 54. Actividad inspectora ordinaria."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-102",
+      "Artículo 102. La evaluación de las actividades de salud"
     ]
   ],
   "evaluadores": [
@@ -26889,6 +27111,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "evitan": [
@@ -28679,6 +28907,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-431-27",
       "Artículo 431-27. Pacto reversional."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-82",
+      "Artículo 82. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-26",
+      "Artículo 26. Garantías para el efectivo respeto de los "
     ]
   ],
   "evacuarse": [
@@ -30137,6 +30377,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-90",
       "Artículo 90. Régimen jurídico del reconocimiento de gra"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "evidenciales": [
@@ -30375,6 +30621,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title12",
       "art-108",
       "Artículo 108. Causas de revisión del grado de dependenc"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
     ]
   ],
   "evolucionen": [
@@ -30495,6 +30747,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-36",
+      "Artículo 36."
     ]
   ],
   "evaluarlas": [
@@ -30645,6 +30903,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-88",
       "Artículo 88. Políticas de prevención en materia de salu"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "evitandose": [
@@ -31191,6 +31455,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-43",
       "Artículo 43. Causas de revocación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-72",
+      "Artículo 72. Capital social."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-70",
+      "Artículo 70. Capital social."
     ]
   ],
   "evidenciando": [
@@ -31415,6 +31691,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
     ]
   ],
   "evocando": [
@@ -31519,6 +31801,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "evora": [
@@ -31723,6 +32011,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-50",
       "Artículo 50. Revisiones técnicas periódicas de activida"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-15",
+      "Artículo 15. Prestación psicológica."
     ]
   ],
   "evocar": [
@@ -31807,6 +32101,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-17",
       "Artículo 17. Trámites, documentación y plazos de la eva"
+    ]
+  ],
+  "evitarian": [
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
+    ]
+  ],
+  "evaluarla": [
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-63",
+      "Artículo 63. La estrategia de gobernanza de los activos"
+    ]
+  ],
+  "evidenciables": [
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ]
 };

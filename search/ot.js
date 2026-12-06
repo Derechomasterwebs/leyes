@@ -6991,6 +6991,30 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-42",
       "Artículo 42. Competencia para el ejercicio del control "
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-64",
+      "Artículo 64. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-69",
+      "Artículo 69. Características de las autorizaciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-59",
+      "Artículo 59. Ámbito de aplicación de las autorizaciones"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-97",
+      "Artículo 97. Condiciones del otorgamiento."
     ]
   ],
   "otorgue": [
@@ -8869,6 +8893,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-37",
       "Artículo 37. Autorización de actividades declaradas de "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "otorgara": [
@@ -10397,6 +10427,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title6",
       "art-88",
       "Artículo 88. Obligaciones de los entes habilitados."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-102",
+      "Artículo 102. Régimen jurídico de la delegación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-76",
+      "Artículo 76. Renovación de determinadas concesiones."
     ]
   ],
   "otorgaron": [
@@ -11067,6 +11115,48 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-23",
       "Artículo 23. Resolución."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-51",
+      "Artículo 51. Formalización y registro de las instruccio"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-44",
+      "Artículo 44. Formalización del documento de voluntades "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-45",
+      "Artículo 45. Inscripción del documento de voluntades an"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-34",
+      "Artículo 34. La expresión de la voluntad con carácter p"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-25",
+      "Artículo 25. Resolución."
     ]
   ],
   "otorgandole": [
@@ -11869,6 +11959,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-90",
       "Artículo 90. Derecho de oposición de las personas acree"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-18",
+      "Artículo 18. Calificación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-97",
+      "Artículo 97. Escritura e inscripción de la fusión."
     ]
   ],
   "otorgaran": [
@@ -13779,6 +13887,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Reformulación de las solicitudes."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-27",
+      "Artículo 27. Reformulación de las solicitudes."
     ]
   ],
   "otan": [
@@ -14605,6 +14719,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-160",
       "Artículo 160. Tramitación del Plan General Municipal de"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-106",
+      "Artículo 106. Carácter y plazo de vigencia de las autor"
     ]
   ],
   "otorgaren": [
@@ -14825,6 +14945,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos para el otorgamiento de las subv"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-82",
+      "Artículo 82. Autorizaciones y registros sanitarios."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-56",
+      "Artículo 56. Licencia para la prestación del servicio."
     ]
   ],
   "otorgandose": [
@@ -14953,6 +15085,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title8",
       "art-166",
       "Artículo 166. Tramitación de Estudios de Detalle."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-52",
+      "Artículo 52. Prestación de servicios comerciales y otra"
     ]
   ],
   "otc": [
@@ -15243,6 +15381,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title5",
       "art-88",
       "Artículo 88. Provisión de puestos de trabajo mediante c"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-49",
+      "Artículo 49. Títulos habilitantes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-319",
+      "Artículo 319."
     ]
   ],
   "otorgare": [
@@ -15375,6 +15525,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-19",
       "Artículo 19. Modificaciones de trazado por razones de i"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-36",
+      "Artículo 36. De las operaciones de endeudamiento de las"
     ]
   ],
   "otorgandoles": [
@@ -15713,6 +15869,14 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title7",
       "art-166-ter",
       "Artículo 166 ter. Control de los actos sujetos a declar"
+    ]
+  ],
+  "otxandio": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

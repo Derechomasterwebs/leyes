@@ -133,6 +133,18 @@ window.BOE_SEARCH_SHARDS["vh"] = {
       "title5",
       "art-68",
       "Artículo 68. Equipamiento radioeléctrico prescrito."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "vhc": [

@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title11",
       "art-269-2",
       "Artículo 269 nonies. Registro."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-34",
+      "Artículo 34. Acreditación y Registro de entidades colab"
     ]
   ],
   "iet": [
@@ -929,6 +935,20 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title7",
       "art-89",
       "Artículo 89. Liquidación definitiva de la participación"
+    ]
+  ],
+  "iehpa": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ]
 };

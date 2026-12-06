@@ -957,6 +957,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-21",
       "Artículo 21. Infraestructuras."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "amarre": [
@@ -1277,6 +1283,78 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-33",
       "Artículo 33. Beneficios fiscales aplicables a tasas por"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-57",
+      "Artículo 57. Usos permitidos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-64",
+      "Artículo 64. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-69",
+      "Artículo 69. Características de las autorizaciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-70",
+      "Artículo 70. Cesiones de derechos en puertos gestionado"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-104",
+      "Artículo 104. Resolución."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-105",
+      "Artículo 105. Listas de espera."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-115",
+      "Artículo 115. Concepto y clases de servicios portuarios"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "ambiente": [
@@ -7779,6 +7857,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen de infracciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-136",
+      "Artículo 136. Principios generales."
     ]
   ],
   "ampliara": [
@@ -12645,6 +12729,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-348",
+      "Artículo 348."
     ]
   ],
   "ampliando": [
@@ -13045,6 +13141,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-61",
       "Artículo 61. Comité de recursos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-69",
+      "Artículo 69. Funciones y competencias."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-68",
+      "Artículo 68. Comité de recursos."
     ]
   ],
   "ampliables": [
@@ -13797,6 +13911,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-67",
       "Artículo 67. Principios de la financiación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-7",
+      "Artículo 7. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-47",
+      "Artículo 47. Fuentes de financiación."
     ]
   ],
   "ampare": [
@@ -14165,6 +14291,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Extracción ocasional."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-113",
+      "Artículo 113. Concepto y enumeración de los servicios g"
     ]
   ],
   "ampliaciones": [
@@ -15395,6 +15527,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
     ]
   ],
   "amejoramiento": [
@@ -15601,6 +15739,54 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title9",
+      "art-259",
+      "Artículo 259."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-332",
+      "Artículo 332."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-347",
+      "Artículo 347."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-352",
+      "Artículo 352. Definición, naturaleza y fines de las com"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "amplien": [
@@ -16573,6 +16759,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title15",
       "art-191",
       "Artículo 191. Principios generales para la ordenación d"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-16",
+      "Artículo 16. Bases reguladoras de la concesión de las s"
     ]
   ],
   "ampliarse": [
@@ -18541,6 +18733,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-169",
       "Artículo 169. Participación en el capital social de la "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-16",
+      "Artículo 16. Amortización del inmovilizado material y d"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-18",
+      "Artículo 18. Libertad de amortización."
     ]
   ],
   "ampliado": [
@@ -19383,6 +19587,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-47",
       "Artículo 47. Del procedimiento de control financiero."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-58",
+      "Artículo 58. Informe de evaluación del impacto en salud"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-32",
+      "Artículo 32. Solicitud de actuaciones de comprobación."
     ]
   ],
   "amortizar": [
@@ -19733,6 +19955,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title8",
       "art-164",
       "Artículo 164. Gestión indirecta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-67",
+      "Artículo 67. Plazo de las concesiones."
     ]
   ],
   "ambulancia": [
@@ -22593,6 +22821,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-59-2",
       "Artículo 59 nonies. Competencia de los Servicios Social"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "amparandose": [
@@ -22721,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-58",
+      "Artículo 58. Supuestos de exención de responsabilidad."
     ]
   ],
   "amplia": [
@@ -23883,6 +24123,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-95",
       "Artículo 95. Vigencia de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-39",
+      "Artículo 39. Derecho de información."
     ]
   ],
   "amortizada": [
@@ -25213,6 +25459,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-108",
       "Artículo 108. Inmovilización."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title4",
+      "art-24",
+      "Artículo 24. Derecho a la confidencialidad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-61",
+      "Artículo 61. Transporte de la caza."
     ]
   ],
   "amparara": [
@@ -25649,6 +25907,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-54",
       "Artículo 54. Transmisión."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-20",
+      "Artículo 20. Correcciones de valor: pérdida por deterio"
     ]
   ],
   "ampliatorio": [
@@ -26607,6 +26871,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-295",
       "Artículo 295. Caducidad del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimientos de concesión."
     ]
   ],
   "amenazados": [
@@ -27249,6 +27525,66 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios generales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-69",
+      "Artículo 69. Características de las autorizaciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-70",
+      "Artículo 70. Cesiones de derechos en puertos gestionado"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-71",
+      "Artículo 71. Registro de usuarios de amarres."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-75",
+      "Artículo 75. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-98",
+      "Artículo 98. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-114",
+      "Artículo 114. Medidas de protección."
     ]
   ],
   "ambulante": [
@@ -27863,6 +28199,90 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-31",
       "Artículo 31. Venta de entradas."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación parcial de la Ley 5/2010, de "
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-31",
+      "Artículo 31. Modificación parcial de la Ley 4/1999, de "
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la norma."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de venta ambulante."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-4",
+      "Artículo 4. Sujetos."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de actividad."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones municipales."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title3",
+      "art-12",
+      "Artículo 12. Venta en festejos."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones."
     ]
   ],
   "amenazada": [
@@ -30143,6 +30563,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Protección de datos, secreto industrial y c"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-47",
+      "Artículo 47. Fuentes de financiación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección de datos personales en las soli"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-76",
+      "Artículo 76. Renovación de determinadas concesiones."
     ]
   ],
   "amortizadas": [
@@ -30403,6 +30841,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-35",
+      "Artículo 35. Operaciones de endeudamiento financiero a "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-16",
+      "Artículo 16. Amortización del inmovilizado material y d"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-41",
+      "Artículo 41. Obligaciones de los socios."
     ]
   ],
   "amparadas": [
@@ -31191,6 +31653,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-19",
       "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-100",
+      "Artículo 100. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-113",
+      "Artículo 113. Obras y actividades no amparadas por títu"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-25",
+      "Artículo 25. Regla general y reglas especiales de valor"
     ]
   ],
   "amplios": [
@@ -31403,6 +31889,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title10",
       "art-244",
       "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
     ]
   ],
   "ambulatorio": [
@@ -31639,6 +32131,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-78",
       "Artículo 78. Atención especializada."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención especializada."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "amistosos": [
@@ -31707,6 +32211,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Suspensión del procedimiento de revisió"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones y sanciones."
     ]
   ],
   "amistoso": [
@@ -31999,6 +32509,36 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto de gran establecimiento comercial"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de actividad."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-7",
+      "Artículo 7. Registro de Comerciantes Ambulantes."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-19",
+      "Artículo 19. Comunicación de sanciones."
     ]
   ],
   "amparar": [
@@ -32487,6 +33027,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title7",
       "art-74",
       "Artículo 74. Licencias."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
     ]
   ],
   "amenace": [
@@ -32865,6 +33411,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-70",
       "Artículo 70. Determinaciones en suelo urbano."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-15",
+      "Artículo 15. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-26",
+      "Artículo 26. Efectos de la valoración contable diferent"
     ]
   ],
   "aminoradas": [
@@ -33979,6 +34543,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-54",
       "Artículo 54. Sanciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-67",
+      "Artículo 67. La salud laboral."
     ]
   ],
   "amenazadas": [
@@ -34827,6 +35397,60 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-73",
       "Artículo 73. Caza intensiva."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title3",
+      "art-9",
+      "Artículo 9. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-11",
+      "Artículo 11. Clasificaciones, señalización y registro."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-15",
+      "Artículo 15. Superficie mínima."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-26",
+      "Artículo 26. Vedados de Caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-41",
+      "Artículo 41. Plan Regional de Ordenación Cinegética."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-42",
+      "Artículo 42. Planes Técnicos de Aprovechamiento Cinegét"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-44",
+      "Artículo 44. Planes de Ordenación Cinegética de las Res"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-46-bis",
+      "Artículo 46 bis. Planes de gestión de especies cinegéti"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-48",
+      "Artículo 48. Autorizaciones excepcionales."
     ]
   ],
   "america": [
@@ -35079,6 +35703,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-38",
       "Artículo 38. Amortización y conversión de instrumentos "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-16",
+      "Artículo 16. Amortización del inmovilizado material y d"
     ]
   ],
   "amnistia": [
@@ -36909,6 +37539,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-8",
       "Artículo 8. Sanciones, apercibimientos y amonestaciones"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-31",
+      "Artículo 31. Tipicidad y prescripción."
     ]
   ],
   "ampliarlas": [
@@ -37145,6 +37781,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-46",
       "Artículo 46. Suministro de información por las autorida"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
     ]
   ],
   "amarra": [
@@ -37351,6 +37993,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Plazo de amortización de la operación de en"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-17",
+      "Artículo 17. Amortización del inmovilizado intangible."
     ]
   ],
   "amortizando": [
@@ -37917,6 +38565,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-28",
       "Artículo 28. De la Deuda pública."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-35",
+      "Artículo 35. Operaciones de endeudamiento financiero a "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-16",
+      "Artículo 16. Amortización del inmovilizado material y d"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-18",
+      "Artículo 18. Libertad de amortización."
     ]
   ],
   "amiga": [
@@ -38029,6 +38695,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-36",
       "Artículo 36. Zonas especiales de conservación."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios generales."
     ]
   ],
   "amarillas": [
@@ -38721,6 +39393,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-69",
+      "Artículo 69. La prevención de las enfermedades epidémic"
     ]
   ],
   "amarilla": [
@@ -40549,6 +41227,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "amperio": [
@@ -40679,6 +41363,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-24",
       "Artículo 24. Modificación de la Ley 39/2003, de 17 de n"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-223",
+      "Artículo 223."
     ]
   ],
   "amamantar": [
@@ -40729,6 +41419,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "amaro": [
@@ -40917,6 +41613,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-652",
       "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "amics": [
@@ -41039,6 +41741,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "ampliacio": [
@@ -41507,6 +42215,30 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-60",
       "Artículo 60. Concepto y clasificación de las actividade"
+    ]
+  ],
+  "amarraje": [
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías."
+    ]
+  ],
+  "amezketa": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "amoroto": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

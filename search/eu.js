@@ -4813,6 +4813,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title3",
       "art-10",
       "Artículo 10. Entidades de certificación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "eutanasia": [
@@ -8277,6 +8283,90 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-66",
       "Artículo 66. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-59",
+      "Artículo 59. Registro para la participación y la colabo"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-64",
+      "Artículo 64. Registro de grupos de interés de la Comuni"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del presidente o de la presidenta"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title3",
+      "art-17",
+      "Artículo 17. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-20",
+      "Artículo 20. Presupuesto y régimen contable."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-28",
+      "Artículo 28. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68-bis",
+      "Artículo 68 bis."
     ]
   ],
   "europe": [
@@ -8395,6 +8485,24 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
     ]
   ],
   "euskera": [
@@ -8673,6 +8781,48 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title4",
       "art-37",
       "Artículo 37. Uso de las tecnologías de la información y"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-248",
+      "Artículo 248. Procedimiento previo a las convocatorias "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-250",
+      "Artículo 250. Méritos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-362",
+      "Artículo 362. Funciones de apoyo y asistencia y cartera"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "euskaltzaindia": [
@@ -9347,6 +9497,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title5",
       "art-48",
       "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
     ]
   ],
   "euskaldunizacion": [

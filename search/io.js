@@ -885,6 +885,12 @@ window.BOE_SEARCH_SHARDS["io"] = {
       "title3",
       "art-9",
       "Artículo 9. Aspectos generales relativos a la notificac"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "ios": [

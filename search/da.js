@@ -115,6 +115,72 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-13",
       "Artículo 13. Modificación de la Ley 14/2003, de 8 de ab"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejo de administración."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-64",
+      "Artículo 64. Naturaleza."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios generales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-75",
+      "Artículo 75. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones leves."
     ]
   ],
   "dara": [
@@ -6955,6 +7021,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-142",
+      "Artículo 142. Restitución, reposición e indemnización."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-7",
+      "Artículo 7. Reparaciones por daños materiales."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-12",
+      "Artículo 12. Límite de las ayudas."
     ]
   ],
   "dato": [
@@ -12573,6 +12657,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-11",
       "Artículo 11. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-106",
+      "Artículo 106. Adjudicación del haber social."
     ]
   ],
   "danoso": [
@@ -13477,6 +13567,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-107",
       "Artículo 107. Tipología de centros públicos."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "darsele": [
@@ -13577,6 +13673,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-158",
       "Artículo 158. Planificación de la inspección ambiental "
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-115",
+      "Artículo 115. Instrucción del procedimiento de creación"
     ]
   ],
   "dandoles": [
@@ -15105,6 +15207,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ],
   "dacion": [
@@ -15503,6 +15611,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-76",
+      "Artículo 76. Autoliquidación e ingreso de la deuda trib"
     ]
   ],
   "danosa": [
@@ -15645,6 +15759,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-50",
       "Artículo 50. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-119",
+      "Artículo 119. Suficiencia financiera de las entidades v"
     ]
   ],
   "dane": [
@@ -16189,6 +16309,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-60-bis",
       "Artículo 60 bis."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "danando": [
@@ -17415,6 +17541,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title13",
       "art-142",
       "Artículo 142. Vinculación con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información clínica en el proc"
     ]
   ],
   "danen": [
@@ -17757,6 +17889,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-undecies",
+      "Artículo 112 undecies. Daños irreparables por infraccio"
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title3",
+      "art-17",
+      "Artículo 17. Cuantía."
     ]
   ],
   "damasquinados": [
@@ -17909,6 +18053,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "dasocraticos": [
@@ -17983,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "dades": [
@@ -18747,6 +18903,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-40",
       "Artículo 40. Criterios de adjudicación."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title4",
+      "art-21",
+      "Artículo 21. Subvenciones crediticias."
     ]
   ],
   "dactilologico": [
@@ -18843,6 +19005,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-139",
       "Artículo 139. Modificación de la tasa de las embarcacio"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "daimiel": [

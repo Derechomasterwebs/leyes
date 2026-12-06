@@ -759,6 +759,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-21",
       "Artículo 21. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-241",
+      "Artículo 241. Funciones de Tesorería."
     ]
   ],
   "chipre": [
@@ -2531,6 +2537,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas de seguridad en las cacerías."
     ]
   ],
   "chasis": [
@@ -4391,6 +4403,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ]
+  ],
+  "chanza": [
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
     ]
   ]
 };

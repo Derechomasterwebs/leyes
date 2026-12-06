@@ -79,6 +79,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-63",
       "Artículo 63. Establecimientos comerciales de venta o su"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
     ]
   ],
   "ferroviarias": [
@@ -3971,6 +3977,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-83",
       "Artículo 83. Transición justa."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fermentacion": [
@@ -6847,6 +6859,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-28",
       "Artículo 28. Horario general de apertura y cierre de es"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos específicos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-21",
+      "Artículo 21. Persona socia de trabajo."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-21",
+      "Artículo 21. Regulación de horarios."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "fenomenos": [
@@ -7671,6 +7707,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
     ]
   ],
   "fechadas": [
@@ -7771,6 +7813,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-83",
+      "Artículo 83."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-147",
+      "Artículo 147. Federaciones de cooperativas."
     ]
   ],
   "federacion": [
@@ -13461,6 +13521,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "ferial": [
@@ -13663,6 +13729,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de venta ambulante o no sedentaria"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "ferroviarios": [
@@ -15807,6 +15879,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "fedatario": [
@@ -16217,6 +16295,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "federal": [
@@ -17137,6 +17227,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
     ]
   ],
   "fermentada": [
@@ -17459,6 +17555,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-53",
       "Artículo 53. Establecimientos y espectáculos públicos."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title3",
+      "art-12",
+      "Artículo 12. Venta en festejos."
     ]
   ],
   "feder": [
@@ -18539,6 +18641,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-78",
       "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-42",
+      "Artículo 42. Consentimiento informado."
     ]
   ],
   "felicitaciones": [
@@ -18837,6 +18951,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title12",
       "art-124",
       "Artículo 124. Organización de eventos deportivos y soci"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
     ]
   ],
   "fes": [
@@ -19033,6 +19153,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Participación de las organizaciones sindic"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "federativa": [
@@ -19865,6 +19991,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Deporte."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "federados": [
@@ -20417,6 +20549,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-15",
       "Artículo 15. Deporte."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción, prevención y sensibil"
     ]
   ],
   "fehacientes": [
@@ -20659,6 +20797,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-60",
+      "Artículo 60. Valor estratégico de los activos de inform"
     ]
   ],
   "festivo": [
@@ -21203,6 +21353,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-69",
       "Artículo 69. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-15",
+      "Artículo 15. Superficie mínima."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "ferrea": [
@@ -22459,6 +22627,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-20",
       "Artículo 20. Participación social de las mujeres."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "fetales": [
@@ -24451,6 +24625,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-106",
       "Artículo 106. Resoluciones y pago."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-7",
+      "Artículo 7. Créditos ampliables."
     ]
   ],
   "fep": [
@@ -25707,6 +25887,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-22",
+      "Artículo 22. Fomento de la cultura cinematográfica y au"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento de los festivales andaluces."
     ]
   ],
   "fechando": [
@@ -26085,6 +26277,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-25",
       "Artículo 25. Sistema de Alerta Precoz y Respuesta Rápid"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "fedes": [
@@ -26215,6 +26413,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8",
       "Artículo 8. Instrucción y resolución."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
     ]
   ],
   "fermentados": [
@@ -26317,6 +26521,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-14",
+      "Artículo 14. Movimiento asociativo y organizaciones de "
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación de un órgano de vigilancia."
     ]
   ],
   "fenosa": [
@@ -27149,6 +27365,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-72",
+      "Artículo 72. Régimen sancionador."
     ]
   ],
   "fenotipicas": [
@@ -27481,6 +27703,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "federico": [
@@ -27549,6 +27777,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "fenecidos": [
@@ -27821,6 +28055,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Acontecimientos accesibles."
+    ],
+    [
+      "BOE-A-1984-10264",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "festejo": [
@@ -27961,6 +28201,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title29",
       "art-29-6",
       "Artículo 29.1-6 Responsables."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title3",
+      "art-12",
+      "Artículo 12. Venta en festejos."
     ]
   ],
   "fertilizadas": [
@@ -28413,6 +28659,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ferreries": [
@@ -29011,6 +29263,14 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ]
+  ],
+  "fepc": [
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

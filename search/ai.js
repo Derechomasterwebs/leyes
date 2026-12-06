@@ -3175,6 +3175,24 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-17",
       "Artículo 17. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-201",
+      "Artículo 201."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-56",
+      "Artículo 56. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-18",
+      "Artículo 18. Financiación de las actividades subvencion"
     ]
   ],
   "aislada": [
@@ -5885,6 +5903,30 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title3",
+      "art-13",
+      "Artículo 13. Venta en puestos en la vía pública."
     ]
   ],
   "aires": [
@@ -7085,6 +7127,48 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ]
+  ],
+  "aislarse": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ]
+  ],
+  "aizarnazabal": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "aiara": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

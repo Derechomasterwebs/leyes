@@ -263,6 +263,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
     ]
   ],
   "ojeo": [

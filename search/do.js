@@ -133,6 +133,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-5",
+      "Artículo 5. Del servicio de transporte público del taxi"
     ]
   ],
   "doce": [
@@ -1235,6 +1241,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-73",
       "Artículo 73. Caza comercial y caza intensiva de especie"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-15",
+      "Artículo 15. Superficie mínima."
     ]
   ],
   "dominio": [
@@ -6209,6 +6227,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-73",
+      "Artículo 73. Obligaciones contables. Facultades de la A"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-100",
+      "Artículo 100. Definición del grupo fiscal. Entidad domi"
     ]
   ],
   "documentos": [
@@ -8429,6 +8465,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-38",
       "Artículo 38. Régimen aplicable a las donaciones que se "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-46",
+      "Artículo 46. Archivo Real y General de Navarra."
     ]
   ],
   "donaciones": [
@@ -15285,6 +15327,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-106",
       "Artículo 106. Comisión de servicios."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos profesionales."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-36",
+      "Artículo 36. El archivo digital seguro."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-74",
+      "Artículo 74. Transferencia de documentos en papel."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-75",
+      "Artículo 75. Conservación y restauración de los documen"
     ]
   ],
   "doctorado": [
@@ -20853,6 +20919,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-87",
       "Artículo 87. Protección ante la victimización secundari"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "documental": [
@@ -23253,6 +23325,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-28",
       "Artículo 28. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-31",
+      "Artículo 31. Justificación de las subvenciones públicas"
     ]
   ],
   "domingos": [
@@ -24261,6 +24339,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-34",
       "Artículo 34. Servicios mínimos obligatorios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-88",
+      "Artículo 88. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-361",
+      "Artículo 361."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención especializada."
     ]
   ],
   "dotados": [
@@ -26047,6 +26167,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-50",
+      "Artículo 50. Delimitación."
     ]
   ],
   "dota": [
@@ -27263,6 +27389,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-34",
       "Artículo 34. Creación y naturaleza."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-70",
+      "Artículo 70. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-78",
+      "Artículo 78. Definición y composición de los consorcios"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
     ]
   ],
   "dolor": [
@@ -27553,6 +27703,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-19",
+      "Artículo 19. Enfermos con procesos terminales."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al alivio del dolor y del sufrimie"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del enfermo afectado por un proce"
     ]
   ],
   "domestico": [
@@ -30623,6 +30803,54 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-77",
       "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-5",
+      "Artículo 5. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-27",
+      "Artículo 27. El aprendizaje y la capacitación en salud."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-82",
+      "Artículo 82. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-65",
+      "Artículo 65. De la vigilancia."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "documentar": [
@@ -31971,6 +32199,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-74-bis",
       "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "domiciliados": [
@@ -33117,6 +33351,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Criterios de adjudicación vinculados a la "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-65",
+      "Artículo 65. De la vigilancia."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title6",
+      "art-78",
+      "Artículo 78. Habilitación para la prestación de servici"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-143",
+      "Artículo 143. Consideración de una cooperativa como de "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "domiciliada": [
@@ -33911,6 +34175,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-74-quater",
       "Artículo 74 quater. Especificaciones técnicas de los ve"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-82",
+      "Artículo 82. Concepto y condiciones para su aplicación."
     ]
   ],
   "documentaran": [
@@ -34525,6 +34795,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-48",
       "Artículo 48. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-53",
+      "Artículo 53. Documentación de las actuaciones de contro"
     ]
   ],
   "doloso": [
@@ -38281,6 +38563,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-49-bis",
       "Artículo 49 bis."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-127",
+      "Artículo 127. Personas socias temporales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-153",
+      "Artículo 153. Objeto, ámbito de actuación y operaciones"
     ]
   ],
   "documentada": [
@@ -38907,6 +39201,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-47",
+      "Artículo 47. Negativa a recibir una técnica o procedimi"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-34",
+      "Artículo 34. Gestión integral de los documentos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "dolosa": [
@@ -40321,6 +40645,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-36",
       "Artículo 36. Régimen económico."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "documenten": [
@@ -40713,6 +41043,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-60",
       "Artículo 60. Procedimiento de inspección de la segurida"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-35",
+      "Artículo 35. Operaciones de endeudamiento financiero a "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "dominante": [
@@ -43065,6 +43407,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title3",
+      "art-17",
+      "Artículo 17. El Observatorio del Agua."
     ]
   ],
   "domicilios": [
@@ -43787,6 +44135,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-92",
+      "Artículo 92. Convocatoria de la asamblea general de fus"
     ]
   ],
   "doctrinal": [
@@ -43875,6 +44235,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-82",
       "Artículo 82. Solar."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-369",
+      "Artículo 369. Subcomarcas."
     ]
   ],
   "dotado": [
@@ -46169,6 +46535,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-67",
       "Artículo 67. Fincas de personas desconocidas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-43",
+      "Artículo 43. Cartografía."
     ]
   ],
   "dominada": [
@@ -46383,6 +46755,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Fomento de la formación doctoral."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-90",
+      "Artículo 90. La cooperación y las alianzas para el desa"
     ]
   ],
   "doctores": [
@@ -49333,6 +49711,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-111",
       "Artículo 111. Pago y domiciliación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-107",
+      "Artículo 107. Abono de las tasas y otras cantidades."
     ]
   ],
   "dolencias": [
@@ -51875,6 +52259,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-65",
       "Artículo 65. Deberes relativos al ámbito familiar."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-56",
+      "Artículo 56. Introducción de especies."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "donantes": [
@@ -53163,6 +53571,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-20",
       "Artículo 20. Tipos de actuaciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-46",
+      "Artículo 46. Requisitos formales y aplicación de la Res"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "dor": [
@@ -53809,6 +54229,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-35",
       "Artículo 35. Proyectos de ordenación y planes de mejora"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-115",
+      "Artículo 115. Instrucción del procedimiento de creación"
     ]
   ],
   "dotacional": [
@@ -55449,6 +55875,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas propuestas para garantizar la prot"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-45",
+      "Artículo 45. Valoración de los recursos."
     ]
   ],
   "donadas": [
@@ -56373,6 +56805,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-115",
       "Artículo 115. Museos públicos."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title4",
+      "art-31",
+      "Artículo 31. Objeto de programas de investigación."
     ]
   ],
   "dominios": [
@@ -56591,6 +57029,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación parcial de la Ley 7/2005, de 2"
     ]
   ],
   "dorso": [
@@ -56987,6 +57431,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title36",
       "art-607-bis",
       "Artículo 607 bis."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "dozava": [
@@ -58073,6 +58523,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-14",
       "Artículo 14. Reserva de viviendas para personas con dis"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona Básica de Servicios Sociales."
     ]
   ],
   "domiciliarla": [
@@ -58107,6 +58563,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "dossier": [
@@ -58571,6 +59033,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-64",
       "Artículo 64. Delegación del ejercicio de la competencia"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
     ]
   ],
   "dorada": [
@@ -59635,6 +60103,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-37",
       "Artículo 37. Cómputo de las ayudas a efectos de su acum"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-45",
+      "Artículo 45. Importe y materialización."
     ]
   ],
   "doncellas": [
@@ -60345,6 +60819,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "documen": [
@@ -60393,6 +60873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-129",
       "Artículo 129. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "dosificadores": [
@@ -60735,6 +61221,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "doctorando": [
@@ -60997,6 +61495,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "dotandoles": [
@@ -61219,6 +61723,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad y objetivos del sistema educativo"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-78",
+      "Artículo 78. Sistema integral de gestión del conocimien"
     ]
   ],
   "doblamiento": [
@@ -61347,6 +61857,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ]
+  ],
+  "doa": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ]
+  ],
+  "donostialdea": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

@@ -794,5 +794,13 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "art-10",
       "Artículo 10. Exenciones."
     ]
+  ],
+  "ncof": [
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
+    ]
   ]
 };

@@ -4847,6 +4847,48 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-43",
+      "Artículo 43. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-64",
+      "Artículo 64. Condiciones de otorgamiento."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-72",
+      "Artículo 72. Condiciones del otorgamiento."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-113",
+      "Artículo 113. Concepto y enumeración de los servicios g"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-11",
+      "Artículo 11. Construcción y conservación."
     ]
   ],
   "bancarios": [
@@ -5533,6 +5575,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica extraordinaria de com"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-10",
+      "Artículo 10. Contribuyentes."
     ]
   ],
   "baja": [
@@ -7911,6 +7965,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-28",
       "Artículo 28. Condiciones para el acceso y la utilizació"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "balizadas": [
@@ -19199,6 +19265,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-44",
       "Artículo 44. Preferencia de las energías renovables."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bajas": [
@@ -20925,6 +20997,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-27",
       "Artículo 27. Prohibición de recomendaciones sobre honor"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-30",
+      "Artículo 30. Bases de las convocatorias."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-13",
+      "Artículo 13. Baremos o criterios orientativos."
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-9",
+      "Artículo 9. El Director y sus funciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-245",
+      "Artículo 245. Convocatorias para obtención habilitación"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-246",
+      "Artículo 246. Tribunales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-367",
+      "Artículo 367. Actividades de fomento."
     ]
   ],
   "bay": [
@@ -23685,6 +23805,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen patrimonial y recursos."
     ]
   ],
   "barras": [
@@ -25587,6 +25713,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-78",
       "Artículo 78. Marisqueo desde embarcación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "basa": [
@@ -28061,6 +28199,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-68",
       "Artículo 68. Actualización de las aportaciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto de actividad económica y entidad p"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-72",
+      "Artículo 72. Aportaciones de los nuevos socios."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-79",
+      "Artículo 79. Tipos de resultados contables."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-86",
+      "Artículo 86. Documentación social y contable."
     ]
   ],
   "bancarias": [
@@ -30533,6 +30719,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-18",
       "Artículo 18. Contratos reservados a entidades del terce"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-43",
+      "Artículo 43. Principios de la organización básica de sa"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-8",
+      "Artículo 8. Sometimiento al principio de legalidad, val"
     ]
   ],
   "bastantes": [
@@ -30799,6 +30997,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-167",
       "Artículo 167. Procedimiento abreviado."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-10",
+      "Artículo 10. Beneficiarios."
     ]
   ],
   "baso": [
@@ -31721,6 +31925,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-116",
       "Artículo 116. Medidas de atención social y educativa an"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-148",
+      "Artículo 148. Desahucio administrativo."
     ]
   ],
   "basen": [
@@ -32089,6 +32305,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-58",
       "Artículo 58. Derecho a la alimentación saludable."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "bandas": [
@@ -35611,6 +35833,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-16",
       "Artículo 16. Titulaciones de acceso al cuerpo administr"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-24",
+      "Artículo 24. Modificación de la Ley 10/2009, de 23 de d"
     ]
   ],
   "bachillerato": [
@@ -37911,6 +38145,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-109",
+      "Artículo 109. Organización territorial del municipio."
     ]
   ],
   "barrio": [
@@ -38069,6 +38309,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-164",
       "Artículo 164. Supuestos en que es procedente el acogimi"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "balear": [
@@ -38791,6 +39037,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-57",
       "Artículo 57. Objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-35",
+      "Artículo 35. Consejo asesor."
     ]
   ],
   "bandos": [
@@ -38937,6 +39189,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-70",
+      "Artículo 70. Auxiliares de policía."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-180",
+      "Artículo 180."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-328",
+      "Artículo 328."
     ]
   ],
   "bastar": [
@@ -39115,6 +39385,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-553-48",
       "Artículo 553-47. Reclamación en caso de impago de los g"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicaciones en el sitio web corporativo."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-89",
+      "Artículo 89. Modificación de los estatutos sociales."
     ]
   ],
   "baste": [
@@ -39177,6 +39459,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-73",
       "Artículo 73. Jubilación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de inadmisión de la solicitud de ac"
     ]
   ],
   "basal": [
@@ -39241,6 +39529,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones leves."
     ]
   ],
   "barcas": [
@@ -39297,6 +39591,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "banos": [
@@ -39431,6 +39731,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "basicamente": [
@@ -39885,6 +40197,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "bajos": [
@@ -40661,6 +40979,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-11",
       "Artículo 11. El patrimonio arquitectónico."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "batida": [
@@ -41091,6 +41415,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-373",
+      "Artículo 373. Presidencia."
     ]
   ],
   "baterias": [
@@ -41609,6 +41939,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64-bis",
+      "Artículo 64 bis. Deducción por inversiones en inmoviliz"
     ]
   ],
   "bajada": [
@@ -41719,6 +42061,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-73",
       "Artículo 73. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "bajados": [
@@ -42357,6 +42705,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-68",
       "Artículo 68. Distancias de las repoblaciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "basilea": [
@@ -42655,6 +43015,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "basando": [
@@ -42809,6 +43175,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-47",
       "Artículo 47. Adjudicación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-39",
+      "Artículo 39. Comisión de servicios."
     ]
   ],
   "barrera": [
@@ -43069,6 +43441,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-11",
+      "Artículo 11. Medios instrumentales."
     ]
   ],
   "basar": [
@@ -44101,6 +44479,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title12",
       "art-144",
       "Artículo 144. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "baremada": [
@@ -44449,6 +44833,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
   ],
   "bajamar": [
@@ -44725,6 +45115,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "bastare": [
@@ -45811,6 +46219,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-27",
       "Artículo 27. Configuración de playas urbanas accesibles"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "balancin": [
@@ -46539,6 +46953,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-12",
       "Artículo 12. Insignia y logotipo."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "bastado": [
@@ -46935,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "bastanteados": [
@@ -47823,6 +48249,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-93",
       "Artículo 93."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-51",
+      "Artículo 51. Aprovechamientos de aguas subterráneas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-57",
+      "Artículo 57. Seguridad de presas y embalses."
     ]
   ],
   "banistas": [
@@ -48073,6 +48511,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
     ]
   ],
   "banderolas": [
@@ -48087,6 +48531,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "articulo-cincuenta-y-seis",
       "Artículo cincuenta y seis"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "barreno": [
@@ -48993,6 +49443,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "batallon": [
@@ -49369,6 +49825,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-21-2",
       "Artículo 21. Vehículos piloto de apoyo."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "barranquismo": [
@@ -49481,6 +49943,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Arbitrio sobre Importaciones y Entregas de"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "bananas": [
@@ -49823,6 +50291,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "bastian": [
@@ -50663,6 +51137,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "balmis": [
@@ -50709,6 +51189,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title21",
       "art-22-3",
       "Artículo 22. Recipientes semi-móviles."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "balling": [
@@ -50739,6 +51225,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "balanzas": [
@@ -51169,6 +51661,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "baena": [
@@ -51433,6 +51931,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-100",
       "Artículo 100. Limitaciones en relación con el material "
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-15",
+      "Artículo 15. Medidas en el ámbito de los medios de comu"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "baserca": [
@@ -51525,6 +52041,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas de seguridad en las cacerías."
     ]
   ],
   "bario": [
@@ -51595,6 +52117,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "batidores": [
@@ -51615,6 +52143,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
     ]
   ],
   "bagaje": [
@@ -51789,6 +52323,84 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-41",
       "Artículo 41. Comité de Ética de los Servicios Sociales "
+    ]
+  ],
+  "barenboim": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
+    ]
+  ],
+  "banners": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "barrundia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "balmaseda": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "barrika": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "bakio": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "banalice": [
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ]
+  ],
+  "batzarres": [
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ]
+  ],
+  "babesarekin": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

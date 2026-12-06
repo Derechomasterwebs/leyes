@@ -3507,6 +3507,48 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-26",
       "Artículo 26. Ampliación, reducción, extinción y cambio "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación de entidades que dejan de te"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-57",
+      "Artículo 57. Extinción de la licencia."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-100",
+      "Artículo 100. Definición del grupo fiscal. Entidad domi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-122",
+      "Artículo 122. Tributación de los socios en las operacio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-124",
+      "Artículo 124. Régimen fiscal del canje de valores."
     ]
   ],
   "pierdan": [
@@ -3851,6 +3893,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-29",
+      "Artículo 29. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-101",
+      "Artículo 101. Inclusión o exclusión de entidades en el "
     ]
   ],
   "piden": [
@@ -5393,6 +5453,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-76",
       "Artículo 76. Creación y composición."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-92",
+      "Artículo 92. Fianza definitiva."
     ]
   ],
   "pignoracion": [
@@ -6623,6 +6689,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "piedras": [
@@ -7519,6 +7591,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-91",
       "Artículo 91. Debate y votaciones plenarios."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-84",
+      "Artículo 84."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-49",
+      "Artículo 49. Deber de firmar la negativa a las actuacio"
     ]
   ],
   "pidieren": [
@@ -8143,6 +8227,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-98",
       "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "piedra": [
@@ -11157,6 +11247,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-68",
       "Artículo 68. Distancias de las repoblaciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "pilas": [
@@ -12541,6 +12643,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-78",
       "Artículo 78. Fondo de educación y promoción."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-89",
+      "Artículo 89. Fondo de educación y promoción cooperativa"
     ]
   ],
   "pidiere": [
@@ -14301,6 +14409,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pignorado": [
@@ -14409,6 +14541,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-101",
+      "Artículo 101. Determinación de la cuantía."
     ]
   ],
   "pisshiki": [
@@ -15093,6 +15231,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-165",
       "Artículo 165."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "pidiesen": [
@@ -15709,6 +15853,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-16",
+      "Artículo 16. Menores."
     ]
   ],
   "picadas": [
@@ -18403,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title11",
       "art-59",
       "Artículo 59. Tipos de gravamen aplicables a las entrega"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "pintadas": [
@@ -18477,6 +18633,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-283",
       "Artículo 283. Cuota tributaria de la tasa por inspecció"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "pistolas": [
@@ -18921,6 +19083,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-49-bis",
       "Artículo 49 bis. Orden de preferencia de usos privativo"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-73",
+      "Artículo 73. Plazo de las concesiones."
     ]
   ],
   "piraguista": [
@@ -19287,6 +19455,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-174",
+      "Artículo 174. Calificación como entidades sin ánimo de "
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-116",
+      "Artículo 116. Otras actividades productivas."
     ]
   ],
   "piadosas": [
@@ -21505,6 +21685,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-51",
       "Artículo 51. Supuestos autorizables."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "pielagos": [
@@ -22175,6 +22361,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-19-bis",
       "Artículo 19 bis."
+    ]
+  ],
+  "pins": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "pirofilas": [
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 8/2005, de "
     ]
   ]
 };

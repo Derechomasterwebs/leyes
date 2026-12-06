@@ -165,6 +165,12 @@ window.BOE_SEARCH_SHARDS["cm"] = {
       "title3",
       "art-124",
       "Artículo 124."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "cm3": [

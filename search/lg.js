@@ -1614,5 +1614,13 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
     ]
+  ],
+  "lgualmente": [
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-11",
+      "Artículo 11. Formación en las Universidades."
+    ]
   ]
 };

@@ -1299,6 +1299,18 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title4",
       "art-33",
       "Artículo 33. Reactivación y diversificación de la activ"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "pygmaeus": [

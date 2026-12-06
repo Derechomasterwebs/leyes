@@ -115,6 +115,12 @@ window.BOE_SEARCH_SHARDS["l5"] = {
       "title7",
       "art-107",
       "Artículo 107. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ]
 };

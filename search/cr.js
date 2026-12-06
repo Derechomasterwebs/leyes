@@ -10225,6 +10225,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-140",
       "Artículo 140. Pasos a nivel."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-122",
+      "Artículo 122."
     ]
   ],
   "cruces": [
@@ -12667,6 +12679,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-11",
       "Artículo 11. Consumo."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "criticos": [
@@ -13281,6 +13305,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
     ]
   ],
   "creadas": [
@@ -16553,6 +16583,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-28",
       "Artículo 28. Horario general de apertura y cierre de es"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-44",
+      "Artículo 44. Coordinación interdepartamental en materia"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación, modificación y supresión."
     ]
   ],
   "crearse": [
@@ -19169,6 +19223,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-134",
       "Artículo 134. Tutela del niño, niña o adolescente."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-97",
+      "Artículo 97. Escritura e inscripción de la fusión."
     ]
   ],
   "creados": [
@@ -21369,6 +21441,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Actuaciones en el desarrollo de las polític"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "crueldad": [
@@ -21455,6 +21545,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "creencias": [
@@ -22123,6 +22219,54 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines de las políticas transversales."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title4",
+      "art-25",
+      "Artículo 25. Datos personales."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección de datos personales en las soli"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-24",
+      "Artículo 24. Deberes en relación con el respeto de los "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos relacionados con la calidad asist"
     ]
   ],
   "creatividad": [
@@ -22731,6 +22875,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-96",
+      "Artículo 96. Fomento de la innovación en salud pública."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
     ]
   ],
   "crimen": [
@@ -24003,6 +24159,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-51",
       "Artículo 51. Plantillas presupuestarias."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-32",
+      "Artículo 32. De los avales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-22",
+      "Artículo 22. Hacienda."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de ayudas y medidas contempladas en "
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title4",
+      "art-21",
+      "Artículo 21. Subvenciones crediticias."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-83",
+      "Artículo 83. Rentas imputables."
     ]
   ],
   "criticas": [
@@ -24821,6 +25013,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-81",
       "Artículo 81. Atención de las urgencias y emergencias sa"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-26",
+      "Artículo 26. Comisión de Evaluación Documental."
     ]
   ],
   "criados": [
@@ -25087,6 +25285,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-60",
+      "Artículo 60. De la caza intensiva."
     ]
   ],
   "crudos": [
@@ -25391,6 +25595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-56",
       "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
     ]
   ],
   "crisis": [
@@ -26643,6 +26853,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-10",
       "Artículo 10. Efectos de la inscripción."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-100",
+      "Artículo 100."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "crmf": [
@@ -26725,6 +26959,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-71",
       "Artículo 71. Derecho a participar en la vida cultural."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-355",
+      "Artículo 355. Denominación y sedes de los servicios."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-370",
+      "Artículo 370."
     ]
   ],
   "cruzar": [
@@ -27307,6 +27553,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-165",
       "Artículo 165. Obras o instalaciones en zonas de dominio"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "cronicidad": [
@@ -28087,6 +28339,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "creaciones": [
@@ -28731,6 +29019,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-103",
       "Artículo 103. Ejecución de la sanción."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-103",
+      "Artículo 103. Criterios de adjudicación."
     ]
   ],
   "creciente": [
@@ -29003,6 +29303,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "cruzadas": [
@@ -29337,6 +29643,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-37",
       "Artículo 37. Competencias."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción de la marca «Cine andaluz»."
     ]
   ],
   "critica": [
@@ -30017,6 +30329,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240",
+      "Artículo 240."
     ]
   ],
   "crecidas": [
@@ -30363,6 +30699,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-69",
+      "Artículo 69. Facultades de la Inspección."
     ]
   ],
   "crediticio": [
@@ -30741,6 +31089,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-121",
       "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "criaderos": [
@@ -32057,6 +32411,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-141",
       "Artículo 141. Normas técnicas."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal laboral."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la determinación o modific"
     ]
   ],
   "crecimientoyalamejora": [
@@ -32355,6 +32721,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-70",
       "Artículo 70. Financiación de los servicios sociales com"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-21",
+      "Artículo 21. Participación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-5",
+      "Artículo 5. Del servicio de transporte público del taxi"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "creativa": [
@@ -32477,6 +32867,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-5",
       "Artículo 5. Programas formativos."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
     ]
   ],
   "criticamente": [
@@ -32759,6 +33155,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Situaciones con necesidad de atención prior"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-18",
+      "Artículo 18. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas en situación de es"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "crece": [
@@ -32985,6 +33411,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "cruzamientos": [
@@ -33499,6 +33943,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-63",
       "Artículo 63. Cotos colaboradores."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "criminalizacion": [
@@ -33813,6 +34263,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Información contenida en el Mapa Agronómic"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-32",
+      "Artículo 32. La ayuda mutua."
     ]
   ],
   "cronologica": [
@@ -33866,6 +34322,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -35769,6 +36231,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-13",
       "Artículo 13. Documentación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-65",
+      "Artículo 65. Plan Estratégico de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de Simplificación Administrativa."
     ]
   ],
   "creador": [
@@ -35973,6 +36447,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
     ]
   ],
   "crien": [
@@ -36229,6 +36709,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad y objetivos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-355",
+      "Artículo 355. Denominación y sedes de los servicios."
     ]
   ],
   "cristalizacion": [
@@ -36733,6 +37219,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-35",
+      "Artículo 35. De los perros."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
     ]
   ],
   "criadora": [
@@ -36997,6 +37495,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-6",
+      "Artículo 6. Garantía de accesibilidad universal a los s"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "criador": [
@@ -38085,6 +38595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "cretacico": [
@@ -38531,6 +39047,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-18",
+      "Artículo 18. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "cristianas": [
@@ -39103,6 +39631,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-18",
       "Artículo 18. Modificación de la Ley 26/2010."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-70",
+      "Artículo 70. Preservación digital."
     ]
   ],
   "cristo": [
@@ -40827,6 +41361,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ]
+  ],
+  "crp": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ]
+  ],
+  "cripan": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

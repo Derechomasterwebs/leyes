@@ -2467,6 +2467,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-342",
       "Artículo 342. Procedimiento para el otorgamiento de lic"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "omitir": [
@@ -2991,6 +2997,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-68",
+      "Artículo 68. Infracciones leves."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación parcial de la Ley 6/2001, de "
     ]
   ],
   "omitido": [
@@ -3563,6 +3581,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title8",
       "art-155-bis",
       "Artículo 155 bis. Régimen de los informes sectoriales."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-127",
+      "Artículo 127. Obligaciones contables."
     ]
   ],
   "omitida": [
@@ -3673,6 +3697,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-167",
       "Artículo 167. Adaptación a los instrumentos de ordenaci"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-31",
+      "Artículo 31. Acceso parcial."
     ]
   ],
   "omite": [
@@ -3827,6 +3857,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-12",
       "Artículo 12. La publicidad de la vivienda."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-31",
+      "Artículo 31. Acceso parcial."
     ]
   ],
   "omita": [
@@ -4223,6 +4259,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title9",
       "art-47",
       "Artículo 47. Información pública y audiencia en el ejer"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-33",
+      "Artículo 33. Procedimiento para el acceso a la informac"
     ]
   ],
   "omfn": [
@@ -4979,6 +5021,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "omitirlo": [

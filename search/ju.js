@@ -29899,6 +29899,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones generales para el otorgamiento"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-121",
+      "Artículo 121. Supresión de las entidades vecinales."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligaciones de las entidades colaboradora"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-60",
+      "Artículo 60. Disolución, liquidación y extinción."
     ]
   ],
   "justificado": [
@@ -31427,6 +31451,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Circunstancias justificativas de la incompa"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-65",
+      "Artículo 65. Sanciones por infracciones leves."
     ]
   ],
   "juntas": [
@@ -34003,6 +34039,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-221",
       "Artículo 221. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "justa": [
@@ -35141,6 +35189,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-51",
       "Artículo 51. Retribuciones."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-46",
+      "Artículo 46. Retribuciones."
     ]
   ],
   "justificando": [
@@ -37517,6 +37571,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-30",
       "Artículo 30. Entidades representativas del sector pesqu"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-89",
+      "Artículo 89. Concepto de término municipal."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-48",
+      "Artículo 48."
     ]
   ],
   "jueces": [
@@ -40163,6 +40241,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-84",
       "Artículo 84. Funciones de la inspección turística."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-115",
+      "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-16",
+      "Artículo 16. Actos administrativos de la entidad públic"
     ]
   ],
   "juvenil": [
@@ -43875,6 +43971,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "jurisdiccionalmente": [
@@ -44755,6 +44875,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-81",
+      "Artículo 81. Ocupación temporal y expropiación forzosa "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "judicialmente": [
@@ -46567,6 +46705,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-14",
       "Artículo 14. Supuestos excluidos de la evaluación ambie"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Encargos de los poderes adjudicadores "
     ]
   ],
   "justificarlo": [
@@ -46701,6 +46845,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-48",
       "Artículo 48. Régimen de comunicación previa."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-14",
+      "Artículo 14. Creación de Cuerpos de Policía Local."
     ]
   ],
   "jurada": [
@@ -47093,6 +47243,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-32",
       "Artículo 32. Requisitos para el acceso."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones municipales."
     ]
   ],
   "justificante": [
@@ -48006,6 +48168,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title3",
+      "art-25",
+      "Artículo 25. Modificaciones."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title3",
       "art-25",
       "Artículo 25. Modificaciones."
@@ -49629,6 +49797,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-124",
       "Artículo 124. Determinaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-72",
+      "Artículo 72. Capital social."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-147",
+      "Artículo 147."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-165",
+      "Artículo 165."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante."
     ]
   ],
   "jurado": [
@@ -50351,6 +50543,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-70",
       "Artículo 70. Concentración parcelaria en terrenos fores"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title6",
+      "art-36",
+      "Artículo 36. Naturaleza y régimen jurídico de Comunidad"
     ]
   ],
   "justifica": [
@@ -51229,6 +51427,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-39",
       "Artículo 39. Condiciones generales para el otorgamiento"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones de la sindicatura con terceros."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-23",
+      "Artículo 23. Revocación de la declaración."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-38",
+      "Artículo 38. Planeamiento general."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "justificaciones": [
@@ -52635,6 +52857,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-84",
+      "Artículo 84. Deducciones de la cuota íntegra."
     ]
   ],
   "juveniles": [
@@ -54119,6 +54347,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-286",
       "Artículo 286. Tipos de medidas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "juzgando": [
@@ -55945,6 +56179,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Normas aplicables a los perros de asistenc"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "jurista": [
@@ -56167,6 +56407,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-10",
       "Artículo 10. Autenticación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "justificarla": [
@@ -56667,6 +56913,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title10",
       "art-124",
       "Artículo 124. Indemnizaciones por razón de servicio."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-344",
+      "Artículo 344."
     ]
   ],
   "jurisprudencial": [
@@ -57585,6 +57837,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-160",
       "Artículo 160. Tramitación del Plan General Municipal de"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-16",
+      "Artículo 16. Bases reguladoras de la concesión de las s"
     ]
   ],
   "jurados": [
@@ -58001,6 +58265,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-125",
       "Artículo 125. Cuotas de reinversión en montes vecinales"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas de fomento de la participación."
     ]
   ],
   "juan": [
@@ -58141,6 +58411,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-36",
       "Artículo 36. Archivos que integran los Subsistemas de A"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "jubilaciones": [
@@ -60169,6 +60451,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "articulo-primero-modificacion-del-texto-refundido-de-la-ley-",
       "Artículo primero. Modificación del Texto Refundido de l"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "jugo": [
@@ -61505,6 +61793,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-22",
+      "Artículo 22. Acreditación profesional."
     ]
   ],
   "jubilen": [
@@ -61903,6 +62203,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-27",
       "Artículo 27. Obligaciones de los titulares."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-13",
+      "Artículo 13. Baremos o criterios orientativos."
     ]
   ],
   "juantegui": [
@@ -62203,6 +62509,40 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title11",
       "art-138",
       "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-1",
+      "Artículo 1. Composición y forma de elección."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-3",
+      "Artículo 3. Distribución por circunscripciones electora"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-7",
+      "Artículo 7. Duración del mandato y convocatoria de Elec"
+    ]
+  ],
+  "juntero": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-11",
+      "Artículo 11. Financiación pública de gastos electorales"
+    ]
+  ],
+  "justificaban": [
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-134",
+      "Artículo 134. Suspensión o baja obligatoria de los soci"
     ]
   ]
 };

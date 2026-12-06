@@ -385,6 +385,42 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title10",
       "art-122",
       "Artículo 122. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión global de activos y pasivos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias del Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-30",
+      "Artículo 30. Atribuciones de la consejería competente e"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-118",
+      "Artículo 118. Objeto y requisitos."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
     ]
   ],
   "globales": [
@@ -2407,6 +2443,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-16",
       "Artículo 16. Continuidad de los niveles de actuación so"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-58",
+      "Artículo 58. Coordinación administrativa."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios."
     ]
   ],
   "glp": [

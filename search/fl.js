@@ -1795,6 +1795,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-17",
       "Artículo 17. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "flote": [
@@ -3091,6 +3115,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-140",
       "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines generales."
     ]
   ],
   "flexibilidad": [
@@ -6033,6 +6063,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "fluvial": [
@@ -6761,6 +6797,36 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-21",
+      "Artículo 21. Reservas fluviales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones en materia de inspección e i"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-111",
+      "Artículo 111. Denuncias."
     ]
   ],
   "flujo": [
@@ -8145,6 +8211,30 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Adecuación de las masas arboladas y de"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-21",
+      "Artículo 21. Reservas fluviales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-109",
+      "Artículo 109. Clasificación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "fletamento": [
@@ -9793,6 +9883,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-49",
       "Artículo 49. Planes de ordenación del empleo público."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-89",
+      "Artículo 89. Fondo de educación y promoción cooperativa"
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title2",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "flexibles": [
@@ -10173,6 +10275,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-84",
+      "Artículo 84. Redes de cooperación territorial."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-21",
+      "Artículo 21. Participación."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "fluye": [
@@ -10465,6 +10585,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title12",
       "art-122",
       "Artículo 122. Pesca desde embarcación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "fluido": [
@@ -11955,6 +12081,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-135",
       "Artículo 135. Principios del modelo lingüístico."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-14",
+      "Artículo 14. Explotación."
     ]
   ],
   "flamenco": [
@@ -12179,6 +12311,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Presentación y selección de ofertas de suel"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
     ]
   ],
   "flexibilizada": [

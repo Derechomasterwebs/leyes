@@ -169,6 +169,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title7",
       "art-95",
       "Artículo 95. Patrimonio arqueológico subacuático."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-41",
+      "Artículo 41. Ejecución de obras e instalaciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-48",
+      "Artículo 48. Obras de dragado."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-67",
+      "Artículo 67. Plazo de las concesiones."
     ]
   ],
   "drogas": [
@@ -1759,6 +1777,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-17",
       "Artículo 17. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "dragados": [
@@ -1917,6 +1941,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-48",
+      "Artículo 48. Obras de dragado."
     ]
   ],
   "dramaticas": [
@@ -2885,6 +2915,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-62",
+      "Artículo 62. Deberes en relación con los profesionales "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización funcional."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-15",
+      "Artículo 15. Atención a la salud mental y los trastorno"
     ]
   ],
   "drogodependientes": [
@@ -3043,6 +3091,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title5",
       "art-200",
       "Artículo 200. Colaboración en la ejecución."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colectivos específicos."
     ]
   ],
   "droga": [
@@ -3465,6 +3519,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-32",
       "Artículo 32. Programas de atención."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
     ]
   ],
   "dragonera": [

@@ -6561,6 +6561,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-35",
       "Artículo 35. Enseñanzas de idiomas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-162",
+      "Artículo 162. Objeto."
     ]
   ],
   "tutorizado": [
@@ -7213,6 +7219,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-76",
       "Artículo 76. Criterios generales de los sistemas de sel"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-162",
+      "Artículo 162. Objeto."
     ]
   ],
   "tutora": [
@@ -18291,6 +18303,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "turisticas": [
@@ -20239,6 +20257,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-140",
       "Artículo 140. De la guarda de hecho."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "tuteladas": [
@@ -20547,6 +20571,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Recursos para víctimas de violencia"
     ]
   ],
   "tutelando": [
@@ -22533,6 +22563,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "turba": [
@@ -22937,6 +22973,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-29",
+      "Artículo 29. Reglas sobre la responsabilidad."
     ]
   ],
   "tutelante": [
@@ -26563,6 +26605,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-81",
       "Artículo 81. Retribuciones de las personas integrantes "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-21",
+      "Artículo 21. Persona socia de trabajo."
     ]
   ],
   "turnandolos": [
@@ -26921,6 +26969,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "tunicados": [

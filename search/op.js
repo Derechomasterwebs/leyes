@@ -3345,6 +3345,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-81",
       "Artículo 81. Contenido y objetivos específicos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias del Consejo de la Xunta."
     ]
   ],
   "optimizacion": [
@@ -11849,6 +11861,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-119",
       "Artículo 119. Determinaciones en suelo urbanizable."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-36",
+      "Artículo 36. Órganos de la sociedad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-97",
+      "Artículo 97. Condiciones del otorgamiento."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-27",
+      "Artículo 27. Medidas relativas al personal de la Empres"
     ]
   ],
   "operadores": [
@@ -18385,6 +18415,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-31",
       "Artículo 31. Resolución."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title4",
+      "art-41",
+      "Artículo 41. Libre iniciativa económica."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title5",
+      "art-46",
+      "Artículo 46. Plataforma de Gobernanza de Datos."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-17",
+      "Artículo 17. Publicidad de las subvenciones concedidas."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-20",
+      "Artículo 20. Información sobre la gestión de subvencion"
     ]
   ],
   "optara": [
@@ -18675,6 +18729,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-87",
       "Artículo 87. Comisión de servicios forzosa."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-19",
+      "Artículo 19. Prestaciones en vivienda."
     ]
   ],
   "optar": [
@@ -22079,6 +22139,48 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-47",
       "Artículo 47. Restauración o reutilización de canteras a"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-34",
+      "Artículo 34. Promoción interna."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-35",
+      "Artículo 35. Promoción mixta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-91",
+      "Artículo 91. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-129",
+      "Artículo 129. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-20",
+      "Artículo 20. Inscripción. Procedimientos ordinario y ex"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-106",
+      "Artículo 106. Adjudicación del haber social."
     ]
   ],
   "opte": [
@@ -31175,6 +31277,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-136",
       "Artículo 136. Planes Especiales de adecuación urbanísti"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "optarse": [
@@ -31869,6 +31977,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-155-bis",
       "Artículo 155 bis. Régimen de los informes sectoriales."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-36",
+      "Artículo 36. Exención de las rentas obtenidas en el ext"
     ]
   ],
   "operarse": [
@@ -33499,6 +33613,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-93",
+      "Artículo 93. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-49",
+      "Artículo 49. Suspensión temporal del servicio y extinci"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-67",
+      "Artículo 67. Nombramiento del auditor por el Registro C"
     ]
   ],
   "optase": [
@@ -34123,6 +34261,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-29",
       "Artículo 29. Definiciones."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ],
   "opalo": [
@@ -35173,6 +35317,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-75",
+      "Artículo 75. Solicitudes."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
     ]
   ],
   "oponga": [
@@ -36209,6 +36365,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas contra la discriminación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-70",
+      "Artículo 70. Capital social."
     ]
   ],
   "opusiere": [
@@ -36459,6 +36633,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Deducción por acogimiento no remunerado de "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-125",
+      "Artículo 125. Personas socias trabajadoras."
     ]
   ],
   "optativo": [
@@ -36831,6 +37011,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-72",
       "Artículo 72. Procedimiento para la bonificación de la c"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-359",
+      "Artículo 359."
     ]
   ],
   "optimizar": [
@@ -38485,6 +38671,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-13",
       "Artículo 13. Licencia de caza."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-113",
+      "Artículo 113. Concepto y enumeración de los servicios g"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-118",
+      "Artículo 118. Utilización de los servicios especiales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-120",
+      "Artículo 120. Contenido de los pliegos reguladores de l"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-10-2",
+      "Artículo 10. Composición."
     ]
   ],
   "optimicen": [
@@ -38577,6 +38787,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-115",
       "Artículo 115. Objeto, finalidad y definiciones."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de las Gerencias de Servicios So"
     ]
   ],
   "operadoras": [
@@ -38861,6 +39077,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-28",
       "Artículo 28. Acceso a las tecnologías de la información"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación parcial de la Ley 6/2001, de "
+    ],
+    [
+      "BOE-A-2021-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Suspensión de los plazos de caducidad de au"
     ]
   ],
   "operadora": [
@@ -39319,6 +39547,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-49",
       "Artículo 49. Garantías financieras."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "optima": [
@@ -39867,6 +40101,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-54",
+      "Artículo 54. Gestión directa."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-34",
+      "Artículo 34. Determinaciones de los planes directores d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-56",
+      "Artículo 56. Licencia para la prestación del servicio."
     ]
   ],
   "oponible": [
@@ -40193,6 +40457,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title10",
       "art-355",
       "Artículo 355. Resolución."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-21",
+      "Artículo 21. Provisiones."
     ]
   ],
   "opis": [
@@ -40213,6 +40483,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Procedimiento para la designación de los mi"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "optimo": [
@@ -40797,6 +41073,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-36",
       "Artículo 36. Funciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-141",
+      "Artículo 141."
     ]
   ],
   "opusieron": [
@@ -41237,6 +41525,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-140",
       "Artículo 140. Aportación de datos y documentos a los pr"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-25",
+      "Artículo 25. Aportación de documentación."
     ]
   ],
   "opuesto": [
@@ -41659,6 +41953,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-10",
       "Artículo 10. Procedimiento para las actividades de loca"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-100",
+      "Artículo 100. Escritura pública de fusión e inscripción"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-38",
+      "Artículo 38. Formalización del acceso y entrega de la i"
     ]
   ],
   "opuestas": [
@@ -42035,6 +42347,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-625-8",
       "Artículo 625-8. Obligaciones del integrado."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-65",
+      "Artículo 65. Procedimiento."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-96",
+      "Artículo 96. Derecho de oposición de los acreedores."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-100",
+      "Artículo 100. Transformación de una sociedad cooperativ"
     ]
   ],
   "optare": [
@@ -42509,6 +42839,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de todas las personas jóvenes."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ],
   "opcionales": [
@@ -43121,6 +43457,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/1997, de 20 de may"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-54",
+      "Artículo 54. Gestión y conservación de la historia clín"
     ]
   ],
   "optoacoplador": [
@@ -43457,6 +43799,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-531-16",
       "Artículo 531-16. Donación condicional y a plazo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-50",
+      "Artículo 50. Acción de impugnación de acuerdos de la as"
     ]
   ],
   "oponente": [
@@ -43845,6 +44193,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-48",
       "Artículo 48. Incapacidades e incompatibilidades."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-55",
+      "Artículo 55. Cese en el cargo y suplencias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-67",
+      "Artículo 67. Incapacidades, inhabilitaciones e incompat"
     ]
   ],
   "opi": [
@@ -44443,6 +44803,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-15",
       "Artículo 15. Requisitos generales de las personas aspir"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "operativamente": [
@@ -44641,6 +45007,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-7",
       "Artículo 7. Ordenación."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ],
   "optometristas": [
@@ -45313,6 +45685,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-17",
       "Artículo 17. Competencias."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ],
   "opinan": [
@@ -45413,6 +45791,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title11",
       "art-49",
       "Artículo 49. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
     ]
   ],
   "operatorias": [

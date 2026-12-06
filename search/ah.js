@@ -1953,6 +1953,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title4",
       "art-22",
       "Artículo 22. Residuos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
     ]
   ],
   "ahorradoras": [
@@ -2099,6 +2105,14 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "ahalduna": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
     ]
   ]
 };

@@ -2345,6 +2345,114 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-144",
       "Artículo 144. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-3",
+      "Artículo 3. Puertos de competencia autonómica."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-13",
+      "Artículo 13. Naturaleza y contenido"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de los puertos de competencia"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-71",
+      "Artículo 71. Concursos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-93",
+      "Artículo 93. Parámetros de protección, objetivos de ges"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-94",
+      "Artículo 94. Usos compartidos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-95",
+      "Artículo 95. Objeto."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-98",
+      "Artículo 98. Objeto de los reglamentos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-99",
+      "Artículo 99. Contenido mínimo de los reglamentos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-102",
+      "Artículo 102. Solicitudes."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-127",
+      "Artículo 127. Inspección y vigilancia."
     ]
   ],
   "nacional": [
@@ -4205,6 +4313,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title11",
       "art-60",
       "Artículo 60. Tipo de gravamen aplicable a las entregas,"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-42",
+      "Artículo 42. Concepto, normas generales y tipología."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-81",
+      "Artículo 81. Concesiones de obra pública portuaria."
     ]
   ],
   "navegaciones": [
@@ -6913,6 +7033,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-32",
       "Artículo 32. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-98",
+      "Artículo 98. Infracciones graves."
     ]
   ],
   "navales": [
@@ -7431,6 +7557,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "naturaleza": [
@@ -8539,6 +8671,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "naviero": [
@@ -8967,6 +9105,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-114",
+      "Artículo 114. Medidas de protección."
     ]
   ],
   "nacionalidad": [
@@ -10545,6 +10689,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-41",
       "Artículo 41. Registro Regional de Cartografía."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-73",
+      "Artículo 73. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-71",
+      "Artículo 71. Concursos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-96",
+      "Artículo 96. Criterios de otorgamiento y concursos."
     ]
   ],
   "naval": [
@@ -12939,6 +13119,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-105",
       "Artículo 105. Régimen de los puntos de amarre y las pla"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "nacimiento": [
@@ -16427,6 +16613,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-18",
       "Artículo 18. Derecho a la identidad, al nombre, a la na"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-107",
+      "Artículo 107. Proceso de disolución."
     ]
   ],
   "nacido": [
@@ -18899,6 +19091,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-34",
       "Artículo 34. Consejo Técnico del Gobierno."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-33",
+      "Artículo 33. Consejo de administración."
     ]
   ],
   "nauticos": [
@@ -19249,6 +19447,54 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-19",
       "Artículo 19. Autorización o declaración responsable par"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-35",
+      "Artículo 35. Consejo asesor."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-73",
+      "Artículo 73. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-115",
+      "Artículo 115. Concepto y clases de servicios portuarios"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-116",
+      "Artículo 116. Prestación de servicios portuarios especi"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-118",
+      "Artículo 118. Utilización de los servicios especiales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-119",
+      "Artículo 119. Régimen de acceso a la prestación de los "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "naciones": [
@@ -21115,6 +21361,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-76",
       "Artículo 76. Planes de juventud."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "navarro": [
@@ -21627,6 +21879,84 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-23",
       "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-7",
+      "Artículo 7. Digitalización."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-8",
+      "Artículo 8. Adquisición de documentos de interés para N"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-18",
+      "Artículo 18. Delimitación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas y entidades t"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-23",
+      "Artículo 23. Estructura del Sistema Archivístico de Nav"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejo Navarro de la Cultura y las Artes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-236",
+      "Artículo 236. Selección de personal."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65-bis",
+      "Artículo 65 bis. Participación en producción de películ"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-70",
+      "Artículo 70. Índice de Entidades."
     ]
   ],
   "nacionalidades": [
@@ -24469,6 +24799,36 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos comunes de las madres y los padres"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-16",
+      "Artículo 16. Menores."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-8",
+      "Artículo 8. Concepto de actividad económica y entidad p"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-83",
+      "Artículo 83. Rentas imputables."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-126",
+      "Artículo 126. Subrogación en los derechos y las obligac"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-96",
+      "Artículo 96. Derecho de oposición de los acreedores."
     ]
   ],
   "nacionalizado": [
@@ -25401,6 +25761,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-135",
       "Artículo 135. Competencias del titular de la Consejería"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "narraran": [
@@ -26211,6 +26577,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-210-bis",
       "Artículo 210 bis."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamento competente en materia de arch"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-213",
+      "Artículo 213. Mancomunidades de planificación general."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-245",
+      "Artículo 245. Convocatorias para obtención habilitación"
     ]
   ],
   "nafo": [
@@ -26465,6 +26849,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title12",
       "art-114",
       "Artículo 114. Artes de pesca prohibidas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "naranja": [
@@ -26551,6 +26941,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
     ]
   ],
   "narrajera": [
@@ -26625,6 +27021,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "narcotica": [
@@ -26979,6 +27381,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-52",
       "Artículo 52. Consideraciones generales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías."
     ]
   ],
   "nazantini": [
@@ -28799,6 +29207,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-82",
       "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "nanotecnologia": [
@@ -28871,6 +29285,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-99",
       "Artículo 99. Autorización para que la Sociedad Estatal "
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "nanometros": [
@@ -29367,6 +29787,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "naturalizados": [
@@ -29387,6 +29813,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-73",
       "Artículo 73. Ocupación y comiso."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "naturalesoalaexistencia": [
@@ -29555,6 +29987,22 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title9",
       "art-126",
       "Artículo 126. Responsabilidad patrimonial."
+    ]
+  ],
+  "navaridas": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "nafarroako": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

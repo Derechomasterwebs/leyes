@@ -1023,6 +1023,24 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title9",
       "art-108",
       "Artículo 108. Responsables solidarios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-7",
+      "Artículo 7. Atribución de rentas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-22",
+      "Artículo 22. Socios."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-26",
+      "Artículo 26. Socios colaboradores."
     ]
   ],
   "yacente": [
@@ -1127,6 +1145,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title2",
       "art-19-quinquies",
       "Artículo 19 quinquies. Procedimiento de recaudación fre"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-43",
+      "Artículo 43. Sucesores."
     ]
   ],
   "yacimiento": [

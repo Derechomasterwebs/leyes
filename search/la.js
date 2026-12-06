@@ -7753,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-621-53",
       "Artículo 621-54. Pacto de condición resolutoria."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones propias."
     ]
   ],
   "laudos": [
@@ -9367,6 +9373,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-78",
       "Artículo 78. Derechos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
     ]
   ],
   "laborables": [
@@ -9777,6 +9789,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-28",
       "Artículo 28. Horario general de apertura y cierre de es"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-21",
+      "Artículo 21. Regulación de horarios."
     ]
   ],
   "laborable": [
@@ -11457,6 +11475,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "lagunas": [
@@ -11855,6 +11885,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Normas de protección del ámbito terrestre d"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-94",
+      "Artículo 94. La investigación en salud pública."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "laboratorio": [
@@ -13517,6 +13571,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-6",
+      "Artículo 6. Zona de servicio del puerto."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
     ]
   ],
   "latas": [
@@ -14305,6 +14371,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
     ]
   ],
   "laicos": [
@@ -14423,6 +14495,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-56",
+      "Artículo 56. Derecho de acceso del paciente a su histor"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-57",
+      "Artículo 57. Informe de alta."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "lamina": [
@@ -14611,6 +14707,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-83",
       "Artículo 83. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-57",
+      "Artículo 57. Usos permitidos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-37",
+      "Artículo 37. Revisiones o modificaciones de los planes "
     ]
   ],
   "lateral": [
@@ -15075,6 +15201,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title12",
       "art-101",
       "Artículo 101. Tramitación prioritaria."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "laminados": [
@@ -15955,6 +16087,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "largas": [
@@ -16131,6 +16269,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "lados": [
@@ -16535,6 +16679,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "lapso": [
@@ -16645,6 +16795,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-70",
       "Artículo 70. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-40",
+      "Artículo 40. Multas coercitivas."
     ]
   ],
   "laminada": [
@@ -16883,6 +17039,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title11",
       "art-89",
       "Artículo 89. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-79",
+      "Artículo 79. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-147",
+      "Artículo 147. Multas coercitivas."
     ]
   ],
   "laboratoriales": [
@@ -19157,6 +19325,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-25",
       "Artículo 25. Programación del programa de concertación "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "lacustres": [
@@ -19261,6 +19441,30 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-109",
+      "Artículo 109. Clasificación."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
     ]
   ],
   "largado": [
@@ -21929,6 +22133,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "lasanas": [
@@ -23191,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-17",
       "Artículo 17. Cumplimiento de los objetivos de calidad a"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "lamax": [
@@ -23335,6 +23557,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "laracha": [
@@ -23945,6 +24173,102 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de todas las personas jóvenes."
+    ]
+  ],
+  "lapuebla": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "laguardia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lagran": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "larraul": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lazkao": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lanciego": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lanestosa": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "larrabetzu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lantaron": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "labastida": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "labarca": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "lauquiniz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

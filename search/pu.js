@@ -21239,6 +21239,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-72",
       "Artículo 72. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-56",
+      "Artículo 56. Introducción de especies."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "puro": [
@@ -22227,6 +22239,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title11",
       "art-277",
       "Artículo 277. Restablecimiento de la legalidad en otros"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción, prevención y sensibil"
     ]
   ],
   "publicara": [
@@ -24257,6 +24275,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-15",
       "Artículo 15. Naturaleza jurídica, tipo, ámbito y vigenc"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-143",
+      "Artículo 143."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-8",
+      "Artículo 8. Publicaciones en el sitio web corporativo."
     ]
   ],
   "publicacion": [
@@ -25797,6 +25827,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-28",
       "Artículo 28. Personal de la Generalitat."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title1",
+      "art-6",
+      "Artículo 6. Recursos económicos."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre la gestión de subvencion"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-20",
+      "Artículo 20. Información sobre la gestión de subvencion"
     ]
   ],
   "publicado": [
@@ -29099,6 +29147,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Criterios de contratación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pura": [
@@ -31579,6 +31633,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de las trabajadoras y empleadas p"
     ]
   ],
   "publicandose": [
@@ -31965,6 +32037,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-158",
       "Artículo 158. Planificación de la inspección ambiental "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-87",
+      "Artículo 87."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "publicaciones": [
@@ -35507,6 +35591,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
     ]
   ],
   "pueblo": [
@@ -37387,6 +37477,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-20",
       "Artículo 20. Overbooking o sobreventa."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-9",
+      "Artículo 9. Autorizaciones municipales."
     ]
   ],
   "publicarlas": [
@@ -37815,6 +37917,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-19",
+      "Artículo 19. Información sobre contratos."
     ]
   ],
   "puja": [
@@ -39717,6 +39825,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title1",
+      "art-2",
+      "Artículo 2. Exclusiones."
     ]
   ],
   "puentes": [
@@ -40187,6 +40301,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "publicitarios": [
@@ -41053,6 +41173,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-7",
       "Artículo 7. Limitaciones y garantía en período electora"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-39",
+      "Artículo 39. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "publicitario": [
@@ -41589,6 +41745,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-42",
+      "Artículo 42. Otras formas de comunicaciones comerciales"
     ]
   ],
   "puros": [
@@ -42615,6 +42783,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
     ]
   ],
   "puntuales": [
@@ -43421,6 +43595,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-82",
       "Artículo 82. Modificación y revisión de los instrumento"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-17",
+      "Artículo 17. Colaboración entre municipios para atender"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-126",
+      "Artículo 126."
     ]
   ],
   "punible": [
@@ -44415,6 +44607,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-24",
       "Artículo 24. Altas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-25",
+      "Artículo 25. Personal directivo de las entidades del se"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-70",
+      "Artículo 70. Índice de Entidades."
     ]
   ],
   "pudiere": [
@@ -45197,6 +45413,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-64",
+      "Artículo 64. Responsabilidad por daños derivados de la "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "publiquen": [
@@ -45781,6 +46009,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-10",
       "Artículo 10. Identificación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromisos generales de transparencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección de datos personales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "pudo": [
@@ -46077,6 +46335,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-190",
       "Artículo 190. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-58",
+      "Artículo 58. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-59",
+      "Artículo 59. Acción individual de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quater",
+      "Artículo 112 quater. Prescripción de infracciones y san"
     ]
   ],
   "puso": [
@@ -46803,6 +47085,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-86",
       "Artículo 86. Acceso a las ayudas básicas."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "publicitadas": [
@@ -47171,6 +47465,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-93",
       "Artículo 93. Principio general."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
     ]
   ],
   "purificado": [
@@ -47417,6 +47717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-59",
       "Artículo 59. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "punta": [
@@ -47773,6 +48079,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "publiciten": [
@@ -47847,6 +48159,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-41",
       "Artículo 41. Concepto."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "publicitar": [
@@ -48017,6 +48335,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
     ]
   ],
   "publicandolas": [
@@ -48823,6 +49147,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-83",
+      "Artículo 83. Convenios de cooperación."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-3",
+      "Artículo 3. Modalidades de venta ambulante."
     ]
   ],
   "puntuaciones": [
@@ -51783,6 +52119,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-67",
       "Artículo 67. Prohibiciones relativas a la publicidad de"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "punitivo": [
@@ -53405,6 +53753,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ]
+  ],
+  "publirreportajes": [
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-42",
+      "Artículo 42. Otras formas de comunicaciones comerciales"
     ]
   ]
 };

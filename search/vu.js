@@ -727,6 +727,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-92",
       "Artículo 92. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-56",
+      "Artículo 56. Impugnación de disposiciones y actos."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "vulnerar": [
@@ -1281,6 +1305,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title3",
+      "art-150",
+      "Artículo 150. Infracciones."
     ]
   ],
   "vulnerado": [
@@ -1583,6 +1625,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title11",
       "art-282",
       "Artículo 282. Sujetos responsables de la infracción."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-146",
+      "Artículo 146. Ejecución forzosa."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a la información de las personas u"
     ]
   ],
   "vuelva": [
@@ -5937,6 +5991,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-138",
       "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-56",
+      "Artículo 56. Impugnación de disposiciones y actos."
     ]
   ],
   "vuelta": [
@@ -7733,6 +7793,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-156",
       "Artículo 156. Requerimiento de legalidad."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-342",
+      "Artículo 342."
     ]
   ],
   "vulneradas": [
@@ -7759,6 +7825,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-114",
       "Artículo 114. Impugnación de actos y de acuerdos locale"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-343",
+      "Artículo 343."
     ]
   ],
   "vulcanologica": [
@@ -8093,6 +8165,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-71",
+      "Artículo 71. Eliminación de los documentos electrónicos"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-89",
+      "Artículo 89. Régimen jurídico y concepto de infracción."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
     ]
   ],
   "vuelvan": [
@@ -9789,6 +9879,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "vuelto": [
@@ -9971,6 +10073,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-40",
       "Artículo 40. Presidente."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-247",
+      "Artículo 247. Sistema de provisión, definición de vacan"
     ]
   ],
   "vuestra": [
@@ -10279,6 +10387,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Vaciado de combustible en vuelo."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
   ],
   "vuelco": [

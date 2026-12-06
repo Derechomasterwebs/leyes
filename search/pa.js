@@ -21479,6 +21479,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-23",
       "Artículo 23. Estudio de Integración Paisajística para a"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-100",
+      "Artículo 100. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-74",
+      "Artículo 74. La autorregulación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-145",
+      "Artículo 145. Medidas provisionales."
     ]
   ],
   "paisajisticos": [
@@ -22075,6 +22099,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-25",
       "Artículo 25. Análisis de impacto paisajístico de activi"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos fundamentales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-111",
+      "Artículo 111. Funciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-116",
+      "Artículo 116. Protección del medio ambiente y de los va"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales de gestión y actuación"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-45",
+      "Artículo 45. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "patente": [
@@ -29105,6 +29165,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-5-14",
       "Artículo 5.2-7 Determinación de la capacidad económica "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "paritario": [
@@ -29287,6 +29353,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21. Comisión de Residuos de las Illes Balears."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-23",
+      "Artículo 23. Quórum."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-27",
+      "Artículo 27. Quórum."
     ]
   ],
   "partidas": [
@@ -32813,6 +32891,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-7",
+      "Artículo 7. Digitalización."
     ]
   ],
   "pastizal": [
@@ -42889,6 +42979,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-20",
       "Artículo 20. Estructura de los cuerpos de policía local"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-13",
+      "Artículo 13. Asistencia económica de la provincia al mu"
     ]
   ],
   "pasara": [
@@ -49675,6 +49771,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-219",
       "Artículo 219. Participación y otros derechos de los pro"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-30",
+      "Artículo 30. Efectos económicos de la baja."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-25",
+      "Artículo 25. Personal directivo de las entidades del se"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios generales de gestión y actuación"
     ]
   ],
   "pactada": [
@@ -50403,6 +50517,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Deberes de los usuarios de los servicios t"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-201",
+      "Artículo 201."
     ]
   ],
   "padres": [
@@ -58011,6 +58131,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-126",
       "Artículo 126. Retribuciones del personal que desempeñe "
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-30",
+      "Artículo 30. Retribuciones del personal directivo."
     ]
   ],
   "pactaran": [
@@ -61691,6 +61817,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-55",
+      "Artículo 55. Cooperación de entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "pagandose": [
@@ -62097,6 +62235,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-624-9",
       "Artículo 624-9. Incumplimiento y garantías."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la determinación o modific"
     ]
   ],
   "paliativos": [
@@ -62219,6 +62363,54 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos de los centros de cría y de los"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-19",
+      "Artículo 19. Enfermos con procesos terminales."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos inte"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención integral en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización funcional."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del enfermo afectado por un proce"
     ]
   ],
   "pareja": [
@@ -66839,6 +67031,102 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-88",
+      "Artículo 88."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-89",
+      "Artículo 89."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-90",
+      "Artículo 90."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-101",
+      "Artículo 101."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-121",
+      "Artículo 121."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-146",
+      "Artículo 146."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-8",
+      "Artículo 8. Elección y escrutinio."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "paralizada": [
@@ -70065,6 +70353,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-7",
       "Artículo 7. Deberes de las personas con relación a los "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-12",
+      "Artículo 12. Atención primaria."
     ]
   ],
   "patrocinios": [
@@ -70193,6 +70493,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen económico."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-2",
+      "Artículo 2. El objeto de la fiscalización."
     ]
   ],
   "patrocinio": [
@@ -70981,6 +71287,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-57",
       "Artículo 57. Participación de las entidades privadas en"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-42",
+      "Artículo 42. Otras formas de comunicaciones comerciales"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-63",
+      "Artículo 63. Deducción por gastos de publicidad derivad"
     ]
   ],
   "pase": [
@@ -78001,6 +78331,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-34",
       "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "paredes": [
@@ -81499,6 +81835,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Contenido y formalización documental del P"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-51",
+      "Artículo 51. Conservación del hábitat."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones."
     ]
   ],
   "paralelo": [
@@ -83527,6 +83875,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-85",
+      "Artículo 85. Presidencia de la Autoridad Vasca de Trans"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gobierno."
     ]
   ],
   "paccionada": [
@@ -83753,6 +84125,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-45",
       "Artículo 45. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-245",
+      "Artículo 245. Convocatorias para obtención habilitación"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-247",
+      "Artículo 247. Sistema de provisión, definición de vacan"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-248",
+      "Artículo 248. Procedimiento previo a las convocatorias "
     ]
   ],
   "parlamentarios": [
@@ -85577,6 +85973,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-48",
       "Artículo 48. Principio general."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-352",
+      "Artículo 352. Definición, naturaleza y fines de las com"
     ]
   ],
   "pastos": [
@@ -87213,6 +87615,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-46",
       "Artículo 46. Relaciones del Gobierno con el Parlamento."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-13",
+      "Artículo 13. Relación de la sindicatura con Les Corts."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-130",
+      "Artículo 130."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre la gestión de subvencion"
     ]
   ],
   "paliativo": [
@@ -87293,6 +87713,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-42",
       "Artículo 42. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-47",
+      "Artículo 47. Negativa a recibir una técnica o procedimi"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención integral en cuidados paliativos."
     ]
   ],
   "paisaje": [
@@ -88761,6 +89205,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-33",
       "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-31",
+      "Artículo 31. Órganos de selección."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title6",
+      "art-27",
+      "Artículo 27. Implantación de órganos consultivos."
     ]
   ],
   "paisajistico": [
@@ -89417,6 +89879,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-30",
       "Artículo 30. Espacios públicos naturales."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración."
     ]
   ],
   "parlamentario": [
@@ -90247,6 +90715,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-57",
+      "Artículo 57. Consejo Andaluz de Gobiernos Locales."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-89",
+      "Artículo 89. Control parlamentario."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-47",
+      "Artículo 47. Control de las personas prestadoras del se"
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gobierno."
     ]
   ],
   "parcelaria": [
@@ -92083,6 +92581,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-33",
       "Artículo 33. Fomento de la participación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "pasan": [
@@ -92823,6 +93327,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Modificación de la Ley 2/2011, de 31 de ene"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-114",
+      "Artículo 114. Efectos de la pérdida del régimen de cons"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-14",
+      "Artículo 14. Sociedad cooperativa irregular."
     ]
   ],
   "paradores": [
@@ -94449,6 +94971,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-13",
       "Artículo 13. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-10",
+      "Artículo 10. Sociedad cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-13",
+      "Artículo 13. Constitución de la sociedad."
     ]
   ],
   "pasado": [
@@ -95665,6 +96205,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-159",
       "Artículo 159. Medidas para promover la libre concurrenc"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-97",
+      "Artículo 97. Tributación de los socios o partícipes de "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-122",
+      "Artículo 122. Tributación de los socios en las operacio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-124",
+      "Artículo 124. Régimen fiscal del canje de valores."
     ]
   ],
   "paritarios": [
@@ -95739,6 +96315,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-41",
       "Artículo 41. Gestión."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-85",
+      "Artículo 85. Órganos paritarios de colaboración."
     ]
   ],
   "parametro": [
@@ -96643,6 +97225,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title8",
       "art-112",
       "Artículo 112. Suspensión provisional y suspensión defin"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-13",
+      "Artículo 13. Caducidad de la licencia de apertura."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-19",
+      "Artículo 19. Instrucción."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-20",
+      "Artículo 20. Valoración y resolución."
     ]
   ],
   "paraiso": [
@@ -96945,6 +97545,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-11",
+      "Artículo 11. Residencia y domicilio fiscal."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-39",
+      "Artículo 39. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-94",
+      "Artículo 94. Entidades de capital-riesgo y sus socios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-100",
+      "Artículo 100. Definición del grupo fiscal. Entidad domi"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "pagares": [
@@ -99683,6 +100319,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-5",
       "Artículo 5. Normas relativas al equivalente actuarial t"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-142",
+      "Artículo 142."
     ]
   ],
   "pagadero": [
@@ -101173,6 +101815,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Garantía de no demora en la asistencia."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "padecidos": [
@@ -102059,6 +102707,84 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-59",
       "Artículo 59. Concepto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-37",
+      "Artículo 37. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-83",
+      "Artículo 83. Otras financiaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-97",
+      "Artículo 97. Preparación de la fusión, contenido del pr"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-103",
+      "Artículo 103. Cesión global de activos y pasivos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-54",
+      "Artículo 54. Finalidad y articulación de la participaci"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-55",
+      "Artículo 55. Plataforma de gobierno abierto."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación y principios de los procesos pa"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-61",
+      "Artículo 61. Garantías y derechos comunes a los diferen"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-43",
+      "Artículo 43. Competencias y tipos de asambleas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-77",
+      "Artículo 77. Deuda subordinada, títulos participativos "
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "paladio": [
@@ -103881,6 +104607,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-95",
       "Artículo 95. Deberes y facultades del personal controla"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-8",
+      "Artículo 8. Sometimiento al principio de legalidad, val"
     ]
   ],
   "patatas": [
@@ -104809,6 +105547,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del Texto Refundido de las dis"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "participaba": [
@@ -106649,6 +107393,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. La sede del Patronato."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
   ],
   "paliar": [
@@ -109129,6 +109879,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-18",
+      "Artículo 18. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-36",
+      "Artículo 36. Planes Contra la Exclusión."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "parada": [
@@ -111097,6 +111871,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos inte"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "pair": [
@@ -111597,6 +112383,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas de impulso a la financiación de lo"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-78",
+      "Artículo 78. Definición y composición de los consorcios"
     ]
   ],
   "paternofiliales": [
@@ -112337,6 +113129,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-172",
       "Artículo 172. Tipificación y sanción de infracciones mu"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-15",
+      "Artículo 15. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-148",
+      "Artículo 148. Desahucio administrativo."
     ]
   ],
   "paternidad": [
@@ -113253,6 +114057,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-6-1985-de-1-d",
       "Artículo único. Modificación de la Ley Orgánica 6/1985,"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-33",
+      "Artículo 33. Suspensión de derechos."
     ]
   ],
   "par": [
@@ -113501,6 +114311,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-40",
       "Artículo 40."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-127",
+      "Artículo 127. La junta vecinal de las entidades locales"
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-14",
+      "Artículo 14. Prescripción."
     ]
   ],
   "pareceres": [
@@ -113563,6 +114385,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. El Consejo Asesor de Archivos."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-95",
+      "Artículo 95. Iniciativa."
     ]
   ],
   "parar": [
@@ -115021,6 +115849,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
     ]
   ],
   "paralizados": [
@@ -116311,6 +117145,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
     ]
   ],
   "participasen": [
@@ -116331,6 +117171,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "articulo-unico-modificaciones-de-la-ley-organica-del-poder-j",
       "Artículo único. Modificaciones de la Ley Orgánica del P"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-255",
+      "Artículo 255. Situaciones administrativas."
     ]
   ],
   "paseos": [
@@ -116465,6 +117311,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "padron": [
@@ -118047,6 +118899,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-7",
       "Artículo 7. Circunstancias justificativas de la incompa"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-125",
+      "Artículo 125. Transmisión de viviendas."
     ]
   ],
   "padezcan": [
@@ -118265,6 +119123,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas en situación de es"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación de profesionales."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a la atención sanitaria."
     ]
   ],
   "padecido": [
@@ -120027,6 +120909,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-123",
+      "Artículo 123. Competencias propias de las entidades loc"
     ]
   ],
   "pasando": [
@@ -122615,6 +123503,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Medidas para garantizar la difusión, el de"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-26",
+      "Artículo 26. Carreteras o tramos de especial protección"
     ]
   ],
   "participativa": [
@@ -123157,6 +124051,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-43",
       "Artículo 43. Definiciones para fomentar la cultura demo"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-94",
+      "Artículo 94. La investigación en salud pública."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-58",
+      "Artículo 58. Iniciación y principios de los procesos pa"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas de fomento de la participación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo de Participación Audiovisual de An"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-55",
+      "Artículo 55. Condiciones generales de la prestación del"
     ]
   ],
   "particularizado": [
@@ -123551,6 +124481,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-41",
       "Artículo 41. Retención de pagos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de pagos."
     ]
   ],
   "particional": [
@@ -123979,6 +124921,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-117",
       "Artículo 117. Obligaciones de los titulares de montes y"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "patologias": [
@@ -124611,6 +125559,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-16",
       "Artículo 16. Normas aplicables a los perros de asistenc"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-67",
+      "Artículo 67. La salud laboral."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-66",
+      "Artículo 66. Actuaciones."
     ]
   ],
   "pandemias": [
@@ -124679,6 +125651,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-34",
       "Artículo 34. Competencias y obligaciones de la administ"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
     ]
   ],
   "paralimpicas": [
@@ -125139,6 +126117,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-59",
+      "Artículo 59. Registro para la participación y la colabo"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-61",
+      "Artículo 61. Garantías y derechos comunes a los diferen"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-77",
+      "Artículo 77. Deuda subordinada, títulos participativos "
     ]
   ],
   "paralimpicos": [
@@ -125939,6 +126941,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-6",
       "Artículo 6. Periodicidad de las prestaciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-57",
+      "Artículo 57. Deducción para evitar la doble imposición "
     ]
   ],
   "parasocial": [
@@ -126275,6 +127283,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-46",
       "Artículo 46. Infracciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "paralisis": [
@@ -127211,6 +128225,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-50",
       "Artículo 50. Conservación y administración."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-100",
+      "Artículo 100. Escritura pública de fusión e inscripción"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-56",
+      "Artículo 56. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-57",
+      "Artículo 57. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-84",
+      "Artículo 84. Deducciones de la cuota íntegra."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-97",
+      "Artículo 97. Escritura e inscripción de la fusión."
     ]
   ],
   "pagando": [
@@ -127997,6 +129041,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-26",
+      "Artículo 26. Derecho a la atención sanitaria."
     ]
   ],
   "pagara": [
@@ -128509,6 +129559,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Interés legal."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
     ]
   ],
   "padecida": [
@@ -129135,6 +130191,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-11",
       "Artículo 11. Liquidación e ingresos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240",
+      "Artículo 240."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
     ]
   ],
   "patroneados": [
@@ -132369,6 +133443,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8",
       "Artículo 8. Las competencias urbanísticas de la Adminis"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen estatutario de la segunda activida"
     ]
   ],
   "pactaren": [
@@ -134853,6 +135933,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "paralelos": [
@@ -136091,6 +137177,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "paneles": [
@@ -136663,6 +137755,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-31",
       "Artículo 31. Medidas para garantizar la difusión, el de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas de fomento de la participación."
     ]
   ],
   "patines": [
@@ -137571,6 +138669,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-26",
+      "Artículo 26. Carreteras o tramos de especial protección"
     ]
   ],
   "paja": [
@@ -138131,6 +139241,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-189",
       "Artículo 189. Adopción internacional."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ],
   "paut": [
@@ -140513,6 +141629,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-41",
       "Artículo 41. Gestión."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones propias."
     ]
   ],
   "patologica": [
@@ -140563,6 +141685,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la denominación de categor"
     ]
   ],
   "papiloma": [
@@ -141325,6 +142459,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-20",
       "Artículo 20. Servicios del sistema público de servicios"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
     ]
   ],
   "pacificos": [
@@ -141693,6 +142833,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Acontecimientos accesibles."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-42",
+      "Artículo 42. Otras formas de comunicaciones comerciales"
     ]
   ],
   "pauta": [
@@ -143333,6 +144509,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-86",
       "Artículo 86. Pastoreo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
     ]
   ],
   "pastan": [
@@ -143691,6 +144873,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "pasten": [
@@ -144357,6 +145545,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-101",
       "Artículo 101. Caducidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-100",
+      "Artículo 100. Régimen de responsabilidades."
     ]
   ],
   "palangreros": [
@@ -146311,6 +147505,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-99",
+      "Artículo 99."
     ]
   ],
   "parguera": [
@@ -146753,6 +147953,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-15",
       "Artículo 15. Fabricación de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "patentados": [
@@ -148001,6 +149219,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-311",
       "Artículo 311. Escrutinio."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-116",
+      "Artículo 116."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "paperia": [
@@ -148355,6 +149609,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-16",
       "Artículo 16. Solicitudes de derechos mineros en zonas d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "paulatino": [
@@ -148453,6 +149713,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-22",
       "Artículo 22. Envasado y etiquetado."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "panas": [
@@ -148985,6 +150251,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "pasaia": [
@@ -149053,6 +150331,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "paulatinos": [
@@ -149281,6 +150565,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-145",
+      "Artículo 145. Medidas provisionales."
     ]
   ],
   "patrona": [
@@ -149431,6 +150727,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho al patrocinio."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromisos generales de transparencia."
     ]
   ],
   "patrocinador": [
@@ -149897,6 +151199,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-82",
       "Artículo 82. Derechos de las personas LGTBI en el ámbit"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-63",
+      "Artículo 63. Deducción por gastos de publicidad derivad"
     ]
   ],
   "pacificas": [
@@ -150359,6 +151667,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "paramagnetica": [
@@ -150447,6 +151767,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-39",
       "Artículo 39. Evaluación de repercusiones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-36",
+      "Artículo 36. Información relativa al Sistema Sanitario."
     ]
   ],
   "pancartas": [
@@ -150515,6 +151841,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-109",
       "Artículo 109. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "paraestatal": [
@@ -150523,6 +151855,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "articulo-ciento-veintiocho",
       "Artículo ciento veintiocho"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-145",
+      "Artículo 145."
     ]
   ],
   "pasivamente": [
@@ -150709,6 +152047,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-37",
       "Artículo 37. Envases reutilizables de bebidas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-16",
+      "Artículo 16. Prestación de servicios concertados."
     ]
   ],
   "paramilitar": [
@@ -151259,6 +152609,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios del monte."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-41",
+      "Artículo 41. El Plan Local de Salud."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "padecerla": [
@@ -152365,6 +153727,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-13",
       "Artículo 13. Prestación de atención especializada."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención integral en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title6",
+      "art-42",
+      "Artículo 42. Investigación en atención paliativa y al f"
     ]
   ],
   "paletizados": [
@@ -152651,6 +154037,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-27",
       "Artículo 27. Patrullas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "paisajismo": [
@@ -154069,6 +155461,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title11",
       "art-152",
       "Artículo 152. Régimen jurídico de la excedencia forzosa"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-30",
+      "Artículo 30. Modificación parcial de la Ley 5/2010, de "
     ]
   ],
   "pantanosos": [
@@ -154603,6 +156001,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
     ]
   ],
   "paliarlo": [
@@ -154809,6 +156213,24 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-120",
       "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-138",
+      "Artículo 138. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-122",
+      "Artículo 122. Objeto."
     ]
   ],
   "pandeo": [
@@ -155307,6 +156729,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de los costes de personal de "
     ]
   ],
   "pancarta": [
@@ -158111,6 +159539,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-87",
       "Artículo 87. Concepto y normas aplicables."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-147",
+      "Artículo 147. Federaciones de cooperativas."
     ]
   ],
   "pacificar": [
@@ -158179,6 +159613,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Secretaría de Estado de Infraestructuras."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-26",
+      "Artículo 26. De la plantilla presupuestaria."
     ]
   ],
   "paje": [
@@ -158229,6 +159669,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-62",
       "Artículo 62. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-358",
+      "Artículo 358."
     ]
   ],
   "pactaron": [
@@ -158839,6 +160285,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title12",
       "art-120",
       "Artículo 120. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "parafarmacia": [
@@ -158847,6 +160299,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-30",
       "Artículo 30. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ],
   "paralizarse": [
@@ -159363,6 +160821,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-53",
       "Artículo 53. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-49",
+      "Artículo 49. Planes de emergencia y seguridad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-52",
+      "Artículo 52. Delimitación de la utilización de los espa"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-115",
+      "Artículo 115. Concepto y clases de servicios portuarios"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-131",
+      "Artículo 131. Infracciones leves."
     ]
   ],
   "patfor": [
@@ -159451,6 +160933,106 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title11",
       "art-287",
       "Artículo 287. Valoración de obras e instalaciones."
+    ]
+  ],
+  "patrimonialidad": [
+    [
+      "BOE-A-2010-11491",
+      "title4",
+      "art-51",
+      "Artículo 51. Presunción de patrimonialidad de bienes y "
+    ]
+  ],
+  "parkinson": [
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ]
+  ],
+  "panoramica": [
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ]
+  ],
+  "panfletos": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "patrulla": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-123",
+      "Artículo 123."
+    ]
+  ],
+  "paternalista": [
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
+    ]
+  ],
+  "parrilla": [
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración de la Radio y Televisión públ"
+    ]
+  ],
+  "paternalistas": [
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-41",
+      "Artículo 41. Publicidad y protecciones específicas."
+    ]
+  ],
+  "pad": [
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a realizar la planificación antici"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-29",
+      "Artículo 29. Información y asesoramiento en decisiones "
+    ]
+  ],
+  "pautando": [
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ]
+  ],
+  "partiese": [
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-358",
+      "Artículo 358."
     ]
   ]
 };

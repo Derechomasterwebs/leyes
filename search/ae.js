@@ -21039,6 +21039,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "aes": [
@@ -21061,6 +21067,20 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ]
+  ],
+  "aeropolis": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ]
 };

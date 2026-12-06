@@ -3669,6 +3669,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
     ]
   ],
   "ajustadas": [
@@ -4037,6 +4043,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización y gestión de los procesos de "
     ]
   ],
   "ajena": [
@@ -11109,6 +11121,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-110",
       "Artículo 110. Deber de colaboración con la inspección d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de participación y acceso de los g"
     ]
   ],
   "ajustandose": [
@@ -15831,6 +15849,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-23",
       "Artículo 23. Reducción por adquisición de la vivienda h"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-45",
+      "Artículo 45. Valoración de los recursos."
     ]
   ],
   "ajustaren": [
@@ -16135,6 +16159,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-17",
       "Artículo 17. Objetivos y características del bachillera"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-14",
+      "Artículo 14. Concepto y determinación de la base imponi"
     ]
   ],
   "ajustarla": [
@@ -16221,6 +16251,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-36",
       "Artículo 36. Declaración de núcleos y zonas a rehabilit"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-28-bis",
+      "Artículo 28 bis. Modificación posterior de los términos"
     ]
   ],
   "ajustandolas": [
@@ -16401,6 +16437,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "ajos": [
@@ -16435,6 +16477,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title1",
       "art-42",
       "Artículo 42. Ejercicio de la representación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "ajonjoli": [

@@ -4173,6 +4173,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-1984-10264",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "joyerias": [
@@ -4195,6 +4201,12 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "title3",
       "art-17",
       "Artículo 17. Operaciones de UAS en categoría «específic"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "jordi": [

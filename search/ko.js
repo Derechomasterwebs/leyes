@@ -134,5 +134,21 @@ window.BOE_SEARCH_SHARDS["ko"] = {
       "art-49",
       "Artículo 49. Comisión Interdepartamental de Juventud de"
     ]
+  ],
+  "kontsumobide": [
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ]
+  ],
+  "komunitateko": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ]
   ]
 };

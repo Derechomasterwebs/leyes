@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-1",
       "Artículo 1. Régimen de la sociedad cooperativa europea."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-118",
+      "Artículo 118. Régimen de las rentas derivadas de la tra"
     ]
   ],
   "scomber": [
@@ -831,6 +837,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
     ]
   ],
   "scu": [
@@ -839,6 +851,22 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ]
+  ],
+  "scoopc": [
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-4",
+      "Artículo 4. Denominación."
+    ]
+  ],
+  "scs": [
+    [
+      "BOE-A-2002-1377",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen presupuestario, económico-financier"
     ]
   ]
 };

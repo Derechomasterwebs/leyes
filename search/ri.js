@@ -535,6 +535,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-16",
       "Artículo 16. Prohibición de vertidos al Mar Menor proce"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "rias": [
@@ -687,6 +717,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-34",
       "Artículo 34. Horario de los establecimientos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "ria": [
@@ -2939,6 +2987,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-116",
       "Artículo 116. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "rigiendose": [
@@ -3547,6 +3601,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-90",
       "Artículo 90. Enajenaciones en los montes de gestión púb"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-40",
+      "Artículo 40. Servidumbre de protección de cauces."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-82",
+      "Artículo 82. Registro Electrónico Único."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de subvención."
     ]
   ],
   "rinones": [
@@ -4909,6 +4993,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title14",
       "art-187",
       "Artículo 187. Perfiles lingüísticos y planes de normali"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-73",
+      "Artículo 73. Uso de tecnologías de inteligencia artific"
     ]
   ],
   "ritmo": [
@@ -5331,6 +5421,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-31",
       "Artículo 31. Procedimiento de aprobación del gasto y pa"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de aprobación del gasto y de"
     ]
   ],
   "rigen": [
@@ -8001,6 +8097,30 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-33",
       "Artículo 33. Fomento de previsiones de índole social en"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-73",
+      "Artículo 73. Obligaciones contables. Facultades de la A"
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-23",
+      "Artículo 23. Recursos económicos."
     ]
   ],
   "riego": [
@@ -8941,6 +9061,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title10",
       "art-147",
       "Artículo 147. Equipo directivo."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "rija": [
@@ -10535,6 +10661,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-57",
       "Artículo 57. Promoción de especialidades farmacéuticas."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title8",
+      "art-93",
+      "Artículo 93. La investigación en el Sistema Autonómico "
     ]
   ],
   "riqueza": [
@@ -11305,6 +11437,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-87",
+      "Artículo 87. De las aportaciones de los municipios inte"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-23",
+      "Artículo 23. Orden de preferencia de usos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes Hidrológicos de Demarcación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-47",
+      "Artículo 47. Contratos de cesión de derechos al uso pri"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "riadas": [
@@ -11629,6 +11803,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title4",
       "art-116",
       "Artículo 116. Resolución del procedimiento y contenido "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-sexies",
+      "Artículo 57 sexies. Autorización de vertido."
     ]
   ],
   "riberas": [
@@ -11799,6 +11979,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios generales para la ordenación pai"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
     ]
   ],
   "rio": [
@@ -12689,6 +12887,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-10",
       "Artículo 10. El patrimonio hidráulico y el agua."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "riberenos": [
@@ -13693,6 +13897,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-125",
+      "Artículo 125. Transmisión de viviendas."
     ]
   ],
   "ritmos": [
@@ -13931,6 +14153,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-130",
+      "Artículo 130. Entidades parcialmente exentas."
     ]
   ],
   "rinv": [
@@ -17243,6 +17471,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-9",
       "Artículo 9. Condicionamientos técnicos de la licencia."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "riojano": [
@@ -18081,6 +18315,14 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-17",
       "Artículo 17. Reconocimiento de la condición de perro de"
+    ]
+  ],
+  "riparia": [
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ]
 };

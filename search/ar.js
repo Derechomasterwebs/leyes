@@ -313,6 +313,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-34",
+      "Artículo 34. La expresión de la voluntad con carácter p"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del enfermo afectado por un proce"
     ]
   ],
   "artificiales": [
@@ -1517,6 +1535,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-97",
       "Artículo 97. Facultades y funciones de inspección."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115-bis",
+      "Artículo 115 bis. Embarcaciones, vehículos y objetos ab"
     ]
   ],
   "arsenales": [
@@ -7635,6 +7659,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-119",
       "Artículo 119. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "arqueo": [
@@ -8291,6 +8345,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-140",
+      "Artículo 140."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-6",
+      "Artículo 6. Extinción de las Empresas Públicas Hospital"
     ]
   ],
   "armador": [
@@ -9759,6 +9825,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-126",
       "Artículo 126. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-100",
+      "Artículo 100. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-129",
+      "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
     ]
   ],
   "armas": [
@@ -12437,6 +12521,54 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-113",
       "Artículo 113. Entes proveedores de material forestal de"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-94",
+      "Artículo 94. La investigación en salud pública."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-65",
+      "Artículo 65. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title5",
+      "art-71",
+      "Artículo 71. Garantía de participación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title7",
+      "art-85",
+      "Artículo 85. Formación en servicios sociales."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title7",
+      "art-86",
+      "Artículo 86. Investigación e innovación en servicios so"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-4",
+      "Artículo 4. Dirección y planificación de la actividad."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-14",
+      "Artículo 14. Atención a las urgencias y emergencias san"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-31",
+      "Artículo 31. Justificación de las subvenciones públicas"
     ]
   ],
   "articula": [
@@ -12793,6 +12925,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-59",
       "Artículo 59. Obligaciones de la Administración regional"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-49",
+      "Artículo 49. Principio orientador de la Administración "
     ]
   ],
   "articule": [
@@ -14427,6 +14565,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 8/2005, de "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-170",
+      "Artículo 170."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "area": [
@@ -16895,6 +17051,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-44",
       "Artículo 44. Planes cinegéticos de las reservas regiona"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-20",
+      "Artículo 20. Elaboración de la planificación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-15",
+      "Artículo 15. Programas de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-20",
+      "Artículo 20. Patrimonio audiovisual de Andalucía."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title3",
+      "art-59",
+      "Artículo 59."
     ]
   ],
   "arbitral": [
@@ -24977,6 +25157,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-46",
       "Artículo 46. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-13",
+      "Artículo 13. Oferta de empleo público para 2026 y otros"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-22",
+      "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title6",
+      "art-20",
+      "Artículo 20. Patrimonio."
     ]
   ],
   "aras": [
@@ -28393,6 +28591,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-6",
       "Artículo 6. Ámbitos materiales de competencias de los c"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-90",
+      "Artículo 90. Modificación de la Ley 7/1998, de 5 de jun"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "arquitectonico": [
@@ -32621,6 +32837,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "archiveros": [
@@ -34781,6 +35015,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-81",
       "Artículo 81. Inspección en materia turística."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-67",
+      "Artículo 67. Autorización y registro de centros, servic"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title5",
+      "art-24",
+      "Artículo 24. Fondo de solidaridad."
     ]
   ],
   "armonizadas": [
@@ -35973,6 +36219,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-68-bis",
       "Artículo 68 bis. Adecuación de las masas arboladas y de"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-28",
+      "Artículo 28. Licencia de caza."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-141",
+      "Artículo 141. Convenios intercooperativos."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "armonizada": [
@@ -38211,6 +38481,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-75",
       "Artículo 75. Reconocimiento voluntario de la responsabi"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-116",
+      "Artículo 116. Revisión de oficio."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-126",
+      "Artículo 126."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-16",
+      "Artículo 16. Actos administrativos de la entidad públic"
     ]
   ],
   "armamento": [
@@ -38849,6 +39137,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen estatutario de la segunda activida"
     ]
   ],
   "aritmetico": [
@@ -39103,6 +39409,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-134",
       "Artículo 134. Pagos indebidos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-127",
+      "Artículo 127."
     ]
   ],
   "arbitraran": [
@@ -39465,6 +39777,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-12",
+      "Artículo 12. Extinción de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-15",
+      "Artículo 15. Financiación."
     ]
   ],
   "arquitectura": [
@@ -41787,6 +42111,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33-bis",
       "Artículo 33 bis. Régimen de concierto social."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "arte": [
@@ -42985,6 +43315,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-52",
       "Artículo 52. Derecho a la educación y garantías para la"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
     ]
   ],
   "arruina": [
@@ -43499,6 +43835,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-18",
       "Artículo 18. Evaluación del bachillerato."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-75",
+      "Artículo 75. División y unificación de las concesiones."
     ]
   ],
   "arriendo": [
@@ -45359,6 +45701,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-79",
       "Artículo 79. Titulares de las direcciones y coordinacio"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-30",
+      "Artículo 30. Los técnicos de auditoría."
     ]
   ],
   "arrendamientos": [
@@ -46823,6 +47171,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-19-ter",
       "Artículo 19 ter. Bonificación autonómica por escrituras"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "arquitectonicas": [
@@ -47539,6 +47899,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-12",
       "Artículo 12. Licencias excepcionales."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-25",
+      "Artículo 25. Clases de prestaciones."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title4",
+      "art-69",
+      "Artículo 69. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title6",
+      "art-81",
+      "Artículo 81. Gestión de la calidad."
     ]
   ],
   "arrendada": [
@@ -48063,6 +48441,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4-quater",
       "Artículo 4 quater. Deducciones para el arrendador de bi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "argumento": [
@@ -50939,6 +51323,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4-quater",
       "Artículo 4 quater. Deducciones para el arrendador de bi"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-9",
+      "Artículo 9. Concepto de elementos patrimoniales afectos"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "arquitectonicamente": [
@@ -51399,6 +51795,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "arancelarios": [
@@ -52015,6 +52417,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Conceptos y definiciones generales."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "armonia": [
@@ -52635,6 +53043,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-16",
+      "Artículo 16. Funciones propias."
     ]
   ],
   "arco": [
@@ -53099,6 +53513,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-35",
       "Artículo 35. Responsabilidad por la comisión de infracc"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-69",
+      "Artículo 69. Definición de la historia clínica."
     ]
   ],
   "archivarse": [
@@ -53245,6 +53665,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-129",
       "Artículo 129. Archivo documental."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-75",
+      "Artículo 75. Solicitudes."
     ]
   ],
   "armado": [
@@ -54057,6 +54483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-24",
       "Artículo 24. Armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
     ]
   ],
   "archivado": [
@@ -54299,6 +54731,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-102",
       "Artículo 102. Caducidad."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-123",
+      "Artículo 123."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
     ]
   ],
   "arbitrariedad": [
@@ -54415,6 +54859,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-64",
       "Artículo 64. Principios generales."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-29",
+      "Artículo 29. Límites al derecho de acceso a la informac"
     ]
   ],
   "armonizandolas": [
@@ -54881,6 +55331,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Normas de protección del ámbito marino del "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
     ]
   ],
   "artesanas": [
@@ -54973,6 +55429,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-51",
+      "Artículo 51. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title2",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "archipielagos": [
@@ -56539,6 +57019,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-33",
       "Artículo 33. Concurrencia de declaraciones demaniales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos fundamentales."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-6",
+      "Artículo 6. El Plan de Carreteras de Cantabria."
     ]
   ],
   "aragones": [
@@ -58435,6 +58927,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-569-5",
       "Artículo 569-5. Constitución."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title1",
+      "art-5",
+      "Artículo 5. Requisitos para el ejercicio de actividad."
     ]
   ],
   "armonizado": [
@@ -59119,6 +59617,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
     ]
   ],
   "arroje": [
@@ -59711,6 +60221,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "arrastren": [
@@ -60267,6 +60783,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "arborea": [
@@ -62135,6 +62663,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title13",
       "art-133",
       "Artículo 133. Obligación de reparar."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "armonizara": [
@@ -62167,6 +62701,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-38",
+      "Artículo 38. Las relaciones de cooperación con la Admin"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-94",
+      "Artículo 94. La investigación en salud pública."
     ]
   ],
   "armonizando": [
@@ -62879,6 +63425,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-63",
+      "Artículo 63. Negocios jurídicos sobre licencias de comu"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 20/1998, de"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "arena": [
@@ -64979,6 +65549,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-170",
       "Artículo 170. Arrendamiento."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "artificiosos": [
@@ -65577,6 +66153,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-44",
       "Artículo 44. Autorizaciones para instalaciones de gesti"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-65",
+      "Artículo 65. Procedimiento."
     ]
   ],
   "argumentar": [
@@ -66965,6 +67547,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-9",
       "Artículo 9. Concepto."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas cautelares por la comisión de las "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "arrojan": [
@@ -67621,6 +68215,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-426-30",
       "Artículo 426-30. Ejercicio de acciones y eficacia de se"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title4",
+      "art-158",
+      "Artículo 158. Conciliación, mediación y arbitraje."
     ]
   ],
   "aridas": [
@@ -67925,6 +68525,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-18",
       "Artículo 18. Recursos económicos para ejecutar sus func"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen patrimonial y recursos."
     ]
   ],
   "aristas": [
@@ -68155,6 +68761,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-31",
       "Artículo 31."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "arista": [
@@ -68433,6 +69045,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
     ]
   ],
   "armonizados": [
@@ -69045,6 +69669,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title2",
+      "art-2-2",
+      "Artículo 2. Principios generales de actuación."
     ]
   ],
   "archivandose": [
@@ -69191,6 +69821,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-54",
       "Artículo 54. Subsanación de la solicitud."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-8",
+      "Artículo 8. Inscripción en el Registro."
     ]
   ],
   "arranques": [
@@ -69275,6 +69911,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-68",
       "Artículo 68. Normas de aplicación directa."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-45",
+      "Artículo 45. El Servicio Andaluz de Salud y demás entid"
     ]
   ],
   "arquitecta": [
@@ -70559,6 +71201,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-87",
       "Artículo 87. Concepto y objeto."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-40",
+      "Artículo 40. La autonomía local en salud pública."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-12",
+      "Artículo 12. Funciones relacionadas con el asesoramient"
     ]
   ],
   "articuladas": [
@@ -71571,6 +72231,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-99",
       "Artículo 99. Caducidad."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-61",
+      "Artículo 61. Requisitos de la solicitud."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-69",
+      "Artículo 69. Requisitos de la solicitud."
     ]
   ],
   "artis": [
@@ -71597,6 +72281,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title8",
       "art-45",
       "Artículo 45. Competencias y funciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
     ]
   ],
   "articulados": [
@@ -72407,6 +73115,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "arrendar": [
@@ -72703,6 +73417,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-111",
       "Artículo 111. Revocación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-138",
+      "Artículo 138. Objeto."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-34",
+      "Artículo 34. Patrimonio de los organismos autónomos."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title1",
+      "art-7",
+      "Artículo 7. Régimen patrimonial."
     ]
   ],
   "arrendando": [
@@ -72869,6 +73601,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-29",
       "Artículo 29. Mantenimiento y conservación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "arada": [
@@ -73755,6 +74493,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-102",
       "Artículo 102. Responsabilidad."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
     ]
   ],
   "arrastreros": [
@@ -74755,6 +75505,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-59",
       "Artículo 59. Obligaciones de la Administración regional"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-19",
+      "Artículo 19. Contratos de arrendamiento financiero."
     ]
   ],
   "archivistas": [
@@ -75357,6 +76113,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-4",
       "Artículo 4. Denominación y naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza y denominación de los Cuerpos d"
     ]
   ],
   "armazon": [
@@ -75711,6 +76473,192 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-56",
       "Artículo 56. Derecho de acceso."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley foral."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-9",
+      "Artículo 9. Difusión del Patrimonio Documental de Navar"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-13",
+      "Artículo 13. Responsabilidad de los titulares de Patrim"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-22",
+      "Artículo 22. Delimitación y finalidades del Sistema Arc"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-23",
+      "Artículo 23. Estructura del Sistema Archivístico de Nav"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamento competente en materia de arch"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejo Navarro de la Cultura y las Artes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-26",
+      "Artículo 26. Comisión de Evaluación Documental."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-29",
+      "Artículo 29. Requisitos profesionales."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-30",
+      "Artículo 30. Plan de gestión de riesgos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-31",
+      "Artículo 31. Externalización del servicio de archivo."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-35",
+      "Artículo 35. El ciclo de vida del documento y sus fases"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-38",
+      "Artículo 38. Sistema de archivo y procesos e instrument"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-47",
+      "Artículo 47. Vinculación al Sistema Archivístico de Nav"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-48",
+      "Artículo 48. Municipios de más de 15.000 habitantes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-56",
+      "Artículo 56. Sistema de archivo de la Universidad Públi"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-59",
+      "Artículo 59. Archivos de titularidad privada integrados"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-65",
+      "Artículo 65. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-74",
+      "Artículo 74. Transferencia de documentos en papel."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-78",
+      "Artículo 78. Sistema integral de gestión del conocimien"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-82",
+      "Artículo 82. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-84",
+      "Artículo 84. Documentos depositados en archivos público"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-85",
+      "Artículo 85. Documentos en poder de personas privadas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-86",
+      "Artículo 86. Inspección y auditoría."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-87",
+      "Artículo 87. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-88",
+      "Artículo 88. Obligación de colaboración."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones leves."
     ]
   ],
   "arrecife": [
@@ -76997,6 +77945,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Actividades excluidas."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "arreglistas": [
@@ -77037,6 +77997,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-1",
+      "Artículo 1. Composición y forma de elección."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "arenys": [
@@ -77179,6 +78151,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-78",
       "Artículo 78. Régimen del derecho a la protección del pe"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "argumental": [
@@ -77457,6 +78435,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-55",
+      "Artículo 55. Tarifas."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "arredramiento": [
@@ -77785,6 +78781,36 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-47",
+      "Artículo 47. Infracciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "articulo102": [
@@ -78577,6 +79603,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-31-bis",
       "Artículo 31 bis. El Arxiu de la Generalitat."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-24",
+      "Artículo 24. Departamento competente en materia de arch"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-42",
+      "Artículo 42. Dirección del sistema de archivo de la Adm"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-45",
+      "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-48",
+      "Artículo 48. Municipios de más de 15.000 habitantes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-66",
+      "Artículo 66. Aplicación de la gestión documental."
     ]
   ],
   "archivistica": [
@@ -78729,6 +79797,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones del cuerpo facultativo técnico y"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-5",
+      "Artículo 5. Defensa y puesta en valor."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-62",
+      "Artículo 62. Estructura organizativa de la gobernanza d"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-65",
+      "Artículo 65. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "archivisticos": [
@@ -78845,6 +79949,48 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-9",
       "Artículo 9. El órgano directivo del Sistema archivístic"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-22",
+      "Artículo 22. Delimitación y finalidades del Sistema Arc"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-23",
+      "Artículo 23. Estructura del Sistema Archivístico de Nav"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-40",
+      "Artículo 40. Definición del sistema de archivo de la Ad"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-41",
+      "Artículo 41. Estructura del sistema de archivo de la Ad"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-45",
+      "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-59",
+      "Artículo 59. Archivos de titularidad privada integrados"
     ]
   ],
   "arias": [
@@ -79761,6 +80907,42 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-43",
+      "Artículo 43. Derecho a la protección de la salud de las"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-74",
+      "Artículo 74. Retirada y rescate de armas."
     ]
   ],
   "artificieros": [
@@ -81841,6 +83023,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-17",
       "Artículo 17. Acuerdo de declaración."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
     ]
   ],
   "armonizaciones": [
@@ -82295,6 +83483,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "arcenes": [
@@ -82447,6 +83641,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-28",
+      "Artículo 28. Infracciones."
     ]
   ],
   "arrimado": [
@@ -84103,6 +85309,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-36",
       "Artículo 36. Entidades locales obligadas a tener servic"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-48",
+      "Artículo 48. Municipios de más de 15.000 habitantes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras entidades locales."
     ]
   ],
   "arriesgados": [
@@ -84119,6 +85337,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-150",
+      "Artículo 150."
     ]
   ],
   "arrojadizos": [
@@ -84177,6 +85401,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-3",
       "Artículo 3. Ámbito personal y territorial y sede."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ars": [
@@ -84861,6 +86091,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "aromatizado": [
@@ -85621,6 +86875,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "arrak": [
@@ -86213,6 +87473,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ariscal": [
@@ -86261,6 +87527,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "artenara": [
@@ -86431,6 +87703,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title9",
       "art-330",
       "Artículo 330. Actuaciones sujetas a licencia."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63",
+      "Artículo 63. Planes especiales de actuación en situacio"
     ]
   ],
   "arecaceae": [
@@ -86509,6 +87787,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-53",
       "Artículo 53. Prestación personal y de transporte. Norma"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "armonizandolo": [
@@ -86587,6 +87871,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "articularlas": [
@@ -86765,6 +88055,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "arvense": [
@@ -86817,6 +88113,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title11",
       "art-138",
       "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de impugnación."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "arip": [
@@ -87081,6 +88401,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-24",
       "Artículo 24. Dotación de personal."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-48",
+      "Artículo 48. Municipios de más de 15.000 habitantes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras entidades locales."
     ]
   ],
   "armonizable": [
@@ -87139,6 +88471,170 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-22",
       "Artículo 22. Circunstancias para la declaración de zona"
+    ]
+  ],
+  "arterias": [
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias de los municipios."
+    ]
+  ],
+  "artekaria": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ]
+  ],
+  "arcentales": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arana": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arceniega": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arama": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "aramaio": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arratia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arantzazu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arminon": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arteaga": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arrankudiaga": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "areatza": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arbatzegi": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "arrazua": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "aracaldo": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "artesanado": [
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "aralar": [
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "articulo131": [
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-132",
+      "Artículo 132. Determinación de la base imponible."
     ]
   ]
 };

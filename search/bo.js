@@ -1859,6 +1859,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "bonificaciones": [
@@ -5113,6 +5125,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-94",
       "Artículo 94. La provisión de puestos de trabajo del per"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-70",
+      "Artículo 70. Información pública e informes."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-97",
+      "Artículo 97. De las potestades de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-98",
+      "Artículo 98. De las potestades de la Comunidad Autónoma"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-108",
+      "Artículo 108. Procedimiento de cambio de nombre y de ca"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas cautelares por la comisión de las "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "bolsa": [
@@ -9555,6 +9603,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-69",
       "Artículo 69. Control poblacional de especies cinegética"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
     ]
   ],
   "botanica": [
@@ -10145,6 +10199,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas económicas."
     ]
   ],
   "borradores": [
@@ -10339,6 +10399,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Asistencia jurídica externa."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-8",
+      "Artículo 8. Sometimiento al principio de legalidad, val"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de inadmisión de la solicitud de ac"
     ]
   ],
   "borrara": [
@@ -10991,6 +11063,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-69",
       "Artículo 69. Estructura y organización."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación de la fiscalización."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
     ]
   ],
   "bonificara": [
@@ -11077,6 +11161,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-26",
       "Artículo 26. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title5",
+      "art-34",
+      "Artículo 34. Prohibición para obtener ayudas públicas p"
     ]
   ],
   "bombeo": [
@@ -11601,6 +11691,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-88",
       "Artículo 88. Obras clasificadas de interés general."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "bonald": [
@@ -12101,6 +12203,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-53-ter",
       "Artículo 53 ter. Cuota líquida."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-76",
+      "Artículo 76. Reconocimiento de responsabilidad o pago v"
     ]
   ],
   "bombones": [
@@ -12425,6 +12533,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title11",
       "art-120",
       "Artículo 120. Medidas de fomento."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-93",
+      "Artículo 93. Régimen de tributación."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "bomberos": [
@@ -13773,6 +13893,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "bombas": [
@@ -14207,6 +14333,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-42",
       "Artículo 42. Sustitución de instalaciones y aparatos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "boquillas": [
@@ -14367,6 +14499,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-66",
       "Artículo 66. Créditos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-93",
+      "Artículo 93. Régimen de tributación."
     ]
   ],
   "boca": [
@@ -14579,6 +14717,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-23",
+      "Artículo 23. Orden de preferencia de usos."
     ]
   ],
   "bombeos": [
@@ -16115,6 +16259,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title12",
       "art-112",
       "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso de los bienes demaniales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones."
     ]
   ],
   "boya": [
@@ -16583,6 +16739,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "bonifica": [
@@ -16663,6 +16825,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-421",
       "Artículo 421. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-93",
+      "Artículo 93. Régimen de tributación."
     ]
   ],
   "bonificado": [
@@ -18019,6 +18187,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "bordillos": [
@@ -19033,6 +19207,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-25",
       "Artículo 25. Cancelación parcial de imágenes y sonidos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-71",
+      "Artículo 71. Eliminación de los documentos electrónicos"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "bovinas": [
@@ -19443,6 +19629,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-19",
       "Artículo 19. Programa de Protección Radiológica."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-79",
+      "Artículo 79. Concursos."
     ]
   ],
   "boat": [
@@ -20991,6 +21183,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-230",
       "Artículo 230. Abandono de buques, embarcaciones, vehícu"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "bocanas": [
@@ -21235,6 +21433,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Aplicación obligatoria del programa de act"
+    ]
+  ],
+  "boligrafos": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ]
+  ],
+  "bozketa": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ]
+  ],
+  "botoa": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ]
 };

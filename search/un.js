@@ -2309,6 +2309,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-39",
       "Artículo 39. Régimen jurídico aplicable al personal dir"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-89",
+      "Artículo 89. Revocación de las autorizaciones y concesi"
     ]
   ],
   "uniformes": [
@@ -2869,6 +2875,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
     ]
   ],
   "unicamente": [
@@ -5533,6 +5545,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-52",
       "Artículo 52. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios generales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-20",
+      "Artículo 20. El acceso a la información."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-56",
+      "Artículo 56. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-59",
+      "Artículo 59. Procedimiento para la evaluación del impac"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-75",
+      "Artículo 75. División y unificación de las concesiones."
     ]
   ],
   "universal": [
@@ -15481,6 +15529,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-92",
       "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-24",
+      "Artículo 24. Requisitos para la determinación o modific"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-133",
+      "Artículo 133. Período de prueba para la admisión de nue"
     ]
   ],
   "unilaterales": [
@@ -18221,6 +18281,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-60",
+      "Artículo 60. Disolución, liquidación y extinción."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-78",
+      "Artículo 78. Concepto y régimen jurídico."
     ]
   ],
   "unanimidad": [
@@ -18823,6 +18895,54 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title9",
       "art-201",
       "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-61",
+      "Artículo 61. Organización y adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-116",
+      "Artículo 116. Disolución, liquidación y extinción simul"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-11",
+      "Artículo 11. Funcionamiento y régimen de acuerdos del C"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-81",
+      "Artículo 81."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-48",
+      "Artículo 48. Derecho a voto."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-22",
+      "Artículo 22. Convocatoria."
     ]
   ],
   "unidas": [
@@ -21013,6 +21133,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. De los servicios sociales comunitarios bás"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title3",
+      "art-27",
+      "Artículo 27. Principios informadores de los servicios l"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-51",
+      "Artículo 51. Contribución de las personas usuarias en l"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Convenios singulares de vinculación."
     ]
   ],
   "unificacion": [
@@ -21645,6 +21807,36 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-33",
       "Artículo 33. Actividad inspectora y de control."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-3",
+      "Artículo 3. La coordinación."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-55",
+      "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-4",
+      "Artículo 4. Deber general de promoción de la simplifica"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-26",
+      "Artículo 26. Unificación de solicitudes con devengo de "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-75",
+      "Artículo 75. División y unificación de las concesiones."
     ]
   ],
   "unitario": [
@@ -25059,6 +25251,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-48",
       "Artículo 48. Promoción de iniciativas de gestión en com"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-53",
+      "Artículo 53. Exigibilidad de la deuda."
     ]
   ],
   "unido": [
@@ -25679,6 +25877,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-22",
       "Artículo 22. Enajenación, cesión y permuta."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-73",
+      "Artículo 73. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-65",
+      "Artículo 65. Prórroga de las autorizaciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-67",
+      "Artículo 67. Plazo de las concesiones."
     ]
   ],
   "unipersonales": [
@@ -28129,6 +28351,66 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-13",
       "Artículo 13. Presupuesto base de licitación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas-marco."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen estatutario de la segunda activida"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title6",
+      "art-71",
+      "Artículo 71. Condición de autoridad, uniformidad, acred"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-22",
+      "Artículo 22. Delimitación y finalidades del Sistema Arc"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-21",
+      "Artículo 21. Carrera profesional."
     ]
   ],
   "univoca": [
@@ -28577,6 +28859,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-139",
+      "Artículo 139."
     ]
   ],
   "unifamiliares": [
@@ -29363,6 +29651,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title11",
       "art-269-undecies",
       "Artículo 269 undecies. Infracciones y sanciones de las "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-septies",
+      "Artículo 112 septies. Ejecución subsidiaria por infracc"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-octies",
+      "Artículo 112 octies. Multas coercitivas por infraccione"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-undecies",
+      "Artículo 112 undecies. Daños irreparables por infraccio"
     ]
   ],
   "unvicies": [
@@ -30083,6 +30389,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-196",
       "Artículo 196. Registro Unificado de Maltrato Infantil."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
     ]
   ],
   "unit": [
@@ -33771,6 +34083,42 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-55",
       "Artículo 55. Los análisis de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-1",
+      "Artículo 1. Denominación y objetivo."
     ]
   ],
   "unira": [
@@ -36047,6 +36395,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Reconocimiento extrajudicial de créditos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-34",
+      "Artículo 34. Director gerente."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-12",
+      "Artículo 12. Presidencia de la entidad."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-60",
+      "Artículo 60. Órganos de gobierno."
     ]
   ],
   "unifican": [
@@ -36189,6 +36561,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-16",
       "Artículo 16. Reglamento de Organización y Funcionamient"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-31",
+      "Artículo 31. Justificación de las subvenciones públicas"
     ]
   ],
   "unificadora": [
@@ -36797,6 +37175,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-49-bis",
       "Artículo 49 bis. Funciones de las estructuras para la p"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title7",
+      "art-42",
+      "Artículo 42. Información al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-119",
+      "Artículo 119. Régimen de acceso a la prestación de los "
     ]
   ],
   "unifilar": [
@@ -37067,6 +37457,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-158",
       "Artículo 158. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "unicliente": [
@@ -37763,6 +38159,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "uniclientes": [
@@ -38571,6 +38973,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
     ]
   ],
   "unieran": [
@@ -38603,6 +39023,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los consejos insulares."
+    ]
+  ],
+  "uniformada": [
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ]
+  ],
+  "uneen": [
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-34",
+      "Artículo 34. Acreditación y Registro de entidades colab"
     ]
   ]
 };

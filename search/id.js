@@ -14269,6 +14269,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title11",
       "art-269-2",
       "Artículo 269 nonies. Registro."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "ideas": [
@@ -14709,6 +14721,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title13",
       "art-178",
       "Artículo 178. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-100",
+      "Artículo 100. La innovación social en la salud pública."
     ]
   ],
   "identificarse": [
@@ -18173,6 +18191,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-47",
       "Artículo 47. Otros incentivos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-54",
+      "Artículo 54. Masas de agua subterránea en riesgo de no "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-37",
+      "Artículo 37. El archivo de documentos en papel."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-43",
+      "Artículo 43. Los archivos en las unidades administrativ"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-16",
+      "Artículo 16. Sanciones."
     ]
   ],
   "identificativa": [
@@ -18805,6 +18847,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-159",
       "Artículo 159. Derechos y deberes de las personas acoged"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-69",
+      "Artículo 69. Facultades de la Inspección."
     ]
   ],
   "idoneo": [
@@ -19617,6 +19665,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones de los servicios sociales comuni"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-25",
+      "Artículo 25. Aportación de documentación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-60",
+      "Artículo 60. Disolución, liquidación y extinción."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-21",
+      "Artículo 21. Derecho a la información sobre la interven"
     ]
   ],
   "ideologicas": [
@@ -21099,6 +21165,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-164",
       "Artículo 164. Supuestos en que es procedente el acogimi"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-12",
+      "Artículo 12. Colaboración de la sindicatura con los órg"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas de fomento de la participación."
     ]
   ],
   "identifique": [
@@ -22465,6 +22561,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-90",
+      "Artículo 90. Transparencia."
     ]
   ],
   "idiomas": [
@@ -23501,6 +23603,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas de promoción, prevención y sensibil"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "identidades": [
@@ -23725,6 +23845,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y líneas de actuación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "identificadores": [
@@ -24135,6 +24261,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-32",
       "Artículo 32. Ejercicio de la función inspectora."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-91",
+      "Artículo 91. Proyecto de fusión"
     ]
   ],
   "identificador": [
@@ -24701,6 +24833,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-11",
       "Artículo 11. Deberes de las entidades."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-58",
+      "Artículo 58. Repoblación cinegética."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-59",
+      "Artículo 59. Suelta de especies cinegéticas."
     ]
   ],
   "identificables": [
@@ -27909,6 +28053,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-6",
       "Artículo 6. Limitación de la actividad agrícola en terr"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-39",
+      "Artículo 39. Definición, naturaleza y caracteres."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al alivio del dolor y del sufrimie"
     ]
   ],
   "ideales": [
@@ -28375,6 +28531,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-15",
       "Artículo 15. El Catálogo de Servicios del Sistema Vasco"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-39",
+      "Artículo 39. Normas de conservación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-64",
+      "Artículo 64. Ciclo de vida de los activos de informació"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-355",
+      "Artículo 355. Denominación y sedes de los servicios."
     ]
   ],
   "identification": [
@@ -28765,6 +28939,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-219",
       "Artículo 219. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios rectores."
     ]
   ],
   "ideologia": [
@@ -29163,6 +29343,24 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección de datos personales en las soli"
     ]
   ],
   "identificarlas": [
@@ -29617,6 +29815,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-100",
       "Artículo 100. Clasificación de los centros educativos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "idem": [
@@ -30257,6 +30467,14 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-47",
       "Artículo 47. Medios de comunicación."
+    ]
+  ],
+  "idiazabal": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

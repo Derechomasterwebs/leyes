@@ -1065,6 +1065,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title6",
       "art-59-quater",
       "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-32",
+      "Artículo 32. Fijación de la cuantía."
     ]
   ],
   "ipeem": [

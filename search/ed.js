@@ -2585,6 +2585,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-38",
       "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-70",
+      "Artículo 70. Información pública e informes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96",
+      "Artículo 96."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-115",
+      "Artículo 115."
     ]
   ],
   "edicto": [
@@ -9241,6 +9271,48 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-29",
       "Artículo 29. Publicidad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-45",
+      "Artículo 45. Jubilación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-53",
+      "Artículo 53. Segunda actividad."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-20",
+      "Artículo 20. El acceso a la información."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "edificio": [
@@ -10421,6 +10493,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title9",
       "art-201",
       "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-1984-3139",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "edificar": [
@@ -13443,6 +13521,30 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-13",
       "Artículo 13. El derecho a crear canales de comunicación"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-16",
+      "Artículo 16. Registro de personas prestadoras de servic"
     ]
   ],
   "editor": [
@@ -16405,6 +16507,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-38",
       "Artículo 38. Materiales curriculares."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
     ]
   ],
   "editara": [
@@ -17845,6 +17953,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-82",
       "Artículo 82. Patrimonio Audiovisual de Navarra."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title7",
+      "art-42",
+      "Artículo 42. Información al Parlamento de Andalucía."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "educador": [
@@ -18179,6 +18299,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title5",
+      "art-72",
+      "Artículo 72. Consejo Asesor de Servicios Sociales."
     ]
   ],
   "ede": [
@@ -19359,6 +19485,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-125",
       "Artículo 125. Cuotas de reinversión en montes vecinales"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 8/2005, de "
     ]
   ],
   "edifica": [
@@ -19699,6 +19831,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title11",
       "art-279",
       "Artículo 279. Legalización de actuaciones con disconfor"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-10",
+      "Artículo 10. Modificación parcial de la Ley 8/2005, de "
     ]
   ],
   "edifico": [
@@ -19907,6 +20045,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-septies",
+      "Artículo 132 septies. Últimas disposiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-121",
+      "Artículo 121. Objeto."
     ]
   ],
   "edu": [
@@ -21701,6 +21851,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-90",
       "Artículo 90. Especificidades aplicables al desarrollo d"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
     ]
   ],
   "edificara": [

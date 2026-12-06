@@ -6121,6 +6121,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-50",
       "Artículo 50. Protección del medio ambiente en relación "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-20",
+      "Artículo 20. Patrimonio audiovisual de Andalucía."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "gravemente": [
@@ -11745,6 +11763,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-66",
       "Artículo 66. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "grafica": [
@@ -12951,6 +12975,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "grabacion": [
@@ -19007,6 +19037,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-62",
       "Artículo 62. Desarrollo reglamentario del régimen de in"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-126",
+      "Artículo 126. Reglamento de explotación y policía."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-68",
+      "Artículo 68. Desarrollo reglamentario del régimen de in"
     ]
   ],
   "gravedad": [
@@ -20669,6 +20711,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-47",
       "Artículo 47. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-182",
+      "Artículo 182. Infracciones."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-38",
+      "Artículo 38. Proporcionalidad."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-16",
+      "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "grandes": [
@@ -21903,6 +21969,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-227",
       "Artículo 227. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
     ]
   ],
   "gravamen": [
@@ -22993,6 +23065,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
     ]
   ],
   "gracias": [
@@ -24819,6 +24897,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-73",
+      "Artículo 73. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title1",
+      "art-1",
+      "Artículo 1. Naturaleza del impuesto."
     ]
   ],
   "gratuitas": [
@@ -25679,6 +25769,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-10",
+      "Artículo 10. Principios rectores de la publicidad activ"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-136",
+      "Artículo 136."
     ]
   ],
   "graficos": [
@@ -26643,6 +26745,48 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-59",
+      "Artículo 59. Emisión de certificados médicos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-88",
+      "Artículo 88. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-130",
+      "Artículo 130. Entidades parcialmente exentas."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos relacionados con la educación par"
     ]
   ],
   "gramos": [
@@ -27167,6 +27311,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "gratuitamente": [
@@ -29791,6 +29941,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-17",
       "Artículo 17. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-47",
+      "Artículo 47. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "grano": [
@@ -30689,6 +30851,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-118",
       "Artículo 118. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-89-bis",
+      "Artículo 89 bis. Rectificación de las cuotas impositiva"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-56",
+      "Artículo 56. Deducción para evitar la doble imposición "
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-12",
+      "Artículo 12. Devolución."
     ]
   ],
   "gravado": [
@@ -31015,6 +31195,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-33",
       "Artículo 33. Impuesto sobre viviendas vacías."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-45",
+      "Artículo 45. Valoración de los recursos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-119",
+      "Artículo 119. Pérdidas de los establecimientos permanen"
     ]
   ],
   "graven": [
@@ -33001,6 +33199,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-24",
       "Artículo 24. Tramitación de los expedientes de modifica"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "grabada": [
@@ -33207,6 +33411,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "graduara": [
@@ -33689,6 +33905,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-34",
       "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
     ]
   ],
   "grabado": [
@@ -34011,6 +34233,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-218",
       "Artículo 218. Actividades que impiden o perturban el us"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-66",
+      "Artículo 66. Sanciones por infracciones graves."
     ]
   ],
   "gravar": [
@@ -34541,6 +34769,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-134",
       "Artículo 134. Capacidad de las entidades locales en rel"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "gravimetrica": [
@@ -34701,6 +34935,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-115",
       "Artículo 115."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title5",
+      "art-49",
+      "Artículo 49. Periodo impositivo."
     ]
   ],
   "grandezas": [
@@ -35145,6 +35385,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title12",
       "art-205",
       "Artículo 205. Fondos de colaboración económica con las "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "granjas": [
@@ -35597,6 +35843,54 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title11",
       "art-91",
       "Artículo 91. Sanciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-57",
+      "Artículo 57. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-58",
+      "Artículo 58. Repoblación cinegética."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-59",
+      "Artículo 59. Suelta de especies cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-60",
+      "Artículo 60. De la caza intensiva."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-61",
+      "Artículo 61. Transporte de la caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-62",
+      "Artículo 62. Comercialización de la caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "gravan": [
@@ -36913,6 +37207,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-66-bis",
       "Artículo 66 bis. Elección de la presidencia de la entid"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-99",
+      "Artículo 99. Infracciones muy graves."
     ]
   ],
   "graneles": [
@@ -37331,6 +37631,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-47",
       "Artículo 47. Documentación."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "granada": [
@@ -37645,6 +37963,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-107",
       "Artículo 107. Proporcionalidad."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de los costes de personal de "
     ]
   ],
   "graciable": [
@@ -38825,6 +39167,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title9",
       "art-76",
       "Artículo 76. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-57",
+      "Artículo 57. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-61",
+      "Artículo 61. Transporte de la caza."
     ]
   ],
   "graciosa": [
@@ -39247,6 +39601,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "grafismos": [
@@ -40139,6 +40499,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-72",
       "Artículo 72. Criterios de gradación de sanciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-105",
+      "Artículo 105. Gradación."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "grifos": [
@@ -40429,6 +40801,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-153",
       "Artículo 153. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
     ]
   ],
   "grabo": [
@@ -40561,6 +40939,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-12",
       "Artículo 12. Definición del Sistema Vasco de Juventud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-32",
+      "Artículo 32. La ayuda mutua."
     ]
   ],
   "grupaje": [
@@ -41523,6 +41907,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-103",
       "Artículo 103. Instalaciones o construcciones indispensa"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "gradas": [
@@ -45675,6 +46065,14 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-140",
       "Artículo 140. Documentos del Plan General."
+    ]
+  ],
+  "gratificantes": [
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
     ]
   ]
 };

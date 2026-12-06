@@ -4945,6 +4945,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-86",
       "Artículo 86. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-44",
+      "Artículo 44. Asignación de recursos."
     ]
   ],
   "ninos": [
@@ -7099,6 +7105,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-40",
       "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240-bis",
+      "Artículo 240 bis."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-338",
+      "Artículo 338."
     ]
   ],
   "niquel": [
@@ -11063,6 +11081,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-25",
       "Artículo 25. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-quater",
+      "Artículo 57 quater. Contaminación de origen difuso."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108-bis",
+      "Artículo 108 bis. Infracciones en materia de calidad de"
     ]
   ],
   "nieve": [
@@ -11257,6 +11293,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "nicotina": [
@@ -11639,6 +11681,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-103",
       "Artículo 103. Objeto y normas generales."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-45",
+      "Artículo 45. Límites y excepciones al consentimiento in"
     ]
   ],
   "niepi": [
@@ -12999,6 +13047,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "nitrico": [
@@ -13139,6 +13193,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "nieblas": [
@@ -14201,6 +14267,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-54",
       "Artículo 54."
+    ]
+  ],
+  "nidificantes": [
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ]
 };

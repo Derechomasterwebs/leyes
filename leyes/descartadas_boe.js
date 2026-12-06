@@ -3267,5 +3267,21 @@ window.BOE_DESCARTADAS = {
   "BOE-A-1991-3218": {
     "fechaAct": "20260709T094608Z",
     "motivo": "sin fecha informada"
+  },
+  "BOE-A-2007-15158": {
+    "fechaAct": "20260619T221002Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-2008-1187": {
+    "fechaAct": "20260526T082727Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1989-12122": {
+    "fechaAct": "20260518T125827Z",
+    "motivo": "sin fecha informada"
+  },
+  "BOE-A-1992-19985": {
+    "fechaAct": "20260518T125729Z",
+    "motivo": "sin fecha informada"
   }
 };

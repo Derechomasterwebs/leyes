@@ -5763,6 +5763,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-26",
       "Artículo 26. Infracciones de los grupos de interés."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-92",
+      "Artículo 92. Las responsabilidades."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-101",
+      "Artículo 101. La calidad y excelencia de las actividade"
     ]
   ],
   "etnologico": [
@@ -9031,6 +9043,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos del sistema gallego de servicios "
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-29",
+      "Artículo 29. Normas en materia de subvenciones y ayudas"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "etilico": [
@@ -10897,6 +10921,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-3",
       "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
     ]
   ],
   "etnicidad": [
@@ -11111,6 +11141,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-72",
       "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "etanol": [
@@ -11635,6 +11677,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-5",
+      "Artículo 5. Derechos de las personas en relación con lo"
     ]
   ],
   "etnicos": [
@@ -12657,6 +12717,18 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-45",
+      "Artículo 45. Desarrollo sostenible."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-26",
+      "Artículo 26. Carreteras o tramos de especial protección"
     ]
   ],
   "etcs": [
@@ -13501,6 +13573,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "etnologia": [

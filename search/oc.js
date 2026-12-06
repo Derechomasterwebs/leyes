@@ -5611,6 +5611,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-45",
+      "Artículo 45. Límites y excepciones al consentimiento in"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-18",
+      "Artículo 18. Obligaciones de la ciudadanía en materia d"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96-ter",
+      "Artículo 96 ter."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-174",
+      "Artículo 174."
     ]
   ],
   "ocasion": [
@@ -10027,6 +10057,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-53",
       "Artículo 53. Medidas socioeducativas para garantizar la"
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-35",
+      "Artículo 35. Proyectos de Integración."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-37",
+      "Artículo 37. Atención prioritaria."
     ]
   ],
   "ocupaciones": [
@@ -12223,6 +12277,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-33-octies",
       "Artículo 33 octies. Acuerdos marco para la gestión de s"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-octies",
+      "Artículo 57 octies. Revisión de la autorización."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-octies",
+      "Artículo 112 octies. Multas coercitivas por infraccione"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-octies",
+      "Artículo 132 octies."
     ]
   ],
   "ocupados": [
@@ -14659,6 +14731,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-76",
       "Artículo 76. Creación y composición."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-43",
+      "Artículo 43. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-15",
+      "Artículo 15. Nombramiento de personal funcionario inter"
     ]
   ],
   "ocupe": [
@@ -16079,6 +16169,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "ochenta": [
@@ -17577,6 +17673,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-48",
       "Artículo 48. Derechos individuales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-11",
+      "Artículo 11. Órganos de la entidad."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-19",
+      "Artículo 19. Principios del Registro de Cooperativas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-63",
+      "Artículo 63. Prohibiciones e incompatibilidades comunes"
     ]
   ],
   "ocurra": [
@@ -20623,6 +20743,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-113",
       "Artículo 113. Redistribución de efectivos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-252",
+      "Artículo 252. Adjudicaciones y tomas de posesión."
     ]
   ],
   "ocasionar": [
@@ -22613,6 +22739,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-32",
+      "Artículo 32. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-25",
+      "Artículo 25. Personal directivo de las entidades del se"
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-12",
+      "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-70",
+      "Artículo 70. Personal de las agencias públicas empresar"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-235",
+      "Artículo 235. Plantillas Orgánicas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-58",
+      "Artículo 58. Delegación de facultades y apoderamientos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-62",
+      "Artículo 62. La dirección o gerencia."
     ]
   ],
   "ocupando": [
@@ -23239,6 +23413,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-91",
       "Artículo 91. La promoción interna del personal funciona"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-43",
+      "Artículo 43. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del cargo."
     ]
   ],
   "oculten": [
@@ -25659,6 +25845,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-53",
       "Artículo 53. Medidas socioeducativas para garantizar la"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "occitano": [
@@ -27015,6 +27207,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-50",
       "Artículo 50. Garantías."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-138",
+      "Artículo 138. Objeto."
     ]
   ],
   "ocasionalmente": [
@@ -27371,6 +27569,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "octiesdecies": [
@@ -28097,6 +28301,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ocasionan": [
@@ -28319,6 +28541,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "ocuparan": [
@@ -29809,6 +30037,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-11",
       "Artículo 11. Medidas extraordinarias en materia de sele"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
     ]
   ],
   "ocasionada": [
@@ -30327,6 +30561,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-13",
       "Artículo 13. Medidas relativas al disfrute de vacacione"
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "ocultando": [
@@ -30491,6 +30731,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de revocación y reintegro."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -30637,6 +30901,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-114",
       "Artículo 114. Del procedimiento de control financiero d"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-52",
+      "Artículo 52. Del procedimiento de control financiero de"
     ]
   ],
   "ocurrira": [
@@ -31295,6 +31565,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-43",
       "Artículo 43. Empresas de servicios habilitadas."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-55",
+      "Artículo 55. Actividades, instalaciones y construccione"
     ]
   ],
   "ocean": [
@@ -31503,6 +31779,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-98",
       "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-6",
+      "Artículo 6. Seguro de responsabilidad."
     ]
   ],
   "ocupaba": [
@@ -32729,6 +33017,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-82",
       "Artículo 82. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
     ]
   ],
   "ocasionara": [
@@ -33753,6 +34047,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-118",
+      "Artículo 118. Utilización de los servicios especiales."
     ]
   ],
   "oceanica": [
@@ -33839,6 +34139,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-27",
+      "Artículo 27. Funciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "ocaso": [
@@ -34891,6 +35203,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "articulo-treinta-y-tres",
       "Artículo treinta y tres."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "ocurrieran": [
@@ -35259,6 +35583,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-40",
       "Artículo 40. Impuesto de la Comunidad Autónoma de Canar"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-27",
+      "Artículo 27. Modalidad de acceso a la información públi"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-119",
+      "Artículo 119. Reembolso de aportaciones."
     ]
   ],
   "oct": [
@@ -35359,6 +35695,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-41",
       "Artículo 41. Ocupación de puestos de trabajo con caráct"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-39",
+      "Artículo 39. Comisión de servicios."
     ]
   ],
   "ocuparla": [
@@ -35985,6 +36327,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-7",
       "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-33",
+      "Artículo 33. El personal de la Sindicatura de Comptes."
     ]
   ],
   "ocultasen": [
@@ -36271,6 +36619,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-5",
       "Artículo 5. Apertura de establecimientos comerciales y "
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ocuparia": [
@@ -36435,6 +36789,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos de los voluntarios."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "ocupables": [
@@ -36651,6 +37011,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title10",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
     ]
   ],
   "occitanas": [
@@ -36763,6 +37129,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-9",
       "Artículo 9. Medidas de control administrativo previo."
+    ]
+  ],
+  "octavillas": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ]
 };

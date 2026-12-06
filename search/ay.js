@@ -3645,6 +3645,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-31",
       "Artículo 31. Medidas para garantizar la difusión, el de"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas y entidades t"
     ]
   ],
   "ayuntamiento": [
@@ -5143,6 +5149,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-42",
       "Artículo 42. Derechos de información."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información clínica en el proc"
     ]
   ],
   "ayuden": [
@@ -5445,6 +5457,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-12",
       "Artículo 12. Coordinación administrativa y promoción de"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
     ]
   ],
   "ayude": [
@@ -5609,6 +5627,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title14",
       "art-187",
       "Artículo 187. Perfiles lingüísticos y planes de normali"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
     ]
   ],
   "ayudara": [
@@ -5629,6 +5659,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-84",
       "Artículo 84. Suspensión de obras."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-30",
+      "Artículo 30. Derecho a la información asistencial."
     ]
   ],
   "ayudarles": [
@@ -5767,6 +5803,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "ayudandolas": [
@@ -6027,6 +6069,22 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-33",
       "Artículo 33. Derecho a decidir sobre la maternidad."
+    ]
+  ],
+  "aya": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "ayala": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

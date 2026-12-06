@@ -717,6 +717,156 @@ window.BOE_SEARCH_SHARDS["xu"] = {
       "title3",
       "art-19",
       "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-3",
+      "Artículo 3. Periodo de aplicación."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-10",
+      "Artículo 10. Aprobación y vigencia."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-14",
+      "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-19",
+      "Artículo 19. Cooperación, colaboración y asistencia en "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de los puertos de competencia"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-12",
+      "Artículo 12. Presidencia de la entidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-15",
+      "Artículo 15. La Dirección."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-18",
+      "Artículo 18. Representación y defensa en juicio y aseso"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-23",
+      "Artículo 23. Patrimonio."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen presupuestario, económico-financie"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-25",
+      "Artículo 25. Tasas portuarias y otros ingresos de explo"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias del Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-29",
+      "Artículo 29. Atribuciones de la consejería competente e"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-31",
+      "Artículo 31. Competencias de las consejerías competente"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-32",
+      "Artículo 32. Planes directores de infraestructuras de P"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-83",
+      "Artículo 83. Rescate de las concesiones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-126",
+      "Artículo 126. Reglamento de explotación y policía."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-144",
+      "Artículo 144. Competencia."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "xulo": [

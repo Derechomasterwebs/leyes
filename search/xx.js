@@ -1051,6 +1051,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-1-26",
       "Artículo 1.5-2 Peculiaridades en los procedimientos esp"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "xxxvii": [

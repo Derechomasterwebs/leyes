@@ -595,6 +595,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-51",
       "Artículo 51. Fines y objetivos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-3",
+      "Artículo 3. La coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-26",
+      "Artículo 26. De la plantilla presupuestaria."
     ]
   ],
   "horizonte": [
@@ -1341,6 +1371,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-8",
+      "Artículo 8. Plan de Simplificación Administrativa."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión coordinada de procedimientos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-32",
+      "Artículo 32. Planes directores de infraestructuras de P"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-34",
+      "Artículo 34. Determinaciones de los planes directores d"
     ]
   ],
   "homologaciones": [
@@ -4187,6 +4241,48 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-87",
       "Artículo 87. Naturaleza del área de salud."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-12",
+      "Artículo 12. Derecho de elección de facultativo y centr"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-6",
+      "Artículo 6. Extinción de las Empresas Públicas Hospital"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-27",
+      "Artículo 27. Medidas relativas al personal de la Empres"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho a recibir cuidados paliativos inte"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención especializada."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "hora": [
@@ -7459,6 +7555,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-4",
       "Artículo 4. Plazos máximos de respuesta."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-3",
+      "Artículo 3. La coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-21",
+      "Artículo 21. Uniformidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de la administración."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-28",
+      "Artículo 28. Titulares de las Secretarías Generales."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "homogeneidad": [
@@ -9059,6 +9185,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-31",
+      "Artículo 31. Órganos de selección."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "homologado": [
@@ -16843,6 +16999,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-17",
       "Artículo 17. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-19",
+      "Artículo 19. Enfermos con procesos terminales."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "hospitalizados": [
@@ -18879,6 +19065,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-30",
+      "Artículo 30. Titulares de las Direcciones Generales."
     ]
   ],
   "homogenea": [
@@ -20029,6 +20227,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title10",
       "art-245",
       "Artículo 245. Contenido de los Programas de Actuación E"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-25",
+      "Artículo 25. Programas de Medidas."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-27",
+      "Artículo 27. Medidas relativas al personal de la Empres"
     ]
   ],
   "hoteles": [
@@ -20433,6 +20649,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-116",
       "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-5",
+      "Artículo 5. Del servicio de transporte público del taxi"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias de las entidades locales."
     ]
   ],
   "hostales": [
@@ -21241,6 +21469,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2021-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Suspensión de los plazos de caducidad de au"
     ]
   ],
   "homofobia": [
@@ -21947,6 +22187,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-164",
+      "Artículo 164."
     ]
   ],
   "honorabilidad": [
@@ -23589,6 +23841,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-80",
       "Artículo 80. Fines de los servicios públicos asistencia"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-33",
+      "Artículo 33. Garantías del derecho a la información asi"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención especializada."
     ]
   ],
   "honorables": [
@@ -28321,6 +28585,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-100",
       "Artículo 100. Régimen transitorio de edificación y uso "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "hologramas": [
@@ -29883,6 +30153,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de acceso."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejercicio de la acción popular."
     ]
   ],
   "honores": [
@@ -30599,6 +30893,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-27",
       "Artículo 27."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-7",
+      "Artículo 7. Normas-marco."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Comisión."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title6",
+      "art-25",
+      "Artículo 25. Concesión."
     ]
   ],
   "horarias": [
@@ -31285,6 +31597,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-28",
       "Artículo 28. Derechos de los residentes empadronados en"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "honorifica": [
@@ -31601,6 +31919,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title7",
+      "art-97",
+      "Artículo 97. Las tecnologías de la información y comuni"
     ]
   ],
   "horizontales": [
@@ -32065,6 +32389,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-11",
       "Artículo 11. Gestión de la Red balear de espacios marin"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-68",
+      "Artículo 68. Concepto."
     ]
   ],
   "honorario": [
@@ -32581,6 +32911,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-26",
       "Artículo 26. Modalidades."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "homologuen": [
@@ -34423,6 +34759,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-20",
       "Artículo 20. Escenarios climáticos de la Comunitat Vale"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-24",
+      "Artículo 24. Planes Hidrológicos de Demarcación."
     ]
   ],
   "how": [
@@ -34473,6 +34815,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "homologa": [
@@ -34801,6 +35149,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-84",
       "Artículo 84. Funciones del Instituto Vasco de Administr"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-28",
+      "Artículo 28. Licencia de caza."
     ]
   ],
   "homologarse": [
@@ -35525,6 +35879,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-28",
       "Artículo 28. Funciones del Consejo Canario de Cultura."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title1",
+      "art-5",
+      "Artículo 5. Clases de ayudas y medidas contempladas en "
     ]
   ],
   "honorifico": [
@@ -36031,6 +36397,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "homofobico": [
@@ -37045,6 +37417,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "homogeneizados": [
@@ -37297,6 +37675,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-6",
       "Artículo 6. Red de Transfusión y de Células y Tejidos H"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-21",
+      "Artículo 21. Regulación de horarios."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
     ]
   ],
   "homonimas": [
@@ -40167,6 +40557,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "hospedador": [
@@ -40553,6 +40949,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-57",
       "Artículo 57. Derechos en la atención sanitaria."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "hostele": [
@@ -40631,6 +41033,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ]
+  ],
+  "homicidios": [
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-24",
+      "Artículo 24. Atención específica a hijas e hijos menore"
+    ]
+  ],
+  "house": [
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
+    ]
+  ],
+  "hospitalizaciones": [
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ]
 };

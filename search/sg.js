@@ -1143,6 +1143,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title2",
       "art-60",
       "Artículo 60. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "sgico": [

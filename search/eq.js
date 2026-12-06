@@ -5893,6 +5893,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title15",
       "art-192",
       "Artículo 192. Principios orientadores de la actividad n"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
     ]
   ],
   "equidad": [
@@ -7155,6 +7167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-15",
       "Artículo 15. Nulidad de los planes, los programas y los"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
     ]
   ],
   "eqar": [
@@ -10611,6 +10629,24 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-115",
+      "Artículo 115. Concepto y clases de servicios portuarios"
     ]
   ],
   "equipamiento": [
@@ -12127,6 +12163,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. Atribuciones de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-42",
+      "Artículo 42. La cooperación para el desarrollo de la sa"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-18",
+      "Artículo 18. Plan Estratégico Audiovisual de Andalucía."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-44",
+      "Artículo 44. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-33",
+      "Artículo 33. Desarrollo de las sesiones."
     ]
   ],
   "equilibrio": [
@@ -13621,6 +13693,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title10",
       "art-126",
       "Artículo 126. Retribuciones del personal que desempeñe "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-100",
+      "Artículo 100. Definición del grupo fiscal. Entidad domi"
     ]
   ],
   "equitativo": [
@@ -14379,6 +14457,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-74",
+      "Artículo 74. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
     ]
   ],
   "equiparada": [
@@ -17081,6 +17171,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-14",
       "Artículo 14. Plan insular de cooperación en obras y ser"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-116",
+      "Artículo 116. Prestación de servicios portuarios especi"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-120",
+      "Artículo 120. Contenido de los pliegos reguladores de l"
     ]
   ],
   "equiparara": [
@@ -17661,6 +17763,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-14",
       "Artículo 14. Formación necesaria para el ejercicio de l"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "equiparadas": [
@@ -18281,6 +18389,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-138",
       "Artículo 138. Cumplimiento de las normas."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "equipan": [
@@ -18609,6 +18741,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-49",
       "Artículo 49. Condiciones generales de prestación del se"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
     ]
   ],
   "equipar": [
@@ -18647,6 +18791,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-128",
+      "Artículo 128. Objeto y normas aplicables."
     ]
   ],
   "equivaler": [
@@ -19221,6 +19371,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title7",
       "art-270",
       "Artículo 270. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-31",
+      "Artículo 31. Acceso parcial."
     ]
   ],
   "equavet": [
@@ -19663,6 +19819,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios específicos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-56",
+      "Artículo 56. Introducción de especies."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
     ]
   ],
   "equivalga": [
@@ -19959,6 +20127,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-13",
       "Artículo 13. Departamentos de salud."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-102",
+      "Artículo 102. Escisión."
     ]
   ],
   "equinoccial": [
@@ -21693,6 +21867,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "equitacion": [

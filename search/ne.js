@@ -11257,6 +11257,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112",
+      "Artículo 112. Potestad sancionadora de los Entes Locale"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
     ]
   ],
   "negarse": [
@@ -14193,6 +14205,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-27",
+      "Artículo 27. Documentación."
     ]
   ],
   "negociados": [
@@ -23453,6 +23477,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-90",
       "Artículo 90. Enajenaciones en los montes de gestión púb"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "negociaran": [
@@ -24083,6 +24113,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Examen del cazador."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-118",
+      "Artículo 118. Personal de las entidades vecinales."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-8",
+      "Artículo 8. Sujeción a licencia."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-14",
+      "Artículo 14. Sujeción a licencia."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-18",
+      "Artículo 18. Autorizaciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-139",
+      "Artículo 139."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title3",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "negociadores": [
@@ -24455,6 +24521,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-49",
+      "Artículo 49. Deber de firmar la negativa a las actuacio"
     ]
   ],
   "necesitados": [
@@ -24759,6 +24837,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-70",
       "Artículo 70. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "negligentes": [
@@ -29741,6 +29825,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-47",
+      "Artículo 47. Negativa a recibir una técnica o procedimi"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-76",
+      "Artículo 76."
     ]
   ],
   "negada": [
@@ -29761,6 +29857,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-9",
       "Artículo 9. Forma y contenido del convenio arbitral."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
     ]
   ],
   "nexo": [
@@ -31075,6 +31177,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-249",
       "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-23",
+      "Artículo 23. Medios técnicos y armamento."
     ]
   ],
   "negocial": [
@@ -32155,6 +32263,42 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-60",
+      "Artículo 60. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-64",
+      "Artículo 64. Graduación de las sanciones."
     ]
   ],
   "negociable": [
@@ -33223,6 +33367,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-99",
       "Artículo 99. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-42",
+      "Artículo 42. Consentimiento informado."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones de la sindicatura con terceros."
     ]
   ],
   "negros": [
@@ -33441,6 +33597,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Personas trans menores de edad."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Nombramiento, sustitución y suplencia."
     ]
   ],
   "negado": [
@@ -33641,6 +33803,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-26",
       "Artículo 26. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "negrita": [
@@ -34411,6 +34591,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-8",
       "Artículo 8. Derechos del recién nacido."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-16",
+      "Artículo 16. Menores."
     ]
   ],
   "neurodegenerativos": [
@@ -35159,6 +35345,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-36",
+      "Artículo 36. Exención de las rentas obtenidas en el ext"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-119",
+      "Artículo 119. Pérdidas de los establecimientos permanen"
     ]
   ],
   "necesitase": [
@@ -35781,6 +35979,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-117",
+      "Artículo 117. Obligaciones de servicio público."
     ]
   ],
   "necesitado": [
@@ -36201,6 +36405,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-74-bis",
       "Artículo 74 bis. Autorizaciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-361",
+      "Artículo 361."
     ]
   ],
   "network": [
@@ -36785,6 +36995,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-52",
       "Art. 52."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-136",
+      "Artículo 136. Personas trabajadoras asalariadas de la c"
     ]
   ],
   "negandose": [
@@ -37301,6 +37517,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-27",
       "Artículo 27. Prohibiciones para la protección de poblac"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
     ]
   ],
   "neumatico": [
@@ -37759,6 +37981,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-60",
       "Artículo 60. Funciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "neae": [
@@ -37937,6 +38165,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-12",
       "Artículo 12. Flexibilización temporal del uso del Fondo"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
     ]
   ],
   "nextgenerationeu": [
@@ -38021,6 +38255,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-6",
       "Artículo 6. Sospecha y confirmación de la enfermedad."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-72",
+      "Artículo 72. Conservación de la historia clínica."
     ]
   ],
   "nectarina": [
@@ -39071,6 +39323,14 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-55",
       "Artículo 55. Los análisis de puestos de trabajo."
+    ]
+  ],
+  "nectarinos": [
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ]
 };

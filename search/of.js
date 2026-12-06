@@ -4101,6 +4101,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title9",
       "art-118",
       "Artículo 118. Movilidad entre administraciones públicas"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-36",
+      "Artículo 36. De la movilidad."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-29",
+      "Artículo 29. Reglas sobre la responsabilidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
     ]
   ],
   "ofrecer": [
@@ -6839,6 +6857,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title5",
+      "art-44",
+      "Artículo 44. Ofrecimiento proactivo de servicios públic"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información clínica en el proc"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "oficiales": [
@@ -11319,6 +11361,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-36",
+      "Artículo 36. De la movilidad."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen estatutario de la segunda activida"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-104",
+      "Artículo 104. Resolución."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-9",
+      "Artículo 9. Áreas de Salud."
     ]
   ],
   "oficina": [
@@ -13595,6 +13661,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-44",
       "Artículo 44. Naturaleza."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-5",
+      "Artículo 5. Naturaleza jurídica."
     ]
   ],
   "ofertadas": [
@@ -14371,6 +14443,48 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-24",
       "Artículo 24. Derechos del público."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-70",
+      "Artículo 70. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-6",
+      "Artículo 6. Definición."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-75",
+      "Artículo 75. Sistemas de información de salud."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Convenios singulares de vinculación."
     ]
   ],
   "ofertada": [
@@ -14637,6 +14751,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-15",
       "Artículo 15. Utilización de modelo de concesión de serv"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho de acceso a la atención sanitaria "
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-36",
+      "Artículo 36. Información relativa al Sistema Sanitario."
     ]
   ],
   "ofertar": [
@@ -15113,6 +15239,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Sistemas de identificación."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de prestación del servicio del tax"
     ]
   ],
   "ofrecido": [
@@ -17851,6 +17989,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Deberes de los voluntarios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "ofrecen": [
@@ -20229,6 +20373,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-82",
       "Artículo 82."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-57",
+      "Artículo 57. Requisitos de las personas físicas y juríd"
     ]
   ],
   "ofreceran": [
@@ -20795,6 +20945,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title8",
       "art-23",
       "Artículo 23. Ventanilla única."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
     ]
   ],
   "ofreciera": [
@@ -21737,6 +21893,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-108",
       "Artículo 108. Igualdad de oportunidades y equidad en la"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-78",
+      "Artículo 78. Condiciones de otorgamiento del título."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-44",
+      "Artículo 44. La Consejería competente en materia de sal"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-141",
+      "Artículo 141. Convenios intercooperativos."
     ]
   ],
   "oficinales": [
@@ -23149,6 +23335,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-73",
       "Artículo 73. Concepto."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title4",
+      "art-41",
+      "Artículo 41. Libre iniciativa económica."
     ]
   ],
   "oficios": [
@@ -23739,6 +23931,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-15",
       "Artículo 15. Finalidades y objetivos."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "ofimaticos": [
@@ -25159,6 +25357,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-13",
+      "Artículo 13. Atención especializada."
     ]
   ],
   "ofrecerles": [
@@ -25487,6 +25691,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-48",
       "Artículo 48. Infracciones."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "off": [
@@ -27271,6 +27481,14 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-5",
       "Artículo 5. Sistema de garantías."
+    ]
+  ],
+  "ofertandolas": [
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-47",
+      "Artículo 47. Negativa a recibir una técnica o procedimi"
     ]
   ]
 };

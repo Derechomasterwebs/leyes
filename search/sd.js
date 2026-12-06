@@ -48,5 +48,13 @@ window.BOE_SEARCH_SHARDS["sd"] = {
       "art-19",
       "Artículo 19. Modificación de la Ley 1/1999, de 29 de en"
     ]
+  ],
+  "sdh": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ]
   ]
 };

@@ -150,5 +150,13 @@ window.BOE_SEARCH_SHARDS["pt"] = {
       "art-89",
       "Artículo 89. Excepción a la disposición general."
     ]
+  ],
+  "ptgas": [
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-22",
+      "Artículo 22. Autorización de los costes de personal de "
+    ]
   ]
 };

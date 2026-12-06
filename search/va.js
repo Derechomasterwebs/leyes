@@ -12233,6 +12233,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-105",
       "Artículo 105. Certificación forestal."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-36",
+      "Artículo 36. El archivo digital seguro."
     ]
   ],
   "vayan": [
@@ -14399,6 +14405,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-156",
       "Artículo 156. Formato de la documentación de los instru"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-9",
+      "Artículo 9. Régimen presupuestario de la educación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-10",
+      "Artículo 10. Régimen presupuestario del sistema de aten"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-sexies",
+      "Artículo 132 sexies. Infracciones electorales en materi"
     ]
   ],
   "valorada": [
@@ -15043,6 +15073,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-108",
       "Artículo 108. Causas de revisión del grado de dependenc"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación en materia de estudios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
     ]
   ],
   "validaciones": [
@@ -15479,6 +15521,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-97",
+      "Artículo 97. Infracciones leves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "valores": [
@@ -16473,6 +16539,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-69",
       "Artículo 69. Otras determinaciones del Plan General de "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "validez": [
@@ -19951,6 +20029,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-108",
       "Artículo 108. Causas de revisión del grado de dependenc"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-53",
+      "Artículo 53. Exigibilidad de la deuda."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto de personas o entidades vinculada"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title7",
+      "art-90-bis",
+      "Artículo 90 bis. Convenios singulares de vinculación."
     ]
   ],
   "variables": [
@@ -27023,6 +27119,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-73",
       "Artículo 73. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-73",
+      "Artículo 73. Uso de tecnologías de inteligencia artific"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-8-2",
+      "Artículo 8. Nombramiento, sustitución y suplencia."
     ]
   ],
   "valorando": [
@@ -28499,6 +28607,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-19",
       "Artículo 19. Contenido."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-235",
+      "Artículo 235. Plantillas Orgánicas."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-246-ter",
+      "Artículo 246 ter. Nombramiento, adjudicación de plazas "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-251",
+      "Artículo 251. Tribunales."
     ]
   ],
   "vascoparlantes": [
@@ -28767,6 +28899,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title9",
       "art-201",
       "Artículo 201. Proyecto de reparcelación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-248",
+      "Artículo 248. Procedimiento previo a las convocatorias "
     ]
   ],
   "vasco": [
@@ -30723,6 +30861,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title12",
       "art-108",
       "Artículo 108. Causas de revisión del grado de dependenc"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la toma de decisiones y al consen"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-113",
+      "Artículo 113."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto de personas o entidades vinculada"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
     ]
   ],
   "valoren": [
@@ -31013,6 +31175,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-279",
       "Artículo 279. Legalización de actuaciones con disconfor"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-50",
+      "Artículo 50. Afecciones a las especies cinegéticas y su"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Encargos de los poderes adjudicadores "
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title4",
+      "art-32",
+      "Artículo 32. Evaluación de implementación y eficacia de"
     ]
   ],
   "variar": [
@@ -31753,6 +31933,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-118",
       "Artículo 118. Cese de la declaración de la situación de"
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-5",
+      "Artículo 5. Estructura."
     ]
   ],
   "valorativas": [
@@ -31881,6 +32067,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-104",
       "Artículo 104. Reestructuración del patrimonio empresari"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-20",
+      "Artículo 20. Correcciones de valor: pérdida por deterio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-28",
+      "Artículo 28. Concepto de personas o entidades vinculada"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-127",
+      "Artículo 127. Obligaciones contables."
     ]
   ],
   "valiendose": [
@@ -33279,6 +33483,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-22",
+      "Artículo 22. Publicidad."
     ]
   ],
   "validas": [
@@ -34717,6 +34927,42 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-31",
       "Artículo 31. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-32",
+      "Artículo 32. Sistemas de acceso."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title6",
+      "art-36",
+      "Artículo 36. Naturaleza y régimen jurídico de Comunidad"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-7",
+      "Artículo 7. Estudios y proyectos."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-8",
+      "Artículo 8. Impacto ambiental."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-9",
+      "Artículo 9. Información oficial."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-10",
+      "Artículo 10. Información pública."
     ]
   ],
   "variaran": [
@@ -35477,6 +35723,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-47",
       "Artículo 47. Instrumentos complementarios de ordenación"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-65",
+      "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-75",
+      "Artículo 75. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-4",
+      "Artículo 4. Patrimonio."
     ]
   ],
   "valorados": [
@@ -37765,6 +38035,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-51",
       "Artículo 51. Transición energética en el transporte de "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "valencia": [
@@ -41503,6 +41785,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-2",
+      "Artículo 2. El objeto de la fiscalización."
     ]
   ],
   "valencianes": [
@@ -41631,6 +41919,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-16",
       "Artículo 16. Tramitación."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición e integración orgánica."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-3",
+      "Artículo 3. La independencia funcional de la Sindicatur"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
     ]
   ],
   "valldigna": [
@@ -43843,6 +44149,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "varie": [
@@ -44449,6 +44761,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-25",
       "Artículo 25. Alquiler solidario."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "variado": [
@@ -44805,6 +45129,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-213",
       "Artículo 213. Modificación de medidas."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-55",
+      "Artículo 55. Segunda actividad por razón de las condici"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-74",
+      "Artículo 74. Revisión de las concesiones"
+    ],
+    [
+      "BOE-A-2021-757",
+      "title1",
+      "art-1",
+      "Artículo 1. Régimen jurídico de las ayudas extraordinar"
     ]
   ],
   "variedades": [
@@ -46473,6 +46815,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-10",
+      "Artículo 10. Información pública."
     ]
   ],
   "vaselina": [
@@ -47093,6 +47441,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-9",
       "Artículo 9. Personas beneficiarias."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-9",
+      "Artículo 9."
     ]
   ],
   "vallado": [
@@ -50351,6 +50717,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
     ]
   ],
   "variados": [
@@ -50479,6 +50851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Finalidades de la ley."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-60",
+      "Artículo 60. Medidas de fomento de la participación."
     ]
   ],
   "valide": [
@@ -50659,6 +51037,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16. Instrumentos de aseguramiento de las renta"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
     ]
   ],
   "valorable": [
@@ -51517,6 +51901,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "varsovia": [
@@ -53143,6 +53533,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-52",
       "Artículo 52. Contenido y documentación."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de los puertos de competencia"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-128",
+      "Artículo 128. Abandono de barcos, vehículos y otros obj"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-129",
+      "Artículo 129. Medidas para garantizar la seguridad en l"
     ]
   ],
   "validen": [
@@ -53653,6 +54067,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-90",
       "Artículo 90. Régimen jurídico del reconocimiento de gra"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-122",
+      "Artículo 122. Tributación de los socios en las operacio"
     ]
   ],
   "varilla": [
@@ -53815,6 +54235,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-68",
+      "Artículo 68. Infracciones leves."
     ]
   ],
   "vandalismo": [
@@ -54797,6 +55229,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-5",
       "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-11",
+      "Artículo 11. Contenido."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "valverde": [
@@ -56529,6 +56985,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-48",
       "Artículo 48. Órgano de Coordinación Interinstitucional "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "valija": [
@@ -56877,6 +57345,390 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-52",
       "Artículo 52. Potestad inspectora de las administracione"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-7",
+      "Artículo 7. Protección de datos personales."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-9",
+      "Artículo 9. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-12",
+      "Artículo 12. Control del cumplimiento de las obligacion"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-38",
+      "Artículo 38. Formalización del acceso y entrega de la i"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de impugnación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-40",
+      "Artículo 40. Reclamación potestativa ante la Autoridad "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-41",
+      "Artículo 41. Procedimiento de mediación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-47",
+      "Artículo 47. Infracciones en materia de transparencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-49",
+      "Artículo 49. Sanciones para el personal empleado públic"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-50",
+      "Artículo 50. Procedimiento."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización y gestión de los procesos de "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-74",
+      "Artículo 74. Creación de la Autoridad Vasca de Transpar"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-75",
+      "Artículo 75. Naturaleza de la Autoridad Vasca de Transp"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-76",
+      "Artículo 76. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-77",
+      "Artículo 77. Régimen económico y presupuestario."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-78",
+      "Artículo 78. Régimen de personal."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-79",
+      "Artículo 79. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-80",
+      "Artículo 80. Régimen de asistencia jurídica."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-81",
+      "Artículo 81. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-82",
+      "Artículo 82. Circulares y recomendaciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-83",
+      "Artículo 83. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-84",
+      "Artículo 84. Estructura organizativa."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-85",
+      "Artículo 85. Presidencia de la Autoridad Vasca de Trans"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-88",
+      "Artículo 88. Memoria anual de actividad de la Autoridad"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-89",
+      "Artículo 89. Control parlamentario."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-90",
+      "Artículo 90. Transparencia."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-1",
+      "Artículo 1. La Autoridad Vasca de la Competencia."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen jurídico de los actos dictados por "
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-5",
+      "Artículo 5. Sede."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-6",
+      "Artículo 6. Órganos de la Autoridad Vasca de la Compete"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. El presidente o la presidenta."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-8",
+      "Artículo 8. Funciones del presidente o de la presidenta"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-9",
+      "Artículo 9. El Consejo Vasco de la Competencia."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Vasco de la Competen"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-12",
+      "Artículo 12. La Dirección de Investigación."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de la Secretaría General."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title3",
+      "art-16",
+      "Artículo 16. Publicidad de las actuaciones."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title3",
+      "art-17",
+      "Artículo 17. Memoria de actividades."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-19",
+      "Artículo 19. Recursos económicos."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-20",
+      "Artículo 20. Presupuesto y régimen contable."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-21",
+      "Artículo 21. Control."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-22",
+      "Artículo 22. Contratación."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-23",
+      "Artículo 23. Personal."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-25",
+      "Artículo 25. Convenios."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-26",
+      "Artículo 26. Cooperación con los órganos jurisdiccional"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-27",
+      "Artículo 27. Cooperación con los reguladores sectoriale"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-28",
+      "Artículo 28. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-30",
+      "Artículo 30. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-129",
+      "Artículo 129."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "varela": [
@@ -58495,6 +59347,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-56",
       "Artículo 56. Derecho a la promoción de la salud y a la "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a la información."
     ]
   ],
   "vacunales": [
@@ -59031,6 +59889,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-37",
       "Artículo 37. Documentación complementaria."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones y sanciones."
     ]
   ],
   "valorem": [
@@ -59831,6 +60701,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Instalación de despachos."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-6",
+      "Artículo 6. Extinción de las Empresas Públicas Hospital"
     ]
   ],
   "valdezarza": [
@@ -60493,6 +61369,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-26",
       "Artículo 26. Medios prohibidos de caza y de control de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "vandeadvokaat": [
@@ -61139,6 +62021,22 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ]
+  ],
+  "varadura": [
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ]
+  ],
+  "valdegovia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

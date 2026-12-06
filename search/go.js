@@ -2935,6 +2935,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-36",
+      "Artículo 36. Titulares de las Delegaciones del Gobierno"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-18",
+      "Artículo 18. Definición."
     ]
   ],
   "gozar": [
@@ -3687,6 +3699,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "gobiernos": [
@@ -4535,6 +4559,42 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-138",
       "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-18",
+      "Artículo 18. Suspensión y revocación de la transferenci"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-22",
+      "Artículo 22. Suspensión, renuncia y extinción de la del"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-24",
+      "Artículo 24. Colaboración financiera."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-57",
+      "Artículo 57. Consejo Andaluz de Gobiernos Locales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-85",
+      "Artículo 85. Órganos paritarios de colaboración."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
     ]
   ],
   "goce": [
@@ -5371,6 +5431,48 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-148",
+      "Artículo 148. Personas socias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-150",
+      "Artículo 150. Valoración de los bienes susceptibles de "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-151",
+      "Artículo 151. Aportaciones al capital social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-152",
+      "Artículo 152. Régimen económico."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-110",
+      "Artículo 110."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-126",
+      "Artículo 126. Subrogación en los derechos y las obligac"
     ]
   ],
   "gozara": [
@@ -7747,6 +7849,36 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title11",
       "art-137",
       "Artículo 137. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-40",
+      "Artículo 40. Régimen tributario."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title5",
+      "art-57",
+      "Artículo 57. Consejo Andaluz de Gobiernos Locales."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title1",
+      "art-2",
+      "Artículo 2. Estatuto jurídico."
     ]
   ],
   "gocen": [
@@ -11293,6 +11425,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-24",
       "Artículo 24. Funciones."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-114",
+      "Artículo 114. Ejecución de los actos administrativos."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-6",
+      "Artículo 6. Órganos de gobierno."
     ]
   ],
   "gobernadores": [
@@ -12251,6 +12395,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones básicas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gotas": [
@@ -12455,6 +12611,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96-bis",
+      "Artículo 96 bis."
     ]
   ],
   "gouan": [
@@ -12613,6 +12775,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-10",
       "Artículo 10. Deberes de los colegiados."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-89",
+      "Artículo 89."
     ]
   ],
   "gonadal": [
@@ -12897,6 +13065,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-51",
       "Artículo 51. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-5",
+      "Artículo 5. Personal."
     ]
   ],
   "golpear": [
@@ -13023,6 +13197,38 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ]
+  ],
+  "gobernandose": [
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-166",
+      "Artículo 166. Libertad de asociación."
+    ]
+  ],
+  "golden": [
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ]
+  ],
+  "gordexola": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "gorliz": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

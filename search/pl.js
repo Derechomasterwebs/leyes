@@ -12537,6 +12537,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-30",
       "Artículo 30. Espacios públicos naturales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-97",
+      "Artículo 97. Condiciones del otorgamiento."
     ]
   ],
   "pleno": [
@@ -20369,6 +20375,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-37",
+      "Artículo 37. Funciones y competencias de las personas t"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "planteara": [
@@ -20677,6 +20695,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-23",
       "Artículo 23. La recusación."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-44",
+      "Artículo 44. Coordinación interdepartamental en materia"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-52",
+      "Artículo 52. Delimitación de la utilización de los espa"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-370",
+      "Artículo 370."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-54",
+      "Artículo 54. Efectos de los informes de control financi"
     ]
   ],
   "planteados": [
@@ -21713,6 +21761,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-218",
       "Artículo 218. Atribución de la condición de urbanizador"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-17",
+      "Artículo 17. Transferencia de competencias."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title3",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title5",
+      "art-159",
+      "Artículo 159. Jurisdicción y competencia."
     ]
   ],
   "planteamiento": [
@@ -22591,6 +22669,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-20",
       "Artículo 20. Iniciación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-36",
+      "Artículo 36. Procedimiento de aprobación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-39",
+      "Artículo 39. Planes especiales de ordenación de los pue"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-331",
+      "Artículo 331."
     ]
   ],
   "planteada": [
@@ -23211,6 +23307,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-41",
       "Artículo 41. Actividades en edificios existentes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "pluralidad": [
@@ -25451,6 +25553,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-81",
       "Artículo 81. Abstención y recusación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-110",
+      "Artículo 110. Conflictos de atribuciones."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-115",
+      "Artículo 115. Resolución de recursos y reclamaciones."
     ]
   ],
   "plenitud": [
@@ -25903,6 +26017,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-132",
+      "Artículo 132. Suspensión de la relación de trabajo."
     ]
   ],
   "plenaria": [
@@ -26951,6 +27071,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-octies",
+      "Artículo 132 octies."
     ]
   ],
   "pluralismo": [
@@ -27397,6 +27529,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-57",
       "Artículo 57. Definición."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-85",
+      "Artículo 85."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a recibir una comunicación audiovis"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "plen": [
@@ -30169,6 +30331,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-39",
       "Artículo 39. Derecho de voto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-163",
+      "Artículo 163. Objeto."
     ]
   ],
   "planteado": [
@@ -30759,6 +30933,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title15",
       "art-199",
       "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-239-bis",
+      "Artículo 239 bis."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title4",
+      "art-15",
+      "Artículo 15. Funcionamiento."
     ]
   ],
   "planos": [
@@ -32621,6 +32807,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "plasticos": [
@@ -35309,6 +35501,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-68",
       "Artículo 68. Agricultura, ganadería, pesca y gestión fo"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
     ]
   ],
   "plantacion": [
@@ -38713,6 +38911,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-78",
       "Artículo 78. Participación de la comunidad en las plusv"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-85",
+      "Artículo 85. Determinación de resultados."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-79",
+      "Artículo 79. Tipos de resultados contables."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-100",
+      "Artículo 100. Transformación de una sociedad cooperativ"
     ]
   ],
   "planchas": [
@@ -39981,6 +40203,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Evaluación de riesgos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63",
+      "Artículo 63. Planes especiales de actuación en situacio"
     ]
   ],
   "pluripatologias": [
@@ -40195,6 +40423,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-222-15",
       "Artículo 222-15. Aptitud para ejercer cargos tutelares."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-18",
+      "Artículo 18. Actos de inscripción obligatoria."
     ]
   ],
   "placa": [
@@ -42819,6 +43053,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "plenario": [
@@ -43193,6 +43433,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-90",
       "Artículo 90. Funcionamiento de la Comisión especial de "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title3",
+      "art-17",
+      "Artículo 17. El Observatorio del Agua."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-22",
+      "Artículo 22. Organización mínima."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-23",
+      "Artículo 23. Órgano plenario."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-24",
+      "Artículo 24. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-254",
+      "Artículo 254. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-257",
+      "Artículo 257. Puesto de Tesorero."
     ]
   ],
   "plural": [
@@ -43603,6 +43885,66 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-36",
       "Artículo 36. Funcionamiento de las estructuras de parti"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-46",
+      "Artículo 46. Legitimación para asistir y ejercicio del "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-163",
+      "Artículo 163. Objeto."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a recibir una comunicación audiovis"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-55",
+      "Artículo 55. Condiciones generales de la prestación del"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-16",
+      "Artículo 16. Contenido mínimo de los estatutos sociales"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-48",
+      "Artículo 48. Derecho a voto."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-120",
+      "Artículo 120. Voto plural."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-136",
+      "Artículo 136. Cooperativa integral."
     ]
   ],
   "plenarias": [
@@ -43869,6 +44211,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-120",
       "Artículo 120. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title10",
+      "art-323",
+      "Artículo 323."
     ]
   ],
   "plenarios": [
@@ -43985,6 +44345,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-167",
       "Artículo 167. Tramitación de los instrumentos de planea"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-80",
+      "Artículo 80. Procedimiento de constitución de los conso"
     ]
   ],
   "plurianualidad": [
@@ -45457,6 +45823,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-14",
       "Artículo 14. Seguimiento de las acciones de simplificac"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones de las Escalas."
     ]
   ],
   "pluviales": [
@@ -45831,6 +46203,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Vertidos de aguas pluviales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-2",
+      "Artículo 57 nonies. Obligaciones de los titulares de la"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "planificaciones": [
@@ -45995,6 +46397,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-42",
+      "Artículo 42. Informes de la Administración hidraúlica."
     ]
   ],
   "planificador": [
@@ -46901,6 +47309,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-54",
       "Artículo 54. Deberes de las personas propietarias en ac"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-77",
+      "Artículo 77. Actualización de las aportaciones y regula"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-85",
+      "Artículo 85. Determinación de resultados."
     ]
   ],
   "playa": [
@@ -47693,6 +48113,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "placenta": [
@@ -49303,6 +49729,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-63",
+      "Artículo 63. La estrategia de gobernanza de los activos"
     ]
   ],
   "pleamar": [
@@ -50365,6 +50797,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Periodo de aplicación."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-3",
+      "Artículo 3. Periodo de aplicación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240-bis",
+      "Artículo 240 bis."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-31",
+      "Artículo 31. Baja voluntaria."
     ]
   ],
   "platica": [
@@ -51079,6 +51529,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación y aplicación de la ordenación"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "pluma": [
@@ -52245,6 +52701,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-46",
       "Artículo 46. Actas de inspección."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-23",
+      "Artículo 23. Revocación de la declaración."
     ]
   ],
   "pluvio": [
@@ -52323,6 +52785,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-48",
       "Artículo 48. Instrumentos de gestión y manejo."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-34",
+      "Artículo 34. Acreditación y Registro de entidades colab"
     ]
   ],
   "plurilingue": [
@@ -53427,6 +53895,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "platja": [
@@ -53685,6 +54159,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-38",
       "Artículo 38. Modificación del artículo 96 del texto ref"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-52",
+      "Artículo 52. El servicio público televisivo de ámbito l"
     ]
   ],
   "plantan": [
@@ -54005,6 +54485,38 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title9",
       "art-79",
       "Artículo 79. Entidades beneficiarias."
+    ]
+  ],
+  "pluriinsularidad": [
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
+    ]
+  ],
+  "plentzia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "pluralistas": [
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
+    ]
+  ],
+  "plataneras": [
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ]
 };

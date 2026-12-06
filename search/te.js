@@ -30057,6 +30057,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title15",
       "art-192",
       "Artículo 192. Principios orientadores de la actividad n"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-31",
+      "Artículo 31. Órganos de selección."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "terrorismo": [
@@ -40739,6 +40751,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-68",
       "Artículo 68. Accesibilidad de los servicios de atención"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-45",
+      "Artículo 45. Concepto y delimitación de los servicios p"
     ]
   ],
   "telematico": [
@@ -42021,6 +42039,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-111",
       "Artículo 111. Usos y obras provisionales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-371",
+      "Artículo 371. Garantías legales para el proceso de inte"
     ]
   ],
   "teoricas": [
@@ -42497,6 +42521,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones específicas en materia de for"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "teorica": [
@@ -45809,6 +45839,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-115",
       "Artículo 115. Museos públicos."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title4",
+      "art-31",
+      "Artículo 31. Objeto de programas de investigación."
     ]
   ],
   "tematica": [
@@ -46201,6 +46237,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-41",
       "Artículo 41. Registro Regional de Cartografía."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción de la marca «Cine andaluz»."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-54",
+      "Artículo 54. Los servicios públicos de las universidade"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-58",
+      "Artículo 58. Obligaciones de la actividad económica y p"
     ]
   ],
   "tenido": [
@@ -53027,6 +53081,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-77",
       "Artículo 77. Autorizaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-149",
+      "Artículo 149. Cesión del uso y aprovechamiento de biene"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-246-bis",
+      "Artículo 246 bis. Requisitos para participar en las pru"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "temas": [
@@ -56041,6 +56113,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-22",
       "Artículo 22. Acciones de prevención, acompañamiento e i"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-50",
+      "Artículo 50. Documento de instrucciones previas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-5",
+      "Artículo 5. Defensa y puesta en valor."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title7",
+      "art-45",
+      "Artículo 45. Inscripción del documento de voluntades an"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "tenerla": [
@@ -56277,6 +56373,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-50",
       "Artículo 50. Pérdida del derecho de uso."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title6",
+      "art-61",
+      "Artículo 61. Clases de sanciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-239",
+      "Artículo 239."
     ]
   ],
   "tecnologicos": [
@@ -59901,6 +60009,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-171",
       "Artículo 171. Derechos de los niños, niñas y adolescent"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-58",
+      "Artículo 58. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-68",
+      "Artículo 68. Iniciación del procedimiento de otorgamien"
     ]
   ],
   "terminando": [
@@ -61095,6 +61221,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-24",
       "Artículo 24. Condiciones especiales de la solicitud de "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "television": [
@@ -62767,6 +62899,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-22",
+      "Artículo 22. Organización territorial."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-2",
+      "Artículo 2."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas Básicas de Salud."
     ]
   ],
   "termina": [
@@ -66305,6 +66461,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-91",
+      "Artículo 91. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-145",
+      "Artículo 145. Medidas provisionales."
     ]
   ],
   "tenerse": [
@@ -67859,6 +68027,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-37",
       "Artículo 37. Uso de las tecnologías de la información y"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "telematicamente": [
@@ -68563,6 +68737,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-66",
       "Artículo 66. Seguimiento de la ejecución del plan cineg"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-43",
+      "Artículo 43. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-44",
+      "Artículo 44. Convocatoria."
     ]
   ],
   "tendencia": [
@@ -68925,6 +69117,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-115",
+      "Artículo 115. Instrucción del procedimiento de creación"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-63",
+      "Artículo 63. Sistema de Información de Vigilancia en Sa"
     ]
   ],
   "tendranla": [
@@ -69721,6 +69925,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "terminados": [
@@ -70667,6 +70877,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-58",
       "Artículo 58. Las agencias de viajes."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-62",
+      "Artículo 62. Participación en proyectos de investigació"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65-bis",
+      "Artículo 65 bis. Participación en producción de películ"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-85",
+      "Artículo 85. Renta derivada de la transmisión de las pa"
     ]
   ],
   "terreno": [
@@ -73947,6 +74175,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-75",
       "Artículo 75. Procedimiento de elaboración, aprobación y"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-11",
+      "Artículo 11. Reserva de denominación."
     ]
   ],
   "tecnicamente": [
@@ -77171,6 +77405,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-49",
+      "Artículo 49. Otras entidades locales."
     ]
   ],
   "telegraficos": [
@@ -78743,6 +78983,84 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de pacientes en lista de espera d"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-11",
+      "Artículo 11. Derechos básicos en el ámbito asistencial."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-41",
+      "Artículo 41. Derecho a la libertad de decisión."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-45",
+      "Artículo 45. Límites y excepciones al consentimiento in"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-57",
+      "Artículo 57. Informe de alta."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-25",
+      "Artículo 25. Minimización de la intervención."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-143",
+      "Artículo 143. Consideración de una cooperativa como de "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-39",
+      "Artículo 39. Derechos relacionados con los resultados d"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos relacionados con la información a"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-44",
+      "Artículo 44. Deber de cumplir las prescripciones sanita"
     ]
   ],
   "telex": [
@@ -79167,6 +79485,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "tema": [
@@ -79643,6 +79967,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-120",
       "Artículo 120. Asistencia a las sesiones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "termica": [
@@ -81351,6 +81681,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificación de la Ley 16/2015, de 23 de a"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "tesorero": [
@@ -82937,6 +83273,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios y actuaciones de naturaleza mate"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-14",
+      "Artículo 14. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title6",
+      "art-78",
+      "Artículo 78. Habilitación para la prestación de servici"
     ]
   ],
   "teatros": [
@@ -83227,6 +83581,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-65",
       "Artículo 65. Auditorios, teatros, cines y salones de ac"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-26",
+      "Artículo 26. Fomento de los festivales andaluces."
     ]
   ],
   "tervicies": [
@@ -83693,6 +84053,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "temperatura": [
@@ -84795,6 +85161,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9. Ejercicio del derecho de acceso en los tran"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-58",
+      "Artículo 58. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
     ]
   ],
   "terminal": [
@@ -85523,6 +85901,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-69",
       "Artículo 69. Tipo de gravamen aplicable a determinados "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de las personas en situación de es"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de prestación del servicio del tax"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al alivio del dolor y del sufrimie"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos del enfermo afectado por un proce"
     ]
   ],
   "teu": [
@@ -85973,6 +86381,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-29",
       "Artículo 29. Formación externa."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-30",
+      "Artículo 30. Bases de las convocatorias."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación de profesionales."
     ]
   ],
   "termalismo": [
@@ -86595,6 +87015,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-149",
       "Artículo 149. Expectativa de destino."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-75",
+      "Artículo 75. Transmisión de las aportaciones."
     ]
   ],
   "templo": [
@@ -88233,6 +88659,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-75",
       "Artículo 75. Concepto."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-26",
+      "Artículo 26. Carreteras o tramos de especial protección"
     ]
   ],
   "temporero": [
@@ -88927,6 +89359,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Unidades de paisaje."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-46",
+      "Artículo 46. Consentimiento por sustitución."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-18",
+      "Artículo 18. Iniciación."
     ]
   ],
   "testamentaria": [
@@ -89657,6 +90101,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title12",
       "art-98",
       "Artículo 98. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-29",
+      "Artículo 29. Concesión directa."
     ]
   ],
   "tenerlos": [
@@ -89923,6 +90379,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-150",
       "Artículo 150. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "ternas": [
@@ -90113,6 +90575,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-73",
       "Artículo 73. Obligaciones de la Administración."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Recursos para víctimas de violencia"
     ]
   ],
   "terna": [
@@ -92359,6 +92827,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-159",
       "Artículo 159. Situaciones administrativas del personal "
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-10",
+      "Artículo 10. Daños en establecimientos mercantiles o in"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-12",
+      "Artículo 12. Límite de las ayudas."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-16",
+      "Artículo 16. Prestación psicopedagógica."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación en materia de estudios."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-18",
+      "Artículo 18. Prestación laboral."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-19",
+      "Artículo 19. Prestaciones en vivienda."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title4",
+      "art-20",
+      "Artículo 20. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title5",
+      "art-23",
+      "Artículo 23. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title7",
+      "art-26",
+      "Artículo 26. Requisitos para su concesión."
     ]
   ],
   "teatral": [
@@ -93459,6 +93981,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-33",
       "Artículo 33. Causas de reintegro."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-90",
+      "Artículo 90. La delimitación de los términos municipale"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de revocación y reintegro."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-61",
+      "Artículo 61. Infracciones graves."
     ]
   ],
   "terrenales": [
@@ -95113,6 +95653,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-40",
       "Artículo 40. Elaboración, registro y difusión de la car"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-44",
+      "Artículo 44. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-54",
+      "Artículo 54. Los servicios públicos de las universidade"
     ]
   ],
   "tensiones": [
@@ -95621,6 +96173,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-136",
+      "Artículo 136. Sociedades Tenedoras de Participaciones E"
     ]
   ],
   "tematicas": [
@@ -95944,6 +96502,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title2",
       "art-6",
       "Artículo 6. Objetivos informativos."
@@ -96327,6 +96891,66 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-73",
+      "Artículo 73. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-133",
+      "Artículo 133. Excedencia voluntaria."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-21",
+      "Artículo 21. Obligaciones de la entidad delegada."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-100",
+      "Artículo 100. Gobierno de los municipios en caso de seg"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-30",
+      "Artículo 30. Modificaciones de las actividades."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-116",
+      "Artículo 116. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-120",
+      "Artículo 120. Valoración fiscal de los bienes adquirido"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-121",
+      "Artículo 121. Valoración fiscal de las acciones o parti"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-122",
+      "Artículo 122. Tributación de los socios en las operacio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-124",
+      "Artículo 124. Régimen fiscal del canje de valores."
     ]
   ],
   "tenderse": [
@@ -97921,6 +98545,48 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Actuaciones de asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-32",
+      "Artículo 32. Excepciones al derecho a la información as"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-48",
+      "Artículo 48. Información y consentimiento en procedimie"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-22",
+      "Artículo 22. Deberes respecto a la aplicación de tratam"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "telefonico": [
@@ -98445,6 +99111,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-319",
       "Artículo 319. Competencias del Gobierno Vasco."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
     ]
   ],
   "temeraria": [
@@ -99511,6 +100183,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-32",
+      "Artículo 32. Excepciones al derecho a la información as"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title5",
+      "art-78",
+      "Artículo 78. Intervención administrativa en protección "
     ]
   ],
   "terrazas": [
@@ -99863,6 +100553,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "tendidos": [
@@ -100545,6 +101241,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-155-bis",
       "Artículo 155 bis. Régimen de los informes sectoriales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title3",
+      "art-33",
+      "Artículo 33. Modalidades de prestación en régimen de se"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a realizar la declaración de volun"
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
     ]
   ],
   "tensionado": [
@@ -105837,6 +106551,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-136",
+      "Artículo 136. Sociedades Tenedoras de Participaciones E"
     ]
   ],
   "telemedida": [
@@ -106149,6 +106869,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "telemandado": [
@@ -106693,6 +107419,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-27",
       "Artículo 27. Formación permanente."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "teleformacion": [
@@ -107871,6 +108603,60 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-215",
       "Artículo 215. Medidas privativas de libertad."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-14",
+      "Artículo 14. Derecho a la segunda opinión médica."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-42",
+      "Artículo 42. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulares del derecho."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-28",
+      "Artículo 28. Derechos relacionados con el acceso a la a"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho al consentimiento informado."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-31",
+      "Artículo 31. El consentimiento informado en régimen de "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-33",
+      "Artículo 33. Excepciones al derecho al consentimiento i"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
     ]
   ],
   "teorias": [
@@ -108351,6 +109137,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "tenerife": [
@@ -109469,6 +110261,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tempranamente": [
@@ -110019,6 +110817,36 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-34",
       "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-58",
+      "Artículo 58. Obligaciones de la actividad económica y p"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "terapias": [
@@ -110309,6 +111137,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Limitaciones del derecho de acceso al ento"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
     ]
   ],
   "tecnologos": [
@@ -110917,6 +111751,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-160",
       "Artículo 160. Dinámica del acogimiento familiar."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-91",
+      "Artículo 91. Infracciones leves."
     ]
   ],
   "teniendola": [
@@ -110967,6 +111807,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-31",
       "Artículo 31. Exacción del impuesto."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-24",
+      "Artículo 24. Suspensión de espectáculos y clausura de l"
     ]
   ],
   "terminarse": [
@@ -111603,6 +112449,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title11",
       "art-54",
       "Artículo 54. Tipo de gravamen reducido del 3 por ciento"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-52",
+      "Artículo 52. El servicio público televisivo de ámbito l"
     ]
   ],
   "telegraficas": [
@@ -112419,6 +113277,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title5",
+      "art-29",
+      "Artículo 29. Pruebas de aptitud."
     ]
   ],
   "telescopicas": [
@@ -112537,6 +113401,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "terminan": [
@@ -113107,6 +113977,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los servicios de justicia próxima"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "techos": [
@@ -113997,6 +114873,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-298",
       "Artículo 298."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "terciario": [
@@ -114523,6 +115405,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen jurídico de los servicios de comun"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-20",
+      "Artículo 20. Patrimonio audiovisual de Andalucía."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-39",
+      "Artículo 39. Restricciones a las comunicaciones comerci"
     ]
   ],
   "tenadas": [
@@ -115719,6 +116613,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-17",
       "Artículo 17. El derecho a la emisión en cadena."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-85",
+      "Artículo 85."
     ]
   ],
   "tender": [
@@ -115811,6 +116711,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-76",
       "Artículo 76. Reglas generales del concurso."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-10",
+      "Artículo 10. Medidas de igualdad."
     ]
   ],
   "temporeros": [
@@ -115873,6 +116779,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-38",
       "Artículo 38. De la vivienda de los trabajadores inmigra"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-29",
+      "Artículo 29. Normas en materia de subvenciones y ayudas"
     ]
   ],
   "territorializaran": [
@@ -119901,6 +120813,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-30",
       "Artículo 30. Protección de los derechos de las personas"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "telepromociones": [
@@ -119933,6 +120851,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-11",
       "Artículo 11. Identificación de las telepromociones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-42",
+      "Artículo 42. Otras formas de comunicaciones comerciales"
     ]
   ],
   "telespectadores": [
@@ -121067,6 +121991,22 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-105",
       "Artículo 105. Parcelaciones."
+    ]
+  ],
+  "temporera": [
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-67",
+      "Artículo 67. La salud laboral."
+    ]
+  ],
+  "teaser": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

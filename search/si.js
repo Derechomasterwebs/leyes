@@ -5249,6 +5249,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-19",
       "Artículo 19. Junta Consultiva."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-82",
+      "Artículo 82. Concepto y condiciones para su aplicación."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "situadas": [
@@ -11745,6 +11757,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title12",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-117",
+      "Artículo 117. Organización y funcionamiento de las enti"
     ]
   ],
   "sindical": [
@@ -16851,6 +16869,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-129",
+      "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-29",
+      "Artículo 29. Derecho de admisión."
     ]
   ],
   "significar": [
@@ -20387,6 +20423,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-46",
       "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "sitio": [
@@ -22433,6 +22481,90 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-10",
       "Artículo 10. Estatutos."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación de la fiscalización."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos de la sindicatura."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del Consejo y régimen jurídico"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-32",
+      "Artículo 32. Prerrogativas de la Sindicatura de Comptes"
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-25",
+      "Artículo 25. Órgano presidencial."
     ]
   ],
   "silvestre": [
@@ -23263,6 +23395,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-58",
       "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title3",
+      "art-9",
+      "Artículo 9. Especies cinegéticas."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "silvestres": [
@@ -27725,6 +27875,42 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-141",
       "Artículo 141. Normas técnicas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
     ]
   ],
   "simultanea": [
@@ -29499,6 +29685,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-26",
       "Artículo 26. Ampliación, reducción, extinción y cambio "
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-35",
+      "Artículo 35. Efectos económicos de la baja."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-41",
+      "Artículo 41. Obligaciones de los socios."
     ]
   ],
   "sincronicas": [
@@ -31811,6 +32009,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-25",
       "Artículo 25. Análisis de impacto paisajístico de activi"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento para la declaración."
     ]
   ],
   "simultaneidad": [
@@ -34475,6 +34679,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-28",
       "Artículo 28. Cruces de las vías pecuarias por una obra "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-135",
+      "Artículo 135. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-27",
+      "Artículo 27. Modalidad de acceso a la información públi"
     ]
   ],
   "sindicato": [
@@ -35367,6 +35583,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-12",
       "Artículo 12. Derechos y deberes."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title3",
+      "art-30",
+      "Artículo 30. Admisión."
     ]
   ],
   "sigilo": [
@@ -36071,6 +36293,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-81",
       "Artículo 81. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-55",
+      "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title5",
+      "art-19",
+      "Artículo 19. Deber de sigilo."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-77",
+      "Artículo 77. Inspección sanitaria."
     ]
   ],
   "simultanearse": [
@@ -36235,6 +36475,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "singularmente": [
@@ -36951,6 +37197,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-173",
+      "Artículo 173. Medidas de fomento del cooperativismo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-177",
+      "Artículo 177. Fomento del cooperativismo que favorezca "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-28",
+      "Artículo 28. Competencias del Consejo de la Xunta."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-97",
+      "Artículo 97. Condiciones del otorgamiento."
     ]
   ],
   "siniestros": [
@@ -39219,6 +39495,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-33",
+      "Artículo 33. La responsabilidad social por la salud."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title7",
+      "art-19-2",
+      "Artículo 19. Fines y funciones del Consejo Cántabro de "
     ]
   ],
   "significativas": [
@@ -41829,6 +42123,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-136",
+      "Artículo 136. Personas trabajadoras asalariadas de la c"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simplicidad": [
@@ -42415,6 +42721,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-79",
       "Artículo 79. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title5",
+      "art-19",
+      "Artículo 19. Deber de sigilo."
     ]
   ],
   "similares": [
@@ -44761,6 +45073,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-24",
+      "Artículo 24. Zona Básica de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas para el fomento de la inserción la"
     ]
   ],
   "situa": [
@@ -45887,6 +46217,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-7",
       "Artículo 7. Especies cinegéticas de atención preferente"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-119",
+      "Artículo 119. Régimen de acceso a la prestación de los "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-141",
+      "Artículo 141. Convenios intercooperativos."
     ]
   ],
   "sirva": [
@@ -49811,6 +50159,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-46",
       "Artículo 46. Tarjeta de estacionamiento y plazas reserv"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-91",
+      "Artículo 91."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-95",
+      "Artículo 95."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
     ]
   ],
   "simple": [
@@ -51531,6 +51903,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-25",
       "Artículo 25. Pesca de coral."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios generales de organización y func"
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title2",
+      "art-3",
+      "Artículo 3. Personalidad jurídica y competencia."
     ]
   ],
   "simbolico": [
@@ -52447,6 +52843,90 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-223",
       "Artículo 223. La Sindicatura de Greuges."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación de la fiscalización."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos de la sindicatura."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del Consejo y régimen jurídico"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-32",
+      "Artículo 32. Prerrogativas de la Sindicatura de Comptes"
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-25",
+      "Artículo 25. Órgano presidencial."
     ]
   ],
   "sindicatura": [
@@ -53127,6 +53607,180 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-29",
       "Artículo 29. Medidas de estabilidad presupuestaria del "
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-1",
+      "Artículo 1. Definición e integración orgánica."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-2",
+      "Artículo 2. El objeto de la fiscalización."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-3",
+      "Artículo 3. La independencia funcional de la Sindicatur"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-4",
+      "Artículo 4. Relaciones de la sindicatura con terceros."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con el Tribunal de Cuentas del E"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-6",
+      "Artículo 6. Funciones de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-7",
+      "Artículo 7. Función fiscalizadora."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-8",
+      "Artículo 8. Sometimiento al principio de legalidad, val"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-9",
+      "Artículo 9. Contenido del informe y reglas para tramita"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-10",
+      "Artículo 10. La fiscalización de las cuentas de las ent"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-12",
+      "Artículo 12. Colaboración de la sindicatura con los órg"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-13",
+      "Artículo 13. Relación de la sindicatura con Les Corts."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-14",
+      "Artículo 14. Función de asesoramiento a Les Corts."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-15",
+      "Artículo 15. La iniciativa de oficio."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-16",
+      "Artículo 16. Tramitación de la fiscalización."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos de la sindicatura."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del Consejo y régimen jurídico"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-31",
+      "Artículo 31. La gestión económica."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-32",
+      "Artículo 32. Prerrogativas de la Sindicatura de Comptes"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-33",
+      "Artículo 33. El personal de la Sindicatura de Comptes."
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "sindicos": [
@@ -53339,6 +53993,84 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-48",
       "Art. 48."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos de la sindicatura."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del Consejo y régimen jurídico"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-22",
+      "Artículo 22. Los auditores."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
     ]
   ],
   "silvicultura": [
@@ -54159,6 +54891,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-105",
       "Artículo 105. Declaración de desamparo."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-70",
+      "Artículo 70."
     ]
   ],
   "simplificados": [
@@ -62497,6 +63235,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-101",
       "Artículo 101. Remoción del personal funcionario que hay"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-74",
+      "Artículo 74. Revisión de las concesiones"
     ]
   ],
   "siga": [
@@ -63863,6 +64607,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen del transporte marítimo de pasajer"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-9",
+      "Artículo 9. Catálogo de buenas prácticas y premios a la"
     ]
   ],
   "signifiquen": [
@@ -63979,6 +64735,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "sistemicos": [
@@ -65445,6 +66207,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-62",
       "Artículo 62. Condiciones básicas de accesibilidad y no "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "sintetizar": [
@@ -66001,6 +66787,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-27",
       "Artículo 27. Declaración de montes de utilidad pública."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-109",
+      "Artículo 109. Organización territorial del municipio."
     ]
   ],
   "simbologia": [
@@ -67013,6 +67805,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-361",
       "Artículo 361. Plazos para su ejercicio."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-94",
+      "Artículo 94. Prescripción de las infracciones."
     ]
   ],
   "signifique": [
@@ -67497,6 +68295,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-17",
+      "Artículo 17. Zonas de influencia."
     ]
   ],
   "sirvieren": [
@@ -67669,6 +68473,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-61",
       "Artículo 61. Centros turísticos de recreo, deportivos, "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "singularizados": [
@@ -68413,6 +69223,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-50",
+      "Artículo 50. La transversalidad de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-72",
+      "Artículo 72. Ejecución de las actuaciones."
     ]
   ],
   "situen": [
@@ -68859,6 +69681,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-82",
+      "Artículo 82. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "simplificada": [
@@ -69873,6 +70707,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-27",
       "Artículo 27. Derechos básicos y libertades públicas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-113",
+      "Artículo 113. Balance final de liquidación."
     ]
   ],
   "sismicos": [
@@ -70759,6 +71599,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-62",
       "Artículo 62. Régimen de actuación de las entidades de i"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-9",
+      "Artículo 9. Modificación parcial de la Ley 2/2003, de 1"
     ]
   ],
   "significa": [
@@ -71393,6 +72239,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title10",
       "art-117",
       "Artículo 117. Obligaciones de los titulares de montes y"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho al rechazo y a la retirada de una "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho al alivio del dolor y del sufrimie"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "sistemica": [
@@ -72231,6 +73101,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-121",
+      "Artículo 121. Supresión de las entidades vecinales."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-35",
+      "Artículo 35. Colaboración en la salud global."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
     ]
   ],
   "simplificara": [
@@ -72687,6 +73581,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-bis",
+      "Artículo 57 bis. Finalidad."
     ]
   ],
   "siembras": [
@@ -72827,6 +73727,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-67",
       "Artículo 67. Condiciones que deben cumplir las repoblac"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
     ]
   ],
   "sitges": [
@@ -73091,6 +73997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-38",
       "Artículo 38. Órganos colegiados. Composición y funcione"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "simulada": [
@@ -73775,6 +74687,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-14",
       "Artículo 14. Estadística oficial."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-55",
+      "Artículo 55. Segunda actividad por razón de las condici"
     ]
   ],
   "siguiere": [
@@ -74617,6 +75535,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-240-bis",
+      "Artículo 240 bis."
     ]
   ],
   "sips": [
@@ -75357,6 +76293,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-39",
       "Artículo 39. Servicios públicos de interés general."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "sinteticos": [
@@ -75485,6 +76427,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
     ]
   ],
   "simplificadas": [
@@ -76801,6 +77755,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-12",
+      "Artículo 12. Control del cumplimiento de las obligacion"
     ]
   ],
   "sistematicas": [
@@ -77061,6 +78021,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-76",
       "Artículo 76. Definición de actuación arqueológica."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ],
   "simplifiquen": [
@@ -77569,6 +78535,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-15",
+      "Artículo 15. Colectivos específicos."
     ]
   ],
   "sincronizacion": [
@@ -78439,6 +79411,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-9",
+      "Artículo 9. Daños en sedes de partidos políticos, sindi"
     ]
   ],
   "simientes": [
@@ -78729,6 +79707,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-bis",
+      "Artículo 132 bis. Elementos del voto electrónico, atrib"
     ]
   ],
   "sicc": [
@@ -79007,6 +79991,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-59-bis",
       "Artículo 59 bis. Derechos generales y ámbito de aplicac"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
     ]
   ],
   "sincronizada": [
@@ -79341,6 +80331,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-182",
       "Artículo 182. Objetivos."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-79",
+      "Artículo 79. Modificación de la Ley 5/2022, de 15 de ju"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "siguiera": [
@@ -79619,6 +80627,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Ayudas excepcionales por daños materiales."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-11",
+      "Artículo 11. Daños en vehículos."
     ]
   ],
   "sialp": [
@@ -80937,6 +81951,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-102",
       "Artículo 102. Registro de Empresas del Sector Forestal."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-70",
+      "Artículo 70. Modificación de la Ley 7/2022, de 3 de nov"
     ]
   ],
   "silicatos": [
@@ -81019,6 +82045,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-36",
       "Artículo 36. Emisión en cadena en servicios de comunica"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "sincronizadas": [
@@ -81535,6 +82567,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "siripq": [
@@ -81813,6 +82851,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-22",
       "Artículo 22. Obligados tributarios."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title4",
+      "art-47",
+      "Artículo 47. Objeto y competencia para el ejercicio del"
     ]
   ],
   "sinergicas": [
@@ -82059,6 +83103,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-106",
       "Artículo 106. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "simbolicos": [
@@ -82387,6 +83437,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "sinarcas": [
@@ -82725,6 +83781,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-30",
       "Artículo 30. Medidas de protección."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
     ]
   ],
   "sisal": [
@@ -82915,6 +83977,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-6",
       "Artículo 6. Identificación de las masas de agua superfi"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
     ]
   ],
   "sica": [
@@ -84269,6 +85337,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-58",
       "Artículo 58. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-53",
+      "Artículo 53. Sanidad. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-57",
+      "Artículo 57. Granjas cinegéticas."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sintomatico": [
@@ -84331,6 +85417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "sintonia": [
@@ -84713,6 +85805,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-949-2001-de-3",
       "Artículo primero. Modificación del Real Decreto 949/200"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-31",
+      "Artículo 31. Órganos de selección."
     ]
   ],
   "simboliza": [
@@ -86365,6 +87463,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-13",
       "Artículo 13. Proyecto técnico."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-13",
+      "Artículo 13. Proyecto técnico."
     ]
   ],
   "simetrica": [
@@ -86783,6 +87887,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
     ]
   ],
   "sintiese": [
@@ -87149,6 +88259,134 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ]
+  ],
+  "sindics": [
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-15",
+      "Artículo 15. La iniciativa de oficio."
+    ]
+  ],
+  "sindicas": [
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-17",
+      "Artículo 17. Órganos de la sindicatura."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-20",
+      "Artículo 20. Composición del Consejo y régimen jurídico"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-21",
+      "Artículo 21. Funciones de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-22",
+      "Artículo 22. Los auditores."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23-bis",
+      "Artículo 23 bis."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ]
+  ],
+  "sigo": [
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ]
+  ],
+  "simpatizantes": [
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ]
+  ],
+  "sintonizarse": [
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-9",
+      "Artículo 9. Derechos de las personas con discapacidad."
+    ]
+  ],
+  "siap": [
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
+    ]
+  ],
+  "sinai": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ]
 };

@@ -9573,6 +9573,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-91",
       "Artículo 91. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "bienal": [
@@ -10127,6 +10133,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-37",
       "Artículo 37. Concurso de méritos."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
     ]
   ],
   "biblioteca": [
@@ -13825,6 +13837,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones de coordinación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones en materia de coordinación."
+    ],
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "bibliograficos": [
@@ -14195,6 +14225,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-49-bis",
       "Artículo 49 bis. Historia Social Única."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-30",
+      "Artículo 30. Protección de datos personales en las soli"
     ]
   ],
   "biometricas": [
@@ -14805,6 +14841,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
     ]
   ],
   "bingo": [
@@ -15463,6 +15505,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-11",
       "Artículo 11. Consejo de Diálogo Civil de Cataluña."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "biotecnologia": [
@@ -18459,6 +18507,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "biodegradable": [
@@ -18907,6 +18961,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-25-bis",
+      "Artículo 25 bis. Derechos en relación con la atención s"
     ]
   ],
   "bilateralmente": [
@@ -19051,6 +19111,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-50",
       "Artículo 50. Recursos económicos."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-24",
+      "Artículo 24. Carácter y periodicidad de las reuniones."
     ]
   ],
   "biotecnologias": [
@@ -20385,6 +20451,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "biomedica": [
@@ -22025,6 +22097,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title7",
       "art-78",
       "Artículo 78. Funciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title9",
+      "art-73",
+      "Artículo 73. Ética asistencial."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-31",
+      "Artículo 31. Comités de bioética asistencial."
     ]
   ],
   "bioliquido": [
@@ -22253,6 +22343,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisiones Provinciales y de Ceuta y Melil"
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "bimestrales": [
@@ -24009,6 +24105,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title1",
+      "art-5",
+      "Artículo 5. Sede."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "bibliometricos": [
@@ -24237,6 +24345,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Delimitación de la parte española de las De"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "biotecnologica": [
@@ -24349,6 +24463,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-40",
       "Artículo 40. Actualización de la Cartera de prestacione"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-21",
+      "Artículo 21. Participación."
     ]
   ],
   "bizkaia": [
@@ -24381,6 +24501,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
       "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-1",
+      "Artículo 1. Composición y forma de elección."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "biologos": [
@@ -25583,6 +25715,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-116",
       "Artículo 116. Determinaciones generales."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "biosimilar": [
@@ -26035,6 +26173,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-110",
       "Artículo 110. Comisión Andaluza contra la Violencia, el"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title5",
+      "art-73",
+      "Artículo 73. Funciones del Consejo Asesor de Servicios "
     ]
   ],
   "bisabuelo": [
@@ -26275,6 +26419,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title14",
       "art-147",
       "Artículo 147. Mejora de la conectividad del hábitat."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "biera": [
@@ -28211,6 +28361,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-103",
       "Artículo 103. Red de concejos orgullosos."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Vasco de la Competen"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-15",
+      "Artículo 15. Funciones de la Secretaría General."
     ]
   ],
   "biofisico": [
@@ -28331,6 +28493,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title29",
       "art-29-18",
       "Artículo 29.2-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-49",
+      "Artículo 49. Derechos sobre los tejidos o muestras biol"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-38",
+      "Artículo 38. Derechos relacionados con la investigación"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-39",
+      "Artículo 39. Derechos relacionados con los resultados d"
     ]
   ],
   "biomicroscopia": [
@@ -28435,6 +28615,38 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ]
+  ],
+  "biosicosocial": [
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-87",
+      "Artículo 87. Profesionales y salud pública."
+    ]
+  ],
+  "bidegoyan": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "bilbo": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "biunivocamente": [
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-23",
+      "Artículo 23. Cierres."
     ]
   ]
 };

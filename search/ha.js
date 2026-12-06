@@ -15275,6 +15275,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-50",
       "Artículo 50. De las funciones de policía, vigilancia e "
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "hacerlo": [
@@ -17945,6 +17957,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-137",
       "Artículo 137. Servicio activo."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-73",
+      "Artículo 73. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-71",
+      "Artículo 71. Aportaciones obligatorias."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-13",
+      "Artículo 13. Obligaciones de las personas beneficiarias"
     ]
   ],
   "haciendo": [
@@ -24363,6 +24399,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-59-bis",
       "Artículo 59 bis."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title3",
+      "art-18",
+      "Artículo 18. Colaboración externa."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-121",
+      "Artículo 121. Supresión de las entidades vecinales."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-114",
+      "Artículo 114."
     ]
   ],
   "habilitadas": [
@@ -27239,6 +27293,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "habilitantes": [
@@ -31969,6 +32035,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-68",
       "Artículo 68. Validez de las licencias de otras administ"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "habilita": [
@@ -33439,6 +33517,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-289",
       "Artículo 289. Circunstancias agravantes y atenuantes."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-12",
+      "Artículo 12. Escritura de constitución."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-64",
+      "Artículo 64."
     ]
   ],
   "habil": [
@@ -35655,6 +35745,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-147",
       "Artículo 147. Excedencia voluntaria incentivada."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title2",
+      "art-6",
+      "Artículo 6. Presunción de obtención de rentas no declar"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-44",
+      "Artículo 44. Convocatoria."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-22",
+      "Artículo 22. Convocatoria."
     ]
   ],
   "habituales": [
@@ -39187,6 +39295,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-21",
+      "Artículo 21. Provisiones."
     ]
   ],
   "haberle": [
@@ -40285,6 +40399,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title25",
       "art-757",
       "Artículo 757."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "habilitado": [
@@ -41339,6 +41459,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "articulos-55-infracciones-especificas-en-materia-de-activida",
       "Artículos 55. Infracciones específicas en materia de ac"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "hallados": [
@@ -43929,6 +44055,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "haciendas": [
@@ -45619,6 +45757,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-85",
       "Artículo 85. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-29",
+      "Artículo 29. Baja obligatoria."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-10",
+      "Artículo 10. Visado, rehabilitación y reactivación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-37",
+      "Artículo 37. Exención por reinversión de beneficios ext"
     ]
   ],
   "hallarse": [
@@ -49143,6 +49305,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-36",
       "Artículo 36. Procedimiento para aprobar los estatutos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-21",
+      "Artículo 21. Iniciativa."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-37",
+      "Artículo 37. Resolución de la solicitud de acceso a la "
     ]
   ],
   "hacerlas": [
@@ -51031,6 +51205,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-117",
       "Artículo 117. Revisión de la autorización."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-octies",
+      "Artículo 57 octies. Revisión de la autorización."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-181",
+      "Artículo 181."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-135",
+      "Artículo 135. Continuidad de los socios trabajadores en"
     ]
   ],
   "habida": [
@@ -52439,6 +52637,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-62",
       "Artículo 62. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-13",
+      "Artículo 13. Campañas de información."
     ]
   ],
   "hayanse": [
@@ -52677,6 +52887,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-30",
       "Artículo 30. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-23",
+      "Artículo 23. Limitaciones al empleo de armas de caza."
     ]
   ],
   "harinas": [
@@ -53221,6 +53437,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-69",
       "Artículo 69. Faltas graves."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23",
+      "Artículo 23. Gastos fiscalmente no deducibles."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-36",
+      "Artículo 36. Exención de las rentas obtenidas en el ext"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "habiendolos": [
@@ -55059,6 +55293,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-10",
       "Artículo 10. Fondo de compensación interinsular."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-53",
+      "Artículo 53. Rendición social de cuentas."
     ]
   ],
   "hallada": [
@@ -55321,6 +55561,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-23",
       "Artículo 23. Modificaciones del trazado."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-114",
+      "Artículo 114."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-87",
+      "Artículo 87. Agrupaciones españolas de interés económic"
     ]
   ],
   "habla": [
@@ -55913,6 +56165,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-octies",
+      "Artículo 132 octies."
     ]
   ],
   "habitan": [
@@ -56951,6 +57215,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-31",
       "Artículo 31. Venta de entradas."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-11",
+      "Artículo 11. Obligaciones en materia de publicidad acti"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-36",
+      "Artículo 36. Tramitación de la solicitud de acceso a la"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "habilitaba": [
@@ -60075,6 +60357,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-80",
       "Artículo 80. Definición y fines."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-92",
+      "Artículo 92. La fusión de municipios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-56",
+      "Artículo 56. Recarga artificial en las masas de agua su"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "hablantes": [
@@ -60207,6 +60513,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "habitar": [
@@ -60335,6 +60647,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-38",
       "Artículo 38. La calificación administrativa."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hacerles": [
@@ -60505,6 +60823,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidades."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "haberlas": [
@@ -60787,6 +61111,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-47",
       "Artículo 47. Movimiento de ganado indocumentado."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-88",
+      "Artículo 88. Prolongación de la explotación."
     ]
   ],
   "habia": [
@@ -61257,6 +61587,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-18-bis",
+      "Artículo 18 bis. Renovación de los cotos de caza."
     ]
   ],
   "habitacional": [
@@ -61941,6 +62277,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-64",
       "Artículo 64. Premio por descubrimiento."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-21",
+      "Artículo 21. Provisiones."
     ]
   ],
   "hallarsele": [
@@ -62459,6 +62807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Obligaciones de las personas profesionales "
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-63",
+      "Artículo 63. Deberes en el acceso y uso de los servicio"
     ]
   ],
   "hacerle": [
@@ -63295,6 +63649,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-6",
       "Artículo 6. Objetivos del sistema público de servicios "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la información clínica en el proc"
     ]
   ],
   "habitada": [
@@ -63607,6 +63967,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-59-2",
       "Artículo 59 nonies. Competencia de los Servicios Social"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-27",
+      "Artículo 27. Acceso a la vivienda."
     ]
   ],
   "hacerlos": [
@@ -63855,6 +64221,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-13",
+      "Artículo 13. El derecho a las acciones preventivas de s"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-23",
+      "Artículo 23. Ceses y tomas de posesión del personal est"
     ]
   ],
   "habilitarla": [
@@ -64797,6 +65175,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-93",
       "Artículo 93. Percepción y destino."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "habitarlas": [
@@ -65163,6 +65547,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-15",
+      "Artículo 15. Facultades de la administración."
     ]
   ],
   "halar": [
@@ -66523,6 +66913,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-51",
       "Artículo 51. Clases de servicios sociales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title3",
+      "art-61",
+      "Artículo 61."
     ]
   ],
   "habilidad": [
@@ -67201,6 +67597,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-621-76",
       "Artículo 621-77. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-117",
+      "Artículo 117. Obligaciones de servicio público."
     ]
   ],
   "hangares": [
@@ -67581,6 +67983,38 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-222",
       "Artículo 222. Características del sistema de expropiaci"
+    ]
+  ],
+  "hasten": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-103",
+      "Artículo 103."
+    ]
+  ],
+  "has": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "hau": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ]
+  ],
+  "hacerselos": [
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-4",
+      "Artículo 4. Exclusiones del ámbito de aplicación de la "
     ]
   ]
 };

@@ -6387,6 +6387,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-23",
       "Artículo 23. Red Vasca para la Emancipación Juvenil."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-8",
+      "Artículo 8. La sensibilización y divulgación del valor "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-23",
+      "Artículo 23. Reutilización y apertura de datos."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "torax": [
@@ -8799,6 +8823,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-12",
       "Artículo 12. El consentimiento informado."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-37",
+      "Artículo 37. Medidas cautelares por la comisión de las "
     ]
   ],
   "tomo": [
@@ -9035,6 +9065,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-52",
       "Artículo 52. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-58",
+      "Artículo 58. Supuestos de exención de responsabilidad."
     ]
   ],
   "toxicomania": [
@@ -13675,6 +13711,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "toxinicas": [
@@ -15657,6 +15705,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-531-4",
       "Artículo 531-4. Clases de tradición."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-98",
+      "Artículo 98."
     ]
   ],
   "tomadora": [
@@ -19027,6 +19087,36 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-30",
+      "Artículo 30. Bases de las convocatorias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-169",
+      "Artículo 169. Normas comunes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de la ciudadanía en"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title5",
+      "art-29",
+      "Artículo 29. Deber de secreto."
     ]
   ],
   "toxicomanos": [
@@ -22065,6 +22155,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-107",
+      "Artículo 107. Cambio de denominación."
     ]
   ],
   "topografico": [
@@ -23389,6 +23485,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-2",
+      "Artículo 57 nonies. Obligaciones de los titulares de la"
     ]
   ],
   "totalizacion": [
@@ -24303,6 +24405,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-82",
       "Artículo 82. Modificación de la Ley 11/1997, de 24 de a"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-49",
+      "Artículo 49. Planes y programas de inspección y control"
     ]
   ],
   "toxica": [
@@ -24651,6 +24759,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title13",
       "art-13-7",
       "Artículo 13.1-7 Cuota íntegra."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "tomarlo": [
@@ -25395,6 +25509,60 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-22",
       "Artículo 22. Función de control."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-88",
+      "Artículo 88. Desarrollo de la labor inspectora."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-65",
+      "Artículo 65. Grupos de interés."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-67",
+      "Artículo 67. Inscripción."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-23",
+      "Artículo 23. Ceses y tomas de posesión del personal est"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-246-ter",
+      "Artículo 246 ter. Nombramiento, adjudicación de plazas "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-252",
+      "Artículo 252. Adjudicaciones y tomas de posesión."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title4",
+      "art-17",
+      "Artículo 17. Personal."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title10",
+      "art-40",
+      "Artículo 40. Personal."
     ]
   ],
   "tolerancias": [
@@ -25553,6 +25721,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-41",
       "Artículo 41. Ajustes razonables y tolerancias admisible"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "totalizador": [
@@ -27375,6 +27549,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-40",
       "Artículo 40. Responsables."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-63",
+      "Artículo 63. Extensión de responsabilidad."
     ]
   ],
   "tomate": [
@@ -29463,6 +29643,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
     ]
   ],
   "torrevieja": [
@@ -30389,6 +30575,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "tormes": [
@@ -31961,6 +32153,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title17",
       "art-8-4",
       "Artículo 8. Lugar de implantación y cubetos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas de seguridad en las cacerías."
     ]
   ],
   "tonfas": [
@@ -32599,6 +32797,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "tossa": [

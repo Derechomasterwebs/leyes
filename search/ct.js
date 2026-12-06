@@ -408,5 +408,25 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-34",
       "Artículo 34. Comisión Técnica de Actividades de las Ill"
     ]
+  ],
+  "ctti": [
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-3",
+      "Artículo 3. Régimen jurídico."
+    ]
   ]
 };

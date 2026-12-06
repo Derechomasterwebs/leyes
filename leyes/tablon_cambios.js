@@ -1,7 +1,7 @@
 // Tablón cronológico de cambios normativos consolidados.
 window.BOE_TABLON_CAMBIOS = {
-  "generado": "2026-12-06T05:02:46.412526+00:00",
-  "total": 97,
+  "generado": "2026-12-06T05:32:37.723858+00:00",
+  "total": 99,
   "entradas": [
     {
       "fecha": "2026-12-03",
@@ -10042,6 +10042,168 @@ window.BOE_TABLON_CAMBIOS = {
       "indiceScript": "leyes/BOE-A-2026-13373/indice.js"
     },
     {
+      "fecha": "2026-06-19",
+      "idBoe": "BOE-A-2026-13298",
+      "titulo": "Ley del Principado de Asturias 4/2026, de 28 de mayo, de Cooperativas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Concepto y denominación.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Domicilio social y página web corporativa.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Responsabilidad.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Actividad cooperativizada y operaciones con terceras personas.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Secciones.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Acuerdos y representación de las secciones.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Constitución y número mínimo de personas socias.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modalidad de constitución.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Sociedad cooperativa en constitución.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Contenido de los estatutos.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Escritura de constitución.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Inscripción de la cooperativa.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Objeto, naturaleza y ámbito competencial.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Funciones.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Principios registrales y eficacia.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Organización.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Calificación.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Actos inscribibles.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Persona socia usuaria.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Persona socia de trabajo.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Persona socia usuaria temporal.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Persona socia colaboradora.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Persona socia inactiva.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Derechos.",
+          "nota": "Ref. BOE-A-2026-13298 (vigencia 2026-08-10)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-13298/indice.js"
+    },
+    {
       "fecha": "2026-06-12",
       "idBoe": "BOE-A-2026-12712",
       "titulo": "Real Decreto 467/2026, de 10 de junio, por el que se regulan la devolución y destrucción de sustancias estupefacientes y psicotrópicas y de medicamentos estupefacientes por las oficinas y servicios de farmacia.",
@@ -10352,6 +10514,168 @@ window.BOE_TABLON_CAMBIOS = {
         }
       ],
       "indiceScript": "leyes/BOE-A-2026-12710/indice.js"
+    },
+    {
+      "fecha": "2026-06-11",
+      "idBoe": "BOE-A-2026-12613",
+      "titulo": "Ley Foral 9/2026, de 20 de mayo, de Archivos, Gestión de Documentos y Patrimonio Documental.",
+      "rango": "Ley Foral",
+      "ambito": "Autonómico",
+      "estado": "Nueva",
+      "proximaVigencia": "",
+      "articulosAfectados": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley foral.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Protección y régimen jurídico.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Defensa y puesta en valor.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Censo de Archivos y Patrimonio Documental de Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Digitalización.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Adquisición de documentos de interés para Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Difusión del Patrimonio Documental de Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Delimitación.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inalienabilidad, inembargabilidad e imprescriptibilidad. Deber de recuperación.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Responsabilidad de los titulares de Patrimonio Documental de Navarra de titularidad pública.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Documentación generada o recibida en el ejercicio de funciones públicas y traspaso de funciones entre unidades administrativas de las Administraciones públicas de Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Extinción de organismos o entidades de carácter público.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Documentación de entidades que dejan de tener carácter público.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Documentación de entidades privadas que presten servicios públicos o contribuyan al ejercicio de funciones públicas en Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Delimitación.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Obligaciones de las personas y entidades titulares y poseedoras de Patrimonio Documental de Navarra de titularidad privada.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Expropiación forzosa.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Tanteo y retracto.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Delimitación y finalidades del Sistema Archivístico de Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Estructura del Sistema Archivístico de Navarra.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Departamento competente en materia de archivos, gestión de documentos y patrimonio documental.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Consejo Navarro de la Cultura y las Artes.",
+          "nota": "Ref. BOE-A-2026-12613 (vigencia 2026-08-02)",
+          "derogado": false
+        }
+      ],
+      "indiceScript": "leyes/BOE-A-2026-12613/indice.js"
     },
     {
       "fecha": "2026-06-10",

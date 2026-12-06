@@ -23031,6 +23031,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. Derechos de las personas en relación con lo"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-60",
+      "Artículo 60. Fines."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-49",
+      "Artículo 49. Principio orientador de la Administración "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios generales de funcionamiento e in"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-67",
+      "Artículo 67. La actividad inspectora."
     ]
   ],
   "ordenadora": [
@@ -23375,6 +23399,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones con carácter general en mater"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-180",
+      "Artículo 180. La inspección de cooperativas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-183",
+      "Artículo 183. Sanciones y procedimiento sancionador."
     ]
   ],
   "ordenadas": [
@@ -26137,6 +26173,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-39",
+      "Artículo 39. Participación social."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-26",
+      "Artículo 26. Obligaciones de las personas y entidades q"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de revocación y reintegro."
     ]
   ],
   "ordenados": [
@@ -27317,6 +27377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title15",
       "art-192",
       "Artículo 192. Principios orientadores de la actividad n"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title7",
+      "art-87",
+      "Artículo 87. Efectos de los conciertos o de cualquier o"
     ]
   ],
   "ordenara": [
@@ -28857,6 +28923,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-88",
       "Artículo 88. Personas responsables."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos responsables."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-245",
+      "Artículo 245. Convocatorias para obtención habilitación"
     ]
   ],
   "organizativas": [
@@ -31143,6 +31221,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-18",
       "Artículo 18. Titulares."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "organizarse": [
@@ -31547,6 +31631,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-89",
       "Artículo 89. Estructura."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-137",
+      "Artículo 137. Objeto."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
     ]
   ],
   "organizan": [
@@ -32077,6 +32173,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-244",
       "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-159",
+      "Artículo 159. Objeto."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-5",
+      "Artículo 5. Compromisos generales de transparencia."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "ordenando": [
@@ -32811,6 +32925,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-9",
       "Artículo 9. Incumplimiento de los requisitos."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-30",
+      "Artículo 30. Procedimiento sancionador."
     ]
   ],
   "ordenado": [
@@ -37869,6 +37989,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-20",
       "Artículo 20. Sobrecontratación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-67",
+      "Artículo 67. Normas comunes a las deducciones previstas"
     ]
   ],
   "organizados": [
@@ -40047,6 +40173,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-35",
       "Artículo 35. Sistemas de provisión de puestos de trabaj"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-103",
+      "Artículo 103. Avocación."
     ]
   ],
   "ordenarle": [
@@ -41421,6 +41553,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-138",
       "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
     ]
   ],
   "organiza": [
@@ -42299,6 +42437,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-86",
       "Artículo 86. Principios de la ordenación territorial."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-31",
+      "Artículo 31. Estructura básica."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-12",
+      "Artículo 12. Estructura funcional."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-22",
+      "Artículo 22. Organización territorial."
     ]
   ],
   "organicas": [
@@ -44381,6 +44543,36 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-45",
       "Artículo 45. Las relaciones de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-25",
+      "Artículo 25. Ordenación jerárquica."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogos."
     ]
   ],
   "organizaran": [
@@ -47803,6 +47995,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-85",
       "Artículo 85. Pastos, caza, setas, frutos, plantas aromá"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title4",
+      "art-50",
+      "Artículo 50. Concepto del patrimonio local."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-55",
+      "Artículo 55. Plataforma de gobierno abierto."
     ]
   ],
   "orientar": [
@@ -50903,6 +51107,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidades de la actividad administrativa "
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-25",
+      "Artículo 25. Funciones de la consejería competente en m"
     ]
   ],
   "oralmente": [
@@ -51355,6 +51565,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-18",
+      "Artículo 18. Funciones del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-83",
+      "Artículo 83."
     ]
   ],
   "oral": [
@@ -54393,6 +54615,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-108",
       "Artículo 108. Actuaciones previas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "originar": [
@@ -55121,6 +55349,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-37",
       "Artículo 37. Concesiones y autorizaciones en montes de "
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-65",
+      "Artículo 65. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-43",
+      "Artículo 43. Información previa al consentimiento infor"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-62",
+      "Artículo 62. Deberes en relación con los profesionales "
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-124",
+      "Artículo 124. Régimen económico."
     ]
   ],
   "organizado": [
@@ -58453,6 +58705,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-79",
       "Artículo 79. Obligaciones de los notarios."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-241",
+      "Artículo 241. Funciones de Tesorería."
     ]
   ],
   "ordenandose": [
@@ -58593,6 +58857,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-23",
       "Artículo 23. Modificación de la Ley 2/2008, de 28 de ma"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-45",
+      "Artículo 45. Procedimiento de revocación y reintegro."
     ]
   ],
   "originalidad": [
@@ -58909,6 +59179,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-145",
       "Artículo 145. Descalificación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-58",
+      "Artículo 58. Régimen estatutario de la segunda activida"
     ]
   ],
   "originariamente": [
@@ -59229,6 +59505,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title13",
       "art-101",
       "Artículo 101. Obligaciones específicas en el régimen es"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-132",
+      "Artículo 132."
     ]
   ],
   "ordenaran": [
@@ -59831,6 +60113,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes Hidrológicos Específicos y Programa"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-16",
+      "Artículo 16. Servicios Sociales de Atención Especializa"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ornamentacion": [
@@ -61277,6 +61577,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-29",
       "Artículo 29. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ortopedias": [
@@ -61593,6 +61899,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-270",
       "Artículo 270. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "ornamental": [
@@ -63991,6 +64303,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-27",
+      "Artículo 27. Modalidad de acceso a la información públi"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-31",
+      "Artículo 31. Daños al dominio público viario."
     ]
   ],
   "originarian": [
@@ -64283,6 +64607,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-12",
       "Artículo 12. Municipios de preferente localización."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-100",
+      "Artículo 100. Transformación de una sociedad cooperativ"
     ]
   ],
   "originadas": [
@@ -66373,6 +66703,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title13",
       "art-140",
       "Artículo 140. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Encargos de los poderes adjudicadores "
     ]
   ],
   "ordinales": [
@@ -66609,6 +66945,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10",
       "Artículo 10. Reducciones en transmisiones mortis causa."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
     ]
   ],
   "ordinal": [
@@ -67103,6 +67445,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Reducciones en transmisiones inter viv"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-29",
+      "Artículo 29. Métodos para la determinación del valor de"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-32",
+      "Artículo 32. Prestaciones de servicios por socios profe"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-53",
+      "Artículo 53. Tributación mínima."
     ]
   ],
   "originarias": [
@@ -67835,6 +68195,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-21",
       "Artículo 21. Requisitos necesarios para el inicio y el "
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección del consumidor y usuario."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-28",
+      "Artículo 28. Entidades organizadoras."
     ]
   ],
   "organizadora": [
@@ -68203,6 +68575,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-31",
       "Artículo 31. Venta de entradas."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-28",
+      "Artículo 28. Entidades organizadoras."
     ]
   ],
   "organizada": [
@@ -69873,6 +70251,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-80",
       "Artículo 80. Instrumentos de selección."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-11",
+      "Artículo 11. Medios de información para el ejercicio de"
     ]
   ],
   "originaron": [
@@ -70163,6 +70547,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-39",
       "Artículo 39. Retención de pagos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-105",
+      "Artículo 105. Gradación."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-36",
+      "Artículo 36. Retención de pagos."
     ]
   ],
   "ordeno": [
@@ -70959,6 +71355,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-11",
       "Artículo 11. Retribuciones del personal funcionario."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-17",
+      "Artículo 17. Retribuciones del personal funcionario."
     ]
   ],
   "ordenen": [
@@ -71303,6 +71705,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-51",
       "Artículo 51. Actuaciones de control sanitario."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-76",
+      "Artículo 76. Actuaciones preventivas en materia de salu"
     ]
   ],
   "ordenare": [
@@ -73247,6 +73655,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-35",
       "Artículo 35. El restablecimiento del orden jurídico per"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación parcial de la Ley 20/1998, de"
     ]
   ],
   "orientativo": [
@@ -73819,6 +74239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-5",
       "Artículo 5. Funciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-163",
+      "Artículo 163."
     ]
   ],
   "ornamentales": [
@@ -75529,6 +75955,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-49",
+      "Artículo 49. Principio orientador de la Administración "
     ]
   ],
   "orientadora": [
@@ -75815,6 +76247,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-130",
       "Artículo 130. Comisión de desamparo y tutela."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-15",
+      "Artículo 15. Información institucional y organizativa."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Ejecutivo. Composición y funcion"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title2",
+      "art-9",
+      "Artículo 9. Personal al servicio del Instituto de Finan"
     ]
   ],
   "orquestas": [
@@ -76203,6 +76653,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-126",
       "Artículo 126. Sistema registral forestal de Galicia."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-13",
+      "Artículo 13. Baremos o criterios orientativos."
     ]
   ],
   "origenes": [
@@ -76859,6 +77315,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestación profesional para la inclusión s"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Recursos para víctimas de violencia"
     ]
   ],
   "ortofotografias": [
@@ -77233,6 +77695,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-37",
       "Artículo 37. Regeneración urbana."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-29",
+      "Artículo 29. Impugnación de actos."
     ]
   ],
   "originador": [
@@ -77491,6 +77959,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title5",
       "art-95",
       "Artículo 95. De la biomasa forestal."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
     ]
   ],
   "originaren": [
@@ -78045,6 +78519,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-80",
       "Artículo 80."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-69",
+      "Artículo 69. Requisitos de la solicitud."
     ]
   ],
   "oran": [
@@ -78845,6 +79325,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-85",
       "Artículo 85. La carrera profesional. Concepto."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-23",
+      "Artículo 23. Otras disposiciones en materia de personal"
     ]
   ],
   "orines": [
@@ -78891,6 +79377,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "orina": [
@@ -79223,6 +79715,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-30",
       "Artículo 30."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-376",
+      "Artículo 376. Designación en atención al número de voto"
     ]
   ],
   "organizo": [
@@ -79359,6 +79857,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación de la Ley."
     ]
   ],
   "ordenarte": [
@@ -79897,6 +80401,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-10",
       "Artículo 10. Funciones."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
     ]
   ],
   "ordenarlo": [
@@ -80099,6 +80609,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-59",
       "Artículo 59. Prestaciones complementarias."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestación sanitaria."
     ]
   ],
   "ortopedicos": [
@@ -80145,6 +80661,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "orbigo": [
@@ -80547,6 +81069,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title21",
       "art-195",
       "Artículo 195. Función de salvaguarda de los derechos en"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-53-bis",
+      "Artículo 53 bis. Encargos de los poderes adjudicadores "
     ]
   ],
   "organizandolos": [
@@ -81559,6 +82087,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-81",
       "Artículo 81. De la organización."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title2",
+      "art-6",
+      "Artículo 6. Calidad de los servicios."
     ]
   ],
   "organoleptica": [
@@ -81705,6 +82239,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "orce": [
@@ -81721,6 +82261,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "ordizia": [
@@ -81729,6 +82275,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "orgiva": [
@@ -81745,6 +82297,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "orgaz": [
@@ -82059,6 +82617,50 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-100",
       "Artículo 100. Presentación de solicitudes."
+    ]
+  ],
+  "ortografia": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ]
+  ],
+  "orozko": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "orduna": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "organizatoria": [
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-187",
+      "Artículo 187."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title1",
+      "art-4-2",
+      "Artículo 4. Potestades administrativas generales."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title3",
+      "art-4-2",
+      "Artículo 4. Potestades administrativas generales."
     ]
   ]
 };

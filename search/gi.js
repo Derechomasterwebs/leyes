@@ -657,6 +657,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-15",
       "Artículo 15. Modificación de la Ley 7/1995, de 6 de abr"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-7",
+      "Artículo 7. Acuerdos y representación de las secciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-71",
+      "Artículo 71. La dirección."
     ]
   ],
   "girar": [
@@ -2381,6 +2393,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title11",
       "art-39",
       "Artículo 39. Supuestos especiales de aplazamiento y fra"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-90",
+      "Artículo 90. Caducidad."
     ]
   ],
   "girona": [
@@ -2955,6 +2973,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-18",
       "Artículo 18. Tasas del artículo 30 de la Ley 24/1998, d"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
   ],
   "gitanas": [
@@ -3001,6 +3025,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-2-1979-de-3",
       "Artículo primero. Modificación de la Ley Orgánica 2/197"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-1",
+      "Artículo 1. Composición y forma de elección."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "giese": [
@@ -3673,6 +3709,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title5",
       "art-119",
       "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-241",
+      "Artículo 241. Funciones de Tesorería."
     ]
   ],
   "gitanos": [
@@ -3743,6 +3785,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65-ter",
+      "Artículo 65 ter. Deducción por inversiones en espectácu"
     ]
   ],
   "girandose": [

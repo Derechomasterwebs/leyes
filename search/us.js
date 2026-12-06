@@ -10317,6 +10317,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-145",
       "Artículo 145. Actuaciones de control del personal ferro"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-44",
+      "Artículo 44. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-6",
+      "Artículo 6. Derechos y obligaciones de la ciudadanía en"
     ]
   ],
   "usufructuario": [
@@ -11959,6 +11971,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-124",
       "Artículo 124. Régimen económico."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-152",
+      "Artículo 152. Régimen económico."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-108",
+      "Artículo 108. Delegación de firma."
     ]
   ],
   "usura": [
@@ -12633,6 +12657,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligación de realizar ajustes razonables "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-61",
+      "Artículo 61. Finalidades de la gobernanza de los activo"
     ]
   ],
   "usada": [
@@ -12821,6 +12851,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-25",
       "Artículo 25. Acceso a la vivienda."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-46",
+      "Artículo 46. Bancos Públicos del Agua."
     ]
   ],
   "usb": [
@@ -12893,6 +12929,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-57",
       "Artículo 57. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
     ]
   ],
   "usarlas": [
@@ -13843,6 +13885,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-26",
       "Artículo 26. De la usucapión o prescripción adquisitiva"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-103",
+      "Artículo 103."
     ]
   ],
   "usuj": [
@@ -14109,6 +14157,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-57",
       "Artículo 57. Potestad de recuperación posesoria."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "usucapir": [
@@ -14291,6 +14345,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "usurpen": [
@@ -14299,6 +14359,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-61",
       "Artículo 61. Responsabilidades."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-117",
+      "Artículo 117."
     ]
   ],
   "usucapidos": [
@@ -14363,6 +14429,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-11",
       "Artículo 11. Recuperación de oficio."
+    ]
+  ],
+  "usurpadora": [
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-148",
+      "Artículo 148. Desahucio administrativo."
     ]
   ]
 };

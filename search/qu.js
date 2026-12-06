@@ -6525,6 +6525,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-92",
       "Artículo 92. Contabilización y quebranto de la garantía"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-129",
+      "Artículo 129. Medidas para garantizar la seguridad en l"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "quedara": [
@@ -8815,6 +8827,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-180",
       "Artículo 180. Petición de excusas y reparación de los d"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "quality": [
@@ -9077,6 +9095,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-10",
       "Artículo 10. Información sobre listas de espera."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-42",
+      "Artículo 42. Consentimiento informado."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
     ]
   ],
   "quinientos": [
@@ -9487,6 +9523,54 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-1",
       "Artículo 1. Aplicación de las mejoras voluntarias del s"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-43",
+      "Artículo 43. Cartografía."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-44",
+      "Artículo 44. Convocatoria."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-45",
+      "Artículo 45. Otros tipos de convocatoria."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-50",
+      "Artículo 50. Asambleas generales mediante delegados."
     ]
   ],
   "quorum": [
@@ -14481,6 +14565,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-85",
+      "Artículo 85. Presidencia de la Autoridad Vasca de Trans"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-359",
+      "Artículo 359."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "queja": [
@@ -17921,6 +18029,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-70",
       "Artículo 70. Reparos de la Intervención."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-7",
+      "Artículo 7. Créditos ampliables."
     ]
   ],
   "quebrados": [
@@ -18291,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title13",
       "art-129",
       "Artículo 129. Calificación de las infracciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-166",
+      "Artículo 166."
     ]
   ],
   "quedado": [
@@ -21033,6 +21153,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-37",
       "Artículo 37. Convocatoria."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-48",
+      "Artículo 48. Asamblea general de personas delegadas."
     ]
   ],
   "quepa": [
@@ -23001,6 +23127,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-40",
+      "Artículo 40. Derechos relacionados con la información a"
     ]
   ],
   "quisiera": [
@@ -23129,6 +23267,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-116",
       "Artículo 116. Transmisión de derechos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-104",
+      "Artículo 104. Nombramiento de liquidadores."
     ]
   ],
   "querella": [
@@ -24225,6 +24369,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "quebrantado": [
@@ -24699,6 +24849,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-94",
       "Artículo 94. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-15",
+      "Artículo 15. Imputación temporal. Inscripción contable "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-43",
+      "Artículo 43. Reducción de bases liquidables negativas."
     ]
   ],
   "quimica": [
@@ -26901,6 +27063,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-88",
       "Artículo 88. Reactivación de la sociedad."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-87",
+      "Artículo 87. Extinción de las concesiones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de aprobación del gasto y de"
     ]
   ],
   "quieres": [
@@ -27339,6 +27513,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-59",
       "Artículo 59. Régimen de sanciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-107",
+      "Artículo 107. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-80",
+      "Artículo 80. Sanciones."
     ]
   ],
   "quincena": [
@@ -27853,6 +28039,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-15",
       "Artículo 15. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención integral en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-72",
+      "Artículo 72. Conservación de la historia clínica."
     ]
   ],
   "quirurgicas": [
@@ -28113,6 +28311,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-11",
       "Artículo 11. Registro de pacientes en lista de espera d"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-14",
+      "Artículo 14. Prestación sanitaria."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-30",
+      "Artículo 30. Derecho al consentimiento informado."
     ]
   ],
   "queriendo": [
@@ -28483,6 +28693,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-14",
       "Artículo 14. Inscripción de la identidad de los titular"
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-30",
+      "Artículo 30. Desarrollo de las sesiones."
     ]
   ],
   "quisiere": [
@@ -28899,6 +29115,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-35",
+      "Artículo 35. Procedimiento de aprobación del gasto y de"
     ]
   ],
   "quebrantare": [
@@ -29675,6 +29897,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-17",
       "Artículo 17. Unidades de referencia para la identidad d"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-43",
+      "Artículo 43. Información previa al consentimiento infor"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
     ]
   ],
   "quedaria": [
@@ -30835,6 +31069,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-6",
+      "Artículo 6. Objetivos informativos."
     ]
   ],
   "quedasen": [
@@ -30987,6 +31227,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-76",
       "Artículo 76. Imputación de las pérdidas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-87",
+      "Artículo 87. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-26",
+      "Artículo 26. Causas determinantes de las vacantes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-143",
+      "Artículo 143."
     ]
   ],
   "queso": [
@@ -31099,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title11",
       "art-385",
       "Artículo 385. Atentados a bienes histórico-culturales"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-27",
+      "Artículo 27. Responsabilidad de los síndicos o síndicas"
     ]
   ],
   "quitaran": [
@@ -31153,6 +31417,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-145",
       "Artículo 145."
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-11",
+      "Artículo 11. Gestión y liquidación."
     ]
   ],
   "quedarse": [
@@ -31507,6 +31777,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "quincenas": [
@@ -31603,6 +31879,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-organica-10-1995-de-",
       "Artículo primero. Modificación de la Ley Orgánica 10/19"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones muy graves."
     ]
   ],
   "quebrantaren": [
@@ -32839,6 +33121,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-26",
       "Artículo 26. Planes de fomento de reutilización del agu"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "querellas": [
@@ -33031,6 +33325,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quintana": [
@@ -33191,6 +33491,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-139",
       "Artículo 139. Extinción de la responsabilidad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-56",
+      "Artículo 56. Vigencia del cargo, efectos y representaci"
     ]
   ],
   "quiropraxia": [

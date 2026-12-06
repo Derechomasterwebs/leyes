@@ -223,6 +223,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-19",
       "Artículo 19. Planificación de las instalaciones de ener"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64-bis",
+      "Artículo 64 bis. Deducción por inversiones en inmoviliz"
     ]
   ],
   "eolicidad": [

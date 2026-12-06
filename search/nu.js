@@ -7207,6 +7207,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title15",
       "art-195",
       "Artículo 195. Mesas de negociación."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-10",
+      "Artículo 10. Contenido de la autorización."
     ]
   ],
   "nulo": [
@@ -15825,6 +15831,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-9",
       "Artículo 9. Pliegos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-78",
+      "Artículo 78."
     ]
   ],
   "numismatico": [
@@ -15905,6 +15917,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title13",
       "art-68",
       "Artículo 68. Régimen de objetos de arte, antigüedades y"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
     ]
   ],
   "nueces": [
@@ -17021,6 +17039,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-128",
       "Artículo 128. Aprovechamiento medio."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-39",
+      "Artículo 39. Reducción de las rentas procedentes de det"
     ]
   ],
   "numeradas": [
@@ -17425,6 +17449,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-30",
       "Artículo 30. Entradas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
     ]
   ],
   "numericas": [
@@ -20263,6 +20293,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-81",
       "Artículo 81. Calidad nutricional de los menús infantile"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "number": [
@@ -22369,6 +22405,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-6",
+      "Artículo 6."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title4",
+      "art-31",
+      "Artículo 31. Objeto de programas de investigación."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "nube": [
@@ -22993,6 +23047,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63-quater",
+      "Artículo 63 quater. Obras de interés de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "numera": [
@@ -23351,6 +23417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-19",
       "Artículo 19. Consejo Artístico de la ONE. Composición."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-198",
+      "Artículo 198."
     ]
   ],
   "numerarse": [
@@ -23967,6 +24039,42 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-46",
       "Artículo 46. Actas de inspección."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-119",
+      "Artículo 119."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "numerado": [
@@ -24131,6 +24239,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-97",
       "Artículo 97. Elevación del expediente."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "numeraran": [
@@ -24303,6 +24417,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-22",
       "Artículo 22. Atracción, retorno y retención del talento"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
     ]
   ],
   "numeraciones": [
@@ -24681,6 +24801,36 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-33",
       "Artículo 33. Seguridad alimentaria."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-105",
+      "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-106",
+      "Artículo 106. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-79",
+      "Artículo 79. Tipificación de las infracciones."
     ]
   ],
   "nutritivas": [
@@ -24781,6 +24931,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-4",
       "Artículo 4. Planes de fomento de la lectura."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title9",
+      "art-260",
+      "Artículo 260."
     ]
   ],
   "nuts": [
@@ -25107,6 +25263,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-131",
       "Artículo 131. Objeto, naturaleza y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-130",
+      "Artículo 130. Recursos financieros de las entidades loc"
     ]
   ],
   "nules": [
@@ -25513,6 +25675,22 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ]
+  ],
+  "nutricionalmente": [
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
+    ]
+  ],
+  "nutricionista": [
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-22",
+      "Artículo 22. Creación de categorías estatutarias del Se"
     ]
   ]
 };

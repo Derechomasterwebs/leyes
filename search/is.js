@@ -4025,6 +4025,12 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title2",
       "art-14",
       "Artículo 14. Establecimiento de líneas de interés estra"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-9",
+      "Artículo 9. Composición."
     ]
   ],
   "isletas": [
@@ -5295,6 +5301,22 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "title6",
       "art-82",
       "Artículo 82. Marco de relaciones."
+    ]
+  ],
+  "issai": [
+    [
+      "BOE-A-1985-18239",
+      "title1",
+      "art-8",
+      "Artículo 8. Sometimiento al principio de legalidad, val"
+    ]
+  ],
+  "ispaster": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

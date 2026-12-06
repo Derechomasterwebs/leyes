@@ -2507,6 +2507,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-141",
+      "Artículo 141. Auditoría."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-126",
+      "Artículo 126. Posibilidad de existencia de fases."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-127",
+      "Artículo 127. Auditoría externa."
     ]
   ],
   "bloqueada": [
@@ -2557,6 +2575,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "blanca": [
@@ -3533,6 +3557,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos del menor como usuario de los serv"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-19",
+      "Artículo 19. Información sobre la gestión de subvencion"
     ]
   ],
   "bloque": [
@@ -4957,6 +4987,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-33",
+      "Artículo 33. Armas, dispositivos auxiliares y municione"
     ]
   ],
   "bloquearan": [
@@ -5231,6 +5267,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Identificación de tráfico no permitido y tr"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
     ]
   ],
   "blanqueamiento": [
@@ -5247,6 +5289,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title14",
       "art-129-bis",
       "Artículo 129 bis. Derechos de las editoriales de public"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "blaciones": [
@@ -5601,6 +5649,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas y entidades obligadas."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "bloqueables": [

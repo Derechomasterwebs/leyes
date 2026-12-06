@@ -451,6 +451,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "rol": [
@@ -789,6 +795,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-11",
       "Artículo 11. Consumo."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-87",
+      "Artículo 87. Profesionales y salud pública."
     ]
   ],
   "rojo": [
@@ -1861,6 +1873,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-5",
       "Artículo 5. Laboreo del suelo y erosión."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "roles": [
@@ -2163,6 +2181,30 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-63",
+      "Artículo 63. La estrategia de gobernanza de los activos"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-18",
+      "Artículo 18. Creación de un órgano de vigilancia."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "rodeado": [
@@ -3137,6 +3179,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-92",
       "Artículo 92. Acreditación de la identidad profesional."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "rodio": [
@@ -4369,6 +4417,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "rotura": [
@@ -4743,6 +4797,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación parcial del Texto Refundido de"
     ]
   ],
   "rodaje": [
@@ -4931,6 +4997,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-44",
       "Artículo 44. Aportaciones en especie."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "rogado": [
@@ -5671,6 +5749,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-44",
       "Artículo 44. Excepciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -6805,6 +6889,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-98",
       "Artículo 98. Pistas forestales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-44",
+      "Artículo 44. Obras que afectan a la zona de servicio de"
     ]
   ],
   "rotulo": [
@@ -7095,6 +7185,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-33",
       "Artículo 33. Ámbito y contenido."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "rotaciones": [
@@ -8383,6 +8479,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-31",
       "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-19",
+      "Artículo 19. Fomento del sector audiovisual."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "rodean": [
@@ -8791,6 +8899,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-100",
+      "Artículo 100. Régimen de responsabilidades."
     ]
   ],
   "robotizacion": [
@@ -9279,6 +9393,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "rodezno": [
@@ -9441,6 +9567,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title11",
       "art-299",
       "Artículo 299. Funciones de los servicios de inspección."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-176",
+      "Artículo 176."
     ]
   ],
   "romfea": [
@@ -10109,6 +10241,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-22",
       "Artículo 22. Rotación de los atriles y actuación de los"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-234",
+      "Artículo 234. Descripción y ejercicio de funciones públ"
     ]
   ],
   "romanas": [
@@ -10319,6 +10457,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title5",
+      "art-39",
+      "Artículo 39. Coeficiente corrector de tasas portuarias "
     ]
   ],
   "rosarito": [
@@ -11875,6 +12019,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "roturaciones": [
@@ -11913,6 +12063,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-177",
+      "Artículo 177."
     ]
   ],
   "romafobia": [

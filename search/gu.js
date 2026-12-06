@@ -1551,6 +1551,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-145",
       "Artículo 145. Actuaciones de control del personal ferro"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-74",
+      "Artículo 74."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-90",
+      "Artículo 90. Caducidad."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-148",
+      "Artículo 148. Desahucio administrativo."
     ]
   ],
   "guias": [
@@ -5339,6 +5357,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-140",
       "Artículo 140. De la guarda de hecho."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-17",
+      "Artículo 17. Prestación en materia de estudios."
     ]
   ],
   "guardador": [
@@ -6125,6 +6149,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-55",
+      "Artículo 55."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-6-ter",
+      "Artículo 6 ter."
     ]
   ],
   "guardar": [
@@ -8893,6 +8929,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-90",
       "Artículo 90. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "guie": [
@@ -11677,6 +11719,36 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-107",
+      "Artículo 107. Infracciones en materia de inspección e i"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-111",
+      "Artículo 111. Denuncias."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "gubernamental": [
@@ -11787,6 +11859,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. La actividad de influencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-61",
+      "Artículo 61. Garantías y derechos comunes a los diferen"
     ]
   ],
   "guipuzcoa": [
@@ -13753,6 +13831,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-102",
       "Artículo 102. Condiciones particulares de los usos perm"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-136",
+      "Artículo 136. Sociedades Tenedoras de Participaciones E"
     ]
   ],
   "guiara": [
@@ -13919,6 +14003,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-43",
       "Artículo 43. Uso de la inteligencia artificial."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
     ]
   ],
   "guiar": [
@@ -14577,6 +14667,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-98",
       "Artículo 98. Guardas de pesca marítima."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-65",
+      "Artículo 65. De la vigilancia."
     ]
   ],
   "guinovart": [
@@ -15281,6 +15377,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-123",
       "Artículo 123. Declaración de urgente ocupación de deter"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Administración Andaluza de"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-20",
+      "Artículo 20. Elaboración de la planificación."
     ]
   ],
   "guadalquivir": [
@@ -15799,6 +15907,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Administración Andaluza de"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-20",
+      "Artículo 20. Elaboración de la planificación."
     ]
   ],
   "guardan": [
@@ -15947,6 +16073,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-9",
       "Artículo 9. Ejecución de las actuaciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-55",
+      "Artículo 55. Tarifas."
     ]
   ],
   "guepardo": [
@@ -17965,6 +18097,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-22",
       "Artículo 22. Ayudas para la creación de guiones y al de"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "guatemala": [
@@ -18289,6 +18427,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-195",
       "Artículo 195. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "guardamuelles": [
@@ -18297,6 +18441,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-227",
       "Artículo 227. Inspección y vigilancia."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "guerras": [
@@ -18385,6 +18535,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ]
+  ],
+  "guenes": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "guizaburuaga": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

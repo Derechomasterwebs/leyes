@@ -148,5 +148,13 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "art-20",
       "Artículo 20. Establecimientos con libertad horaria."
     ]
+  ],
+  "dva": [
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-29",
+      "Artículo 29. Información y asesoramiento en decisiones "
+    ]
   ]
 };

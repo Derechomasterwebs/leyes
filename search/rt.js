@@ -393,6 +393,12 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "rtc": [
@@ -511,6 +517,44 @@ window.BOE_SEARCH_SHARDS["rt"] = {
       "title3",
       "art-14",
       "Artículo 14. Programa de concienciación social y capaci"
+    ]
+  ],
+  "rtva": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-23",
+      "Artículo 23. Colaboración de la Radio y Televisión públ"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-24",
+      "Artículo 24. Colaboración con la Agencia Pública Empres"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-25",
+      "Artículo 25. Promoción de la marca «Cine andaluz»."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-50",
+      "Artículo 50. Competencia."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-51",
+      "Artículo 51. El servicio público de comunicación audiov"
     ]
   ]
 };

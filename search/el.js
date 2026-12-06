@@ -6971,6 +6971,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-21",
       "Artículo 21. La planificación y evaluación de la políti"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-57",
+      "Artículo 57. Organización y gestión de los procesos de "
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-251",
+      "Artículo 251. Tribunales."
     ]
   ],
   "elaboracion": [
@@ -27817,6 +27829,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-27",
       "Artículo 27. Subcontratación de las actividades subvenc"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-93",
+      "Artículo 93. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-30",
+      "Artículo 30. Subcontratación de las actividades subvenc"
     ]
   ],
   "elegiran": [
@@ -28401,6 +28431,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-55",
       "Artículo 55. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-22",
+      "Artículo 22."
     ]
   ],
   "electorales": [
@@ -30037,6 +30091,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-76",
       "Artículo 76. Contenido de los planes."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-10",
+      "Artículo 10. Gestión coordinada de procedimientos."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-33",
+      "Artículo 33. Duración de los programas."
     ]
   ],
   "electoral": [
@@ -34415,6 +34481,108 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-47",
       "Artículo 47."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-93",
+      "Artículo 93."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-99",
+      "Artículo 99."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-ter",
+      "Artículo 132 ter. Medios materiales de las Mesas y oper"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-quater",
+      "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-sexies",
+      "Artículo 132 sexies. Infracciones electorales en materi"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title6",
+      "art-133",
+      "Artículo 133."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-4",
+      "Artículo 4. Electores y Elegibles."
     ]
   ],
   "elige": [
@@ -36953,6 +37121,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-79",
       "Artículo 79. Cuenta de pérdidas y ganancias consolidada"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-37",
+      "Artículo 37. El archivo de documentos en papel."
     ]
   ],
   "elevadores": [
@@ -37485,6 +37659,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-72",
       "Artículo 72. Presupuestos."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-35",
+      "Artículo 35. Causas de inadmisión de la solicitud de ac"
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-32",
+      "Artículo 32. Contenido."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title3",
+      "art-33",
+      "Artículo 33. Duración de los programas."
     ]
   ],
   "elevada": [
@@ -39169,6 +39361,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-373",
+      "Artículo 373. Presidencia."
     ]
   ],
   "els": [
@@ -41473,6 +41677,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title8",
+      "art-34",
+      "Artículo 34. Votaciones y Acuerdos."
     ]
   ],
   "elegible": [
@@ -42159,6 +42381,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-25",
       "Artículo 25. Derechos y deberes de los vecinos y vecina"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "elevaran": [
@@ -42881,6 +43109,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Comisión de Acceso y Valoración de Documen"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-100",
+      "Artículo 100. Escritura pública de fusión e inscripción"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-251",
+      "Artículo 251. Tribunales."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-50",
+      "Artículo 50. Estatutos."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-55",
+      "Artículo 55. Estatutos."
     ]
   ],
   "elevado": [
@@ -44279,6 +44537,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Declaración de suelo agrario infrautilizad"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-46",
+      "Artículo 46. Constitución de la asamblea."
     ]
   ],
   "electivos": [
@@ -44875,6 +45139,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title11",
       "art-138",
       "Artículo 138. Servicios especiales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-225",
+      "Artículo 225."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "elaborarlo": [
@@ -44931,6 +45213,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-22",
       "Artículo 22. Particularidades en la tramitación del órg"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title8",
+      "art-92",
+      "Artículo 92. Infracciones graves."
     ]
   ],
   "eliminadas": [
@@ -47281,6 +47569,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-57",
       "Artículo 57. Definición y clasificación de las activida"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "eludan": [
@@ -47717,6 +48011,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-138",
       "Artículo 138. Estándares en suelo urbano no consolidado"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-39",
+      "Artículo 39. Régimen presupuestario y de control."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-120",
+      "Artículo 120. Definición."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-153",
+      "Artículo 153."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-18-2",
+      "Artículo 18. Asesores y expertos externos."
     ]
   ],
   "elegidas": [
@@ -48313,6 +48631,48 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-27",
+      "Artículo 27. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-54",
+      "Artículo 54. Duración del cargo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-60",
+      "Artículo 60. Composición y designación de cargos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-64",
+      "Artículo 64. Funciones, nombramiento y responsabilidad."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-126",
+      "Artículo 126. Personas socias trabajadoras a prueba."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-132",
+      "Artículo 132. Suspensión de la relación de trabajo."
     ]
   ],
   "elevados": [
@@ -49041,6 +49401,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-32",
       "Artículo 32. El marco plurianual de financiación de las"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-19",
+      "Artículo 19. Actos inscribibles."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "elevando": [
@@ -49373,6 +49745,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-61",
       "Artículo 61. Funciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-84",
+      "Artículo 84. Garantía provisional y garantía definitiva"
     ]
   ],
   "electas": [
@@ -49477,6 +49855,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-67",
       "Artículo 67. Carácter y composición."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-131",
+      "Artículo 131."
     ]
   ],
   "electo": [
@@ -49881,6 +50265,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title12",
       "art-205",
       "Artículo 205. Fondos de colaboración económica con las "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-144",
+      "Artículo 144."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-11",
+      "Artículo 11. Financiación pública de gastos electorales"
     ]
   ],
   "eliminatorias": [
@@ -52249,6 +52651,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10. Cultivos abandonados."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-39",
+      "Artículo 39. Normas de conservación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-129",
+      "Artículo 129. Aplicación del régimen fiscal."
     ]
   ],
   "elevaciones": [
@@ -52445,6 +52859,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-6",
       "Artículo 6. Exenciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-15",
+      "Artículo 15. Imputación temporal. Inscripción contable "
     ]
   ],
   "eliminando": [
@@ -52765,6 +53185,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos de las políticas de servicios soc"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-100",
+      "Artículo 100. Creación, naturaleza y regulación."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines generales."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-24",
+      "Artículo 24. Limitación en la deducibilidad de determin"
     ]
   ],
   "elegibilidad": [
@@ -53493,6 +53931,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-103",
       "Artículo 103. Estadística forestal gallega."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
     ]
   ],
   "elusion": [
@@ -53651,6 +54095,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19-bis",
       "Artículo 19 bis. Responsabilidad solidaria y subsidiari"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "elevadas": [
@@ -54151,6 +54601,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-10",
+      "Artículo 10. Funciones del Consejo Vasco de la Competen"
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-50",
+      "Artículo 50. Estatutos."
     ]
   ],
   "eliminarse": [
@@ -54315,6 +54777,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-65",
+      "Artículo 65. Funciones de la gestión documental."
     ]
   ],
   "elevandose": [
@@ -55273,6 +55741,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-35",
+      "Artículo 35."
     ]
   ],
   "elevarla": [
@@ -55865,6 +56339,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-32",
       "Artículo 32. Tratamiento finalista de los residuos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-61",
+      "Artículo 61."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-104",
+      "Artículo 104. Determinación de la base imponible del gr"
     ]
   ],
   "eliminado": [
@@ -56379,6 +56865,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-36",
       "Artículo 36. Enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-10",
+      "Artículo 10. Zonas Básicas de Salud."
     ]
   ],
   "electromecanicos": [
@@ -56655,6 +57147,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-10",
       "Artículo 10. Competencias de los organismos autónomos y"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-26",
+      "Artículo 26. Jefatura del Cuerpo de Policía Local."
     ]
   ],
   "eliminatorio": [
@@ -56925,6 +57423,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-152",
       "Artículo 152. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-112",
+      "Artículo 112. Reactivación de la cooperativa."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-103",
+      "Artículo 103. Reactivación de la cooperativa."
     ]
   ],
   "electrodomesticos": [
@@ -58923,6 +59433,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-63",
       "Artículo 63. Instrumentos archivísticos para el acceso "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-12",
+      "Artículo 12. Concepto de pequeña empresa y de microempr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-104",
+      "Artículo 104. Determinación de la base imponible del gr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-105",
+      "Artículo 105. Reglas especiales aplicables en la determ"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-106",
+      "Artículo 106. Reglas especiales de incorporación de ent"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-107",
+      "Artículo 107. Reducciones de la base imponible del grup"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-111",
+      "Artículo 111. Deducciones y bonificaciones de la cuota "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-112",
+      "Artículo 112. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-114",
+      "Artículo 114. Efectos de la pérdida del régimen de cons"
     ]
   ],
   "elaboradoras": [
@@ -59349,6 +59919,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-20",
       "Artículo 20. Pérdida de la condición de miembro del Ple"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-373",
+      "Artículo 373. Presidencia."
     ]
   ],
   "elche": [
@@ -59747,6 +60323,66 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-24",
       "Artículo 24. Derechos de las personas socias."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-104",
+      "Artículo 104."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-106",
+      "Artículo 106."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-109",
+      "Artículo 109."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-112",
+      "Artículo 112."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-octies",
+      "Artículo 132 octies."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-3",
+      "Artículo 132 nonies."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-6-bis",
+      "Artículo 6 bis."
     ]
   ],
   "elisa": [
@@ -59891,6 +60527,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-76",
       "Artículo 76. Creación y composición."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "elimina": [
@@ -60079,6 +60733,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-foral-10-2010-de-10-",
       "Artículo primero. Modificación de la Ley Foral 10/2010,"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-82",
+      "Artículo 82. Modificación del Decreto 50/2009, de 18 de"
     ]
   ],
   "eligio": [
@@ -60283,6 +60943,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-67",
+      "Artículo 67. Modificación de la Ley 5/2018, de 22 de no"
     ]
   ],
   "elevadora": [
@@ -61013,6 +61679,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. Garantía del derecho a la igualdad y a la "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-66",
+      "Artículo 66. Sanciones por infracciones graves."
     ]
   ],
   "ela": [
@@ -61369,6 +62047,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-66",
       "Artículo 66. Elección de los miembros de los órganos de"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-68",
+      "Artículo 68."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-107",
+      "Artículo 107."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-115",
+      "Artículo 115."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "elaboraren": [
@@ -61447,6 +62161,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "electrovalvulas": [
@@ -61547,6 +62267,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-121",
       "Artículo 121. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quater",
+      "Artículo 112 quater. Prescripción de infracciones y san"
     ]
   ],
   "eligiese": [
@@ -61877,6 +62603,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title14",
       "art-73",
       "Artículo 73. Convocatoria de las elecciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-148",
+      "Artículo 148. Confederación de Cooperativas de Cataluña"
     ]
   ],
   "elparrafo": [
@@ -61983,6 +62715,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "elgoibar": [
@@ -61991,6 +62729,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "elorrio": [
@@ -61999,6 +62743,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "elipometrica": [
@@ -62267,6 +63017,70 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-13",
       "Artículo 13. Implementación obligatoria de un sistema d"
+    ]
+  ],
+  "eliminarle": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-59",
+      "Artículo 59."
+    ]
+  ],
+  "elciego": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elburgo": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elanchove": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elduayen": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elgeta": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elvillar": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "elejabeitia": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

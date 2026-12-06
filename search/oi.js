@@ -4411,6 +4411,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title5",
       "art-178",
       "Artículo 178. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title6",
+      "art-47",
+      "Artículo 47. Negativa a recibir una técnica o procedimi"
     ]
   ],
   "oiran": [

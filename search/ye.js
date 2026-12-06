@@ -396,5 +396,13 @@ window.BOE_SEARCH_SHARDS["ye"] = {
       "art-3-8",
       "Artículo 3.2-4 Cuota íntegra."
     ]
+  ],
+  "yecora": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
   ]
 };

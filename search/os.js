@@ -4431,6 +4431,42 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-44",
       "Artículo 44. Gestión de los montes privados."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-23",
+      "Artículo 23. Persona socia colaboradora."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-164",
+      "Artículo 164. Objeto."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-20",
+      "Artículo 20. Ciudadanos extranjeros."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-213",
+      "Artículo 213. Mancomunidades de planificación general."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-13-2",
+      "Artículo 13. Vocales."
     ]
   ],
   "ostentada": [
@@ -6387,6 +6423,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "art-10",
       "Artículo 10. Distribución de competencias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos."
     ]
   ],
   "ostentando": [
@@ -7019,6 +7061,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title7",
       "art-60",
       "Artículo 60. Constitución y carácter."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "ostentaria": [
@@ -7371,6 +7419,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-54",
       "Artículo 54. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-100",
+      "Artículo 100. Gobierno de los municipios en caso de seg"
     ]
   ],
   "oscilara": [
@@ -7771,6 +7825,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title5",
       "art-67",
       "Artículo 67. Órganos técnicos de selección."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-31",
+      "Artículo 31. Órganos de selección."
     ]
   ],
   "ostentaban": [
@@ -8279,6 +8339,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-7",
       "Artículo 7. Configuración del Sistema Valenciano de Sal"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-244-bis",
+      "Artículo 244 bis. Clasificación de los puestos de Inter"
     ]
   ],
   "oscuridad": [
@@ -8711,6 +8777,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-156",
       "Artículo 156. Otros sujetos responsables."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
     ]
   ],
   "osce": [

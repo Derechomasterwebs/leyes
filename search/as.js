@@ -6933,6 +6933,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-103",
       "Artículo 103. Órganos competentes."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63-bis",
+      "Artículo 63 bis. Gestión de los recursos hídricos en si"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-253",
+      "Artículo 253. Retribuciones complementarias."
     ]
   ],
   "asistencia": [
@@ -14547,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones técnicas de los establecimiento"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
     ]
   ],
   "asimilables": [
@@ -15197,6 +15215,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-81",
       "Artículo 81. Categorías del suelo urbano."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-97",
+      "Artículo 97. Preparación de la fusión, contenido del pr"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen jurídico y ejercicio de potestades"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "asegurar": [
@@ -26767,6 +26803,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Representación objetiva de los intereses lo"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-18",
+      "Artículo 18. Suspensión y revocación de la transferenci"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-113",
+      "Artículo 113. Tipología de entidades descentralizadas."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-40",
+      "Artículo 40. La autonomía local en salud pública."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-53",
+      "Artículo 53. Rendición social de cuentas."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-30",
+      "Artículo 30. Titulares de las Direcciones Generales."
     ]
   ],
   "asistencial": [
@@ -29313,6 +29385,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-90",
       "Artículo 90. Comisiones para el personal docente con fu"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-44",
+      "Artículo 44. Coordinación interdepartamental en materia"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-101",
+      "Artículo 101."
     ]
   ],
   "aspecto": [
@@ -36883,6 +36967,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-18",
       "Artículo 18. Evaluación del bachillerato."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "asignaturas": [
@@ -40825,6 +40915,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-2",
       "Artículo 2. Proyectos empresariales de interés autonómi"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-131",
+      "Artículo 131. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión de las autorizaciones de taxi."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-32",
+      "Artículo 32. Prestaciones de servicios por socios profe"
     ]
   ],
   "asumiendo": [
@@ -55157,6 +55283,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-11",
       "Artículo 11. Consumo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-47",
+      "Artículo 47. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-61",
+      "Artículo 61. Garantías y derechos comunes a los diferen"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-13",
+      "Artículo 13. Campañas de información."
     ]
   ],
   "asistentes": [
@@ -56547,6 +56691,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-134",
       "Artículo 134. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-28",
+      "Artículo 28. Autonomía funcional e incompatibilidades d"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2020-5268",
+      "title4",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "asistenciales": [
@@ -67545,6 +67707,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title6",
+      "art-83",
+      "Artículo 83. Historia personal."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-57",
+      "Artículo 57. Funcionamiento."
     ]
   ],
   "asociativas": [
@@ -69241,6 +69415,36 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Uso de las tecnologías de la información y"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-114",
+      "Artículo 114. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-166",
+      "Artículo 166. Libertad de asociación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-14",
+      "Artículo 14. Los Entes Supramunicipales del Agua."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-106",
+      "Artículo 106. Adjudicación del haber social."
     ]
   ],
   "asesora": [
@@ -70499,6 +70703,54 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-31",
       "Artículo 31. Definición."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-18",
+      "Artículo 18. Asociación de municipios para la prestació"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-167",
+      "Artículo 167. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-10",
+      "Artículo 10. Ejercicio y titularidad de las competencia"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-63",
+      "Artículo 63. Definición y objeto."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title3",
+      "art-71",
+      "Artículo 71."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-376",
+      "Artículo 376. Designación en atención al número de voto"
     ]
   ],
   "asume": [
@@ -73845,6 +74097,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title15",
       "art-199",
       "Artículo 199. Solución extrajudicial de conflictos cole"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title3",
+      "art-32",
+      "Artículo 32. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-26",
+      "Artículo 26. Titulares de las Consejerías."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-51",
+      "Artículo 51. Personalidad jurídica y principio de instr"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-123",
+      "Artículo 123."
     ]
   ],
   "asamblearios": [
@@ -73865,6 +74141,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación de la Ley 8/1987, de 8 de jun"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-5",
+      "Artículo 5. Potestad de autoorganización."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-376",
+      "Artículo 376. Designación en atención al número de voto"
     ]
   ],
   "asegurados": [
@@ -78617,6 +78905,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-26",
+      "Artículo 26. Titulares de las Consejerías."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-104",
+      "Artículo 104. Resolución."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-25",
+      "Artículo 25. Derecho a la escolarización inmediata en c"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligaciones de las personas prestadoras d"
     ]
   ],
   "aseguradores": [
@@ -81419,6 +81731,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-25",
       "Artículo 25. Derechos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos específicos."
     ]
   ],
   "asegurables": [
@@ -81879,6 +82197,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-92",
+      "Artículo 92. Entidades dedicadas al arrendamiento de vi"
     ]
   ],
   "asimiladas": [
@@ -82769,6 +83093,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-66",
       "Artículo 66. Servicios, Secciones y Negociados."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title3",
+      "art-28",
+      "Artículo 28. Competencias del Consejo de Gobierno para "
     ]
   ],
   "asilados": [
@@ -83037,6 +83373,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. La Presidencia."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "ascendera": [
@@ -84447,6 +84789,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-74",
       "Artículo 74. Retribuciones e indemnizaciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-227",
+      "Artículo 227."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title2",
+      "art-5",
+      "Artículo 5. El Consejo Ejecutivo. Composición y funcion"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title2",
+      "art-8",
+      "Artículo 8. Desempeño del cargo de vocal del Consejo Ej"
     ]
   ],
   "asentadas": [
@@ -84575,6 +84935,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho al ocio y al deporte."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-36",
+      "Artículo 36. El entorno internacional de salud pública."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-80",
+      "Artículo 80. Derecho a la información."
     ]
   ],
   "asta": [
@@ -85915,6 +86287,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Interés superior de la persona menor de eda"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-29",
+      "Artículo 29. Titulares del derecho."
     ]
   ],
   "ascendiente": [
@@ -86505,6 +86883,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-50",
       "Artículo 50. Reducción en las donaciones dinerarias a f"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-46",
+      "Artículo 46. Legitimación para asistir y ejercicio del "
     ]
   ],
   "asegurarles": [
@@ -86531,6 +86915,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Requisitos de bienestar animal de las explo"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-5",
+      "Artículo 5. Formas de violencia de género."
     ]
   ],
   "asilado": [
@@ -86613,6 +87003,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-90",
       "Artículo 90. Transmisión de funciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen presupuestario, económico-financie"
     ]
   ],
   "asturias": [
@@ -88249,6 +88645,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-100",
       "Artículo 100. Presentación de solicitudes."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-71",
+      "Artículo 71. La dirección."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title5",
+      "art-72",
+      "Artículo 72. Consejo Asesor de Servicios Sociales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-7-2",
+      "Artículo 7. Composición."
     ]
   ],
   "asistieren": [
@@ -89543,6 +89963,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-163",
       "Artículo 163. Permisos del personal empleado público va"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
     ]
   ],
   "aspirante": [
@@ -92435,6 +92861,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-7",
       "Artículo 7. Corresponsabilidad de las administraciones "
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-61",
+      "Artículo 61. Garantías y derechos comunes a los diferen"
     ]
   ],
   "astronomia": [
@@ -93283,6 +93715,60 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-16",
       "Artículo 16. Profesionales de las políticas de juventud"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-179",
+      "Artículo 179. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-78",
+      "Artículo 78. Definición y composición de los consorcios"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-14",
+      "Artículo 14. Movimiento asociativo y organizaciones de "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho de participación y acceso de los g"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title4",
+      "art-20",
+      "Artículo 20. Subvenciones a entidades sin ánimo de lucr"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-226",
+      "Artículo 226."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-235",
+      "Artículo 235. Plantillas Orgánicas."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-255",
+      "Artículo 255. Situaciones administrativas."
     ]
   ],
   "aseguramientos": [
@@ -93339,6 +93825,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title13",
       "art-228",
       "Artículo 228. Sentencia."
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title4",
+      "art-15",
+      "Artículo 15. Régimen patrimonial y recursos."
     ]
   ],
   "asistente": [
@@ -93929,6 +94421,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-20",
       "Artículo 20. Servicios y actuaciones de naturaleza mate"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-43",
+      "Artículo 43. Constitución de la asamblea."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title2",
+      "art-5",
+      "Artículo 5. Condiciones generales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-80",
+      "Artículo 80."
     ]
   ],
   "asemejaran": [
@@ -94481,6 +94991,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title9",
       "art-144",
       "Artículo 144. Principios generales."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-34",
+      "Artículo 34. Créditos afectados por tasas e ingresos fi"
     ]
   ],
   "aseis": [
@@ -95179,6 +95695,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-76",
       "Artículo 76. Responsabilidad administrativa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-174",
+      "Artículo 174. Calificación como entidades sin ánimo de "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-144",
+      "Artículo 144. Condición de cooperativa como entidad sin"
     ]
   ],
   "aseguraba": [
@@ -95543,6 +96083,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-59-quater",
       "Artículo 59 quáter. Medidas para evitar los desahucios "
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-70",
+      "Artículo 70. Auxilio a la labor inspectora."
     ]
   ],
   "asignandoseles": [
@@ -95619,6 +96171,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-43",
+      "Artículo 43. Constitución de la asamblea."
     ]
   ],
   "asistiese": [
@@ -95907,6 +96465,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-117",
       "Artículo 117. Debate y votación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-84",
+      "Artículo 84."
     ]
   ],
   "aseos": [
@@ -96041,6 +96605,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-34",
+      "Artículo 34. Infracciones leves."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de funcionamiento."
     ]
   ],
   "asesoras": [
@@ -96473,6 +97049,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-119",
       "Artículo 119. Obligaciones de las personas adquirentes."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-41",
+      "Artículo 41. Órganos sancionadores competentes."
     ]
   ],
   "asimilan": [
@@ -96781,6 +97363,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-110",
       "Artículo 110. Ejercicio de potestades administrativas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-74",
+      "Artículo 74. Hecho imponible."
     ]
   ],
   "asistent": [
@@ -96969,6 +97557,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-22",
       "Artículo 22. Prestaciones tecnológicas del sistema públ"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-147",
+      "Artículo 147. Objeto."
     ]
   ],
   "asociase": [
@@ -97351,6 +97945,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title8",
       "art-298",
       "Artículo 298. Sanción de las infracciones disciplinaria"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-25",
+      "Artículo 25. Derechos de la persona solicitante de info"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
     ]
   ],
   "asincrono": [
@@ -97819,6 +98425,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-49",
+      "Artículo 49. Voto por representación."
     ]
   ],
   "asemejarse": [
@@ -99205,6 +99817,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "astrakanes": [
@@ -100123,6 +100741,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-81",
       "Artículo 81. Instalaciones especiales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-47",
+      "Artículo 47. Recepción de desechos y residuos procedent"
+    ],
+    [
+      "BOE-A-2010-11488",
+      "title1",
+      "art-2",
+      "Artículo 2."
     ]
   ],
   "asimetricas": [
@@ -100149,6 +100779,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Conceptos subvencionables."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "asimetrica": [
@@ -100241,6 +100883,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "asimetria": [
@@ -100285,6 +100933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-94",
       "Artículo 94. Medidas alternativas de resolución de conf"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "asimetrias": [
@@ -100311,6 +100965,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "asignarlas": [
@@ -100489,6 +101149,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title7",
       "art-140",
       "Artículo 140. Características de la educación inclusiva"
+    ],
+    [
+      "BOE-A-2021-757",
+      "title3",
+      "art-5",
+      "Artículo 5. Regulación de la modalidad de control poste"
     ]
   ],
   "asas": [
@@ -100837,6 +101503,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-21",
       "Artículo 21. Prestaciones económicas del sistema públic"
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "aspiradoras": [
@@ -101301,6 +101985,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-11",
       "Artículo 11. Coste efectivo."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-115",
+      "Artículo 115. De los expedientes en materia de abandono"
     ]
   ],
   "asimilar": [
@@ -101829,6 +102519,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-24",
       "Artículo 24. Participación y asociacionismo."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de las entidades locales."
     ]
   ],
   "aspiracion": [
@@ -101951,6 +102653,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "astorga": [
@@ -102087,6 +102795,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-130",
       "Artículo 130. Objeto y normas aplicables."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-159",
+      "Artículo 159. Objeto."
     ]
   ],
   "asilvestrado": [
@@ -102303,6 +103017,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-148",
       "Artículo 148. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-137",
+      "Artículo 137. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-159",
+      "Artículo 159. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-167",
+      "Artículo 167. Uniones de cooperativas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-169",
+      "Artículo 169. Normas comunes."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-121",
+      "Artículo 121. Objeto."
     ]
   ],
   "asesoraran": [
@@ -102517,6 +103267,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-37",
       "Artículo 37. Determinación inicial de las pensiones del"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-105",
+      "Artículo 105. Listas de espera."
     ]
   ],
   "asimilen": [
@@ -102585,6 +103341,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Órganos de la Administración de la comunida"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-57",
+      "Artículo 57. Contenido de los estatutos."
     ]
   ],
   "asc": [
@@ -102789,6 +103551,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-107",
       "Artículo 107. Cooperación internacional para el desarro"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title6",
+      "art-48",
+      "Artículo 48. Composición."
     ]
   ],
   "asturianos": [
@@ -103139,6 +103913,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title6",
       "art-87",
       "Artículo 87. Comisión Institucional del Sistema Asturia"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-114",
+      "Artículo 114. Adjudicación del haber social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-161",
+      "Artículo 161. Cooperativas de industrias culturales y c"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-179",
+      "Artículo 179. Naturaleza y funciones."
     ]
   ],
   "asumiere": [
@@ -103949,6 +104747,78 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-148",
       "Artículo 148. Uniones, federaciones y confederaciones."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y denominación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-147",
+      "Artículo 147. Objeto."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-153",
+      "Artículo 153. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-154",
+      "Artículo 154. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-155",
+      "Artículo 155. Objeto, ámbito de actuación y operaciones"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-169",
+      "Artículo 169. Normas comunes."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-113",
+      "Artículo 113. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-129",
+      "Artículo 129. Objeto."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-130",
+      "Artículo 130. Objeto."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title2",
+      "art-147",
+      "Artículo 147. Federaciones de cooperativas."
     ]
   ],
   "asesorias": [
@@ -104563,6 +105433,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-7",
       "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title5",
+      "art-35",
+      "Artículo 35. Ejercicio de la acción popular."
     ]
   ],
   "ascension": [
@@ -104783,6 +105677,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-4",
       "Artículo 4. Beneficiarios: Grupos de Acción Local."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-23",
+      "Artículo 23. Red de Recursos para víctimas de violencia"
     ]
   ],
   "ascenciendo": [
@@ -104835,6 +105735,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto y denominación."
     ]
   ],
   "asilvestrados": [
@@ -104983,6 +105889,42 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-106",
       "Artículo 106. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-86",
+      "Artículo 86. Distribución de excedentes y beneficios."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-131",
+      "Artículo 131. Prevención de riesgos laborales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-132",
+      "Artículo 132. Suspensión de la relación de trabajo."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-136",
+      "Artículo 136. Personas trabajadoras asalariadas de la c"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-6",
+      "Artículo 6. Autorización del servicio de taxi."
     ]
   ],
   "asiente": [
@@ -105213,6 +106155,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-90",
       "Artículo 90. Duración de los conciertos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-42-bis",
+      "Artículo 42 bis."
     ]
   ],
   "aseguraban": [
@@ -105351,6 +106299,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-34",
+      "Artículo 34. Otros instrumentos, medios y procedimiento"
     ]
   ],
   "asegurarlas": [
@@ -105623,6 +106577,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-63",
       "Artículo 63. Transparencia, participación y sensibiliza"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas y entidades t"
     ]
   ],
   "asideros": [
@@ -106517,6 +107477,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones de la empresa usuaria desde el"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "aspas": [
@@ -106655,6 +107621,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-24",
+      "Artículo 24. Atención específica a hijas e hijos menore"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
     ]
   ],
   "asociadamente": [
@@ -106931,6 +107909,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-42",
       "Artículo 42. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-47",
+      "Artículo 47. Acta de la asamblea."
     ]
   ],
   "asexual": [
@@ -106991,6 +107975,52 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title12",
       "art-100",
       "Artículo 100. Presentación de solicitudes."
+    ]
+  ],
+  "asteasu": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "asparrena": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "asteriscos": [
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-39",
+      "Artículo 39. Restricciones a las comunicaciones comerci"
+    ]
+  ],
+  "asegurarseles": [
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ]
+  ],
+  "asamblearias": [
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-374",
+      "Artículo 374. Asamblea comarcal."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-376",
+      "Artículo 376. Designación en atención al número de voto"
     ]
   ]
 };

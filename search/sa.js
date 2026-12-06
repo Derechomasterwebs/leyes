@@ -13151,6 +13151,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-65",
       "Artículo 65. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-91",
+      "Artículo 91. Infracciones graves."
     ]
   ],
   "salido": [
@@ -21823,6 +21829,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
     ]
   ],
   "sala": [
@@ -24693,6 +24705,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-20",
+      "Artículo 20. Prohibiciones."
     ]
   ],
   "sanitaria": [
@@ -30185,6 +30203,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-249",
       "Artículo 249. Proyecto de reparcelación edificatoria."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title1",
+      "art-6",
+      "Artículo 6. Secciones."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-105",
+      "Artículo 105."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-354",
+      "Artículo 354. Término comarcal."
     ]
   ],
   "salario": [
@@ -31635,6 +31671,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-127",
+      "Artículo 127. Obligaciones contables."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-129",
+      "Artículo 129. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title4",
+      "art-18",
+      "Artículo 18. Reincidencia."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-16",
+      "Artículo 16. Bases reguladoras de la concesión de las s"
     ]
   ],
   "satisfaga": [
@@ -37037,6 +37097,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title9",
       "art-184",
       "Artículo 184. Gastos de urbanización."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title2",
+      "art-18",
+      "Artículo 18. Retribuciones del personal laboral."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-35",
+      "Artículo 35. Órganos territoriales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-67",
+      "Artículo 67. Plazo de las concesiones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-124",
+      "Artículo 124."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-79",
+      "Artículo 79. Retenciones e ingresos a cuenta."
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-81",
+      "Artículo 81. Aplicación de los excedentes."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-82",
+      "Artículo 82. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-43",
+      "Artículo 43. Sucesores."
     ]
   ],
   "sancionarse": [
@@ -37555,6 +37669,30 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-50",
       "Artículo 50. Doble imposición de sanciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-103",
+      "Artículo 103. Las infracciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-48",
+      "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title5",
+      "art-33",
+      "Artículo 33. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title5",
+      "art-37",
+      "Artículo 37. Sanciones."
     ]
   ],
   "satisfactoria": [
@@ -38079,6 +38217,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-34",
       "Artículo 34. Dispositivos auxiliares."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "sancionaran": [
@@ -41451,6 +41601,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-87",
+      "Artículo 87. Imputación de pérdidas."
     ]
   ],
   "satisfactorio": [
@@ -42393,6 +42549,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-561-24",
       "Artículo 561-24. Régimen de la contraprestación."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-76",
+      "Artículo 76. Remuneración de las aportaciones."
     ]
   ],
   "sana": [
@@ -43043,6 +43205,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de las personas responsables l"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
     ]
   ],
   "saldos": [
@@ -44715,6 +44883,48 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-87",
+      "Artículo 87. Imputación de pérdidas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-102",
+      "Artículo 102. Escisión."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-116",
+      "Artículo 116. Disolución, liquidación y extinción simul"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-50-bis",
+      "Artículo 50 bis. Organización y funcionamiento del Regi"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-37",
+      "Artículo 37. Reanudación de la prestación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-224",
+      "Artículo 224."
+    ],
+    [
+      "BOE-A-2002-1377",
+      "title4",
+      "art-10-2",
+      "Artículo 10. Funciones del Director Gerente."
     ]
   ],
   "satisfacerlas": [
@@ -44855,6 +45065,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivos."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-72",
+      "Artículo 72. Extinción de la responsabilidad derivada d"
     ]
   ],
   "satisfactoriamente": [
@@ -47511,6 +47727,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-35",
       "Artículo 35. Utilización de perros."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title3",
+      "art-10",
+      "Artículo 10. Piezas de caza."
     ]
   ],
   "sanatorios": [
@@ -48569,6 +48791,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-26",
       "Artículo 26. Menores."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificación parcial de la Ley 6/2001, de "
     ]
   ],
   "sabia": [
@@ -53339,6 +53567,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-117",
       "Artículo 117. Disposiciones específicas sobre las perso"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
     ]
   ],
   "salientes": [
@@ -55731,6 +55965,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-30",
+      "Artículo 30. Infracciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title5",
+      "art-37",
+      "Artículo 37. Sanciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-56",
+      "Artículo 56. Concepto y clases de infracciones."
     ]
   ],
   "salvado": [
@@ -56027,6 +56279,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-52",
       "Artículo 52. Supuestos de exención de responsabilidad."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-58",
+      "Artículo 58. Supuestos de exención de responsabilidad."
     ]
   ],
   "saneen": [
@@ -56089,6 +56353,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5. Modificación de la deducción por actividade"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-67",
+      "Artículo 67. Normas comunes a las deducciones previstas"
     ]
   ],
   "sasemar": [
@@ -57065,6 +57335,60 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores y marco de la actuación"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho a disfrutar de un adecuado nive"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-41",
+      "Artículo 41. El Plan Local de Salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-41",
+      "Artículo 41. Publicidad y protecciones específicas."
     ]
   ],
   "satelite": [
@@ -57625,6 +57949,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-36",
+      "Artículo 36. Obligaciones de las personas prestadoras p"
     ]
   ],
   "saludables": [
@@ -58287,6 +58617,102 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-20",
       "Artículo 20. Líneas de intervención de la Estrategia Va"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-10",
+      "Artículo 10. Derechos básicos en promoción de la salud."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title5",
+      "art-34",
+      "Artículo 34. Derecho a la información epidemiológica."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-6",
+      "Artículo 6. El interés y la educación por la salud desd"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-10",
+      "Artículo 10. El derecho a disfrutar de un adecuado nive"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-27",
+      "Artículo 27. El aprendizaje y la capacitación en salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-41",
+      "Artículo 41. El Plan Local de Salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-8",
+      "Artículo 8. Derechos de las personas menores."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-31",
+      "Artículo 31. Obligaciones ante la ciudadanía."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización funcional."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-27",
+      "Artículo 27. Derechos relacionados con la educación par"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-64",
+      "Artículo 64. Actuaciones relacionadas con la salud públ"
     ]
   ],
   "sancionen": [
@@ -58927,6 +59353,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "saturacion": [
@@ -59145,6 +59583,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-50",
       "Artículo 50. Requisitos para la comercialización."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "saca": [
@@ -59599,6 +60043,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-10",
+      "Artículo 10. Composición."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title1",
+      "art-2",
+      "Artículo 2. Titularidad."
     ]
   ],
   "santidad": [
@@ -60543,6 +60999,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-89",
       "Artículo 89. Grado de desarrollo profesional. Concepto."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106-bis",
+      "Artículo 106 bis. Infracciones y régimen sancionador po"
     ]
   ],
   "sabe": [
@@ -60769,6 +61231,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivo central."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "satisficiera": [
@@ -60829,6 +61297,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-112",
       "Artículo 112. Tasa municipal."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-17",
+      "Artículo 17. De los centros de distribución de servicio"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-106",
+      "Artículo 106. Adjudicación del haber social."
     ]
   ],
   "sacarse": [
@@ -61947,6 +62427,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-94",
       "Artículo 94. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-103",
+      "Artículo 103. Tipología de sanciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title3",
+      "art-151",
+      "Artículo 151. Sanciones."
     ]
   ],
   "sanos": [
@@ -62201,6 +62693,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
     ]
   ],
   "sanas": [
@@ -62587,6 +63085,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-5",
       "Artículo 5. Derechos."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-72",
+      "Artículo 72. Ámbito de aplicación."
     ]
   ],
   "sanitariamente": [
@@ -62733,6 +63237,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-116",
       "Artículo 116. Calificaciones sanitarias."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-25",
+      "Artículo 25. Derechos relacionados con la igualdad y la"
     ]
   ],
   "satisfacen": [
@@ -63197,6 +63707,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-9",
+      "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title1",
+      "art-5",
+      "Artículo 5. Del servicio de transporte público del taxi"
     ]
   ],
   "salvadas": [
@@ -64091,6 +64613,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-34",
       "Artículo 34. Elección de cargos directivos."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-24",
+      "Artículo 24. Elección del síndico o síndica mayor."
     ]
   ],
   "satelitales": [
@@ -65303,6 +65831,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-92-bis",
       "Artículo 92 bis. Aprovechamientos madereros sujetos a d"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-7",
+      "Artículo 7. Naturaleza y personalidad."
     ]
   ],
   "salamanca": [
@@ -67057,6 +67591,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title4",
+      "art-60",
+      "Artículo 60. Competencias de las entidades locales."
     ]
   ],
   "saturados": [
@@ -68107,6 +68647,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title15",
       "art-12-2",
       "Artículo 12. Asignación de recursos."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title7",
+      "art-87",
+      "Artículo 87. Modificación del Decreto 66/2014, de 30 de"
     ]
   ],
   "sara": [
@@ -68375,6 +68921,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salvara": [
@@ -68737,6 +69289,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-18",
       "Artículo 18. Modificación del artículo 72.7 del texto r"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "salobres": [
@@ -69425,6 +69983,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Procedimiento urbanístico extraordinario pa"
+    ],
+    [
+      "BOE-A-2021-757",
+      "title1",
+      "art-3",
+      "Artículo 3. Suspensión de los plazos de caducidad de au"
     ]
   ],
   "salvarlos": [
@@ -70983,6 +71547,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-6",
       "Artículo 6. Placa de identificación y ficha de caracter"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title2",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "saneados": [
@@ -71025,6 +71595,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-120",
       "Artículo 120. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title4",
+      "art-50-bis",
+      "Artículo 50 bis. Aportaciones dinerarias."
     ]
   ],
   "salda": [
@@ -71133,6 +71715,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-54",
       "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "sanchez": [
@@ -71979,6 +72567,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-3-30",
       "Artículo 3.7-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-113",
+      "Artículo 113. Concepto y enumeración de los servicios g"
     ]
   ],
   "salchicherias": [
@@ -72813,6 +73407,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "sagunt": [
@@ -73249,6 +73849,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-8",
       "Artículo 8. Recursos de las agrupaciones tradicionales."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title1",
+      "art-3",
+      "Artículo 3."
     ]
   ],
   "satisfacian": [
@@ -73659,6 +74265,44 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-75",
       "Artículo 75. Zonas de marisqueo, especies permitidas y "
+    ]
+  ],
+  "sandetel": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ]
+  ],
+  "said": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
+    ]
+  ],
+  "samaniego": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "salvatierra": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

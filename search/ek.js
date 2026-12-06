@@ -8,5 +8,13 @@ window.BOE_SEARCH_SHARDS["ek"] = {
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
     ]
+  ],
+  "ekoizpen": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
+    ]
   ]
 };

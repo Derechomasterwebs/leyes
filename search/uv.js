@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["uv"] = {
       "title5",
       "art-50-bis",
       "Artículo 50 bis. Derechos de acompañamiento."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
     ]
   ],
   "uvvis": [

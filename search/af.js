@@ -12537,6 +12537,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-40",
       "Artículo 40. Consejo Gallego de Bienestar Social."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-144",
+      "Artículo 144. Objeto."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-28",
+      "Artículo 28. Atención integral en cuidados paliativos."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "afinidad": [
@@ -15767,6 +15785,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-17",
       "Artículo 17. Órganos urbanísticos municipales."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-53",
+      "Artículo 53. Modificación de la delimitación de los esp"
     ]
   ],
   "afiliado": [
@@ -16137,6 +16161,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-20",
+      "Artículo 20. Correcciones de valor: pérdida por deterio"
     ]
   ],
   "afiliadas": [
@@ -16873,6 +16903,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-92",
       "Artículo 92. Forma de expresión del voto."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-86",
+      "Artículo 86."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-74",
+      "Artículo 74. Intereses."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title2",
+      "art-9",
+      "Artículo 9. Información oficial."
     ]
   ],
   "afectarse": [
@@ -17037,6 +17085,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-27",
+      "Artículo 27. Reglas de valoración en los supuestos de o"
     ]
   ],
   "afiliados": [
@@ -17759,6 +17813,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-62",
       "Artículo 62. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title7",
+      "art-141",
+      "Artículo 141."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-133",
+      "Artículo 133. Rentas exentas."
     ]
   ],
   "afectarles": [
@@ -18799,6 +18865,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-220",
       "Artículo 220. Retribución y otros derechos del urbaniza"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-41",
+      "Artículo 41. Obra benéfico-social de las cajas de ahorr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-51",
+      "Artículo 51. Tipos de gravamen."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-100",
+      "Artículo 100. Definición del grupo fiscal. Entidad domi"
     ]
   ],
   "afectaran": [
@@ -19829,6 +19919,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-7",
       "Artículo 7. Circunstancias justificativas de la incompa"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-56",
+      "Artículo 56. Deberes de diligencia y lealtad de las per"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de violencia de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acompañamiento de las personas al final de"
     ]
   ],
   "afloren": [
@@ -20265,6 +20379,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-119",
       "Artículo 119. Retribución a la persona o entidad que os"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-20",
+      "Artículo 20. Correcciones de valor: pérdida por deterio"
     ]
   ],
   "aficionado": [
@@ -20529,6 +20649,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-24",
       "Artículo 24."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-55",
+      "Artículo 55. Perímetro de protección de las masas de ag"
     ]
   ],
   "afectividad": [
@@ -21895,6 +22021,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title13",
       "art-128",
       "Artículo 128. Infracciones en materia de montes."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-22",
+      "Artículo 22. Definición y delimitación de las zonas de "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title4",
+      "art-21",
+      "Artículo 21. Régimen de prestación de los servicios del"
     ]
   ],
   "afirmada": [
@@ -22995,6 +23133,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-94",
       "Artículo 94. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-87",
+      "Artículo 87."
     ]
   ],
   "aforo": [
@@ -24399,6 +24543,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-47",
       "Artículo 47. Derechos colectivos."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-42",
+      "Artículo 42. Derechos específicos."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title8",
+      "art-168",
+      "Artículo 168. Federaciones y confederaciones."
     ]
   ],
   "afrontarse": [
@@ -24449,6 +24605,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-244",
       "Artículo 244. Definición, objeto y función de los Progr"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
     ]
   ],
   "aforos": [
@@ -24691,6 +24853,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-86",
+      "Artículo 86. Cuota fija."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
     ]
   ],
   "afecciones": [
@@ -25979,6 +26153,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-11",
       "Artículo 11. Instituto Navarro de la Juventud."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "afianzamiento": [
@@ -26161,6 +26341,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-39",
       "Artículo 39. Requisitos de carácter general."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title4",
+      "art-36",
+      "Artículo 36. De las operaciones de endeudamiento de las"
     ]
   ],
   "afirma": [
@@ -26843,6 +27029,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title10",
       "art-132",
       "Artículo 132. Complementos personales transitorios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
     ]
   ],
   "afianzar": [
@@ -27665,6 +27857,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-19",
       "Artículo 19. Diversidad sexual y de género."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-9",
+      "Artículo 9. Actuaciones en el ámbito educativo."
     ]
   ],
   "afectivas": [
@@ -27877,6 +28075,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-164",
       "Artículo 164. Supuestos en que es procedente el acogimi"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title1",
+      "art-4",
+      "Artículo 4. Manifestaciones de la violencia de género."
     ]
   ],
   "afianzando": [
@@ -28453,6 +28657,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "articulo-sexto-modificacion-de-la-ley-10-2014-de-26-de-junio",
       "Artículo sexto. Modificación de la Ley 10/2014, de 26 d"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-75",
+      "Artículo 75. Graduación de las sanciones."
     ]
   ],
   "afiliada": [
@@ -28503,6 +28713,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-53",
       "Artículo 53. Mecanismos de financiación y dotación pres"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title5",
+      "art-159",
+      "Artículo 159. Jurisdicción y competencia."
     ]
   ],
   "afectaron": [
@@ -29291,6 +29507,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificaciones del ámbito territorial."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "afiancen": [
@@ -30239,6 +30461,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-37",
       "Artículo 37. Derecho a la educación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-31",
+      "Artículo 31. El voluntariado en salud."
     ]
   ],
   "afeitado": [

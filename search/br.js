@@ -5111,6 +5111,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-62",
       "Artículo 62. Base imponible."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-30",
+      "Artículo 30. Obligaciones de documentación."
     ]
   ],
   "bruta": [
@@ -6715,6 +6721,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-66",
+      "Artículo 66. Deducción por contribuciones empresariales"
+    ],
+    [
+      "BOE-A-2003-6052",
+      "title3",
+      "art-33",
+      "Artículo 33. Régimen de incentivos."
     ]
   ],
   "brazoladas": [
@@ -7471,6 +7489,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-118",
       "Artículo 118. Notificación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-62",
+      "Artículo 62. Sistema de Vigilancia en Salud."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-64",
+      "Artículo 64. Actuaciones relacionadas con la salud públ"
     ]
   ],
   "bromo": [
@@ -9263,6 +9299,14 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-20",
       "Artículo 20. Modificación de la Ley 20/2009."
+    ]
+  ],
+  "bria": [
+    [
+      "BOE-A-2002-1377",
+      "title4",
+      "art-9-2",
+      "Artículo 9. Estatuto jurídico del Director Gerente."
     ]
   ]
 };

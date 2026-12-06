@@ -5653,6 +5653,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-186",
       "Artículo 186. Cuantía y plazo de constitución."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-27",
+      "Artículo 27. El aprendizaje y la capacitación en salud."
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title3",
+      "art-19",
+      "Artículo 19. Prestaciones en vivienda."
     ]
   ],
   "utiles": [
@@ -8601,6 +8619,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title9",
       "art-195",
       "Artículo 195. Actuaciones integradas."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-8",
+      "Artículo 8. Elección y escrutinio."
     ]
   ],
   "utilizan": [
@@ -11393,6 +11417,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Potencia de las instalaciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-128",
+      "Artículo 128."
     ]
   ],
   "utilizada": [
@@ -15689,6 +15719,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-33",
       "Artículo 33. Armas y municiones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-102",
+      "Artículo 102."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-132",
+      "Artículo 132."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "utensilios": [
@@ -16087,6 +16135,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-33",
       "Artículo 33."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-44",
+      "Artículo 44. Medidas de protección de la mujer embaraza"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quinquies",
+      "Artículo 112 quinquies. Medidas de carácter provisional"
     ]
   ],
   "utilizo": [
@@ -17741,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-72",
       "Artículo 72. Obligación de realizar ajustes razonables "
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title4",
+      "art-33",
+      "Artículo 33. Turno libre."
     ]
   ],
   "utilidades": [
@@ -17953,6 +18019,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-77",
       "Artículo 77. De la ordenación de los montes."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-33",
+      "Artículo 33. Prestaciones de servicios intra-grupo y ac"
+    ],
+    [
+      "BOE-A-1993-5274",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencia."
     ]
   ],
   "utilizable": [
@@ -18129,6 +18207,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-44",
       "Artículo 44. Sistemas de identificación y firma."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-76",
+      "Artículo 76."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-92",
+      "Artículo 92."
     ]
   ],
   "utilizaciones": [
@@ -18509,6 +18599,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-56",
+      "Artículo 56. Régimen de prohibiciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-121",
+      "Artículo 121."
     ]
   ],
   "uti": [
@@ -18835,6 +18937,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-1984-12724",
+      "title1",
+      "art-4",
+      "Artículo 4."
     ]
   ],
   "uterinos": [

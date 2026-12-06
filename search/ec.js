@@ -8237,6 +8237,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-14",
+      "Artículo 14. Asistencia material de la provincia al mun"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "eco": [
@@ -8491,6 +8503,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-12",
       "Artículo 12. Requisito previo a la presentación de proy"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-13",
+      "Artículo 13. Vehículos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-40",
+      "Artículo 40. Ayudas que no se integran en la base impon"
     ]
   ],
   "ecologicas": [
@@ -8979,6 +9003,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-74",
       "Artículo 74. Planes de ordenación de los recursos fores"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-26",
+      "Artículo 26. Planes Hidrológicos Específicos y Programa"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title7",
+      "art-46-bis",
+      "Artículo 46 bis. Planes de gestión de especies cinegéti"
     ]
   ],
   "ecologicos": [
@@ -10175,6 +10211,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-33",
       "Artículo 33. Transmisión de bienes."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title1",
+      "art-6",
+      "Artículo 6."
     ]
   ],
   "eclesiastica": [
@@ -11931,6 +11973,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-18",
       "Artículo 18. Designación y reglas de actuación."
+    ],
+    [
+      "BOE-A-2012-2313",
+      "title2",
+      "art-7",
+      "Artículo 7. El presidente o la presidenta."
     ]
   ],
   "ecosistemicos": [
@@ -13309,6 +13357,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title13",
       "art-133",
       "Artículo 133. Obligación de reparar."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
     ]
   ],
   "ecr": [
@@ -15355,6 +15415,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-23",
       "Artículo 23. Beneficiarios."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-3",
+      "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades que perciben transferencias de fi"
     ]
   ],
   "ecuestres": [
@@ -15933,6 +16005,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-5-2",
       "Artículo 5. Sentido de la justicia."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "ecvet": [
@@ -16945,6 +17023,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-57",
       "Artículo 57. Objetivos."
+    ]
+  ],
+  "echano": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "echevarria": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "economice": [
+    [
+      "BOE-A-1993-5274",
+      "title2",
+      "art-15",
+      "Artículo 15. Impugnación."
     ]
   ]
 };

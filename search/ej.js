@@ -9413,6 +9413,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-64",
       "Artículo 64. Régimen de prescripciones."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title5",
+      "art-91",
+      "Artículo 91. Fianza provisional."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title6",
+      "art-118",
+      "Artículo 118. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title9",
+      "art-184",
+      "Artículo 184. Prescripción."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-141",
+      "Artículo 141. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -11357,6 +11381,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-41",
       "Artículo 41. Declaración de una infraestructura estraté"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title3",
+      "art-43",
+      "Artículo 43. Utilidad pública y necesidad de ocupación."
     ]
   ],
   "ejecuta": [
@@ -13763,6 +13793,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title13",
       "art-144",
       "Artículo 144. Ejecutividad de las resoluciones."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-122",
+      "Artículo 122. Potestades y prerrogativas de las entidad"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-353",
+      "Artículo 353. Potestades de las comarcas."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-51",
+      "Artículo 51. Acta."
     ]
   ],
   "ejes": [
@@ -14371,6 +14419,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-35",
       "Artículo 35. Educación en la participación."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title8",
+      "art-93",
+      "Artículo 93. La investigación en el Sistema Autonómico "
     ]
   ],
   "eje": [
@@ -15021,6 +15081,42 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales, pedagógicos y organiz"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-10",
+      "Artículo 10. Principios."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ejecutiva": [
@@ -24181,6 +24277,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-23",
       "Artículo 23. Ejecución de competencias autonómicas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title5",
+      "art-120",
+      "Artículo 120. Definición."
     ]
   ],
   "ejercerlos": [
@@ -24357,6 +24459,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-50",
       "Artículo 50. Garantía del ejercicio de los derechos y d"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias municipales."
     ]
   ],
   "ejercerla": [
@@ -24641,6 +24749,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-118",
       "Artículo 118. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title4",
+      "art-42",
+      "Artículo 42. Eficacia en la Comunidad Autónoma de Canta"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-99",
+      "Artículo 99. Irrenunciabilidad de la competencia."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
     ]
   ],
   "ejecutarse": [
@@ -28237,6 +28363,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-120",
+      "Artículo 120. Valoración fiscal de los bienes adquirido"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-121",
+      "Artículo 121. Valoración fiscal de las acciones o parti"
     ]
   ],
   "ejemplo": [
@@ -30445,6 +30583,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-9",
       "Artículo 9. Conservación y defensa de las vías pecuaria"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title3",
+      "art-50",
+      "Artículo 50. La transversalidad de la salud."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-71",
+      "Artículo 71. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title5",
+      "art-36",
+      "Artículo 36. Sujetos responsables."
     ]
   ],
   "ejecutoriedad": [
@@ -35907,6 +36063,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-23",
       "Artículo 23. Requerimiento y ejecución forzosa."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-86",
+      "Artículo 86. Disposiciones comunes a las garantías."
     ]
   ],
   "ejecutaran": [
@@ -39745,6 +39907,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-121",
       "Artículo 121. Práctica de la pesca de captura y suelta."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-58",
+      "Artículo 58. Acción social de responsabilidad."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-43",
+      "Artículo 43."
     ]
   ],
   "ejerciten": [
@@ -40425,6 +40605,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Identificación de los perros de asistencia"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title3",
+      "art-11",
+      "Artículo 11. Residencia y domicilio fiscal."
     ]
   ],
   "ejercerlo": [
@@ -41325,6 +41511,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-162",
       "Artículo 162. Derechos individuales ejercidos colectiva"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title3",
+      "art-17",
+      "Artículo 17. Personas mayores, personas con discapacida"
+    ],
+    [
+      "BOE-A-2002-22547",
+      "title4",
+      "art-23",
+      "Artículo 23. Inspección y control."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-110",
+      "Artículo 110. Definición y objeto."
     ]
   ],
   "ejemplaridad": [
@@ -42283,6 +42487,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-80",
       "Artículo 80. Las entidades colaboradoras de certificaci"
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-23",
+      "Artículo 23. Órgano plenario."
+    ],
+    [
+      "BOE-A-2026-12186",
+      "title2",
+      "art-24",
+      "Artículo 24. Órgano de gobierno."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-34",
+      "Artículo 34. Acreditación y Registro de entidades colab"
     ]
   ],
   "ejerciente": [
@@ -42977,6 +43199,30 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-18",
       "Artículo 18. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-136",
+      "Artículo 136. Personas trabajadoras asalariadas de la c"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-145",
+      "Artículo 145. Las actividades cooperativizadas y el der"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-111",
+      "Artículo 111."
     ]
   ],
   "ejercitasen": [
@@ -43223,6 +43469,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción y revocación de la autorización."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-23",
+      "Artículo 23. Derechos de las personas usuarias del taxi"
     ]
   ],
   "ejercitaran": [
@@ -43453,6 +43705,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-336",
       "Artículo 336. Órganos sancionadores."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-56",
+      "Artículo 56. Deberes de diligencia y lealtad de las per"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-65",
+      "Artículo 65. Competencias para el ejercicio de las pote"
     ]
   ],
   "ejecutoriados": [
@@ -45329,6 +45593,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-19",
       "Artículo 19. Aprobación y efectos."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-142",
+      "Artículo 142. Restitución, reposición e indemnización."
     ]
   ],
   "ejemplos": [
@@ -45959,6 +46229,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley 26/1984, de 19 de ju"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-231",
+      "Artículo 231."
     ]
   ],
   "ejercitables": [
@@ -46021,6 +46297,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-197",
       "Artículo 197. Los derechos de realojo y retorno."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title3",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "ejecuto": [
@@ -46349,6 +46631,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title8",
+      "art-244-bis",
+      "Artículo 244 bis. Clasificación de los puestos de Inter"
     ]
   ],
   "ejercitos": [
@@ -49103,6 +49391,14 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Eficiencia energética y rehabilitación de "
+    ]
+  ],
+  "ejercibles": [
+    [
+      "BOE-A-1990-29700",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones del Centro."
     ]
   ]
 };

@@ -31,6 +31,12 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico aplicable."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ],
   "thc": [
@@ -199,6 +205,14 @@ window.BOE_SEARCH_SHARDS["th"] = {
       "title2",
       "art-13",
       "Artículo 13. Estructura de Turisme Comunitat Valenciana"
+    ]
+  ],
+  "this": [
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-65",
+      "Artículo 65. Deducción por inversiones en películas cin"
     ]
   ]
 };

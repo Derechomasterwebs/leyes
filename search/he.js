@@ -3927,6 +3927,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-113",
       "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "herramientas": [
@@ -17317,6 +17323,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-6",
+      "Artículo 6. Extinción de las Empresas Públicas Hospital"
     ]
   ],
   "herrera": [
@@ -17665,6 +17683,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-24",
       "Artículo 24. Definición y alcance del servicio público "
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-60",
+      "Artículo 60. Régimen jurídico del servicio de comunicac"
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title7",
+      "art-76",
+      "Artículo 76. Sanciones."
     ]
   ],
   "hermeticos": [
@@ -20727,6 +20757,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "helitransportadas": [
@@ -20927,6 +20963,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-74",
       "Artículo 74. Derecho de acceso de las personas usuarias"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-139",
+      "Artículo 139. Personas socias."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-11",
+      "Artículo 11. Transmisión de las autorizaciones de taxi."
     ]
   ],
   "heniles": [
@@ -21043,6 +21091,24 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-224",
       "Artículo 224. Trato preferente en el ámbito de la educa"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title1",
+      "art-8",
+      "Artículo 8. Ámbito material y personal de aplicación de"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-86",
+      "Artículo 86. Funciones de la presidencia."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-87",
+      "Artículo 87. El Consejo Consultivo de la Autoridad Vasc"
     ]
   ],
   "hemoterapicos": [
@@ -21433,6 +21499,38 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-5",
       "Artículo 5. Denominaciones."
+    ]
+  ],
+  "hernialde": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
+    ]
+  ],
+  "helechal": [
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-118",
+      "Artículo 118."
+    ]
+  ],
+  "helechales": [
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-173",
+      "Artículo 173."
+    ]
+  ],
+  "helechos": [
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-173",
+      "Artículo 173."
     ]
   ]
 };

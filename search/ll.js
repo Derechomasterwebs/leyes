@@ -8815,6 +8815,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-53",
       "Artículo 53. Medidas socioeducativas para garantizar la"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title7",
+      "art-164",
+      "Artículo 164. Objeto."
     ]
   ],
   "llevan": [
@@ -13795,6 +13801,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-12",
       "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-12",
+      "Artículo 12. Ejecución."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title2",
+      "art-23",
+      "Artículo 23. La encomienda de gestión."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-12",
+      "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-142",
+      "Artículo 142. Restitución, reposición e indemnización."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-31",
+      "Artículo 31. Daños al dominio público viario."
     ]
   ],
   "llegasen": [
@@ -16975,6 +17011,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-55",
       "Artículo 55. Concepto y características."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-134",
+      "Artículo 134."
     ]
   ],
   "llegaren": [
@@ -17637,6 +17679,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-7",
       "Artículo 7. Comunicación previa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title4",
+      "art-106",
+      "Artículo 106. Causas de disolución."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-102",
+      "Artículo 102. Disolución."
     ]
   ],
   "llamada": [
@@ -19485,6 +19539,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title6",
       "art-49",
       "Artículo 49."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos en relación con las actuaciones s"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-13",
+      "Artículo 13. Constitución de la sociedad."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-59",
+      "Artículo 59. Responsabilidad."
     ]
   ],
   "llamados": [
@@ -20921,6 +20999,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title13",
       "art-183",
       "Artículo 183. Sanciones que pueden imponerse según el t"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-110",
+      "Artículo 110. Conflictos de atribuciones."
     ]
   ],
   "llamaran": [
@@ -21365,6 +21449,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-58",
       "Artículo 58. Contenido de las actas de inspección."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-61",
+      "Artículo 61. La cartera de servicios de salud pública."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-42",
+      "Artículo 42. Planificación en materia de transparencia."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title4",
+      "art-69",
+      "Artículo 69. Régimen jurídico y ejercicio de potestades"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-90",
+      "Artículo 90. Caducidad."
     ]
   ],
   "llevare": [
@@ -21791,6 +21899,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title9",
       "art-66",
       "Artículo 66. Entidades prestadoras, centros y programas"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "llenado": [
@@ -22873,6 +22987,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-56",
       "Artículo 56. Adquisición de terrenos por la administrac"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-109",
+      "Artículo 109."
     ]
   ],
   "llano": [
@@ -24217,6 +24337,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "llubi": [
@@ -24311,6 +24437,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-43",
       "Artículo 43. Soluciones técnicas y administrativas."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligaciones de las personas prestadoras d"
     ]
   ],
   "lluvias": [
@@ -25549,6 +25681,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-23",
       "Artículo 23. Infracciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
     ]
   ],
   "llevandolas": [
@@ -25805,6 +25943,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-66",
       "Artículo 66. Cese de actividades."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-104",
+      "Artículo 104. Nombramiento de liquidadores."
     ]
   ],
   "llombai": [
@@ -26293,6 +26437,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-18",
       "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title3",
+      "art-19",
+      "Artículo 19. Principios básicos."
     ]
   ],
   "llamativos": [
@@ -26499,6 +26649,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "llenables": [
@@ -26645,6 +26801,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-93",
       "Artículo 93. Modificación del Capítulo V del Título XXI"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-75",
+      "Artículo 75. Transmisión de las aportaciones."
     ]
   ],
   "llitera": [
@@ -26781,6 +26943,22 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-41-bis",
       "Artículo 41 bis. Xarxa d'Àrees de Lleure a la Natura."
+    ]
+  ],
+  "llamativa": [
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-39",
+      "Artículo 39. Medidas de seguridad en las cacerías."
+    ]
+  ],
+  "llaveros": [
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ]
 };

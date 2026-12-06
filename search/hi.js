@@ -661,6 +661,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-84",
       "Artículo 84. Escrituras de cancelación hipotecaria y an"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-39",
+      "Artículo 39. Definición, naturaleza y caracteres."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-77",
+      "Artículo 77. Actos de transmisión y de gravamen de las "
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-90",
+      "Artículo 90. Caducidad."
     ]
   ],
   "historico": [
@@ -2885,6 +2903,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13. Transmisiones patrimoniales onerosas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "higher": [
@@ -7927,6 +7951,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title13",
       "art-186",
       "Artículo 186. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-69",
+      "Artículo 69. Medidas cautelares."
     ]
   ],
   "historica": [
@@ -10291,6 +10321,36 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-65",
       "Artículo 65. Restauración hidrológico-forestal."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-93",
+      "Artículo 93. La segregación de términos municipales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-112",
+      "Artículo 112. Las entidades de gestión descentralizada."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title6",
+      "art-45",
+      "Artículo 45. Fines de las personas prestadoras del serv"
     ]
   ],
   "hidraulicos": [
@@ -11537,6 +11597,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-26",
       "Artículo 26. Suelo agrario infrautilizado."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-161",
+      "Artículo 161."
     ]
   ],
   "higiene": [
@@ -21077,6 +21143,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Publicaciones en la web corporativa."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-57",
+      "Artículo 57. Responsabilidad por daños. Presupuestos y "
     ]
   ],
   "hipotecaria": [
@@ -25163,6 +25235,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title9",
       "art-187",
       "Artículo 187. Modos de constitución de garantías."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title9",
+      "art-266",
+      "Artículo 266."
     ]
   ],
   "hipotecables": [
@@ -28027,6 +28105,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Obligados al reintegro."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title4",
+      "art-22",
+      "Artículo 22. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-135",
+      "Artículo 135. Responsables."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-42",
+      "Artículo 42. Responsables de la obligación de reintegro"
     ]
   ],
   "hitos": [
@@ -28905,6 +29001,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-55",
       "Artículo 55. Del amojonamiento de montes vecinales en m"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title6",
+      "art-80",
+      "Artículo 80. Procedimiento de constitución de los conso"
     ]
   ],
   "hidroelectricos": [
@@ -29815,6 +29923,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-6",
       "Artículo 6. Pérdida de las garantías."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-135",
+      "Artículo 135. Sucesión de empresas, contratas y concesi"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-28",
+      "Artículo 28. Inspección."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title2",
+      "art-23",
+      "Artículo 23. Iniciación."
     ]
   ],
   "hipocarbonicos": [
@@ -29963,6 +30089,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-3",
+      "Artículo 3. Demarcaciones y Distritos Hidrográficos de "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias del Consejo de Gobierno."
     ]
   ],
   "hizo": [
@@ -30319,6 +30457,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-39",
       "Artículo 39. Organización, funcionamiento y mandato del"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-120",
+      "Artículo 120."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "higienicas": [
@@ -30747,6 +30903,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-19",
       "Artículo 19. Condiciones higiénico-sanitarias de los pe"
+    ],
+    [
+      "BOE-A-1997-18549",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias municipales."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-23",
+      "Artículo 23. Principios generales."
     ]
   ],
   "hidrologico": [
@@ -33111,6 +33279,162 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-72",
       "Artículo 72. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title3",
+      "art-19",
+      "Artículo 19. Información ambiental y difusión de estadí"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-bis",
+      "Artículo 57 bis. Finalidad."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-sexies",
+      "Artículo 57 sexies. Autorización de vertido."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63-bis",
+      "Artículo 63 bis. Gestión de los recursos hídricos en si"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63-quater",
+      "Artículo 63 quater. Obras de interés de la Comunidad Au"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-103",
+      "Artículo 103. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108-bis",
+      "Artículo 108 bis. Infracciones en materia de calidad de"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-108-ter",
+      "Artículo 108 ter. Sanciones e indemnizaciones en materi"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-bis",
+      "Artículo 112 bis. Graduación de las sanciones en materi"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-ter",
+      "Artículo 112 ter. Sujetos responsables de las infraccio"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quater",
+      "Artículo 112 quater. Prescripción de infracciones y san"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-quinquies",
+      "Artículo 112 quinquies. Medidas de carácter provisional"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-sexies",
+      "Artículo 112 sexies. Remisión a la jurisdicción penal."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-septies",
+      "Artículo 112 septies. Ejecución subsidiaria por infracc"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-octies",
+      "Artículo 112 octies. Multas coercitivas por infraccione"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-2",
+      "Artículo 112 nonies. Vía de apremio por infracciones en"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-decies",
+      "Artículo 112 decies. Reparación e indemnizaciones por i"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-undecies",
+      "Artículo 112 undecies. Daños irreparables por infraccio"
     ]
   ],
   "hidrogeologicas": [
@@ -33349,6 +33673,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Solicitudes de derechos mineros."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-56",
+      "Artículo 56. Recarga artificial en las masas de agua su"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-sexies",
+      "Artículo 57 sexies. Autorización de vertido."
     ]
   ],
   "hidrologicas": [
@@ -33699,6 +34035,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-110",
       "Artículo 110."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-50",
+      "Artículo 50. Creación del Registro de derechos de aguas"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title8",
+      "art-57-octies",
+      "Artículo 57 octies. Revisión de la autorización."
     ]
   ],
   "hidroelectricas": [
@@ -34543,6 +34891,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-52",
       "Artículo 52. Impugnación de los acuerdos del Consejo Re"
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title8",
+      "art-112",
+      "Artículo 112. Las entidades de gestión descentralizada."
     ]
   ],
   "hibridadas": [
@@ -36031,6 +36385,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Piezas de caza en cautividad."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "hibridos": [
@@ -36561,6 +36921,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-83",
       "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-67",
+      "Artículo 67. Expedientes y documentos electrónicos."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title8",
+      "art-47",
+      "Artículo 47. Prohibiciones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title9",
+      "art-56",
+      "Artículo 56. Introducción de especies."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "hibridaciones": [
@@ -37765,6 +38161,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-58",
       "Artículo 58. Biocombustibles."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-14",
+      "Artículo 14. Antigüedad y sustitución de vehículos."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64-bis",
+      "Artículo 64 bis. Deducción por inversiones en inmoviliz"
     ]
   ],
   "historias": [
@@ -37959,6 +38373,54 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-77",
       "Artículo 77. Custodia y seguridad de la historia social"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-52",
+      "Artículo 52. Concepto."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-53",
+      "Artículo 53. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-54",
+      "Artículo 54. Gestión y conservación de la historia clín"
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title7",
+      "art-55",
+      "Artículo 55. Acceso y uso de la historia clínica por lo"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-41",
+      "Artículo 41. Derecho de acceso y conservación de la his"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-69",
+      "Artículo 69. Definición de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-70",
+      "Artículo 70. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-71",
+      "Artículo 71. Utilización de la historia clínica."
     ]
   ],
   "hincapie": [
@@ -38421,6 +38883,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title8",
       "art-142",
       "Artículo 142. Documentos de los Planes Parciales."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-104",
+      "Artículo 104. Acceso a terrenos, instalaciones y obras "
     ]
   ],
   "hidromorfologicas": [
@@ -38559,6 +39033,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-3",
       "Artículo 3. Asignación de la administración de las inst"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-7",
+      "Artículo 7. Uso de los bienes demaniales."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-10",
+      "Artículo 10. Categorías."
     ]
   ],
   "hidrogeologicos": [
@@ -39061,6 +39547,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-21-2003-de-7-de-julio-",
       "Artículo único. Modificación de la Ley 21/2003, de 7 de"
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title2",
+      "art-30",
+      "Artículo 30. Atribuciones de la consejería competente e"
     ]
   ],
   "hibridado": [
@@ -39213,6 +39711,24 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Realización de obras o modificaciones marít"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones de la Administración Andaluza de"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-46",
+      "Artículo 46. Bancos Públicos del Agua."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title9",
+      "art-63",
+      "Artículo 63. Planes especiales de actuación en situacio"
     ]
   ],
   "historicidad": [
@@ -39341,6 +39857,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
     ]
   ],
   "hipsometrico": [
@@ -41995,6 +42517,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-2",
       "Artículo 2. Profesiones sanitarias tituladas."
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title2",
+      "art-25",
+      "Artículo 25. Modificación de la denominación de categor"
     ]
   ],
   "hidroalcoholica": [
@@ -43481,6 +44009,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-54",
       "Artículo 54. Deberes."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-50",
+      "Artículo 50. Deberes."
     ]
   ],
   "historiae": [
@@ -43905,6 +44439,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-70",
+      "Artículo 70. La prevención de los problemas de salud."
     ]
   ],
   "histerotomia": [
@@ -44145,6 +44685,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-102",
       "Artículo 102. Medidas ambientales y de eficiencia en el"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-24",
+      "Artículo 24. Deberes de las personas usuarias del taxi."
     ]
   ],
   "hidrodeslizantes": [

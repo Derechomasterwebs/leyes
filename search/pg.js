@@ -51,6 +51,12 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title2",
       "art-6",
       "Artículo 6. Objetivos informativos."
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "pgn": [

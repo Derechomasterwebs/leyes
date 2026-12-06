@@ -10085,6 +10085,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-52",
       "Artículo 52. Funciones de inspección."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-103",
+      "Artículo 103. Criterios de adjudicación."
     ]
   ],
   "cuenten": [
@@ -20819,6 +20825,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-35",
       "Artículo 35. Prescripción."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title5",
+      "art-53",
+      "Artículo 53. Segunda actividad."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-90",
+      "Artículo 90. Transparencia."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-80",
+      "Artículo 80. Normas sobre retención, transmisión y obli"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-40",
+      "Artículo 40. Prescripción."
     ]
   ],
   "cuadro": [
@@ -25113,6 +25143,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title13",
       "art-132",
       "Artículo 132. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-34",
+      "Artículo 34. Sanciones."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-48",
+      "Artículo 48. Sanciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-140",
+      "Artículo 140. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2002-4378",
+      "title2",
+      "art-27",
+      "Artículo 27. Sanciones."
     ]
   ],
   "cuantitativa": [
@@ -26009,6 +26063,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-22",
       "Artículo 22. Circunstancias para la declaración de zona"
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
     ]
   ],
   "cualitativa": [
@@ -26779,6 +26839,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-75",
+      "Artículo 75. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title6",
+      "art-82",
+      "Artículo 82. Evaluación de programas y servicios."
     ]
   ],
   "cultura": [
@@ -29155,6 +29227,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. Determinación de paisajes relevantes."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title5",
+      "art-43",
+      "Artículo 43. Corregulación y fomento de la autorregulac"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title6",
+      "art-182",
+      "Artículo 182."
     ]
   ],
   "cubierto": [
@@ -36851,6 +36941,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-10",
       "Artículo 10. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title1",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
     ]
   ],
   "cuarta": [
@@ -44951,6 +45047,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-40",
       "Artículo 40. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title3",
+      "art-29",
+      "Artículo 29. Ayudas económicas."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title2",
+      "art-10",
+      "Artículo 10. Derecho a la alfabetización mediática e in"
     ]
   ],
   "curse": [
@@ -46557,6 +46665,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-30",
       "Artículo 30. Espacios públicos naturales."
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-91",
+      "Artículo 91. Documentación social y contabilidad."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-68",
+      "Artículo 68. La promoción de la salud."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-38",
+      "Artículo 38. Obligaciones de las personas prestadoras d"
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-52",
+      "Artículo 52. Impugnación de los acuerdos sociales de la"
     ]
   ],
   "cursadas": [
@@ -47201,6 +47339,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-18",
       "Artículo 18. Evaluación del bachillerato."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title5",
+      "art-88",
+      "Artículo 88. Memoria anual de actividad de la Autoridad"
     ]
   ],
   "cursados": [
@@ -48417,6 +48561,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title14",
       "art-189",
       "Artículo 189. Funciones del Instituto Vasco de Administ"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-9",
+      "Artículo 9. Áreas de Salud."
     ]
   ],
   "cultural": [
@@ -50107,6 +50257,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-6",
+      "Artículo 6. Vinculación de los créditos."
     ]
   ],
   "cursar": [
@@ -51479,6 +51635,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-49",
       "Artículo 49. Cupos de extracción."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
     ]
   ],
   "culminara": [
@@ -51969,6 +52131,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-40",
       "Artículo 40. Obligaciones de las administraciones públi"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-44",
+      "Artículo 44. Unidad perceptora."
     ]
   ],
   "cumplimentaran": [
@@ -52241,6 +52409,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-24",
       "Artículo 24. Niveles de atención del sistema público de"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
     ]
   ],
   "cumplimentacion": [
@@ -54527,6 +54701,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-29",
       "Artículo 29. Presentación y tramitación de las quejas y"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-132-2",
+      "Artículo 132 quinques. Escrutinio electrónico en las Me"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-127",
+      "Artículo 127. Obligaciones contables."
     ]
   ],
   "cumplimentados": [
@@ -54895,6 +55081,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-14",
       "Artículo 14. Bases reguladoras de la concesión de las s"
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title3",
+      "art-91",
+      "Artículo 91. Documentación social y contabilidad."
     ]
   ],
   "cuantificables": [
@@ -56587,6 +56779,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-94",
       "Artículo 94. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-19",
+      "Artículo 19. Zona de protección."
     ]
   ],
   "cumpliran": [
@@ -62223,6 +62421,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-15",
       "Artículo 15. Responsabilidad de las personas usuarias."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-149",
+      "Artículo 149."
     ]
   ],
   "cualificados": [
@@ -64581,6 +64785,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-106",
       "Artículo 106. Indivisibilidad de las parcelas."
+    ],
+    [
+      "BOE-A-2010-11491",
+      "title7",
+      "art-105",
+      "Artículo 105. Concepto de capitalidad."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-94",
+      "Artículo 94. Miembros."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-369",
+      "Artículo 369. Subcomarcas."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-90",
+      "Artículo 90. Criterios de imputación."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-91",
+      "Artículo 91. Identificación de socios o empresas miembr"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-122",
+      "Artículo 122. Tributación de los socios en las operacio"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title8",
+      "art-124",
+      "Artículo 124. Régimen fiscal del canje de valores."
     ]
   ],
   "culpa": [
@@ -69309,6 +69555,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-139",
       "Artículo 139. Reglamento de circulación."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title6",
+      "art-92",
+      "Artículo 92. Las responsabilidades."
     ]
   ],
   "custodiar": [
@@ -70993,6 +71245,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-183",
       "Artículo 183. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title3",
+      "art-36",
+      "Artículo 36. Obligaciones de las entidades colaboradora"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title5",
+      "art-47",
+      "Artículo 47. Impulso del establecimiento de cuadros de "
+    ],
+    [
+      "BOE-A-2016-4510",
+      "title3",
+      "art-32",
+      "Artículo 32. Medidas de transparencia, acceso a la info"
     ]
   ],
   "cuantitativos": [
@@ -74989,6 +75271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title1",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "cualitativos": [
@@ -77867,6 +78155,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-51",
       "Artículo 51. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-9",
+      "Artículo 9. Difusión del Patrimonio Documental de Navar"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-15",
+      "Artículo 15. Extinción de organismos o entidades de car"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación de entidades que dejan de te"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-85",
+      "Artículo 85. Documentos en poder de personas privadas."
     ]
   ],
   "custodiados": [
@@ -78601,6 +78913,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-56",
       "Artículo 56. Derecho de acceso."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-23",
+      "Artículo 23. La Secretaría General."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-10",
+      "Artículo 10. Delimitación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-65",
+      "Artículo 65. Funciones de la gestión documental."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-82",
+      "Artículo 82. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-90",
+      "Artículo 90. Infracciones leves."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title2",
+      "art-21",
+      "Artículo 21."
     ]
   ],
   "cuestionar": [
@@ -78971,6 +79331,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2023-3295",
+      "title2",
+      "art-12",
+      "Artículo 12. Régimen de funcionamiento de la Comisión d"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title3",
+      "art-52",
+      "Artículo 52. Programa de gobierno."
     ]
   ],
   "cumplimentarse": [
@@ -79437,6 +79809,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-18",
       "Artículo 18. Órganos competentes para la administración"
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title2",
+      "art-25",
+      "Artículo 25. Elección de los síndicos o síndicas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-45",
+      "Artículo 45. Archivo Contemporáneo de Navarra."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-58",
+      "Artículo 58. Naturaleza."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title4",
+      "art-74",
+      "Artículo 74. Transferencia de documentos en papel."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-82",
+      "Artículo 82. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-83",
+      "Artículo 83. Gratuidad y contraprestación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-85",
+      "Artículo 85. Documentos en poder de personas privadas."
+    ],
+    [
+      "BOE-A-1994-13807",
+      "title3",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "cuartas": [
@@ -80027,6 +80447,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-23",
       "Artículo 23. Requisitos para la constitución."
+    ],
+    [
+      "BOE-A-1985-18239",
+      "title3",
+      "art-31",
+      "Artículo 31. La gestión económica."
     ]
   ],
   "curador": [
@@ -83027,6 +83453,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-53",
       "Artículo 53. De la alta inspección."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-72",
+      "Artículo 72. Medidas de aplicación en caso de incumplim"
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title3",
+      "art-31",
+      "Artículo 31. Comisiones interdepartamentales."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-128",
+      "Artículo 128."
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title5",
+      "art-66",
+      "Artículo 66. Sanciones por infracciones graves."
     ]
   ],
   "cumplirlos": [
@@ -86153,6 +86609,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-78",
       "Artículo 78. Sistemas de selección de personal funciona"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-5",
+      "Artículo 5. Objetivo central."
     ]
   ],
   "cumpliria": [
@@ -87053,6 +87515,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-108",
+      "Artículo 108."
     ]
   ],
   "cumpliendose": [
@@ -87289,6 +87757,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2009-1173",
+      "title6",
+      "art-18-2",
+      "Artículo 18. Asesores y expertos externos."
     ]
   ],
   "cubriera": [
@@ -88759,6 +89233,36 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-68",
       "Artículo 68. Accesibilidad de los servicios de atención"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-29",
+      "Artículo 29. Responsabilidades de la ciudadanía con la "
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title5",
+      "art-25",
+      "Artículo 25. Obligaciones de los prestadores del servic"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-7",
+      "Artículo 7. Deberes en relación con los servicios socia"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cumpliera": [
@@ -89397,6 +89901,48 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-275",
       "Artículo 275. Actuaciones sin título habilitante o incu"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-112-septies",
+      "Artículo 112 septies. Ejecución subsidiaria por infracc"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-40",
+      "Artículo 40. Reclamación potestativa ante la Autoridad "
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-80",
+      "Artículo 80."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-125",
+      "Artículo 125."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-145",
+      "Artículo 145. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
+    ],
+    [
+      "BOE-A-2006-15113",
+      "title3",
+      "art-38",
+      "Artículo 38. Causas de revocación y reintegro."
     ]
   ],
   "cuantificandolos": [
@@ -89509,6 +90055,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-42",
       "Artículo 42. Estudios de minimización de la producción "
+    ],
+    [
+      "BOE-A-2003-323",
+      "title7",
+      "art-89",
+      "Artículo 89. Contenido de los conciertos u otras fórmul"
     ]
   ],
   "cubren": [
@@ -91353,6 +91905,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-46",
       "Artículo 46. Principios de buena regulación aplicables "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title2",
+      "art-28",
+      "Artículo 28. Baja voluntaria."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-42",
+      "Artículo 42. Base liquidable."
     ]
   ],
   "cuadernos": [
@@ -91801,6 +92365,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title12",
       "art-130",
       "Artículo 130. Criterios de graduación."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-150",
+      "Artículo 150."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-151",
+      "Artículo 151."
     ]
   ],
   "cuarter": [
@@ -95027,6 +95603,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Lugares y espacios públicos o de uso públic"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title2",
+      "art-9",
+      "Artículo 9. Daños en sedes de partidos políticos, sindi"
     ]
   ],
   "cumplidamente": [
@@ -96685,6 +97267,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Masa de financiación en el año base y garan"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "custodiaran": [
@@ -96843,6 +97431,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-3",
       "Artículo 3. Régimen de la administración de la Hacienda"
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title3",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "curacion": [
@@ -97295,6 +97889,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Salud, prevención de drogodependencias, ju"
+    ],
+    [
+      "BOE-A-2011-2550",
+      "title7",
+      "art-27",
+      "Artículo 27. Iniciación."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title2",
+      "art-11",
+      "Artículo 11. Organización funcional."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "cultiven": [
@@ -97351,6 +97963,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Acciones objeto de ayuda y cuantías."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-152",
+      "Artículo 152."
     ]
   ],
   "cuartel": [
@@ -97589,6 +98207,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 43/1995, de 27 de di"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "cuarteles": [
@@ -98831,6 +99455,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-47",
       "Artículo 47. Imputación de consumos destinados a distin"
+    ],
+    [
+      "BOE-A-2015-9140",
+      "title1",
+      "art-35",
+      "Artículo 35. Efectos económicos de la baja."
     ]
   ],
   "cuaderno": [
@@ -99291,6 +99921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de los núcleos zoológ"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title6",
+      "art-67",
+      "Artículo 67. Actuaciones relacionadas con la asistencia"
     ]
   ],
   "curvas": [
@@ -100047,6 +100683,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2005-12950",
+      "title2",
+      "art-8",
+      "Artículo 8. Naturaleza y objetivos."
     ]
   ],
   "cuantificado": [
@@ -100879,6 +101521,54 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-8",
       "Artículo 8. Cuota."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-51",
+      "Artículo 51. Aprovechamientos de aguas subterráneas."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-75",
+      "Artículo 75. Base imponible."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-94",
+      "Artículo 94. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-100",
+      "Artículo 100. Creación, naturaleza y regulación."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-101",
+      "Artículo 101. Determinación de la cuantía."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-165",
+      "Artículo 165."
     ]
   ],
   "cubico": [
@@ -101677,6 +102367,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-11",
       "Artículo 11. Naturaleza jurídica de los consejos regula"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-77",
+      "Artículo 77. Actos de transmisión y de gravamen de las "
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-35",
+      "Artículo 35. Exención sobre dividendos y rentas derivad"
     ]
   ],
   "cumplirla": [
@@ -101769,6 +102471,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-50",
       "Artículo 50."
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title2",
+      "art-40",
+      "Artículo 40. Reclamación potestativa ante la Autoridad "
     ]
   ],
   "cubrirla": [
@@ -101899,6 +102607,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-51",
       "Artículo 51. Centros sanitarios de atención primaria y "
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "cumplio": [
@@ -102207,6 +102921,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-8",
       "Artículo 8. Definiciones."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "cubas": [
@@ -102469,6 +103189,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Masa homogénea de financiación en el año ba"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-23-bis",
+      "Artículo 23 bis. Asimetrías híbridas."
     ]
   ],
   "cuatrienal": [
@@ -102873,6 +103599,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-79",
       "Artículo 79. Ámbitos de actuación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-25",
+      "Artículo 25. Consejo Navarro de la Cultura y las Artes."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-42",
+      "Artículo 42. Dirección del sistema de archivo de la Adm"
     ]
   ],
   "cuadriciclos": [
@@ -102965,6 +103703,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-32",
       "Artículo 32. Deducciones autonómicas a aplicar sobre la"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-64",
+      "Artículo 64. Deducciones por inversiones en instalacion"
     ]
   ],
   "cuatriciclos": [
@@ -103331,6 +104075,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-1-2000-de-7-de-enero-d",
       "Artículo único. Modificación de la Ley 1/2000, de 7 de "
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a realizar la declaración de volun"
     ]
   ],
   "cuantificando": [
@@ -103443,6 +104193,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-98",
       "Artículo 98. Restauración y reproducción de documentos "
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-83",
+      "Artículo 83. Gratuidad y contraprestación."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title5",
+      "art-85",
+      "Artículo 85. Documentos en poder de personas privadas."
     ]
   ],
   "cuestionada": [
@@ -103513,6 +104275,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-29",
       "Artículo 29. Modificaciones con motivo de la tramitació"
+    ],
+    [
+      "BOE-A-2026-11851",
+      "title4",
+      "art-62",
+      "Artículo 62. Asuntos excluidos de la participación y co"
     ]
   ],
   "cuestionadas": [
@@ -103847,6 +104615,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title11",
       "art-271",
       "Artículo 271. Declaración de ruina."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title7",
+      "art-229",
+      "Artículo 229."
     ]
   ],
   "cuantificarlos": [
@@ -104719,6 +105493,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-77",
       "Artículo 77. Naturaleza e inscripción."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-122",
+      "Artículo 122."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-102",
+      "Artículo 102. Solicitudes."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-105",
+      "Artículo 105. Listas de espera."
     ]
   ],
   "curativos": [
@@ -104799,6 +105591,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-76",
       "Artículo 76. Atención sanitaria."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-71",
+      "Artículo 71. Las actuaciones en materia de protección d"
     ]
   ],
   "cuali": [
@@ -105889,6 +106687,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-69",
       "Artículo 69. Sanciones."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title7",
+      "art-137",
+      "Artículo 137. Multas."
     ]
   ],
   "cualitativamente": [
@@ -106646,6 +107450,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title3",
+      "art-23",
+      "Artículo 23. Contenido."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title3",
       "art-23",
       "Artículo 23. Contenido."
@@ -107555,6 +108365,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-64",
       "Artículo 64. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-33",
+      "Artículo 33. Puesta a disposición de instrumentos de in"
     ]
   ],
   "cumplirlo": [
@@ -109387,6 +110203,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-38",
       "Artículo 38. Normas para las modalidades de caza mayor."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-7",
+      "Artículo 7. El fomento del interés por la salud en los "
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title2",
+      "art-6",
+      "Artículo 6. Derechos específicos de las personas usuari"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
     ]
   ],
   "cundo": [
@@ -110249,6 +111083,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-66",
       "Artículo 66. Seguimiento de la ejecución del plan cineg"
+    ],
+    [
+      "BOE-A-2025-10884",
+      "title2",
+      "art-5",
+      "Artículo 5. Evaluación permanente y transparencia de lo"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title7",
+      "art-75",
+      "Artículo 75. Declaraciones."
     ]
   ],
   "cumpliesen": [
@@ -110547,6 +111393,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-277",
       "Artículo 277. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "cuadrada": [
@@ -111631,6 +112483,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title9",
       "art-129",
       "Artículo 129. Archivo documental."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-28",
+      "Artículo 28. Obligaciones."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title3",
+      "art-54",
+      "Artículo 54. Sistema de archivo de la Administración Ge"
     ]
   ],
   "cuidadoso": [
@@ -111663,6 +112527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-13",
       "Artículo 13. Funciones."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-63",
+      "Artículo 63. Deberes en el acceso y uso de los servicio"
     ]
   ],
   "cuarterolas": [
@@ -112963,6 +113833,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title8",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ],
   "cuidarlas": [
@@ -113165,6 +114041,30 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-96",
       "Artículo 96. La formación del personal profesional."
+    ],
+    [
+      "BOE-A-2012-879",
+      "title2",
+      "art-30",
+      "Artículo 30. Las redes ciudadanas de salud pública y al"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title3",
+      "art-27",
+      "Artículo 27. Contenido mínimo de la Cartera de Servicio"
+    ],
+    [
+      "BOE-A-2007-8186",
+      "title7",
+      "art-84",
+      "Artículo 84. Fomento de la formación e investigación."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title4",
+      "art-27",
+      "Artículo 27. Acompañamiento de las personas al final de"
     ]
   ],
   "cuasi": [
@@ -113679,6 +114579,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-1997-4272",
+      "title3",
+      "art-18",
+      "Artículo 18. Zona de dominio público."
     ]
   ],
   "cud": [
@@ -115067,6 +115973,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-11",
       "Artículo 11. Clasificación."
+    ],
+    [
+      "BOE-A-2012-2859",
+      "title5",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "cubriciones": [
@@ -115625,6 +116537,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-109",
       "Artículo 109. Cuota tributaria."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title5",
+      "art-170",
+      "Artículo 170."
     ]
   ],
   "cuerde": [
@@ -115745,6 +116663,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-63",
       "Artículo 63. Definiciones."
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "cuzcurrita": [
@@ -116011,6 +116935,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Indemnizaciones relativas a ocupantes de vu"
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "cuentia": [
@@ -116391,6 +117321,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title4",
+      "art-13",
+      "Artículo 13. Reservas Regionales de Caza."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title10",
+      "art-67",
+      "Artículo 67. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ],
   "cuaternario": [
@@ -116565,6 +117513,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-97",
       "Artículo 97. Facultades de los diversos cargos."
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-16",
+      "Artículo 16. Documentación de entidades que dejan de te"
     ]
   ],
   "cuartelado": [
@@ -116755,6 +117709,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-91",
       "Artículo 91. Centros de salud."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title8",
+      "art-93",
+      "Artículo 93. La investigación en el Sistema Autonómico "
     ]
   ],
   "culmine": [
@@ -117521,6 +118481,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-10",
       "Artículo 10. Informe de inspección."
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title3",
+      "art-19",
+      "Artículo 19. Taxímetro."
     ]
   ],
   "cuesta": [
@@ -118043,6 +119009,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-77",
       "Artículo 77. Obligaciones de los titulares de documento"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title2",
+      "art-19",
+      "Artículo 19. Obligaciones de las personas y entidades t"
+    ],
+    [
+      "BOE-A-2026-12613",
+      "title6",
+      "art-92",
+      "Artículo 92. Infracciones muy graves."
     ]
   ],
   "cuorums": [
@@ -118117,6 +119095,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-7",
       "Artículo 7. Derechos de las personas destinatarias de l"
+    ],
+    [
+      "BOE-A-2012-879",
+      "title4",
+      "art-60",
+      "Artículo 60. Las prestaciones de salud pública."
     ]
   ],
   "cuidadosa": [
@@ -118137,6 +119121,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-3",
       "Artículo 3. Servicio de interés general."
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos relacionados con la calidad asist"
     ]
   ],
   "curaduria": [
@@ -118403,6 +119393,22 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-13",
       "Artículo 13. Criterios generales de ordenación e integr"
+    ]
+  ],
+  "cumas": [
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "cuartango": [
+    [
+      "BOE-A-2012-3948",
+      "title1",
+      "art-2",
+      "Artículo 2. Circunscripciones Electorales."
     ]
   ]
 };

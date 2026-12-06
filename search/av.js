@@ -303,6 +303,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación de la Ley 5/1986, de 28 de jul"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title1",
+      "art-3",
+      "Artículo 3. Determinación de los puertos de competencia"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title4",
+      "art-52",
+      "Artículo 52. Delimitación de la utilización de los espa"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title6",
+      "art-124",
+      "Artículo 124. Régimen general aplicable a las actividad"
     ]
   ],
   "avales": [
@@ -4227,6 +4245,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-57",
       "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-103",
+      "Artículo 103. Avocación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-104",
+      "Artículo 104. Régimen jurídico de la avocación."
     ]
   ],
   "avocado": [
@@ -4259,6 +4289,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-57",
       "Artículo 57. Avocación."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-103",
+      "Artículo 103. Avocación."
     ]
   ],
   "avocar": [
@@ -4423,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2007-19819",
+      "title5",
+      "art-103",
+      "Artículo 103. Avocación."
     ]
   ],
   "avalada": [
@@ -4749,6 +4791,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title11",
+      "art-376",
+      "Artículo 376. Designación en atención al número de voto"
     ]
   ],
   "avalados": [
@@ -5087,6 +5141,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación de la Ley 11/2006, de 11 de di"
+    ],
+    [
+      "BOE-A-2003-323",
+      "title3",
+      "art-42",
+      "Artículo 42. Derechos relacionados con la calidad asist"
+    ],
+    [
+      "BOE-A-2008-13911",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones de Financiación, Aseguramiento y"
     ]
   ],
   "avanza": [
@@ -5469,6 +5535,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-53",
       "Artículo 53. De las actuaciones e intervenciones sobre "
+    ],
+    [
+      "BOE-A-2026-13298",
+      "title6",
+      "art-142",
+      "Artículo 142. Garantías especiales."
+    ],
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-7",
+      "Artículo 7. Créditos ampliables."
     ]
   ],
   "avalar": [
@@ -6079,6 +6157,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-20",
       "Artículo 20. Finalidades y objetivos de los programas d"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "avalista": [
@@ -8053,6 +8137,36 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-8",
       "Artículo 8. Suspensión de los plazos máximos de respues"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y obligaciones de los usuarios del"
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title10",
+      "art-87",
+      "Artículo 87. Cuota variable."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title11",
+      "art-106",
+      "Artículo 106. Infracciones sobre el dominio público hid"
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-100",
+      "Artículo 100. Régimen de responsabilidades."
+    ],
+    [
+      "BOE-A-2018-1750",
+      "title5",
+      "art-110",
+      "Artículo 110. Caducidad."
     ]
   ],
   "aviones": [
@@ -10089,6 +10203,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-91",
       "Artículo 91. Gestión de las plazas dadas de baja defini"
+    ],
+    [
+      "BOE-A-2018-10760",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title4",
+      "art-39",
+      "Artículo 39. Reducción de las rentas procedentes de det"
+    ],
+    [
+      "BOE-A-2017-2356",
+      "title6",
+      "art-61",
+      "Artículo 61. Deducción por la realización de actividade"
     ]
   ],
   "avanzar": [
@@ -10637,6 +10769,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-84",
       "Artículo 84. Funciones del Instituto Vasco de Administr"
+    ],
+    [
+      "BOE-A-2022-3413",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos instrumentales."
+    ],
+    [
+      "BOE-A-2018-17065",
+      "title2",
+      "art-12",
+      "Artículo 12. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-1994-1182",
+      "title1",
+      "art-2",
+      "Artículo 2. Misión y funciones."
     ]
   ],
   "averiguacion": [
@@ -11317,6 +11467,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-30",
       "Artículo 30. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-1990-19817",
+      "title4",
+      "art-95",
+      "Artículo 95."
     ]
   ],
   "avenidas": [
@@ -11703,6 +11859,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title5",
+      "art-29",
+      "Artículo 29. Obras de interés de la Comunidad Autónoma "
+    ],
+    [
+      "BOE-A-2010-13465",
+      "title7",
+      "art-41",
+      "Artículo 41. Zona de policía."
     ]
   ],
   "avance": [
@@ -13215,6 +13389,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación de los perros de asistencia."
+    ],
+    [
+      "BOE-A-2011-2493",
+      "title8",
+      "art-63",
+      "Artículo 63. Deberes en el acceso y uso de los servicio"
     ]
   ],
   "avenencia": [
@@ -15217,6 +15397,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-116",
       "Artículo 116. Actuaciones de la Administración forestal"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title7",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2018-15240",
+      "title4",
+      "art-33",
+      "Artículo 33. Obligaciones ante la Administración audiov"
     ]
   ],
   "avisado": [
@@ -18927,6 +19119,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-75",
       "Artículo 75. Transporte y comercialización de piezas de"
+    ],
+    [
+      "BOE-A-2017-15370",
+      "title2",
+      "art-8",
+      "Artículo 8. Requisitos del titular de la autorización."
     ]
   ],
   "avd": [
@@ -18993,6 +19191,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-36",
       "Artículo 36. Utilización de aves de cetrería y hurones."
+    ],
+    [
+      "BOE-A-2006-15162",
+      "title6",
+      "art-37",
+      "Artículo 37. Aves de cetrería."
     ]
   ],
   "avena": [
@@ -19292,6 +19496,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
     ],
     [
       "BOE-A-2016-8275",
+      "title2",
+      "art-8",
+      "Artículo 8. Objetivos de calidad."
+    ],
+    [
+      "BOE-A-2022-3413",
       "title2",
       "art-8",
       "Artículo 8. Objetivos de calidad."
@@ -20485,6 +20695,14 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-40",
       "Artículo 40. Garantías financieras."
+    ]
+  ],
+  "avra": [
+    [
+      "BOE-A-2026-945",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los estados de gastos e ingre"
     ]
   ]
 };
