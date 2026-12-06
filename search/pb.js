@@ -68,5 +68,13 @@ window.BOE_SEARCH_SHARDS["pb"] = {
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
     ]
+  ],
+  "pbiblioteca": [
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-12",
+      "Artículo 12. Reparto vinculado a bibliotecas municipale"
+    ]
   ]
 };

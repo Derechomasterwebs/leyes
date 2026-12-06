@@ -305,6 +305,12 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "ojeo": [
@@ -395,6 +401,18 @@ window.BOE_SEARCH_SHARDS["oj"] = {
       "title4",
       "art-63",
       "Artículo 63. Seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ]
 };

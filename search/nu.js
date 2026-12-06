@@ -6557,6 +6557,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title8",
       "art-203",
       "Artículo 203. Acceso por particulares a los datos del i"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios y objetivos básicos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "numerica": [
@@ -15951,6 +15963,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "numismatico": [
@@ -20511,6 +20535,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "nubes": [
@@ -23317,6 +23347,72 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-17",
       "Artículo 17. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-71",
+      "Artículo 71. Participación pública por medios electróni"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-66",
+      "Artículo 66. Conectividad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-75",
+      "Artículo 75. Retorno y permanencia del talento en zonas"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-92",
+      "Artículo 92. Implantación de energías renovables."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-93",
+      "Artículo 93. Gestión en el consumo del agua."
     ]
   ],
   "nube": [
@@ -23541,6 +23637,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-41",
       "Artículo 41. Comisión para las tecnologías cloud."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-15",
+      "Artículo 15. Contratación de servicios archivísticos."
     ]
   ],
   "nutritiva": [
@@ -25551,6 +25653,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title5",
       "art-85",
       "Artículo 85. Universidad."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "numeraciones": [
@@ -26201,6 +26309,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
     ]
   ],
   "nubesara": [
@@ -26925,6 +27045,14 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-28",
       "Artículo 28. Consejería competente en materia de cienci"
+    ]
+  ],
+  "nuria": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -471,6 +471,12 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "title4",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 17/2001, de 29 de o"
     ]
   ],
   "zanjas": [

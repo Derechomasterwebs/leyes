@@ -8135,6 +8135,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-8",
+      "Artículo 8. Entornos amigables y forma de comunicación."
     ]
   ],
   "evaluara": [
@@ -13991,6 +14015,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title10",
       "art-101",
       "Artículo 101. Condiciones de empleo."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-16",
+      "Artículo 16. Deportistas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-24",
+      "Artículo 24. Condecoraciones."
     ]
   ],
   "evidencia": [
@@ -15735,6 +15771,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-63",
       "Artículo 63. Calificación de los documentos."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-24",
+      "Artículo 24. Evaluación y promoción."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia pública integral de prevención d"
     ]
   ],
   "evaluaciones": [
@@ -18159,6 +18207,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-65",
       "Artículo 65. Eliminación de los documentos."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "evita": [
@@ -18275,6 +18329,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title2",
+      "art-6",
+      "Artículo 6. Ejercicio de la libertad de elección."
     ]
   ],
   "evidentes": [
@@ -19717,6 +19777,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-41",
       "Artículo 41. Reducción y prórroga de plazos."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión de Juego de Cantabria."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-16",
+      "Artículo 16. Informe provisional."
     ]
   ],
   "evaluadas": [
@@ -20277,6 +20361,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-75",
       "Artículo 75. Innovación educativa."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-3",
+      "Artículo 3. Ponderación del precio."
     ]
   ],
   "evaluables": [
@@ -20651,6 +20747,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-31",
+      "Artículo 31. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-7",
+      "Artículo 7. Calidad mínima de la oferta técnica."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "evacuados": [
@@ -21031,6 +21157,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Transparencia."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-24",
+      "Artículo 24. Expediente y memoria."
     ]
   ],
   "evacuara": [
@@ -21953,6 +22091,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-47",
       "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-18",
+      "Artículo 18. Inspección, control y régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
     ]
   ],
   "evaporada": [
@@ -23145,6 +23301,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-129",
       "Artículo 129. Aplicación del régimen fiscal."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "eviten": [
@@ -24439,6 +24601,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-67",
       "Artículo 67. Infraestructuras de los archivos que integ"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "evaluarle": [
@@ -24665,6 +24833,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-47",
       "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "evangelicas": [
@@ -25283,6 +25457,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title9",
       "art-42",
       "Artículo 42. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evidencias": [
@@ -26301,6 +26481,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-39",
       "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "evidencien": [
@@ -27263,6 +27449,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-135",
       "Artículo 135. Efectos de la inclusión de una especie o "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-63",
+      "Artículo 63. Requisitos para el establecimiento de gran"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos económicos y laborales."
     ]
   ],
   "evacuen": [
@@ -27407,6 +27605,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-100",
       "Artículo 100. Evaluación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-32",
+      "Artículo 32. Evaluación y seguimiento de actuaciones."
     ]
   ],
   "evaluadora": [
@@ -27739,6 +27943,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-86",
       "Artículo 86. Código de conducta profesional."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
     ]
   ],
   "evaluadores": [
@@ -28445,6 +28655,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-16",
       "Artículo 16. Salud."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-43",
+      "Artículo 43. Herramientas de gestión territorial y urba"
     ]
   ],
   "evaluando": [
@@ -29685,6 +29901,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-85",
       "Artículo 85. Colaboración en la actividad evaluadora y "
+    ],
+    [
+      "BOE-A-2022-757",
+      "title3",
+      "art-17",
+      "Artículo 17. Objeto y fines de la Agencia para la Calid"
     ]
   ],
   "evocaciones": [
@@ -29899,6 +30121,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-170",
       "Artículo 170. El procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
     ]
   ],
   "evitaran": [
@@ -30375,6 +30603,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-11",
       "Artículo 11. Principios de no discriminación y accesibi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "eventualidad": [
@@ -30705,6 +30939,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-34",
       "Artículo 34. Promoción de proyectos de investigación e "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de proyectos de investigación e "
     ]
   ],
   "evitarlos": [
@@ -31679,6 +31919,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "evisceracion": [
@@ -31803,6 +32049,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title8",
       "art-100",
       "Artículo 100. Evaluación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-32",
+      "Artículo 32. Evaluación y seguimiento de actuaciones."
     ]
   ],
   "evaporacion": [
@@ -32571,6 +32823,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Sistema de Información de Atención Tempran"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title5",
+      "art-27",
+      "Artículo 27. Personas trans menores de edad."
     ]
   ],
   "evolucionen": [
@@ -32889,6 +33165,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "evitandose": [
@@ -33137,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-43",
       "Artículo 43. Concepto y definición de espacio natural p"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ],
   "evitase": [
@@ -34081,6 +34369,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
     ]
   ],
   "eva": [
@@ -34245,6 +34539,14 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-96",
       "Artículo 96. Instrumentos financieros vinculados a la D"
+    ]
+  ],
+  "evolucio": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

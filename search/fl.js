@@ -1251,6 +1251,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-51",
       "Artículo 51. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-93",
+      "Artículo 93. Gestión en el consumo del agua."
     ]
   ],
   "fletes": [
@@ -8661,6 +8667,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "fletamento": [
@@ -10531,6 +10543,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-22",
       "Artículo 22. Medidas de flexibilización."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-14",
+      "Artículo 14. Escolarización en centros ordinarios."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas específicas."
     ]
   ],
   "flexibles": [
@@ -11055,6 +11085,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Principio de transversalidad organizativa."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "fluye": [
@@ -11879,6 +11915,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-47",
       "Artículo 47. Niños, niñas y adolescentes en situación d"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-14",
+      "Artículo 14. Escolarización en centros ordinarios."
     ]
   ],
   "fluorados": [
@@ -12609,6 +12651,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-19",
       "Artículo 19. Formalización y gestión de las operaciones"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "fluctuacion": [
@@ -12705,6 +12753,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-73",
       "Artículo 73. Justificación de la aplicación de las subv"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
     ]
   ],
   "flash": [
@@ -15983,6 +16037,14 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ]
+  ],
+  "fluctua": [
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ]
 };

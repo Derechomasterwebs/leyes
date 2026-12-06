@@ -75,6 +75,18 @@ window.BOE_SEARCH_SHARDS["vt"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-2",
+      "Artículo 2. Autorización."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones para el otorgamiento de las aut"
     ]
   ]
 };

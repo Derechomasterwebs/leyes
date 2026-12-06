@@ -6853,6 +6853,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title5",
       "art-71",
       "Artículo 71. Infracciones cometidas por no residentes e"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-27",
+      "Artículo 27. Aprobación final."
     ]
   ],
   "ultraperiferica": [
@@ -7223,6 +7229,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-2",
       "Artículo 2. Mapa de cobertura."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-62",
+      "Artículo 62. Escuelas Conectadas."
     ]
   ],
   "ultraperifericidad": [
@@ -7845,6 +7857,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "ulldecona": [
@@ -8197,6 +8215,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-5",
       "Artículo 5. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ultrajes": [

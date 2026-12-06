@@ -13941,6 +13941,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Régimen y aplicación de la sanción."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "normalidad": [
@@ -14639,6 +14651,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-19",
       "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimiento de niveles de alerta."
     ]
   ],
   "notificado": [
@@ -25537,6 +25555,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-23",
       "Artículo 23. Aceptación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
     ]
   ],
   "notaria": [
@@ -25983,6 +26007,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-38",
       "Artículo 38. Acta de reorganización de la propiedad."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
     ]
   ],
   "notificar": [
@@ -29683,6 +29713,36 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "noche": [
@@ -30153,6 +30213,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Permisos de pesca."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "normalmente": [
@@ -35813,6 +35885,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-16",
       "Artículo 16. Subvenciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-50",
+      "Artículo 50. Financiación de entidades no perteneciente"
     ]
   ],
   "notificaciones": [
@@ -41971,6 +42049,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Definición."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-4",
+      "Artículo 4. De los documentos de titularidad pública."
     ]
   ],
   "nombren": [
@@ -48497,6 +48581,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Acceso a la información."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros de número."
     ]
   ],
   "notifican": [
@@ -50951,6 +51041,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-2",
+      "Artículo 2. Vías y tramos sujetos a canon."
     ]
   ],
   "noches": [
@@ -52283,6 +52379,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-67",
       "Artículo 67. Subvenciones y ayudas públicas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-40",
+      "Artículo 40. Entidades titulares de casinos de juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-41",
+      "Artículo 41. Entidades titulares de salas de bingo."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-42",
+      "Artículo 42. Empresas fabricantes, distribuidoras, oper"
     ]
   ],
   "noniesdecies": [
@@ -54013,6 +54127,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-61",
       "Artículo 61. Financiación del Consejo de la Juventud de"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-50",
+      "Artículo 50. Financiación de entidades no perteneciente"
     ]
   ],
   "notoria": [
@@ -54861,6 +54981,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-77",
       "Artículo 77. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-37",
+      "Artículo 37. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
     ]
   ],
   "nombrarse": [
@@ -55187,6 +55325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-24",
       "Artículo 24. Oferta de empleo público."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-34",
+      "Artículo 34. Nombramientos y contrataciones de personal"
     ]
   ],
   "nombradas": [
@@ -58153,6 +58297,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title13",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "normalizadoras": [
@@ -58839,6 +58995,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-51",
       "Artículo 51. Contratación de personal con cargo a los c"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-11",
+      "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-17",
+      "Artículo 17. Gestión de los fondos procedentes del Meca"
     ]
   ],
   "notificandolo": [
@@ -63179,6 +63347,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. La política turística."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "nobiliarios": [
@@ -64207,6 +64381,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-92",
       "Artículo 92. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-83",
+      "Artículo 83. Cese en la situación de riesgo."
     ]
   ],
   "notarialmente": [
@@ -65191,6 +65371,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-33",
+      "Artículo 33. Innovación educativa."
     ]
   ],
   "novedoso": [
@@ -66039,6 +66231,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10. Toma de conciencia."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-14",
+      "Artículo 14. Conservación del hábitat cinegético y de s"
     ]
   ],
   "novedad": [
@@ -66653,6 +66851,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "notificarselo": [
@@ -67051,6 +67261,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-26",
       "Artículo 26. Medidas específicas para las competiciones"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
     ]
   ],
   "novatorios": [
@@ -67835,6 +68057,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-60",
       "Artículo 60. Distintivo de calidad."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-8",
+      "Artículo 8. Miembros de honor."
     ]
   ],
   "notificarselos": [
@@ -69027,6 +69255,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "notificadores": [
@@ -69235,6 +69469,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-28",
       "Artículo 28. La comunidad educativa de las Illes Balear"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-41",
+      "Artículo 41. Noción de actividad física y deporte unive"
     ]
   ],
   "novatorio": [
@@ -69397,6 +69637,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-28",
       "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-26",
+      "Artículo 26. Carácter social de los cotos de caza."
     ]
   ],
   "novarse": [

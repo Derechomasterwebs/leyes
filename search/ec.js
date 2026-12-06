@@ -8333,6 +8333,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title5",
       "art-65",
       "Artículo 65. Comercio, servicios de proximidad y multis"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title1",
+      "art-3",
+      "Artículo 3. Dotación anual y tratamiento presupuestario"
     ]
   ],
   "eco": [
@@ -8629,6 +8641,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-25",
       "Artículo 25. Cadena de valor del transporte y la movili"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones para el otorgamiento de las aut"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-20",
+      "Artículo 20. Compromisos de gasto de ejercicios anterio"
     ]
   ],
   "ecologicas": [
@@ -10649,6 +10673,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-38",
       "Artículo 38. Otros deberes específicos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title5",
+      "art-36",
+      "Artículo 36. De los archivos privados."
     ]
   ],
   "eclesiastica": [
@@ -12887,6 +12917,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-90",
+      "Artículo 90. Transición ecológica y sostenibilidad."
     ]
   ],
   "ecoinnovacion": [

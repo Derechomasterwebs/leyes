@@ -415,6 +415,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ],
   "ceuta": [
@@ -14419,6 +14431,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "certificacion": [
@@ -19309,6 +19327,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-31",
       "Artículo 31. Víctima de la infracción."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-112",
+      "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-148",
+      "Artículo 148. Solicitudes de adopción internacional."
     ]
   ],
   "certificara": [
@@ -21445,6 +21475,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-112",
       "Artículo 112. Subcomité contra la violencia, la intoler"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title4",
+      "art-13",
+      "Artículo 13. Mesas de contratación."
     ]
   ],
   "cedidas": [
@@ -28885,6 +28945,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-28",
       "Artículo 28. Revocación de la declaración de suelo agra"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-21",
+      "Artículo 21. Terrenos cinegéticos y titularidad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de caza."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del patrimonio de las cámaras agrar"
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "cedente": [
@@ -29951,6 +30035,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-137",
       "Artículo 137. Cesión del uso y del aprovechamiento de b"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-4",
+      "Artículo 4. De la titularidad cinegética."
     ]
   ],
   "cesionario": [
@@ -31623,6 +31713,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. La comisión liquidadora."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-12",
+      "Artículo 12. Nombramiento y cese."
     ]
   ],
   "cesar": [
@@ -33777,6 +33873,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-34",
       "Artículo 34. Estatutos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "cerrado": [
@@ -36219,6 +36333,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-18",
       "Artículo 18. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-123",
+      "Artículo 123. Composición y funcionamiento."
     ]
   ],
   "cesado": [
@@ -38615,6 +38735,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-19",
       "Artículo 19. Cierre de la situación de riesgo sanitario"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-115",
+      "Artículo 115. Sanciones."
     ]
   ],
   "celebra": [
@@ -42265,6 +42391,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Cese."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-132",
+      "Artículo 132. Cese de la medida de acogimiento familiar"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-28",
+      "Artículo 28. Acreditación de retribuciones."
     ]
   ],
   "cedido": [
@@ -43925,6 +44069,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-3",
+      "Artículo 3. Beneficios fiscales."
     ]
   ],
   "certificaran": [
@@ -50699,6 +50849,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "cedula": [
@@ -53189,6 +53351,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-88",
       "Artículo 88. Cuotas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-15",
+      "Artículo 15. Cerramientos cinegéticos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "cerveza": [
@@ -54207,6 +54387,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Naturaleza de los bienes."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
     ]
   ],
   "cementerios": [
@@ -54533,6 +54719,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-15",
+      "Artículo 15. Fosas comunes en cementerios."
     ]
   ],
   "centralicen": [
@@ -60637,6 +60841,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-68",
       "Artículo 68. Principios generales de la actividad admin"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "cesaran": [
@@ -62781,6 +62991,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-68",
       "Artículo 68. Supresión del Defensor del Pueblo de la Re"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos superiores y altos cargos."
     ]
   ],
   "cesaron": [
@@ -64455,6 +64671,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-23",
       "Artículo 23. Localización, exhumación e identificación "
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "cesan": [
@@ -64819,6 +65047,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-30",
       "Artículo 30. Divulgación de la información relativa a l"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title9",
+      "art-32",
+      "Artículo 32. Publicidad y transparencia."
     ]
   ],
   "celulares": [
@@ -65651,6 +65885,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-99",
       "Artículo 99. Apoyo al comercio de proximidad."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "cef": [
@@ -65835,6 +66075,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-121",
       "Artículo 121. Pérdida de la condición de miembro del Tr"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
     ]
   ],
   "centraran": [
@@ -66473,6 +66719,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Garantías de la Administración de la Junta "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-52",
+      "Artículo 52. Atención y cuidado de las personas en situ"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-77",
+      "Artículo 77. Comercio de proximidad."
     ]
   ],
   "cederse": [
@@ -67021,6 +67291,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas de fomento de las viviendas colabo"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
     ]
   ],
   "cercanas": [
@@ -67353,6 +67629,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-54",
       "Artículo 54. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas."
     ]
   ],
   "centenario": [
@@ -68177,6 +68459,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-33",
+      "Artículo 33. Terrenos excluidos."
     ]
   ],
   "centimetros": [
@@ -70625,6 +70913,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-49",
       "Artículo 49. Inclusión social."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
     ]
   ],
   "cerrarse": [
@@ -71043,6 +71337,42 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-106",
       "Artículo 106. Representación en la Comisión de apoyo a "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "cercanos": [
@@ -71405,6 +71735,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-75",
       "Artículo 75. Iniciativa."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-37",
+      "Artículo 37. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-17",
+      "Artículo 17. Escolarización en centros de educación esp"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "cerramiento": [
@@ -71959,6 +72307,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-38",
       "Artículo 38. Conservación de los márgenes y paredes de "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-15",
+      "Artículo 15. Cerramientos cinegéticos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-33",
+      "Artículo 33. Terrenos excluidos."
     ]
   ],
   "certificadoras": [
@@ -72891,6 +73257,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-16",
       "Artículo 16. Comisiones Técnicas Provinciales de Atenci"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-51",
+      "Artículo 51. Planificación de servicios sociales."
     ]
   ],
   "certificable": [
@@ -73187,6 +73559,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-19",
       "Artículo 19. Centralidad de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "celebrandose": [
@@ -73771,6 +74149,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-12",
       "Artículo 12. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
     ]
   ],
   "certidumbre": [
@@ -73929,6 +74313,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de calidad normativa."
     ]
   ],
   "cercana": [
@@ -74333,6 +74723,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-54",
       "Artículo 54. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructuras orgánicas y funcionales."
     ]
   ],
   "cederlas": [
@@ -74855,6 +75251,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-52",
       "Artículo 52. Tipos de gravamen y cuotas fijas."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-34",
+      "Artículo 34. Límites de gastos electorales."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-45",
+      "Artículo 45. Actualización de las tasas con tipo de cua"
     ]
   ],
   "centralizando": [
@@ -75889,6 +76297,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-6",
       "Artículo 6. Niveles y modalidades de intervención en lo"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "centesimas": [
@@ -76191,6 +76617,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Apoyos en la atención temprana."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "cesantes": [
@@ -77515,6 +77947,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos reproductivos de las personas tra"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "ceguera": [
@@ -78271,6 +78715,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-102",
       "Artículo 102. Formación y cierre de las cuentas."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "cestas": [
@@ -78369,6 +78819,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "cerrandose": [
@@ -78669,6 +79125,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-8",
       "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "cerda": [
@@ -79655,6 +80117,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-50",
+      "Artículo 50. Caza con otros animales auxiliares."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-52",
+      "Artículo 52. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-80",
+      "Artículo 80. Comisos."
     ]
   ],
   "cer": [
@@ -79881,6 +80367,30 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "certificante": [
@@ -81035,6 +81545,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-11",
+      "Artículo 11. Tenencia de piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-15",
+      "Artículo 15. Cerramientos cinegéticos."
     ]
   ],
   "cenira": [
@@ -81409,6 +81931,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-33",
+      "Artículo 33. Terrenos excluidos."
     ]
   ],
   "centigramos": [
@@ -81803,6 +82337,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-15",
       "Artículo 15. Aplicación de los principios de sostenibil"
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "cebra": [
@@ -84445,6 +84985,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-79",
       "Artículo 79. Beneficiarios y requisitos."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cebado": [
@@ -84627,6 +85173,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "cea": [
@@ -84689,6 +85241,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-90",
       "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión Regional de Coordinación en Atenc"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión Técnica de Atención Temprana."
     ]
   ],
   "cepco": [
@@ -85715,6 +86279,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-221",
       "Artículo 221. Reglas para determinar la cuantía de las "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-59",
+      "Artículo 59. Sanciones pecuniarias."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-45",
+      "Artículo 45. Actualización de las tasas con tipo de cua"
     ]
   ],
   "centralizan": [
@@ -86835,6 +87411,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-52",
       "Artículo 52. Incentivos para el acceso a bienes inmuebl"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "cebar": [
@@ -87113,6 +87701,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "cervo": [
@@ -87243,6 +87837,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-5",
       "Artículo 5. El Ecosistema de Ciencia, Tecnología e Inno"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "cehopu": [
@@ -87625,6 +88225,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-12",
       "Artículo 12. El Consejo de participación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "centenar": [
@@ -88099,6 +88705,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-69",
       "Artículo 69. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "cepillo": [
@@ -88475,6 +89087,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ]
+  ],
+  "centrals": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

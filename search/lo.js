@@ -1689,6 +1689,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title5",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 17/2001, de 29 de o"
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "lograr": [
@@ -10055,6 +10073,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-92",
       "Artículo 92. Acuerdo de disolución."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
     ]
   ],
   "lograrlos": [
@@ -11737,6 +11761,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-22",
       "Artículo 22. Mapa de localización de restos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
     ]
   ],
   "lonjas": [
@@ -12701,6 +12737,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-46",
       "Artículo 46. Agroindustria."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-40",
+      "Artículo 40. Plan de Memoria Histórica y Democrática de"
     ]
   ],
   "localizadas": [
@@ -13123,6 +13165,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-23",
       "Artículo 23. Régimen de contratación de obras, servicio"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
     ]
   ],
   "logra": [
@@ -13397,6 +13451,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-10",
       "Artículo 10. Procedimiento de adquisición."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios aplicables a la creación y trans"
     ]
   ],
   "logisticas": [
@@ -13843,6 +13903,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-77",
+      "Artículo 77. Comercio de proximidad."
     ]
   ],
   "logren": [
@@ -14489,6 +14555,54 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-15",
       "Artículo 15. Loterías."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-49",
+      "Artículo 49. Empresas concesionarias de loterías y sort"
     ]
   ],
   "logopedas": [
@@ -14521,6 +14635,36 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title11",
       "art-50",
       "Artículo 50. Exenciones en operaciones interiores."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley foral."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración de la Comu"
     ]
   ],
   "log": [
@@ -15867,6 +16011,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-22",
       "Artículo 22. Mapa de localización de restos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para el desarrollo de activid"
     ]
   ],
   "lograre": [
@@ -16811,6 +16967,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen de evaluación."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-80",
+      "Artículo 80. Responsabilidad social territorial."
     ]
   ],
   "locomocion": [
@@ -18683,6 +18857,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Ejecución de obras."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración de lugar de la memoria democrá"
     ]
   ],
   "losas": [
@@ -19451,6 +19631,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-22",
       "Artículo 22. Mapa de localización de restos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-17",
+      "Artículo 17. Publicidad de la información."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-12",
+      "Artículo 12. Denuncia y personación ante los órganos ju"
     ]
   ],
   "lo3": [
@@ -20289,6 +20493,48 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-40",
+      "Artículo 40. Instrumentos de acceso."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la localización de las personas d"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización, exhumación e"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-14",
+      "Artículo 14. Ocupación de terrenos."
     ]
   ],
   "logo": [
@@ -20625,6 +20871,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-12",
+      "Artículo 12. Daños producidos por las piezas de caza."
     ]
   ],
   "lograda": [
@@ -22435,6 +22687,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-20",
       "Artículo 20. Tasa sobre juegos de suerte, envite o azar"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-12",
+      "Artículo 12. Juego del bingo."
     ]
   ],
   "locuciones": [
@@ -22725,6 +22989,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "localizase": [
@@ -22859,6 +23129,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-32",
       "Artículo 32. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "localizables": [
@@ -23037,6 +23313,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
     ]
   ],
   "logopedia": [
@@ -23111,6 +23393,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-17",
       "Artículo 17. Formación."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "lorenzo": [
@@ -23283,6 +23577,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-13",
       "Artículo 13. Mapa de Riesgos de Protección Civil de la "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-90",
+      "Artículo 90. Transición ecológica y sostenibilidad."
     ]
   ],
   "localizaron": [
@@ -24567,6 +24873,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-684-2",
       "Artículo 684-2. Obligación de suministro de datos por p"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "logisticamente": [
@@ -24683,6 +24995,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-13",
       "Artículo 13. Estatuto jurídico-administrativo de los mo"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "logaritmicas": [
@@ -24771,6 +25089,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-10",
       "Artículo 10. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
     ]
   ],
   "localizarla": [
@@ -24849,6 +25173,90 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-39",
       "Artículo 39. Objetivos de la gobernanza de las tecnolog"
+    ]
+  ],
+  "lotus": [
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-39",
+      "Artículo 39. Instrumentos de Ordenación del Territorio."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-42",
+      "Artículo 42. Agenda Urbana de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-43",
+      "Artículo 43. Herramientas de gestión territorial y urba"
+    ]
+  ],
+  "logopeden": [
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley foral."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración de la Comu"
+    ]
+  ],
+  "logistiques": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "localitzacio": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "logaritme": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "logistics": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

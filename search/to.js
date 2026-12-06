@@ -583,6 +583,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de los materiales en los contr"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-9",
+      "Artículo 9. Generación de créditos."
     ]
   ],
   "totalidad": [
@@ -14237,6 +14255,30 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-76",
+      "Artículo 76. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-23",
+      "Artículo 23. Aplicación del derecho internacional."
     ]
   ],
   "totalitarismos": [
@@ -16155,6 +16197,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de las personas usuarias de las b"
     ]
   ],
   "tomadora": [
@@ -20955,6 +21003,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-31",
       "Artículo 31. Elementos contrarios a la memoria democrát"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
     ]
   ],
   "toga": [
@@ -23373,6 +23439,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-96",
       "Artículo 96. Cuota líquida."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-10",
+      "Artículo 10. Juegos y apuestas prohibidos."
     ]
   ],
   "tomandose": [
@@ -24557,6 +24629,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-37",
       "Artículo 37. Definición."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
     ]
   ],
   "topes": [
@@ -27661,6 +27739,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "torre": [
@@ -28407,6 +28497,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-82",
       "Artículo 82. Vigencia de los instrumentos de planeamien"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-124",
+      "Artículo 124. Derechos y deberes de las personas o fami"
     ]
   ],
   "torrejon": [
@@ -28863,6 +28959,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title12",
       "art-160",
       "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "tomate": [
@@ -31151,6 +31259,48 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-24",
+      "Artículo 24. Autorizaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
     ]
   ],
   "torremolinos": [
@@ -34297,6 +34447,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-39",
       "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "tomelloso": [
@@ -34823,6 +34985,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "torica": [
@@ -34977,6 +35145,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-16",
       "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "toc": [
@@ -35263,6 +35443,18 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "tocadiscos": [
@@ -35283,6 +35475,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "topologicamente": [

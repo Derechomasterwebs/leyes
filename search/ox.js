@@ -1239,6 +1239,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title3",
       "art-46",
       "Artículo 46. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "oxofragmentable": [

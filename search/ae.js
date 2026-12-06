@@ -12167,6 +12167,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title10",
       "art-202",
       "Artículo 202. Modificación de la Ley 14/2009 (Aeropuert"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "aerodromos": [
@@ -14705,6 +14711,24 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title5",
       "art-59",
       "Artículo 59. Sostenibilidad económica y social del sect"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Repotenciación."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de repotenciación que no requie"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-6",
+      "Artículo 6. Proyectos de repotenciación que no requiere"
     ]
   ],
   "aeroespacial": [
@@ -19269,6 +19293,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-13",
       "Artículo 13. Disolución."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "aee": [
@@ -21361,6 +21391,14 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-11",
       "Artículo 11. La Agencia Extremeña de Cooperación Intern"
+    ]
+  ],
+  "aeroports": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

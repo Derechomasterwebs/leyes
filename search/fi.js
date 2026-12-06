@@ -37065,6 +37065,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos en materia de emergencias y protec"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "fijan": [
@@ -46195,6 +46201,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones específicas de los sistemas de g"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fiel": [
@@ -54843,6 +54855,42 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-103",
       "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "fijen": [
@@ -58291,6 +58339,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-21",
+      "Artículo 21. Gastos afectados a ingresos finalistas y a"
     ]
   ],
   "finalizadas": [
@@ -60151,6 +60205,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del fondo de participación de la"
     ]
   ],
   "finalizo": [
@@ -62149,6 +62209,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-4",
       "Artículo 4. Elección y mandato de los consejeros."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
     ]
   ],
   "fijando": [
@@ -63509,6 +63575,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-34",
       "Artículo 34. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-29",
+      "Artículo 29. Encomienda de gestión intrasubjetiva."
     ]
   ],
   "ficheros": [
@@ -68811,6 +68883,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-17",
       "Artículo 17. Asistencia personal y oficina de vida inde"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-11",
+      "Artículo 11. Incorporación de remanentes de crédito."
     ]
   ],
   "financie": [
@@ -69185,6 +69269,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-62",
       "Artículo 62. Titularidad y carácter patrimonial de los "
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title2",
+      "art-8",
+      "Artículo 8. Enseñanzas sostenidas con fondos públicos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-13",
+      "Artículo 13. Retenciones de saldos presupuestarios."
     ]
   ],
   "firmara": [
@@ -69877,6 +69973,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-165",
       "Artículo 165. Actuación inspectora."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-31",
+      "Artículo 31. Memorial «La Barranca»."
     ]
   ],
   "fiscalizador": [
@@ -70439,6 +70541,84 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-44",
       "Artículo 44. Nombramiento y funciones de los intervento"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-5",
+      "Artículo 5. Enjuiciamiento."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-9",
+      "Artículo 9. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-10",
+      "Artículo 10. Facultades."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-14",
+      "Artículo 14. Iniciativa."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-15",
+      "Artículo 15. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad por la omisión en el deber"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de los informes de fiscalización"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-21",
+      "Artículo 21. Memoria anual."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-29",
+      "Artículo 29. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title4",
+      "art-35",
+      "Artículo 35. Personal de auditoría."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title5",
+      "art-45",
+      "Artículo 45. Obligaciones en materia de transparencia."
     ]
   ],
   "filosoficas": [
@@ -70923,6 +71103,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-8",
       "Artículo 8. Contribuyentes."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "figuras": [
@@ -76321,6 +76507,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-34",
       "Artículo 34. Proyecto de concentración parcelaria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones cometidas por jugadores y vis"
     ]
   ],
   "finalizados": [
@@ -76977,6 +77175,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-69",
       "Artículo 69. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe preceptivo de legalidad."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2022-8062",
+      "title1",
+      "art-5",
+      "Artículo 5. Provisión temporal de puestos de trabajo."
     ]
   ],
   "fiabilidad": [
@@ -88773,6 +88989,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas de promoción del asociacionismo y "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "fitosanitario": [
@@ -94001,6 +94223,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-27",
       "Artículo 27. Procedimiento para la declaración suelo ag"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-94",
+      "Artículo 94. Resolución finalizadora."
     ]
   ],
   "fisonomicos": [
@@ -95227,6 +95455,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-54",
       "Artículo 54. Copia electrónica de documentos en soporte"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-24",
+      "Artículo 24. Módulos económicos de los centros educativ"
     ]
   ],
   "ficticios": [
@@ -97221,6 +97461,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-86",
       "Artículo 86. Colaboración financiera para la gestión de"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-8",
+      "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "figueres": [
@@ -97455,6 +97719,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-65",
       "Artículo 65. Prescripción de la infracción."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
     ]
   ],
   "fisiologia": [
@@ -98683,6 +98953,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-95",
       "Artículo 95. Apoyo público a los servicios y equipamien"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-14",
+      "Artículo 14. Transferencias o aportaciones a determinad"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-22",
+      "Artículo 22. Gastos con cargo a presupuestos futuros."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-48",
+      "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
     ]
   ],
   "finalizando": [
@@ -98853,6 +99141,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-18",
       "Artículo 18. Farmacéuticos de las oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-11",
+      "Artículo 11. Subrogación."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-12",
+      "Artículo 12. Integración del personal laboral procedent"
     ]
   ],
   "figuracion": [
@@ -99393,6 +99699,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-90",
       "Artículo 90. La fiscalización previa."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-15",
+      "Artículo 15. Ordenación e instrucción."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-16",
+      "Artículo 16. Informe provisional."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicación y remisión."
     ]
   ],
   "fiscalizaciones": [
@@ -99535,6 +99859,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios generales."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de los informes de fiscalización"
     ]
   ],
   "filtro": [
@@ -100445,6 +100775,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title10",
       "art-133",
       "Artículo 133. Beneficios fiscales."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
     ]
   ],
   "fiadores": [
@@ -101059,6 +101395,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-47",
       "Artículo 47. Control de las personas prestadoras del se"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-19",
+      "Artículo 19. Limitación del aumento del gasto."
     ]
   ],
   "fibra": [
@@ -102975,6 +103317,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-14",
       "Artículo 14. Informe preceptivo."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-75",
+      "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-8",
+      "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-9",
+      "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-11",
+      "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias específicas en materia de mod"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-13",
+      "Artículo 13. Retenciones de saldos presupuestarios."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-14",
+      "Artículo 14. Transferencias o aportaciones a determinad"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-21",
+      "Artículo 21. Gastos afectados a ingresos finalistas y a"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-34",
+      "Artículo 34. Nombramientos y contrataciones de personal"
     ]
   ],
   "fisionables": [
@@ -103167,6 +103569,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-15",
       "Artículo 15. Acuerdos de colaboración o cooperación par"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-4",
+      "Artículo 4. Normativa presupuestaria aplicable."
     ]
   ],
   "fine": [
@@ -103507,6 +103915,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-142",
       "Artículo 142. No sujeción a la fiscalización previa."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-9",
+      "Artículo 9. Alcance de la función fiscalizadora."
     ]
   ],
   "fideicomisos": [
@@ -108207,6 +108621,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-12",
+      "Artículo 12. Aislamiento y cuarentena."
     ]
   ],
   "fiduciaria": [
@@ -109291,6 +109711,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-3-3",
       "Artículo 3. Categorías."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-12",
+      "Artículo 12. Aislamiento y cuarentena."
     ]
   ],
   "fibrocemento": [
@@ -110101,6 +110527,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
     ]
   ],
   "fiiapp": [
@@ -110337,6 +110775,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-9",
       "Art. 9."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones de la Presidencia de la Cámara d"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title5",
+      "art-43",
+      "Artículo 43. Relaciones con el Tribunal de Cuentas."
     ]
   ],
   "fidedignas": [
@@ -110647,6 +111097,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Envejecimiento activo y prematuro."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "firmarlas": [
@@ -110661,6 +111117,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-18",
       "Artículo 18. Composición y reuniones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-31",
+      "Artículo 31. Actuaciones inspectoras."
     ]
   ],
   "finalizaciones": [
@@ -110923,6 +111385,30 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title7",
       "art-93-bis",
       "Artículo 93 bis. Sistema de precios seleccionados."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de inclusión."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de inclusión definitiva."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "fieles": [
@@ -114055,6 +114541,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-17",
       "Artículo 17. Financiación de la prestación económica de"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-49",
+      "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
     ]
   ],
   "fisiograficas": [
@@ -114295,6 +114787,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-14",
       "Artículo 14. Actos jurídicos documentados."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "filoparental": [
@@ -114603,6 +115101,48 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "fira": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "financers": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-41",
+      "Artículo 41. Garantías de la Generalidad."
+    ]
+  ],
+  "firmarlos": [
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ]
 };

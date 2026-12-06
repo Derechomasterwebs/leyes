@@ -7777,6 +7777,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-76",
+      "Artículo 76. Lenguas de servicio, relación y trabajo."
     ]
   ],
   "usando": [
@@ -8001,6 +8007,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-59",
       "Artículo 59. T8: Tasa de suministros."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "usufructo": [
@@ -12793,6 +12805,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-19",
+      "Artículo 19. Homologaciones de material para la práctic"
     ]
   ],
   "usa": [
@@ -14565,6 +14583,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-84",
       "Artículo 84. Procedimiento de recuperación posesoria."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "usurpados": [

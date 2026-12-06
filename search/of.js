@@ -4263,6 +4263,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-41",
       "Artículo 41. Manifestaciones de la responsabilidad."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de fomento y apoyo y condiciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-73",
+      "Artículo 73. Instrumentos de cooperación para el impuls"
     ]
   ],
   "ofrecer": [
@@ -14021,6 +14039,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-128",
+      "Artículo 128. Pérdida automática y revocación de la ido"
     ]
   ],
   "ofertadas": [
@@ -15255,6 +15279,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
     ]
   ],
   "ofertar": [
@@ -16959,6 +16995,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title14",
       "art-143",
       "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "ofrezca": [
@@ -18751,6 +18793,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas encaminadas a garantizar la autono"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "ofrecen": [
@@ -22019,6 +22067,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-21",
+      "Artículo 21. De los servicios."
     ]
   ],
   "ofreciera": [
@@ -22155,6 +22221,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-19",
       "Artículo 19. Registro de la población estacional."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-116",
+      "Artículo 116. Seguimiento del acogimiento."
     ]
   ],
   "ofrecidas": [
@@ -23617,6 +23689,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-51",
       "Artículo 51. Infracciones."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "oferte": [
@@ -23939,6 +24023,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-221",
       "Artículo 221. Régimen disciplinario."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
     ]
   ],
   "ofertaran": [
@@ -24471,6 +24561,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-58",
       "Artículo 58. Caducidad y revocación."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-116",
+      "Artículo 116. Circunstancias modificativas de responsab"
     ]
   ],
   "ofensivas": [
@@ -25527,6 +25623,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-83",
       "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ofimaticos": [
@@ -26961,6 +27063,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-29",
       "Artículo 29. Carrera y actividad científica de las muje"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-30",
+      "Artículo 30. Centros de gestión unificada."
     ]
   ],
   "ofrecerla": [
@@ -27063,6 +27177,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-123",
       "Artículo 123. Apoyo a los jóvenes que salen del sistema"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-145",
+      "Artículo 145. Idoneidad."
     ]
   ],
   "ofrecerseles": [
@@ -27265,6 +27385,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title6",
       "art-60",
       "Artículo 60. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "ofrecerles": [
@@ -27441,6 +27567,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "ofenda": [
@@ -27719,6 +27851,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "off": [
@@ -28557,6 +28713,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-143",
+      "Artículo 143. Prelaciones para la adopción."
     ]
   ],
   "ofrecerlos": [
@@ -29497,6 +29659,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title12",
       "art-160",
       "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "oficioal": [

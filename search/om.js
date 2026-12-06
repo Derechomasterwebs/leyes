@@ -5413,6 +5413,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title7",
       "art-238",
       "Artículo 238. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
     ]
   ],
   "ombudsperson": [
@@ -5511,6 +5517,14 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-38",
       "Artículo 38. Los Organismos multilaterales de desarroll"
+    ]
+  ],
+  "omnicomprensivo": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ]
 };

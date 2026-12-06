@@ -22,5 +22,13 @@ window.BOE_SEARCH_SHARDS["hc"] = {
       "art-169",
       "Artículo 169. Cuota tributaria."
     ]
+  ],
+  "hcb": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

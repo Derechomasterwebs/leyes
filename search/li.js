@@ -5809,6 +5809,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-13",
+      "Artículo 13. Gobernanza del enfoque institucional."
     ]
   ],
   "libremente": [
@@ -17717,6 +17729,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20",
       "Artículo 20. Principios de la capacidad jurídica y capa"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "libertades": [
@@ -22223,6 +22259,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Criterios de actuación de los agentes del "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "ligados": [
@@ -28381,6 +28429,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-43",
       "Artículo 43. Pagos a justificar."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
     ]
   ],
   "limitrofes": [
@@ -32365,6 +32419,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-95",
       "Artículo 95. Nombramiento de los liquidadores."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-47",
+      "Artículo 47. Constitución, transformación y extinción d"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-61",
+      "Artículo 61. Régimen de responsabilidad aplicable a las"
     ]
   ],
   "liquidables": [
@@ -35567,6 +35633,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto y clases."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-44",
+      "Artículo 44. Obligaciones de las personas solicitantes."
     ]
   ],
   "liquidar": [
@@ -38065,6 +38137,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-53",
       "Artículo 53. Régimen lingüístico."
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración, aprobación y revisión de los p"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-4",
+      "Artículo 4. Validación de los proyectos lingüísticos."
+    ],
+    [
+      "BOE-A-2022-10234",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
     ]
   ],
   "linguistica": [
@@ -39737,6 +39827,78 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-14",
       "Artículo 14. Deberes en el ejercicio profesional."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-5",
+      "Artículo 5. Igualdad lingüística y redacción bilingüe."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-11",
+      "Artículo 11. Consulta previa a la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-29",
+      "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-2",
+      "Artículo 2. Criterios y objetivos básicos."
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración, aprobación y revisión de los p"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-4",
+      "Artículo 4. Validación de los proyectos lingüísticos."
+    ],
+    [
+      "BOE-A-2022-10234",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-69",
+      "Artículo 69. Derechos en materia de administración elec"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-76",
+      "Artículo 76. Lenguas de servicio, relación y trabajo."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-78",
+      "Artículo 78. Lengua de los expedientes."
     ]
   ],
   "libres": [
@@ -41211,6 +41373,36 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-83",
       "Artículo 83. Medidas de apoyo a la juventud."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación normativa y adaptación de la no"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración, aprobación y revisión de los p"
+    ],
+    [
+      "BOE-A-2022-10234",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-77",
+      "Artículo 77. Lengua de las disposiciones y comunicacion"
     ]
   ],
   "litoral": [
@@ -42463,6 +42655,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-9",
       "Artículo 9. Museo del Flamenco de Andalucía."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "licuados": [
@@ -51061,6 +51265,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-21",
+      "Artículo 21. Contratación del Sector Público."
     ]
   ],
   "licitadores": [
@@ -52367,6 +52583,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-69",
       "Artículo 69. Instrumentos de gestión de los parques nat"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-30",
+      "Artículo 30. Incompatibilidades."
     ]
   ],
   "litigiosas": [
@@ -52977,6 +53199,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-22",
       "Artículo 22. Contratación pública."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de la integridad."
     ]
   ],
   "licite": [
@@ -53925,6 +54153,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Profesiones vinculadas a la actividad físic"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-16",
+      "Artículo 16. Realización de rastreo de contagios y cont"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "licitante": [
@@ -55291,6 +55531,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-41",
       "Artículo 41. Liquidación."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "liberales": [
@@ -61823,6 +62069,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
     ]
   ],
   "licitos": [
@@ -62445,6 +62697,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-80",
       "Artículo 80. Liquidación de la entidad deportiva."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación del patrimonio de las cámaras a"
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "limitrofe": [
@@ -64143,6 +64407,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-15",
       "Artículo 15. Limitaciones y restricciones en el acceso "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-22",
+      "Artículo 22. Medidas aplicables en los distintos nivele"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-162",
+      "Artículo 162. Principios que rigen en la ejecución de l"
     ]
   ],
   "liquidatorios": [
@@ -64567,6 +64843,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-35",
       "Artículo 35. Asistencia a las reuniones."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación del patrimonio de las cámaras a"
     ]
   ],
   "litigar": [
@@ -65109,6 +65397,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-116",
       "Artículo 116. Fomento de la contratación de mujeres en "
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-10",
+      "Artículo 10. Resolución complementaria de concesión de "
     ]
   ],
   "libere": [
@@ -70457,6 +70751,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-58",
       "Artículo 58. Promoción de técnicas y tecnologías para e"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "limpio": [
@@ -71119,6 +71431,54 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes en la práctica de la act"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-10",
+      "Artículo 10. Dirección General competente en materia de"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-19",
+      "Artículo 19. Clubes deportivos asturianos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-51",
+      "Artículo 51. Deporte extraescolar y valores cívicos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
     ]
   ],
   "ligas": [
@@ -71547,6 +71907,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-65",
       "Artículo 65. Integridad de las competiciones deportivas"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-63",
+      "Artículo 63. Distintivo de calidad."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-87",
+      "Artículo 87. Integridad en el deporte."
     ]
   ],
   "liga": [
@@ -72447,6 +72819,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Asunción de derechos y obligaciones."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-2",
+      "Artículo 2. Liquidación del patrimonio de las cámaras a"
     ]
   ],
   "liquidarse": [
@@ -72821,6 +73199,24 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title7",
       "art-146",
       "Artículo 146. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-11",
+      "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-17",
+      "Artículo 17. Gestión de los fondos procedentes del Meca"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-28",
+      "Artículo 28. Acreditación de retribuciones."
     ]
   ],
   "liquidable": [
@@ -74433,6 +74829,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-12",
       "Artículo 12. Liquidación."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-22",
+      "Artículo 22. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "litigiosos": [
@@ -75087,6 +75489,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-31",
       "Artículo 31. Dotación de puntos limpios y otros puntos "
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-8",
+      "Artículo 8. Inversiones financiables."
     ]
   ],
   "lisboa": [
@@ -81175,6 +81583,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad de las oficinas de farmacia, de"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
     ]
   ],
   "liberalizadas": [
@@ -83191,6 +83611,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-29",
       "Artículo 29. Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades excluidas."
     ]
   ],
   "licenciatario": [
@@ -83585,6 +84011,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-50",
+      "Artículo 50. Composición del Consejo."
     ]
   ],
   "licenciaturas": [
@@ -83967,6 +84399,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-69",
       "Artículo 69. Estatutos."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-25",
+      "Artículo 25. Campaña electoral, duración y campaña inst"
     ]
   ],
   "libranza": [
@@ -84395,6 +84833,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-51",
+      "Artículo 51. Derechos y obligaciones de los usuarios."
     ]
   ],
   "licitadas": [
@@ -84575,6 +85019,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-13",
       "Artículo 13. Planificación y participación y colaboraci"
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-3",
+      "Artículo 3. Ponderación del precio."
     ]
   ],
   "liderados": [
@@ -86975,6 +87425,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title4",
       "art-16",
       "Artículo 16. Bienes y recursos integrantes."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-18",
+      "Artículo 18. Presupuestos de las universidades públicas"
     ]
   ],
   "lince": [
@@ -87063,6 +87519,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-69",
       "Artículo 69. Creación cultural y artística."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros de número."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-7",
+      "Artículo 7. Miembros correspondientes."
     ]
   ],
   "licitud": [
@@ -87173,6 +87641,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-98",
       "Artículo 98. Licitud del tratamiento de datos personale"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-17",
+      "Artículo 17. Tratamientos tasados de datos personales e"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
     ]
   ],
   "licitatorio": [
@@ -88985,6 +89465,18 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title11",
       "art-88",
       "Artículo 88. Decomisos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "limpiarse": [
@@ -90017,6 +90509,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
     ]
   ],
   "lisimetricas": [
@@ -90809,6 +91307,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-18",
       "Artículo 18. Restauración de documentos."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
     ]
   ],
   "licuables": [
@@ -93957,6 +94461,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-51",
       "Artículo 51. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "limitandola": [
@@ -94293,6 +94803,30 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-17",
       "Artículo 17. Asistencia personal y oficina de vida inde"
+    ]
+  ],
+  "lidere": [
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-3",
+      "Artículo 3. Mecenas. Titulares de los proyectos que rec"
+    ]
+  ],
+  "liderara": [
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ]
+  ],
+  "limited": [
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ]
 };

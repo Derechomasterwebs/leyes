@@ -17415,6 +17415,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. La Mesa de Atención Temprana. Composición "
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-16",
+      "Artículo 16. Red Vasca de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión Técnica de Atención Temprana."
     ]
   ],
   "planteadas": [
@@ -20953,6 +20965,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-52",
       "Artículo 52. Contratos mixtos de investigación sanitari"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-156",
+      "Artículo 156. Medidas de actuación."
     ]
   ],
   "planteados": [
@@ -21399,6 +21417,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-23",
       "Artículo 23. Plan Aragonés de Impulso de la Economía So"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-25",
+      "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-103",
+      "Artículo 103. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title5",
+      "art-39",
+      "Artículo 39. Información complementaria anual."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones de la administración educativa"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "plantearse": [
@@ -22217,6 +22265,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-104",
       "Artículo 104. Funciones del Consejo Navarro de Discapac"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-33",
+      "Artículo 33. Convenios de colaboración."
     ]
   ],
   "planteamiento": [
@@ -23841,6 +23895,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-17",
       "Artículo 17. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-54",
+      "Artículo 54. Reclamaciones."
     ]
   ],
   "pluralidad": [
@@ -26755,6 +26815,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-121",
       "Artículo 121. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "plenaria": [
@@ -27977,6 +28043,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-15",
       "Artículo 15. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-33",
+      "Artículo 33. Apoyo y protección en situación de especia"
     ]
   ],
   "pluralismo": [
@@ -28603,6 +28675,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. Creación del Consejo Interreligioso Vasco "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-3",
+      "Artículo 3. Fundamentos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales."
     ]
   ],
   "plen": [
@@ -31405,6 +31495,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-15",
       "Artículo 15. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "planteado": [
@@ -32049,6 +32145,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-31",
       "Artículo 31. Disposiciones normativas y planificación s"
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "planos": [
@@ -34399,6 +34507,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-14",
       "Artículo 14. Devoluciones."
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "plasma": [
@@ -41847,6 +41961,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "pluripatologias": [
@@ -44793,6 +44919,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-21",
       "Artículo 21. Composición y funciones de los Centros de "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-40",
+      "Artículo 40. Instrumentos de Ordenación Urbanística."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación profesional."
     ]
   ],
   "plenario": [
@@ -45341,6 +45485,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-135",
       "Artículo 135. Renuncia a las competencias."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración de lugar de la memoria democrá"
     ]
   ],
   "plural": [
@@ -46009,6 +46159,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-12",
+      "Artículo 12. Consejo Asesor de la Actividad Física y el"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
     ]
   ],
   "plenarias": [
@@ -46353,6 +46521,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-29",
       "Artículo 29. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-50",
+      "Artículo 50. Composición del Consejo."
     ]
   ],
   "plenarios": [
@@ -47717,6 +47891,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-38",
       "Artículo 38. Reconocimiento oficial y exclusividad. Fed"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación normativa y adaptación de la no"
     ]
   ],
   "planificadas": [
@@ -48193,6 +48373,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-40",
       "Artículo 40. Revisión y modificación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-114",
+      "Artículo 114. Constitución del acogimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-130",
+      "Artículo 130. Modificación de la medida de acogimiento "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de atención temprana."
     ]
   ],
   "pluviales": [
@@ -48741,6 +48939,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title1",
+      "art-2",
+      "Artículo 2. Plan de Inversiones Locales: definición y c"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-13",
+      "Artículo 13. Tipos de Inversiones."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-15",
+      "Artículo 15. Porcentajes máximos de financiación de las"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de inclusión provisional."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de inclusión de inversiones "
     ]
   ],
   "planificaciones": [
@@ -48983,6 +49217,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-18",
       "Artículo 18. Órgano Coordinador de Políticas en Materia"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-32",
+      "Artículo 32. Evaluación y seguimiento de actuaciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
     ]
   ],
   "planificador": [
@@ -49617,6 +49863,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-26",
       "Artículo 26. Financiación pública."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-119",
+      "Artículo 119. Procedimiento sancionador."
     ]
   ],
   "plato": [
@@ -51303,6 +51555,42 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-53",
       "Artículo 53. Plan anual de actuaciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-27",
+      "Artículo 27. En relación con la vulnerabilidad socioeco"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios educativos complementarios."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-76",
+      "Artículo 76. Emprendimiento."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "plurinacionales": [
@@ -51627,6 +51915,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-16",
       "Artículo 16. Profesional de referencia."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
     ]
   ],
   "placer": [
@@ -52921,6 +53221,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "pleamar": [
@@ -54163,6 +54469,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-47",
       "Artículo 47. Actuaciones en I+D+i en el sector vitiviní"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
     ]
   ],
   "platica": [
@@ -54587,6 +54899,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-32",
       "Artículo 32. Publicidad y actualización de las relacion"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
     ]
   ],
   "planificado": [
@@ -54859,6 +55177,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-100",
       "Artículo 100. Evaluación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-32",
+      "Artículo 32. Evaluación y seguimiento de actuaciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
     ]
   ],
   "plasencia": [
@@ -55573,6 +55903,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-34",
       "Artículo 34. Ordenación urbana."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-10",
+      "Artículo 10. Evaluación normativa y adaptación de la no"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-116",
+      "Artículo 116. Seguimiento del acogimiento."
     ]
   ],
   "placards": [
@@ -55967,6 +56309,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-31",
       "Artículo 31. Disposiciones normativas y planificación s"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
     ]
   ],
   "plasticidad": [
@@ -56893,6 +57241,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-119",
       "Artículo 119. Contenido de los planes de dinamización d"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "plurifuncionalidad": [
@@ -57735,6 +58089,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
     ]
   ],
   "plasme": [
@@ -58369,6 +58729,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-26",
       "Artículo 26. Fondo de Inversión para Municipios Rurales"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-48",
+      "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
     ]
   ],
   "pluridisciplinarios": [
@@ -58685,6 +59051,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Derecho a la alfabetización mediática e in"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen de evaluación."
     ]
   ],
   "plataneras": [
@@ -58925,6 +59297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-10",
+      "Artículo 10. Administración independiente."
     ]
   ],
   "pluripatologia": [

@@ -169,6 +169,36 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de la Ley 6/1998, de 18 de ju"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "karaoke": [

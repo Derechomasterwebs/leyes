@@ -1149,6 +1149,12 @@ window.BOE_SEARCH_SHARDS["sg"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "sgico": [

@@ -6543,6 +6543,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-5",
       "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-50",
+      "Artículo 50. Composición del Consejo."
     ]
   ],
   "elaborando": [
@@ -7103,6 +7109,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Planificación y participación y colaboraci"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-24",
+      "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de los sistemas de archivo públi"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-15",
+      "Artículo 15. Competencias de los concejos."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
     ]
   ],
   "elaboracion": [
@@ -17497,6 +17527,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-23",
+      "Artículo 23. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "eliminar": [
@@ -37765,6 +37819,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-14",
       "Artículo 14. Competencias del Consejero competente en m"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-153",
+      "Artículo 153. Adopción abierta."
     ]
   ],
   "eluda": [
@@ -37883,6 +37943,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases de modificaciones."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-6",
+      "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de inclusión."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-17",
+      "Artículo 17. Procedimiento de inclusión definitiva."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento para ordenar la retirada de "
     ]
   ],
   "elevadores": [
@@ -40625,6 +40715,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-82",
       "Artículo 82. Entidades públicas."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-77",
+      "Artículo 77. Lengua de las disposiciones y comunicacion"
     ]
   ],
   "eligen": [
@@ -40705,6 +40801,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-64",
       "Artículo 64. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ],
   "electricidad": [
@@ -45857,6 +45959,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-30",
       "Artículo 30. Finalidad."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-76",
+      "Artículo 76. Lenguas de servicio, relación y trabajo."
     ]
   ],
   "electivos": [
@@ -46603,6 +46711,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-96",
       "Artículo 96. Situaciones administrativas del personal f"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-43",
+      "Artículo 43. Prohibiciones."
     ]
   ],
   "elaborarlo": [
@@ -47053,6 +47167,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-18",
       "Artículo 18. Regulación de las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-93",
+      "Artículo 93. Alegaciones y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title2",
+      "art-5",
+      "Artículo 5. Huertos familiares."
     ]
   ],
   "electrica": [
@@ -51315,6 +51441,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-73",
       "Artículo 73. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-20",
+      "Artículo 20. Publicación y remisión."
     ]
   ],
   "elevando": [
@@ -51811,6 +51943,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-41",
       "Artículo 41. La Comisión Interinstitucional de Salud Pú"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-31",
+      "Artículo 31. Naturaleza, plazo, duración del escrutinio"
     ]
   ],
   "electo": [
@@ -54763,6 +54901,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-27",
       "Artículo 27. Resolución de actuaciones previas y proyec"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-26",
+      "Artículo 26. De la Comisión de Valoración, Selección y "
     ]
   ],
   "elevaciones": [
@@ -55507,6 +55651,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-89",
       "Artículo 89. Procedimiento simplificado de elaboración "
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-25",
+      "Artículo 25. En relación con el género y el respeto a d"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-93",
+      "Artículo 93. Alegaciones y trámite de audiencia."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "elegibilidad": [
@@ -56995,6 +57169,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Artículo 28. Atenciones sanitarias específicas."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-8",
+      "Artículo 8. Planificación normativa."
     ]
   ],
   "eliminarse": [
@@ -58237,6 +58417,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
     ]
   ],
   "elevarla": [
@@ -58907,6 +59093,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-30",
+      "Artículo 30. Retirada de simbología contraria a la memo"
     ]
   ],
   "eliminado": [
@@ -59935,6 +60127,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title7",
       "art-53",
       "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
     ]
   ],
   "elimine": [
@@ -60649,6 +60853,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-12",
       "Artículo 12. Régimen de funcionamiento del Pleno."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-45",
+      "Artículo 45. Actualización de las tasas con tipo de cua"
     ]
   ],
   "electromagneticas": [
@@ -61303,6 +61519,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-72",
       "Artículo 72. Facultades del Pleno."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "eludiendo": [
@@ -62373,6 +62595,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-70",
       "Artículo 70. Información relativa a los instrumentos ar"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-40",
+      "Artículo 40. Instrumentos de acceso."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-22",
+      "Artículo 22. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "elaboradoras": [
@@ -63359,6 +63593,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-35",
       "Artículo 35. Reclamaciones y recursos."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title2",
+      "art-14",
+      "Artículo 14. Designación."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-22",
+      "Artículo 22. Escrito de presentación de candidaturas y "
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-29",
+      "Artículo 29. Disponibilidad y confección de papeletas y"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-35",
+      "Artículo 35. Subvenciones electorales."
     ]
   ],
   "elisa": [
@@ -63551,6 +63815,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-26",
       "Artículo 26. Política."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-25",
+      "Artículo 25. Campaña electoral, duración y campaña inst"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-35",
+      "Artículo 35. Subvenciones electorales."
     ]
   ],
   "elimina": [
@@ -63955,6 +64237,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-44",
       "Artículo 44. Protección territorial, ambiental y paisaj"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-49",
+      "Artículo 49. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-30",
+      "Artículo 30. Retirada de simbología contraria a la memo"
     ]
   ],
   "eludirlo": [
@@ -64883,6 +65177,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-13",
       "Artículo 13. Accesibilidad en las edificaciones existen"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "ela": [
@@ -65067,6 +65367,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-39",
       "Artículo 39. Méritos para las listas de empleo adiciona"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "eliminaren": [
@@ -65335,6 +65641,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-24",
       "Artículo 24. Juntas electorales: constitución y composi"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-35",
+      "Artículo 35. Subvenciones electorales."
     ]
   ],
   "elaboraren": [
@@ -65573,6 +65891,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-49",
       "Artículo 49. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-54",
+      "Artículo 54. Prescripción de las infracciones."
     ]
   ],
   "eligiese": [
@@ -66583,6 +66907,38 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ]
+  ],
+  "elkargoa": [
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley foral."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-4",
+      "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-5",
+      "Artículo 5. Obligatoriedad de la colegiación."
+    ],
+    [
+      "BOE-A-2022-3481",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones con la Administración de la Comu"
     ]
   ]
 };

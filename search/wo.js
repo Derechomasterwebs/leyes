@@ -32,5 +32,13 @@ window.BOE_SEARCH_SHARDS["wo"] = {
       "art-5",
       "Artículo 5. Extensión de los períodos de actividad de v"
     ]
+  ],
+  "world": [
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
+    ]
   ]
 };

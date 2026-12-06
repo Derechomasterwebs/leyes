@@ -199,6 +199,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-15",
+      "Artículo 15. Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-24",
+      "Artículo 24. Autorizaciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "ferroviarias": [
@@ -4241,6 +4259,72 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-5",
+      "Artículo 5. Juego con responsabilidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-19",
+      "Artículo 19. Interés general por razones demográficas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento de la economía social en el medio "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad de acceso a los servicios público"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-51",
+      "Artículo 51. Planificación de servicios sociales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-90",
+      "Artículo 90. Transición ecológica y sostenibilidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title4",
+      "art-99",
+      "Artículo 99. Medidas fiscales."
     ]
   ],
   "fermentacion": [
@@ -8539,6 +8623,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Otros requisitos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-43",
+      "Artículo 43. Colaboración administrativa. Participación"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-109",
+      "Artículo 109. Clases de conflictos y órganos competente"
     ]
   ],
   "federacion": [
@@ -14315,6 +14411,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-70",
       "Artículo 70. Concepto."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-15",
+      "Artículo 15. Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-39",
+      "Artículo 39. Tiendas y espacios de apuestas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "feria": [
@@ -14557,6 +14671,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-94",
       "Artículo 94. Ferias de oportunidades celebradas por per"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "ferroviarios": [
@@ -16905,6 +17037,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-49",
       "Artículo 49. Detección y atención en materia de mutilac"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "fedatario": [
@@ -18877,6 +19033,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-7",
       "Artículo 7. Competencias del Consejo de Gobierno."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-9",
+      "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "fermentadas": [
@@ -20253,6 +20421,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title15",
       "art-155",
       "Artículo 155. Competencias."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-22",
+      "Artículo 22. Certificado de identidad deportiva."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-76",
+      "Artículo 76. Selecciones del Principado de Asturias."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-77",
+      "Artículo 77. Clases de actividades deportivas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-81",
+      "Artículo 81. Licencias deportivas y títulos habilitante"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-91",
+      "Artículo 91. Normativa básica de las instalaciones depo"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-120",
+      "Artículo 120. Recursos."
     ]
   ],
   "fes": [
@@ -20545,6 +20749,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones públicas."
     ]
   ],
   "federativa": [
@@ -21075,6 +21285,36 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Otros requisitos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-30",
+      "Artículo 30. Concepto."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-32",
+      "Artículo 32. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-33",
+      "Artículo 33. Estatutos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-84",
+      "Artículo 84. Control de la salud de los deportistas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-123",
+      "Artículo 123. Composición y funcionamiento."
     ]
   ],
   "federativos": [
@@ -21431,6 +21671,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-16",
       "Artículo 16. Otros requisitos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-22",
+      "Artículo 22. Certificado de identidad deportiva."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-37",
+      "Artículo 37. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-122",
+      "Artículo 122. Naturaleza, adscripción y sede."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-124",
+      "Artículo 124. Ámbito competencial y procedimientos."
     ]
   ],
   "federada": [
@@ -21565,6 +21829,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title13",
       "art-129",
       "Artículo 129. Causas de extinción de la responsabilidad"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-74",
+      "Artículo 74. Deporte federado."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "federativo": [
@@ -21977,6 +22277,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-83",
       "Artículo 83. Escuela Vasca de la Actividad Física y del"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-74",
+      "Artículo 74. Deporte federado."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-78",
+      "Artículo 78. Competiciones oficiales."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "federados": [
@@ -22135,6 +22459,48 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-71",
       "Artículo 71. Licencias federativas y escolares."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-74",
+      "Artículo 74. Deporte federado."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "federatario": [
@@ -22883,6 +23249,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes educativos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fehacientes": [
@@ -23855,6 +24239,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "ferrea": [
@@ -24039,6 +24429,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Condición de solar. Adquisición y pérdida."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "fertilizante": [
@@ -25321,6 +25717,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-57",
       "Artículo 57. Formación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fetales": [
@@ -27023,6 +27443,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-120-bis",
       "Artículo 120 bis. Procedimiento de gestión presupuestar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ],
   "feaga": [
@@ -27379,6 +27805,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-120-bis",
       "Artículo 120 bis. Procedimiento de gestión presupuestar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ],
   "fep": [
@@ -28193,6 +28625,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de las energías renovables en los "
     ]
   ],
   "fechara": [
@@ -29695,6 +30133,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-58",
       "Artículo 58. Medidas generales para la detección, atenc"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fenosa": [
@@ -31687,6 +32131,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "ferreos": [
@@ -32167,6 +32617,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-32",
       "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "felib": [
@@ -32375,6 +32831,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "ferrovi": [
@@ -32853,6 +33315,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
     ]
   ],
   "feriantes": [
@@ -32901,6 +33369,22 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-49",
       "Artículo 49. Actuaciones en materia de fomento vinícola"
+    ]
+  ],
+  "felicidad": [
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ]
+  ],
+  "feminidad": [
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ]
 };

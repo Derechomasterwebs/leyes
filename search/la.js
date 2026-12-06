@@ -6057,6 +6057,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-34",
       "Artículo 34. Adquisición de productos textiles."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "laboratorios": [
@@ -10169,6 +10175,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-149",
       "Artículo 149. Reglas generales para aplicación de las c"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-15",
+      "Artículo 15. Contabilización de las transferencias inte"
     ]
   ],
   "labores": [
@@ -11121,6 +11133,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "lacustre": [
@@ -13655,6 +13673,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-14",
       "Artículo 14. Devoluciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "laser": [
@@ -14427,6 +14451,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-32",
       "Artículo 32. Miembros de pleno derecho."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title4",
+      "art-18",
+      "Artículo 18. Circunscripciones."
     ]
   ],
   "lanzamientos": [
@@ -15083,6 +15113,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-80",
+      "Artículo 80. Comisos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-56",
+      "Artículo 56. Comunidades de vivienda colaborativa."
     ]
   ],
   "lamina": [
@@ -17429,6 +17477,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y prioridades con otras acti"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "lapso": [
@@ -17545,6 +17611,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-40",
       "Artículo 40. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
     ]
   ],
   "laminada": [
@@ -17927,6 +18005,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title10",
       "art-180",
       "Artículo 180. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-78",
+      "Artículo 78. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidad por la omisión en el deber"
     ]
   ],
   "laboratoriales": [
@@ -20651,6 +20741,24 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-50",
       "Artículo 50. Otras medidas de protección generales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "lastres": [
@@ -22021,6 +22129,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Control municipal de las instalaciones"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
     ]
   ],
   "labajos": [
@@ -23907,6 +24021,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-33",
       "Artículo 33. Profesionales de servicios generales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-52",
+      "Artículo 52. Atención y cuidado de las personas en situ"
     ]
   ],
   "lavable": [
@@ -26667,6 +26787,38 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-33",
       "Artículo 33. Transferencia de resultados e investigació"
+    ]
+  ],
+  "lasa": [
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ]
+  ],
+  "lanzaderas": [
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-65",
+      "Artículo 65. Acceso al transporte en el medio rural."
+    ]
+  ],
+  "laboratori": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "lapad": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ]
 };

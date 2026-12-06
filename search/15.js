@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["15"] = {
       "art-61",
       "Artículo 61. Fomento de lectura fácil y comprensible pa"
     ]
+  ],
+  "15vap": [
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
+    ]
   ]
 };

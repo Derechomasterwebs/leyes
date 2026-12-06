@@ -11251,6 +11251,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23",
       "Artículo 23. Atribuciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-38",
+      "Artículo 38. Accionistas, partícipes y directores de em"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-39",
+      "Artículo 39. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de incompatibilidad."
     ]
   ],
   "geograficos": [
@@ -19895,6 +19913,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "genetico": [
@@ -20737,6 +20773,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-30",
       "Artículo 30. La protección de las razas autóctonas vasc"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-14",
+      "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-64",
+      "Artículo 64. De las repoblaciones cinegéticas."
     ]
   ],
   "genetica": [
@@ -24269,6 +24317,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-11",
       "Artículo 11. Políticas activas en materia de empleo."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-11",
+      "Artículo 11. Políticas activas en materia de empleo."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de las energías renovables en los "
     ]
   ],
   "generalista": [
@@ -26991,6 +27057,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de explotación de la actividad."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
     ]
   ],
   "generasen": [
@@ -29207,6 +29291,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "generalizada": [
@@ -29509,6 +29605,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-25",
       "Artículo 25. Medios humanos y materiales."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimiento de niveles de alerta."
     ]
   ],
   "generalizado": [
@@ -30129,6 +30231,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios de la administración electrónic"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-69",
+      "Artículo 69. Derechos en materia de administración elec"
     ]
   ],
   "generada": [
@@ -31681,6 +31795,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia pública integral de prevención d"
     ]
   ],
   "geotermicos": [
@@ -37209,6 +37329,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24",
       "Artículo 24. Estructura del Registro."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-55",
+      "Artículo 55. Envejecimiento saludable."
     ]
   ],
   "generadora": [
@@ -37541,6 +37673,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-68",
       "Artículo 68. Responsabilidad patrimonial."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión sostenible del regadío."
     ]
   ],
   "gestiones": [
@@ -45957,6 +46095,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Órganos competentes."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-14",
+      "Artículo 14. Centros de Desarrollo Infantil y Atención "
     ]
   ],
   "gestacion": [
@@ -47281,6 +47425,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-7",
       "Artículo 7. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicación en el Catálogo de Procedimiento"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-75",
+      "Artículo 75. Sistema multicanal de interacción con la c"
     ]
   ],
   "geograficamente": [
@@ -47891,6 +48047,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-49",
       "Artículo 49. Detección y atención en materia de mutilac"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "genocidio": [
@@ -50053,6 +50245,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title6",
       "art-57",
       "Artículo 57. Potencial creativo de las personas con dis"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-7",
+      "Artículo 7. Programa de gestión documental."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
     ]
   ],
   "gestoria": [
@@ -50097,6 +50301,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-118",
       "Artículo 118. Empresas prestadoras de servicios de gest"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
     ]
   ],
   "generando": [
@@ -50561,6 +50771,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-45",
       "Artículo 45. Definición."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-94",
+      "Artículo 94. Promoción industrial."
     ]
   ],
   "generaria": [
@@ -50961,6 +51201,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-6",
       "Artículo 6. Fines y funciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "genericamente": [
@@ -51845,6 +52091,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-71",
       "Artículo 71. Recogida de información y encuestas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-40",
+      "Artículo 40. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "geofisicos": [
@@ -52171,6 +52429,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de Referencia Geodésico."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
     ]
   ],
   "geoespacial": [
@@ -52379,6 +52643,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-31",
       "Artículo 31. Competiciones profesionales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-17",
+      "Artículo 17. Autorizaciones excepcionales."
     ]
   ],
   "gerenciales": [
@@ -54253,6 +54523,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title10",
       "art-169",
       "Artículo 169. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "generaran": [
@@ -54771,6 +55047,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-21",
       "Artículo 21. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-11",
+      "Artículo 11. Procedimiento de inclusión."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "generarse": [
@@ -55097,6 +55385,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-6",
+      "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-9",
+      "Artículo 9. Generación de créditos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "generaron": [
@@ -56949,6 +57255,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-42",
       "Artículo 42. Gestión de subproductos de origen animal n"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-12",
+      "Artículo 12. De los sistemas de archivo públicos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title5",
+      "art-37",
+      "Artículo 37. Derechos y obligaciones de las personas ti"
     ]
   ],
   "generalist": [
@@ -57535,6 +57853,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-39",
       "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "generalistas": [
@@ -57953,6 +58289,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-20",
+      "Artículo 20. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-88",
+      "Artículo 88. Aprobación y ejecución del Plan Director d"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-65",
+      "Artículo 65. Implantación de sistemas de gestión públic"
     ]
   ],
   "generalizaran": [
@@ -58259,6 +58613,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos reproductivos de las personas tra"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ],
   "geneticas": [
@@ -58681,6 +59047,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos para la cría y comercio d"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-64",
+      "Artículo 64. De las repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "gerontologica": [
@@ -58725,6 +59103,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-21",
       "Artículo 21. Personas mayores."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title5",
+      "art-30",
+      "Artículo 30. Protección de las personas trans mayores."
     ]
   ],
   "geriatrica": [
@@ -60769,6 +61153,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-158",
       "Artículo 158. Obligación de formar inventario: finalida"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de emergencia."
     ]
   ],
   "geologica": [
@@ -61479,6 +61869,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Documentos Informativos Territoriales."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-25",
+      "Artículo 25. Abono y justificación de la aportación eco"
     ]
   ],
   "geltru": [
@@ -61691,6 +62087,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title8",
       "art-125",
       "Artículo 125. Voladuras y utilización de explosivos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "geno": [
@@ -61879,6 +62281,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-65",
       "Artículo 65. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "gesiton": [
@@ -62095,6 +62503,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
     ]
   ],
   "geodiversidad": [
@@ -62701,6 +63115,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-90",
       "Artículo 90. Modalidades de gestión directa."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión Regional de Coordinación en Atenc"
     ]
   ],
   "geotecnica": [
@@ -63423,6 +63843,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-63",
       "Artículo 63. Mecanismos de participación de la sociedad"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "gestalgar": [
@@ -63541,6 +63967,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-29",
       "Artículo 29. Medidas y actuaciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
     ]
   ],
   "gel": [
@@ -64653,6 +65085,48 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-17",
       "Artículo 17. Políticas públicas."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-26",
+      "Artículo 26. Formación en el medio rural."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento de la economía social en el medio "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación profesional."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-73",
+      "Artículo 73. Políticas activas de empleo."
     ]
   ],
   "genica": [
@@ -65039,6 +65513,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
     ]
   ],
   "genealogias": [
@@ -65347,6 +65827,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Gestores de las redes de distribución."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "geies": [
@@ -66643,6 +67129,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-31",
       "Artículo 31. Profesionales técnicos en los centros."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-49",
+      "Artículo 49. Servicios sanitarios."
     ]
   ],
   "germosplasmico": [
@@ -66945,6 +67437,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-234",
       "Artículo 234. Adjudicación conjunta de contratos de ser"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de inclusión provisional."
     ]
   ],
   "gestib": [
@@ -67171,6 +67669,38 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-32",
       "Artículo 32. Documentos Informativos Territoriales."
+    ]
+  ],
+  "genitalidad": [
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ]
+  ],
+  "gerentas": [
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de incompatibilidad."
+    ]
+  ],
+  "gent": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "germans": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -3013,6 +3013,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-93",
+      "Artículo 93. Gestión en el consumo del agua."
     ]
   ],
   "unicamente": [
@@ -19393,6 +19399,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Número mínimo de socios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-47",
+      "Artículo 47. Constitución, transformación y extinción d"
     ]
   ],
   "unidas": [
@@ -21847,6 +21865,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-31",
+      "Artículo 31. Diagnóstico, planificación y programación "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-57",
+      "Artículo 57. Acceso a la escuela infantil de 0 a 3 años"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "unificacion": [
@@ -22617,6 +22653,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-47",
       "Artículo 47. Categorías de espacios naturales protegido"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-87",
+      "Artículo 87. Integridad en el deporte."
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "unitario": [
@@ -23857,6 +23905,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-107",
       "Artículo 107. Áreas naturales protegidas o reconocidas "
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "univocamente": [
@@ -26957,6 +27011,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "unipersonales": [
@@ -30161,6 +30221,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-10",
       "Artículo 10. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-31",
+      "Artículo 31. Naturaleza, plazo, duración del escrutinio"
     ]
   ],
   "unifamiliares": [
@@ -31883,6 +31949,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-15",
       "Artículo 15. Procedimiento en caso de menores de 18 año"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la vida y a la integridad física"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-89",
+      "Artículo 89. Inicio del procedimiento."
     ]
   ],
   "unit": [
@@ -33209,6 +33287,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Artículo 9. Planes de actuación."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la actuación de "
     ]
   ],
   "uniran": [
@@ -35805,6 +35889,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title2",
+      "art-13",
+      "Artículo 13. Competencias."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
     ]
   ],
   "unira": [
@@ -36407,6 +36509,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-62",
       "Artículo 62. Información sobre valores."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-24",
+      "Artículo 24. Expediente y memoria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
     ]
   ],
   "unidos": [
@@ -37093,6 +37207,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-21",
+      "Artículo 21. Unidades administrativas."
     ]
   ],
   "unificadas": [
@@ -38461,6 +38593,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-42",
       "Artículo 42. Informes preceptivos en materia de medio a"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
     ]
   ],
   "unirse": [
@@ -39227,6 +39365,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-175",
       "Artículo 175. Funciones de la unidad administrativa de "
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "unifilar": [
@@ -40003,6 +40153,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "unirlos": [
@@ -40235,6 +40391,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-22",
       "Artículo 22. Ayudas para el pago de alquiler."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-14",
+      "Artículo 14. Gobernanza del enfoque público-privado loc"
     ]
   ],
   "unid": [
@@ -40371,6 +40533,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
     ]
   ],
   "undimotriz": [
@@ -40479,6 +40647,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-45",
       "Artículo 45. Procedimiento de elaboración de los reglam"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-25",
+      "Artículo 25. Actuaciones de la administración educativa"
     ]
   ],
   "unitivos": [
@@ -41447,6 +41621,22 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ]
+  ],
+  "unidesc": [
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-10",
+      "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ]
+  ],
+  "universitari": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -6873,6 +6873,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "jefa": [
@@ -8047,6 +8053,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-19",
       "Artículo 19. Composición."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructuras orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-21",
+      "Artículo 21. Unidades administrativas."
     ]
   ],
   "jerez": [
@@ -8279,6 +8297,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title7",
       "art-52",
       "Artículo 52. Provisión de puestos de jefatura de servic"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal en régimen admi"
     ]
   ],
   "jei": [
@@ -8443,6 +8467,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-71",
       "Artículo 71. Órgano de gestión del bien del patrimonio "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto y requisitos."
     ]
   ],
   "jerarquizadas": [
@@ -8735,6 +8765,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-3",
       "Artículo 3. Aprobación de los presupuestos de las entid"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "jero": [
@@ -8775,6 +8811,14 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title5",
       "art-46-ter",
       "Artículo 46 ter. Planificación económica."
+    ]
+  ],
+  "jedes": [
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-87",
+      "Artículo 87. Promoción de la actividad física en el med"
     ]
   ]
 };

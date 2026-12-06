@@ -2290,5 +2290,21 @@ window.BOE_SEARCH_SHARDS["ii"] = {
       "art-97",
       "Artículo 97. Cobertura presupuestaria de los gastos der"
     ]
+  ],
+  "iiu": [
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
+    ]
+  ],
+  "iispv": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

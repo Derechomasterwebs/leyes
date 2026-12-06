@@ -301,6 +301,12 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title4",
       "art-13",
       "Artículo 13. Desajustes temporales negativos generados "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "cdr3": [
@@ -487,6 +493,54 @@ window.BOE_SEARCH_SHARDS["cd"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias y actuaciones en el ámbito de "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-12",
+      "Artículo 12. Recursos de intervención en atención tempr"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-14",
+      "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión Regional de Coordinación en Atenc"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento ordinario y medidas provisio"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title4",
+      "art-29",
+      "Artículo 29. Estrategia de formación."
     ]
   ]
 };

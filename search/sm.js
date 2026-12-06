@@ -891,6 +891,12 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title1",
       "art-6",
       "Artículo 6. Requisitos generales y contenido de los pro"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "smith": [
@@ -915,6 +921,14 @@ window.BOE_SEARCH_SHARDS["sm"] = {
       "title3",
       "art-12",
       "Artículo 12. Medidas ambientales de las prescripciones "
+    ]
+  ],
+  "sm3": [
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ]
 };

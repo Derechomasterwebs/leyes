@@ -321,6 +321,18 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-2",
+      "Artículo 2. Vías y tramos sujetos a canon."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "ebu": [
@@ -803,6 +815,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title4",
       "art-48",
       "Artículo 48. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "ebrio": [

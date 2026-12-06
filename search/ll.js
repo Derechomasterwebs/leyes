@@ -14185,6 +14185,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-37",
       "Artículo 37. Concentración parcelaria por el sistema de"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
     ]
   ],
   "llegasen": [
@@ -15637,6 +15643,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-73",
       "Artículo 73. Incompatibilidades, incapacidades y prohib"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-34",
+      "Artículo 34. Límites de gastos electorales."
     ]
   ],
   "llegado": [
@@ -21167,6 +21179,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-5",
       "Artículo 5. Fines y funciones de la Agencia."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "llamando": [
@@ -23123,6 +23141,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de los procesos."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "llenado": [
@@ -23709,6 +23733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema universitario de Cataluña."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "llles": [
@@ -25547,6 +25577,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-115",
       "Artículo 115. Fijación de precios en el caso de modific"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de caza."
     ]
   ],
   "llegan": [
@@ -25789,6 +25825,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-6",
       "Artículo 6. Apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "llubi": [
@@ -26583,6 +26625,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema universitario de Cataluña."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "llobregat": [
@@ -26765,6 +26813,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "llanes": [
@@ -27223,6 +27283,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-43",
       "Artículo 43. Protección del territorio, de la estructur"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "llevandolas": [
@@ -28123,6 +28189,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "llegaron": [
@@ -28679,6 +28751,14 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-24",
       "Artículo 24. Medidas de promoción del asociacionismo y "
+    ]
+  ],
+  "llarg": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

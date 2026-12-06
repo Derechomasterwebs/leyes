@@ -1077,6 +1077,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-86",
       "Artículo 86. Financiación de la subvención para empresa"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-15",
+      "Artículo 15. Realización de cribados."
     ]
   ],
   "brazos": [
@@ -2089,6 +2095,36 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-49",
       "Artículo 49. Formación para el empleo."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-27",
+      "Artículo 27. En relación con la vulnerabilidad socioeco"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-66",
+      "Artículo 66. Conectividad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-68",
+      "Artículo 68. Brecha digital."
     ]
   ],
   "breve": [
@@ -8431,6 +8467,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title9",
       "art-112",
       "Artículo 112. Medidas de aislamiento o cuarentena en ca"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-12",
+      "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimiento de niveles de alerta."
     ]
   ],
   "bromo": [
@@ -10311,6 +10359,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-6",
       "Artículo 6. Las prestaciones en materia de salud públic"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "brettanomyces": [

@@ -17847,6 +17847,36 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-102",
+      "Artículo 102. Cooperación de la familia beneficiaria."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title6",
+      "art-56",
+      "Artículo 56. Clasificación de las infracciones."
     ]
   ],
   "obstaculizar": [
@@ -28871,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-6",
+      "Artículo 6. Fórmula de reparto del Fondo de Financiació"
     ]
   ],
   "obran": [
@@ -29071,6 +29107,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-18",
       "Artículo 18. Registros de Actividades y de Bienes y Der"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "obstaculos": [
@@ -36795,6 +36837,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-48",
       "Artículo 48. Plan Director de Servicios Sociales de la "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-80",
+      "Artículo 80. Convivencia y derecho a la relación entre "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-91",
+      "Artículo 91. Audiencia."
     ]
   ],
   "objetividad": [
@@ -43079,6 +43133,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-53",
       "Artículo 53. Plan anual de actuaciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-124",
+      "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-25",
+      "Artículo 25. Delegación."
     ]
   ],
   "obsta": [
@@ -43333,6 +43399,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-48",
       "Artículo 48. Renuncia y desistimiento por las personas "
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-15",
+      "Artículo 15. Departamentos de la Administración general"
     ]
   ],
   "objetiva": [
@@ -45805,6 +45877,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-24",
       "Artículo 24. Inspecciones documentales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
     ]
   ],
   "observado": [
@@ -48339,6 +48417,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición y competencias."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
     ]
   ],
   "objeciones": [
@@ -51269,6 +51353,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-59",
       "Artículo 59. Competencias sancionadoras."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title6",
+      "art-42",
+      "Artículo 42. Licencia de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-75",
+      "Artículo 75. Sanciones aplicables."
     ]
   ],
   "obtuviese": [
@@ -58091,6 +58187,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios de la administración electrónic"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-69",
+      "Artículo 69. Derechos en materia de administración elec"
     ]
   ],
   "obstaculice": [
@@ -58471,6 +58579,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title6",
       "art-74",
       "Artículo 74. Tipificación de las infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "obrase": [
@@ -59433,6 +59559,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-8",
       "Artículo 8. Sujetos pasivos y responsables."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-47",
+      "Artículo 47. Constitución, transformación y extinción d"
     ]
   ],
   "obstaculizada": [
@@ -60277,6 +60409,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-76",
+      "Artículo 76. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen de protección y conservación."
     ]
   ],
   "observaren": [
@@ -60779,6 +60923,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-47",
       "Artículo 47. Derechos de tanteo y de retracto."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de tanteo y retracto."
     ]
   ],
   "obsolescencia": [
@@ -63097,6 +63247,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-53",
       "Artículo 53. Sanciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
     ]
   ],
   "obedecieren": [
@@ -63649,6 +63805,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-123",
       "Artículo 123. Constitución, modificación y supresión de"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los terrenos."
     ]
   ],
   "obtuvieren": [
@@ -63997,6 +64159,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "articulo-primero-ley-foral-general-tributaria",
       "Artículo primero. Ley Foral General Tributaria."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-44",
+      "Artículo 44. Constitución, transformación y extinción d"
     ]
   ],
   "obstaculizarles": [
@@ -64651,6 +64819,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "obrado": [
@@ -67471,6 +67645,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-64",
       "Artículo 64. Tasa por aprovechamiento especial para la "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "objetivadas": [
@@ -69229,6 +69409,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-26",
       "Artículo 26. Análisis de los puestos de trabajo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "obligarle": [
@@ -69397,6 +69583,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-53",
       "Artículo 53. Ejecución de los acuerdos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-77",
+      "Artículo 77. Auxilio judicial y policial."
     ]
   ],
   "obstruir": [
@@ -69885,6 +70077,24 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-12",
+      "Artículo 12. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "observadora": [
@@ -70089,6 +70299,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ],
   "obstetrica": [
@@ -70971,6 +71187,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-756",
+      "title2",
+      "art-5",
+      "Artículo 5. Entidades locales autónomas beneficiarias."
     ]
   ],
   "obstativo": [
@@ -72423,6 +72645,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-96",
       "Artículo 96. Funciones de las liquidadoras o liquidador"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Nulidad en el procedimiento de elaboración "
     ]
   ],
   "observo": [
@@ -73457,6 +73685,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-42",
       "Artículo 42. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-38",
+      "Artículo 38. Evaluación."
     ]
   ],
   "obstaran": [
@@ -75381,6 +75615,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-39",
       "Artículo 39. Méritos para las listas de empleo adiciona"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-18",
+      "Artículo 18. Fórmula de reparto del Fondo de Cohesión T"
     ]
   ],
   "objetivados": [
@@ -75555,6 +75795,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-111",
       "Artículo 111. Tramitación de los procedimientos adminis"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
     ]
   ],
   "obstinacion": [
@@ -75755,6 +76001,22 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-20",
       "Artículo 20. Medidas en el ámbito de la comunicación y "
+    ]
+  ],
+  "obstan": [
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-59",
+      "Artículo 59. Actos y recursos."
+    ]
+  ],
+  "observatori": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -202,5 +202,13 @@ window.BOE_SEARCH_SHARDS["sh"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "shisha": [
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
+    ]
   ]
 };

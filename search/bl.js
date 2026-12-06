@@ -2943,6 +2943,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "bloqueo": [
@@ -3665,6 +3671,24 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-13",
       "Artículo 13. Acto de dispensación."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-6",
+      "Artículo 6. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
     ]
   ],
   "bloque": [
@@ -5073,6 +5097,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title4",
       "art-78",
       "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "blandas": [
@@ -5221,6 +5251,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title2",
       "art-32",
       "Artículo 32. Adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
     ]
   ],
   "bloquearan": [
@@ -6189,6 +6225,18 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title3",
       "art-21",
       "Artículo 21. Juegos de casinos."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "blaine": [

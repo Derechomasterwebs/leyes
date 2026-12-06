@@ -1413,6 +1413,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-3",
       "Artículo 3. Titulares de los derechos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección del deportista menor de edad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-52",
+      "Artículo 52. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-146",
+      "Artículo 146. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-21",
+      "Artículo 21. Documentación."
     ]
   ],
   "psicologica": [
@@ -2425,6 +2479,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-66",
       "Artículo 66. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "psiquica": [
@@ -5007,6 +5067,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "psiquicamente": [
@@ -5485,6 +5557,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-59",
       "Artículo 59. Especialización del personal funcionario y"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-146",
+      "Artículo 146. Declaración de idoneidad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-154",
+      "Artículo 154. Delegación de guarda con fines de adopció"
     ]
   ],
   "psiquicas": [
@@ -6189,6 +6273,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-33",
       "Artículo 33. Deporte."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de los derechos de las personas "
     ]
   ],
   "psiquicos": [
@@ -6743,6 +6839,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "psicotecnicas": [
@@ -7205,6 +7307,126 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-21",
+      "Artículo 21. Evaluación psicopedagógica."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe psicopedagógico."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-23",
+      "Artículo 23. Dictamen de escolarización."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias y actuaciones en el ámbito sa"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-11",
+      "Artículo 11. Competencias y actuaciones en el ámbito ed"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-12",
+      "Artículo 12. Recursos de intervención en atención tempr"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipos de Orientación Educativa y Psicope"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-14",
+      "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-17",
+      "Artículo 17. Causas de extinción del derecho al Servici"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión Técnica de Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento ordinario y medidas provisio"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-21",
+      "Artículo 21. Documentación."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-22",
+      "Artículo 22. Valoración de necesidad de atención tempra"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-23",
+      "Artículo 23. Reconocimiento de la necesidad de servicio"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-26",
+      "Artículo 26. Seguimiento y evaluación."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-28",
+      "Artículo 28. Procedimiento de extinción del Servicio de"
     ]
   ],
   "psicofisica": [
@@ -7885,6 +8107,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-34",
       "Artículo 34. Finalidad y naturaleza."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "psicofisicas": [
@@ -9059,6 +9287,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
     ]
   ],
   "psicosocial": [
@@ -9757,6 +9991,66 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-23",
       "Artículo 23. Procedimiento para la declaración de adecu"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-79",
+      "Artículo 79. Proteger el derecho a la vivienda y a la v"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-55",
+      "Artículo 55. Envejecimiento saludable."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-20",
+      "Artículo 20. Procedimiento ordinario y medidas provisio"
     ]
   ],
   "psicofisico": [
@@ -10683,6 +10977,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-36",
       "Artículo 36. Comediación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
     ]
   ],
   "psicopedagogia": [
@@ -11319,6 +11631,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-75",
       "Artículo 75. Coordinación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
     ]
   ],
   "psicofarmacos": [
@@ -11693,6 +12011,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-32",
       "Artículo 32. Profesionales de atención directa en los c"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
     ]
   ],
   "psicopedagogico": [
@@ -11773,6 +12097,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-22",
+      "Artículo 22. Informe psicopedagógico."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "psicoterapia": [
@@ -12305,6 +12641,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "psicologo": [
@@ -12457,6 +12799,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-44",
       "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "psicometricas": [
@@ -13079,6 +13427,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title8",
       "art-98",
       "Artículo 98. Derechos específicos y trato preferente de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "psyche": [
@@ -13243,6 +13603,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "pss": [
@@ -13359,6 +13725,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-46",
       "Artículo 46. Atención psicológica y psicoeducativa para"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
     ]
   ],
   "psicopedagogicas": [
@@ -13379,6 +13751,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-34",
+      "Artículo 34. Participación y colaboración de las famili"
     ]
   ],
   "psicomedicas": [
@@ -13495,6 +13873,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ]
+  ],
+  "pseudoterapias": [
+    [
+      "BOE-A-2022-12291",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibición de las terapias y pseudoterapia"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ]
+  ],
+  "psicoafectivo": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ]
+  ],
+  "pspv": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

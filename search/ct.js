@@ -439,6 +439,20 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
+  ],
+  "cttc": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

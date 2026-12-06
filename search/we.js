@@ -1089,6 +1089,18 @@ window.BOE_SEARCH_SHARDS["we"] = {
       "title3",
       "art-12",
       "Artículo 12. Oferta turística."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-112",
+      "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-73",
+      "Artículo 73. Instrumentos de cooperación para el impuls"
     ]
   ],
   "western": [

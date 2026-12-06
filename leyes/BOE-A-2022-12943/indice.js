@@ -1,0 +1,101 @@
+// Índice de artículos de BOE-A-2022-12943 agrupados por Título.
+window.BOE_INDICES = window.BOE_INDICES || {};
+window.BOE_INDICES["BOE-A-2022-12943"] = {
+  "idBoe": "BOE-A-2022-12943",
+  "titulo": "Ley Foral 23/2022, de 1 de julio, reguladora del canon de uso de las carreteras de Navarra.",
+  "rango": "Ley Foral",
+  "ambito": "Autonómico",
+  "fechaDisposicion": "20220701",
+  "fechaPublicacion": "20220802",
+  "fechaVigencia": "20220715",
+  "fechaActualizacionBoe": "20251220T151344Z",
+  "estatusDerogacion": "",
+  "fechaDerogacion": "",
+  "estatusAnulacion": "",
+  "fechaAnulacion": "",
+  "vigenciaAgotada": "N",
+  "urlEli": "https://www.boe.es/eli/es-nc/lf/2022/07/01/23",
+  "actualizadoLocal": "2026-12-06",
+  "proximaVigenciaBoe": "",
+  "totalBloques": 1,
+  "articulos": [
+    {
+      "id": "art-1",
+      "titulo": "Artículo 1. Creación y naturaleza jurídica del canon.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-2",
+      "titulo": "Artículo 2. Vías y tramos sujetos a canon.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-3",
+      "titulo": "Artículo 3. Devengo y pago.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-4",
+      "titulo": "Artículo 4. Cuantía del canon.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-5",
+      "titulo": "Artículo 5. Impago del canon.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    },
+    {
+      "id": "art-6",
+      "titulo": "Artículo 6. Tratamiento de datos personales.",
+      "bloque": "title1",
+      "archivo": "leyes/BOE-A-2022-12943/title1.md",
+      "historial": false,
+      "libro": "",
+      "tituloNorma": "",
+      "capitulo": "",
+      "seccion": "",
+      "derogado": false,
+      "proximaVigencia": ""
+    }
+  ]
+};

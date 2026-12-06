@@ -3951,6 +3951,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-134",
       "Artículo 134. Tarifas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "herramientas": [
@@ -7575,6 +7581,48 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-16",
       "Artículo 16. Los agentes."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-11",
+      "Artículo 11. Documentación administrativa."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-44",
+      "Artículo 44. Políticas de fomento de la igualdad y no d"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title4",
+      "art-24",
+      "Artículo 24. Políticas activas de empleo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "hechas": [
@@ -12263,6 +12311,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-47",
       "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "heligoland": [
@@ -13737,6 +13797,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-20",
       "Artículo 20. Adquisiciones hereditarias."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "hereditaria": [
@@ -15421,6 +15487,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-22",
       "Artículo 22. Efectos de la declaración de heredera lega"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
     ]
   ],
   "hermanas": [
@@ -15705,6 +15777,102 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title7",
       "art-83",
       "Artículo 83. Derechos de la persona menor de edad con r"
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-80",
+      "Artículo 80. Convivencia y derecho a la relación entre "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-114",
+      "Artículo 114. Constitución del acogimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-129",
+      "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-141",
+      "Artículo 141. Principios generales sobre la adopción na"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-153",
+      "Artículo 153. Adopción abierta."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ],
   "heterogenea": [
@@ -17437,6 +17605,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-20",
       "Artículo 20. Limitaciones y exclusiones del derecho de "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "heladas": [
@@ -18749,6 +18941,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "herido": [
@@ -20435,6 +20639,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
     ]
   ],
   "herbemont": [
@@ -20807,6 +21017,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title3",
       "art-21",
       "Artículo 21. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-26",
+      "Artículo 26. Centros de estudio e investigación."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-27",
+      "Artículo 27. La Biblioteca, Hemeroteca y Archivo."
     ]
   ],
   "hemorragicas": [
@@ -21043,6 +21265,18 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title4",
       "art-39",
       "Artículo 39. Indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "heterogeneas": [
@@ -21659,6 +21893,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
     ]
   ],
   "hematopoyeticas": [
@@ -22235,6 +22475,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Objetivos."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
     ]
   ],
   "herriko": [
@@ -22641,6 +22887,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-23",
       "Artículo 23. Acciones de formación, participación y div"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "hernandez": [
@@ -22751,6 +23003,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title2",
       "art-6",
       "Artículo 6. Líneas de investigación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-16",
+      "Artículo 16. Campañas de sensibilización."
     ]
   ],
   "heteronormativismo": [
@@ -22783,6 +23041,22 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-4",
       "Artículo 4. Enfoques."
+    ]
+  ],
+  "heterosexuales": [
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ]
+  ],
+  "hebron": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

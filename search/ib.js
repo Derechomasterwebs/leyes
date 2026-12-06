@@ -2990,5 +2990,13 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "art-16",
       "Artículo 16. Institucionalización de fiestas."
     ]
+  ],
+  "ibec": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

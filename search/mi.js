@@ -13093,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-37",
       "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-40",
+      "Artículo 40. Entidades titulares de casinos de juego."
     ]
   ],
   "mientras": [
@@ -15927,6 +15933,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-93",
       "Artículo 93. Zonas de especial protección para las aves"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas para mejorar el saldo migratorio."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "migratoria": [
@@ -16465,6 +16489,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-29",
       "Artículo 29. Agentes vinculados con la transformación g"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "micromodulos": [
@@ -34643,6 +34673,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-20",
       "Artículo 20. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "microfilmes": [
@@ -37941,6 +38001,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "mic": [
@@ -39881,6 +39947,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-49",
       "Artículo 49. Coherencia y conectividad de la Red."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "minoria": [
@@ -40651,6 +40741,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
     ]
   ],
   "miras": [
@@ -40895,6 +41003,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-4",
+      "Artículo 4. Causas de inelegibilidad."
     ]
   ],
   "ministra": [
@@ -42495,6 +42609,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "miento": [
@@ -46865,6 +46985,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-36",
       "Artículo 36. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-75",
+      "Artículo 75. Sanciones aplicables."
     ]
   ],
   "microbuses": [
@@ -49877,6 +50003,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Límites a la autonomía financiera en los i"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-12",
+      "Artículo 12. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-26",
+      "Artículo 26. Deducción extraordinaria para paliar el im"
     ]
   ],
   "miercoles": [
@@ -50257,6 +50395,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "minimice": [
@@ -51837,6 +51981,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-32",
       "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "minoritarias": [
@@ -52007,6 +52157,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-48",
       "Artículo 48. Actuaciones en materia de fomento vitícola"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "minimizaran": [
@@ -53297,6 +53453,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-52",
       "Artículo 52. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-47",
+      "Artículo 47. Atención a las personas LGTBI migrantes y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "mitos": [
@@ -54749,6 +54923,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-12",
       "Artículo 12. Nuevas iniciativas de economía social."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title6",
+      "art-23",
+      "Artículo 23. Apoyo económico de nuevas iniciativas de e"
     ]
   ],
   "midan": [
@@ -56379,6 +56559,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-93",
       "Artículo 93. Zonas de especial protección para las aves"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "minos": [
@@ -57355,6 +57559,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "mintur": [
@@ -58317,6 +58527,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-23",
       "Artículo 23. Identificación, interpretación, señalizaci"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "microbiano": [
@@ -58573,6 +58795,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
     ]
   ],
   "mitigarlo": [
@@ -59951,6 +60179,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-46",
       "Artículo 46. Principios."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-8",
+      "Artículo 8. Entornos amigables y forma de comunicación."
     ]
   ],
   "microclima": [
@@ -61853,6 +62087,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-30",
       "Artículo 30. Empoderamiento financiero y digital."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-3",
+      "Artículo 3. Mecenas. Titulares de los proyectos que rec"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "misoginos": [
@@ -62305,6 +62557,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-31",
       "Artículo 31. Promoción y protección de los derechos en "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "microfinancieras": [
@@ -62575,6 +62833,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-71",
       "Artículo 71. Fases del procedimiento de la gestión de l"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "mista": [
@@ -63093,6 +63357,22 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "mitigarlas": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ]
+  ],
+  "miquel": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

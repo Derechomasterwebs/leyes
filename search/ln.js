@@ -296,5 +296,19 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-31",
       "Artículo 31. Funciones de los cuerpos del subgrupo C1."
     ]
+  ],
+  "lnterdicciones": [
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad de los "
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención del juego problemátic"
+    ]
   ]
 };

@@ -23823,6 +23823,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-26",
       "Artículo 26. Refugios de animales."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-49",
+      "Artículo 49. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento para ordenar la retirada de "
     ]
   ],
   "eficazmente": [
@@ -24587,6 +24599,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-11",
       "Artículo 11. Medidas para grupos de atención especial."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-51",
+      "Artículo 51. Perros de caza."
     ]
   ],
   "eficientes": [
@@ -26243,6 +26261,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title6",
       "art-174",
       "Artículo 174. Tramitación, aprobación y adjudicación de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "efectuaron": [
@@ -27829,6 +27859,18 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title4",
       "art-29",
       "Artículo 29. Empleo."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-14",
+      "Artículo 14. Gobernanza del enfoque público-privado loc"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios aplicables a la creación y trans"
     ]
   ],
   "efe": [
@@ -28555,6 +28597,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la educación y a la atención edu"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales."
     ]
   ],
   "eft": [

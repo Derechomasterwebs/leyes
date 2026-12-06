@@ -533,6 +533,12 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title5",
       "art-84",
       "Artículo 84. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "nca": [
@@ -813,6 +819,14 @@ window.BOE_SEARCH_SHARDS["nc"] = {
       "title2",
       "art-9",
       "Artículo 9. Actuaciones en el ámbito educativo."
+    ]
+  ],
+  "ncies": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -6311,6 +6311,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "documentos": [
@@ -8573,6 +8579,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-26",
       "Artículo 26. Refugios de animales."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title4",
+      "art-13",
+      "Artículo 13. Importe de los créditos fiscales."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
     ]
   ],
   "donaciones": [
@@ -15543,6 +15561,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-77",
       "Artículo 77. Actividad inspectora."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos humanos."
     ]
   ],
   "doctorado": [
@@ -30035,6 +30059,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-133",
       "Artículo 133. Publicidad y memoria anual."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-5",
+      "Artículo 5. Inadmisión del recurso."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-3",
+      "Artículo 3. Fundamentos."
     ]
   ],
   "documentales": [
@@ -31769,6 +31811,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-69",
       "Artículo 69. Derecho de acceso a los documentos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-40",
+      "Artículo 40. Instrumentos de acceso."
     ]
   ],
   "documentar": [
@@ -34635,6 +34683,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title8",
+      "art-58",
+      "Artículo 58. Autoridades competentes."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "domiciliada": [
@@ -35453,6 +35519,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-4",
+      "Artículo 4. Condiciones para el otorgamiento de las aut"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-33",
+      "Artículo 33. Comunicación de apertura de cuentas electo"
     ]
   ],
   "documentaran": [
@@ -36175,6 +36253,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-126",
       "Artículo 126. Actas de inspección."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-101",
+      "Artículo 101. Inspección deportiva."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen de protección y conservación."
     ]
   ],
   "doloso": [
@@ -38475,6 +38565,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-57",
       "Artículo 57. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
     ]
   ],
   "dotar": [
@@ -40851,6 +40947,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-22",
       "Artículo 22. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-10",
+      "Artículo 10. De los documentos de titularidad pública g"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-37",
+      "Artículo 37. Presentación de contabilidad electoral."
     ]
   ],
   "dolosa": [
@@ -41561,6 +41675,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-7",
       "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-103",
+      "Artículo 103. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -41617,6 +41743,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
     ]
   ],
   "documentarios": [
@@ -42559,6 +42691,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-48",
       "Artículo 48. Requisitos comunes para la aplicación de l"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-20",
+      "Artículo 20. De la financiación."
     ]
   ],
   "documenten": [
@@ -43035,6 +43173,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-138",
       "Artículo 138. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
     ]
   ],
   "dominante": [
@@ -45603,6 +45747,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "domicilios": [
@@ -46499,6 +46649,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-4",
       "Artículo 4. Especialidades en la acreditación de alguno"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-52",
+      "Artículo 52. Atención y cuidado de las personas en situ"
     ]
   ],
   "doctrinal": [
@@ -53733,6 +53889,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "domina": [
@@ -56961,6 +57123,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-53",
+      "Artículo 53. Reestructuración del sector público de la "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-33",
+      "Artículo 33. Apoyo y protección en situación de especia"
     ]
   ],
   "dor": [
@@ -58117,6 +58291,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-55",
+      "Artículo 55. Envejecimiento saludable."
     ]
   ],
   "dotacional": [
@@ -58833,6 +59013,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-116",
       "Artículo 116. Cooperativas de viviendas."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title2",
+      "art-7",
+      "Artículo 7. Programación de puestos escolares."
     ]
   ],
   "dorado": [
@@ -59445,6 +59631,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-17",
       "Artículo 17. Obligaciones económicas del Principado de "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-15",
+      "Artículo 15. Contabilización de las transferencias inte"
     ]
   ],
   "dotandolas": [
@@ -60305,6 +60497,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Deducciones por donaciones."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title4",
+      "art-11",
+      "Artículo 11. Incentivos fiscales de las donaciones y de"
     ]
   ],
   "domain": [
@@ -61889,6 +62087,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-69",
       "Artículo 69. Objeto."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "dozava": [
@@ -63183,6 +63387,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title13",
       "art-123",
       "Artículo 123. Cuantía y particularidades que afectan al"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden de inicio."
     ]
   ],
   "dotarles": [
@@ -63245,6 +63455,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-29",
       "Artículo 29. Empleo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
     ]
   ],
   "domesticadas": [
@@ -64775,6 +64991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición."
     ]
   ],
   "donar": [
@@ -65431,6 +65653,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-4",
       "Artículo 4. Atención a la necesidad de recursos adicion"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "dolar": [
@@ -65763,6 +65991,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-38",
       "Artículo 38. Mejora de la conectividad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "downstream": [
@@ -66347,6 +66581,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "dominicana": [
@@ -66567,6 +66807,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-35",
       "Artículo 35. Del fomento de la animación escénica."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "dolphin": [
@@ -67065,6 +67311,22 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "dot": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ]
+  ],
+  "dorsales": [
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

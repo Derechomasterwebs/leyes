@@ -885,6 +885,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title4",
       "art-116",
       "Artículo 116. Cuotas de la tasa por inspecciones y cont"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "ovalos": [
@@ -1373,6 +1379,36 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title2",
       "art-18",
       "Artículo 18. Naturaleza y composición."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-42",
+      "Artículo 42. Autonomía universitaria."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-72",
+      "Artículo 72. Investigación en materia de actividad físi"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición."
     ]
   ],
   "overa": [
@@ -1931,6 +1967,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "ovis": [

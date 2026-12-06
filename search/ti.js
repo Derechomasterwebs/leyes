@@ -14383,6 +14383,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title10",
       "art-178",
       "Artículo 178. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-111",
+      "Artículo 111. Normas sancionadoras."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -15611,6 +15629,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-69",
+      "Artículo 69. Seguro de responsabilidad civil."
     ]
   ],
   "tipificacion": [
@@ -16809,6 +16833,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-46",
       "Artículo 46. Tipicidad."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
     ]
   ],
   "tipificar": [
@@ -17781,6 +17811,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "tiendas": [
@@ -18281,6 +18317,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-15",
+      "Artículo 15. Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-39",
+      "Artículo 39. Tiendas y espacios de apuestas."
     ]
   ],
   "tiendan": [
@@ -18877,6 +18931,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title12",
       "art-170",
       "Artículo 170. Normas específicas del procedimiento de u"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
     ]
   ],
   "ticu": [
@@ -21743,6 +21803,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ],
   "tipifique": [
@@ -23191,6 +23269,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-22",
       "Artículo 22. Recaudación de los ingresos de Derecho Púb"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-45",
+      "Artículo 45. Actualización de las tasas con tipo de cua"
     ]
   ],
   "tierras": [
@@ -24271,6 +24355,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "timbres": [
@@ -25621,6 +25711,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-9",
       "Artículo 9. Tipificación de las conductas que perturban"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-48",
+      "Artículo 48. Inspección e incoación del procedimiento d"
     ]
   ],
   "titulizadas": [
@@ -26201,6 +26297,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
     ]
   ],
   "tintas": [
@@ -27811,6 +27913,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-169",
       "Artículo 169. Otras medidas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "tipologicas": [
@@ -28421,6 +28529,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-79",
       "Artículo 79. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-28",
+      "Artículo 28. Infracciones administrativas."
     ]
   ],
   "titularidades": [
@@ -29157,6 +29271,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-71",
       "Artículo 71. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
     ]
   ],
   "tigre": [
@@ -29965,6 +30085,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-40",
       "Artículo 40. Deportes autóctonos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y prioridades con otras acti"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "titeres": [
@@ -30145,6 +30277,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-63",
       "Artículo 63. Cuantificación de la tasa por reserva del "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "tirajana": [
@@ -32171,6 +32309,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "tipo1": [
@@ -32925,6 +33069,34 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-84",
       "Artículo 84. Promoción de la igualdad en el mercado de "
+    ]
+  ],
+  "titularizados": [
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-75",
+      "Artículo 75. Sanciones aplicables."
+    ]
+  ],
+  "ticsalut": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

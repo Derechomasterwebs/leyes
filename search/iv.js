@@ -1474,5 +1474,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-84",
       "Artículo 84. Funciones del Instituto Vasco de Evaluació"
     ]
+  ],
+  "ivtm": [
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-6",
+      "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ]
   ]
 };

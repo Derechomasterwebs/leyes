@@ -117,6 +117,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title2",
       "art-15",
       "Artículo 15. Deducción autonómica por gastos educativos"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-6",
+      "Artículo 6. Fórmula de reparto del Fondo de Financiació"
     ]
   ],
   "ia2023": [
@@ -229,6 +235,12 @@ window.BOE_SEARCH_SHARDS["ia"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de protección por desempleo."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "iain": [

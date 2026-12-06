@@ -13693,6 +13693,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Actividades subvencionables."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "necesitara": [
@@ -14391,6 +14397,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title6",
+      "art-42",
+      "Artículo 42. Licencia de caza."
     ]
   ],
   "negociados": [
@@ -15967,6 +15979,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-4",
       "Artículo 4. Contenido de la participación institucional"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-11",
+      "Artículo 11. Subrogación."
     ]
   ],
   "negociadoras": [
@@ -24013,6 +24031,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-118",
       "Artículo 118. Contenido del Programa Integrado y Person"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-17",
+      "Artículo 17. Audiencia e información pública y negociac"
     ]
   ],
   "negociador": [
@@ -24617,6 +24641,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-163",
       "Artículo 163. Régimen social."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
     ]
   ],
   "negociadores": [
@@ -25363,6 +25393,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-14",
       "Artículo 14. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho a la autodeterminación de género."
     ]
   ],
   "negociara": [
@@ -30879,6 +30915,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "negativas": [
@@ -33343,6 +33385,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la igualdad de trato, de oportuni"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "negociable": [
@@ -33847,6 +33901,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-179",
       "Artículo 179. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-82",
+      "Artículo 82. Objetivo de la actuación administrativa."
     ]
   ],
   "nes": [
@@ -34947,6 +35007,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-19",
       "Artículo 19. Atención de menores transexuales."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-51",
+      "Artículo 51. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
     ]
   ],
   "negado": [
@@ -35183,6 +35255,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-56",
       "Artículo 56. Operaciones con terceros."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
     ]
   ],
   "negrita": [
@@ -35437,6 +35515,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-184",
       "Artículo 184. Denuncias de los agentes de la autoridad."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-48",
+      "Artículo 48. Cooperación internacional al desarrollo."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-85",
+      "Artículo 85. De las denuncias de los agentes de la auto"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-48",
+      "Artículo 48. Cooperación internacional al desarrollo."
     ]
   ],
   "negociada": [
@@ -35729,6 +35831,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-39",
       "Artículo 39. Sumideros de carbono en espacios naturales"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
     ]
   ],
   "nervio": [
@@ -36035,6 +36143,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "neonatal": [
@@ -36097,6 +36217,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-13",
       "Artículo 13. Prevención sociosanitaria de discapacidad."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias y actuaciones en el ámbito sa"
     ]
   ],
   "neurodegenerativos": [
@@ -37869,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
     ]
   ],
   "necesitado": [
@@ -38883,6 +39015,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title5",
       "art-63",
       "Artículo 63. Mecanismos de participación de la sociedad"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "nep": [
@@ -38987,6 +39125,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-136",
       "Artículo 136. Personas trabajadoras asalariadas de la c"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title7",
+      "art-50",
+      "Artículo 50. Actas de la inspección."
     ]
   ],
   "negandose": [

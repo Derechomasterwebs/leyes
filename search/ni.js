@@ -8961,6 +8961,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
     ]
   ],
   "ninas": [
@@ -11545,6 +11551,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "nicotina": [
@@ -11981,6 +11999,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
     ]
   ],
   "niepi": [
@@ -13515,6 +13539,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-114",
       "Artículo 114. Efectos de la inclusión en el Registro Ri"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "nitrico": [
@@ -13697,6 +13733,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "nieblas": [
@@ -13969,6 +14011,24 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-101",
       "Artículo 101. Información, difusión y estudios."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "nicho": [
@@ -14345,6 +14405,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title3",
       "art-29",
       "Artículo 29. Gestión de otras poblaciones urbanas de an"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
     ]
   ],
   "nigra": [
@@ -14781,6 +14853,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-5",
       "Artículo 5. Protección de las actividades salineras, ag"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "nigran": [
@@ -15071,6 +15149,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title4",
       "art-13",
       "Artículo 13. Iniciación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
     ]
   ],
   "nitaria": [
@@ -15087,6 +15171,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-149",
       "Artículo 149. Objeto y normas aplicables."
+    ]
+  ],
+  "niques": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

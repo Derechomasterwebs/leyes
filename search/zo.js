@@ -2727,6 +2727,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-30",
       "Artículo 30. Otros instrumentos de planificación y prog"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
     ]
   ],
   "zonificacion": [
@@ -4005,6 +4011,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-52",
       "Artículo 52. Garantía de accesibilidad a los servicios "
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "zoonosis": [
@@ -4367,6 +4379,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-9",
+      "Artículo 9. Definición."
     ]
   ],
   "zootecnica": [
@@ -7177,6 +7195,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title7",
       "art-71",
       "Artículo 71. La Red de Vigilancia de la Salud Pública."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-61",
+      "Artículo 61. Enfermedades y epizootias."
     ]
   ],
   "zorros": [

@@ -865,6 +865,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-84",
       "Artículo 84. Información, señalización y seguridad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "ilicitas": [
@@ -1401,6 +1407,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title7",
       "art-154",
       "Artículo 154. Publicación de infracciones cometidas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-4209",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones para solicitar la cobertura."
     ]
   ],
   "ilegal": [
@@ -4483,6 +4507,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-170",
       "Artículo 170. Responsabilidad de los interventores y or"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-28",
+      "Artículo 28. Avocación."
     ]
   ],
   "ilimitada": [
@@ -5757,6 +5787,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-76",
+      "Artículo 76. Criterios para la graduación de las sancio"
     ]
   ],
   "ilustrisima": [
@@ -7775,6 +7811,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-61",
       "Artículo 61. Impugnación de los acuerdos del consejo re"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "ilicitud": [
@@ -8579,6 +8621,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title10",
       "art-172",
       "Artículo 172. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-14",
+      "Artículo 14. Sanciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-64",
+      "Artículo 64. Efectos y posibilidad de suspensión de las"
     ]
   ],
   "ilustrada": [
@@ -9241,6 +9301,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-12",
       "Artículo 12. Responsabilidades de los titulares de docu"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "ilmo": [
@@ -9703,6 +9769,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
     ]
   ],
   "ilevadas": [

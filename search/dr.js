@@ -1867,6 +1867,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias de los Municipios."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "dragados": [
@@ -3407,6 +3413,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-32",
       "Artículo 32. Salud."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-14",
+      "Artículo 14. Comité Asesor de la Actividad Física y el "
     ]
   ],
   "drogodependientes": [
@@ -4197,6 +4209,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title2",
       "art-12",
       "Artículo 12. El derecho a la promoción de la salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "dragonera": [

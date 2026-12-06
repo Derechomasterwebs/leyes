@@ -8859,6 +8859,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-6",
       "Artículo 6. Paridad en las profesiones de la actividad "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "equivalentes": [
@@ -16593,6 +16599,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal en régimen admi"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-37",
+      "Artículo 37. Gratificaciones por servicios extraordinar"
     ]
   ],
   "equiparable": [
@@ -18057,6 +18075,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-12",
       "Artículo 12. El Plan de Ciencia, Tecnología e Innovació"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-14",
+      "Artículo 14. Transferencias o aportaciones a determinad"
     ]
   ],
   "equitativos": [
@@ -18943,6 +18967,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-31",
       "Artículo 31. De los usos comunes compatibles."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-4",
+      "Artículo 4. Causas de inelegibilidad."
     ]
   ],
   "equipare": [
@@ -21047,6 +21077,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-81",
       "Artículo 81. Cuotas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "equilibrios": [
@@ -21235,6 +21271,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-64",
+      "Artículo 64. De las repoblaciones cinegéticas."
     ]
   ],
   "equivalga": [
@@ -21517,6 +21559,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-38",
+      "Artículo 38. Patrimonio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-136",
+      "Artículo 136. Derechos de las personas menores resident"
     ]
   ],
   "equivalen": [
@@ -22365,6 +22419,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios generales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "equidos": [
@@ -23865,6 +23925,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-142",
       "Artículo 142. Promoción de los conocimientos tradiciona"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-29",
+      "Artículo 29. Asunción de responsabilidades."
     ]
   ],
   "equitacion": [
@@ -24133,6 +24199,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title13",
       "art-125",
       "Artículo 125. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "equinos": [
@@ -25089,6 +25161,14 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-110",
       "Artículo 110. Especialidades de las cooperativas de ens"
+    ]
+  ],
+  "equacat": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -111,6 +111,24 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-11",
+      "Artículo 11. Los planes de desarrollo local (PDL)."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
     ]
   ],
   "pde": [
@@ -127,6 +145,34 @@ window.BOE_SEARCH_SHARDS["pd"] = {
       "title3",
       "art-60",
       "Artículo 60. Concepto y ámbito de aplicación."
+    ]
+  ],
+  "pdt": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-8",
+      "Artículo 8. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ]
+  ],
+  "pdia": [
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-15",
+      "Artículo 15. Realización de cribados."
     ]
   ]
 };

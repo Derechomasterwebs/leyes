@@ -4459,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title6",
       "art-224",
       "Artículo 224. Operaciones de restauración de la ordenac"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-141",
+      "Artículo 141. Principios generales sobre la adopción na"
     ]
   ],
   "oiran": [
@@ -4815,6 +4821,12 @@ window.BOE_SEARCH_SHARDS["oi"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-162",
+      "Artículo 162. Principios que rigen en la ejecución de l"
     ]
   ],
   "oiv": [

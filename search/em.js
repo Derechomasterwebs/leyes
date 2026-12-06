@@ -24461,6 +24461,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-31",
       "Artículo 31. Sector empresarial."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-20",
+      "Artículo 20. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-75",
+      "Artículo 75. Retorno y permanencia del talento en zonas"
     ]
   ],
   "emprendedoras": [
@@ -25039,6 +25051,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-38",
       "Artículo 38. Ciencia, tecnología e innovación con y par"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-12",
+      "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-25",
+      "Artículo 25. Diversificación de la actividad económica "
     ]
   ],
   "emprendimiento": [
@@ -28543,6 +28579,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-22",
       "Artículo 22. Función consultiva."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title9",
+      "art-43",
+      "Artículo 43. Tratamiento igualitario de la información "
     ]
   ],
   "empleen": [
@@ -32633,6 +32675,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "emplean": [
@@ -42213,6 +42261,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-77",
       "Artículo 77. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
     ]
   ],
   "empate": [
@@ -50747,6 +50807,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-12",
       "Artículo 12. Formación en el ámbito de la economía soci"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-76",
+      "Artículo 76. Emprendimiento."
     ]
   ],
   "embalaje": [
@@ -54425,6 +54497,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-57",
       "Artículo 57. Naturaleza y efectos de las licencias fede"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-70",
+      "Artículo 70. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
     ]
   ],
   "embargables": [
@@ -59345,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title14",
       "art-151",
       "Artículo 151. Potestad sancionadora."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-77",
+      "Artículo 77. Lengua de las disposiciones y comunicacion"
     ]
   ],
   "empleadora": [
@@ -61439,6 +61529,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-55",
       "Artículo 55. Reglas de funcionamiento del consejo ejecu"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
     ]
   ],
   "eminentemente": [
@@ -61651,6 +61753,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Niveles de las actividades."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "emprestitos": [
@@ -63023,6 +63131,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-84",
       "Artículo 84. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-120",
+      "Artículo 120. Recursos."
     ]
   ],
   "emitiendose": [
@@ -64061,6 +64175,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
     ]
   ],
   "embajadas": [
@@ -67181,6 +67301,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos para obtener la ayuda."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-93",
+      "Artículo 93. Gestión en el consumo del agua."
     ]
   ],
   "empadronados": [
@@ -67487,6 +67613,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-133",
       "Artículo 133. Publicidad y memoria anual."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-77",
+      "Artículo 77. Lengua de las disposiciones y comunicacion"
     ]
   ],
   "emitiera": [
@@ -67923,6 +68055,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-28",
       "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-16",
+      "Artículo 16. Apoyo a la innovación de las entidades de "
     ]
   ],
   "emblematicos": [
@@ -68227,6 +68365,36 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-43",
       "Artículo 43. Diseño universal de aprendizajes."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-63",
+      "Artículo 63. Carácter prioritario y finalidades."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-116",
+      "Artículo 116. Seguimiento del acogimiento."
     ]
   ],
   "emblemas": [
@@ -69141,6 +69309,24 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-84",
       "Artículo 84. Puestos de trabajo con funciones específic"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Clases."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-9",
+      "Artículo 9. Miembros eméritos."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-16",
+      "Artículo 16. Composición."
     ]
   ],
   "embalses": [
@@ -71377,6 +71563,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-55",
       "Artículo 55. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-9",
+      "Artículo 9. Miembros eméritos."
     ]
   ],
   "embarazada": [
@@ -71989,6 +72181,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-55",
       "Artículo 55. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "embotelladas": [
@@ -74577,6 +74775,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10234",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
     ]
   ],
   "empoderamiento": [
@@ -75377,6 +75581,54 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-34",
       "Artículo 34. Corresponsabilidad, empoderamiento y parti"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios inspiradores del desarrollo rura"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-25",
+      "Artículo 25. En relación con el género y el respeto a d"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-34",
+      "Artículo 34. Fomento del asociacionismo de las mujeres "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-56",
+      "Artículo 56. Comunidades de vivienda colaborativa."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
     ]
   ],
   "empadronadas": [
@@ -76899,6 +77151,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-16",
       "Artículo 16. Institucionalización de fiestas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-47",
+      "Artículo 47. Estrategia del Retorno y Conexión con el T"
     ]
   ],
   "ema": [
@@ -77431,6 +77689,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-10",
       "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "emocionalmente": [
@@ -77505,6 +77769,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-23",
       "Artículo 23. Consentimiento."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
     ]
   ],
   "empatica": [
@@ -77525,6 +77795,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-7",
       "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-8",
+      "Artículo 8. Entornos amigables y forma de comunicación."
     ]
   ],
   "emprendido": [
@@ -78119,6 +78395,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-22",
       "Artículo 22. Personas transexuales. Medidas en el ámbit"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title6",
+      "art-42",
+      "Artículo 42. Licencia de caza."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal y territorial de aplicación"
     ]
   ],
   "empeorado": [
@@ -78171,6 +78459,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-50",
       "Artículo 50. Solicitud de la licencia de actividad clas"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "empaquetados": [
@@ -78711,6 +79005,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-18",
       "Artículo 18. Características básicas de las residencias"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Repotenciación."
     ]
   ],
   "emolumentos": [
@@ -79045,6 +79345,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-17",
       "Artículo 17. Mecanismos de defensa de la autonomía fina"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación, reconocimiento y pertenencia al"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-49",
+      "Artículo 49. Participación en otras entidades."
     ]
   ],
   "emitiesen": [
@@ -80603,6 +80915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores generales de las políti"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "embaladas": [
@@ -80731,6 +81049,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-4-8",
       "Artículo 4.1-8 Determinación del precio básico (Pb) de "
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "emshi": [
@@ -81407,6 +81731,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-19",
       "Artículo 19. Régimen aplicable a la transmisión de tier"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito personal y territorial de aplicación"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
     ]
   ],
   "emprenderse": [
@@ -81481,6 +81829,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "embalen": [
@@ -82033,6 +82387,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-106",
       "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-9",
+      "Artículo 9. Alcance de la función fiscalizadora."
     ]
   ],
   "emolumento": [
@@ -82309,6 +82669,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-35",
+      "Artículo 35. Medidas contra la transfobia."
     ]
   ],
   "embar": [
@@ -83227,6 +83599,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-11",
       "Artículo 11. Principios en la enseñanza."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-46",
+      "Artículo 46. Programas de capacitación y sensibilizació"
     ]
   ],
   "emulsionar": [
@@ -84235,6 +84619,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "embarc": [
@@ -85003,6 +85393,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-82",
       "Artículo 82. Competencia."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-9",
+      "Artículo 9. Labores de reflexión y preparación."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
     ]
   ],
   "emprendizaje": [
@@ -85301,6 +85703,44 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "emigrar": [
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "emanase": [
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
+    ]
+  ],
+  "emerg": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "empreses": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-41",
+      "Artículo 41. Garantías de la Generalidad."
     ]
   ]
 };

@@ -14,5 +14,13 @@ window.BOE_SEARCH_SHARDS["85"] = {
       "art-38",
       "Artículo 38. Tarifas para instalaciones de la categoría"
     ]
+  ],
+  "85gni": [
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
+    ]
   ]
 };

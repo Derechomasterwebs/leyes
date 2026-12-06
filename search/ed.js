@@ -14241,6 +14241,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-8",
       "Artículo 8. Comunidades navarras en el exterior."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
     ]
   ],
   "editor": [
@@ -15881,6 +15893,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "edictal": [
@@ -17529,6 +17553,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-31",
       "Artículo 31. Libro del Edificio y Manual del Usuario de"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-28",
+      "Artículo 28. El Centro de Publicaciones."
     ]
   ],
   "editaran": [
@@ -19381,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "educador": [
@@ -19799,6 +19835,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-90",
       "Artículo 90. Composición."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "ede": [
@@ -23705,6 +23753,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-22",
       "Artículo 22. Centros de adiestramiento de animales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "edic": [
@@ -24067,6 +24127,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-44",
       "Artículo 44. Centros municipales de apoyo a la mujer."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "edulcorado": [
@@ -24433,6 +24499,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-159",
       "Artículo 159. Derechos y deberes de las personas acoged"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-124",
+      "Artículo 124. Derechos y deberes de las personas o fami"
     ]
   ],
   "educados": [
@@ -24491,6 +24563,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-207",
       "Artículo 207. Indivisibilidad de parcelas."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title2",
+      "art-8",
+      "Artículo 8. Enseñanzas sostenidas con fondos públicos."
     ]
   ],
   "edafoclimaticos": [
@@ -24659,6 +24737,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "edio": [
@@ -24675,6 +24759,36 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-75",
       "Artículo 75. Mujeres mayores."
+    ]
+  ],
+  "edlp": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ]
+  ],
+  "educada": [
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "educacio": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -5911,6 +5911,30 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-69",
       "Artículo 69. Impulso de servicios digitales a empresas "
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-26",
+      "Artículo 26. Distribución de espacios de propaganda ele"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-122",
+      "Artículo 122. Modificación del acogimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
     ]
   ],
   "bellas": [
@@ -6525,6 +6549,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "beneficas": [
@@ -11995,6 +12025,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-9",
       "Artículo 9. Contribuyentes."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
     ]
   ],
   "beneficencia": [
@@ -12581,6 +12617,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-13",
       "Artículo 13. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
     ]
   ],
   "belico": [
@@ -13393,6 +13435,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-33",
       "Artículo 33. Deporte."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-159",
+      "Artículo 159. Actuaciones."
     ]
   ],
   "benefician": [
@@ -13879,6 +13927,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "beneficiados": [
@@ -14181,6 +14247,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "beneficiadas": [
@@ -16431,6 +16503,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-83",
       "Artículo 83. Criterios de gradación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-63",
+      "Artículo 63. Graduación de sanciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-54",
+      "Artículo 54. Graduación de las sanciones."
     ]
   ],
   "beneficiosas": [
@@ -16721,6 +16805,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-46",
       "Artículo 46. Publicidad de las ofertas promocionales."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho a la autodeterminación de género."
     ]
   ],
   "belleza": [
@@ -16981,6 +17071,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-81",
       "Artículo 81. Definición de monumentos naturales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de los servicios de los ecosistema"
     ]
   ],
   "becario": [
@@ -17365,6 +17461,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-37",
       "Artículo 37. Obligación de reintegro."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "betillas": [
@@ -18875,6 +18983,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-84",
       "Artículo 84. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "beneficiarlos": [
@@ -19201,6 +19321,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "beps": [
@@ -20151,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-121",
       "Artículo 121. Concepto y situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "benzoico": [
@@ -20537,6 +20699,22 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "behobia": [
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-2",
+      "Artículo 2. Vías y tramos sujetos a canon."
+    ]
+  ],
+  "bellvitge": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

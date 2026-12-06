@@ -1539,6 +1539,30 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title5",
       "art-32",
       "Artículo 32. Medidas de impulso y fomento dirigidas al "
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-26",
+      "Artículo 26. Formación en el medio rural."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-91",
+      "Artículo 91. Promoción del autoconsumo renovable y de l"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "pygmaeus": [

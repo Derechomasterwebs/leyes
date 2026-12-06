@@ -345,6 +345,18 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-16",
+      "Artículo 16. Fondo de Contingencia."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-20",
+      "Artículo 20. Compromisos de gasto de ejercicios anterio"
     ]
   ],
   "ppij0": [
@@ -479,6 +491,14 @@ window.BOE_SEARCH_SHARDS["pp"] = {
       "title4",
       "art-78",
       "Artículo 78. El Plan personalizado de intervención soci"
+    ]
+  ],
+  "ppr": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

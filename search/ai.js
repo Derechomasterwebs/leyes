@@ -6337,6 +6337,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-24",
       "Artículo 24. Cadena de valor textil."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-12",
+      "Artículo 12. Aislamiento y cuarentena."
     ]
   ],
   "aireacion": [
@@ -7259,6 +7265,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "aislarse": [
@@ -7331,6 +7343,20 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title12",
       "art-160",
       "Artículo 160. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ]
+  ],
+  "aigua": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -259,6 +259,12 @@ window.BOE_SEARCH_SHARDS["eh"] = {
       "title2",
       "art-20",
       "Artículo 20. Formación y sensibilización en protección "
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
     ]
   ]
 };

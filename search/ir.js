@@ -547,6 +547,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-80",
       "Artículo 80. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-52",
+      "Artículo 52. Infracciones muy graves."
     ]
   ],
   "iran": [
@@ -3521,6 +3527,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "irretroactividad": [
@@ -4197,6 +4209,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-38",
       "Artículo 38. Deberes de las asociaciones u organizacion"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de la integridad."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-34",
+      "Artículo 34. Nombramientos y contrataciones de personal"
     ]
   ],
   "irregularidades": [
@@ -7303,6 +7327,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-39",
       "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "irrelevante": [
@@ -8583,6 +8613,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-39",
+      "Artículo 39. Gestión."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "irrogarian": [
@@ -9807,6 +9849,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-18",
       "Artículo 18. Actuaciones en el ámbito de los servicios "
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title4",
+      "art-11",
+      "Artículo 11. Incentivos fiscales de las donaciones y de"
     ]
   ],
   "irrogase": [
@@ -10015,6 +10063,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho a la protección de la salud y a la"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "irrecuperable": [
@@ -10721,6 +10775,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "irremediablemente": [
@@ -10791,6 +10851,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-54",
       "Artículo 54. Ámbitos de la programación general de la e"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "irredimible": [
@@ -11231,6 +11297,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-12",
+      "Artículo 12. Medidas en materia de educación."
     ]
   ],
   "irrepartibles": [
@@ -11315,6 +11387,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-7",
       "Artículo 7. Centro Nacional de Referencia de bienestar "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "irradiation": [
@@ -11511,6 +11589,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "irc": [
@@ -11549,6 +11633,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-2",
       "Artículo 2. Circunscripciones Electorales."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-14",
+      "Artículo 14. Distribución."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "irixo": [
@@ -11619,6 +11715,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-3",
       "Artículo 3. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2022-6906",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos de los entes locales."
     ]
   ],
   "irredimibilidad": [
@@ -11705,6 +11807,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
     ]
   ],
   "irrepartibilidad": [
@@ -11937,6 +12045,22 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-20",
       "Artículo 20. Movilidad."
+    ]
+  ],
+  "irrespetuosamente": [
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ]
+  ],
+  "irec": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

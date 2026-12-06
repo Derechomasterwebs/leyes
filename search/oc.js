@@ -10381,6 +10381,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-63",
       "Artículo 63. La accesibilidad en los planes de estudio."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-156",
+      "Artículo 156. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-73",
+      "Artículo 73. Políticas activas de empleo."
     ]
   ],
   "ocupaciones": [
@@ -15223,6 +15241,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-17",
       "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-28",
+      "Artículo 28. El Centro de Publicaciones."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión Regional de Coordinación en Atenc"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-19",
+      "Artículo 19. Comisión Técnica de Atención Temprana."
     ]
   ],
   "ocupe": [
@@ -18369,6 +18405,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16",
       "Artículo 16. Funciones y competencias."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal en régimen admi"
     ]
   ],
   "ocurra": [
@@ -22511,6 +22553,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-14",
       "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
     ]
   ],
   "ocasiono": [
@@ -22653,6 +22701,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-14",
       "Artículo 14. Instrucción."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de las solicitudes."
     ]
   ],
   "ocupa": [
@@ -24277,6 +24331,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-67",
       "Artículo 67. Adscripción provisional del personal funci"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-12",
+      "Artículo 12. Integración del personal laboral procedent"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "oculten": [
@@ -26435,6 +26507,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-84",
       "Artículo 84. Capital social."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-34",
+      "Artículo 34. Límites de gastos electorales."
     ]
   ],
   "occitana": [
@@ -26799,6 +26877,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-54",
       "Artículo 54. Modelo asistencial en el medio rural."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-156",
+      "Artículo 156. Medidas de actuación."
     ]
   ],
   "occitano": [
@@ -27361,6 +27445,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-36",
       "Artículo 36. Arrendamiento de inmuebles por la Administ"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-35",
+      "Artículo 35. Requisitos para la determinación o modific"
     ]
   ],
   "ocde": [
@@ -28479,6 +28569,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-129",
       "Artículo 129. Régimen de adjudicación o cesión de uso."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-39",
+      "Artículo 39. La Comisión de la Memoria."
     ]
   ],
   "ocasionalmente": [
@@ -28907,6 +29003,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title2",
+      "art-11",
+      "Artículo 11. Comisión Intersectorial de la actividad fí"
     ]
   ],
   "octiesdecies": [
@@ -29753,6 +29855,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "ocasionan": [
@@ -32541,6 +32649,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero-modificacion-del-decreto-ley-11-2020-de-10-",
       "Artículo primero. Modificación del Decreto ley 11/2020,"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito temporal."
     ]
   ],
   "ocultando": [
@@ -32941,6 +33061,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-95-bis",
       "Artículo 95 bis. Informes de control financiero de subv"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "ocurrira": [
@@ -34699,6 +34825,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-36",
+      "Artículo 36. Difusión e interpretación de los lugares d"
     ]
   ],
   "octanaje": [
@@ -35303,6 +35441,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la igualdad de trato, de oportuni"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "ocasionara": [
@@ -36691,6 +36841,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-55",
       "Artículo 55. Jornada hábil de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "oceanografica": [
@@ -37075,6 +37231,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-51",
       "Artículo 51. Funciones de la Mesa de Contratación."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-39",
+      "Artículo 39. La Comisión de la Memoria."
     ]
   ],
   "ocupandose": [
@@ -38959,6 +39121,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "ocasionase": [
@@ -39363,6 +39531,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "ocupables": [
@@ -39691,6 +39865,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-80",
       "Artículo 80. Permisos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "ocupable": [

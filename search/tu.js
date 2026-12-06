@@ -7405,6 +7405,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Coeducación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
     ]
   ],
   "tutora": [
@@ -7995,6 +8001,36 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-54",
       "Artículo 54. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-70",
+      "Artículo 70. Medidas de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-89",
+      "Artículo 89. Inicio del procedimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-112",
+      "Artículo 112. De la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-129",
+      "Artículo 129. Selección de persona o familia acogedora."
     ]
   ],
   "tutor": [
@@ -16625,6 +16661,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-107",
       "Artículo 107. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
     ]
   ],
   "tudela": [
@@ -16651,6 +16693,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-14",
+      "Artículo 14. Distribución."
     ]
   ],
   "tutelados": [
@@ -17199,6 +17247,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-39",
       "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-33",
+      "Artículo 33. Apoyo y protección en situación de especia"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "turistico": [
@@ -20755,6 +20821,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-16",
       "Artículo 16. Bienes y recursos integrantes."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-112",
+      "Artículo 112. De la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-125",
+      "Artículo 125. Captación y apoyo a familias acogedoras."
     ]
   ],
   "tuteladas": [
@@ -21177,6 +21255,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title9",
       "art-121",
       "Artículo 121. Registro de Protección a la Infancia de C"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-159",
+      "Artículo 159. Actuaciones."
     ]
   ],
   "tutelando": [
@@ -21221,6 +21305,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-13",
       "Artículo 13. El Ejército de Tierra, la Armada y el Ejér"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "turistica": [
@@ -22907,6 +22997,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas en el ámbito de la educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "turbinado": [
@@ -23289,6 +23385,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-58",
       "Artículo 58. T7: Tasa por ocupación de superficie."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
     ]
   ],
   "turba": [
@@ -24631,6 +24733,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes educativos."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-26",
+      "Artículo 26. Actuaciones de los centros educativos."
     ]
   ],
   "tutoras": [
@@ -25197,6 +25305,102 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title11",
       "art-145",
       "Artículo 145. Relaciones con la Jurisdicción civil y pe"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y divulgación de los derechos de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-11",
+      "Artículo 11. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-52",
+      "Artículo 52. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-91",
+      "Artículo 91. Audiencia."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-94",
+      "Artículo 94. Resolución finalizadora."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-96",
+      "Artículo 96. Notificación y decisiones de protección du"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-108",
+      "Artículo 108. Cese de la guarda."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-140",
+      "Artículo 140. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-154",
+      "Artículo 154. Delegación de guarda con fines de adopció"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-157",
+      "Artículo 157. Delegación de guarda para estancias, sali"
     ]
   ],
   "turbinacion": [
@@ -25703,6 +25907,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-38",
       "Artículo 38. Ejercicio de las funciones de inspección s"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-16",
+      "Artículo 16. Deportistas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-72",
+      "Artículo 72. Investigación en materia de actividad físi"
     ]
   ],
   "turones": [
@@ -26903,6 +27119,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-49",
       "Artículo 49. Declaración de la situación de desamparo y"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-147",
+      "Artículo 147. Propuesta de adopción nacional."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-150",
+      "Artículo 150. Selección de familias adoptantes y prepar"
     ]
   ],
   "turnada": [
@@ -27131,6 +27371,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-93",
+      "Artículo 93. Gestión en el consumo del agua."
     ]
   ],
   "turia": [
@@ -27579,6 +27825,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-192",
       "Artículo 192. El registro autonómico de medidas de prot"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-112",
+      "Artículo 112. De la tutela ordinaria."
     ]
   ],
   "tubulares": [
@@ -27649,6 +27901,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "tutoriales": [
@@ -28009,6 +28273,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-25",
       "Artículo 25. Reconocimiento mutuo."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
     ]
   ],
   "tunelillos": [
@@ -28863,6 +29133,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title12",
       "art-161",
       "Artículo 161. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "tumultuosas": [
@@ -28871,6 +29147,14 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title14",
       "art-195",
       "Artículo 195. Infracciones muy graves."
+    ]
+  ],
+  "tupido": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ]
 };

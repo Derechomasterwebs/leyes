@@ -243,6 +243,12 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title4",
       "art-16",
       "Artículo 16. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "ifi": [
@@ -325,6 +331,22 @@ window.BOE_SEARCH_SHARDS["if"] = {
       "title3",
       "art-32",
       "Artículo 32. Coordinación con los instrumentos de orden"
+    ]
+  ],
+  "ifae": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "ifem": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

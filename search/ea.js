@@ -342,5 +342,21 @@ window.BOE_SEARCH_SHARDS["ea"] = {
       "art-21",
       "Artículo 21. Procedimiento de tramitación del régimen d"
     ]
+  ],
+  "ear": [
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-14",
+      "Artículo 14. Formación del personal de las Administraci"
+    ]
+  ],
+  "eadop": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

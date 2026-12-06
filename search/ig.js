@@ -4205,6 +4205,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-58",
       "Artículo 58. Cuantía de la prestación."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades excluidas."
     ]
   ],
   "igualitario": [
@@ -4495,6 +4501,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title5",
       "art-29",
       "Artículo 29. Medios de comunicación social, publicidad "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-16",
+      "Artículo 16. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-49",
+      "Artículo 49. Tratamiento igualitario de la información "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo a las entidades locales."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title9",
+      "art-43",
+      "Artículo 43. Tratamiento igualitario de la información "
     ]
   ],
   "iglesia": [
@@ -5163,6 +5205,42 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-5",
       "Artículo 5. Bienes integrantes del patrimonio documenta"
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de víctima y derecho al reconoc"
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title3",
+      "art-7",
+      "Artículo 7. Creación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title4",
+      "art-13",
+      "Artículo 13. Inicio del procedimiento."
     ]
   ],
   "ignorancia": [
@@ -5327,6 +5405,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-151",
       "Artículo 151. Circunstancias atenuantes."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-60",
+      "Artículo 60. Responsabilidades de las infracciones."
     ]
   ],
   "igualitaria": [
@@ -5797,6 +5881,36 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-7",
       "Artículo 7. Fomento de los canales cortos de comerciali"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "igc": [
@@ -6657,6 +6771,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title12",
       "art-183",
       "Artículo 183. Notificaciones y comunicaciones electróni"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-72",
+      "Artículo 72. Simplificación de procedimientos administr"
     ]
   ],
   "ignorarse": [
@@ -6793,6 +6913,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-60",
       "Artículo 60. Personal de alta dirección."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos de las políticas de "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-12",
+      "Artículo 12. Contratación administrativa y subvenciones"
     ]
   ],
   "igualen": [
@@ -8635,6 +8767,14 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-10",
       "Artículo 10. Regulación aplicable a los concursos de tr"
+    ]
+  ],
+  "igtp": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

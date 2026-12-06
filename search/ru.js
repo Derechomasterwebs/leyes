@@ -823,6 +823,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-71",
       "Artículo 71. Clasificación de «Los Caminos a Santiago»."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-95",
+      "Artículo 95. Censo de Instalaciones Deportivas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-37",
+      "Artículo 37. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-40",
+      "Artículo 40. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "rural": [
@@ -2591,6 +2615,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-8",
       "Artículo 8. Disposición común: principio de la «cadena "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-37",
+      "Artículo 37. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "ruct": [
@@ -3935,6 +3971,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 9/2022, de 20 de jul"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-42",
+      "Artículo 42. Medidas en materia de educación."
     ]
   ],
   "rurales": [
@@ -7171,6 +7213,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Marco legal específico de la Protección Tem"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-127",
+      "Artículo 127. Actualización de la valoración."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-130",
+      "Artículo 130. Modificación de la medida de acogimiento "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-132",
+      "Artículo 132. Cese de la medida de acogimiento familiar"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
     ]
   ],
   "ruinosas": [
@@ -11865,6 +11949,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-52",
       "Artículo 52. Venta directa."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-24",
+      "Artículo 24. Otras infraestructuras del medio rural."
     ]
   ],
   "ruinas": [
@@ -13099,6 +13189,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-56",
       "Artículo 56. Registro Central de información sobre la v"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la vida y a la integridad física"
     ]
   ],
   "ruinosa": [
@@ -13681,6 +13777,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-61",
       "Artículo 61. Deducción por la realización de actividade"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-15",
+      "Artículo 15. Realización de cribados."
     ]
   ],
   "rumbo": [
@@ -14053,6 +14155,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "rutina": [
@@ -14361,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-18",
       "Artículo 18. Condiciones y requisitos generales de segu"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
     ]
   ],
   "rutinaria": [
@@ -15049,6 +15169,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-54",
       "Artículo 54. T3: Tasa a las mercancías."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
     ]
   ],
   "ruidosas": [

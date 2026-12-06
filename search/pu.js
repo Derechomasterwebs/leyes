@@ -21305,6 +21305,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación del patrimonio cinegético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-63",
+      "Artículo 63. Requisitos para el establecimiento de gran"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-64",
+      "Artículo 64. De las repoblaciones cinegéticas."
     ]
   ],
   "puro": [
@@ -21703,6 +21733,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-14",
       "Artículo 14. Expropiaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "publicitarias": [
@@ -22431,6 +22467,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-8",
+      "Artículo 8. Publicidad y patrocinio."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "publicara": [
@@ -29549,6 +29633,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-81",
       "Artículo 81. Sanciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-45",
+      "Artículo 45. Acuerdos y sensibilización sobre la inform"
     ]
   ],
   "pura": [
@@ -30049,6 +30151,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-64",
       "Artículo 64. Vinculación."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "puntual": [
@@ -36407,6 +36521,54 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades de la economía social y solidaria"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-31",
+      "Artículo 31. Diagnóstico, planificación y programación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-67",
+      "Artículo 67. La prevención comunitaria."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas para mejorar el saldo migratorio."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-47",
+      "Artículo 47. Estrategia del Retorno y Conexión con el T"
     ]
   ],
   "pueblo": [
@@ -43089,6 +43251,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "puros": [
@@ -43265,6 +43445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2022-4209",
+      "title1",
+      "art-6",
+      "Artículo 6. Riesgos cubiertos."
     ]
   ],
   "puritos": [
@@ -45361,6 +45547,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-159",
       "Artículo 159. Recurso extraordinario de revisión."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios de actuación de la Comisión de "
     ]
   ],
   "pudiesen": [
@@ -47851,6 +48043,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-47",
       "Artículo 47. Difusión y divulgación de los resultados d"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-73",
+      "Artículo 73. Instrumentos de cooperación para el impuls"
     ]
   ],
   "pudo": [
@@ -49047,6 +49245,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-79",
       "Artículo 79. Movilidad vertical."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-115",
+      "Artículo 115. Sanciones."
     ]
   ],
   "publicitadas": [
@@ -50513,6 +50717,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y prioridades con otras acti"
     ]
   ],
   "publicandolas": [
@@ -51963,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
     ]
   ],
   "pulverulentos": [
@@ -52113,6 +52335,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-64",
       "Artículo 64. Concurso de provisión de los puestos de tr"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "pusiese": [
@@ -53757,6 +53985,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title5",
+      "art-27",
+      "Artículo 27. Personas trans menores de edad."
     ]
   ],
   "purines": [
@@ -54329,6 +54575,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-102",
       "Artículo 102. Constancia y publicidad de las sanciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
     ]
   ],
   "pusieron": [
@@ -55543,6 +55795,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-35",
       "Artículo 35. Beneficiarios."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-36",
+      "Artículo 36. Funciones públicas."
     ]
   ],
   "puntuado": [
@@ -56171,6 +56429,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de los servicios de los ecosistema"
     ]
   ],
   "publicitacion": [
@@ -56535,6 +56799,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-43",
       "Artículo 43. Planes cinegéticos de los cotos de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title5",
+      "art-36",
+      "Artículo 36. Planes técnicos de ordenación cinegética."
     ]
   ],
   "pub": [
@@ -56749,6 +57025,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-5",
       "Artículo 5. La declaración de víctima."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title2",
+      "art-4",
+      "Artículo 4. Declaración de víctima y derecho al reconoc"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-8",
+      "Artículo 8. Inversiones financiables."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "puz": [
@@ -56891,6 +57185,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-13",
       "Artículo 13. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title3",
+      "art-12",
+      "Artículo 12. Principios de actuación de la Comisión de "
     ]
   ],
   "punicion": [
@@ -56907,6 +57213,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21",
       "Artículo 21. Registro de regadíos de Aragón."
+    ]
+  ],
+  "punitivos": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
+    ]
+  ],
+  "publics": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "pujol": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

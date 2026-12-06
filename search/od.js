@@ -963,6 +963,42 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title8",
       "art-101",
       "Artículo 101. Información, difusión y estudios."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-51",
+      "Artículo 51. Formación de los cuerpos de Policía Local "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-56",
+      "Artículo 56. Protección integral, real y efectiva."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-58",
+      "Artículo 58. Ejercicio de la acción popular por la Junt"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-44",
+      "Artículo 44. Protocolo de atención policial."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-45",
+      "Artículo 45. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-47",
+      "Artículo 47. Asistencia a las víctimas."
     ]
   ],
   "odontologo": [

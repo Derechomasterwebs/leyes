@@ -859,6 +859,18 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-9",
+      "Artículo 9. Hibridación de instalaciones renovables."
     ]
   ],
   "eolicas": [
@@ -1485,6 +1497,20 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title3",
       "art-51",
       "Artículo 51. Tasa por la gestión técnico-facultativa de"
+    ]
+  ],
+  "eoep": [
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-12",
+      "Artículo 12. Recursos de intervención en atención tempr"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-13",
+      "Artículo 13. Equipos de Orientación Educativa y Psicope"
     ]
   ]
 };

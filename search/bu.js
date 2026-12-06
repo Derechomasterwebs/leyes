@@ -10323,6 +10323,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-9",
+      "Artículo 9. Directorio de Bibliotecas de Extremadura."
     ]
   ],
   "bursatiles": [
@@ -11561,6 +11567,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-73",
+      "Artículo 73. Actividades deportivas populares."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho al medio ambiente y la sostenibili"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-94",
+      "Artículo 94. Promoción industrial."
     ]
   ],
   "buscaran": [
@@ -12107,6 +12149,30 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de explotación de la actividad."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-15",
+      "Artículo 15. Apoyo a la internacionalización de entidad"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
     ]
   ],
   "burgos": [
@@ -12669,6 +12735,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-81",
       "Artículo 81. Cuota."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "bucle": [
@@ -12879,6 +12957,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-18",
       "Artículo 18. Principio general."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-19",
+      "Artículo 19. Principio general."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-20",
+      "Artículo 20. Eliminación y reducción de cargas administ"
     ]
   ],
   "bujias": [
@@ -13175,6 +13265,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-150",
+      "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-69",
+      "Artículo 69. Derechos en materia de administración elec"
     ]
   ],
   "buzon": [
@@ -14889,6 +14991,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-14",
       "Artículo 14. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "bulimia": [
@@ -14967,6 +15075,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-55",
       "Artículo 55. Limitaciones y prohibiciones en beneficio "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "butlletin": [

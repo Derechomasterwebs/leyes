@@ -729,6 +729,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-68",
       "Artículo 68. La dirección o gerencia."
+    ],
+    [
+      "BOE-A-2022-756",
+      "title2",
+      "art-8",
+      "Artículo 8. Forma de pago y régimen de fiscalización."
     ]
   ],
   "girar": [
@@ -2003,6 +2009,24 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ],
   "ginecologia": [
@@ -2083,6 +2107,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-27",
       "Artículo 27. Garantía del derecho a la protección de la"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ],
   "ginecologie": [
@@ -2863,6 +2899,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema universitario de Cataluña."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "giran": [
@@ -3331,6 +3373,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-12",
+      "Artículo 12. Administración general."
     ]
   ],
   "giese": [
@@ -4225,6 +4273,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-3",
       "Artículo 3. Tasas."
+    ]
+  ],
+  "gic": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

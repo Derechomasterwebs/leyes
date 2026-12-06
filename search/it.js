@@ -3533,6 +3533,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-29",
       "Artículo 29. Plan de choque de ahorro y gestión energét"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-29",
+      "Artículo 29. Necesidades de las personas LGTBI en el si"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ],
   "itinerante": [
@@ -4673,6 +4685,28 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title2",
       "art-9",
       "Artículo 9. Determinación de los Ingresos Tributarios d"
+    ]
+  ],
+  "iti": [
+    [
+      "BOE-A-2022-12589",
+      "title4",
+      "art-19",
+      "Artículo 19. Apoyo al desarrollo rural desde los Fondos"
+    ]
+  ],
+  "itg": [
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-29",
+      "Artículo 29. Necesidades de las personas LGTBI en el si"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
     ]
   ]
 };

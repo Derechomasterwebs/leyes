@@ -10447,6 +10447,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "facultativo": [
@@ -27899,6 +27905,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-80",
       "Artículo 80. Clasificación y calificación de las infrac"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "factores": [
@@ -33715,6 +33739,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-47",
       "Artículo 47. Concepto de desamparo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "facultativa": [
@@ -35219,6 +35249,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-62",
       "Artículo 62. Ordenación, organización, calificación y a"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-51",
+      "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "fabricacion": [
@@ -37975,6 +38017,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-88",
       "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
     ]
   ],
   "falsos": [
@@ -40895,6 +40943,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Promoción y divulgación de los derechos de "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y divulgación de los derechos de"
     ]
   ],
   "facilmente": [
@@ -46311,6 +46365,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-29",
       "Artículo 29. Gestión de otras poblaciones urbanas de an"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "fabricas": [
@@ -48631,6 +48703,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-105",
       "Artículo 105. Participación previa de empresas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "falsee": [
@@ -52061,6 +52145,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-34",
       "Artículo 34. Derechos de acceso y uso de la información"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-43",
+      "Artículo 43. Derechos de las personas solicitantes."
     ]
   ],
   "facilitadas": [
@@ -57909,6 +57999,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-22",
       "Artículo 22. Publicidad de las oficinas de farmacia, de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-34",
+      "Artículo 34. Requisitos comunes de los establecimientos"
     ]
   ],
   "facial": [
@@ -62479,6 +62581,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "factico": [
@@ -63591,6 +63699,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-86",
       "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "falsas": [
@@ -65499,6 +65613,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title10",
       "art-135",
       "Artículo 135. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "faltaran": [
@@ -67501,6 +67621,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-97",
       "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
     ]
   ],
   "facultativos": [
@@ -69345,6 +69471,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos generales de las entidades desti"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-27",
+      "Artículo 27. Revocación de autorizaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-42",
+      "Artículo 42. Extinción y revocación de la autorización "
     ]
   ],
   "facultara": [
@@ -69977,6 +70115,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-21",
       "Artículo 21. Aprobación del proyecto."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title3",
+      "art-16",
+      "Artículo 16. Del Patrimonio Documental de la Comunidad "
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-57",
+      "Artículo 57. Exigencia de reparación de daños y perjuic"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas titulares."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title4",
+      "art-30",
+      "Artículo 30. Promoción de proyectos de investigación e "
     ]
   ],
   "facilitan": [
@@ -70405,6 +70567,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros públicos de"
     ]
   ],
   "favorecen": [
@@ -71899,6 +72079,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-15",
       "Artículo 15. Actuaciones del Sistema Sanitario Público "
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-82",
+      "Artículo 82. Control y listas de sustancias, elementos "
     ]
   ],
   "falseen": [
@@ -72045,6 +72231,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-101",
       "Artículo 101. Deber de tutelar la salud pública y de co"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de colaboración."
     ]
   ],
   "falsea": [
@@ -72253,6 +72445,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-15",
       "Artículo 15. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
     ]
   ],
   "facilitarlo": [
@@ -72629,6 +72827,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-43",
       "Artículo 43. Derecho de acceso de los usuarios a su His"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
     ]
   ],
   "fair": [
@@ -73697,6 +73907,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Titularidad del derecho."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
     ]
   ],
   "fallecido": [
@@ -79797,6 +80013,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-40",
       "Artículo 40. Funciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "farmacopea": [
@@ -80611,6 +80833,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-10",
       "Artículo 10. Objetivos y prioridades."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "fabrique": [
@@ -83399,6 +83627,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Medidas encaminadas a garantizar la autono"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-163",
+      "Artículo 163. Actuaciones de apoyo postmedida y de segu"
     ]
   ],
   "fao": [
@@ -83747,6 +83981,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "facilitadores": [
@@ -84351,6 +84591,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-54",
+      "Artículo 54. Atención farmacéutica."
     ]
   ],
   "favorecedora": [
@@ -85085,6 +85331,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos generales."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-68",
+      "Artículo 68. Titulaciones deportivas y derecho a la seg"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-5",
+      "Artículo 5. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "facilitarle": [
@@ -85599,6 +85869,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title9",
       "art-142",
       "Artículo 142. Faltas disciplinarias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
     ]
   ],
   "faltara": [
@@ -87879,6 +88155,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-104",
       "Artículo 104. Criterios específicos."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-21",
+      "Artículo 21. La planificación de la actividad de los ju"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-47",
+      "Artículo 47. Estrategia del Retorno y Conexión con el T"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "facultando": [
@@ -88039,6 +88333,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-71",
       "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "fallecieran": [
@@ -88309,6 +88609,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-17",
       "Artículo 17. Instrumentos."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
     ]
   ],
   "farmacologica": [
@@ -88811,6 +89117,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-15",
       "Artículo 15. Otras disposiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-151",
+      "Artículo 151. Actuaciones posteriores a la adopción."
     ]
   ],
   "falsificada": [
@@ -89037,6 +89349,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-72",
       "Artículo 72. Sanciones por infracciones simples."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "fallecieron": [
@@ -89063,6 +89381,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "falleciera": [
@@ -89913,6 +90237,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-31",
       "Artículo 31. Plan de Deporte en Edad Escolar."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
     ]
   ],
   "faciales": [
@@ -89945,6 +90275,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-10",
       "Artículo 10. Tipos tributarios, cuotas fijas, devengo, "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "face": [
@@ -91911,6 +92259,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-62",
+      "Artículo 62. Medidas de bioseguridad durante la ejecuci"
     ]
   ],
   "favorecieren": [
@@ -93319,6 +93673,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-104",
       "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "fabeo": [
@@ -93525,6 +93885,14 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "fascismo": [
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
     ]
   ]
 };

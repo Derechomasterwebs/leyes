@@ -4335,6 +4335,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-101",
       "Artículo 101. Tutela de las competencias públicas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-37",
+      "Artículo 37. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-28",
+      "Artículo 28. Avocación."
     ]
   ],
   "avocado": [
@@ -4591,6 +4603,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-6",
       "Artículo 6. Gobierno de Aragón."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-37",
+      "Artículo 37. Facultades de control sobre las federacion"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-28",
+      "Artículo 28. Avocación."
     ]
   ],
   "avalada": [
@@ -6047,6 +6071,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-18",
       "Artículo 18. Limites en la concesión de avales."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-21",
+      "Artículo 21. Requisitos de las candidaturas y personas "
     ]
   ],
   "avanzadas": [
@@ -12403,6 +12433,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-35",
       "Artículo 35. Necesidad del procedimiento e iniciación."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avenidas": [
@@ -14421,6 +14457,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-16",
+      "Artículo 16. Derechos y obligaciones de los usuarios de"
     ]
   ],
   "avenencia": [
@@ -14989,6 +15031,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-84",
       "Artículo 84. Actuaciones inspectoras."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
     ]
   ],
   "averiguar": [
@@ -17747,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title13",
       "art-77",
       "Artículo 77. Ámbito objetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "averien": [
@@ -19221,6 +19281,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-33",
       "Artículo 33. Convivencia, coeducación e interculturalid"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-57",
+      "Artículo 57. Acceso a la escuela infantil de 0 a 3 años"
     ]
   ],
   "avituallarse": [
@@ -20759,6 +20825,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-19",
       "Artículo 19. Suministro directo de pequeñas cantidades "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "avant": [
@@ -21067,6 +21139,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title11",
       "art-108",
       "Artículo 108. Actividades deportivas de riesgo en el me"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "avalan": [
@@ -21203,6 +21281,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-41",
       "Artículo 41. Innovación."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "avisador": [
@@ -21699,6 +21783,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title2",
+      "art-8",
+      "Artículo 8. Prohibición de las terapias y pseudoterapia"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "avestruces": [
@@ -21775,6 +21883,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-40",
       "Artículo 40. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "averiar": [
@@ -22021,6 +22135,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
     ]
   ],
   "avalador": [
@@ -22325,6 +22445,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "avellanos": [
@@ -22355,6 +22487,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-7",
       "Artículo 7. Avocación."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-28",
+      "Artículo 28. Avocación."
     ]
   ],
   "avispas": [
@@ -22371,6 +22509,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-96",
       "Artículo 96. Financiación y apoyo para el trabajo autón"
+    ]
+  ],
+  "avistamientos": [
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
+    ]
+  ],
+  "avan": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "avehic": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
     ]
   ]
 };

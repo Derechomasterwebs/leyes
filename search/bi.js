@@ -8713,6 +8713,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-37",
       "Artículo 37. Normas generales."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
     ]
   ],
   "billetes": [
@@ -13433,6 +13445,108 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-36",
       "Artículo 36. De los profesionales de las bibliotecas in"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-85",
+      "Artículo 85. Apoyo al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-5",
+      "Artículo 5. El Sistema Bibliotecario de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-6",
+      "Artículo 6. Órgano directivo."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-8",
+      "Artículo 8. Mapa de Bibliotecas Públicas de Extremadura"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-9",
+      "Artículo 9. Directorio de Bibliotecas de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-10",
+      "Artículo 10. Del personal."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-11",
+      "Artículo 11. De la financiación."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-14",
+      "Artículo 14. Las bibliotecas de los centros universitar"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title4",
+      "art-26",
+      "Artículo 26. Información de los centros integrados en e"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-37",
+      "Artículo 37. Órganos competentes."
     ]
   ],
   "bibliografico": [
@@ -14733,6 +14847,66 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-29",
       "Artículo 29. Actividades de investigación y divulgación"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-6",
+      "Artículo 6. Órgano directivo."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-8",
+      "Artículo 8. Mapa de Bibliotecas Públicas de Extremadura"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-18",
+      "Artículo 18. Integración en la Red de Bibliotecas de Ex"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-21",
+      "Artículo 21. De los servicios."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de las personas usuarias de las b"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "biometricos": [
@@ -16001,6 +16175,108 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-41",
       "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-26",
+      "Artículo 26. Tipologías de Establecimientos de Juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-28",
+      "Artículo 28. Salas de bingo."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-31",
+      "Artículo 31. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-41",
+      "Artículo 41. Entidades titulares de salas de bingo."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-42",
+      "Artículo 42. Empresas fabricantes, distribuidoras, oper"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-10",
+      "Artículo 10. Juegos y apuestas prohibidos."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-12",
+      "Artículo 12. Juego del bingo."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-37",
+      "Artículo 37. Salas de bingo."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-44",
+      "Artículo 44. Requisitos generales de las empresas y tit"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-46",
+      "Artículo 46. Empresas titulares de casinos y salas de b"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "bisuteria": [
@@ -16635,6 +16911,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "bim": [
@@ -18079,6 +18361,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-6",
+      "Artículo 6. Órgano directivo."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-21",
+      "Artículo 21. De los servicios."
     ]
   ],
   "bibliotecarias": [
@@ -18123,6 +18423,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-54",
       "Artículo 54. Creación."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-12",
+      "Artículo 12. Reparto vinculado a bibliotecas municipale"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-17",
+      "Artículo 17. La Red de Bibliotecas de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-24",
+      "Artículo 24. Derechos de las personas usuarias de las b"
     ]
   ],
   "bibliograficas": [
@@ -18329,6 +18647,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-43",
       "Artículo 43. Bienes integrantes del patrimonio bibliogr"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-5",
+      "Artículo 5. El Sistema Bibliotecario de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
     ]
   ],
   "bibliotecarios": [
@@ -18811,6 +19141,72 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-55",
       "Artículo 55. Composición."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-12",
+      "Artículo 12. Reparto vinculado a bibliotecas municipale"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-85",
+      "Artículo 85. Apoyo al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-5",
+      "Artículo 5. El Sistema Bibliotecario de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-8",
+      "Artículo 8. Mapa de Bibliotecas Públicas de Extremadura"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-12",
+      "Artículo 12. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-16",
+      "Artículo 16. Bibliotecas especializadas."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-17",
+      "Artículo 17. La Red de Bibliotecas de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-21",
+      "Artículo 21. De los servicios."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de las personas usuarias de l"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-33",
+      "Artículo 33. Infracciones leves."
     ]
   ],
   "bicentenario": [
@@ -19361,6 +19757,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-20",
       "Artículo 20. Cadena de valor forestal, agroalimentaria "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de las energías renovables en los "
     ]
   ],
   "bioetanol": [
@@ -20503,6 +20905,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-77",
       "Artículo 77. Mujeres lesbianas, bisexuales y trans."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-96",
+      "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "bilateralmente": [
@@ -21153,6 +21585,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-56",
       "Artículo 56. Compostaje doméstico individual y comunita"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-8",
+      "Artículo 8. Inversiones financiables."
     ]
   ],
   "bisfenol": [
@@ -22101,6 +22539,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-60",
       "Artículo 60. Tarifas."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "biomedica": [
@@ -22745,6 +23195,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-15",
       "Artículo 15. Agentes de ejecución del ECTIB."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "bilingue": [
@@ -22933,6 +23389,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-83",
       "Artículo 83. Servicios de carácter básico de interés ge"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-5",
+      "Artículo 5. Igualdad lingüística y redacción bilingüe."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Nulidad en el procedimiento de elaboración "
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-13",
+      "Artículo 13. Orden de inicio."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-24",
+      "Artículo 24. Expediente y memoria."
     ]
   ],
   "bilingues": [
@@ -23465,6 +23957,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-67",
       "Artículo 67. Valoración de la adecuación de la familia "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-29",
+      "Artículo 29. Necesidades de las personas LGTBI en el si"
     ]
   ],
   "biopsicosociales": [
@@ -23633,6 +24131,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-43",
       "Artículo 43. Economía verde y sostenible."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "bicicleta": [
@@ -24007,6 +24517,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-14",
       "Artículo 14. Medidas en materia de urbanismo."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-95",
+      "Artículo 95. Censo de Instalaciones Deportivas."
     ]
   ],
   "bianualmente": [
@@ -24987,6 +25503,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-25",
       "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-62",
+      "Artículo 62. Medidas de bioseguridad durante la ejecuci"
     ]
   ],
   "bifobico": [
@@ -26675,6 +27197,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-41",
       "Artículo 41. La Biblioteca Regional de Madrid."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-21",
+      "Artículo 21. De los servicios."
     ]
   ],
   "bibliometria": [
@@ -26925,6 +27465,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-107",
       "Artículo 107. Colaboración interterritorial."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-12",
+      "Artículo 12. Administración general."
     ]
   ],
   "biologos": [
@@ -28825,6 +29371,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title9",
       "art-75",
       "Artículo 75. Coordinación."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia pública integral de prevención d"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-18",
+      "Artículo 18. Del Consejo de Gobierno de La Rioja."
     ]
   ],
   "bisabuelo": [
@@ -28905,6 +29463,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title5",
+      "art-17",
+      "Artículo 17. Condiciones para el reconocimiento de una "
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "biscarrues": [
@@ -29491,6 +30061,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-32",
       "Artículo 32. Currículo."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "binarias": [
@@ -29547,6 +30123,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-36",
       "Artículo 36. Protocolo de atención a las realidades tra"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "binominal": [
@@ -29683,6 +30271,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas de asistencia en el ámbito de la A"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-56",
+      "Artículo 56. Protección integral, real y efectiva."
     ]
   ],
   "bison": [
@@ -30011,6 +30623,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-24",
       "Artículo 24. Fomento de la investigación, el desarrollo"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "biofisicas": [
@@ -31209,6 +31827,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Art. 3. Concepto de colección."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "bibloteca": [
@@ -31291,6 +31915,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-49",
       "Artículo 49. Promoción de la cultura."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "biografica": [
@@ -31337,6 +31967,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Oficina de Cambio Climático de Galicia."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-16",
+      "Artículo 16. Consejo Técnico de Coordinación y Seguimie"
     ]
   ],
   "biofisico": [
@@ -31729,6 +32365,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-39",
       "Artículo 39. Medidas en el ámbito del deporte."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-54",
+      "Artículo 54. Graduación de las sanciones."
     ]
   ],
   "bipolaridad": [
@@ -31917,6 +32565,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-30",
       "Artículo 30. Estructura de las bibliotecas integrantes "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
     ]
   ],
   "biofertilizantes": [
@@ -31933,6 +32587,44 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Principios de las normas de diseño y calida"
+    ]
+  ],
+  "bilbliotecarios": [
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-12",
+      "Artículo 12. Reparto vinculado a bibliotecas municipale"
+    ]
+  ],
+  "bioenginyeria": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "biom": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
+    ]
+  ],
+  "bioengineering": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

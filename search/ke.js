@@ -64,5 +64,13 @@ window.BOE_SEARCH_SHARDS["ke"] = {
       "art-99",
       "Artículo 99. Tarifas."
     ]
+  ],
+  "kequitox": [
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
+    ]
   ]
 };

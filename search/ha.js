@@ -13229,6 +13229,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-24",
       "Artículo 24. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-12",
+      "Artículo 12. Denuncia y personación ante los órganos ju"
     ]
   ],
   "halle": [
@@ -23839,6 +23851,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-103",
       "Artículo 103. Prescripción."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-39",
+      "Artículo 39. Causas de inhabilitación."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-32",
+      "Artículo 32. Clases de actas."
     ]
   ],
   "haciendose": [
@@ -24705,6 +24729,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-134",
       "Artículo 134. Frutos y rentas."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-109",
+      "Artículo 109. Clases de conflictos y órganos competente"
     ]
   ],
   "habilitadas": [
@@ -27653,6 +27683,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-40",
       "Artículo 40. Zonificación de las aguas a efectos pesque"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "habilitantes": [
@@ -31035,6 +31071,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-11",
       "Artículo 11. Colaboración ciudadana y acción pública"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-4",
+      "Artículo 4. De los documentos de titularidad pública."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-3",
+      "Artículo 3. Destino del patrimonio de las cámaras agrar"
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "habilidades": [
@@ -32485,6 +32539,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title11",
       "art-151",
       "Artículo 151. Obligaciones de las personas profesionale"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "habilita": [
@@ -34081,6 +34153,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
     ]
   ],
   "habil": [
@@ -39545,6 +39623,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "habidas": [
@@ -44641,6 +44725,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-37",
       "Artículo 37. Concentración parcelaria por el sistema de"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-12",
+      "Artículo 12. Daños producidos por las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-8",
+      "Artículo 8. Transferencias de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-9",
+      "Artículo 9. Generación de créditos."
     ]
   ],
   "habitaciones": [
@@ -46831,6 +46933,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Sesión constitutiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
     ]
   ],
   "hallarse": [
@@ -50759,6 +50867,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Atenciones sanitarias específicas."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-75",
+      "Artículo 75. Personal especializado."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-77",
+      "Artículo 77. Auxilio judicial y policial."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-162",
+      "Artículo 162. Principios que rigen en la ejecución de l"
     ]
   ],
   "habersela": [
@@ -53957,6 +54083,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-21",
       "Artículo 21. Campañas de información."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-15",
+      "Artículo 15. Campañas de información."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructuras orgánicas y funcionales."
     ]
   ],
   "hayanse": [
@@ -54225,6 +54363,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title9",
       "art-62",
       "Artículo 62. Vivienda sobreocupada."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "harinas": [
@@ -54883,6 +55027,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-14",
+      "Artículo 14. Sanciones."
     ]
   ],
   "habiendolos": [
@@ -56987,6 +57137,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-73",
       "Artículo 73. Comunicaciones a la persona expedientada q"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "hallase": [
@@ -58183,6 +58345,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-84",
       "Artículo 84. Accesibilidad y planes de retorno."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-71",
+      "Artículo 71. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-87",
+      "Artículo 87. Promoción de la actividad física en el med"
     ]
   ],
   "habilitando": [
@@ -58425,6 +58605,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-100",
       "Artículo 100. Evaluación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
     ]
   ],
   "habilitaran": [
@@ -59303,6 +59489,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-53",
       "Artículo 53. Ayudas de emergencia."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención del juego problemátic"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "habilitaba": [
@@ -61897,6 +62095,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-21",
       "Artículo 21. Colaboración de la entidad pública adscrit"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-42",
+      "Artículo 42. Agenda Urbana de Extremadura."
     ]
   ],
   "hacerla": [
@@ -62607,6 +62811,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-43",
       "Artículo 43. Requisitos generales y específicos de part"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-35",
+      "Artículo 35. Medidas contra la transfobia."
     ]
   ],
   "hablantes": [
@@ -63169,6 +63385,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
     ]
   ],
   "haberlas": [
@@ -64619,6 +64841,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Normas especiales para las cooperativas ti"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-79",
+      "Artículo 79. Proteger el derecho a la vivienda y a la v"
     ]
   ],
   "habilitare": [
@@ -65531,6 +65759,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios rectores del ejercicio profesio"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-9",
+      "Artículo 9. Finalidad de las actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-21",
+      "Artículo 21. La planificación de la actividad de los ju"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-15",
+      "Artículo 15. Las bibliotecas de los centros públicos de"
     ]
   ],
   "hacerle": [
@@ -66201,6 +66453,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-58",
       "Artículo 58. Ingreso de documentos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-12",
+      "Artículo 12. Hallazgo de restos humanos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title6",
+      "art-56",
+      "Artículo 56. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-10",
+      "Artículo 10. Hallazgo casual de restos humanos."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de los restos y pruebas genéticas"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "hablen": [
@@ -66417,6 +66699,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-10",
       "Artículo 10. Fuentes de los criterios de distribución."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-48",
+      "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
     ]
   ],
   "hallaba": [
@@ -68561,6 +68849,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4-sexies",
       "Artículo 4 sexies. Subvenciones gestionadas."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-5",
+      "Artículo 5. Sustitución del régimen de autorización adm"
     ]
   ],
   "haria": [
@@ -68751,6 +69045,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "halar": [
@@ -69761,6 +70061,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "habilitarian": [
@@ -70443,6 +70755,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-35",
+      "Artículo 35. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
     ]
   ],
   "haciendolas": [
@@ -71605,6 +71941,54 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ]
+  ],
+  "hazi": [
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-13",
+      "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-14",
+      "Artículo 14. Gobernanza del enfoque público-privado loc"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title4",
+      "art-18",
+      "Artículo 18. Financiación institucional de las actuacio"
+    ]
+  ],
+  "habiendoles": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
+    ]
+  ],
+  "habilitadores": [
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ]
 };

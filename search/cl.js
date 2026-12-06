@@ -6799,6 +6799,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-235",
       "Artículo 235. Infracciones en materia de urbanización y"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cliente": [
@@ -17457,6 +17463,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-66",
       "Artículo 66. Participación de clubes y agrupaciones en "
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-21",
+      "Artículo 21. Concepto y requisitos para su constitución"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-28",
+      "Artículo 28. Inscripción en el Registro."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "climatica": [
@@ -19791,6 +19821,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperación transfronteriza e interregiona"
     ]
   ],
   "clave": [
@@ -21273,6 +21315,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-103",
       "Artículo 103. Trabajo asalariado y trabajo societario."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-140",
+      "Artículo 140. Procedimiento."
     ]
   ],
   "clasificaciones": [
@@ -24585,6 +24633,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-21",
       "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-19",
+      "Artículo 19. Calidad cinegética."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-20",
+      "Artículo 20. Clasificación de los terrenos."
     ]
   ],
   "claros": [
@@ -25349,6 +25409,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title8",
       "art-100",
       "Artículo 100. Actuaciones socioeducativas dirigidas a l"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-2",
+      "Artículo 2. Publicación en el Catálogo de Procedimiento"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
     ]
   ],
   "claro": [
@@ -27635,6 +27719,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-143",
       "Artículo 143. Cuotas."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "clinicas": [
@@ -33601,6 +33697,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto y clases de empleados públicos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-119",
+      "Artículo 119. Modalidades de Acogimiento."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "clasifiquen": [
@@ -34957,6 +35065,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-134",
       "Artículo 134. Catálogo Riojano de Especies Exóticas Inv"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho al medio ambiente y la sostenibili"
     ]
   ],
   "cloro": [
@@ -35815,6 +35941,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Adscripción a ramas de conocimiento de las"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "clinicoestadistica": [
@@ -36405,6 +36537,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-24",
       "Artículo 24. Estructura del Registro."
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "clinometrico": [
@@ -38175,6 +38313,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-20",
       "Artículo 20. Derechos reproductivos de las personas tra"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "cloracion": [
@@ -38651,6 +38795,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-94",
       "Artículo 94. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "cl2006m": [
@@ -39567,6 +39717,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "clinic": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

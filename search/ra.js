@@ -571,6 +571,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Colaboración con el Centro de Coordinación "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-37",
+      "Artículo 37. Documentación en el ámbito sanitario."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
     ]
   ],
   "razon": [
@@ -6917,6 +6929,36 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-51",
+      "Artículo 51. Perros de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-64",
+      "Artículo 64. De las repoblaciones cinegéticas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "raza": [
@@ -9971,6 +10013,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-14",
       "Artículo 14. Prestaciones sanitarias en materia trans."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
     ]
   ],
   "ratificara": [
@@ -11945,6 +11993,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Universidad."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-38",
+      "Artículo 38. Consejo de la Memoria Histórica y Democrát"
     ]
   ],
   "razonable": [
@@ -13745,6 +13805,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-75",
       "Artículo 75. Árbitros."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-21",
+      "Artículo 21. Procedimiento de inscripción."
     ]
   ],
   "racionalizacion": [
@@ -19747,6 +19813,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-38",
       "Artículo 38. Reconocimiento oficial y exclusividad. Fed"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-14",
+      "Artículo 14. El Subdirector."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "ratificar": [
@@ -24205,6 +24283,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios rectores del ejercicio profesio"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes en la práctica de la act"
     ]
   ],
   "racional": [
@@ -25565,6 +25649,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-27",
       "Artículo 27. Régimen de personal."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros de número."
     ]
   ],
   "ratifican": [
@@ -28629,6 +28719,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-13",
       "Artículo 13. Comunicación."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-21",
+      "Artículo 21. Efectos de la falta de remisión de informa"
     ]
   ],
   "ratio": [
@@ -31091,6 +31187,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-14",
       "Artículo 14. Criterios de funcionamiento del Servicio d"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-46",
+      "Artículo 46. Participación de los entes locales en los "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-49",
+      "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
     ]
   ],
   "racionalizar": [
@@ -34791,6 +34899,30 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-147",
       "Artículo 147. Circunstancias modificativas de la respon"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
     ]
   ],
   "rapido": [
@@ -37543,6 +37675,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-27",
       "Artículo 27. Consumo responsable y sostenible."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-89",
+      "Artículo 89. Contenido."
     ]
   ],
   "radica": [
@@ -37857,6 +37995,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
     ]
   ],
   "radiotelevision": [
@@ -38369,6 +38513,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-23",
       "Artículo 23. Control parlamentario."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-4",
+      "Artículo 4. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de incompatibilidad."
     ]
   ],
   "radicado": [
@@ -41999,6 +42155,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ratificando": [
@@ -42603,6 +42765,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-82",
       "Artículo 82. Entidades públicas."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-24",
+      "Artículo 24. Expediente y memoria."
     ]
   ],
   "ratificarla": [
@@ -42795,6 +42963,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema universitario de Cataluña."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "race": [
@@ -46509,6 +46683,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-123",
       "Artículo 123. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-16",
+      "Artículo 16. Realización de rastreo de contagios y cont"
     ]
   ],
   "ramales": [
@@ -47593,6 +47773,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-7",
       "Artículo 7. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-31",
+      "Artículo 31. Estadísticas y tratamiento de datos."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
     ]
   ],
   "radicar": [
@@ -48117,6 +48309,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "radicalizacion": [
@@ -50873,6 +51071,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-305",
       "Artículo 305 (1)."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
     ]
   ],
   "racionados": [
@@ -53795,6 +54005,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-84",
+      "Artículo 84. Fomento de la cultura."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-85",
+      "Artículo 85. Apoyo al patrimonio cultural."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "ratificandola": [
@@ -55313,6 +55541,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-34",
       "Artículo 34. Información telefónica y telemática a las "
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-20",
+      "Artículo 20. Eliminación y reducción de cargas administ"
     ]
   ],
   "radiofonicas": [
@@ -55339,6 +55573,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-71",
       "Artículo 71."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
     ]
   ],
   "raciones": [
@@ -55639,6 +55879,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-23",
       "Artículo 23. Reserva natural."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
     ]
   ],
   "rareza": [
@@ -63095,6 +63341,22 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-63",
       "Artículo 63. Asamblea General."
+    ]
+  ],
+  "rastreando": [
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-16",
+      "Artículo 16. Realización de rastreo de contagios y cont"
+    ]
+  ],
+  "rail": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

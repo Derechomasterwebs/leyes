@@ -5667,6 +5667,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
     ]
   ],
   "dano": [
@@ -11585,6 +11591,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-30",
       "Artículo 30. Divulgación de la información relativa a l"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
     ]
   ],
   "dada": [
@@ -15795,6 +15807,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-35",
       "Artículo 35. Secretarios técnicos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-2",
+      "Artículo 2. Acción de cazar."
     ]
   ],
   "dacion": [
@@ -16613,6 +16631,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title11",
       "art-93",
       "Artículo 93. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-51",
+      "Artículo 51. Perros de caza."
     ]
   ],
   "danar": [
@@ -17143,6 +17167,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-15",
+      "Artículo 15. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title7",
+      "art-53",
+      "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title7",
+      "art-54",
+      "Artículo 54. Infracciones graves."
     ]
   ],
   "danando": [
@@ -18551,6 +18599,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title5",
       "art-58",
       "Artículo 58. Materiales naturales procedentes de la ind"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros de número."
     ]
   ],
   "danada": [
@@ -18897,6 +18951,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-43",
       "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-116",
+      "Artículo 116. Circunstancias modificativas de responsab"
     ]
   ],
   "damasquinados": [
@@ -22015,6 +22081,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-66",
       "Artículo 66. Formalización del acceso."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-42",
+      "Artículo 42. Formalización del acceso."
     ]
   ],
   "danzas": [
@@ -22047,6 +22119,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-26",
       "Artículo 26. Concepto de proyecto o actividad cultural."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "darlas": [

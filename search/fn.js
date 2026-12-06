@@ -282,5 +282,13 @@ window.BOE_SEARCH_SHARDS["fn"] = {
       "art-10",
       "Artículo 10. Variables que determinan la distribución d"
     ]
+  ],
+  "fnp": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
   ]
 };

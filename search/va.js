@@ -12269,6 +12269,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-27",
       "Artículo 27. Espectáculos con animales."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-11",
+      "Artículo 11. Los planes de desarrollo local (PDL)."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-14",
+      "Artículo 14. Realización de pruebas diagnósticas."
     ]
   ],
   "vayan": [
@@ -14465,6 +14477,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-37",
       "Artículo 37. Solicitud."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
     ]
   ],
   "valorada": [
@@ -15277,6 +15301,36 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-76",
       "Artículo 76. Los centros especializados."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-16",
+      "Artículo 16. Procedimiento de inclusión provisional."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-24",
+      "Artículo 24. Procedimiento de emergencia."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "validaciones": [
@@ -15797,6 +15851,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title6",
       "art-207",
       "Artículo 207. Actos sujetos a licencia urbanística."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-33",
+      "Artículo 33. Terrenos excluidos."
     ]
   ],
   "valores": [
@@ -29499,6 +29559,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Procedimiento excepcional de concurso de mé"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-26",
+      "Artículo 26. Seguimiento y evaluación."
     ]
   ],
   "vasco": [
@@ -30745,6 +30811,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-24",
       "Artículo 24. Directrices en energías renovables."
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-4",
+      "Artículo 4. Validación de los proyectos lingüísticos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-26",
+      "Artículo 26. De la Comisión de Valoración, Selección y "
     ]
   ],
   "valorado": [
@@ -32075,6 +32153,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-21",
       "Artículo 21. Procesos selectivos y jurados."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones que afectan a la fauna cinegét"
     ]
   ],
   "variar": [
@@ -32881,6 +32965,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Condiciones de uso de las tecnologías clou"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas específicas."
     ]
   ],
   "valorativas": [
@@ -33305,6 +33395,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-83",
       "Artículo 83. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "valer": [
@@ -37121,6 +37217,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-8",
       "Artículo 8. Participación de las familias en atención t"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
     ]
   ],
   "valorados": [
@@ -43837,6 +43939,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-11",
       "Artículo 11. Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la cultura y al ocio y promoción"
     ]
   ],
   "valorarlo": [
@@ -45337,6 +45445,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-65",
       "Artículo 65. Eliminación de los documentos."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de evaluación."
     ]
   ],
   "variabilidad": [
@@ -47247,6 +47361,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-19",
       "Artículo 19. Medios de comunicación públicos y privados"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-127",
+      "Artículo 127. Actualización de la valoración."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-27",
+      "Artículo 27. Revisión."
     ]
   ],
   "variedades": [
@@ -49407,6 +49533,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
     ]
   ],
   "valle": [
@@ -49685,6 +49817,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "vallado": [
@@ -50035,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "valorizar": [
@@ -50669,6 +50825,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-51",
       "Artículo 51. Enajenación con el precio como único crite"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso a la vivienda."
     ]
   ],
   "varian": [
@@ -53635,6 +53797,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-12",
       "Artículo 12. Información sobre planificación y evaluaci"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento general para la constitución"
     ]
   ],
   "vajdmi": [
@@ -54005,6 +54173,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-35",
+      "Artículo 35. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
     ]
   ],
   "vacunacion": [
@@ -54547,6 +54733,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-8",
       "Artículo 8. Normas de salud pública."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-23",
+      "Artículo 23. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "varsovia": [
@@ -55971,6 +56175,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "valorativos": [
@@ -57769,6 +57979,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-98",
       "Artículo 98. Deber de protección y conservación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-31",
+      "Artículo 31. Diagnóstico, planificación y programación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-67",
+      "Artículo 67. La prevención comunitaria."
     ]
   ],
   "valijas": [
@@ -58645,6 +58879,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-113",
       "Artículo 113. Tarifas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "valorizara": [
@@ -59323,6 +59563,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-67",
       "Artículo 67. Efectos de la inscripción en el Registro d"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-11",
+      "Artículo 11. Los planes de desarrollo local (PDL)."
     ]
   ],
   "vabt": [
@@ -60357,6 +60609,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title4",
       "art-34",
       "Artículo 34. Consejo Interinstitucional de Bienestar y "
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de calidad normativa."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-24",
+      "Artículo 24. Composición del Consejo de Archivos y Patr"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición de la Comisión de Valoración, "
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Interinstitucional para la Raciona"
     ]
   ],
   "valija": [
@@ -62087,6 +62363,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "vaciar": [
@@ -62475,6 +62757,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Características mínimas de las bocas de hom"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-9",
+      "Artículo 9. Uso de mascarillas."
     ]
   ],
   "varar": [
@@ -63097,6 +63385,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "vacunales": [
@@ -63435,6 +63729,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title7",
       "art-253",
       "Artículo 253. Alegaciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-22",
+      "Artículo 22. Plan Estratégico de Políticas Públicas LGT"
     ]
   ],
   "vajilla": [
@@ -65955,6 +66255,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-4",
       "Artículo 4. Clases de carreteras."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-31",
+      "Artículo 31. Terrenos no cinegéticos."
     ]
   ],
   "varal": [
@@ -66213,6 +66525,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ]
+  ],
+  "valgrande": [
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-100",
+      "Artículo 100. Estaciones Invernales y de Montaña del Pr"
+    ]
+  ],
+  "vap": [
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
+    ]
+  ],
+  "vallter": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

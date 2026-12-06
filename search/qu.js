@@ -8971,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-10",
       "Artículo 10. Designación y nombramiento."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Universidad."
     ]
   ],
   "quality": [
@@ -9323,6 +9329,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-48",
       "Artículo 48. Salud."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-9",
+      "Artículo 9. Uso de mascarillas."
     ]
   ],
   "quinientos": [
@@ -9853,6 +9865,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-35",
       "Artículo 35. Asamblea de delegados."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-59",
+      "Artículo 59. Sanciones pecuniarias."
     ]
   ],
   "quorum": [
@@ -17497,6 +17515,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-6",
       "Artículo 6. Elección, nombramiento y mandato."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title4",
+      "art-18",
+      "Artículo 18. Circunscripciones."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-23",
+      "Artículo 23. La Presidencia."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-31",
+      "Artículo 31. Pérdida de la condición de Presidenta o Pr"
     ]
   ],
   "quieran": [
@@ -25227,6 +25263,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title14",
       "art-143",
       "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "quebrantado": [
@@ -29125,6 +29173,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-16",
       "Artículo 16. Unidad Especializada de Atención a la Tran"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "quirurgicas": [
@@ -29857,6 +29917,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-20",
       "Artículo 20. Inicio de la actividad turística."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-141",
+      "Artículo 141. Principios generales sobre la adopción na"
     ]
   ],
   "quisiere": [
@@ -30927,6 +30993,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-141",
+      "Artículo 141. Principios generales sobre la adopción na"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "quemador": [
@@ -33195,6 +33279,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "articulo-sesenta-y-dos",
       "Artículo sesenta y dos"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-29",
+      "Artículo 29. Asunción de responsabilidades."
     ]
   ],
   "quimiqueros": [
@@ -33283,6 +33373,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-37",
       "Artículo 37. Mandato y constitución."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title3",
+      "art-16",
+      "Artículo 16. Convocatoria de elecciones."
     ]
   ],
   "quincenas": [
@@ -35659,6 +35755,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-33",
       "Artículo 33. Acceso y características."
+    ]
+  ],
+  "queriendola": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
     ]
   ]
 };

@@ -1367,6 +1367,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-26",
       "Artículo 26. Los planes especiales de ría."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "rios": [
@@ -4009,6 +4015,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-121",
       "Artículo 121. Normativa aplicable."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-38",
+      "Artículo 38. Organismos autónomos."
     ]
   ],
   "rinones": [
@@ -5485,6 +5497,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-15",
       "Artículo 15. La cartografía oficial."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-24",
+      "Artículo 24. Derechos económicos y laborales."
     ]
   ],
   "ritmo": [
@@ -12431,6 +12455,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
     ]
   ],
   "rigurosas": [
@@ -14923,6 +14953,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-30",
       "Artículo 30. Inclusión en las estrategias."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title8",
+      "art-58",
+      "Artículo 58. Autoridades competentes."
     ]
   ],
   "ritmos": [
@@ -16083,6 +16119,54 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-18",
+      "Artículo 18. Registro General del Juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-24",
+      "Artículo 24. Autorizaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
     ]
   ],
   "rinda": [
@@ -17351,6 +17435,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "riquezas": [
@@ -17685,6 +17775,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "rindio": [
@@ -18705,6 +18807,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-23",
       "Artículo 23. Suelo de núcleo rural."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-14",
+      "Artículo 14. Conservación del hábitat cinegético y de s"
     ]
   ],
   "rigio": [
@@ -18817,6 +18925,48 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-31",
       "Artículo 31. Planes, protocolos de actuación y coordina"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-22",
+      "Artículo 22. Investigación y difusión."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-48",
+      "Artículo 48. Cooperación internacional al desarrollo."
     ]
   ],
   "riojanas": [
@@ -19077,6 +19227,72 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-151",
       "Artículo 151. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-26",
+      "Artículo 26. Carácter social de los cotos de caza."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-41",
+      "Artículo 41. Concepto de persona interesada."
     ]
   ],
   "riojana": [
@@ -19439,6 +19655,114 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-76",
       "Artículo 76. Comisión de Seguimiento contra la Violenci"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-26",
+      "Artículo 26. Procedimiento y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-3",
+      "Artículo 3. Tipos de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-27",
+      "Artículo 27. Carácter deportivo de los cotos de caza."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-12",
+      "Artículo 12. Hallazgo de restos humanos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-27",
+      "Artículo 27. Testimonio directo de las víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-32",
+      "Artículo 32. Procedimiento para la declaración de lugar"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-39",
+      "Artículo 39. Actividades culturales y académicas sobre "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-40",
+      "Artículo 40. Otras iniciativas educativas sobre memoria"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-41",
+      "Artículo 41. Impulso de la investigación sobre memoria "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de los medios audiovisuales."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-44",
+      "Artículo 44. Protección de la imagen."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-45",
+      "Artículo 45. Acuerdos y sensibilización sobre la inform"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-49",
+      "Artículo 49. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title5",
+      "art-52",
+      "Artículo 52. Naturaleza y composición del Consejo Aseso"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title4",
+      "art-25",
+      "Artículo 25. Acciones en el ámbito de la responsabilida"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title9",
+      "art-43",
+      "Artículo 43. Tratamiento igualitario de la información "
     ]
   ],
   "riojano": [
@@ -20071,6 +20395,120 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title5",
       "art-52",
       "Artículo 52. Fomento de la inserción en el empleo."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-10",
+      "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-13",
+      "Artículo 13. Promoción de la economía social y solidari"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-25",
+      "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-26",
+      "Artículo 26. Procedimiento y aprobación del Plan."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title9",
+      "art-32",
+      "Artículo 32. Publicidad y transparencia."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-30",
+      "Artículo 30. Declaración de lugar de la memoria democrá"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-3",
+      "Artículo 3. Cláusula general antidiscriminatoria."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-16",
+      "Artículo 16. Del derecho a la salud y a la atención san"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-20",
+      "Artículo 20. Estadística y tratamiento de los datos."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "rivadedeva": [
@@ -20447,6 +20885,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "ribase": [
@@ -20961,6 +21405,158 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
+    ]
+  ],
+  "ridea": [
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-2",
+      "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-3",
+      "Artículo 3. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title1",
+      "art-4",
+      "Artículo 4. Sede."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-5",
+      "Artículo 5. Clases."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros de número."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-10",
+      "Artículo 10. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-15",
+      "Artículo 15. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-17",
+      "Artículo 17. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-18",
+      "Artículo 18. Funciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-19",
+      "Artículo 19. Naturaleza."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-20",
+      "Artículo 20. Composición."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-22",
+      "Artículo 22. Funciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-24",
+      "Artículo 24. Clases."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-25",
+      "Artículo 25. Comisiones de trabajo."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-26",
+      "Artículo 26. Centros de estudio e investigación."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-28",
+      "Artículo 28. El Centro de Publicaciones."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-29",
+      "Artículo 29. Centros de investigación científica y tecn"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title4",
+      "art-30",
+      "Artículo 30. Financiación."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title4",
+      "art-31",
+      "Artículo 31. Régimen patrimonial y de contratación."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title4",
+      "art-32",
+      "Artículo 32. Régimen presupuestario y contable."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title4",
+      "art-33",
+      "Artículo 33. Régimen de personal."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title5",
+      "art-34",
+      "Artículo 34. Disolución."
     ]
   ]
 };

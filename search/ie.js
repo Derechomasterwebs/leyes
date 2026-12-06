@@ -986,5 +986,13 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "art-39",
       "Artículo 39. Procedimiento para la adhesión a la inicia"
     ]
+  ],
+  "ieec": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

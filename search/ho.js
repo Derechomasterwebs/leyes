@@ -1659,6 +1659,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-57",
       "Artículo 57. Formación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-11",
+      "Artículo 11. Los planes de desarrollo local (PDL)."
     ]
   ],
   "homologaciones": [
@@ -2045,6 +2051,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-99",
       "Artículo 99. Comisión de Contratación Centralizada."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-19",
+      "Artículo 19. Homologaciones de material para la práctic"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
     ]
   ],
   "homologacion": [
@@ -8167,6 +8191,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-48",
       "Artículo 48. Espacios rurales de actividad económica y "
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-21",
+      "Artículo 21. Unidades administrativas."
     ]
   ],
   "homogeneidad": [
@@ -17953,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-15",
       "Artículo 15. Vigencia de los títulos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-50",
+      "Artículo 50. Unidades de convalecencia sociosanitaria y"
     ]
   ],
   "hospitalizados": [
@@ -21439,6 +21487,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-26",
       "Artículo 26. La Comisión Técnica Interinsular de Archiv"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
     ]
   ],
   "hoteles": [
@@ -23043,6 +23103,54 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios rectores del ejercicio profesio"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-56",
+      "Artículo 56. Protección integral, real y efectiva."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-51",
+      "Artículo 51. Deporte extraescolar y valores cívicos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-123",
+      "Artículo 123. Composición y funcionamiento."
     ]
   ],
   "hogares": [
@@ -23885,6 +23993,30 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-32",
       "Artículo 32. Funciones de las asociaciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-27",
+      "Artículo 27. Adopción y acogimiento familiar."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-27",
+      "Artículo 27. En relación con la vulnerabilidad socioeco"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-58",
+      "Artículo 58. Sanciones accesorias."
     ]
   ],
   "honorabilidad": [
@@ -29685,6 +29817,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-23",
       "Artículo 23. Tratamiento archivístico de la documentaci"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal en régimen admi"
     ]
   ],
   "homologada": [
@@ -30297,6 +30435,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-20",
       "Artículo 20. Cadena de valor forestal, agroalimentaria "
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title2",
+      "art-5",
+      "Artículo 5. Huertos familiares."
     ]
   ],
   "homenaje": [
@@ -30551,6 +30695,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-14",
+      "Artículo 14. Día de la Memoria Histórica y Democrática "
     ]
   ],
   "hoteleras": [
@@ -32391,6 +32541,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-58",
       "Artículo 58. Personación en los procedimientos penales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-58",
+      "Artículo 58. Ejercicio de la acción popular por la Junt"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
     ]
   ],
   "honores": [
@@ -33281,6 +33443,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-6",
       "Artículo 6. Disposición general."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-30",
+      "Artículo 30. Retirada de simbología contraria a la memo"
     ]
   ],
   "horarias": [
@@ -34069,6 +34237,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-35",
       "Artículo 35. Formación."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
     ]
   ],
   "honorifica": [
@@ -34975,6 +35155,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesionalización."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "honorario": [
@@ -38007,6 +38193,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-18",
       "Artículo 18. Los planes especiales."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-28",
+      "Artículo 28. Requisitos y homologación del material y e"
     ]
   ],
   "horizontalmente": [
@@ -39085,6 +39277,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-14",
       "Artículo 14. Tratamiento de los distinguidos y límites "
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Asesor Regional de Mecenazgo y reco"
     ]
   ],
   "horquillas": [
@@ -39605,6 +39803,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "hostiles": [
@@ -39789,6 +39999,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-42",
       "Artículo 42. Justicia y orden público."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-19",
+      "Artículo 19. Atención sanitaria a las personas trans me"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "horticola": [
@@ -40337,6 +40577,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
     ]
   ],
   "hollin": [
@@ -40761,6 +41007,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-37",
       "Artículo 37. Determinaciones del plan general."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-51",
+      "Artículo 51. Envío de documentación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-52",
+      "Artículo 52. Compensaciones económicas a favor de ayunt"
     ]
   ],
   "homogeneizado": [
@@ -41631,6 +41889,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title4",
       "art-129",
       "Artículo 129. Listado de Especies Extinguidas de La Rio"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "homenajes": [
@@ -41723,6 +41987,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title7",
       "art-68",
       "Artículo 68. Dimensión colectiva del derecho a la repar"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-29",
+      "Artículo 29. Del reconocimiento a las víctimas y a la m"
     ]
   ],
   "hongos": [
@@ -43533,6 +43809,36 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-49",
+      "Artículo 49. Igualdad en la actividad física y el depor"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-38",
+      "Artículo 38. Deporte, ocio y tiempo libre."
     ]
   ],
   "hostilizar": [
@@ -43859,6 +44165,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "homoparentales": [
@@ -44087,6 +44399,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos y condiciones higiénico-sanitari"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
     ]
   ],
   "honorificamente": [
@@ -44785,6 +45109,24 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-23",
       "Artículo 23. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-17",
+      "Artículo 17. De la atención sanitaria a personas trans "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "honra": [
@@ -44805,6 +45147,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho al honor, a la dignidad, a la inti"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "hospitalizadas": [
@@ -45083,6 +45431,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-43",
       "Artículo 43. Medidas de asistencia en el ámbito de la A"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-54",
+      "Artículo 54. Graduación de las sanciones."
     ]
   ],
   "horreos": [
@@ -45197,6 +45557,22 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "homogeneizando": [
+    [
+      "BOE-A-2022-13069",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Asesor Regional de Mecenazgo y reco"
+    ]
+  ],
+  "homogeneizarse": [
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal laboral."
     ]
   ]
 };

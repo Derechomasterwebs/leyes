@@ -841,6 +841,24 @@ window.BOE_SEARCH_SHARDS["uc"] = {
       "title4",
       "art-24",
       "Artículo 24. Resoluciones de formalización del acogimie"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-2",
+      "Artículo 2. Informe de determinación de afección ambien"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-25",
+      "Artículo 25. Exención de ayudas concedidas al amparo de"
     ]
   ],
   "ucranianas": [

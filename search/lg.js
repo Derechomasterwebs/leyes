@@ -1125,6 +1125,66 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title3",
       "art-35",
       "Artículo 35. Calidad."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación y garantía de cumplimi"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación de los "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-24",
+      "Artículo 24. Protección de la juventud LGTBI."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-40",
+      "Artículo 40. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-51",
+      "Artículo 51. Formación de los cuerpos de Policía Local "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-58",
+      "Artículo 58. Ejercicio de la acción popular por la Junt"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "lgtbifobica": [
@@ -1685,6 +1745,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-96",
+      "Artículo 96. Apoyo a la identidad de género y a la dive"
     ]
   ],
   "lgtbifobico": [
@@ -1735,6 +1801,12 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios y efectividad de los derechos."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-56",
+      "Artículo 56. Protección integral, real y efectiva."
     ]
   ],
   "lgbtifobia": [

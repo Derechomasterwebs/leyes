@@ -7013,6 +7013,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-23",
       "Artículo 23. Medidas en el ámbito de la publicidad."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "tareas": [
@@ -10635,6 +10641,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-78",
       "Artículo 78. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-150",
+      "Artículo 150. Selección de familias adoptantes y prepar"
     ]
   ],
   "tablon": [
@@ -17411,6 +17423,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-60",
       "Artículo 60. Reutilización de la información."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-17",
+      "Artículo 17. Tratamientos tasados de datos personales e"
     ]
   ],
   "tasadora": [
@@ -19039,6 +19063,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "tasador": [
@@ -27469,6 +27499,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-28",
       "Artículo 28. Impulso y promoción de carreras científica"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title3",
+      "art-10",
+      "Artículo 10. Políticas activas en materia educativa."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "tamanos": [
@@ -29461,6 +29509,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title29",
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "taximetro": [
@@ -30835,6 +30889,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
     ]
   ],
   "tacha": [
@@ -30941,6 +31001,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-8",
       "Artículo 8. Calificaciones integrales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-44",
+      "Artículo 44. Constitución, transformación y extinción d"
     ]
   ],
   "tactico": [
@@ -31105,6 +31171,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-23",
       "Artículo 23. Grupos de clasificación."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-39",
+      "Artículo 39. Gestión."
     ]
   ],
   "tachas": [
@@ -31285,6 +31357,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "taras": [
@@ -34919,6 +34997,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de la Junta de Extremadura."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "tasarse": [
@@ -39493,6 +39583,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-67",
+      "Artículo 67. Talleres de taxidermia."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-68",
+      "Artículo 68. Libro de registro de actividades en taller"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "taquigrafia": [
@@ -39621,6 +39735,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-52",
       "Artículo 52. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "tazacorte": [
@@ -39959,6 +40079,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-129",
       "Artículo 129. Cooperativas sanitarias, cooperativas de "
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "talada": [
@@ -40337,6 +40463,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-29",
       "Artículo 29. Las funciones generales del equipo «ante m"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "taladros": [
@@ -40517,6 +40649,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-101",
       "Artículo 101. Clasificación: carácter y régimen jurídic"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "tasables": [
@@ -40561,6 +40699,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-18",
       "Artículo 18. Designación de los representantes autoriza"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
     ]
   ],
   "tac": [
@@ -40995,6 +41139,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-14",
+      "Artículo 14. Distribución."
     ]
   ],
   "tapada": [
@@ -41681,6 +41831,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-85",
       "Artículo 85. Apropiación de cadáveres o restos de fauna"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-68",
+      "Artículo 68. Libro de registro de actividades en taller"
     ]
   ],
   "taculos": [
@@ -42335,6 +42491,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-32",
       "Artículo 32. Documentos Informativos Territoriales."
+    ]
+  ],
+  "tag": [
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-3",
+      "Artículo 3. Devengo y pago."
+    ]
+  ],
+  "tanner": [
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ]
+  ],
+  "tauli": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

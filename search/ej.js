@@ -9641,6 +9641,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-84",
       "Artículo 84. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-66",
+      "Artículo 66. Prescripción y caducidad de las infraccion"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-36",
+      "Artículo 36. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -15043,6 +15055,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-39",
       "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-12",
+      "Artículo 12. Gobernanza de las actuaciones a impulsar e"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-13",
+      "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title4",
+      "art-19",
+      "Artículo 19. Apoyo al desarrollo rural desde los Fondos"
     ]
   ],
   "eje": [
@@ -25189,6 +25231,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-154",
       "Artículo 154. Grupos cooperativos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title3",
+      "art-20",
+      "Artículo 20. Derecho de tanteo y retracto."
     ]
   ],
   "ejercerlos": [
@@ -25443,6 +25491,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-58",
       "Artículo 58. Objetivos de las actuaciones de educación "
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-43",
+      "Artículo 43. Derechos de las personas solicitantes."
     ]
   ],
   "ejercerla": [
@@ -25847,6 +25901,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-116",
       "Artículo 116. Delegación de competencias a otras admini"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "ejecutarse": [
@@ -37025,6 +37085,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-98",
+      "Artículo 98. Expediente administrativo, custodia y acce"
     ]
   ],
   "ejecutando": [
@@ -42099,6 +42165,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-120",
       "Artículo 120. Deducción de retribuciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-4",
+      "Artículo 4. De la titularidad cinegética."
     ]
   ],
   "ejercerlo": [
@@ -44209,6 +44281,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-30",
       "Artículo 30. Acreditación y registro."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-69",
+      "Artículo 69. Seguro de responsabilidad civil."
     ]
   ],
   "ejerciente": [
@@ -44999,6 +45077,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-106",
       "Artículo 106. Necesidad de título habilitante."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la vida y a la integridad física"
     ]
   ],
   "ejercitasen": [
@@ -47671,6 +47755,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-167",
       "Artículo 167. Declaración de principios de tolerancia c"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-11",
+      "Artículo 11. Valoración, selección y acceso a los docum"
     ]
   ],
   "ejercerian": [
@@ -47903,6 +47993,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-106",
       "Artículo 106. Procedimiento para la delegación de compe"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-22",
+      "Artículo 22. Principios generales."
     ]
   ],
   "ejecutor": [
@@ -48031,6 +48133,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-25",
+      "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
     ]
   ],
   "ejecutores": [
@@ -49771,6 +49879,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "articulo-segundo-modificacion-del-codigo-civil",
       "Artículo segundo. Modificación del Código Civil."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-25",
+      "Artículo 25. Delegación."
     ]
   ],
   "ejecutora": [
@@ -49875,6 +49989,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-4-sexies",
       "Artículo 4 sexies. Subvenciones gestionadas."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-4",
+      "Artículo 4. Normativa presupuestaria aplicable."
     ]
   ],
   "ejercito": [
@@ -50925,6 +51051,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-21",
+      "Artículo 21. Coparticipación en las medidas de reparaci"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ejecutandose": [
@@ -51409,6 +51553,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-38",
+      "Artículo 38. La memoria democrática en la educación."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "ejecutaren": [

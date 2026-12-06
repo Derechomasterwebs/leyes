@@ -12535,6 +12535,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-30",
       "Artículo 30. Solicitudes de protección: procedimiento p"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-25",
+      "Artículo 25. Abono y justificación de la aportación eco"
     ]
   ],
   "urbanizaciones": [
@@ -14527,6 +14533,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-132-3",
       "Artículo 132 nonies."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-30",
+      "Artículo 30. Emisión del voto."
     ]
   ],
   "urgencias": [
@@ -15231,6 +15243,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-43",
       "Artículo 43. Competencia de los municipios."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-51",
+      "Artículo 51. Formación de los cuerpos de Policía Local "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-54",
+      "Artículo 54. Atención farmacéutica."
     ]
   ],
   "urbanizado": [
@@ -18629,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title3",
       "art-57",
       "Artículo 57. Declaración de ruina."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-92",
+      "Artículo 92. Medidas provisionales durante el procedimi"
     ]
   ],
   "urda": [
@@ -19997,6 +20027,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-33",
+      "Artículo 33. Atención sanitaria en el ámbito reproducti"
     ]
   ],
   "urologia": [
@@ -20017,6 +20059,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title29",
       "art-29-10",
       "Artículo 29.1-10 Cuota íntegra por procedimientos diagn"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
     ]
   ],
   "urbaniza": [

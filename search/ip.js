@@ -457,6 +457,30 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title2",
       "art-40",
       "Artículo 40. Bonificaciones y exenciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-31",
+      "Artículo 31. Memorial «La Barranca»."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-3",
+      "Artículo 3. Dotación del fondo."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-4",
+      "Artículo 4. Distribución y evolución."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title1",
+      "art-3",
+      "Artículo 3. Dotación anual y tratamiento presupuestario"
     ]
   ],
   "iprem": [
@@ -1887,6 +1911,22 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "ipac": [
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-6",
+      "Artículo 6. Fórmula de reparto del Fondo de Financiació"
+    ]
+  ],
+  "iphes": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

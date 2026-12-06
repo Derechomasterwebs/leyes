@@ -889,6 +889,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios rectores del ejercicio profesio"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-7",
+      "Artículo 7. Derechos y deberes en la práctica de la act"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-45",
+      "Artículo 45. Medidas de fomento y apoyo y condiciones."
     ]
   ],
   "xenofobos": [
@@ -1077,6 +1089,12 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title13",
       "art-123",
       "Artículo 123. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
     ]
   ],
   "xenofobo": [
@@ -1231,6 +1249,18 @@ window.BOE_SEARCH_SHARDS["xe"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-113",
+      "Artículo 113. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "xerostomia": [

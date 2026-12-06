@@ -68,5 +68,51 @@ window.BOE_SEARCH_SHARDS["fg"] = {
       "art-87",
       "Artículo 87. Administrador de infraestructuras de trans"
     ]
+  ],
+  "fgc": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
+    ]
+  ],
+  "fgcrail": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "fgocupjuv1": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
+  ],
+  "fgocupjuv8": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
+  ],
+  "fgocupjuv5": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ]
   ]
 };

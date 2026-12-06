@@ -30803,6 +30803,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "salario": [
@@ -38635,6 +38647,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-85",
       "Artículo 85. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-48",
+      "Artículo 48. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-50",
+      "Artículo 50. Concurrencia con el orden jurisdiccional p"
     ]
   ],
   "satisfactoria": [
@@ -39279,6 +39303,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-17",
       "Artículo 17. Variedades de vid."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección del deportista menor de edad."
     ]
   ],
   "sancionaran": [
@@ -43753,6 +43783,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Requisitos de las soluciones cloud."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-29",
+      "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "satisfacerla": [
@@ -44513,6 +44555,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-18",
       "Artículo 18. Promoción de hábitos de vida y alimentació"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "saldos": [
@@ -46927,6 +46975,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-24",
       "Artículo 24. Servicios de atención a la clientela."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-154",
+      "Artículo 154. Delegación de guarda con fines de adopció"
     ]
   ],
   "satisface": [
@@ -49239,6 +49293,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-11",
       "Artículo 11. Asistencia a través de Osakidetza-Servicio"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "sanatorios": [
@@ -50603,6 +50669,72 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-22",
       "Artículo séptimo. Suspensión de la vigencia de los artí"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-26",
+      "Artículo 26. Tipologías de Establecimientos de Juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-29",
+      "Artículo 29. Salones de juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-30",
+      "Artículo 30. Salones recreativos."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-31",
+      "Artículo 31. Locales de apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-42",
+      "Artículo 42. Empresas fabricantes, distribuidoras, oper"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-38",
+      "Artículo 38. Salones de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-44",
+      "Artículo 44. Requisitos generales de las empresas y tit"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-68",
+      "Artículo 68. Procedimiento sancionador y publicidad de "
     ]
   ],
   "sabia": [
@@ -52059,6 +52191,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-41",
       "Artículo 41. Medidas de igualdad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "santa": [
@@ -52703,6 +52841,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-10",
       "Artículo 10. Sede de la Presidencia."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "salvoconductos": [
@@ -55547,6 +55691,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-40",
       "Artículo 40. Condiciones de subrogación."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-26",
+      "Artículo 26. Distribución de espacios de propaganda ele"
     ]
   ],
   "salientes": [
@@ -55777,6 +55927,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-23",
+      "Artículo 23. Cotos de caza."
     ]
   ],
   "salvaguardia": [
@@ -58083,6 +58239,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-9",
       "Artículo 9. Pérdida de la condición de perro de asisten"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-10",
+      "Artículo 10. Infracciones."
     ]
   ],
   "salvado": [
@@ -62805,6 +62967,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Régimen de entidad titular de viviendas co"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-116",
+      "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
     ]
   ],
   "salvamentos": [
@@ -64161,6 +64335,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-51",
       "Artículo 51. Medidas de protección para determinadas es"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "sales": [
@@ -64379,6 +64559,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-71",
       "Artículo 71. Cuotas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "salvaguardas": [
@@ -65537,6 +65723,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-86",
       "Artículo 86. Promoción de la salud."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento de la economía social en el medio "
     ]
   ],
   "sanas": [
@@ -68395,6 +68587,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "safety": [
@@ -68607,6 +68805,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-19",
       "Artículo 19. Comisiones técnicas de los aeropuertos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-48",
+      "Artículo 48. Fondo de Cooperación Local de Cataluña. Mu"
     ]
   ],
   "santiago": [
@@ -70329,6 +70539,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title12",
       "art-112",
       "Artículo 112. Reclamación administrativa previa."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "sant": [
@@ -70487,6 +70703,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación de suelo urbanizable directam"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "sahagun": [
@@ -70987,6 +71215,36 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-80",
       "Artículo 80. Competencias de la Administración local."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "saturados": [
@@ -71173,6 +71431,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-4",
+      "Artículo 4. Umbral de saciedad en el criterio precio."
     ]
   ],
   "sandwiches": [
@@ -72041,6 +72305,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-119",
       "Artículo 119. Hecho imponible."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-52",
+      "Artículo 52. Modalidades de caza."
     ]
   ],
   "salarlo": [
@@ -73667,6 +73937,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-6",
       "Artículo 6. Sanciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-12",
+      "Artículo 12. Aislamiento y cuarentena."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "salvarlos": [
@@ -74643,6 +74931,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-41",
       "Artículo 41. Cuotas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-29",
+      "Artículo 29. Salones de juego."
     ]
   ],
   "sazonadores": [
@@ -74989,6 +75283,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-13",
       "Artículo 13. Símbolos de accesibilidad."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "saliendo": [
@@ -79037,6 +79337,22 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-38",
       "Artículo 38. Marco de la gobernanza de las tecnologías "
+    ]
+  ],
+  "sanitari": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "sanit": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

@@ -10023,6 +10023,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-31",
       "Artículo 31. Compra pública responsable de productos fo"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-17",
+      "Artículo 17. Autorizaciones excepcionales."
     ]
   ],
   "botanica": [
@@ -12519,6 +12531,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-21",
       "Artículo 21. Registro de regadíos de Aragón."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-8",
+      "Artículo 8. Inversiones financiables."
     ]
   ],
   "bonald": [
@@ -13045,6 +13063,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-33",
       "Artículo 33. Cierre de botiquines farmacéuticos."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-54",
+      "Artículo 54. Atención farmacéutica."
     ]
   ],
   "bocas": [
@@ -16067,6 +16097,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-9",
+      "Artículo 9. Uso de mascarillas."
     ]
   ],
   "bombeos": [
@@ -18373,6 +18409,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-93",
       "Artículo 93. Régimen de tributación."
+    ],
+    [
+      "BOE-A-2022-6906",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos de los entes locales."
     ]
   ],
   "bonificado": [
@@ -18579,6 +18621,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-99",
       "Artículo 99. Tarifas."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "bochas": [
@@ -19375,6 +19423,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-15",
       "Artículo 15. Loterías."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
     ]
   ],
   "boletos": [
@@ -19569,6 +19629,72 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-9",
+      "Artículo 9. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-33",
+      "Artículo 33. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "bocadillos": [
@@ -21175,6 +21301,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "bovinas": [
@@ -22119,6 +22251,24 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "bop": [
@@ -22755,6 +22905,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "borgona": [
@@ -22969,6 +23131,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-42",
       "Artículo 42. Publicidad y letreros informativos e indic"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "boboras": [
@@ -23817,6 +23985,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "bocaminas": [
@@ -23927,6 +24107,22 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-8",
       "Artículo 8. Profesión de monitor o monitora deportiva."
+    ]
+  ],
+  "bopv": [
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
+    ]
+  ],
+  "bottom": [
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
     ]
   ]
 };

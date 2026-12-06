@@ -22285,6 +22285,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-19",
       "Artículo 19. Normativa y actividad administrativa."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-39",
+      "Artículo 39. Educación universitaria."
     ]
   ],
   "autoempleo": [
@@ -22941,6 +22947,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-30",
       "Artículo 30. Programa de fomento del emprendimiento ent"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-37",
+      "Artículo 37. Fomento del empleo de las mujeres en el me"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-76",
+      "Artículo 76. Emprendimiento."
     ]
   ],
   "autonomicos": [
@@ -28751,6 +28769,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-50",
       "Artículo 50. Formatos de los documentos electrónicos."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-26",
+      "Artículo 26. De la Comisión de Valoración, Selección y "
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "autos": [
@@ -32415,6 +32445,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-33",
       "Artículo 33. Restricciones a las comunicaciones comerci"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-35",
+      "Artículo 35. Servicio de control de admisión."
     ]
   ],
   "auditorias": [
@@ -34153,6 +34189,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-35",
+      "Artículo 35. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
     ]
   ],
   "audiovisual": [
@@ -36259,6 +36307,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-59",
+      "Artículo 59. Servicios educativos complementarios."
     ]
   ],
   "audiovisuales": [
@@ -37667,6 +37721,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-28",
+      "Artículo 28. Medidas ordinarias."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-13",
+      "Artículo 13. Acciones de formación y divulgación."
     ]
   ],
   "automaticas": [
@@ -38113,6 +38197,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-25",
       "Artículo 25. Documento justificativo de la relación de "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "auxiliar": [
@@ -40713,6 +40809,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "automaticamente": [
@@ -43669,6 +43771,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Comprobación automatizada."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-20",
+      "Artículo 20. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-53",
+      "Artículo 53. Sección de Interdicciones de Acceso al Jue"
     ]
   ],
   "auditadas": [
@@ -47201,6 +47315,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Determinación de los lugares y espacios a "
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "autentico": [
@@ -47485,6 +47605,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes educativos."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-29",
+      "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-77",
+      "Artículo 77. Lengua de las disposiciones y comunicacion"
     ]
   ],
   "autentican": [
@@ -47549,6 +47681,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones específicas de los sistemas de g"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title6",
+      "art-41",
+      "Artículo 41. Procedimiento de acceso."
     ]
   ],
   "autenticara": [
@@ -54809,6 +54947,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-137",
       "Artículo 137. Infracciones en materia de información, c"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-8",
+      "Artículo 8. Transferencias de crédito."
     ]
   ],
   "auditores": [
@@ -56067,6 +56211,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-77",
       "Artículo 77. Criterios de graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-54",
+      "Artículo 54. Graduación de las sanciones."
     ]
   ],
   "autores": [
@@ -60839,6 +60989,36 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-55",
       "Artículo 55. Acceso en igualdad a la cultura."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "aumenten": [
@@ -61279,6 +61459,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-55",
       "Artículo 55. Estudios y prospecciones de mercado."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas específicas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias específicas en materia de mod"
     ]
   ],
   "autorizarla": [
@@ -64109,6 +64307,54 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-105",
       "Artículo 105. Procedimiento de fusión."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-4",
+      "Artículo 4. Causas de inelegibilidad."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-22",
+      "Artículo 22. Miembros de la Cámara de Cuentas."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-24",
+      "Artículo 24. Funciones de la Presidencia de la Cámara d"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-25",
+      "Artículo 25. Las Auditoras o Auditores de Cuentas."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-26",
+      "Artículo 26. Funciones de las Auditoras o Auditores de "
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-32",
+      "Artículo 32. Deberes de abstención y recusación de las "
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de confidencialidad."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title4",
+      "art-35",
+      "Artículo 35. Personal de auditoría."
     ]
   ],
   "autocar": [
@@ -65237,6 +65483,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "aumentandose": [
@@ -66953,6 +67205,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-14",
+      "Artículo 14. Conservación del hábitat cinegético y de s"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-18",
+      "Artículo 18. Conservación del patrimonio cinegético."
     ]
   ],
   "autorizan": [
@@ -67771,6 +68041,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-33",
       "Artículo 33. Organización del deporte federado."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción, impulso, divulgación y fomento d"
     ]
   ],
   "auditada": [
@@ -69239,6 +69515,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-92",
       "Artículo 92. Formación continua del personal docente en"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-18",
+      "Artículo 18. Comisión Regional de Coordinación en Atenc"
     ]
   ],
   "autosuficiencia": [
@@ -69583,6 +69865,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-56",
       "Artículo 56. Organización y recursos humanos."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "automatizacion": [
@@ -69933,6 +70221,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-54",
       "Artículo 54. Copia electrónica de documentos en soporte"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-19",
+      "Artículo 19. Principio general."
     ]
   ],
   "autofinanciacion": [
@@ -70353,6 +70647,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-36",
       "Artículo 36. Memoria de Actividades."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-23",
+      "Artículo 23. La Presidencia."
     ]
   ],
   "autorizando": [
@@ -72087,6 +72387,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-101",
       "Artículo 101. Autonomía de gestión de los centros públi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
     ]
   ],
   "aumenta": [
@@ -72227,6 +72533,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autoliquidar": [
@@ -72505,6 +72817,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-15",
       "Artículo 15. Normas generales de gestión."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-23",
+      "Artículo 23. Pagos fraccionados a cuenta del Impuesto s"
     ]
   ],
   "aumentarse": [
@@ -72753,6 +73071,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Incentivos en forma de plazas adicionales."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "automaticidad": [
@@ -73245,6 +73569,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-134",
       "Artículo 134. Objeto y finalidad social."
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-23",
+      "Artículo 23. Naturaleza y funciones."
     ]
   ],
   "auditado": [
@@ -74553,6 +74883,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-9",
       "Artículo 9. Responsabilidad conjunta, por omisión o por"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "autoliquidada": [
@@ -75375,6 +75711,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-27",
       "Artículo 27. Composición y competencias."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-29",
+      "Artículo 29. Disponibilidad y confección de papeletas y"
     ]
   ],
   "autoproductores": [
@@ -76335,6 +76677,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-57",
       "Artículo 57. Funciones específicas de los sistemas de g"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-6",
+      "Artículo 6. La gestión de los documentos de titularidad"
     ]
   ],
   "austria": [
@@ -77397,6 +77751,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios orientadores."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios orientadores de las entidades de"
     ]
   ],
   "autoproteccion": [
@@ -78529,6 +78889,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes educativos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-35",
+      "Artículo 35. Medidas contra la transfobia."
     ]
   ],
   "autoaprendizaje": [
@@ -79271,6 +79649,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-56",
       "Artículo 56. Digitalización para la descarbonización de"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-20",
+      "Artículo 20. Estadística y tratamiento de los datos."
     ]
   ],
   "autocontratacion": [
@@ -79895,6 +80279,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-50",
       "Artículo 50. Actuaciones en materia de regulación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-50",
+      "Artículo 50. Fomento de la autorregulación de los medio"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-45",
+      "Artículo 45. Acuerdos y sensibilización sobre la inform"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de la integridad."
     ]
   ],
   "autoctonos": [
@@ -80179,6 +80587,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "automocion": [
@@ -80409,6 +80829,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Exclusiones del horario comercial general."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "autoinmunes": [
@@ -80669,6 +81095,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-25",
       "Artículo 25. Formación y medios adecuados."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-26",
+      "Artículo 26. Actuaciones de los centros educativos."
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-31",
+      "Artículo 31. Recursos humanos."
     ]
   ],
   "autosuficiente": [
@@ -81065,6 +81503,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-28",
       "Artículo 28. Comprobación automatizada."
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 9/2012, de 29 de nov"
     ]
   ],
   "autolesion": [
@@ -82645,6 +83089,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Destinatarios finales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "aurita": [
@@ -83223,6 +83673,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-5",
       "Artículo 5. Recursos adicionales que se integran en el "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "auxiliandola": [
@@ -83887,6 +84343,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-41",
       "Artículo 41. Delimitación de la línea límite de edifica"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "autopromocion": [
@@ -84861,6 +85323,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2022-12943",
+      "title1",
+      "art-2",
+      "Artículo 2. Vías y tramos sujetos a canon."
     ]
   ],
   "autopista": [
@@ -85233,6 +85701,24 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Asistencia personal y oficina de vida inde"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad y objeto."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-4",
+      "Artículo 4. Derecho a la autodeterminación de género."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "autocuidado": [
@@ -85337,6 +85823,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-34",
       "Artículo 34. Cuidados."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "autoocupacion": [
@@ -85903,6 +86395,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-50",
       "Artículo 50. Accesibilidad a la Administración de Justi"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-26",
+      "Artículo 26. Actuaciones de los centros educativos."
     ]
   ],
   "automovilistas": [
@@ -86645,6 +87143,42 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-99",
       "Artículo 99. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Repotenciación."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de repotenciación que no requie"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-6",
+      "Artículo 6. Proyectos de repotenciación que no requiere"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-8",
+      "Artículo 8. Restantes proyectos de repotenciación."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-10",
+      "Artículo 10. Almacenamiento."
     ]
   ],
   "autentificacion": [
@@ -87361,6 +87895,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "autoexcluidas": [
@@ -87881,6 +88421,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-16",
       "Artículo 16. Secciones en oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "autocertificacion": [
@@ -88913,6 +89465,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-87",
       "Artículo 87. Investigación e innovación."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-14",
+      "Artículo 14. Realización de pruebas diagnósticas."
     ]
   ],
   "autonomicamente": [
@@ -89277,6 +89835,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-40",
       "Artículo 40. Responsabilidad."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-53",
+      "Artículo 53. Responsables de las infracciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title6",
+      "art-55",
+      "Artículo 55. Responsabilidades."
     ]
   ],
   "autosostenida": [
@@ -90527,6 +91097,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-64",
       "Artículo 64. Documentación."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-10",
+      "Artículo 10. Porcentajes máximos de financiación de las"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-15",
+      "Artículo 15. Porcentajes máximos de financiación de las"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-22",
+      "Artículo 22. Mejoras y modificaciones de proyectos."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-26",
+      "Artículo 26. Incumplimientos y reintegros."
     ]
   ],
   "auxilia": [
@@ -91503,6 +92097,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-63",
       "Artículo 63. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
     ]
   ],
   "aurelio": [
@@ -91571,6 +92171,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-53",
       "Artículo 53. Misión de la enfermería."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
     ]
   ],
   "autentificados": [
@@ -91617,6 +92223,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-97",
       "Artículo 97. Obras de infraestructura para la promoción"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-10",
+      "Artículo 10. Porcentajes máximos de financiación de las"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-15",
+      "Artículo 15. Porcentajes máximos de financiación de las"
     ]
   ],
   "auriles": [
@@ -92009,6 +92627,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-21",
+      "Artículo 21. Requisitos generales de las inversiones."
     ]
   ],
   "autorizarles": [
@@ -92579,6 +93203,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-43",
       "Artículo 43. Tarifas."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "autodesarrollo": [
@@ -92783,6 +93419,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de cooperativa."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-162",
+      "Artículo 162. Principios que rigen en la ejecución de l"
     ]
   ],
   "autofinanciados": [
@@ -92931,6 +93573,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-7",
       "Artículo 7. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
     ]
   ],
   "autodeterminada": [
@@ -93653,6 +94301,62 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-86",
       "Artículo 86. Edificios de valor histórico-artístico."
+    ]
+  ],
+  "auroros": [
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "autogeneracion": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ]
+  ],
+  "autocompetencia": [
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ]
+  ],
+  "autolesivas": [
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ]
+  ],
+  "august": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "autometro": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "audiovisuals": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

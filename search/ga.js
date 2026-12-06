@@ -22385,6 +22385,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-21",
       "Artículo 21. Fomento de la participación juvenil."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-25",
+      "Artículo 25. En relación con el género y el respeto a d"
     ]
   ],
   "gases": [
@@ -26835,6 +26841,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-28",
       "Artículo 28. Consejo de Atención Temprana."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "garantes": [
@@ -28787,6 +28805,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-85",
       "Artículo 85. Reserva de viviendas accesibles."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de explotación de la actividad."
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title2",
+      "art-8",
+      "Artículo 8. Inmuebles desocupados con carácter permanen"
     ]
   ],
   "galvanicos": [
@@ -34267,6 +34297,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias de los consejos insulares."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title1",
+      "art-6",
+      "Artículo 6. Causas de incompatibilidad."
     ]
   ],
   "garantista": [
@@ -34817,6 +34853,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-9",
       "Artículo 9. Deducción autonómica por inversión en vivie"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-27",
+      "Artículo 27. Retribuciones del personal en régimen admi"
     ]
   ],
   "gama": [
@@ -35861,6 +35909,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-22",
       "Artículo 22. Bienes inmateriales de interés cultural."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "ganados": [
@@ -36373,6 +36445,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-192",
       "Artículo 192. Fomento de la reforestación."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "garantizarlo": [
@@ -37873,6 +37951,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-23",
       "Artículo 23. Igualdad."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-96",
+      "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "garantizaba": [
@@ -39679,6 +39781,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-35-quinquies",
       "Artículo 35 quinquies. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gateway": [
@@ -39913,6 +40021,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title11",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-52",
+      "Artículo 52. Modalidades de caza."
     ]
   ],
   "gamba": [
@@ -42157,6 +42271,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-64",
       "Artículo 64. Promoción de la huella industrial en Andal"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "ganaderias": [
@@ -42943,6 +43063,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-5",
       "Artículo 5. Prohibiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-52",
+      "Artículo 52. Modalidades de caza."
     ]
   ],
   "gasteiz": [
@@ -43665,6 +43797,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-72",
       "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
     ]
   ],
   "gaj": [
@@ -44569,6 +44713,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-27",
       "Artículo 27. Juego de la tómbola."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-12",
+      "Artículo 12. Juego del bingo."
     ]
   ],
   "gaseta": [
@@ -44585,6 +44741,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "garantizadora": [
@@ -44703,6 +44865,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-64",
       "Artículo 64. Guías de turismo."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-86",
+      "Artículo 86. Turismo."
     ]
   ],
   "gastronomicos": [
@@ -45031,6 +45205,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-92",
       "Artículo 92. Cuotas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "garra": [
@@ -45597,6 +45777,54 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "gastroalimentaria": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ]
+  ],
+  "games": [
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ]
+  ],
+  "galgueros": [
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
+    ]
+  ],
+  "garantizarlas": [
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención del juego problemátic"
+    ]
+  ],
+  "garrotxa": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "gallecs": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

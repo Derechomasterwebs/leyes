@@ -9589,6 +9589,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-20",
       "Artículo 20. Campañas de sensibilización."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "etilico": [
@@ -10247,6 +10271,30 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title6",
       "art-143",
       "Artículo 143. Promoción del patrimonio etnográfico."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-37",
+      "Artículo 37. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-19",
+      "Artículo 19. Senda de Memoria Histórica y Democrática d"
     ]
   ],
   "etias": [
@@ -12047,6 +12095,36 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-9",
       "Artículo 9. Entes supramunicipales del agua."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-16",
+      "Artículo 16. Red Vasca de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
     ]
   ],
   "etanol": [
@@ -12787,6 +12865,24 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title5",
       "art-56",
       "Artículo 56. Funcionamiento de las estructuras de parti"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-9",
+      "Artículo 9. Protección de los derechos de las personas "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-141",
+      "Artículo 141. Principios generales sobre la adopción na"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios y valores de las bibliotecas."
     ]
   ],
   "etnicos": [
@@ -13965,6 +14061,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-4",
       "Artículo 4. Modalidades de las actividades artesanales."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen de protección y conservación."
     ]
   ],
   "etcs": [
@@ -14475,6 +14577,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias y actuaciones en el ámbito sa"
     ]
   ],
   "etilometros": [
@@ -15369,6 +15477,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-78",
       "Artículo 78. Mujeres de etnias minoritarias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "etiquetamiento": [
@@ -15385,6 +15499,14 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-30",
       "Artículo 30. La protección de las razas autóctonas vasc"
+    ]
+  ],
+  "etario": [
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ]
 };

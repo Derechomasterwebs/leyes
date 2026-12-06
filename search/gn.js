@@ -420,5 +420,13 @@ window.BOE_SEARCH_SHARDS["gn"] = {
       "art-24",
       "Artículo 24. Gestión y mantenimiento."
     ]
+  ],
+  "gni": [
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
+    ]
   ]
 };

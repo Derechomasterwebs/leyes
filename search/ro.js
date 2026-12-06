@@ -981,6 +981,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
     ]
   ],
   "rojo": [
@@ -1523,6 +1529,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title11",
       "art-75",
       "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimiento de niveles de alerta."
     ]
   ],
   "rotacion": [
@@ -2149,6 +2161,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para el reconocimiento de explot"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
     ]
   ],
   "roles": [
@@ -2775,6 +2793,36 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-29",
+      "Artículo 29. Asunción de responsabilidades."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-95",
+      "Artículo 95. Medidas en materia de igualdad."
     ]
   ],
   "rodeado": [
@@ -2855,6 +2903,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-38",
       "Artículo 38. Definición."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "rojas": [
@@ -3159,6 +3213,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-25",
       "Artículo 25. La Junta Interinsular de Archivos."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-16",
+      "Artículo 16. Consejo Técnico de Coordinación y Seguimie"
     ]
   ],
   "robos": [
@@ -3845,6 +3905,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
     ]
   ],
   "rodio": [
@@ -5141,6 +5219,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7",
       "Artículo 7. Publicidad y promoción."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-34",
+      "Artículo 34. Requisitos comunes de los establecimientos"
     ]
   ],
   "roca": [
@@ -6781,6 +6865,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-115",
       "Artículo 115. Derechos de las personas menores de edad "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-57",
+      "Artículo 57. Infracciones leves."
     ]
   ],
   "rodadura": [
@@ -8059,6 +8155,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-34",
       "Artículo 34. Otros usos y aprovechamientos."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-31",
+      "Artículo 31. Terrenos no cinegéticos."
     ]
   ],
   "rotulo": [
@@ -8415,6 +8523,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-75",
       "Artículo 75. Señalización e información accesibles."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
     ]
   ],
   "rotaciones": [
@@ -9109,6 +9223,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "roj": [
@@ -9233,6 +9353,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-35",
       "Artículo 35. Registro General de Identificación de Anim"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "roma": [
@@ -9487,6 +9613,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "robustos": [
@@ -10807,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-79",
       "Artículo 79. Servicio de atención de llamadas de urgenc"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "rombo": [
@@ -12899,6 +13037,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-16",
       "Artículo 16."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-33",
+      "Artículo 33. Terrenos excluidos."
     ]
   ],
   "roscas": [
@@ -14037,6 +14181,14 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title8",
       "art-69",
       "Artículo 69. Objeto."
+    ]
+  ],
+  "robotizados": [
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-13",
+      "Artículo 13. Funciones de los sistemas de archivo públi"
     ]
   ]
 };

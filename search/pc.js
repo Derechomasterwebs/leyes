@@ -679,6 +679,12 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title3",
       "art-10",
       "Artículo 10. Deber de cooperación interinstitucional: i"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "pca": [
@@ -1009,6 +1015,32 @@ window.BOE_SEARCH_SHARDS["pc"] = {
       "title4",
       "art-20",
       "Artículo 20. Perspectiva climática en los instrumentos "
+    ]
+  ],
+  "pcdr": [
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-8",
+      "Artículo 8. Instrumentos de planificación."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
     ]
   ]
 };

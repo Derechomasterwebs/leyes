@@ -4725,6 +4725,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-77",
       "Artículo 77. Graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-16",
+      "Artículo 16. Código ético."
     ]
   ],
   "chelva": [
@@ -4915,6 +4921,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
     ]
   ],
   "chatelier": [
@@ -4961,6 +4973,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-8",
       "Artículo 8. Terminología."
+    ]
+  ],
+  "championship": [
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ]
 };

@@ -529,6 +529,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title4",
       "art-57",
       "Artículo 57. Usos industriales de refrigeración y usos "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "kwe": [

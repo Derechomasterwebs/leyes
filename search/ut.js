@@ -15977,6 +15977,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad de acceso a los servicios público"
     ]
   ],
   "utensilios": [
@@ -18547,6 +18553,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-8",
       "Artículo 8. Ámbitos de actuación del voluntariado."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-68",
+      "Artículo 68. Principios de la administración electrónic"
     ]
   ],
   "utilizable": [
@@ -18777,6 +18789,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-60",
       "Artículo 60. Requisitos de eficacia y efectos."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-19",
+      "Artículo 19. Homologaciones de material para la práctic"
     ]
   ],
   "utilizaciones": [
@@ -19813,6 +19831,18 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-6",
       "Artículo 6. Alcance de la función fiscalizadora."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-21",
+      "Artículo 21. Coparticipación en las medidas de reparaci"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-16",
+      "Artículo 16. Reparación por trabajos forzados."
     ]
   ],
   "utcuts": [
@@ -20049,6 +20079,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "art-621-76",
       "Artículo 621-77. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-159",
+      "Artículo 159. Actuaciones."
     ]
   ],
   "utif": [
@@ -20253,6 +20289,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title2",
       "art-8",
       "Artículo 8. Bonificaciones en la cuota."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
     ]
   ],
   "uts": [

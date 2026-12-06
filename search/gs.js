@@ -212,5 +212,13 @@ window.BOE_SEARCH_SHARDS["gs"] = {
       "art-1",
       "Artículo 1. Establecimiento de una zona económica exclu"
     ]
+  ],
+  "gss": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

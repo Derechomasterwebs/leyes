@@ -547,6 +547,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-31",
       "Artículo 31. Estrategia Riojana de Especialización Inte"
+    ],
+    [
+      "BOE-A-2022-12510",
+      "title1",
+      "art-3",
+      "Artículo 3. Elaboración, aprobación y revisión de los p"
+    ],
+    [
+      "BOE-A-2022-756",
+      "title2",
+      "art-2",
+      "Artículo 2. Régimen jurídico."
     ]
   ],
   "globales": [
@@ -2659,6 +2671,18 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-8",
       "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-10",
+      "Artículo 10. Reparto vinculado a Centros de Educación I"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-2",
+      "Artículo 2. Definición de atención temprana."
     ]
   ],
   "glp": [
@@ -3911,6 +3935,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title3",
       "art-23",
       "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "glonass": [

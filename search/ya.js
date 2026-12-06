@@ -1795,6 +1795,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-65",
       "Artículo 65. Espacios Arqueológicos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-52",
+      "Artículo 52. Atención y cuidado de las personas en situ"
     ]
   ],
   "yacijas": [

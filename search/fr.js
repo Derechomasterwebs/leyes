@@ -9479,6 +9479,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title14",
       "art-142",
       "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-5",
+      "Artículo 5. Catálogo de Juegos de Cantabria."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title1",
+      "art-7",
+      "Artículo 7. Garantía de la integridad."
     ]
   ],
   "fraudes": [
@@ -9775,6 +9787,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-53",
       "Artículo 53. Campañas específicas de información."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad de los "
     ]
   ],
   "frecuencia": [
@@ -10979,6 +10997,30 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-93",
       "Artículo 93. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-75",
+      "Artículo 75. Personal especializado."
     ]
   ],
   "fraccionadas": [
@@ -11951,6 +11993,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-115",
       "Artículo 115. Informe de supervisión."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-18",
+      "Artículo 18. Unidades de referencia de atención a perso"
     ]
   ],
   "francesa": [
@@ -12109,6 +12157,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "francia": [
@@ -15281,6 +15341,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-14",
       "Artículo 14. Coordinación interadministrativa."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-75",
+      "Artículo 75. Sistema multicanal de interacción con la c"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas de promoción de acceso a la tierra"
     ]
   ],
   "frutas": [
@@ -17721,6 +17793,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-19",
       "Artículo 19. La edición institucional."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "fronterizo": [
@@ -19301,6 +19379,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Transporte de animales."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-112",
+      "Artículo 112. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
     ]
   ],
   "fraccionados": [
@@ -21059,6 +21155,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-34",
       "Artículo 34. Administración y cobro de los precios públ"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-23",
+      "Artículo 23. Pagos fraccionados a cuenta del Impuesto s"
     ]
   ],
   "franjas": [
@@ -21691,6 +21793,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-57",
       "Artículo 57. Potencial creativo de las personas con dis"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
     ]
   ],
   "frustrar": [
@@ -23409,6 +23523,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title9",
       "art-124-ter",
       "Artículo 124 ter. Aplazamientos y fraccionamientos de r"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "fraudulento": [
@@ -23693,6 +23813,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-74",
       "Artículo 74. Tipificación de las infracciones graves."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-3",
+      "Artículo 3. Mecenas. Titulares de los proyectos que rec"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
     ]
   ],
   "fracaso": [
@@ -23833,6 +23965,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "framework": [
@@ -24839,6 +24977,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-21",
       "Artículo 21. Finalidades del Banco de Tierras."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-22",
+      "Artículo 22. Derecho al medio ambiente y la sostenibili"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "frutales": [
@@ -25201,6 +25351,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-35",
       "Artículo 35. Juego de las apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
     ]
   ],
   "fruto": [
@@ -25737,6 +25893,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-7",
       "Artículo 7. Determinación de plazas en los procedimient"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-11",
+      "Artículo 11. Localización de fosas e identificación de "
     ]
   ],
   "fracturacion": [
@@ -27297,6 +27459,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-18",
       "Artículo 18. Sacrificio de animales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-156",
+      "Artículo 156. Medidas de actuación."
     ]
   ],
   "fragilidad": [
@@ -29445,6 +29613,120 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-4",
+      "Artículo 4. Medidas de acción positiva."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-5",
+      "Artículo 5. Reconocimiento a las víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la localización de las personas d"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-9",
+      "Artículo 9. Características del Censo de Víctimas y de "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-13",
+      "Artículo 13. Protocolo sobre localización, exhumación e"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-15",
+      "Artículo 15. Comité Técnico y Banco de ADN."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-46",
+      "Artículo 46. Accesibilidad de los archivos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title5",
+      "art-53",
+      "Artículo 53. Funciones del Consejo Asesor de la Memoria"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title6",
+      "art-58",
+      "Artículo 58. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-17",
+      "Artículo 17. Investigación científica y divulgación."
     ]
   ],
   "franquistas": [
@@ -29677,6 +29959,78 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Finalidad."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-24",
+      "Artículo 24. Condecoraciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-25",
+      "Artículo 25. Reconocimientos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-26",
+      "Artículo 26. Presencia protocolaria."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-27",
+      "Artículo 27. Testimonio directo de las víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-43",
+      "Artículo 43. Obligaciones de los medios audiovisuales."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-44",
+      "Artículo 44. Protección de la imagen."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-49",
+      "Artículo 49. Retirada o eliminación de símbolos."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title6",
+      "art-56",
+      "Artículo 56. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-29",
+      "Artículo 29. Del reconocimiento a las víctimas y a la m"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title5",
+      "art-35",
+      "Artículo 35. Reconocimiento de la labor y relevancia de"
     ]
   ],
   "fragiles": [
@@ -32481,6 +32835,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-56",
       "Artículo 56. Personal inspector. Consideración de autor"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-31",
+      "Artículo 31. Actuaciones inspectoras."
     ]
   ],
   "fracasadas": [

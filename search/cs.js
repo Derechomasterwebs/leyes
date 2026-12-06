@@ -295,6 +295,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title5",
       "art-84",
       "Artículo 84. Modificación de la Ley 13/1986, de 14 de a"
+    ],
+    [
+      "BOE-A-2022-11962",
+      "title3",
+      "art-29",
+      "Artículo 29. Centros de investigación científica y tecn"
     ]
   ],
   "csp": [
@@ -315,6 +321,18 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title4",
       "art-106",
       "Artículo 106. Declaración gráfica de superficies."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-19",
+      "Artículo 19. Selección y priorización de solicitudes."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-20",
+      "Artículo 20. Procedimiento de inclusión de inversiones "
     ]
   ],
   "csub": [
@@ -851,6 +869,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title14",
       "art-232",
       "Artículo 232. Modificación de la Ley 3/2015 en relación"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "csag": [
@@ -859,6 +883,14 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición del servicio público de comunica"
+    ]
+  ],
+  "csi": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

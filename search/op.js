@@ -19077,6 +19077,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-31",
       "Artículo 31. Compra pública de innovación de tecnología"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios aplicables a la creación y trans"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-53",
+      "Artículo 53. Reestructuración del sector público de la "
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-10",
+      "Artículo 10. Reparto vinculado a Centros de Educación I"
     ]
   ],
   "optar": [
@@ -27905,6 +27923,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "operaran": [
@@ -31823,6 +31865,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "optarse": [
@@ -39813,6 +39861,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "operadoras": [
@@ -40493,6 +40547,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas de utilización del logotipo de los "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-42",
+      "Artículo 42. Empresas fabricantes, distribuidoras, oper"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-44",
+      "Artículo 44. Requisitos generales de las empresas y tit"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-47",
+      "Artículo 47. Empresas operadoras de máquinas de juego."
     ]
   ],
   "operadora": [
@@ -41167,6 +41251,42 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-12",
       "Artículo 12. Normas de utilización del logotipo de los "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-32",
+      "Artículo 32. Establecimientos de hostelería."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-53",
+      "Artículo 53. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-41",
+      "Artículo 41. Autorización de instalación de máquinas de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title5",
+      "art-42",
+      "Artículo 42. Extinción y revocación de la autorización "
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-47",
+      "Artículo 47. Empresas operadoras de máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-60",
+      "Artículo 60. Responsabilidades de las infracciones."
     ]
   ],
   "optima": [
@@ -41943,6 +42063,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-37",
       "Artículo 37. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-150",
+      "Artículo 150. Selección de familias adoptantes y prepar"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title5",
+      "art-27",
+      "Artículo 27. Personas trans menores de edad."
     ]
   ],
   "oponible": [
@@ -43089,6 +43227,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-50",
       "Artículo 50. Transparencia y administración electrónica"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
     ]
   ],
   "opusieron": [
@@ -43169,6 +43313,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-77",
       "Artículo 77. Responsabilidad de las entidades deportiva"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
     ]
   ],
   "optasen": [
@@ -44095,6 +44251,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-23",
       "Artículo 23. Infracciones en relación con la actividad "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a ser oídas y escuchadas y a la li"
     ]
   ],
   "opuestas": [
@@ -45137,6 +45299,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "opcionales": [
@@ -45867,6 +46041,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-54",
       "Artículo 54. Coordinación y control."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "operada": [
@@ -46951,6 +47131,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-17",
       "Artículo 17. Formación de personal de las Administracio"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-84",
+      "Artículo 84. Fomento de la cultura."
     ]
   ],
   "opiaceos": [
@@ -47591,6 +47777,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-31",
       "Artículo 31. Movilidad sostenible."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación ex lege del régimen de silencio "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
     ]
   ],
   "optimistas": [
@@ -49153,6 +49351,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios y enfoques."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

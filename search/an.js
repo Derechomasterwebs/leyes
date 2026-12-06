@@ -17863,6 +17863,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-27",
       "Artículo 27. Los planes especiales de las playas."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-15",
+      "Artículo 15. Aprobación previa y expediente de tramitac"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-13",
+      "Artículo 13. Acciones de formación y divulgación."
     ]
   ],
   "animo": [
@@ -20545,6 +20557,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-61",
       "Artículo 61. Financiación del Consejo de la Juventud de"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-11",
+      "Artículo 11. Anticipos."
     ]
   ],
   "animales": [
@@ -36547,6 +36565,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-4",
       "Artículo 4. Tipicidad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
     ]
   ],
   "anormal": [
@@ -36981,6 +37005,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Compatibilidades de las compensaciones eco"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "anualidades": [
@@ -51623,6 +51653,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-7",
       "Artículo 7. Circunstancias modificativas de la responsa"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-24",
+      "Artículo 24. Módulos económicos de los centros educativ"
     ]
   ],
   "anticipo": [
@@ -55113,6 +55149,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Guía sanitaria."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
     ]
   ],
   "analizadas": [
@@ -56343,6 +56385,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-12",
       "Artículo 12. Revisión de oficio de actos y disposicione"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-25",
+      "Artículo 25. Delegación."
     ]
   ],
   "anormalmente": [
@@ -56555,6 +56603,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-98",
       "Artículo 98. Funciones de la Junta de Contratación Públ"
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-5",
+      "Artículo 5. Umbral de ofertas anormalmente bajas."
     ]
   ],
   "anunciara": [
@@ -58241,6 +58295,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-75",
       "Artículo 75. Faltas graves."
+    ],
+    [
+      "BOE-A-2022-6453",
+      "title1",
+      "art-5",
+      "Artículo 5. Umbral de ofertas anormalmente bajas."
     ]
   ],
   "antigua": [
@@ -61051,6 +61111,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-98",
+      "Artículo 98. Expediente administrativo, custodia y acce"
     ]
   ],
   "anonimato": [
@@ -61467,6 +61539,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-77",
       "Artículo 77. Informe anual de seguimiento."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-4",
+      "Artículo 4. Promoción, impulso, divulgación y fomento d"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-89",
+      "Artículo 89. Inicio del procedimiento."
     ]
   ],
   "anualizado": [
@@ -62107,6 +62191,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-42",
       "Artículo 42. Prácticas educativas inclusivas."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "antiguedades": [
@@ -64549,6 +64639,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-63",
       "Artículo 63. Pruebas analíticas."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de las solicitudes."
     ]
   ],
   "anadidos": [
@@ -65733,6 +65829,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Personas trans e intersexuales."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "anadira": [
@@ -69075,6 +69177,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-136",
       "Artículo 136. Infracciones por alteración, adulteración"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-23",
+      "Artículo 23. Efectos de la inscripción y anotación prev"
     ]
   ],
   "antiguos": [
@@ -69761,6 +69869,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-39",
       "Artículo 39. Administraciones municipales."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-22",
+      "Artículo 22. De las colecciones."
     ]
   ],
   "andalucia": [
@@ -73067,6 +73181,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-10",
       "Artículo 10. Profesión de director o directora deportiv"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-68",
+      "Artículo 68. Titulaciones deportivas y derecho a la seg"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-97",
+      "Artículo 97. Información sobre datos técnicos de la ins"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
     ]
   ],
   "anule": [
@@ -74133,6 +74265,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-73",
       "Artículo 73. Finalización."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-105",
+      "Artículo 105. Efectos y clases de sanciones."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title6",
+      "art-22",
+      "Artículo 22. Aplazamiento excepcional de deudas tributa"
     ]
   ],
   "ancianidad": [
@@ -74635,6 +74779,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-74",
       "Artículo 74. Información sobre servicios digitales y us"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-62",
+      "Artículo 62. Escuelas Conectadas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-66",
+      "Artículo 66. Conectividad."
     ]
   ],
   "analizando": [
@@ -75267,6 +75435,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-75",
       "Artículo 75. Coordinación."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-14",
+      "Artículo 14. Reglas y criterios de elaboración de la re"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-7",
+      "Artículo 7. Objeto y fines de la Agencia Empresarial pa"
     ]
   ],
   "anticipen": [
@@ -75757,6 +75937,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-11",
       "Artículo 11. Funciones en el ámbito de las universidade"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title7",
+      "art-54",
+      "Artículo 54. Síndic de Greuges, Consejo de Garantías Es"
     ]
   ],
   "antarticas": [
@@ -77907,6 +78099,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-47",
       "Artículo 47. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-81",
+      "Artículo 81. Licencias deportivas y títulos habilitante"
     ]
   ],
   "anatomica": [
@@ -78211,6 +78409,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-115",
       "Artículo 115. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-6",
+      "Artículo 6. Urgencia."
     ]
   ],
   "ancianos": [
@@ -80049,6 +80253,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-15",
       "Artículo 15. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-7",
+      "Artículo 7. Nulidad en el procedimiento de elaboración "
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title6",
+      "art-42",
+      "Artículo 42. Licencia de caza."
     ]
   ],
   "andamios": [
@@ -80553,6 +80769,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "antieconomicos": [
@@ -82707,6 +82929,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-14",
       "Artículo 14. Implantación de estructuras de red fog com"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "anclajes": [
@@ -83777,6 +84005,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-86",
       "Artículo 86. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-8",
+      "Artículo 8. Comunicación previa de actividades publicit"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
     ]
   ],
   "anexas": [
@@ -84275,6 +84527,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-21",
       "Artículo 21. Procesos selectivos y jurados."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-41",
+      "Artículo 41. Fundaciones del sector público de la Comun"
     ]
   ],
   "anhidro": [
@@ -84701,6 +84959,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-49",
       "Artículo 49. Investigaciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones que afectan a la fauna cinegét"
     ]
   ],
   "anticompetitivas": [
@@ -85049,6 +85313,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidad y objetivos."
     ]
   ],
   "analiticas": [
@@ -86539,6 +86815,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title7",
       "art-29",
       "Artículo 29. Lugares, espacios e itinerarios de memoria"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-37",
+      "Artículo 37. Rutas de memoria democrática."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-19",
+      "Artículo 19. Senda de Memoria Histórica y Democrática d"
     ]
   ],
   "antenas": [
@@ -86883,6 +87171,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen de protección y conservación."
     ]
   ],
   "anilla": [
@@ -86963,6 +87257,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Aves de presa en cautividad."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-53",
+      "Artículo 53. Caza con fines científicos."
     ]
   ],
   "anunciaran": [
@@ -91659,6 +91959,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-89",
       "Artículo 89. Contenido del estudio."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-55",
+      "Artículo 55. Extinción y pérdida de la pertenencia al s"
     ]
   ],
   "ana": [
@@ -92975,6 +93281,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-25",
       "Artículo 25. Personal laboral del sector público estata"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title3",
+      "art-29",
+      "Artículo 29. Retribuciones del personal laboral."
     ]
   ],
   "anadromas": [
@@ -95777,6 +96089,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-44",
       "Artículo 44. Patrimonio digital madrileño."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-30",
+      "Artículo 30. De la dirección del Sistema de Archivo del"
     ]
   ],
   "anticipe": [
@@ -95959,6 +96277,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
     ]
   ],
   "antifranquista": [
@@ -96009,6 +96333,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title12",
       "art-47",
       "Artículo 47. Infracciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "antropologicos": [
@@ -96059,6 +96401,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-28",
       "Artículo 28. Régimen de protección y conservación."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen de protección y conservación."
     ]
   ],
   "anomalos": [
@@ -98083,6 +98431,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-10",
       "Artículo 10. Planes generales de inversión."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-16",
+      "Artículo 16. Red Vasca de Desarrollo Rural."
     ]
   ],
   "antefirma": [
@@ -98191,6 +98545,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-41",
       "Artículo 41. Garantía estadística."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía estadística."
     ]
   ],
   "anexionarse": [
@@ -98905,6 +99265,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-24",
       "Artículo 24. Inspecciones documentales."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-12",
+      "Artículo 12. De los sistemas de archivo públicos."
     ]
   ],
   "antiterrorista": [
@@ -98981,6 +99347,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "articulo-unico-regimen-excepcional-de-ejecucion-de-subvencio",
       "Artículo único. Régimen excepcional de ejecución de sub"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
     ]
   ],
   "anticolerica": [
@@ -99977,6 +100349,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Colaboración en la provisión de servicios "
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "antropogenos": [
@@ -101537,6 +101915,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-13",
       "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "andres": [
@@ -102179,6 +102563,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-3",
+      "Artículo 3. Cláusula general antidiscriminatoria."
     ]
   ],
   "androcentrismo": [
@@ -102315,6 +102705,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "antigitanismo": [
@@ -102341,6 +102737,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ],
   "antecedida": [
@@ -103339,6 +103741,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-66",
       "Artículo 66. Armas prohibidas para el ejercicio de la c"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
     ]
   ],
   "antzuola": [
@@ -103801,6 +104209,30 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ]
+  ],
+  "antideportivas": [
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ]
+  ],
+  "antano": [
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ]
+  ],
+  "angl": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

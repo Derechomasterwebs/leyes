@@ -40,5 +40,13 @@ window.BOE_SEARCH_SHARDS["32"] = {
       "art-10",
       "Artículo 10. Competencias específicas en materia de mod"
     ]
+  ],
+  "324xxx": [
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-4",
+      "Artículo 4. Normativa presupuestaria aplicable."
+    ]
   ]
 };

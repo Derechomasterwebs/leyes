@@ -23681,6 +23681,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-16",
       "Artículo 16. Rifas y tómbolas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-33",
+      "Artículo 33. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-34",
+      "Artículo 34. Rifas, tómbolas y combinaciones aleatorias"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-35",
+      "Artículo 35. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-16",
+      "Artículo 16. Juego de boletos y loterías."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-17",
+      "Artículo 17. Rifas, tómbolas y combinaciones aleatorias"
     ]
   ],
   "jugadores": [
@@ -24271,6 +24313,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-162",
       "Artículo 162. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-55",
+      "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-6",
+      "Artículo 6. Medidas de prevención del juego problemátic"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-22",
+      "Artículo 22. La Comisión del Juego de La Rioja."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-56",
+      "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-59",
+      "Artículo 59. Infracciones cometidas por jugadores y vis"
     ]
   ],
   "jugada": [
@@ -24309,6 +24393,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title8",
+      "art-56",
+      "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-51",
+      "Artículo 51. Derechos y obligaciones de los usuarios."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-57",
+      "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-58",
+      "Artículo 58. Infracciones leves."
     ]
   ],
   "jugadas": [
@@ -24431,6 +24539,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-42",
       "Artículo 42. Derechos y obligaciones de las personas ju"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-27",
+      "Artículo 27. Revocación de autorizaciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-44",
+      "Artículo 44. Requisitos generales de las empresas y tit"
     ]
   ],
   "justo": [
@@ -31991,6 +32123,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-23",
       "Artículo 23. Subvenciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "juntas": [
@@ -34657,6 +34795,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-114",
       "Artículo 114. Operaciones finales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-119",
+      "Artículo 119. Modalidades de Acogimiento."
     ]
   ],
   "justa": [
@@ -38399,6 +38543,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-6",
       "Artículo 6. Concepto de víctima de violencia de género "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-37",
+      "Artículo 37. Encomienda de gestión intersubjetiva."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-47",
+      "Artículo 47. Constitución, transformación y extinción d"
     ]
   ],
   "jueces": [
@@ -43631,6 +43793,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-20",
       "Artículo 20. Carácter y elección."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-22",
+      "Artículo 22. Escrito de presentación de candidaturas y "
     ]
   ],
   "juventud": [
@@ -44901,6 +45069,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-33",
       "Artículo 33. Procedimiento de acceso a los puestos de l"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-123",
+      "Artículo 123. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title2",
+      "art-8",
+      "Artículo 8. Composición."
     ]
   ],
   "jurisdiccionalmente": [
@@ -55629,6 +55809,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-63",
       "Artículo 63. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-60",
+      "Artículo 60. Representación en los órganos de gobierno."
     ]
   ],
   "juezas": [
@@ -56147,6 +56333,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title15",
       "art-160",
       "Artículo 160. Sumisión voluntaria."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "juzgando": [
@@ -56643,6 +56835,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-3",
+      "Artículo 3. Motivo del recurso de casación y resolucion"
     ]
   ],
   "juicios": [
@@ -58663,6 +58861,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-114",
+      "Artículo 114. Constitución del acogimiento."
     ]
   ],
   "juzgar": [
@@ -58955,6 +59165,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-24",
       "Artículo 24. Comisión de Estudios y Análisis Normativo."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-4",
+      "Artículo 4. Interés casacional."
     ]
   ],
   "juntamente": [
@@ -59961,6 +60177,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-58",
       "Artículo 58. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title2",
+      "art-10",
+      "Artículo 10. Del personal."
     ]
   ],
   "jurados": [
@@ -61439,6 +61661,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-12",
+      "Artículo 12. Juego del bingo."
     ]
   ],
   "juguetes": [
@@ -61777,6 +62011,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-33",
       "Artículo 33. Clasificación de las máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "justos": [
@@ -62365,6 +62605,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-60",
       "Artículo 60. Colaboración en la formación de la fiscalí"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-46",
+      "Artículo 46. Programas de capacitación y sensibilizació"
     ]
   ],
   "justificable": [
@@ -63209,6 +63455,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-45",
+      "Artículo 45. Derechos de las personas usuarias."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-51",
+      "Artículo 51. Derechos y obligaciones de los usuarios."
     ]
   ],
   "jugar": [
@@ -63343,6 +63607,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-21",
+      "Artículo 21. Derecho a la cultura y al ocio y promoción"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-5",
+      "Artículo 5. Juego con responsabilidad."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-51",
+      "Artículo 51. Derechos y obligaciones de los usuarios."
     ]
   ],
   "jugados": [
@@ -63619,6 +63907,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title12",
       "art-162",
       "Artículo 162. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades excluidas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-51",
+      "Artículo 51. Derechos y obligaciones de los usuarios."
     ]
   ],
   "judo": [
@@ -64315,6 +64615,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-10",
       "Artículo 10. Principio de juego seguro."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-7",
+      "Artículo 7. Información para la selección consciente de"
     ]
   ],
   "jugarse": [
@@ -64535,6 +64841,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-28",
       "Artículo 28. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-5",
+      "Artículo 5. Juego con responsabilidad."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
     ]
   ],
   "junior": [
@@ -64875,6 +65193,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-14",
+      "Artículo 14. Máquinas de juego."
     ]
   ],
   "justiciable": [
@@ -65141,6 +65465,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-8",
       "Artículo 8. Registro Electrónico."
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title2",
+      "art-10",
+      "Artículo 10. Legalización de libros por parte del Regis"
     ]
   ],
   "justiciables": [
@@ -65215,6 +65545,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-180",
       "Artículo 180. Ejercicio de la potestad de desahucio."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-54",
+      "Artículo 54. Participación que no determina la integrac"
     ]
   ],
   "julios": [
@@ -65601,6 +65937,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-16",
       "Artículo 16. Derechos de las personas jugadoras."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-45",
+      "Artículo 45. Derechos de las personas usuarias."
     ]
   ],
   "judicializados": [
@@ -65623,6 +65965,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-52",
       "Artículo 52. De la coordinación de las actuaciones."
+    ]
+  ],
+  "jubileos": [
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ]
+  ],
+  "judex": [
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-87",
+      "Artículo 87. Promoción de la actividad física en el med"
     ]
   ]
 };

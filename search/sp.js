@@ -219,6 +219,24 @@ window.BOE_SEARCH_SHARDS["sp"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "spots": [
@@ -464,6 +482,12 @@ window.BOE_SEARCH_SHARDS["sp"] = {
   "sports": [
     [
       "BOE-A-2023-10639",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-11961",
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."

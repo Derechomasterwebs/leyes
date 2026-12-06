@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["i2"] = {
       "art-11",
       "Artículo 11. Cálculo de la retribución base."
     ]
+  ],
+  "i2cat": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

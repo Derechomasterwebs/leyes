@@ -3109,6 +3109,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-161",
       "Artículo 161. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-36",
+      "Artículo 36. Delegación intersubjetiva de funciones."
     ]
   ],
   "agrupar": [
@@ -3705,6 +3711,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-20",
       "Artículo 20. Plataforma de Economía Social."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title5",
+      "art-22",
+      "Artículo 22. Plataforma de Economía Social y Solidaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
     ]
   ],
   "agente": [
@@ -9077,6 +9095,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-28",
       "Artículo 28. Revocación de la declaración de suelo agra"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "agricolas": [
@@ -10503,6 +10539,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Organización de las entidades de economía s"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title2",
+      "art-8",
+      "Artículo 8. Organización de las entidades de economía s"
     ]
   ],
   "agroalimentaria": [
@@ -17283,6 +17325,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-17",
       "Artículo 17. Composición."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-50",
+      "Artículo 50. Composición del Consejo."
     ]
   ],
   "agilidad": [
@@ -19021,6 +19069,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-82",
       "Artículo 82. Audiencia e información pública."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-17",
+      "Artículo 17. Audiencia e información pública y negociac"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-21",
+      "Artículo 21. Unidades administrativas."
     ]
   ],
   "agoten": [
@@ -19443,6 +19503,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-6",
       "Artículo 6. De las bases reguladoras."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
     ]
   ],
   "agrupaciones": [
@@ -23883,6 +23949,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-23",
       "Artículo 23. Plantilla de personal."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "agregada": [
@@ -25823,6 +25895,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-12",
       "Artículo 12. Valoración de discapacidad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
     ]
   ],
   "agrupados": [
@@ -27805,6 +27883,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-30",
+      "Artículo 30. Centros de gestión unificada."
+    ],
+    [
+      "BOE-A-2022-4919",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 4/2021, de 25 de ju"
+    ],
+    [
+      "BOE-A-2022-757",
+      "title2",
+      "art-15",
+      "Artículo 15. Régimen de actuación y fines de la Agencia"
     ]
   ],
   "agrupa": [
@@ -31853,6 +31949,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-13",
+      "Artículo 13. Órganos superiores y altos cargos."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-14",
+      "Artículo 14. Órganos directivos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-17",
+      "Artículo 17. Gestión de los fondos procedentes del Meca"
     ]
   ],
   "agricultores": [
@@ -32925,6 +33045,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-21",
       "Artículo 21. Recursos económicos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "agraviado": [
@@ -33867,6 +33993,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-13",
+      "Artículo 13. Garantía estadística."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-23",
+      "Artículo 23. Apoyo y protección a personas LGTBI en sit"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-50",
+      "Artículo 50. Protección del deportista menor de edad."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-44",
+      "Artículo 44. Protocolo de atención policial."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title10",
+      "art-45",
+      "Artículo 45. Campañas de sensibilización."
     ]
   ],
   "agotaren": [
@@ -35115,6 +35271,42 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-114",
+      "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
     ]
   ],
   "agrupado": [
@@ -35261,6 +35453,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-128",
       "Artículo 128. Órganos de representación."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-10",
+      "Artículo 10. Reparto vinculado a Centros de Educación I"
     ]
   ],
   "agotados": [
@@ -35521,6 +35719,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-92",
       "Artículo 92. El expediente sancionador y su caducidad."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "agregarla": [
@@ -36169,6 +36373,30 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Consejería."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "agregar": [
@@ -38483,6 +38711,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-42",
       "Artículo 42. Proximidad a la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-15",
+      "Artículo 15. Ordenación e instrucción."
     ]
   ],
   "agotamiento": [
@@ -40907,6 +41147,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-70",
       "Artículo 70. Régimen de recursos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-124",
+      "Artículo 124. Ámbito competencial y procedimientos."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-44",
+      "Artículo 44. Constitución, transformación y extinción d"
     ]
   ],
   "agruparan": [
@@ -41167,6 +41419,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-17",
+      "Artículo 17. Entidades locales beneficiarias."
     ]
   ],
   "agilizara": [
@@ -42071,6 +42329,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-120",
       "Artículo 120. Cuestiones contenciosas."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title4",
+      "art-14",
+      "Artículo 14. Utilización del crédito fiscal."
     ]
   ],
   "agricultora": [
@@ -42211,6 +42475,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-7",
       "Artículo 7. Políticas públicas en favor del modelo de a"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
     ]
   ],
   "agricultor": [
@@ -43603,6 +43879,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-135",
       "Artículo 135. Distribución del haber líquido."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-49",
+      "Artículo 49. Fondo de Cooperación Local de Cataluña. Ar"
     ]
   ],
   "agraviada": [
@@ -44417,6 +44699,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Medidas para fomentar la eficiencia energé"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
     ]
   ],
   "agilizarlos": [
@@ -44553,6 +44841,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-53",
       "Artículo 53. El Comité Regional Vitivinícola."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-29",
+      "Artículo 29. Fomento de las energías renovables en los "
     ]
   ],
   "agronomico": [
@@ -45295,6 +45595,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-9",
       "Artículo 9. Uso de los símbolos."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
     ]
   ],
   "agilice": [
@@ -45321,6 +45627,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-20",
       "Artículo 20. Justificación de las subvenciones."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-54",
+      "Artículo 54. Atención farmacéutica."
     ]
   ],
   "agregadurias": [
@@ -46243,6 +46561,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-48",
       "Artículo 48. Enajenación, arrendamiento, segregación y "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-4",
+      "Artículo 4. Aplicación ex lege del plazo de resolución "
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "agrifish": [
@@ -46655,6 +46991,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-29",
       "Artículo 29. Medidas específicas en materia de garantía"
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title4",
+      "art-15",
+      "Artículo 15. Resolución de las solicitudes."
     ]
   ],
   "agotasen": [
@@ -47261,6 +47603,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "agendas": [
@@ -47735,6 +48083,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-46",
       "Artículo 46. Estructura de los estados de ingresos."
+    ],
+    [
+      "BOE-A-2022-6450",
+      "title1",
+      "art-10",
+      "Artículo 10. Reparto vinculado a Centros de Educación I"
     ]
   ],
   "age": [
@@ -48527,6 +48881,36 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-83",
       "Artículo 83. Criterios de gradación."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-111",
+      "Artículo 111. Normas sancionadoras."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title10",
+      "art-116",
+      "Artículo 116. Circunstancias modificativas de responsab"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-55",
+      "Artículo 55. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title7",
+      "art-63",
+      "Artículo 63. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "agonistas": [
@@ -48843,6 +49227,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-40",
       "Artículo 40. Gestión del Patrimonio Agrario de la Comun"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-33",
+      "Artículo 33. Promoción de jóvenes agricultores y agricu"
     ]
   ],
   "agregara": [
@@ -49297,6 +49693,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title9",
       "art-162",
       "Artículo 162. Prioridad en subvenciones y bonificacione"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "agotando": [
@@ -49673,6 +50075,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-136",
       "Artículo 136. Concepto y desarrollo de la industria de "
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-94",
+      "Artículo 94. Promoción industrial."
     ]
   ],
   "agaete": [
@@ -50985,6 +51399,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones de las personas titulares o re"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title11",
+      "art-51",
+      "Artículo 51. Infracciones."
     ]
   ],
   "agresividad": [
@@ -51059,6 +51485,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
     ]
   ],
   "agredirlos": [
@@ -52007,6 +52439,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "aglutine": [
@@ -52349,6 +52787,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-38",
       "Artículo 38. Clases de infracciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
     ]
   ],
   "aglutinarse": [
@@ -52525,6 +52969,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-66",
       "Artículo 66. Construcciones en suelo rústico."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "agradecera": [
@@ -54067,6 +54517,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
     ]
   ],
   "agency": [
@@ -54477,6 +54939,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-72",
       "Artículo 72. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-52",
+      "Artículo 52. Modalidades de caza."
     ]
   ],
   "agilmente": [
@@ -54559,6 +55027,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-35",
       "Artículo 35. Actividades agrícolas, ganaderas, forestal"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-77",
+      "Artículo 77. Comercio de proximidad."
     ]
   ],
   "agarrotamiento": [
@@ -55077,6 +55551,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-45",
       "Artículo 45. Recuperación integral del territorio afect"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "aga166": [
@@ -55253,6 +55733,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title7",
       "art-122",
       "Artículo 122. Espacios agrarios de experimentación."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-9",
+      "Artículo 9. Apoyo a las entidades locales."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "aglutinante": [
@@ -55769,6 +56261,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-73",
       "Artículo 73. Agencia de Gestión de Ayudas Universitaria"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "agredan": [
@@ -56079,6 +56577,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title10",
       "art-160",
       "Artículo 160. La perspectiva de igualdad de género."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "agiliza": [
@@ -56235,6 +56739,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "aglomerantes": [
@@ -56319,6 +56829,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-14",
       "Artículo 14. Información institucional, organizativa y "
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-75",
+      "Artículo 75. Sistema multicanal de interacción con la c"
     ]
   ],
   "agrariamente": [
@@ -56673,6 +57195,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "agm": [
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
+    ]
+  ],
+  "agudas": [
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ]
 };

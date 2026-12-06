@@ -6185,6 +6185,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title7",
+      "art-25",
+      "Artículo 25. Plan Riojano de Impulso de la Economía Soc"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-23",
+      "Artículo 23. Finalidad de la planificación."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-38",
+      "Artículo 38. Medidas de promoción de acceso a la tierra"
     ]
   ],
   "lugano": [
@@ -8743,6 +8761,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title11",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-31",
+      "Artículo 31. Servicios de asesoramiento y apoyo."
     ]
   ],
   "luminica": [
@@ -9541,6 +9577,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "lucernarios": [
@@ -9901,6 +9943,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-82",
       "Artículo 82. Los servicios juveniles de información y d"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
     ]
   ],
   "ludicas": [
@@ -10089,6 +10137,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-27",
       "Artículo 27. Educación y formación."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "lujo": [
@@ -10157,6 +10217,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-13",
       "Artículo 13. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "luchando": [
@@ -10195,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores, fines de la ley y crit"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "luc": [
@@ -10981,6 +11053,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
     ]
   ],
   "ludico": [
@@ -11353,6 +11437,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-26",
       "Artículo 26. Requisitos de constitución de las empresas"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-14",
+      "Artículo 14. Medidas a desarrollar por las asociaciones"
     ]
   ],
   "luminosa": [
@@ -12339,6 +12429,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-22",
       "Artículo 22. Fomento de la igualdad y de la conciliació"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "luminicas": [
@@ -12585,6 +12693,72 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-30",
       "Artículo 30. Inclusión en las estrategias."
+    ]
+  ],
+  "lurralde": [
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-9",
+      "Artículo 9. Los programas de desarrollo territorial."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title2",
+      "art-10",
+      "Artículo 10. Los programas comarcales de desarrollo rur"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-13",
+      "Artículo 13. Gobernanza del enfoque institucional."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-14",
+      "Artículo 14. Gobernanza del enfoque público-privado loc"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-16",
+      "Artículo 16. Red Vasca de Desarrollo Rural."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title4",
+      "art-18",
+      "Artículo 18. Financiación institucional de las actuacio"
+    ]
+  ],
+  "ludopatias": [
+    [
+      "BOE-A-2022-12387",
+      "title3",
+      "art-15",
+      "Artículo 15. Medidas a desarrollar por los Municipios."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-25",
+      "Artículo 25. Distancias."
+    ]
+  ],
+  "lua": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

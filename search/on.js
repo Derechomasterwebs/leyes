@@ -4499,6 +4499,18 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-18",
       "Artículo 18. Ejercicio profesional a través de platafor"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title2",
+      "art-29",
+      "Artículo 29. Publicidad y publicación en el «Boletín Of"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-77",
+      "Artículo 77. Comercio de proximidad."
     ]
   ],
   "ondas": [
@@ -5363,6 +5375,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-16",
       "Artículo 16. Los agentes."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-41",
+      "Artículo 41. Garantías de la Generalidad."
     ]
   ],
   "ona2": [
@@ -5593,6 +5611,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios aplicables al proceso de reconst"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos de las políticas de "
     ]
   ],
   "onobrychis": [
@@ -5747,6 +5771,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title29",
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "oncologica": [
@@ -6051,6 +6081,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title3",
       "art-23",
       "Artículo 23. Salud en todas las políticas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "onceava": [

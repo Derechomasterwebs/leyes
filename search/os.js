@@ -7253,6 +7253,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo de aplicación. La ciudadan"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-50",
+      "Artículo 50. Composición del Consejo."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-29",
+      "Artículo 29. Causas de inelegibilidad."
     ]
   ],
   "ostentaria": [
@@ -7677,6 +7689,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-93",
       "Artículo 93. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-16",
+      "Artículo 16. Informe provisional."
     ]
   ],
   "oscilara": [
@@ -8893,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title6",
       "art-25",
       "Artículo 25. Identificación genética y banco de ADN de "
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-11",
+      "Artículo 11. Traslado de los restos y pruebas genéticas"
     ]
   ],
   "oscuras": [

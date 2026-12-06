@@ -4503,6 +4503,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-35",
       "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de calidad normativa."
     ]
   ],
   "eran": [
@@ -6313,6 +6319,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-34",
       "Artículo 34. Derechos del estudiantado."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-97",
+      "Artículo 97. Medidas en materia de juventud."
     ]
   ],
   "erroneo": [
@@ -6513,6 +6525,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-21",
       "Artículo 21. Medidas en el ámbito del deporte, ocio y t"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-41",
+      "Artículo 41. Deporte, ocio y tiempo libre."
     ]
   ],
   "erige": [
@@ -6827,6 +6845,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-84",
       "Artículo 84. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-756",
+      "title2",
+      "art-8",
+      "Artículo 8. Forma de pago y régimen de fiscalización."
     ]
   ],
   "erupcion": [
@@ -8171,6 +8195,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-72",
       "Artículo 72. Servicios ambientales de los montes."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de los servicios de los ecosistema"
     ]
   ],
   "erosiva": [
@@ -8915,6 +8945,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-76",
       "Artículo 76. Consejo Regional de Desarrollo del Medio R"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
     ]
   ],
   "erd": [
@@ -8935,6 +8971,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title8",
       "art-76",
       "Artículo 76. Consejo Regional de Desarrollo del Medio R"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
     ]
   ],
   "erigen": [
@@ -9319,6 +9361,14 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ]
+  ],
+  "erotismo": [
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ]
 };

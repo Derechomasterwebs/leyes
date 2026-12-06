@@ -1679,6 +1679,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-34",
       "Artículo 34. Medidas de impulso relacionadas con la for"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-60",
+      "Artículo 60. Formación profesional."
     ]
   ],
   "duelo": [
@@ -1741,6 +1747,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-23",
       "Artículo 23. Apoyo e información a las familias y las p"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-39",
+      "Artículo 39. La Comisión de la Memoria."
     ]
   ],
   "dure": [
@@ -2957,6 +2975,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-63",
       "Artículo 63. Contenido y finalidad del derecho."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-20",
+      "Artículo 20. Órganos administrativos."
     ]
   ],
   "duplicidad": [
@@ -3595,6 +3619,36 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-24",
       "Artículo 24. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title9",
+      "art-89",
+      "Artículo 89. Contenido."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento general para la constitución"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title5",
+      "art-43",
+      "Artículo 43. Relaciones con el Tribunal de Cuentas."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-15",
+      "Artículo 15. Intervención por servicios sociales especi"
     ]
   ],
   "duplicidades": [
@@ -4323,6 +4377,54 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-122",
       "Artículo 122. Requisitos generales de los convenios y l"
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title4",
+      "art-19",
+      "Artículo 19. Principio general."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-7",
+      "Artículo 7. Comisión Interinstitucional para la Raciona"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-10",
+      "Artículo 10. Administración independiente."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-16",
+      "Artículo 16. Estructuras orgánicas y funcionales."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-18",
+      "Artículo 18. Órganos colegiados."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "duplo": [
@@ -5793,6 +5895,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-121",
       "Artículo 121. Suspensión y excedencias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
     ]
   ],
   "duradero": [
@@ -8451,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios generales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
     ]
   ],
   "duren": [
@@ -8669,6 +8783,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title14",
       "art-196",
       "Artículo 196. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-29",
+      "Artículo 29. Zonas de seguridad."
     ]
   ],
   "dueno": [
@@ -12455,6 +12575,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-108",
+      "Artículo 108. Cese de la guarda."
     ]
   ],
   "dudar": [
@@ -14345,6 +14471,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-30",
       "Artículo 30. Suspensión o baja obligatoria de la person"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-92",
+      "Artículo 92. Medidas provisionales durante el procedimi"
     ]
   ],
   "dura": [
@@ -17513,6 +17645,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ]
+  ],
+  "duelos": [
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-28",
+      "Artículo 28. En relación con la interculturalidad."
     ]
   ]
 };

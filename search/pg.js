@@ -87,6 +87,12 @@ window.BOE_SEARCH_SHARDS["pg"] = {
       "title5",
       "art-27",
       "Artículo 27. Planes de ordenación de los recursos turís"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ],
   "pgif": [

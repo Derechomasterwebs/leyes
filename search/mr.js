@@ -97,6 +97,84 @@ window.BOE_SEARCH_SHARDS["mr"] = {
       "title4",
       "art-20",
       "Artículo 20. Autorización de gastos."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de tramitación."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-4",
+      "Artículo 4. Normativa presupuestaria aplicable."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-5",
+      "Artículo 5. Compromisos de gasto de carácter plurianual"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title2",
+      "art-7",
+      "Artículo 7. Prórroga presupuestaria."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-8",
+      "Artículo 8. Procedimiento para la elaboración de bases "
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-9",
+      "Artículo 9. Convocatorias plurianuales."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-10",
+      "Artículo 10. Resolución complementaria de concesión de "
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-11",
+      "Artículo 11. Anticipos."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title3",
+      "art-12",
+      "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title4",
+      "art-13",
+      "Artículo 13. Mesas de contratación."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title5",
+      "art-14",
+      "Artículo 14. Servicios de interés general."
     ]
   ],
   "mrem": [

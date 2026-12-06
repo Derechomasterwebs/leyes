@@ -4585,6 +4585,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-31",
       "Artículo 31. Deberes de los profesionales."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-54",
+      "Artículo 54. Medidas de seguridad en las cacerías."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title3",
+      "art-25",
+      "Artículo 25. Obligaciones de las personas usuarias de l"
     ]
   ],
   "guardadoras": [
@@ -5139,6 +5151,96 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title11",
       "art-145",
       "Artículo 145. Relaciones con la Jurisdicción civil y pe"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y divulgación de los derechos de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-11",
+      "Artículo 11. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-52",
+      "Artículo 52. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-91",
+      "Artículo 91. Audiencia."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-96",
+      "Artículo 96. Notificación y decisiones de protección du"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-114",
+      "Artículo 114. Constitución del acogimiento."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-130",
+      "Artículo 130. Modificación de la medida de acogimiento "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-131",
+      "Artículo 131. Suspensión de la medida de acogimiento fa"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-154",
+      "Artículo 154. Delegación de guarda con fines de adopció"
     ]
   ],
   "guardadores": [
@@ -5849,6 +5951,54 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-54",
       "Artículo 54. Promoción de la tutela ordinaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-10",
+      "Artículo 10. Promoción y divulgación de los derechos de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-11",
+      "Artículo 11. Subsidiariedad."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-18",
+      "Artículo 18. Derecho a ser oídas y escuchadas y a la li"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-69",
+      "Artículo 69. Sistema de protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-91",
+      "Artículo 91. Audiencia."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-154",
+      "Artículo 154. Delegación de guarda con fines de adopció"
     ]
   ],
   "guardador": [
@@ -6749,6 +6899,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-22",
       "Artículo 22. Centros de adiestramiento de animales."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-31",
+      "Artículo 31. Naturaleza, plazo, duración del escrutinio"
     ]
   ],
   "guardar": [
@@ -9673,6 +9829,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-8",
       "Artículo 8. Creación y participación en otras entidades"
+    ],
+    [
+      "BOE-A-2022-6906",
+      "title1",
+      "art-4",
+      "Artículo 4. Confidencialidad y seguridad de los datos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-136",
+      "Artículo 136. Derechos de las personas menores resident"
     ]
   ],
   "guie": [
@@ -12583,6 +12751,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title6",
       "art-33",
       "Artículo 33. Denuncias."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-72",
+      "Artículo 72. Infracciones graves."
     ]
   ],
   "gubernamental": [
@@ -14749,6 +14923,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-40",
       "Artículo 40. Acceso a la historia laboral única por las"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title3",
+      "art-33",
+      "Artículo 33. Deber de confidencialidad."
     ]
   ],
   "guiara": [
@@ -15759,6 +15939,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-60",
       "Artículo 60. Guarda por resolución judicial."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title6",
+      "art-45",
+      "Artículo 45. Del guía de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title8",
+      "art-58",
+      "Artículo 58. Autoridades competentes."
     ]
   ],
   "guinovart": [
@@ -15975,6 +16167,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-1",
       "Artículo 1. Deducciones autonómicas en el Impuesto sobr"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-57",
+      "Artículo 57. Acceso a la escuela infantil de 0 a 3 años"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-12",
+      "Artículo 12. Recursos de intervención en atención tempr"
     ]
   ],
   "guarismos": [
@@ -16207,6 +16411,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title10",
       "art-172",
       "Artículo 172. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-59",
+      "Artículo 59. Graduación de las sanciones."
     ]
   ],
   "guardadas": [
@@ -17915,6 +18125,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-117",
       "Artículo 117. Definición."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la localización de las personas d"
     ]
   ],
   "guardiamarina": [
@@ -18159,6 +18375,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title8",
       "art-104",
       "Artículo 104. Criterios específicos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title6",
+      "art-162",
+      "Artículo 162. Principios que rigen en la ejecución de l"
     ]
   ],
   "guardados": [
@@ -18369,6 +18591,24 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Personas destinatarias."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-8",
+      "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "guerrillera": [
@@ -19423,6 +19663,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-51",
+      "Artículo 51. Perros de caza."
     ]
   ],
   "guirnaldas": [
@@ -20061,6 +20307,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title2",
       "art-6",
       "Artículo 6. Consideración de víctimas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-19",
+      "Artículo 19. Personas destinatarias de reparación y rec"
     ]
   ],
   "guarnecida": [
@@ -20153,6 +20405,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-2",
       "Artículo 2. Territorios que se declaran Zonas de Especi"
+    ]
+  ],
+  "guell": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
+  ],
+  "gurina": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

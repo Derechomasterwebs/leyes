@@ -4097,6 +4097,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-121",
       "Artículo 121. Liquidación de concesiones y autorizacion"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorizaciones."
     ]
   ],
   "piden": [
@@ -4171,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-173",
       "Artículo 173. Relaciones entre el Agente Urbanizador y "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-146",
+      "Artículo 146. Declaración de idoneidad."
     ]
   ],
   "piscicolas": [
@@ -4755,6 +4767,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-67",
       "Artículo 67. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "pisos": [
@@ -5267,6 +5285,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-42",
       "Artículo 42. Red de Recursos."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-33",
+      "Artículo 33. Apoyo y protección en situación de especia"
     ]
   ],
   "pignoraticios": [
@@ -6586,6 +6610,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2022-14086",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2022-12944",
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
@@ -9625,6 +9655,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-55",
       "Artículo 55. Usos prohibidos."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "piedra": [
@@ -10629,6 +10665,30 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-83",
       "Artículo 83. Accesibilidad en edificios de titularidad "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "pivat": [
@@ -13621,6 +13681,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-120",
       "Artículo 120. Formación y enseñanzas deportivas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-24",
+      "Artículo 24. Obligaciones de las personas titulares."
     ]
   ],
   "pide": [
@@ -13941,6 +14007,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-60",
       "Artículo 60. Preguntas, mociones e interpelaciones."
+    ],
+    [
+      "BOE-A-2022-2708",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "pidiera": [
@@ -16359,6 +16431,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title13",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title3",
+      "art-13",
+      "Artículo 13. Actuaciones que afectan a la fauna cinegét"
     ]
   ],
   "pignorado": [
@@ -17029,6 +17107,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-14-undecies",
       "Artículo 14 undecies. Deducción por adquisición de vehí"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-22",
+      "Artículo 22. Escrito de presentación de candidaturas y "
     ]
   ],
   "pino": [
@@ -18257,6 +18341,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-138",
       "Artículo 138."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
     ]
   ],
   "piperia": [
@@ -21729,6 +21819,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-5",
       "Artículo 5. Pérdida de la condición de consejero."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title6",
+      "art-51",
+      "Artículo 51. Envío de documentación."
     ]
   ],
   "piadosas": [
@@ -23695,6 +23797,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title8",
       "art-282",
       "Artículo 282. Registros de cooperativas, empresas e ind"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-30",
+      "Artículo 30. Apoyo a la bioeconomía forestal y a la com"
     ]
   ],
   "pinto": [
@@ -24813,6 +24921,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-8-2012-de-19-de-julio-",
       "Artículo único. Modificación de la Ley 8/2012, de 19 de"
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-9",
+      "Artículo 9. Competencias y actuaciones en el ámbito de "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-14",
+      "Artículo 14. Centros de Desarrollo Infantil y Atención "
+    ],
+    [
+      "BOE-A-2022-864",
+      "title3",
+      "art-24",
+      "Artículo 24. Incorporación al centro de desarrollo infa"
     ]
   ],
   "pistrvc": [
@@ -24881,6 +25007,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-19-bis",
       "Artículo 19 bis."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ],
   "pins": [
@@ -24957,6 +25089,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-52",
       "Artículo 52. Los servicios mínimos de los entes locales"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "pictoricas": [
@@ -25125,6 +25263,22 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-140",
       "Artículo 140. Características generales."
+    ]
+  ],
+  "pidesc": [
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-79",
+      "Artículo 79. Proteger el derecho a la vivienda y a la v"
+    ]
+  ],
+  "pifarre": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
     ]
   ]
 };

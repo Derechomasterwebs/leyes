@@ -5381,6 +5381,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-73",
       "Artículo 73. Mobiliario urbano y parques infantiles."
+    ],
+    [
+      "BOE-A-2022-6906",
+      "title1",
+      "art-2",
+      "Artículo 2. Datos de los entes locales."
     ]
   ],
   "situadas": [
@@ -33029,6 +33035,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios del ECTIB."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-87",
+      "Artículo 87. Promoción de la actividad física en el med"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-90",
+      "Artículo 90. Transición ecológica y sostenibilidad."
     ]
   ],
   "simultaneidad": [
@@ -44147,6 +44177,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios reguladores de la información ge"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de calidad normativa."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-63",
+      "Artículo 63. Principios de funcionamiento e interacción"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
     ]
   ],
   "siendole": [
@@ -47125,6 +47179,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-17",
+      "Artículo 17. Estrategia ante el Reto Demográfico y Terr"
     ]
   ],
   "situa": [
@@ -52439,6 +52499,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-68",
       "Artículo 68. Símbolo Internacional de Accesibilidad."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-28",
+      "Artículo 28. Contenido de las papeletas electorales."
     ]
   ],
   "simple": [
@@ -54377,6 +54443,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-19",
+      "Artículo 19. Senda de Memoria Histórica y Democrática d"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-40",
+      "Artículo 40. Plan de Memoria Histórica y Democrática de"
     ]
   ],
   "siglos": [
@@ -55055,6 +55133,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito subjetivo de aplicación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title7",
+      "art-54",
+      "Artículo 54. Síndic de Greuges, Consejo de Garantías Es"
     ]
   ],
   "sindica": [
@@ -57175,6 +57259,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-4",
+      "Artículo 4. Objetivos estratégicos."
     ]
   ],
   "siquiera": [
@@ -58163,6 +58259,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-17",
       "Artículo 17. Apoyo económico y financiación pública."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-3",
+      "Artículo 3. Procedimientos simplificados de autorizació"
     ]
   ],
   "significativos": [
@@ -60425,6 +60527,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "significativo": [
@@ -66163,6 +66271,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-78",
       "Artículo 78. Pérdida de la adscripción a los puestos de"
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "siga": [
@@ -67793,6 +67907,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-45",
       "Artículo 45. Finalidades de la gestión administrativa."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-72",
+      "Artículo 72. Simplificación de procedimientos administr"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-3",
+      "Artículo 3. Principios de actuación."
     ]
   ],
   "signifiquen": [
@@ -68553,6 +68679,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Reserva de denominaciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title5",
+      "art-67",
+      "Artículo 67. Funciones."
     ]
   ],
   "siembra": [
@@ -70393,6 +70525,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-43",
       "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
     ]
   ],
   "simbologia": [
@@ -70539,6 +70677,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Señalización, publicidad y promoción de la"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-30",
+      "Artículo 30. Retirada de simbología contraria a la memo"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-31",
+      "Artículo 31. Procedimiento para ordenar la retirada de "
     ]
   ],
   "signo": [
@@ -72277,6 +72427,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-15",
       "Artículo 15. Actividades reglamentadas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-73",
+      "Artículo 73. Infracciones leves."
     ]
   ],
   "singularizados": [
@@ -72851,6 +73007,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-19",
       "Artículo 19. Información sobre el precio de venta."
+    ],
+    [
+      "BOE-A-2022-10234",
+      "title1",
+      "art-2",
+      "Artículo 2. Uso y aprendizaje de las lenguas oficiales."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-66",
+      "Artículo 66. Evaluación de la gestión de las unidades o"
     ]
   ],
   "sistematicamente": [
@@ -73267,6 +73441,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-17",
       "Artículo 17. Estadísticas y estudios."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-5",
+      "Artículo 5. Principio de igualdad en la actividad físic"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-8",
+      "Artículo 8. Medidas contra la transfobia."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-35",
+      "Artículo 35. Medidas contra la transfobia."
     ]
   ],
   "situen": [
@@ -73851,6 +74043,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-51",
       "Artículo 51. Criterios de intervención en Áreas Patrimo"
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad y prioridades con otras acti"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-42",
+      "Artículo 42. Agenda Urbana de Extremadura."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-87",
+      "Artículo 87. Promoción de la actividad física en el med"
     ]
   ],
   "simplificada": [
@@ -76739,6 +76949,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-10",
       "Artículo 10. Internamiento o aislamiento de animales."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title6",
+      "art-47",
+      "Artículo 47. Servicio de admisión."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title1",
+      "art-6",
+      "Artículo 6. Deber de cautela y protección."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-81",
+      "Artículo 81. Situaciones e indicadores de riesgo."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title6",
+      "art-52",
+      "Artículo 52. Prohibiciones de participación y acceso a "
     ]
   ],
   "sistemica": [
@@ -76921,6 +77155,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-17",
       "Artículo 17. Formación y empleo."
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-5",
+      "Artículo 5. Objetivos generales de las políticas de des"
     ]
   ],
   "sistematico": [
@@ -77757,6 +77997,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "simplificara": [
@@ -78891,6 +79137,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title14",
       "art-143",
       "Artículo 143. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
     ]
   ],
   "simultaneos": [
@@ -79785,6 +80037,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-165",
       "Artículo 165. Prerrogativa municipal de cambio de siste"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title5",
+      "art-19",
+      "Artículo 19. Criterios de cálculo de la revisión excepc"
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de los materiales en los contr"
     ]
   ],
   "simultaneas": [
@@ -81411,6 +81675,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Competencia."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title5",
+      "art-14",
+      "Artículo 14. Servicios de interés general."
     ]
   ],
   "sinteticos": [
@@ -82651,6 +82921,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-26",
       "Artículo 26. Las organizaciones no gubernamentales para"
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
     ]
   ],
   "simulaciones": [
@@ -83461,6 +83737,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-13",
+      "Artículo 13. Juegos por canales electrónicos y telemáti"
     ]
   ],
   "siglado": [
@@ -83483,6 +83765,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-113",
       "Artículo 113."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title2",
+      "art-15",
+      "Artículo 15. Contratación de servicios archivísticos."
     ]
   ],
   "sincrono": [
@@ -85239,6 +85527,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-74",
       "Artículo 74. Estatutos."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-28",
+      "Artículo 28. Contenido de las papeletas electorales."
     ]
   ],
   "sicc": [
@@ -86897,6 +87191,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-81",
       "Artículo 81. Reserva de espacios."
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title5",
+      "art-14",
+      "Artículo 14. Servicios de interés general."
     ]
   ],
   "sistematizar": [
@@ -88483,6 +88783,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title8",
+      "art-39",
+      "Artículo 39. Documentación administrativa."
     ]
   ],
   "simplificando": [
@@ -89391,6 +89697,36 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-28",
+      "Artículo 28. Violencia en el ámbito familiar."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-28",
+      "Artículo 28. Definición de los lugares de la memoria de"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-14",
+      "Artículo 14. Día de la Memoria Histórica y Democrática "
     ]
   ],
   "simbolicos": [
@@ -89483,6 +89819,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-18",
+      "Artículo 18. Lugar de Memoria Histórica y Democrática d"
     ]
   ],
   "siose": [
@@ -90713,6 +91061,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-11",
       "Artículo 11. Principio de protección de menores de edad"
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title2",
+      "art-6",
+      "Artículo 6. Principios y limitaciones de la publicidad "
     ]
   ],
   "signantes": [
@@ -91943,6 +92297,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-61",
+      "Artículo 61. Enfermedades y epizootias."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-63",
+      "Artículo 63. Requisitos para el establecimiento de gran"
     ]
   ],
   "sintomatico": [
@@ -91997,6 +92363,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-33",
       "Artículo 33. Protección y reparación del daño."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-11",
+      "Artículo 11. Atención educativa para combatir el acoso "
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-15",
+      "Artículo 15. Universidad."
     ]
   ],
   "silenciadores": [
@@ -93127,6 +93505,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title5",
       "art-203",
       "Artículo 203. Órdenes de ejecución."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-80",
+      "Artículo 80. Comisos."
     ]
   ],
   "sight": [
@@ -93489,6 +93873,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title5",
+      "art-17",
+      "Artículo 17. Condiciones para el reconocimiento de una "
+    ],
+    [
+      "BOE-A-2022-7788",
+      "title1",
+      "art-3",
+      "Artículo 3. Medidas excepcionales en materia de revisió"
     ]
   ],
   "sid": [
@@ -93923,6 +94319,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-10454",
+      "title2",
+      "art-5",
+      "Artículo 5. Finalidad."
     ]
   ],
   "simplificarse": [
@@ -94731,6 +95133,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title3",
+      "art-17",
+      "Artículo 17. Investigación científica y divulgación."
     ]
   ],
   "simbiosis": [
@@ -95095,6 +95503,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-196",
       "Artículo 196. Registro de entidades de certificación ur"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-43",
+      "Artículo 43. Herramientas de gestión territorial y urba"
     ]
   ],
   "sincronizado": [
@@ -96003,6 +96417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-18",
       "Artículo 18. Unidades de Seguimiento y Neurodesarrollo."
+    ],
+    [
+      "BOE-A-2022-864",
+      "title2",
+      "art-10",
+      "Artículo 10. Competencias y actuaciones en el ámbito sa"
     ]
   ],
   "si3": [
@@ -96019,6 +96439,14 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-43",
       "Artículo 43. Principios comunes."
+    ]
+  ],
+  "silvoganaderas": [
+    [
+      "BOE-A-2022-12589",
+      "title1",
+      "art-6",
+      "Artículo 6. Objetivos sectoriales de las políticas inst"
     ]
   ]
 };

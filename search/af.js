@@ -16727,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-32",
       "Artículo 32. Miembros de pleno derecho."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-38",
+      "Artículo 38. Patrimonio."
     ]
   ],
   "afirmativo": [
@@ -17415,6 +17421,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-41",
       "Artículo 41. Presencia en internet del sector público a"
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-5",
+      "Artículo 5. Actuaciones de repotenciación que no requie"
     ]
   ],
   "afiliados": [
@@ -18161,6 +18173,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-62",
       "Artículo 62. Representatividad de los órganos rectores."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title6",
+      "art-68",
+      "Artículo 68. Titulaciones deportivas y derecho a la seg"
     ]
   ],
   "afectarles": [
@@ -18471,6 +18489,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-73",
+      "Artículo 73. Políticas activas de empleo."
     ]
   ],
   "afirmen": [
@@ -19369,6 +19393,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Definición del modelo de agricultura social"
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title3",
+      "art-29",
+      "Artículo 29. Naturaleza del Programa de Libre Determina"
     ]
   ],
   "afectaran": [
@@ -20741,6 +20771,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-35",
       "Artículo 35. Garantía de los derechos de las personas j"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-153",
+      "Artículo 153. Adopción abierta."
     ]
   ],
   "afloren": [
@@ -23119,6 +23161,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-6",
       "Artículo 6. Reconocimiento de la condición de beneficia"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ],
   "afirmada": [
@@ -25261,6 +25315,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title12",
       "art-113",
       "Artículo 113. Objetivos y medidas en materia de prevenc"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-51",
+      "Artículo 51. Deporte extraescolar y valores cívicos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title8",
+      "art-86",
+      "Artículo 86. Medidas de prevención, control y represión"
     ]
   ],
   "aficionadas": [
@@ -25553,6 +25619,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-157",
       "Artículo 157. Infracciones de las personas organizadora"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-19",
+      "Artículo 19. Clubes deportivos asturianos."
     ]
   ],
   "aficion": [
@@ -25761,6 +25833,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-106",
       "Artículo 106. Fundaciones."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen jurídico."
     ]
   ],
   "afrontarse": [
@@ -25823,6 +25901,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-74",
       "Artículo 74. Decretos leyes."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "aforos": [
@@ -26137,6 +26221,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-150",
       "Artículo 150. Cuotas."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-11",
+      "Artículo 11. Régimen de aforos."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-23",
+      "Artículo 23. Cuestiones generales."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-24",
+      "Artículo 24. Medidas aplicables en nivel de alerta 1."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-25",
+      "Artículo 25. Medidas aplicables en nivel de alerta 2."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title4",
+      "art-21",
+      "Artículo 21. La planificación de la actividad de los ju"
     ]
   ],
   "afecciones": [
@@ -27509,6 +27641,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-42",
       "Artículo 42. Definición."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-96",
+      "Artículo 96. Apoyo a la identidad de género y a la dive"
     ]
   ],
   "afianzamiento": [
@@ -28547,6 +28685,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-49",
       "Artículo 49. Caducidad."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "afianzar": [
@@ -28861,6 +29005,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-58",
       "Artículo 58. Oferta educativa y formativa."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title2",
+      "art-6",
+      "Artículo 6. Consejo Asesor Regional de Mecenazgo y reco"
+    ],
+    [
+      "BOE-A-2022-7787",
+      "title5",
+      "art-14",
+      "Artículo 14. Servicios de interés general."
     ]
   ],
   "afinidades": [
@@ -29651,6 +29807,84 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-25",
       "Artículo 25. Contenido de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-35",
+      "Artículo 35. Campañas de educación sexual y prevención "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-124",
+      "Artículo 124. Derechos y deberes de las personas o fami"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-129",
+      "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-130",
+      "Artículo 130. Modificación de la medida de acogimiento "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-132",
+      "Artículo 132. Cese de la medida de acogimiento familiar"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-96",
+      "Artículo 96. Apoyo a la identidad de género y a la dive"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-10",
+      "Artículo 10. Actuaciones respecto a la identidad de gén"
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-13",
+      "Artículo 13. Acciones de formación y divulgación."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title2",
+      "art-14",
+      "Artículo 14. Planes y contenidos educativos."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title7",
+      "art-37",
+      "Artículo 37. Promoción de una cultura inclusiva."
     ]
   ],
   "afectivas": [
@@ -29953,6 +30187,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-12",
       "Artículo 12. Currículos educativos."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación de los "
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-56",
+      "Artículo 56. Objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
     ]
   ],
   "afianzando": [
@@ -31479,6 +31749,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-33",
+      "Artículo 33. Competencias de la Administración de la Co"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-108",
+      "Artículo 108. Cese de la guarda."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-113",
+      "Artículo 113. Menores con características especiales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-118",
+      "Artículo 118. Régimen de visitas, relación o comunicaci"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-120",
+      "Artículo 120. Criterios generales de aplicación en los "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "afrontando": [
@@ -32133,6 +32451,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Diálogo ciudadano."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-10",
+      "Artículo 10. Cooperación transfronteriza e interregiona"
     ]
   ],
   "afd614": [
@@ -32827,6 +33151,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-8",
       "Artículo 8. Afiliación o desvinculación de organizacion"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-23",
+      "Artículo 23. Normas de funcionamiento."
     ]
   ],
   "aftm": [

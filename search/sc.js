@@ -543,6 +543,12 @@ window.BOE_SEARCH_SHARDS["sc"] = {
       "title1",
       "art-7",
       "Artículo 7. Depósitos de sangre y servicios de transfus"
+    ],
+    [
+      "BOE-A-2022-9438",
+      "title1",
+      "art-6",
+      "Artículo 6. Mantenimiento del régimen de intervención a"
     ]
   ],
   "scb": [

@@ -554,5 +554,13 @@ window.BOE_SEARCH_SHARDS["cc"] = {
       "art-46",
       "Artículo 46. Tipo de gravamen."
     ]
+  ],
+  "ccma": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

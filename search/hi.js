@@ -8335,6 +8335,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Transición al sistema educativo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-23",
+      "Artículo 23. Derecho a la Inclusión Social."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-78",
+      "Artículo 78. Responsabilidad en la crianza y formación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-106",
+      "Artículo 106. Ejercicio, duración y objetivos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-126",
+      "Artículo 126. Procedimiento y fases previas en el acogi"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-129",
+      "Artículo 129. Selección de persona o familia acogedora."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
     ]
   ],
   "historica": [
@@ -10903,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-35",
       "Artículo 35. Definición y funciones."
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones y clasificaciones."
     ]
   ],
   "hidraulicos": [
@@ -24479,6 +24521,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-75",
+      "Artículo 75. Personal especializado."
     ]
   ],
   "hipotecados": [
@@ -28281,6 +28329,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "hicieren": [
@@ -29143,6 +29197,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-72",
       "Artículo 72. Adscripción de personal funcionario por ra"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-127",
+      "Artículo 127. Actualización de la valoración."
     ]
   ],
   "hitos": [
@@ -35729,6 +35789,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-57",
       "Artículo 57. Usos industriales de refrigeración y usos "
+    ],
+    [
+      "BOE-A-2022-952",
+      "title5",
+      "art-44",
+      "Artículo 44. Canon del agua."
     ]
   ],
   "hidroelectrico": [
@@ -35857,6 +35923,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-8",
       "Artículo 8. Tasas."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-4",
+      "Artículo 4. Repotenciación."
     ]
   ],
   "hidroelectrica": [
@@ -37667,6 +37739,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-32",
       "Artículo 32. Peces modificados genéticamente."
+    ],
+    [
+      "BOE-A-2022-8642",
+      "title2",
+      "art-9",
+      "Artículo 9. Hibridación de instalaciones renovables."
     ]
   ],
   "hibridas": [
@@ -39375,6 +39453,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-32",
       "Artículo 32. Miembros de pleno derecho."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title4",
+      "art-18",
+      "Artículo 18. Circunscripciones."
     ]
   ],
   "higienica": [
@@ -39509,6 +39593,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-99",
       "Artículo 99. Obligaciones."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-9",
+      "Artículo 9. Uso de mascarillas."
     ]
   ],
   "hidrogeno": [
@@ -40415,6 +40505,42 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-34",
       "Artículo 34. Cuidados."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-32",
+      "Artículo 32. Atención integral a personas con variacion"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-117",
+      "Artículo 117. Medidas de apoyo al acogimiento."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title3",
+      "art-22",
+      "Artículo 22. Atención sanitaria a personas intersexuale"
     ]
   ],
   "hito": [
@@ -40911,6 +41037,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-31",
       "Artículo 31. Competencia sancionadora."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-22",
+      "Artículo 22. Gestión sostenible del regadío."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-31",
+      "Artículo 31. Fomento de los servicios de los ecosistema"
     ]
   ],
   "hidromorfologicas": [
@@ -43215,6 +43353,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title6",
       "art-47",
       "Artículo 47. Actuaciones en materia de enseñanza."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-40",
+      "Artículo 40. Otras iniciativas educativas sobre memoria"
     ]
   ],
   "historiograficas": [
@@ -44883,6 +45027,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-15",
       "Artículo 15. Fabricación de equipos de protección indiv"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "hidrocraqueo": [
@@ -46039,6 +46189,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-3",
       "Artículo 3. Normas complementarias para la producción, "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-8",
+      "Artículo 8. Medidas generales de prevención e higiene."
     ]
   ],
   "hidroalcoholicas": [
@@ -46415,6 +46571,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-36",
       "Artículo 36. Deberes específicos."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title7",
+      "art-76",
+      "Artículo 76. Selecciones del Principado de Asturias."
     ]
   ],
   "historiae": [
@@ -46449,6 +46611,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title5",
       "art-18",
       "Artículo 18. Divulgación de la memoria histórica."
+    ],
+    [
+      "BOE-A-2022-13069",
+      "title1",
+      "art-3",
+      "Artículo 3. Mecenas. Titulares de los proyectos que rec"
     ]
   ],
   "hidrotratamiento": [
@@ -46837,6 +47005,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-5",
       "Artículo 5. Propiedad de las piezas de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title2",
+      "art-10",
+      "Artículo 10. Propiedad de las piezas de caza."
     ]
   ],
   "hipersexualizadas": [
@@ -47363,6 +47537,28 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los y las pacientes."
+    ]
+  ],
+  "hipervinculos": [
+    [
+      "BOE-A-2022-12587",
+      "title3",
+      "art-16",
+      "Artículo 16. Del Patrimonio Documental de la Comunidad "
+    ]
+  ],
+  "hidromasajes": [
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-26",
+      "Artículo 26. Medidas aplicables en nivel de alerta 3."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-27",
+      "Artículo 27. Medidas aplicables en nivel de alerta 4."
     ]
   ]
 };

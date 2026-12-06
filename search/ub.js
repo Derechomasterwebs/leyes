@@ -6339,6 +6339,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-28",
       "Artículo 28. Informe previo de viabilidad y declaración"
+    ],
+    [
+      "BOE-A-2022-5854",
+      "title5",
+      "art-32",
+      "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "ubicada": [
@@ -7599,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title4",
       "art-17",
       "Artículo 17. Comunidades andaluzas en el exterior."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-92",
+      "Artículo 92. Implantación de energías renovables."
     ]
   ],
   "ubicado": [
@@ -9195,6 +9213,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title5",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-7",
+      "Artículo 7. Condiciones de explotación de la actividad."
+    ],
+    [
+      "BOE-A-2022-13533",
+      "title1",
+      "art-11",
+      "Artículo 11. Infracciones muy graves."
     ]
   ],
   "ubicara": [

@@ -16599,6 +16599,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title5",
       "art-62",
       "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title1",
+      "art-5",
+      "Artículo 5. Compatibilidad."
     ]
   ],
   "ajustandolo": [
@@ -17061,6 +17067,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-235",
       "Artículo 235. Actuaciones promovidas por las Administra"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-16",
+      "Artículo 16. Fondo de Contingencia."
     ]
   ],
   "ajardinada": [

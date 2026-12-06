@@ -34,5 +34,13 @@ window.BOE_SEARCH_SHARDS["bs"] = {
       "art-29-9",
       "Artículo 29.1-9 Cuota íntegra por atención ambulatoria."
     ]
+  ],
+  "bst": [
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ]
   ]
 };

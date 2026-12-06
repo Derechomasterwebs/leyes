@@ -8413,6 +8413,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-7",
       "Artículo 7. Ayuda para favorecer el relevo generacional"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-73",
+      "Artículo 73. Criterios de intervención."
     ]
   ],
   "funcionarios": [
@@ -24235,6 +24241,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-54",
       "Artículo 54. Definición, tipología y principios."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores de la actuación de los "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-107",
+      "Artículo 107. De la guarda voluntaria."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-133",
+      "Artículo 133. Obligaciones frente a las personas menore"
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-19",
+      "Artículo 19. Espacios estables de participación ciudada"
     ]
   ],
   "fundamento": [
@@ -26561,6 +26591,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-39",
       "Artículo 39. Propuesta de instrucción, resolución direc"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
     ]
   ],
   "funcionalmente": [
@@ -28619,6 +28661,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-13",
       "Artículo 13. Derechos y obligaciones de las empresas de"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "fundacion": [
@@ -29793,6 +29841,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-36",
       "Artículo 36. Iniciación a instancia de parte."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-114",
+      "Artículo 114. Constitución del acogimiento."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-43",
+      "Artículo 43. Procedimiento general para la constitución"
     ]
   ],
   "futura": [
@@ -32955,6 +33015,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-89",
       "Artículo 89. Clubes deportivos de régimen simplificado."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title3",
+      "art-41",
+      "Artículo 41. Fundaciones del sector público de la Comun"
     ]
   ],
   "funcionalidades": [
@@ -33527,6 +33593,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-41",
       "Artículo 41. Presencia en internet del sector público a"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "funcionar": [
@@ -34393,6 +34465,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-93",
       "Artículo 93. Definición."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-69",
+      "Artículo 69. Derechos en materia de administración elec"
     ]
   ],
   "fumando": [
@@ -35245,6 +35323,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title10",
       "art-146",
       "Artículo 146. Regulación específica de los derechos y d"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-10",
+      "Artículo 10. Distancia de seguridad interpersonal."
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de eventos multitudinarios."
     ]
   ],
   "funiculares": [
@@ -35543,6 +35633,30 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-55",
       "Artículo 55. Justificación de los requisitos para contr"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-35",
+      "Artículo 35. Promoción de las familias."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-104",
+      "Artículo 104. Concepto, competencia y contenido."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-142",
+      "Artículo 142. Requisitos para la adopción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-159",
+      "Artículo 159. Actuaciones."
     ]
   ],
   "funcionara": [
@@ -41231,6 +41345,36 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-44",
       "Artículo 44. Estadísticas y estudios de la comunidad au"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-87",
+      "Artículo 87. Medidas provisionales previas al inicio."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-90",
+      "Artículo 90. Instrucción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-102",
+      "Artículo 102. Cooperación de la familia beneficiaria."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios aplicables a la creación y trans"
+    ],
+    [
+      "BOE-A-2022-6768",
+      "title3",
+      "art-21",
+      "Artículo 21. Evaluación psicopedagógica."
     ]
   ],
   "funde": [
@@ -42989,6 +43133,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-37",
       "Artículo 37. Derecho a la información."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "fundacionales": [
@@ -43675,6 +43825,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-31",
       "Artículo 31. Víctima de la infracción."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-36",
+      "Artículo 36. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-41",
+      "Artículo 41. Organizaciones Comunitarias de Infancia y "
     ]
   ],
   "fusionadas": [
@@ -45975,6 +46137,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la ley de actuación "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "funerales": [
@@ -48471,6 +48639,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-7",
       "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title4",
+      "art-27",
+      "Artículo 27. Composición de la Comisión de Valoración, "
     ]
   ],
   "fundamentadas": [
@@ -49011,6 +49185,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-16",
       "Artículo 16. Concepto."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-21",
+      "Artículo 21. Concepto y requisitos para su constitución"
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title3",
+      "art-25",
+      "Artículo 25. Régimen jurídico."
     ]
   ],
   "funcionarias": [
@@ -51453,6 +51639,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-33",
       "Artículo 33. La revocación de la concesión."
+    ],
+    [
+      "BOE-A-2022-9851",
+      "title1",
+      "art-3",
+      "Artículo 3. Motivo del recurso de casación y resolucion"
     ]
   ],
   "funcionado": [
@@ -51799,6 +51991,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-4",
       "Artículo 4. Fines del Sistema Educativo Vasco."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-10",
+      "Artículo 10. Administración independiente."
     ]
   ],
   "fusionado": [
@@ -54025,6 +54223,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Exenciones."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-32",
+      "Artículo 32. Fomento de la economía social en el medio "
     ]
   ],
   "funcionariado": [
@@ -54243,6 +54447,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-26",
       "Artículo 26. Personal inspector."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-40",
+      "Artículo 40. Otras iniciativas educativas sobre memoria"
     ]
   ],
   "fundo": [
@@ -54463,6 +54673,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-92",
       "Artículo 92. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title5",
+      "art-55",
+      "Artículo 55. Criterios especiales sobre la prueba de he"
     ]
   ],
   "funebres": [
@@ -54615,6 +54831,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-3",
       "Artículo 3. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-8",
+      "Artículo 8. Procedimiento para el desarrollo de activid"
     ]
   ],
   "fueloleos": [
@@ -57075,6 +57297,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-25",
       "Artículo 25. Zonas aptas y zonas de interés."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-63",
+      "Artículo 63. Requisitos para el establecimiento de gran"
     ]
   ],
   "fungible": [
@@ -57899,6 +58127,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-32",
       "Artículo 32. Miembros de pleno derecho."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title4",
+      "art-18",
+      "Artículo 18. Circunscripciones."
     ]
   ],
   "fundador": [
@@ -58697,6 +58931,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-23",
       "Artículo 23. Centros para el alojamiento temporal de an"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-139",
+      "Artículo 139. Conciliación, reparación y medidas correc"
     ]
   ],
   "fuerte": [
@@ -61643,6 +61889,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-12",
       "Artículo 12. Promoción de fundaciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-2",
+      "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "fundamentarla": [

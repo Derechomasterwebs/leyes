@@ -684,5 +684,13 @@ window.BOE_SEARCH_SHARDS["fc"] = {
       "art-29-12",
       "Artículo 29.1-12 Cuota íntegra por otros conceptos."
     ]
+  ],
+  "fcrcat": [
+    [
+      "BOE-A-2022-4209",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad del Fondo Complementario de Riesg"
+    ]
   ]
 };

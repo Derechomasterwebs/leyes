@@ -46,5 +46,31 @@ window.BOE_SEARCH_SHARDS["lt"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "ltb": [
+    [
+      "BOE-A-2022-12291",
+      "title3",
+      "art-10",
+      "Artículo 10. Reconocimiento y apoyo institucional."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-26",
+      "Artículo 26. Protección de la diversidad familiar."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-29",
+      "Artículo 29. Necesidades de las personas LGTBI en el si"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-52",
+      "Artículo 52. Igualdad de derechos y oportunidades de pe"
+    ]
   ]
 };

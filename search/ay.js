@@ -3903,6 +3903,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title1",
+      "art-5",
+      "Artículo 5. Políticas públicas y objetivos."
     ]
   ],
   "ayuntamiento": [
@@ -5943,6 +5949,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title3",
       "art-11",
       "Artículo 11. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-20",
+      "Artículo 20. Derecho a la Educación."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-73",
+      "Artículo 73. Instrumentos de cooperación para el impuls"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-20",
+      "Artículo 20. Subvenciones Públicas."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-94",
+      "Artículo 94. Promoción industrial."
     ]
   ],
   "ayude": [
@@ -6205,6 +6235,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-50",
       "Artículo 50. Mapa de Servicios Sociales de la Comunidad"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-44",
+      "Artículo 44. Protección de la imagen."
     ]
   ],
   "ayudarles": [
@@ -6341,6 +6377,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas en riesgo de excl"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-75",
+      "Artículo 75. Personal especializado."
     ]
   ],
   "ayamonte": [
@@ -6437,6 +6485,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-23",
       "Artículo 23. Solicitud."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-29",
+      "Artículo 29. Asunción de responsabilidades."
     ]
   ],
   "ayudantia": [
@@ -6591,6 +6645,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-9",
       "Artículo 9. Profesión de entrenador o entrenadora."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-27",
+      "Artículo 27. Apoyo a las actividades agrícolas, ganader"
     ]
   ],
   "ayegui": [
@@ -6703,6 +6763,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-85",
       "Artículo 85. Aprendizajes."
+    ]
+  ],
+  "ayudadas": [
+    [
+      "BOE-A-2022-8833",
+      "title5",
+      "art-64",
+      "Artículo 64. Derechos y deberes de la ciudadanía."
     ]
   ]
 };

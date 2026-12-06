@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["ak"] = {
       "art-3",
       "Artículo 3. Funciones del Órgano de coordinación del Si"
     ]
+  ],
+  "ake": [
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-16",
+      "Artículo 16. Red Vasca de Desarrollo Rural."
+    ]
   ]
 };

@@ -13355,6 +13355,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-33",
       "Artículo 33. Deporte."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title4",
+      "art-52",
+      "Artículo 52. Procedimiento de evaluación."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "amistad": [
@@ -13639,6 +13651,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "ampliables": [
@@ -17105,6 +17123,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-8",
       "Artículo 8. Medidas extraordinarias en relación con la "
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title3",
+      "art-21",
+      "Artículo 21. Establecimiento de niveles de alerta."
     ]
   ],
   "ampara": [
@@ -17665,6 +17689,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Valores y principios de la acción voluntari"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title4",
+      "art-46",
+      "Artículo 46. Accesibilidad de los archivos."
     ]
   ],
   "ampliarse": [
@@ -20939,6 +20969,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-47",
       "Artículo 47. El capital social."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "ambulancia": [
@@ -21357,6 +21393,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-35",
       "Artículo 35. De las colecciones en las bibliotecas inte"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-5",
+      "Artículo 5. Vinculación de los créditos de gastos del p"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-8",
+      "Artículo 8. Transferencias de crédito."
     ]
   ],
   "amortizaciones": [
@@ -24209,6 +24257,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-66",
       "Artículo 66. Régimen general."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "amplia": [
@@ -25407,6 +25461,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-17",
       "Artículo 17. Tasaciones."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "amortizada": [
@@ -26881,6 +26941,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-29",
       "Artículo 29. Titularidad y protección."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-65",
+      "Artículo 65. Transporte de piezas de caza muertas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title9",
+      "art-66",
+      "Artículo 66. Transporte y suelta de piezas de caza viva"
+    ],
+    [
+      "BOE-A-2022-10044",
+      "title2",
+      "art-17",
+      "Artículo 17. Tratamientos tasados de datos personales e"
     ]
   ],
   "amparara": [
@@ -28491,6 +28569,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-123",
       "Artículo 123. Consideración de situación crítica de una"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title6",
+      "art-39",
+      "Artículo 39. Fiscalización y normativa presupuestaria."
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-16",
+      "Artículo 16. Informe provisional."
     ]
   ],
   "amenazados": [
@@ -30293,6 +30383,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-6",
       "Artículo 6. Comercio, donación o cesión de animales."
+    ],
+    [
+      "BOE-A-2022-13067",
+      "title2",
+      "art-6",
+      "Artículo 6. Entidades de la economía social y solidaria"
     ]
   ],
   "amenazada": [
@@ -30613,6 +30709,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-117",
       "Artículo 117. Catálogo Riojano de Especies Amenazadas."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title4",
+      "art-32",
+      "Artículo 32. Vedados de caza."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title5",
+      "art-37",
+      "Artículo 37. Contenido de los planes de ordenación cine"
     ]
   ],
   "amplian": [
@@ -30759,6 +30867,24 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-59",
       "Artículo 59. Planes de Gestión de Especies Piscícolas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title2",
+      "art-16",
+      "Artículo 16. Actualización de los mapas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title5",
+      "art-53",
+      "Artículo 53. Funciones del Consejo Asesor de la Memoria"
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title2",
+      "art-7",
+      "Artículo 7. Mapas de localización de restos."
     ]
   ],
   "amparen": [
@@ -34379,6 +34505,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-64",
       "Artículo 64. Vinculación."
+    ],
+    [
+      "BOE-A-2022-8833",
+      "title2",
+      "art-11",
+      "Artículo 11. Principios de organización y de funcionami"
     ]
   ],
   "ambulatorio": [
@@ -34973,6 +35105,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-43",
       "Artículo 43. Principios comunes."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title1",
+      "art-3",
+      "Artículo 3. Exclusiones."
     ]
   ],
   "ambulantes": [
@@ -35709,6 +35847,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title11",
       "art-136",
       "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-53",
+      "Artículo 53. Infracciones graves."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios orientadores de la actuación de "
     ]
   ],
   "amenace": [
@@ -35885,6 +36035,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-159",
       "Artículo 159. Infracciones de otras personas."
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title3",
+      "art-18",
+      "Artículo 18. De la reparación y reconocimiento."
     ]
   ],
   "amigo": [
@@ -36479,6 +36635,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-57",
       "Artículo 57. Base liquidable en los usos urbanos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios generales de modificación de gas"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-8",
+      "Artículo 8. Transferencias de crédito."
     ]
   ],
   "amoniaco": [
@@ -37369,6 +37537,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-43",
       "Artículo 43. Destino del Fondo de residuos."
+    ],
+    [
+      "BOE-A-2022-6451",
+      "title2",
+      "art-14",
+      "Artículo 14. Inversiones financiables."
     ]
   ],
   "amenazadas": [
@@ -38547,6 +38721,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-45",
       "Artículo 45. Plazo de duración de los contratos."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-38",
+      "Artículo 38. Operaciones de endeudamiento a largo plazo"
     ]
   ],
   "amnistia": [
@@ -38723,6 +38903,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "articulo-septimo-mayoria-necesaria-para-la-aprobacion-de-med",
       "Artículo séptimo. Mayoría necesaria para la aprobación "
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-6",
+      "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "amplias": [
@@ -38971,6 +39163,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-34",
       "Artículo 34. Unidad geográfica menor y unidad geográfic"
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title3",
+      "art-94",
+      "Artículo 94. Promoción industrial."
     ]
   ],
   "amistosas": [
@@ -40279,6 +40477,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-11",
       "Artículo 11. Planes específicos de actuación."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-8",
+      "Artículo 8. Entornos amigables y forma de comunicación."
     ]
   ],
   "ambiguedades": [
@@ -40471,6 +40675,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title14",
       "art-197",
       "Artículo 197. Infracciones leves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-138",
+      "Artículo 138. Convivencia en los centros."
     ]
   ],
   "amonestaciones": [
@@ -40675,6 +40885,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-37",
       "Artículo 37. Dispensación de medicamentos."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-45",
+      "Artículo 45. Comisiones."
     ]
   ],
   "amarras": [
@@ -41101,6 +41317,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Catálogo de Juegos y Apuestas."
+    ],
+    [
+      "BOE-A-2022-12387",
+      "title5",
+      "art-27",
+      "Artículo 27. Casinos de juego."
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title3",
+      "art-11",
+      "Artículo 11. Juegos de casino."
     ]
   ],
   "ambientalmente": [
@@ -42005,6 +42233,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-421-6",
       "Artículo 421-6. Interpretación de las disposiciones tes"
+    ],
+    [
+      "BOE-A-2022-2542",
+      "title2",
+      "art-19",
+      "Artículo 19. Contenido de los informes de fiscalización"
     ]
   ],
   "amojonadas": [
@@ -43505,6 +43739,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-71",
       "Artículo 71. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-8",
+      "Artículo 8. Entornos amigables y forma de comunicación."
     ]
   ],
   "amo": [
@@ -43839,6 +44079,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-34",
       "Artículo 34. Régimen de venta o sustitución forzosas."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-11",
+      "Artículo 11. Incorporación de remanentes de crédito."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title2",
+      "art-24",
+      "Artículo 24. Módulos económicos de los centros educativ"
     ]
   ],
   "ampliatoria": [
@@ -44223,6 +44475,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-34",
       "Artículo 34. Unidad geográfica menor y unidad geográfic"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title6",
+      "art-60",
+      "Artículo 60. Clasificación de las infracciones."
     ]
   ],
   "amc": [
@@ -44717,6 +44975,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-13",
       "Artículo 13. Secretaría de Estado para Iberoamérica y e"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title4",
+      "art-40",
+      "Artículo 40. Avales de la Generalidad."
     ]
   ],
   "amueblamientos": [
@@ -44885,6 +45149,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios rectores."
     ]
   ],
   "amilaceos": [
@@ -45083,6 +45353,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title6",
       "art-223",
       "Artículo 223."
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-12",
+      "Artículo 12. Competencias específicas en materia de mod"
     ]
   ],
   "amamantar": [
@@ -45433,6 +45709,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-38",
+      "Artículo 38. Actuaciones en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-19",
+      "Artículo 19. Derecho a la protección de la salud."
     ]
   ],
   "amenazantes": [
@@ -45533,6 +45821,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title7",
+      "art-47",
+      "Artículo 47. Armas, dispositivos auxiliares, municiones"
     ]
   ],
   "ampliacio": [
@@ -45965,6 +46259,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title4",
       "art-94",
       "Artículo 94. Sujetos responsables por llamadas al númer"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-93",
+      "Artículo 93. Alegaciones y trámite de audiencia."
     ]
   ],
   "amenazadoras": [
@@ -46145,6 +46445,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-13-ter",
       "Artículo 13 ter. Deducciones en la cuota del impuesto s"
+    ],
+    [
+      "BOE-A-2022-952",
+      "title1",
+      "art-10",
+      "Artículo 10. Créditos ampliables."
     ]
   ],
   "ambi": [

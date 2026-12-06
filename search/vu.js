@@ -1659,6 +1659,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-101",
       "Artículo 101. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title3",
+      "art-54",
+      "Artículo 54. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-63",
+      "Artículo 63. Carácter prioritario y finalidades."
     ]
   ],
   "vulnerado": [
@@ -2497,6 +2509,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-8",
       "Artículo 8. Competencias del Gobierno de las Illes Bale"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-85",
+      "Artículo 85. Situaciones de desamparo."
     ]
   ],
   "vulnera": [
@@ -3799,6 +3817,42 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-114",
       "Artículo 114. Mediación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios de actuación."
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title3",
+      "art-8",
+      "Artículo 8. Composición."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-48",
+      "Artículo 48. Inspección e incoación del procedimiento d"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-74",
+      "Artículo 74. Derechos específicos de las personas menor"
+    ],
+    [
+      "BOE-A-2022-7640",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "vulnerables": [
@@ -6651,6 +6705,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-98",
       "Artículo 98. Ofertas anormalmente bajas."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-51",
+      "Artículo 51. Formación de los cuerpos de Policía Local "
     ]
   ],
   "vuelta": [
@@ -7361,6 +7421,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-61",
       "Artículo 61. Prestaciones económicas."
+    ],
+    [
+      "BOE-A-2022-1276",
+      "title6",
+      "art-39",
+      "Artículo 39. La Comisión de la Memoria."
     ]
   ],
   "vulnerabilidad": [
@@ -9011,6 +9077,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-39",
       "Artículo 39. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2022-12587",
+      "title7",
+      "art-47",
+      "Artículo 47. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-69",
+      "Artículo 69. Infracción administrativa."
     ]
   ],
   "vuelvan": [
@@ -10133,6 +10211,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-cuarto-tipo-impositivo-del-impuesto-sobre-el-valor-",
       "Artículo cuarto. Tipo impositivo del Impuesto sobre el "
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title4",
+      "art-64",
+      "Artículo 64. Actuaciones de prevención."
+    ],
+    [
+      "BOE-A-2022-5853",
+      "title2",
+      "art-8",
+      "Artículo 8. Colaboración con el sector privado."
+    ],
+    [
+      "BOE-A-2022-3601",
+      "title6",
+      "art-33",
+      "Artículo 33. Apoyo y protección en situación de especia"
     ]
   ],
   "vui": [
@@ -10295,6 +10391,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-6",
       "Artículo 6. Sistema de cooperación de la Comunidad Autó"
+    ],
+    [
+      "BOE-A-2022-12944",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito aplicación."
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la igualdad de trato, de oportuni"
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al honor, a la intimidad y a la pr"
     ]
   ],
   "vulnerabilidades": [

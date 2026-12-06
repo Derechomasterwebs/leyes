@@ -12725,6 +12725,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-76",
       "Artículo 76. Prescripción de infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2022-11228",
+      "title10",
+      "art-86",
+      "Artículo 86. De la prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -16615,6 +16621,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2022-12588",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de disposición normativa de caráct"
+    ],
+    [
+      "BOE-A-2022-12589",
+      "title3",
+      "art-15",
+      "Artículo 15. Funciones de Lurralde."
     ]
   ],
   "volcanicas": [
@@ -17411,6 +17429,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-46",
       "Artículo 46. Atributos peculiares de la mediación de co"
+    ],
+    [
+      "BOE-A-2022-12291",
+      "title4",
+      "art-30",
+      "Artículo 30. Atención integral a personas transexuales "
+    ],
+    [
+      "BOE-A-2022-11961",
+      "title4",
+      "art-48",
+      "Artículo 48. Principios del deporte en edad escolar."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-159",
+      "Artículo 159. Actuaciones."
     ]
   ],
   "volado": [
@@ -20081,6 +20117,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-20",
       "Artículo 20. Funcionamiento."
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-25",
+      "Artículo 25. Campaña electoral, duración y campaña inst"
     ]
   ],
   "votarse": [
@@ -20453,6 +20495,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-59",
       "Artículo 59. Debates sobre la actuación de política gen"
+    ],
+    [
+      "BOE-A-2022-10043",
+      "title5",
+      "art-26",
+      "Artículo 26. Distribución de espacios de propaganda ele"
     ]
   ],
   "votaron": [
@@ -23651,6 +23699,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title4",
       "art-32",
       "Artículo 32. Consejo de Administración."
+    ],
+    [
+      "BOE-A-2022-2541",
+      "title1",
+      "art-4",
+      "Artículo 4. Comisiones liquidadoras."
     ]
   ],
   "voluminosos": [
@@ -24511,6 +24565,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2022-8641",
+      "title5",
+      "art-123",
+      "Artículo 123. Disposiciones generales."
     ]
   ],
   "volviesen": [
@@ -26943,6 +27003,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de la actividad de jueg"
+    ],
+    [
+      "BOE-A-2022-6677",
+      "title2",
+      "art-4",
+      "Artículo 4. Principios rectores de la actividad de los "
     ]
   ]
 };
