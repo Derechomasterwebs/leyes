@@ -12545,6 +12545,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-32",
       "Artículo 32. Mandatos de enajenación y desinversión."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "negro": [
@@ -22441,6 +22465,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-16",
       "Artículo 16. Integración del personal laboral fijo de l"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-33",
+      "Artículo 33. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "negociables": [
@@ -33821,6 +33851,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-9",
       "Artículo 9. Funciones del departamento competente en ma"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "negar": [
@@ -34847,6 +34883,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-40",
+      "Artículo 40. Retribuciones."
     ]
   ],
   "neutralizacion": [
@@ -39237,6 +39279,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-51",
       "Artículo 51. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe de evaluación de impacto de género."
     ]
   ],
   "negandoles": [

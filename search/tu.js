@@ -7591,6 +7591,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-161",
       "Artículo 161. Organización."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
     ]
   ],
   "tutora": [
@@ -16919,6 +16925,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "tudela": [
@@ -26287,6 +26299,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-154",
       "Artículo 154. Organización de la formación permanente."
+    ],
+    [
+      "BOE-A-2010-3377",
+      "title1",
+      "art-1",
+      "Artículo 1. Planes de evaluación de la función docente."
     ]
   ],
   "tutoras": [
@@ -29323,6 +29341,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "turbar": [
@@ -30889,6 +30913,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-29",
       "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tubuladura": [

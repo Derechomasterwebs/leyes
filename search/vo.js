@@ -14249,6 +14249,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-92",
       "Artículo 92. Moción de censura."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-37",
+      "Artículo 37. Aprobación de la iniciativa."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-42",
+      "Artículo 42. Aprobación de la iniciativa."
     ]
   ],
   "voluntariado": [
@@ -17005,6 +17023,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-38",
       "Artículo 38. Protección del patrimonio natural y cultur"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-39",
+      "Artículo 39. Requisitos."
     ]
   ],
   "volcanicas": [
@@ -21791,6 +21815,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-31",
       "Artículo 31. Infracciones con abuso del cargo."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-31",
+      "Artículo 31. Objeto y ámbito de la consulta."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-53",
+      "Artículo 53. Votación y escrutinio."
     ]
   ],
   "volantes": [
@@ -25229,6 +25265,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-70",
       "Artículo 70. Papeletas y actas de una consulta ciudadan"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-51",
+      "Artículo 51. Votación."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "voluntades": [
@@ -25717,6 +25765,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "volviesen": [
@@ -25903,6 +25963,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-132-quater",
       "Artículo 132 quáter. Votación electrónica."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "volviese": [
@@ -27285,6 +27351,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-18",
       "Artículo 18. Desarrollo de las sesiones y de las delibe"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-11",
+      "Artículo 11. Votación."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-13",
+      "Artículo 13. La presidencia."
     ]
   ],
   "volar": [

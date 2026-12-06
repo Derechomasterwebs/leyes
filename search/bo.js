@@ -10137,6 +10137,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "botanica": [
@@ -12139,6 +12145,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-47",
       "Artículo 47. Exenciones y bonificaciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "bombeo": [
@@ -14015,6 +14027,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title35",
       "art-171",
       "Artículo 171. Régimen jurídico del Instituto Valenciano"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "bomberos": [
@@ -17355,6 +17373,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "bonn": [
@@ -17847,6 +17871,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-66",
       "Artículo 66. Actividades turísticas complementarias y c"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "bolsos": [
@@ -19137,6 +19167,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-43",
       "Artículo 43. Cuota tributaria y tipos de gravamen."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
     ]
   ],
   "bolonia": [
@@ -19221,6 +19257,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-69",
       "Artículo 69. Un importante patrimonio cultural ligado a"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "bochas": [
@@ -20439,6 +20481,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-18",
       "Artículo 18. Boletos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "bocadillos": [
@@ -24009,6 +24075,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "borgona": [
@@ -24241,6 +24313,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "boboras": [
@@ -24993,6 +25071,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Autorización y constitución."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "bob": [

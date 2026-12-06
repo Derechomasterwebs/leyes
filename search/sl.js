@@ -151,6 +151,12 @@ window.BOE_SEARCH_SHARDS["sl"] = {
       "title1",
       "art-9",
       "Artículo 9. Empresas socialmente responsables."
+    ],
+    [
+      "BOE-A-2010-13217",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Europea d"
     ]
   ]
 };

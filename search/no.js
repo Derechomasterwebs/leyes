@@ -13447,6 +13447,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-74",
       "Artículo 74. Requisitos para la creación de entidades l"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "notorio": [
@@ -14103,6 +14109,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-32",
       "Artículo 32. Intervención del servicio."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "normalidad": [
@@ -38831,6 +38843,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-55",
       "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title3",
+      "art-9",
+      "Artículo 9. Administrador de candidatura y administrado"
     ]
   ],
   "nominativas": [
@@ -49673,6 +49691,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-35",
+      "Artículo 35. Condecoraciones, premios, honores y distin"
     ]
   ],
   "notifican": [
@@ -49809,6 +49833,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-69",
+      "Artículo 69. Cambios de uso."
     ]
   ],
   "nominales": [
@@ -52295,6 +52325,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "noches": [
@@ -55579,6 +55615,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-ter",
+      "Artículo 56 ter. Requisitos."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title3",
+      "art-7",
+      "Artículo 7. Compensaciones económicas. Financiación."
     ]
   ],
   "notoria": [
@@ -60355,6 +60403,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-6",
       "Artículo 6. Composición."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-17",
+      "Artículo 17. Gobierno."
     ]
   ],
   "nominas": [
@@ -60861,6 +60915,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-14",
       "Artículo 14. Funciones del Jefe del Servicio de Gestión"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión de la tesorería."
     ]
   ],
   "notificandolo": [
@@ -64011,6 +64071,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-37",
       "Artículo 37. Tipicidad y prescripción."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title4",
+      "art-61",
+      "Artículo 61. Acuerdos de valoración previa vinculante."
     ]
   ],
   "notificante": [
@@ -65211,6 +65277,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-60",
       "Artículo 60. Órganos competentes para el arrendamiento "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-69",
+      "Artículo 69. Cambios de uso."
     ]
   ],
   "notoriedad": [
@@ -65531,6 +65603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-29",
       "Artículo 29. Documentación aneja a la solicitud."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-36",
+      "Artículo 36. Relaciones de convivencia de ayuda mutua."
     ]
   ],
   "nobiliarios": [
@@ -67197,6 +67275,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-76",
       "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
     ]
   ],
   "notificase": [
@@ -69125,6 +69209,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos de las campañas institucionales."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title3",
+      "art-7",
+      "Artículo 7. Obligaciones de protección de las denominac"
     ]
   ],
   "novedosas": [
@@ -69509,6 +69599,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-125",
       "Artículo 125. Los centros de educación especial."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "notificarselo": [
@@ -71785,6 +71881,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-129",
       "Artículo 129. Edificaciones y construcciones inadecuada"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "novillas": [
@@ -71995,6 +72097,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-109",
       "Artículo 109. Comunicaciones de las comunidades autónom"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "nos": [
@@ -74437,6 +74545,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "novallas": [
@@ -74489,6 +74603,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-62",
       "Artículo 62. Patrimonio y recursos naturales."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "noge": [

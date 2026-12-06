@@ -1951,6 +1951,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
     ]
   ],
   "dure": [
@@ -4087,6 +4093,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-44",
       "Artículo 44. Acuerdos de colaboración y cauces de coord"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "duplicidades": [
@@ -12707,6 +12719,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-17",
       "Artículo 17. Ingreso y promoción en los cuerpos de la f"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "duplicadas": [
@@ -13851,6 +13869,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "duchas": [
@@ -17127,6 +17151,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "duelas": [
@@ -18983,6 +19013,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "duruelo": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

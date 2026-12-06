@@ -85,6 +85,12 @@ window.BOE_SEARCH_SHARDS["dq"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "dqb1": [

@@ -20415,6 +20415,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-32",
       "Artículo 32. Servicios portuarios."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "realice": [
@@ -29237,6 +29243,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-24",
       "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-51",
+      "Artículo 51. Sistemas selectivos."
     ]
   ],
   "reales": [
@@ -45259,6 +45271,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Efectos de la aprobación de proyectos."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-6",
+      "Artículo 6. Nueva redacción del apartado 4 del artículo"
     ]
   ],
   "refundido": [
@@ -138277,6 +138295,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-75",
       "Artículo 75. Personas responsables."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "respectivamente": [
@@ -168849,6 +168873,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-45",
       "Artículo 45. Garantías."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "reglamentario": [
@@ -200361,6 +200403,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-20",
       "Artículo 20. Crédito global."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-61",
+      "Artículo 61.Régimen de personal."
     ]
   ],
   "recogida": [
@@ -238899,6 +238947,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "restringido": [
@@ -254625,6 +254685,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificación parcial de la Ley 13/2002, de "
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Nombramiento del consejero secretario o co"
     ]
   ],
   "reconstruccion": [
@@ -266147,6 +266213,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-19",
       "Artículo 19. Retribución de los órganos de representaci"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-17",
+      "Artículo 17. Control de eficacia y eficiencia."
     ]
   ],
   "recoger": [
@@ -276757,6 +276829,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-9",
+      "Artículo 9. Mandato."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-8",
+      "Artículo 8. Presidencia del Consejo Social de la Univer"
     ]
   ],
   "renovada": [
@@ -292615,6 +292699,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-68",
       "Artículo 68. Funciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-23",
+      "Artículo 23. Garantías."
     ]
   ],
   "retribuido": [
@@ -308709,6 +308799,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-22",
       "Artículo 22. Acceso al Catálogo del Patrimonio Cultural"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "retrasare": [
@@ -331605,6 +331701,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-64",
       "Artículo 64. Procedimiento de licencia de actividad."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "responderan": [
@@ -342373,6 +342475,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24-bis",
       "Artículo 24 bis. Sanciones por infracciones múltiples."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "redunden": [
@@ -344105,6 +344213,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-99",
       "Artículo 99. Excedentes de fondos."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-23",
+      "Artículo 23. Finalidad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-25",
+      "Artículo 25. Responsabilidad en la tramitación de los p"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "retraso": [
@@ -348801,6 +348927,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Revisión de los actos de aplicación del ca"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-49",
+      "Artículo 49. Selección."
     ]
   ],
   "retributiva": [
@@ -355993,6 +356125,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-150",
       "Artículo 150. Calificación como cooperativas sin ánimo "
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "resultaren": [
@@ -356655,6 +356793,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-55",
       "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title8",
+      "art-39",
+      "Artículo 39. Supervisión de los órganos de gestión por "
     ]
   ],
   "redactara": [
@@ -360835,6 +360979,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de recogida, autenticación, "
     ]
   ],
   "redactada": [
@@ -393477,6 +393627,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-66",
       "Artículo 66. Concurso de normas: prejudicialidad penal."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-106",
+      "Artículo 106. Prescripción de las infracciones y sancio"
     ]
   ],
   "realizare": [
@@ -396703,6 +396859,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-44",
       "Artículo 44. Especialidades."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos de restauración."
     ]
   ],
   "requeridas": [
@@ -401773,6 +401935,84 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-11",
       "Artículo 11. Procesos electorales y de referendo."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-31",
+      "Artículo 31. Objeto y ámbito de la consulta."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-32",
+      "Artículo 32. Materias excluidas."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-33",
+      "Artículo 33. Modalidades de consultas populares por vía"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-34",
+      "Artículo 34. Naturaleza de la consulta."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-36",
+      "Artículo 36. Iniciativa."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-44",
+      "Artículo 44. Fecha de la consulta."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-46",
+      "Artículo 46. Administración electoral."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-47",
+      "Artículo 47. Campaña informativa."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-48",
+      "Artículo 48. Espacios informativos en los medios de com"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-55",
+      "Artículo 55. Registro de consultas populares por vía de"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-57",
+      "Artículo 57. Recogida de firmas por medios electrónicos"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías y transparencia."
     ]
   ],
   "regido": [
@@ -402111,6 +402351,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-89",
       "Artículo 89. Régimen de concertación."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencias del Área Metropolitana de Bar"
     ]
   ],
   "recabados": [
@@ -408187,6 +408433,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-96",
       "Artículo 96. Modificación del texto refundido de la leg"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title7",
+      "art-46",
+      "Artículo 46. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación y refundición."
     ]
   ],
   "refundir": [
@@ -413469,6 +413727,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "reservandose": [
@@ -424367,6 +424631,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Los principios rectores del sistema educati"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención al ciudadano."
     ]
   ],
   "recibirlas": [
@@ -426101,6 +426371,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title10",
       "art-47",
       "Artículo 47. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de los principios rectores del mod"
     ]
   ],
   "requieren": [
@@ -432927,6 +433203,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-66",
       "Artículo 66. Composición y funcionamiento."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-21",
+      "Artículo 21. Legitimados para solicitar el dictamen."
     ]
   ],
   "restringidas": [
@@ -436483,6 +436765,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-55",
       "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-52",
+      "Artículo 52. Movilidad."
     ]
   ],
   "recogiera": [
@@ -437113,6 +437401,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-20",
       "Artículo 20. Entidades del sistema autonómico de protec"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "revisado": [
@@ -440765,6 +441059,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Adopción de medidas cautelares en supuesto"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-55",
+      "Artículo 55. Revocación, extinción y caducidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-73",
+      "Artículo 73. Vigencia y revocación de las autorizacione"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-75",
+      "Artículo 75. Vigencia y revocación de las autorizacione"
     ]
   ],
   "reclamantes": [
@@ -460813,6 +461125,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-9",
+      "Artículo 9. Mandato."
     ]
   ],
   "retenciones": [
@@ -471155,6 +471473,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-96",
       "Artículo 96. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-16",
+      "Artículo 16. Elección, nombramiento y duración del mand"
     ]
   ],
   "reproduccion": [
@@ -476517,6 +476841,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-6",
       "Artículo 6. Requisitos para ser entidad miembro de plen"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-45",
+      "Artículo 45. Clases de viviendas de protección pública."
     ]
   ],
   "recompra": [
@@ -485493,6 +485823,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-51",
       "Artículo 51. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-36",
+      "Artículo 36. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-69",
+      "Artículo 69. Plazo de resolución en los procedimientos "
     ]
   ],
   "reservara": [
@@ -487119,6 +487461,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-85",
       "Artículo 85. Ejercicio económico."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución expresa."
     ]
   ],
   "rechazando": [
@@ -492185,6 +492533,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
     ]
   ],
   "recupere": [
@@ -508667,6 +509021,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen jurídico de sus actos."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "restringidos": [
@@ -509961,6 +510321,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "recogerse": [
@@ -512059,6 +512425,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-32",
       "Artículo 32. Mandatos de enajenación y desinversión."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-19",
+      "Artículo 19. Ahorro energético y sostenibilidad."
     ]
   ],
   "reutilizados": [
@@ -512307,6 +512679,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-3",
       "Artículo 3. Concepto de libro de texto."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title5",
+      "art-25",
+      "Artículo 25. Reutilización de las aplicaciones y los se"
     ]
   ],
   "reciclado": [
@@ -516971,6 +517349,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-69",
+      "Artículo 69. Sanciones."
     ]
   ],
   "revelara": [
@@ -518481,6 +518865,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencia."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title3",
+      "art-18",
+      "Artículo 18. Consulta preceptiva."
     ]
   ],
   "reiterados": [
@@ -520713,6 +521103,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-27",
       "Artículo 27. Valor del complemento que retribuye la pre"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-18",
+      "Artículo 18. Ejecución subsidiaria."
     ]
   ],
   "reiterarse": [
@@ -521111,6 +521507,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-25",
       "Artículo 25. Multas coercitivas y reparación de los dañ"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-125",
+      "Artículo 125. Reparación del daño e indemnizaciones."
     ]
   ],
   "recogieran": [
@@ -522729,6 +523131,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento de la Asamblea."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de regulación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "replanteado": [
@@ -526819,6 +527239,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-53",
       "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
     ]
   ],
   "regulaciones": [
@@ -531239,6 +531665,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de Castill"
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "reclame": [
@@ -533317,6 +533761,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-100",
       "Artículo 100. Privilegio en caso de reducción de capita"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "recuperen": [
@@ -544373,6 +544823,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-10",
       "Artículo 10. Agencia Tributaria de Galicia."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "repostar": [
@@ -550933,6 +551389,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de los principios rectores del mod"
     ]
   ],
   "reexportados": [
@@ -552927,6 +553389,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Modalidades de venta ambulante o no sedenta"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
     ]
   ],
   "retenidas": [
@@ -553391,6 +553859,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Beneficiarios."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "repercutidas": [
@@ -562841,6 +563315,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-36",
       "Artículo 36. Otras medidas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-73",
+      "Artículo 73. Restablecimiento de la legalidad."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "rectifican": [
@@ -563633,6 +564119,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sobre la duración del régime"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-50",
+      "Artículo 50. Duración del régimen legal de protección."
     ]
   ],
   "revocarla": [
@@ -566605,6 +567097,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
     ]
   ],
   "resenada": [
@@ -567133,6 +567637,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-28",
       "Artículo 28. Efectos y condiciones de la integración en"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de información para la participación"
     ]
   ],
   "relaciona": [
@@ -567993,6 +568503,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Forma de ejercicio de la participación inst"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen especial de Arán."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title5",
+      "art-24",
+      "Artículo 24. Relaciones con el Parlamento."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title5",
+      "art-25",
+      "Artículo 25. Relaciones con el Gobierno."
     ]
   ],
   "remunerara": [
@@ -572487,6 +573015,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-12",
       "Artículo 12. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de funcionamiento en régimen "
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorización de funcionamiento con Ayuntam"
     ]
   ],
   "recuperara": [
@@ -573503,6 +574043,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-167",
       "Artículo 167. Socios de naturaleza o de utilidad públic"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-29",
+      "Artículo 29. Contratos."
     ]
   ],
   "reducidas": [
@@ -575751,6 +576297,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-34",
       "Artículo 34. Gastos y ayudas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-56",
+      "Artículo 56. Efectos de la revocación, la extinción y l"
     ]
   ],
   "refugiadas": [
@@ -580307,6 +580859,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-32",
       "Artículo 32. Del informe anual."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-55",
+      "Artículo 55. Registro de consultas populares por vía de"
     ]
   ],
   "residen": [
@@ -593877,6 +594435,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Iniciación del procedimiento."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-11",
+      "Artículo 11. Derecho a recabar la colaboración en la re"
     ]
   ],
   "resistieren": [
@@ -597979,6 +598543,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-76",
       "Artículo 76. Deberes del titular de la actividad turíst"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "repetirlo": [
@@ -598749,6 +599319,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de pareja de hecho y ámbito de apl"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Zona de influencia entre salones recre"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "renunciante": [
@@ -603109,6 +603691,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-7",
       "Artículo 7. Estatuto personal de las vocales y los voca"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de sufragio pasivo."
     ]
   ],
   "reproducido": [
@@ -604051,6 +604645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-28",
       "Artículo 28. Normas comunes de los estatutos jurídicos "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-32",
+      "Artículo 32. Jefatura del Cuerpo."
     ]
   ],
   "restaurativa": [
@@ -607391,6 +607991,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-60",
       "Artículo 60. Comité de Auditoría."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese de miembros del Consejo Consultivo."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-16",
+      "Artículo 16. Elección, nombramiento y duración del mand"
     ]
   ],
   "recogiendose": [
@@ -610539,6 +611151,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-40",
       "Artículo 40. Mandato y estatuto de los consejeros gener"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Miembros designados."
     ]
   ],
   "retirarla": [
@@ -612947,6 +613571,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-23",
       "Artículo 23. Reducción de la jornada de trabajo con efe"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-81",
+      "Artículo 81. Cambio del puerto base."
     ]
   ],
   "remitiendolas": [
@@ -622481,6 +623111,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "reforzara": [
@@ -622825,6 +623461,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-98",
       "Artículo 98. Orientación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-53",
+      "Artículo 53. Personas prostituidas."
     ]
   ],
   "resiliencia": [
@@ -629317,6 +629959,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-11",
       "Artículo 11. La Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo del mandato."
     ]
   ],
   "respiracion": [
@@ -629499,6 +630147,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "reacciones": [
@@ -632183,6 +632843,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-41",
       "Artículo 41. Iniciativas normativas."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la propuesta de iniciativa regla"
     ]
   ],
   "repositorios": [
@@ -633093,6 +633759,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-84",
       "Artículo 84. Participaciones especiales."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
     ]
   ],
   "representarse": [
@@ -635697,6 +636369,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-17",
+      "Artículo 17. Incompatibilidades."
     ]
   ],
   "recomiende": [
@@ -637699,6 +638377,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title9",
       "art-152",
       "Artículo 152. Infracciones y sanciones en materia de li"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-137",
+      "Artículo 137. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "reformulaciones": [
@@ -639857,6 +640553,24 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-70",
       "Artículo 70. Pago aplazado del precio de venta."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-54",
+      "Artículo 54. Garantías de los adquirentes de viviendas "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
     ]
   ],
   "resolutorias": [
@@ -640183,6 +640897,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-34",
       "Artículo 34. Comisiones informativas."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-12",
+      "Artículo 12. Organización interna del Consejo Audiovisu"
     ]
   ],
   "reconocimentos": [
@@ -646023,6 +646743,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-53",
       "Artículo 53. Condición de gallego/a retornado/a."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "revoca": [
@@ -646217,6 +646943,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-55",
       "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "regar": [
@@ -647799,6 +648531,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Objetivos medioambientales para las aguas "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "regenerada": [
@@ -648661,6 +649399,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title13",
       "art-107",
       "Artículo 107. Potestad sancionadora de los entes locale"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "recirculacion": [
@@ -649247,6 +649991,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-67",
       "Artículo 67. Sanciones por infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-19",
+      "Artículo 19. Medidas adicionales de control."
     ]
   ],
   "reembolsados": [
@@ -652995,6 +653745,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-26",
       "Artículo 26. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-73",
+      "Artículo 73. Restablecimiento de la legalidad."
     ]
   ],
   "reingrese": [
@@ -656199,6 +656955,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "reclamaran": [
@@ -666867,6 +667629,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Recursos económicos de la organización col"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title8",
+      "art-39",
+      "Artículo 39. Supervisión de los órganos de gestión por "
     ]
   ],
   "recepciones": [
@@ -674099,6 +674867,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-32",
       "Artículo 32. Ayuntamientos en red."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-73",
+      "Artículo 73. Aplazamiento y fraccionamiento por los órg"
     ]
   ],
   "requerirles": [
@@ -681263,6 +682037,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Derecho al rechazo y a la retirada de una i"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "repute": [
@@ -681563,6 +682343,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-123",
       "Artículo 123. Trabajadores/as de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "reponiendolas": [
@@ -683911,6 +684697,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-43",
       "Artículo 43. Toma de muestras."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
     ]
   ],
   "rehusando": [
@@ -684451,6 +685243,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-68",
       "Artículo 68. Sanciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-36",
+      "Artículo 36. Sujetos responsables."
     ]
   ],
   "recabando": [
@@ -685795,6 +686593,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-49",
       "Artículo 49. Servicios sanitarios."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-17",
+      "Artículo 17. Currículo."
     ]
   ],
   "refuerzos": [
@@ -689297,6 +690101,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-41",
       "Artículo 41. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "respetuosos": [
@@ -689839,6 +690649,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-22",
       "Artículo 22. Garantías en la asistencia de los enfermos"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "reparadoras": [
@@ -690473,6 +691289,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-15",
       "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo Social de la Univer"
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejecución y publicación de los acuerdos."
     ]
   ],
   "reuniese": [
@@ -693993,6 +694821,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-91",
       "Artículo 91. Protección de los cauces y de las vegas fl"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-61",
+      "Artículo 61. Espacios electorales."
     ]
   ],
   "relajacion": [
@@ -697727,6 +698561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes de modernización, mejora e increment"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones puntuales en el ámbito del P"
     ]
   ],
   "reutilizable": [
@@ -703301,6 +704141,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-59",
       "Artículo 59. Prestaciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "refrendados": [
@@ -707677,6 +708523,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-86",
       "Artículo 86. Estructura."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-18",
+      "Artículo 18. Escuelas de Tiempo Libre."
     ]
   ],
   "reservarle": [
@@ -712685,6 +713537,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "reevaluara": [
@@ -713185,6 +714043,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-32",
       "Artículo 32. Listado de Hábitats Naturales de Interés d"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "rehabilitadoras": [
@@ -713635,6 +714499,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la falta de actividad de marisq"
     ]
   ],
   "resalten": [
@@ -716729,6 +717599,42 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-23",
+      "Artículo 23. Actividades de promoción de ventas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-24",
+      "Artículo 24. Pertenencia previa al inventario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-31",
+      "Artículo 31. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-33",
+      "Artículo 33. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "retrocesiones": [
@@ -718177,6 +719083,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-16",
       "Artículo 16. Etiquetado obligatorio de los productos ar"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title5",
+      "art-14",
+      "Artículo 14. Registro de Actividades Feriales de Extrem"
     ]
   ],
   "recopilada": [
@@ -718649,6 +719561,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-11",
       "Artículo 11. Informe de control."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "reiteraciones": [
@@ -718693,6 +719611,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Simplificación y agilidad en las relacione"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "reitere": [
@@ -720111,6 +721035,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-5",
       "Artículo 5. Organización."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-13",
+      "Artículo 13. La presidencia."
     ]
   ],
   "reconvertidas": [
@@ -723803,6 +724733,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación y refundición."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-36",
+      "Artículo 36. Modificación y refundición."
     ]
   ],
   "reveladores": [
@@ -728489,6 +729425,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-8",
       "Artículo 8. Modificación parcial de la Ley 16/1999, de "
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "residio": [
@@ -733771,6 +734719,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-53",
       "Artículo 53. Reservas de espacios en áreas empresariale"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-9",
+      "Artículo 9. Ampliación del equipamiento de uso deportiv"
     ]
   ],
   "redacten": [
@@ -735317,6 +736277,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "reimportado": [
@@ -736085,6 +737051,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-20",
+      "Artículo 20. Modificaciones a la Ley de Cantabria 2/200"
     ]
   ],
   "repsol": [
@@ -737683,6 +738655,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-21",
       "Artículo 21. Pago de la cuantía resultante de la revisi"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-129",
+      "Artículo 129. Prescripción."
     ]
   ],
   "resistir": [
@@ -738469,6 +739447,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "remolcada": [
@@ -751023,6 +752007,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-58",
       "Artículo 58. Hospederías de Extremadura."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "revalorizada": [
@@ -755045,6 +756035,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-43",
+      "Artículo 43. Conceptos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
     ]
   ],
   "recaudaran": [
@@ -759299,6 +760301,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "reformada": [
@@ -762385,6 +763393,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "reasignados": [
@@ -762853,6 +763867,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "recolectores": [
@@ -762879,6 +763899,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "represivo": [
@@ -765167,6 +766193,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title7",
       "art-246",
       "Artículo 246. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-155",
+      "Artículo 155. Suspensión condicional de las sanciones."
     ]
   ],
   "repararse": [
@@ -766043,6 +767075,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-632-26",
       "Artículo 632-26. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
     ]
   ],
   "reportados": [
@@ -767963,6 +769001,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-26",
       "Artículo 26. Diseño y aprobación de aplicaciones."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title5",
+      "art-25",
+      "Artículo 25. Reutilización de las aplicaciones y los se"
     ]
   ],
   "redotacion": [
@@ -771937,6 +772981,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title11",
       "art-91",
       "Artículo 91. De la inhabilitación para cazar."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "reformarla": [
@@ -773179,6 +774229,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la política de vivi"
     ]
   ],
   "retirable": [
@@ -773319,6 +774375,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-17",
       "Artículo 17. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "reclamarlo": [
@@ -776165,6 +777227,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "referenciando": [
@@ -780485,6 +781553,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-32",
+      "Artículo 32. Seguridad y salud laboral."
     ]
   ],
   "reembolsada": [
@@ -780667,6 +781741,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-18",
       "Artículo 18. Reservas de Caza."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "reasentamiento": [
@@ -780821,6 +781901,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-15",
       "Artículo 15. Gestión y mejora continua de los procesos."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
     ]
   ],
   "realizarsele": [
@@ -781795,6 +782881,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "redondear": [
@@ -789343,6 +790435,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "relojeria": [
@@ -792771,6 +793869,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-40",
       "Artículo 40. Responsabilidad y control."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación del Plan director urbanístic"
     ]
   ],
   "reconvencionales": [
@@ -793541,6 +794645,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-14",
       "Artículo 14. Adecuación al ordenamiento jurídico."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "relegacion": [
@@ -794067,6 +795177,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "respirada": [
@@ -794481,6 +795603,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-29",
       "Artículo 29. Traslados de oficinas de farmacia."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido."
     ]
   ],
   "reav": [
@@ -795635,6 +796763,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "repintado": [
@@ -797805,6 +798945,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-89",
       "Artículo 89. Reversión."
+    ],
+    [
+      "BOE-A-2010-4180",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión."
     ]
   ],
   "revierte": [
@@ -799857,6 +801003,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "reis": [
@@ -799915,6 +801067,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "reduena": [
@@ -801587,6 +802745,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-105",
       "Artículo 105."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "removerse": [
@@ -801669,6 +802833,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "remueve": [
@@ -802723,6 +803893,18 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title4",
       "art-22",
       "Artículo 22. Tipificación y prescripción de infraccione"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-134",
+      "Artículo 134. Infracciones leves."
     ]
   ],
   "recaudarse": [
@@ -806051,6 +807233,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title3",
       "art-42",
       "Artículo 42. Devolución de las garantías."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-56",
+      "Artículo 56. Efectos de la revocación, la extinción y l"
     ]
   ],
   "recalcularse": [
@@ -806131,6 +807319,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title8",
       "art-42",
       "Artículo 42. Reducción de cargas administrativas."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "resbaladizo": [
@@ -807577,6 +808771,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title5",
       "art-90",
       "Artículo 90. Prohibición de las ventas piramidales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "restaurase": [
@@ -809281,6 +810481,12 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "reprochables": [
@@ -810123,6 +811329,22 @@ window.BOE_SEARCH_SHARDS["re"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ]
+  ],
+  "redelimita": [
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
+    ]
+  ],
+  "regresiva": [
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ]
 };

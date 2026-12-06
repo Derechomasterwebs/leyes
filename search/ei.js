@@ -1019,6 +1019,24 @@ window.BOE_SEARCH_SHARDS["ei"] = {
       "title3",
       "art-57",
       "Artículo 57. Iniciativa de ámbito insular."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-1",
+      "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title2",
+      "art-5",
+      "Artículo 5. Administración electoral."
     ]
   ],
   "einecs": [

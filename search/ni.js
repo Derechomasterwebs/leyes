@@ -5059,6 +5059,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-22",
       "Artículo 22. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "ninos": [
@@ -8863,6 +8869,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-50",
       "Artículo 50. Votación por medios electrónicos de forma "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-ter",
+      "Artículo 56 ter. Requisitos."
     ]
   ],
   "nietos": [

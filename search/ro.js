@@ -3111,6 +3111,24 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el sistema educativo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-17",
+      "Artículo 17. Currículo."
     ]
   ],
   "rodeado": [
@@ -6495,6 +6513,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-6",
       "Artículo 6. Reanillado, pérdida de la anilla de nido o "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-31",
+      "Artículo 31. Entrega de materiales de construcción."
     ]
   ],
   "rodaje": [
@@ -6917,6 +6941,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-24-bis",
       "Artículo 24 bis. Depósitos de subproductos forestales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "rodillas": [
@@ -11257,6 +11287,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Prohibiciones generales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "rotlo": [
@@ -12173,6 +12209,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-6",
+      "Artículo 6. Nueva redacción del apartado 4 del artículo"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-7",
+      "Artículo 7. Adición de una disposición adicional sexta "
     ]
   ],
   "rompeolas": [
@@ -13197,6 +13245,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-91",
       "Artículo 91. Adaptación al ambiente y protección del pa"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "rocodromos": [
@@ -15056,6 +15110,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."

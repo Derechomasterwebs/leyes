@@ -24833,6 +24833,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-30",
+      "Artículo 30. Personal eventual."
     ]
   ],
   "publicacion": [
@@ -32893,6 +32905,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title8",
       "art-48",
       "Artículo 48. Deberes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "publicandose": [
@@ -49411,6 +49429,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-15",
       "Artículo 15. Concepto."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-14",
+      "Artículo 14. Personalidad jurídica y capacidad de obrar"
     ]
   ],
   "pudo": [
@@ -50727,6 +50751,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-19",
       "Artículo 19. Publicidad de viviendas protegidas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de superficie útil para la exposi"
     ]
   ],
   "publicitadas": [
@@ -51533,6 +51563,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title4",
       "art-91",
       "Artículo 91. Mesas de contratación. Concepto y funcione"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "punta": [
@@ -51997,6 +52033,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Área del litoral."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "publiciten": [
@@ -52403,6 +52445,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-82",
       "Artículo 82. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title3",
+      "art-24",
+      "Artículo 24. Memoria anual."
     ]
   ],
   "publicandolas": [
@@ -55259,6 +55307,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "puntilleros": [
@@ -58811,6 +58871,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesos a la finca Planícia."
     ]
   ],
   "purchena": [
@@ -59127,6 +59193,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-36",
       "Artículo 36. Planes técnicos de ordenación cinegética."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pub": [
@@ -59705,6 +59777,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-79",
       "Artículo 79. Ejes estratégicos de dinamización empresar"
+    ]
+  ],
+  "pujalt": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

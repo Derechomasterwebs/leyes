@@ -15059,6 +15059,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "albaranes": [
@@ -31311,6 +31317,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Resoluciones recurribles e infracciones ale"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
     ]
   ],
   "alertas": [
@@ -43449,6 +43461,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Requerimientos previos a la creación de los"
     ]
   ],
   "alijen": [
@@ -48221,6 +48239,30 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-48",
       "Artículo 48. Convenios de colaboración."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-29",
+      "Artículo 29. Comisión de Urbanismo del Área Metropolita"
     ]
   ],
   "alcalde": [
@@ -56207,6 +56249,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-52",
+      "Artículo 52. Movilidad."
     ]
   ],
   "alzado": [
@@ -65003,6 +65057,36 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrumentos de intervención administrativa"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglamentaciones especiales."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "alcohol": [
@@ -67607,6 +67691,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-42",
       "Artículo 42. Consecuencias del incumplimiento del princ"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de las empresas de alquiler de "
     ]
   ],
   "alquile": [
@@ -69407,6 +69497,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-13",
       "Artículo 13. De la actividad complementaria ante las en"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "alcantarillados": [
@@ -77423,6 +77519,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-7",
       "Artículo 7. Protocolo de exhumaciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-124",
+      "Artículo 124. Disposiciones generales."
     ]
   ],
   "alcanzarla": [
@@ -78029,6 +78131,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-26",
       "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
     ]
   ],
   "alcaldes": [
@@ -79607,6 +79715,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-15",
       "Artículo 15. El Consejo de la Lectura y Bibliotecas de "
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Miembros designados."
     ]
   ],
   "aldeas": [
@@ -82799,6 +82913,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación del Decreto Legislativo 62/08,"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "aljaferia": [
@@ -85625,6 +85745,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "almacenada": [
@@ -89001,6 +89127,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-32",
       "Artículo 32. Los Equipos Multidisciplinares Específicos"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-30",
+      "Artículo 30. Clasificación y adscripción de los organis"
     ]
   ],
   "alzadas": [
@@ -89339,6 +89471,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title6",
       "art-39",
       "Artículo 39. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "alzo": [
@@ -89879,6 +90017,24 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "albergues": [
@@ -90517,6 +90673,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title7",
       "art-23",
       "Artículo 23. La promoción en el ámbito socioeconómico."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title5",
+      "art-21",
+      "Artículo 21. Clasificación."
     ]
   ],
   "aljibes": [
@@ -90579,6 +90741,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-5",
       "Artículo 5. Otros elementos patrimoniales propios."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "alcantarillas": [
@@ -92873,6 +93041,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-49",
       "Artículo 49. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "allanare": [
@@ -93321,6 +93495,18 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-40",
       "Artículo 40. Modificación del capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title5",
+      "art-22",
+      "Artículo 22. Características y requisitos mínimos."
     ]
   ],
   "allanase": [
@@ -110929,6 +111115,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-3",
       "Artículo 3. Piezas de caza."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "alfanumericas": [
@@ -112393,6 +112585,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "aleado": [
@@ -114157,6 +114355,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-71",
       "Artículo 71. Desarrollo rural."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas y subvenciones."
     ]
   ],
   "alternan": [
@@ -122543,6 +122747,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title4",
       "art-26",
       "Artículo 26. Estancia en habitación individual para per"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-26",
+      "Artículo 26. Estancia en habitación individual para per"
     ]
   ],
   "albaricoques": [
@@ -123733,6 +123943,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-42",
       "Artículo 42. Las mancomunidades de interés general urba"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "alfarr": [
@@ -124237,6 +124453,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-13",
+      "Artículo 13. Auxiliares de Policía."
     ]
   ],
   "alt": [
@@ -124269,6 +124491,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "alfabeticas": [
@@ -124837,6 +125065,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title5",
       "art-41",
       "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-21",
+      "Artículo 21. Legitimados para solicitar el dictamen."
     ]
   ],
   "altipuertos": [
@@ -125851,6 +126085,12 @@ window.BOE_SEARCH_SHARDS["al"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "alud": [

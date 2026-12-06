@@ -13013,6 +13013,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-61",
       "Artículo 61. Desprotección grave con desamparo."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-125",
+      "Artículo 125. Reparación del daño e indemnizaciones."
     ]
   ],
   "personalidad": [
@@ -21583,6 +21595,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-51",
       "Artículo 51. Inmovilización de productos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-47",
+      "Artículo 47. Prestación del servicio en segunda activid"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de zona de protección pesquera"
     ]
   ],
   "perdure": [
@@ -53399,6 +53423,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-9",
       "Artículo 9. Lugares de la Memoria."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-39",
+      "Artículo 39. Requisitos."
     ]
   ],
   "periodicamente": [
@@ -54561,6 +54591,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-28",
       "Artículo 28. Ordenación del tráfico pesado."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "pesos": [
@@ -55381,6 +55417,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-37",
       "Artículo 37. Actuaciones de defensa de las carreteras."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "perfectamente": [
@@ -56217,6 +56259,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-16",
       "Artículo 16. Señalización de aguas sometidas a régimen "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "pequenas": [
@@ -64631,6 +64679,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title7",
       "art-160",
       "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-17",
+      "Artículo 17. Formación de responsables de Educación en "
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "permitiendose": [
@@ -65113,6 +65173,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación y naturaleza jurídica de los C"
     ]
   ],
   "persigue": [
@@ -65895,6 +65961,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la ley."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "permanentes": [
@@ -81915,6 +81993,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-20",
       "Artículo 20. Financiación de los consejos reguladores."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-32",
+      "Artículo 32. Cantidades anticipadas."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-74",
+      "Artículo 74. Fraccionamiento de la liquidación por segu"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-17",
+      "Artículo 17. Recursos de los órganos de gestión."
     ]
   ],
   "percibida": [
@@ -87333,6 +87429,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
     ]
   ],
   "percibiendo": [
@@ -101441,6 +101543,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-51",
       "Artículo 51. Empleo en el Sector Público Extremeño."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-37",
+      "Artículo 37. Extinción y liquidación."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-15",
+      "Artículo 15. Pervivencia de la Asamblea como órgano de "
     ]
   ],
   "personificado": [
@@ -114657,6 +114771,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-74",
       "Artículo 74. Requisitos para la creación de entidades l"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-57",
+      "Artículo 57. Normativa aplicable y ámbito de aplicación"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de funcionamiento en régimen "
     ]
   ],
   "percibiran": [
@@ -117503,6 +117635,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-21",
       "Artículo 21. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y naturaleza de los en"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-25",
+      "Artículo 25. Régimen de patrimonio."
     ]
   ],
   "pedida": [
@@ -134261,6 +134405,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación y calidad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación, calidad y excelencia."
     ]
   ],
   "perfeccionaran": [
@@ -134607,6 +134757,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-146",
       "Artículo 146. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-58",
+      "Artículo 58. Concepto y régimen general."
     ]
   ],
   "penultimo": [
@@ -136557,6 +136713,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-53",
       "Artículo 53. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-79",
+      "Artículo 79. Multas coercitivas."
     ]
   ],
   "peticionario": [
@@ -140013,6 +140175,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-24",
       "Artículo 24. Régimen de riesgos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "perduracion": [
@@ -150063,6 +150231,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-54",
       "Artículo 54. Proyecto de integración social."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "perspectivas": [
@@ -159635,6 +159809,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title4",
       "art-59",
       "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-53",
+      "Artículo 53. Permutas."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "perciben": [
@@ -160105,6 +160291,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-74",
+      "Artículo 74. Fraccionamiento de la liquidación por segu"
     ]
   ],
   "peores": [
@@ -173437,6 +173629,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-15",
       "Artículo 15. Concentración parcelaria de carácter priva"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejercicio de la actividad comercial."
     ]
   ],
   "perimetro": [
@@ -180479,6 +180677,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-81",
       "Artículo 81. Modificación de la Ley 13/2006."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
     ]
   ],
   "pender": [
@@ -184989,6 +185193,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-10",
       "Artículo 10. Ordenación del territorio y urbanismo."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos de restauración."
     ]
   ],
   "penalice": [
@@ -185113,6 +185323,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title18",
       "art-144",
       "Artículo 144."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "pet": [
@@ -185919,6 +186135,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-32",
       "Artículo 32. Bibliotecas de los centros públicos de ens"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "pedagogicos": [
@@ -187423,6 +187645,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-49",
       "Artículo 49. De la cetrería."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title6",
+      "art-85",
+      "Artículo 85. Incentivos del programa de fomento del alq"
     ]
   ],
   "performativa": [
@@ -188693,6 +188921,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "peritacion": [
@@ -189689,6 +189929,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-12",
       "Artículo 12. Derecho de elección de facultativo y centr"
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la libertad de elección."
     ]
   ],
   "pec": [
@@ -191111,6 +191369,24 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-19",
       "Artículo 19. Definición de Municipio Turístico de Andal"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title3",
+      "art-12",
+      "Artículo 12. Clasificación de las actividades de Educac"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title3",
+      "art-15",
+      "Artículo 15. Comunicación administrativa."
     ]
   ],
   "percibio": [
@@ -191659,6 +191935,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title2",
       "art-29",
       "Artículo 29. Modificación del Decreto 15/2010, de 4 de "
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-73",
+      "Artículo 73. Restablecimiento de la legalidad."
     ]
   ],
   "permitiendoles": [
@@ -194421,6 +194703,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejercicio de la actividad comercial."
     ]
   ],
   "peatones": [
@@ -196435,6 +196723,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title6",
       "art-34",
       "Artículo 34. Medidas de conservación, protección y recu"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-27",
+      "Artículo 27. Otras medidas destinadas a la conservación"
     ]
   ],
   "pelicula": [
@@ -197817,6 +198111,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-44",
       "Artículo 44. Consejo Asesor de Bibliotecas."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo Social de la Univer"
     ]
   ],
   "pelagicas": [
@@ -200379,6 +200679,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-66",
       "Artículo 66. Otras modalidades de acampada."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title5",
+      "art-25",
+      "Artículo 25. Declaración responsable."
     ]
   ],
   "penaran": [
@@ -202897,6 +203203,18 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title11",
       "art-71",
       "Artículo 71. Guías de Pesca."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-23",
+      "Artículo 23. Extinción."
     ]
   ],
   "personero": [
@@ -202937,6 +203255,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "peritaciones": [
@@ -205901,6 +206225,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-47",
       "Artículo 47. Colaborador con el medio físico."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "peleas": [
@@ -206699,6 +207029,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "periodisticos": [
@@ -207137,6 +207473,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-94",
       "Artículo 94. Sustitución del Alcalde Pedáneo."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-4",
+      "Artículo 4. El Alcalde."
     ]
   ],
   "perjudicadas": [
@@ -209739,6 +210081,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title5",
       "art-56",
       "Artículo 56. Permuta de puestos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-53",
+      "Artículo 53. Permutas."
     ]
   ],
   "penosos": [
@@ -210914,6 +211262,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -213719,6 +214073,36 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-134",
+      "Artículo 134. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "pescan": [
@@ -217431,6 +217815,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title3",
       "art-27",
       "Artículo 27. Consejos locales de juventud y consejos te"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de los principios rectores del mod"
     ]
   ],
   "peritar": [
@@ -219217,6 +219607,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "pescable": [
@@ -220555,6 +220951,12 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "percutaneos": [
@@ -220875,6 +221277,14 @@ window.BOE_SEARCH_SHARDS["pe"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "penalara": [
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
     ]
   ]
 };

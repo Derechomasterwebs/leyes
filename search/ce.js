@@ -553,6 +553,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "ceuta": [
@@ -14593,6 +14599,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-59",
       "Artículo 59. Contenido de la autorización ambiental int"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "certificacion": [
@@ -19651,6 +19663,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-24",
       "Artículo 24. Zonas de Caza Limitada."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
     ]
   ],
   "certificara": [
@@ -21979,6 +21997,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-53",
       "Artículo 53. Asambleas generales de Delegados y Delegad"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-54",
+      "Artículo 54. Sesiones electrónicas."
     ]
   ],
   "cedidas": [
@@ -32361,6 +32397,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-14",
       "Artículo 14. Especialidades de la iniciación de la medi"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento de la Asamblea."
     ]
   ],
   "cesar": [
@@ -33967,6 +34009,18 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo Social de la Univer"
     ]
   ],
   "cerradas": [
@@ -34683,6 +34737,36 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "cerrado": [
@@ -37317,6 +37401,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title4",
       "art-22",
       "Artículo 22. Provisión de los órganos de dirección de l"
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-29",
+      "Artículo 29. Auditores."
     ]
   ],
   "cesado": [
@@ -40243,6 +40333,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-52",
       "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
     ]
   ],
   "celebrarlo": [
@@ -42851,6 +42947,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-87",
       "Artículo 87. Mandato de los vocales de la Junta Vecinal"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen administrativo."
     ]
   ],
   "cesa": [
@@ -45473,6 +45575,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Cesión de los bienes."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-56",
+      "Artículo 56. Regulación del régimen de franquicia."
     ]
   ],
   "certificaran": [
@@ -48427,6 +48535,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Organización rectora."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-52",
+      "Artículo 52. Movilidad."
     ]
   ],
   "cederan": [
@@ -56543,6 +56657,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "centralicen": [
@@ -61111,6 +61231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-4",
       "Artículo 4. Fiscalización de los expedientes."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "celebraran": [
@@ -67277,6 +67403,24 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-17",
       "Artículo 17. Cese."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-10",
+      "Artículo 10. Cese."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese y designación de sustitutos."
     ]
   ],
   "centralizara": [
@@ -68815,6 +68959,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-7",
       "Artículo 7. Derechos y deberes del presidente."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución."
     ]
   ],
   "cerebrales": [
@@ -69991,6 +70141,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-3",
       "Artículo 3. Cesión de los bienes."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-7",
+      "Artículo 7. Confidencialidad."
     ]
   ],
   "cercanas": [
@@ -77345,6 +77501,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen de designación y sustitución."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad y participac"
     ]
   ],
   "celebrase": [
@@ -78665,6 +78827,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "centralizando": [
@@ -79595,6 +79763,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title2",
       "art-9",
       "Artículo 9. Artes prohibidas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "centrado": [
@@ -82587,6 +82761,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cerrandose": [
@@ -83655,6 +83835,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
     ]
   ],
   "cebados": [
@@ -86045,6 +86231,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title3",
       "art-70",
       "Artículo 70. Liquidación de ingreso."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-9",
+      "Artículo 9. Secretaría del Consejo Social de la Univers"
     ]
   ],
   "censurar": [
@@ -87843,6 +88035,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title6",
       "art-41",
       "Artículo 41. Modalidades cinegéticas. Medios, procedimi"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "cepa": [
@@ -89775,6 +89973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "cea": [
@@ -92591,6 +92795,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cervo": [
@@ -92763,6 +92973,12 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title7",
       "art-57",
       "Artículo 57. Directrices generales para la actividad pr"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "cehopu": [
@@ -94461,6 +94677,14 @@ window.BOE_SEARCH_SHARDS["ce"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ]
+  ],
+  "cenit": [
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ]
 };

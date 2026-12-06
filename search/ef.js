@@ -28345,6 +28345,12 @@ window.BOE_SEARCH_SHARDS["ef"] = {
       "title3",
       "art-8",
       "Artículo 8. Coordinación de políticas de apoyo a empren"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de los puertos de desembarco."
     ]
   ],
   "efe": [

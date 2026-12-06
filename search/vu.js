@@ -4195,6 +4195,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-26",
       "Artículo 26. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a acudir al Procurador del Común."
     ]
   ],
   "vulnerables": [
@@ -9707,6 +9713,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
     ]
   ],
   "vuelvan": [
@@ -11901,6 +11913,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-27",
       "Artículo 27. Infracciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-134",
+      "Artículo 134. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "vuelto": [

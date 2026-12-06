@@ -11389,6 +11389,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-65",
       "Artículo 65. Apoderamientos generales. Gerentes y Direc"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-18",
+      "Artículo 18. Auditoría interna, informe anual de activi"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-20",
+      "Artículo 20. Órganos de dirección."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-21",
+      "Artículo 21. Nombramiento, retribuciones y régimen jurí"
     ]
   ],
   "geograficos": [
@@ -25515,6 +25533,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones atribuidas a los órganos de parti"
     ]
   ],
   "gestionado": [
@@ -29891,6 +29915,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-8",
+      "Artículo 8. De la información que se debe facilitar."
     ]
   ],
   "generalizada": [
@@ -30945,6 +30993,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-80",
       "Artículo 80. El alcance de las nuevas tecnologías de la"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-46",
+      "Artículo 46. Libre elección de canales, neutralidad y p"
     ]
   ],
   "generada": [
@@ -33745,6 +33799,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-25",
       "Artículo 25. La proyección exterior de la lengua occita"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen especial de Arán."
     ]
   ],
   "generaciones": [
@@ -38349,6 +38409,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-28",
       "Artículo 28. Los parques científico-tecnológicos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "generadora": [
@@ -43579,6 +43645,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-49",
       "Artículo 49. Procedimiento de declaración de zonas y lu"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "generalizar": [
@@ -47831,6 +47903,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-44",
       "Artículo 44. Prestación."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "gestiona": [
@@ -51095,6 +51185,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-56",
       "Artículo 56. Competencia de gestión y poder de represen"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-18",
+      "Artículo 18. Auditoría interna, informe anual de activi"
     ]
   ],
   "gestionaran": [
@@ -53267,6 +53363,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de candidaturas."
     ]
   ],
   "geoportal": [
@@ -57477,6 +57579,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-48",
+      "Artículo 48. Viviendas colaborativas protegidas."
     ]
   ],
   "generarse": [
@@ -59417,6 +59525,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "geometricos": [
@@ -60571,6 +60685,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Centros y Servicios de atención a la matern"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-10",
+      "Artículo 10. De la colaboración y coordinación administ"
     ]
   ],
   "generalistas": [
@@ -61145,6 +61289,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-165",
       "Artículo 165. Finalidad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-51",
+      "Artículo 51. Expediente electrónico."
     ]
   ],
   "generalizaran": [
@@ -65599,6 +65749,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-26",
       "Artículo 26. Adición del artículo 23 bis a la Ley 23/19"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-57",
+      "Artículo 57. Obligaciones de los titulares de estableci"
     ]
   ],
   "gelida": [
@@ -66194,6 +66350,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
@@ -67689,6 +67851,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas de protección ambiental."
     ]
   ],
   "geomorfologia": [
@@ -68905,6 +69073,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "genotipo": [
@@ -69480,6 +69654,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."

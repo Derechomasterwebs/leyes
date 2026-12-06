@@ -255,6 +255,12 @@ window.BOE_SEARCH_SHARDS["km"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "kmy": [

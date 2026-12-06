@@ -4717,6 +4717,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ],
   "iglesia": [
@@ -6349,6 +6361,24 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-57",
       "Artículo 57. Cláusula igualitaria en contrataciones adm"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
     ]
   ],
   "igc": [
@@ -7521,6 +7551,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación pública."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-13",
+      "Artículo 13. Contratación pública."
     ]
   ],
   "igd": [

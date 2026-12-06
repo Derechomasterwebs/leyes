@@ -643,6 +643,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-34",
       "Artículo 34. Fines y contenido de los planes."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso de la incorporación de los medios "
     ]
   ],
   "globales": [
@@ -4171,6 +4177,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "glare": [
@@ -4427,6 +4439,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "globulus": [
@@ -4443,6 +4461,30 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-19",
       "Artículo 19. Funciones del Instituto Aragonés del Agua."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "glucocorticosteroides": [

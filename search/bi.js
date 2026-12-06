@@ -17583,6 +17583,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de un proyecto y efectos adver"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-13",
+      "Artículo 13. Adición de una nueva disposición adicional"
     ]
   ],
   "biomedicina": [
@@ -25595,6 +25601,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-46",
+      "Artículo 46. Investigación biomédica."
     ]
   ],
   "bilingue": [
@@ -25867,6 +25879,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Artículo 17. Ingreso y promoción en los cuerpos de la f"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "bilingues": [
@@ -26457,6 +26481,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "biopsicosocial": [
@@ -28525,6 +28555,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-20",
       "Artículo 20. Empresas titulares de casinos y bingos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Zona de influencia entre salones recre"
     ]
   ],
   "bioenergia": [
@@ -29725,6 +29761,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title6",
       "art-54",
       "Artículo 54. Recursos turísticos estratégicos."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
     ]
   ],
   "bilbao": [
@@ -32319,6 +32361,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-19",
+      "Artículo 19. Ahorro energético y sostenibilidad."
     ]
   ],
   "bici": [
@@ -34355,6 +34403,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Zonas de producción de moluscos y otros in"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "birf": [
@@ -37193,6 +37247,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ]
+  ],
+  "biotipos": [
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ]
+  ],
+  "bitrasvase": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
+    ]
+  ],
+  "bines": [
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
     ]
   ]
 };

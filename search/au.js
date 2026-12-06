@@ -36587,6 +36587,30 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Validez de los medios telemáticos, ventanil"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-23",
+      "Artículo 23. Red de comunicaciones electrónicas de las "
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-24",
+      "Artículo 24. Comunicación entre las entidades del secto"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-49",
+      "Artículo 49. Identificación de los ciudadanos."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de recogida, autenticación, "
     ]
   ],
   "aulas": [
@@ -37291,6 +37315,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-124",
       "Artículo 124. Modalidades de respuesta específica."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-22",
+      "Artículo 22. Igualdad de oportunidades en la Educación "
     ]
   ],
   "audiovisuales": [
@@ -39415,6 +39451,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-42",
+      "Artículo 42. Modalidades."
     ]
   ],
   "auxiliar": [
@@ -43453,6 +43495,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Recogida de firmas."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-48",
+      "Artículo 48. Personalidad jurídica y potestades."
     ]
   ],
   "audioconferencias": [
@@ -50849,6 +50897,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos de las personas usuarias de los se"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title5",
+      "art-27",
+      "Artículo 27. Programas de formación para la participaci"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title3",
+      "art-18",
+      "Artículo 18. Consulta preceptiva."
     ]
   ],
   "auditors": [
@@ -52571,6 +52631,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-76",
       "Artículo 76. Obligación de aportación al capital social"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligación de declarar y autoliquidar."
     ]
   ],
   "auditados": [
@@ -53041,6 +53107,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-36",
       "Artículo 36. Régimen de control de los consorcios."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen presupuestario."
     ]
   ],
   "aumentar": [
@@ -65963,6 +66035,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title5",
       "art-37",
       "Artículo 37. Derecho a un espacio personalizado."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
     ]
   ],
   "autobus": [
@@ -69039,6 +69117,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "auxiliara": [
@@ -70205,6 +70289,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-51",
       "Artículo 51. UGP Montaña de Palencia (O)."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "autorizan": [
@@ -71089,6 +71179,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-43",
       "Artículo 43. Permisos de pesca en cotos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "auditada": [
@@ -72695,6 +72791,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title7",
       "art-170",
       "Artículo 170. Evaluación de los centros docentes."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido y tipos de evaluación de la cali"
     ]
   ],
   "autosuficiencia": [
@@ -73467,6 +73575,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas específicas de reducción de trabas "
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-38",
+      "Artículo 38. Proceso de racionalización administrativa."
     ]
   ],
   "autofinanciacion": [
@@ -75813,6 +75927,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-46",
       "Artículo 46. Alcance."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
     ]
   ],
   "aumenta": [
@@ -75983,6 +76103,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-18",
       "Artículo 18. Licencia comercial."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "autoliquidar": [
@@ -76327,6 +76453,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-63",
+      "Artículo 63. Obligación de declarar y autoliquidar."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "aumentarse": [
@@ -83795,6 +83933,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-6",
       "Artículo 6. Datos del registro y confidencialidad."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "autocontratacion": [
@@ -84599,6 +84743,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-13",
       "Artículo 13. Convenios de autorregulación."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-66",
+      "Artículo 66. Medios de comunicación social."
     ]
   ],
   "autoctonos": [
@@ -90417,6 +90573,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "autopista": [
@@ -91515,6 +91677,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title3",
       "art-19",
       "Artículo 19. Zonas de caza industrial."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-9",
+      "Artículo 9. Ampliación del equipamiento de uso deportiv"
     ]
   ],
   "autonomias": [
@@ -92621,6 +92789,18 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias del Gobierno."
     ]
   ],
   "autentificacion": [
@@ -92701,6 +92881,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-7",
       "Artículo 7. Validez de los medios telemáticos, ventanil"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-55",
+      "Artículo 55. Transmisión de datos, interoperabilidad, c"
     ]
   ],
   "auditivos": [
@@ -94287,6 +94473,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title4",
       "art-71",
       "Artículo 71. Registro de entidades auditadas."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "auditara": [
@@ -94773,6 +94965,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title6",
       "art-53",
       "Artículo 53. Constructor."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-59",
+      "Artículo 59. Autopromotor."
     ]
   ],
   "ausejo": [
@@ -95981,6 +96179,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-29",
       "Artículo 29. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-64",
+      "Artículo 64. Contenido y tipos de evaluación de la cali"
     ]
   ],
   "auspiciados": [
@@ -97337,6 +97541,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la política de vivie"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Requerimientos previos a la creación de los"
     ]
   ],
   "autorizaria": [
@@ -98271,6 +98481,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrumentos de intervención administrativa"
     ]
   ],
   "autoadhesivas": [
@@ -98625,6 +98841,12 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "aujezsky": [
@@ -100865,6 +101087,22 @@ window.BOE_SEARCH_SHARDS["au"] = {
       "title2",
       "art-6",
       "Artículo 6. Verificación de la responsabilidad social."
+    ]
+  ],
+  "automatizando": [
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
+    ]
+  ],
+  "autorrenovables": [
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

@@ -6389,6 +6389,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-5",
       "Artículo 5. Profesionales de la prestación de salud púb"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-52",
+      "Artículo 52. Tráfico de personas."
     ]
   ],
   "lugano": [
@@ -7233,6 +7239,18 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56",
+      "Artículo 56. Supuesto de aplicación."
     ]
   ],
   "lubricantes": [
@@ -9211,6 +9229,36 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title11",
       "art-114",
       "Artículo 114. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-53",
+      "Artículo 53. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-57",
+      "Artículo 57. Tarifa."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-65",
+      "Artículo 65. Obligación de presentar otros documentos a"
     ]
   ],
   "luminica": [
@@ -10165,6 +10213,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "lucernarios": [
@@ -10881,6 +10935,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-24",
       "Artículo 24. Derecho a la cultura y al ocio."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-64",
+      "Artículo 64. Participación en ámbitos sociales, polític"
     ]
   ],
   "lujo": [
@@ -12447,6 +12507,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title3",
       "art-34",
       "Artículo 34. Modificación del artículo 14 del texto úni"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "lumbreras": [
@@ -12709,6 +12775,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title8",
       "art-57",
       "Artículo 57. Efectos accesorios de las sanciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad, patrocinio y promoción."
     ]
   ],
   "luminosa": [

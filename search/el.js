@@ -6615,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-18",
       "Artículo 18. Régimen de personal."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-5",
+      "Artículo 5. La Asamblea."
     ]
   ],
   "elaborando": [
@@ -7337,6 +7343,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen de protección."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "elaboracion": [
@@ -35971,6 +35983,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
     ]
   ],
   "electos": [
@@ -39471,6 +39489,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-23",
       "Artículo 23. Consejo Rector."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-20",
+      "Artículo 20. Procedimiento de elaboración del Marco de "
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title3",
+      "art-24",
+      "Artículo 24. Memoria anual."
     ]
   ],
   "elevada": [
@@ -41325,6 +41355,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-84",
       "Artículo 84. Modificación del Decreto ley 1/2009."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "elijan": [
@@ -41737,6 +41773,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-9",
       "Artículo 9. Observatorio de Turismo."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección y nombramiento del presidente o pr"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Nombramiento del consejero secretario o co"
     ]
   ],
   "electricidad": [
@@ -43861,6 +43909,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-38",
       "Artículo 38. Instrumentos para impulsar la cooperación "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-57",
+      "Artículo 57. Tarifa."
     ]
   ],
   "elegible": [
@@ -46641,6 +46695,30 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-32",
       "Artículo 32. Vacantes."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-13",
+      "Artículo 13. La presidencia."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de adopción de acuerdos"
     ]
   ],
   "elija": [
@@ -48007,6 +48085,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-21",
       "Artículo 21. Sección de Estudios e Informes."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-9",
+      "Artículo 9. Inhabilitación para la organización y explo"
     ]
   ],
   "elaborarlo": [
@@ -50551,6 +50635,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-71",
       "Artículo 71. Las actuaciones en materia de protección d"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-5",
+      "Artículo 5. Protección de la salud ante la exposición d"
     ]
   ],
   "eludan": [
@@ -51167,6 +51257,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-62",
       "Artículo 62. Funciones."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-53",
+      "Artículo 53. Estatutos."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-57",
+      "Artículo 57. Estatutos."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-60",
+      "Artículo 60. Estatutos."
     ]
   ],
   "elegidas": [
@@ -52965,6 +53073,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-14",
       "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibición de limitar la adquisición de ar"
     ]
   ],
   "elevando": [
@@ -54147,6 +54261,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-91",
       "Artículo 91. Procedimiento de elección del Alcalde Pedá"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-4",
+      "Artículo 4. Incompatibilidades."
     ]
   ],
   "eliminatorias": [
@@ -57047,6 +57173,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-3",
       "Artículo 3. Acción pública en materia de protección civ"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-18",
+      "Artículo 18. Materiales curriculares y libros de texto."
     ]
   ],
   "eliminando": [
@@ -57631,6 +57763,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-17",
+      "Artículo 17. Instrumentos de participación ciudadana."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "elegibilidad": [
@@ -58467,6 +58617,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-43",
       "Artículo 43. Requisitos."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title2",
+      "art-3",
+      "Artículo 3. Propuesta de candidaturas."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de elegibilidad y causas de inco"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de candidaturas."
     ]
   ],
   "elusion": [
@@ -59317,6 +59485,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento de modificación del catálogo."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-53",
+      "Artículo 53. Estatutos."
     ]
   ],
   "eliminarse": [
@@ -63689,6 +63863,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "elprimer": [

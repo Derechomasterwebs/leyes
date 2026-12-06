@@ -5689,6 +5689,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "eruptivos": [
@@ -6389,6 +6401,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-11",
+      "Artículo 11. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos."
     ]
   ],
   "erasmus": [
@@ -6789,6 +6813,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title4",
       "art-35",
       "Artículo 35. Materiales curriculares y libros de texto."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "erige": [

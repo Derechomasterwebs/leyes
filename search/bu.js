@@ -11325,6 +11325,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-13",
       "Artículo 13. Medidas en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "buscando": [
@@ -12101,6 +12107,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-10",
       "Artículo 10. Participación de empresas, cámaras de come"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "buscaran": [
@@ -14391,6 +14409,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title2",
       "art-8",
       "Artículo 8. Difusión de la cultura y la lengua valencia"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-11",
+      "Artículo 11. Difusión de la información del sector públ"
     ]
   ],
   "bullying": [
@@ -16229,6 +16259,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "built": [

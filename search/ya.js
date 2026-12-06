@@ -1299,6 +1299,12 @@ window.BOE_SEARCH_SHARDS["ya"] = {
       "title3",
       "art-130",
       "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "yacente": [

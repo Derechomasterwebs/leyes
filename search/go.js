@@ -3097,6 +3097,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-41",
       "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "gozar": [
@@ -8491,6 +8497,24 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de la veguería."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del Consejo de Gobiernos Locales"
     ]
   ],
   "gocen": [
@@ -13559,6 +13583,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "gotas": [
@@ -14291,6 +14321,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title9",
       "art-49",
       "Artículo 49. Promoción exterior."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-21",
+      "Artículo 21. Legitimados para solicitar el dictamen."
     ]
   ],
   "gobernada": [

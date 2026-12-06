@@ -1541,6 +1541,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-8",
       "Artículo 8. Usos permitidos en el área de la ría."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "ambiente": [
@@ -21683,6 +21689,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-91",
       "Artículo 91. Modificación de la Ley 1/2003."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-19",
+      "Artículo 19. Regla de mantenimiento."
     ]
   ],
   "ambulancia": [
@@ -21847,6 +21859,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "ampliados": [
@@ -32047,6 +32065,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-18",
       "Artículo 18. Especies amenazadas."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "amplian": [
@@ -36889,6 +36919,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title3",
       "art-15",
       "Artículo 15. Definición de ventas ambulantes."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-42",
+      "Artículo 42. Modalidades."
     ]
   ],
   "amparar": [
@@ -37557,6 +37593,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title5",
       "art-46",
       "Artículo 46. Fomento de la I+D+i."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "amenace": [
@@ -44817,6 +44859,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title2",
       "art-7",
       "Artículo 7. Prevención de las enfermedades y de las def"
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "ambientacion": [
@@ -46649,6 +46697,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "amenazan": [
@@ -47507,6 +47561,18 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, finalidad y sede."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title6",
+      "art-98",
+      "Artículo 98. Naturaleza."
     ]
   ],
   "amp": [
@@ -48049,6 +48115,12 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title9",
       "art-343",
       "Artículo 343. Plazo para resolver."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-17",
+      "Artículo 17. Preceptos para la prestación y el establec"
     ]
   ],
   "amylovora": [
@@ -49817,6 +49889,20 @@ window.BOE_SEARCH_SHARDS["am"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ]
+  ],
+  "amb": [
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ]
 };

@@ -33471,6 +33471,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-61",
       "Artículo 61. Reducciones aplicables en las transmisione"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-33",
+      "Artículo 33. Base de las reducciones."
     ]
   ],
   "liquidado": [
@@ -52957,6 +52963,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-74",
       "Artículo 74. Modificación de la Ley 4/1980."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "licitadores": [
@@ -55173,6 +55185,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso de la incorporación de los medios "
     ]
   ],
   "licite": [
@@ -56265,6 +56283,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "licitante": [
@@ -58035,6 +58059,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-5",
       "Artículo 5. Determinación de lugares públicos o de uso "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de actividad empresarial o profesi"
     ]
   ],
   "libranzas": [
@@ -64161,6 +64191,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-78",
       "Artículo 78. Participaciones voluntarias."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-73",
+      "Artículo 73. Aplazamiento y fraccionamiento por los órg"
     ]
   ],
   "literatura": [
@@ -65217,6 +65253,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-4",
       "Artículo 4. El control parlamentario."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencia."
     ]
   ],
   "limitrofe": [
@@ -65501,6 +65543,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-112",
       "Artículo 112. Modificación de entidades locales menores"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-14",
+      "Artículo 14. Consecuencias de un funcionamiento defectu"
     ]
   ],
   "limitados": [
@@ -73413,6 +73461,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-48",
       "Artículo 48. Régimen general."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-8",
+      "Artículo 8. Bienes afectos."
     ]
   ],
   "limpias": [
@@ -76191,6 +76245,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-2",
       "Artículo 2. Liquidación del patrimonio de las cámaras a"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-36",
+      "Artículo 36. Venta en liquidación."
     ]
   ],
   "liquidarse": [
@@ -79017,6 +79077,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title8",
       "art-93",
       "Artículo 93. Masas forestales sometidas a peligro de in"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-22",
+      "Artículo 22. Modificación del artículo 8 de la Ley de C"
     ]
   ],
   "lisboa": [
@@ -80621,6 +80687,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title5",
       "art-53",
       "Artículo 53. Modificación del artículo 90 de la Ley 18/"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "liquidatorias": [
@@ -86595,6 +86667,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-20-bis",
       "Artículo 20 bis. Guías oficiales de turismo de la Comun"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "licenciamiento": [
@@ -87745,6 +87823,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-48",
+      "Artículo 48. Espacios informativos en los medios de com"
     ]
   ],
   "licenciatario": [
@@ -89105,6 +89189,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title1",
       "art-14",
       "Artículo 14. Modalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "licitadas": [
@@ -94681,6 +94771,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title2",
       "art-6",
       "Artículo 6. Medidas de higiene personal y de protección"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "liq": [
@@ -97705,6 +97801,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title6",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de zona de protección pesquera"
     ]
   ],
   "liberalizarlas": [
@@ -98449,6 +98551,12 @@ window.BOE_SEARCH_SHARDS["li"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "liendo": [

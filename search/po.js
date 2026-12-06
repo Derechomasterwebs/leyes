@@ -27615,6 +27615,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-57",
       "Artículo 57. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
     ]
   ],
   "posibiliten": [
@@ -33879,6 +33885,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-75",
       "Artículo 75. Fusión de cooperativas en liquidación. La "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-48",
+      "Artículo 48. Sujeción al régimen de autorización o de c"
     ]
   ],
   "porcion": [
@@ -41947,6 +41959,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-29",
       "Artículo 29. Actividades compatibles."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones del presidente o presidenta."
     ]
   ],
   "posibilitan": [
@@ -49349,6 +49367,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Medios personales y materiales."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
     ]
   ],
   "ponderandose": [
@@ -50061,6 +50085,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-19",
       "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-40",
+      "Artículo 40. Derecho y deber de la corresponsabilidad d"
     ]
   ],
   "polizas": [
@@ -51535,6 +51565,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-4",
+      "Artículo 4. Creación de Cuerpos de Policía Local."
     ]
   ],
   "portados": [
@@ -64329,6 +64365,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-33",
       "Artículo 33. Competencia para la imposición de sancione"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación y aprobación del Plan director"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de ordenación urbanística metropolita"
     ]
   ],
   "ponderara": [
@@ -80251,6 +80299,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-25",
+      "Artículo 25. Perspectivas de género en el Sistema Públi"
     ]
   ],
   "porcentuales": [
@@ -83983,6 +84037,18 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de abstención y recusación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-26",
+      "Artículo 26. Composición de la Comisión de Coordinación"
     ]
   ],
   "posponer": [
@@ -92901,6 +92967,24 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-35",
+      "Artículo 35. La gestión pública de la Administración au"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-63",
+      "Artículo 63. Fomento de las asociaciones de mujeres."
     ]
   ],
   "potencialmente": [
@@ -102243,6 +102327,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-59-bis",
       "Artículo 59 bis. Inmuebles vacantes y sin dueño conocid"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-12",
+      "Artículo 12. Concepto de entidad que gestiona un patrim"
     ]
   ],
   "poseidas": [
@@ -104541,6 +104631,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-16",
       "Artículo 16. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "portamerica": [
@@ -106183,6 +106279,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-12",
       "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-6",
+      "Artículo 6. Representación de los miembros de la Asambl"
     ]
   ],
   "poseerla": [
@@ -108071,6 +108173,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8",
       "Artículo 8. Cuantificación del coste de la delegación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-126",
+      "Artículo 126. Ejercicio de la potestad sancionadora."
     ]
   ],
   "pormenorizada": [
@@ -109395,6 +109503,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title8",
       "art-125",
       "Artículo 125. Procedimiento de desahucio."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "poseyera": [
@@ -110877,6 +110991,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-67",
       "Artículo 67. Garantías para la efectividad del gobierno"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación pública por medios electróni"
     ]
   ],
   "poligonos": [
@@ -114417,6 +114537,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-35",
       "Artículo 35. Universidades de Andalucía."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-22",
+      "Artículo 22. Igualdad de oportunidades en la Educación "
     ]
   ],
   "posibilitaran": [
@@ -116123,6 +116249,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-24",
       "Artículo 24. Ampliación de información."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-23",
+      "Artículo 23. Publicación de los dictámenes."
     ]
   ],
   "posidonia": [
@@ -118657,6 +118789,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title4",
       "art-21",
       "Artículo 21. División territorial."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "postergara": [
@@ -120993,6 +121131,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title6",
       "art-61",
       "Artículo 61. Extinción de la Agencia de Protección de D"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "postumos": [
@@ -121997,6 +122141,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "porteadora": [
@@ -122355,6 +122505,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title12",
       "art-226",
       "Artículo 226. Tasa T-1. Buques."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "ponton": [
@@ -122509,6 +122665,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "pon": [
@@ -128775,6 +128937,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-77",
       "Artículo 77. Áreas de protección de polinizadores."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "polinizadora": [
@@ -129707,6 +129875,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "posidonion": [
@@ -130155,6 +130329,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title5",
       "art-17",
       "Artículo 17. Contraposición de intereses."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-30",
+      "Artículo 30. Perspectiva de género en los ámbitos labor"
     ]
   ],
   "portones": [
@@ -131309,6 +131489,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title3",
       "art-51",
       "Artículo 51. Derecho a formular propuestas de actuación"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-29",
+      "Artículo 29. Derecho a formular sugerencias."
     ]
   ],
   "poderlo": [
@@ -135185,6 +135371,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificación parcial de la Ley 6/2001, de 3"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "podios": [
@@ -135561,6 +135753,12 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title2",
       "art-9",
       "Artículo 9. Incorporación de iniciativas en los proceso"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "pospuestos": [
@@ -135647,6 +135845,14 @@ window.BOE_SEARCH_SHARDS["po"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ]
+  ],
+  "pormenorizaran": [
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ]
 };

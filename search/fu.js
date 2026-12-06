@@ -8419,6 +8419,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title5",
       "art-73",
       "Artículo 73. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
     ]
   ],
   "funcionarios": [
@@ -24409,6 +24415,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "fundamento": [
@@ -28883,6 +28901,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-28",
       "Artículo 28. Sesiones de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
     ]
   ],
   "fundacion": [
@@ -39143,6 +39167,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales de la mediación famili"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title4",
+      "art-61",
+      "Artículo 61. Acuerdos de valoración previa vinculante."
     ]
   ],
   "funciona": [
@@ -39457,6 +39487,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title6",
       "art-74",
       "Artículo 74. Organización."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title6",
+      "art-100",
+      "Artículo 100. Estructura y funcionamiento."
     ]
   ],
   "fundacional": [
@@ -43441,6 +43477,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title8",
       "art-74",
       "Artículo 74. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-30",
+      "Artículo 30. Documentación de la inspección."
     ]
   ],
   "fundadamente": [
@@ -44567,6 +44609,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title4",
       "art-53",
       "Artículo 53. Concepto de desprotección moderada."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "fundacionales": [
@@ -50137,6 +50185,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido de los informes o dictámenes."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title1",
+      "art-4",
+      "Artículo 4. Consulta y carácter del dictamen."
     ]
   ],
   "fundamenten": [
@@ -54799,6 +54853,18 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-9",
       "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-13",
+      "Artículo 13. Desempeño de las funciones públicas necesa"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-17",
+      "Artículo 17. Autorización de funcionamiento con Ayuntam"
     ]
   ],
   "funerarias": [
@@ -54909,6 +54975,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "funcionariales": [
@@ -56533,6 +56605,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title1",
       "art-3",
       "Artículo 3. Controles."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-59",
+      "Artículo 59. Creación, modificación, extinción y fusión"
     ]
   ],
   "funcionariado": [
@@ -58683,6 +58761,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-30",
       "Artículo 30. Otros accesos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "funerarios": [
@@ -65417,6 +65501,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title2",
       "art-15",
       "Artículo 15. Procedimiento para la aprobación de Conven"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
     ]
   ],
   "fundido": [
@@ -65607,6 +65697,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title29",
       "art-29-23",
       "Artículo 29.3-5 Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "fundiciones": [
@@ -66119,6 +66215,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
       "title3",
       "art-60",
       "Artículo 60. Duración de los conciertos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "funcionarialmente": [
@@ -66296,6 +66398,12 @@ window.BOE_SEARCH_SHARDS["fu"] = {
     ],
     [
       "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."

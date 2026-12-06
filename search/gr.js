@@ -13371,6 +13371,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-32",
       "Artículo 32. Modificación del capítulo V del título XIV"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
     ]
   ],
   "grabacion": [
@@ -15717,6 +15723,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "grados": [
@@ -33941,6 +33953,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-53",
       "Artículo 53. Censos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-71",
+      "Artículo 71. Prohibiciones y limitaciones en general."
     ]
   ],
   "gravado": [
@@ -37397,6 +37415,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-28",
       "Artículo 28. Sanciones."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-19",
+      "Artículo 19. Sanciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-70",
+      "Artículo 70. Graduación de las sanciones."
     ]
   ],
   "grabado": [
@@ -40225,6 +40255,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-38",
       "Artículo 38. Otras obligaciones económicas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-27",
+      "Artículo 27. Información para la venta en primera trans"
     ]
   ],
   "grad": [
@@ -40591,6 +40627,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-48",
       "Artículo 48. Acceso a la información."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-10",
+      "Artículo 10. Atención al ciudadano."
     ]
   ],
   "gravosas": [
@@ -40803,6 +40845,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-77",
       "Artículo 77. Planeamiento urbanístico y vivienda."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de accesibilidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-57",
+      "Artículo 57. Vivienda, urbanismo y planeamiento."
     ]
   ],
   "graficas": [
@@ -41375,6 +41429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
     ]
   ],
   "grande": [
@@ -41593,6 +41653,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2010-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "graneles": [
@@ -42197,6 +42263,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
     ]
   ],
   "granada": [
@@ -42903,6 +42975,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los instrumentos de ordenació"
     ]
   ],
   "granallas": [
@@ -45281,6 +45359,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "grunerita": [
@@ -45737,6 +45821,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-32",
       "Artículo 32. Sanciones a los centros de mediación."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de las empresas de alquiler de "
     ]
   ],
   "grifos": [
@@ -48883,6 +48973,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "grafitacion": [

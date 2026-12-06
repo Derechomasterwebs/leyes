@@ -775,6 +775,12 @@ window.BOE_SEARCH_SHARDS["py"] = {
       "title3",
       "art-17",
       "Artículo 17. Fomento de la responsabilidad social empre"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "pymes": [

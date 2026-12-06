@@ -757,6 +757,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-27",
       "Artículo 27. Zonas de seguridad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "rias": [
@@ -6507,6 +6513,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-20",
       "Artículo 20. Desarrollo de las colecciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "rigen": [
@@ -10929,6 +10941,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-51",
       "Artículo 51. Formación práctica."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-25",
+      "Artículo 25. Régimen económico, patrimonial, de contrat"
     ]
   ],
   "rite": [
@@ -11805,6 +11823,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-50",
       "Artículo 50. Declaración judicial o administrativa."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
     ]
   ],
   "rigurosa": [
@@ -15961,6 +15985,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title9",
       "art-53",
       "Artículo 53. Vigilancia en la actividad de pesca."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "ritmos": [
@@ -17427,6 +17457,24 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "rinda": [
@@ -21695,6 +21743,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-19",
       "Artículo 19. Procedimientos de elaboración de disposici"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-26",
+      "Artículo 26. Composición de la Comisión de Coordinación"
     ]
   ],
   "riojano": [
@@ -23015,6 +23069,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "ribase": [
@@ -23181,6 +23241,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "ricla": [
@@ -23979,6 +24045,22 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ]
+  ],
+  "riubregos": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "ribagor": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

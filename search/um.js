@@ -2132,5 +2132,13 @@ window.BOE_SEARCH_SHARDS["um"] = {
       "art-62",
       "Artículo 62. Atención sanitaria a las personas trans."
     ]
+  ],
+  "umbrosos": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ]
   ]
 };

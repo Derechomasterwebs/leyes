@@ -6171,6 +6171,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-13",
       "Artículo 13. Actuaciones complementarias de los municip"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "ayude": [
@@ -6467,6 +6473,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-12",
       "Artículo 12. Financiación pública para la creación y la"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-50",
+      "Artículo 50. Cuidadoras y cuidadores de personas depend"
     ]
   ],
   "ayudara": [

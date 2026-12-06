@@ -5481,6 +5481,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso por el paciente."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "psiquicamente": [
@@ -6037,6 +6043,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-32",
+      "Artículo 32. Seguridad y salud laboral."
     ]
   ],
   "psiquicas": [
@@ -7673,6 +7685,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "psicotecnicas": [
@@ -7885,6 +7903,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-28",
       "Artículo 28. Selección."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos individuales."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-51",
+      "Artículo 51. Sistemas selectivos."
     ]
   ],
   "ps40": [
@@ -9109,6 +9139,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-42",
       "Artículo 42. Puestos de segunda actividad."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-43",
+      "Artículo 43. Segunda actividad."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-46",
+      "Artículo 46. Causa para pasar a segunda actividad por r"
     ]
   ],
   "psicofisicas": [
@@ -12459,6 +12501,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-34",
       "Artículo 34. Derecho a la asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "psicopedagogia": [

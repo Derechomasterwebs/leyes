@@ -721,6 +721,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "fondeados": [
@@ -14097,6 +14103,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "formulados": [
@@ -66715,6 +66727,18 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-96",
       "Artículo 96. Participación en los ingresos del municipi"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-30",
+      "Artículo 30. Documentación de la inspección."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-74",
+      "Artículo 74. Inspección."
     ]
   ],
   "forzoso": [
@@ -76389,6 +76413,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-31",
       "Artículo 31. Formación turística."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-20",
+      "Artículo 20. Escuela Oficial de Tiempo Libre."
     ]
   ],
   "fotogrametria": [
@@ -82675,6 +82705,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios generales de competencia municipa"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "foco": [
@@ -83193,6 +83229,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-22",
       "Artículo 22. Modificación de la instalación o actividad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "fortaleciendo": [
@@ -85741,6 +85783,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "fonograficas": [
@@ -88845,6 +88893,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title6",
       "art-55",
       "Artículo 55. Formalización y registro de las voluntades"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "fonacion": [
@@ -90809,6 +90863,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title5",
+      "art-28",
+      "Artículo 28. Medidas de sensibilización y formación par"
     ]
   ],
   "focas": [
@@ -91367,6 +91427,12 @@ window.BOE_SEARCH_SHARDS["fo"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-44",
+      "Artículo 44. Áreas especiales de pesca marítima recreat"
     ]
   ],
   "forestas": [

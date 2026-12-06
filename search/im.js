@@ -35549,6 +35549,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-88",
       "Artículo 88. Servicios de la Red."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-35",
+      "Artículo 35. La gestión pública de la Administración au"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-43",
+      "Artículo 43. Administración electrónica de Castilla y L"
     ]
   ],
   "impidan": [
@@ -38189,6 +38207,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-22",
       "Artículo 22. Requisitos de los mediadores."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-54",
+      "Artículo 54. De la formación de los Policías Locales."
     ]
   ],
   "impartirse": [
@@ -44091,6 +44115,24 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-59",
+      "Artículo 59. Autopromotor."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-20",
+      "Artículo 20. Consejos escolares."
     ]
   ],
   "implementarse": [
@@ -62241,6 +62283,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-32",
+      "Artículo 32. Impugnaciones y reclamaciones previas a la"
     ]
   ],
   "imponerse": [
@@ -66581,6 +66629,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-21",
       "Artículo 21. Responsabilidad por infracciones."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "imparta": [
@@ -71897,6 +71951,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-22",
       "Artículo 22. Estructura y contenido."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización de los servicios de la General"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-10",
+      "Artículo 10. Autoridad normativa."
     ]
   ],
   "impugnables": [
@@ -72523,6 +72589,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-49",
+      "Artículo 49. Selección."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-12",
+      "Artículo 12. Recursos."
     ]
   ],
   "imperativo": [
@@ -74371,6 +74449,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-2",
       "Artículo 2. Función de servicio público."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho a un tratamiento imparcial y objet"
     ]
   ],
   "implicacion": [
@@ -78719,6 +78803,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-80",
       "Artículo 80. Personas responsables."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "imposible": [
@@ -83121,6 +83211,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-164",
       "Artículo 164. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-121",
+      "Artículo 121. Régimen de las medidas provisionales."
     ]
   ],
   "imputadas": [
@@ -83999,6 +84095,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-164",
       "Artículo 164. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
     ]
   ],
   "imprescindibles": [
@@ -87853,6 +87955,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios rectores de la actuación adminis"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la falta de actividad de marisq"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "impugnadas": [
@@ -92497,6 +92611,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-11",
       "Artículo 11. Garantía y custodia de los productos."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "implicase": [
@@ -103597,6 +103717,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "articulo-33-bis-declaraciones-anuales-de-la-situacion-financ",
       "Artículo. 33 bis. Declaraciones anuales de la situación"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "impactos": [
@@ -106643,6 +106769,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-52",
       "Artículo 52. Proyección nacional e internacional del Si"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "implicitas": [
@@ -108141,6 +108279,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-42",
       "Artículo 42. Ejercicio de la actividad de inspección."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
     ]
   ],
   "imposibilitare": [
@@ -113475,6 +113619,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-129",
       "Artículo 129. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "imperiosas": [
@@ -114943,6 +115093,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-73",
       "Artículo 73. Servicio de intervención familiar especial"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
     ]
   ],
   "impulsados": [
@@ -115757,6 +115919,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title5",
+      "art-25",
+      "Artículo 25. Documentación que ha de acompañar a la con"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-39",
+      "Artículo 39. Marca de Excelencia Canaria en igualdad."
     ]
   ],
   "implicitos": [
@@ -120011,6 +120185,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-24",
       "Artículo 24. Universidad de Extremadura y otras institu"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación del Área Metropolitana de Ba"
     ]
   ],
   "impositora": [
@@ -122025,6 +122211,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title9",
       "art-130",
       "Artículo 130. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "impedirla": [
@@ -122141,6 +122333,18 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title7",
       "art-83",
       "Artículo 83. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-33",
+      "Artículo 33. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "imposibilitaren": [
@@ -122389,6 +122593,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-105",
       "Artículo 105. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-125",
+      "Artículo 125. Reparación del daño e indemnizaciones."
     ]
   ],
   "impertinente": [
@@ -123579,6 +123789,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-9",
       "Artículo 9. Modificación de la Orden de 27 de junio de "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title6",
+      "art-85",
+      "Artículo 85. Incentivos del programa de fomento del alq"
     ]
   ],
   "imposibilitar": [
@@ -124569,6 +124785,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title5",
       "art-92",
       "Artículo 92. Actuaciones de sensibilización, prevención"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "implementaran": [
@@ -125849,6 +126071,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "imaginarias": [
@@ -126257,6 +126485,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-13",
       "Artículo 13. Financiación del Consejo de Agricultura y "
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "impartirlos": [
@@ -129283,6 +129517,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos de otras personas sin relación co"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "imprimirlos": [
@@ -129347,6 +129587,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title2",
       "art-6",
       "Artículo 6. Modificaciones sobre la calificación y sus "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-54",
+      "Artículo 54. Garantías de los adquirentes de viviendas "
     ]
   ],
   "impusiera": [
@@ -131203,6 +131449,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title3",
       "art-14",
       "Artículo 14. Eficiencia energética y energías renovable"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico."
     ]
   ],
   "impermeabilizaciones": [
@@ -136973,6 +137225,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "imposibilitarla": [
@@ -137127,6 +137385,12 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title4",
       "art-39",
       "Artículo 39. Archivos generales territoriales."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-35",
+      "Artículo 35. La gestión pública de la Administración au"
     ]
   ],
   "impulsarla": [
@@ -137521,6 +137785,14 @@ window.BOE_SEARCH_SHARDS["im"] = {
       "title6",
       "art-38",
       "Artículo 38. Sujetos obligados a constituir el Depósito"
+    ]
+  ],
+  "imposibilitad": [
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-12",
+      "Artículo 12. Organización interna del Consejo Audiovisu"
     ]
   ]
 };

@@ -1283,6 +1283,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "jardin": [
@@ -3171,6 +3177,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 6/1994, de 28 de ju"
     ]
   ],
   "javalambre": [
@@ -3937,6 +3949,12 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "jarreta": [
@@ -3967,6 +3985,14 @@ window.BOE_SEARCH_SHARDS["ja"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ]
+  ],
+  "jackpots": [
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ]
 };

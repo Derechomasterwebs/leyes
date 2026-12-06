@@ -25795,6 +25795,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción del empleo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-25",
+      "Artículo 25. Perspectivas de género en el Sistema Públi"
     ]
   ],
   "paises": [
@@ -44083,6 +44089,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Planificación de las políticas de salud."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-31",
+      "Artículo 31. Negociación colectiva."
     ]
   ],
   "pasara": [
@@ -63689,6 +63701,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-19",
       "Artículo 19. Administración de la Comunidad Autónoma, O"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-146",
+      "Artículo 146. Tipos de sanciones."
     ]
   ],
   "pagandose": [
@@ -64745,6 +64763,36 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-26",
       "Artículo 26. Enfermos en procesos terminales."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-25",
+      "Artículo 25. Asesoramiento en cuidados paliativos."
     ]
   ],
   "pareja": [
@@ -67003,6 +67051,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-145",
       "Artículo 145. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-24",
+      "Artículo 24. Formulación y contestación."
     ]
   ],
   "parental": [
@@ -69081,6 +69135,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-19",
       "Artículo 19. Entrega de la cosa."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
     ]
   ],
   "papeletas": [
@@ -81317,6 +81377,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "pasajero": [
@@ -97897,6 +97963,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title3",
+      "art-16",
+      "Artículo 16. Red de Participación Ciudadana."
     ]
   ],
   "pasan": [
@@ -100635,6 +100707,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-15",
       "Artículo 15. La cooperativa en constitución."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-51",
+      "Artículo 51. Votación."
     ]
   ],
   "pasado": [
@@ -102923,6 +103001,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "paralice": [
@@ -103183,6 +103267,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-65",
       "Artículo 65. Procedimiento ordinario."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-52",
+      "Artículo 52. Vigencia de las autorizaciones y concesion"
     ]
   ],
   "paraiso": [
@@ -105431,6 +105521,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-64",
       "Artículo 64. Acción social e individual de responsabili"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "participada": [
@@ -113265,6 +113361,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "partituras": [
@@ -114695,6 +114797,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-12",
       "Artículo 12. Tasa por prestaciones de servicios faculta"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
     ]
   ],
   "paritariamente": [
@@ -129531,6 +129639,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-83",
       "Artículo 83. Derecho a la atención social."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "particularidad": [
@@ -129809,6 +129923,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title4",
       "art-54",
       "Artículo 54. Consejos Intermunicipales de la Juventud."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-37",
+      "Artículo 37. Aplicación de la legislación urbanística y"
     ]
   ],
   "parque": [
@@ -143335,6 +143455,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "pala": [
@@ -147049,6 +147175,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title6",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-22",
+      "Artículo 22. Supuestos de aplicación."
     ]
   ],
   "partible": [
@@ -151207,6 +151345,30 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-22",
+      "Artículo 22. Paneles ciudadanos."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-23",
+      "Artículo 23. Jurados ciudadanos."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho de consulta."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-28",
+      "Artículo 28. Derecho de participación en las políticas "
     ]
   ],
   "patines": [
@@ -153383,6 +153545,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-104",
       "Artículo 104. Entidades colaboradoras de protección a l"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "paut": [
@@ -154909,6 +155083,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-46",
       "Artículo 46. Orientaciones metodológicas."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "pacificamente": [
@@ -162971,6 +163151,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-93",
       "Artículo 93. Contenido de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto de las ayudas y subvenciones."
     ]
   ],
   "panoramico": [
@@ -166607,6 +166793,42 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-57",
       "Artículo 57. Nombramiento e incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-11",
+      "Artículo 11. Votación."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-14",
+      "Artículo 14. Las vicepresidencias."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-50",
+      "Artículo 50. Papeletas."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-51",
+      "Artículo 51. Votación."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-4",
+      "Artículo 4. El Alcalde."
     ]
   ],
   "paperia": [
@@ -169153,6 +169375,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "patogeno": [
@@ -169581,6 +169809,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "patrocinadas": [
@@ -170059,6 +170293,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-116",
       "Artículo 116. Valoración de las propuestas o los proyec"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos del Plan director urbanístico me"
     ]
   ],
   "pare": [
@@ -170391,6 +170631,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-38",
       "Artículo 38. Información relativa al sistema sanitario "
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "pancartas": [
@@ -172397,6 +172643,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "palancia": [
@@ -173269,6 +173521,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
     ]
   ],
   "paletizados": [
@@ -174729,6 +174993,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "panaderia": [
@@ -176025,6 +176295,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title5",
       "art-116",
       "Artículo 116. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "parafiscal": [
@@ -176073,6 +176349,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title9",
       "art-55",
       "Artículo 55. Conservación de expedientes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-44",
+      "Artículo 44. Paso a la segunda actividad."
     ]
   ],
   "parasitologia": [
@@ -180149,6 +180431,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "pallej": [
@@ -180157,6 +180445,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "palenciana": [
@@ -181549,6 +181843,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "paliacion": [
@@ -181939,6 +182239,18 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "parafarmacia": [
@@ -182073,6 +182385,12 @@ window.BOE_SEARCH_SHARDS["pa"] = {
       "title2",
       "art-8",
       "Artículo 8. Localización e identificación de víctimas."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "participativamente": [

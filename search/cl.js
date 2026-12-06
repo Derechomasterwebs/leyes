@@ -823,6 +823,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-39",
       "Artículo 39. Zonas saturadas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-23",
+      "Artículo 23. Determinaciones del Plan director urbaníst"
     ]
   ],
   "clasificacion": [
@@ -21397,6 +21403,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-72",
       "Artículo 72. Competencias de las entidades locales meno"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "claras": [
@@ -25233,6 +25245,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-9",
       "Artículo 9. Reglamentación técnica."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de información para la participación"
     ]
   ],
   "claros": [
@@ -33119,6 +33137,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-63",
       "Artículo 63. Objetivos generales. Dinamización y desest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-19",
+      "Artículo 19. Ahorro energético y sostenibilidad."
     ]
   ],
   "climaticamente": [
@@ -34669,6 +34693,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-8",
       "Artículo 8. Clasificación de los terrenos."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación del sector público instrument"
     ]
   ],
   "clasifiquen": [
@@ -39861,6 +39891,24 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "cloracion": [
@@ -40673,6 +40721,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-12",
       "Artículo 12. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "climate": [
@@ -40755,6 +40809,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-25",
       "Artículo 25. Comunicaciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "clasificador": [
@@ -41329,6 +41389,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-45",
+      "Artículo 45. Clases de viviendas de protección pública."
     ]
   ],
   "clusters": [
@@ -41493,6 +41559,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios rectores."
+    ]
+  ],
+  "climent": [
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

@@ -33299,6 +33299,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title15",
       "art-75",
       "Artículo 75. Federaciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
     ]
   ],
   "organizan": [
@@ -34135,6 +34141,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-86",
       "Artículo 86. Estructura."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización territorial de la Generalidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-41",
+      "Artículo 41. Autorización."
     ]
   ],
   "ordenando": [
@@ -47447,6 +47465,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-86",
       "Artículo 86. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "organizaran": [
@@ -54479,6 +54503,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-34",
       "Artículo 34. Objetivos del currículo."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos."
     ]
   ],
   "oralmente": [
@@ -62809,6 +62839,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-6",
       "Artículo 6. El Plan Vasco de Estadística."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-67",
+      "Artículo 67. Obligación de los notarios de remitir por "
     ]
   ],
   "ordenandose": [
@@ -66791,6 +66827,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-7",
       "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-35",
+      "Artículo 35. Extracción de flora y fauna sin finalidade"
     ]
   ],
   "ortesis": [
@@ -69509,6 +69551,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-24",
+      "Artículo 24. Pertenencia previa al inventario."
     ]
   ],
   "originadas": [
@@ -72629,6 +72677,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-101",
       "Artículo 101. Competencias de la Administración de la C"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "originarias": [
@@ -74003,6 +74057,30 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción y organización."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras entidades promotoras y organizadoras."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación y reconocimiento."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-11",
+      "Artículo 11. Comité de Ferias Comerciales Oficiales."
     ]
   ],
   "organizadora": [
@@ -74725,6 +74803,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title4",
       "art-57",
       "Artículo 57. Caza deportiva."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title4",
+      "art-12",
+      "Artículo 12. Comunicación previa en materia de activida"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-19",
+      "Artículo 19. Sanciones."
     ]
   ],
   "organizada": [
@@ -75721,6 +75817,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title2",
       "art-4",
       "Artículo 4. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-10218",
+      "title1",
+      "articulo-unico-municipio-de-gran-poblacion",
+      "Artículo único. Municipio de gran población."
     ]
   ],
   "orales": [
@@ -76605,6 +76707,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-87",
       "Artículo 87. Nivel básico."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "originaron": [
@@ -78557,6 +78671,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-57",
+      "Artículo 57. Obligaciones de los titulares de estableci"
     ]
   ],
   "ordenare": [
@@ -80897,6 +81017,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title12",
       "art-60",
       "Artículo 60. Competencia y procedimiento."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-58",
+      "Artículo 58. Inicio del procedimiento sancionador."
     ]
   ],
   "orientativo": [
@@ -83667,6 +83793,18 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title3",
       "art-22",
       "Artículo 22. Del informador o informadora juvenil y del"
+    ],
+    [
+      "BOE-A-2010-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "ortopedica": [
@@ -87675,6 +87813,24 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title11",
       "art-170",
       "Artículo 170. Fomento del arbitraje y la mediación en e"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-56",
+      "Artículo 56. Arbitraje."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias de la Consejería competente e"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-58",
+      "Artículo 58. Competencia sancionadora."
     ]
   ],
   "oran": [
@@ -87891,6 +88047,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-13217",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Europea d"
     ]
   ],
   "ortedo": [
@@ -87981,6 +88143,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "orece": [
@@ -88581,6 +88749,12 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "organizativamente": [
@@ -93265,6 +93439,14 @@ window.BOE_SEARCH_SHARDS["or"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ]
+  ],
+  "oromediterraneos": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

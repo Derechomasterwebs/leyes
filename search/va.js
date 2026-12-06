@@ -33337,6 +33337,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-22",
       "Artículo 22. Obligaciones de las entidades titulares de"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-42",
+      "Artículo 42. Aportaciones de los municipios."
     ]
   ],
   "valorativas": [
@@ -36787,6 +36793,24 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-36",
       "Artículo 36. Accesos."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-6",
+      "Artículo 6. Nueva redacción del apartado 4 del artículo"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-7",
+      "Artículo 7. Adición de una disposición adicional sexta "
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "variaran": [
@@ -44955,6 +44979,30 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos para el restablecimiento de la pr"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-10",
+      "Artículo 10. Del Pleno."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title5",
+      "art-13",
+      "Artículo 13. Mandato."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
     ]
   ],
   "valldigna": [
@@ -47411,6 +47459,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "vaciado": [
@@ -50575,6 +50629,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-10",
       "Artículo 10. Características de las instalaciones y de "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-81",
+      "Artículo 81. Cambio del puerto base."
     ]
   ],
   "variante": [
@@ -52943,6 +53003,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-18",
       "Artículo 18. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-81",
+      "Artículo 81. Actuaciones protegidas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title6",
+      "art-83",
+      "Artículo 83. Programa de fomento del alquiler."
     ]
   ],
   "varian": [
@@ -56041,6 +56113,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-44",
       "Artículo 44. Concepto."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Requerimientos previos a la creación de los"
     ]
   ],
   "vajdmi": [
@@ -56531,6 +56609,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "vacunacion": [
@@ -58701,6 +58785,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-177",
       "Artículo 177. Adición de un anexo a la Ley 4/1998."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "valorativos": [
@@ -59951,6 +60047,18 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-21",
       "Artículo 21. Precio."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "vanguardia": [
@@ -61603,6 +61711,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title8",
       "art-89",
       "Artículo 89. Asociaciones de productores de Euskadi."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "valorizara": [
@@ -65687,6 +65801,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title5",
       "art-44",
       "Artículo 44. Canon del agua."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "vaciar": [
@@ -69217,6 +69337,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title3",
       "art-40",
       "Artículo 40. Composición."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "valorizaran": [
@@ -69395,6 +69521,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "valdeorras": [
@@ -70685,6 +70817,12 @@ window.BOE_SEARCH_SHARDS["va"] = {
       "title1",
       "art-1",
       "Artículo 1. De los créditos iniciales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "valdicio": [

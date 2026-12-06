@@ -23777,6 +23777,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "jugadores": [
@@ -24661,6 +24673,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales y relaciones con la Ad"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "jugada": [
@@ -24753,6 +24783,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "jugadas": [
@@ -24929,6 +24965,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del Texto Refundido de"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "justo": [
@@ -36629,6 +36671,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2. Acuerdos y compromisos de solidaridad de es"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-40",
+      "Artículo 40. Retribuciones."
     ]
   ],
   "justificando": [
@@ -39293,6 +39341,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-78",
       "Artículo 78. Servicio de adopción."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-24",
+      "Artículo 24. La publicidad de los anejos."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido de las peticiones."
     ]
   ],
   "jueces": [
@@ -44567,6 +44633,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, designación y nombramiento de los"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-7",
+      "Artículo 7. Elección y nombramiento del presidente o pr"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-11",
+      "Artículo 11. Nombramiento del consejero secretario o co"
     ]
   ],
   "juventud": [
@@ -45915,6 +45999,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, designación y nombramiento de los"
     ]
   ],
   "jurisdiccionalmente": [
@@ -53165,6 +53261,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-23",
+      "Artículo 23. Jurados ciudadanos."
     ]
   ],
   "justifica": [
@@ -56623,6 +56725,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-52",
       "Artículo 52. Informes."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "justifico": [
@@ -59803,6 +59911,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Carácter del personal estadístico."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "justificarla": [
@@ -62237,6 +62351,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-65",
       "Artículo 65. Cultura."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-23",
+      "Artículo 23. Jurados ciudadanos."
     ]
   ],
   "juan": [
@@ -63709,6 +63829,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
     ]
   ],
   "justos": [
@@ -67233,6 +67359,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "justiciable": [
@@ -67691,6 +67823,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "juli": [
@@ -68115,6 +68253,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación de la ley."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "judicializados": [
@@ -68213,6 +68357,14 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Estatutos sociales."
+    ]
+  ],
+  "juss": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

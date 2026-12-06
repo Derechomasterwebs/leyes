@@ -21041,6 +21041,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-40",
+      "Artículo 40. Plazo de entrega de los obsequios."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
     ]
   ],
   "obtendra": [
@@ -29455,6 +29467,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-10",
+      "Artículo 10. Información general del sector público."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de datos y documentos interoperab"
     ]
   ],
   "obstaculos": [
@@ -30623,6 +30647,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title11",
       "art-203",
       "Artículo 203. Criterios para la graduación."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "obtenga": [
@@ -43957,6 +43987,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-31",
       "Artículo 31. Transmisión de la condición de socio."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "objetiva": [
@@ -56479,6 +56515,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-18",
       "Artículo 18. Duración de la mediación familiar."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-23",
+      "Artículo 23. Finalidad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-33",
+      "Artículo 33. Derecho a acudir al Procurador del Común."
     ]
   ],
   "obre": [
@@ -57563,6 +57611,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-77",
       "Artículo 77. Los departamentos."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-30",
+      "Artículo 30. Actuaciones del órgano de gestión como org"
     ]
   ],
   "observadas": [
@@ -61077,6 +61131,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-58",
       "Artículo 58. Efectos de la separación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-32",
+      "Artículo 32. Cantidades anticipadas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-29",
+      "Artículo 29. Constancia del doble precio."
     ]
   ],
   "obstaculizada": [
@@ -62385,6 +62451,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
     ]
   ],
   "obligandose": [
@@ -62579,6 +62651,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas de protección ambiental."
     ]
   ],
   "obsolescencia": [
@@ -63139,6 +63217,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-38",
       "Artículo 38. Información."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-34",
+      "Artículo 34. Venta de saldos."
     ]
   ],
   "obliterados": [
@@ -64673,6 +64757,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title2",
       "art-19",
       "Artículo 19. Cuantía de las subvenciones para gastos el"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
     ]
   ],
   "obteniendo": [
@@ -65597,6 +65687,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "obtuviere": [
@@ -66187,6 +66283,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos de formación."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "obstaculizarles": [
@@ -66749,6 +66851,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-42",
       "Artículo 42. Proceso de racionalización administrativa "
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "obesidad": [
@@ -71169,6 +71277,12 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title5",
       "art-46",
       "Artículo 46. Principios generales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "obtendria": [
@@ -72765,6 +72879,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-22",
       "Artículo 22. Tipificación y prescripción de infraccione"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "observadora": [
@@ -76685,6 +76811,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "obvio": [
@@ -79157,6 +79295,18 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a la limitación del esfue"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la limitación del esfue"
     ]
   ],
   "obte": [
@@ -79295,6 +79445,30 @@ window.BOE_SEARCH_SHARDS["ob"] = {
       "title1",
       "art-3",
       "Artículo 3. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-144",
+      "Artículo 144. Infracciones graves."
     ]
   ],
   "obispos": [

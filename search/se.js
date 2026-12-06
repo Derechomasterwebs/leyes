@@ -40179,6 +40179,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
     ]
   ],
   "semana": [
@@ -50605,6 +50611,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-9",
       "Artículo 9. Afectaciones secundarias."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los instrumentos de ordenació"
     ]
   ],
   "servidores": [
@@ -86723,6 +86735,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspección y control."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-17",
+      "Artículo 17. Gobierno."
     ]
   ],
   "servido": [
@@ -88411,6 +88429,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-16",
       "Artículo 16. Señalización de aguas sometidas a régimen "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "senalizada": [
@@ -96315,6 +96339,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho de los municipios y de las entidade"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "severa": [
@@ -100437,6 +100467,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre los Depósitos de Clientes en"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-13",
+      "Artículo 13. Contratación pública."
     ]
   ],
   "serian": [
@@ -100757,6 +100799,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-17-bis",
       "Artículo 17 bis. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-66",
+      "Artículo 66. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglamento."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "segregacion": [
@@ -102959,6 +103019,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-3",
       "Artículo 3. Concepto de carretera y clasificación técni"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "segregada": [
@@ -113893,6 +113959,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-75",
+      "Artículo 75. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "secuestro": [
@@ -118711,6 +118789,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-28",
       "Artículo 28. Derechos de las mujeres con diferentes dis"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-46",
+      "Artículo 46. Causa para pasar a segunda actividad por r"
     ]
   ],
   "semovientes": [
@@ -118965,6 +119049,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "sexiesdecies": [
@@ -119885,6 +119975,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-11",
+      "Artículo 11. Difusión de la información del sector públ"
     ]
   ],
   "separador": [
@@ -120501,6 +120597,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-4",
       "Artículo 4. Elementos configuradores de la «Empresa Soc"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-65",
+      "Artículo 65. Cartas de servicios."
     ]
   ],
   "selladas": [
@@ -121985,6 +122099,66 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-25",
       "Artículo 25. Otras legitimaciones para instar el inicio"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-10",
+      "Artículo 10. Del Pleno."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-11",
+      "Artículo 11. Votación."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-12",
+      "Artículo 12. Proclamación."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title5",
+      "art-13",
+      "Artículo 13. Mandato."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title7",
+      "art-16",
+      "Artículo 16. Comparecencias de los senadores o de las s"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title7",
+      "art-17",
+      "Artículo 17. Asistencia en la Cámara."
     ]
   ],
   "ses": [
@@ -124087,6 +124261,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-16",
       "Artículo 16. Composición."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title4",
+      "art-22",
+      "Artículo 22. El Consejo."
     ]
   ],
   "senoria": [
@@ -127383,6 +127563,48 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de elegibilidad y causas de inco"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese y designación de sustitutos."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-17",
+      "Artículo 17. Incompatibilidades."
     ]
   ],
   "severidad": [
@@ -130433,6 +130655,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-8",
       "Artículo 8. Principio de neutralidad e interoperabilida"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-51",
+      "Artículo 51. Sistemas selectivos."
     ]
   ],
   "selvicultura": [
@@ -136311,6 +136539,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "seglares": [
@@ -143489,6 +143723,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-48",
       "Artículo 48. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-19",
+      "Artículo 19. Resolución expresa."
     ]
   ],
   "sensato": [
@@ -143709,6 +143949,24 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
     ]
   ],
   "sestra": [
@@ -144667,6 +144925,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-44",
       "Artículo 44. La protección del derecho a la vida indepe"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "senior": [
@@ -145417,6 +145681,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "seriado": [
@@ -148899,6 +149169,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "senalaba": [
@@ -150353,6 +150629,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones de los Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "semirremolque": [
@@ -151969,6 +152257,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-35",
       "Artículo 35. Prohibición de procedimientos masivos o no"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "semipelagico": [
@@ -157147,6 +157441,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title1",
       "art-110",
       "Artículo 110. Adición de un capítulo XXVI al título XXV"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "sella": [
@@ -158437,6 +158737,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-49",
       "Artículo 49. Prevención de la discriminación por razón "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "seminario": [
@@ -160293,6 +160599,42 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-16",
       "Artículo 16. Ejercicio del cargo."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-2",
+      "Artículo 2. Requisitos de elegibilidad y causas de inco"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese y designación de sustitutos."
     ]
   ],
   "segmentaran": [
@@ -162595,6 +162937,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title2",
       "art-5",
       "Artículo 5. Accesibilidad en espacios públicos urbaniza"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 6/1994, de 28 de ju"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 1/1985, de 23 de en"
     ]
   ],
   "seleccionarla": [
@@ -163745,6 +164099,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-50",
       "Artículo 50. Lugares de venta."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto, modalidades y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-57",
+      "Artículo 57. Competencias."
     ]
   ],
   "setiembre": [
@@ -164661,6 +165027,18 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "sensor": [
@@ -165511,6 +165889,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title4",
       "art-10",
       "Artículo 10. Activos semánticos."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-19",
+      "Artículo 19. Marco de interoperabilidad del sector públ"
     ]
   ],
   "sepultadas": [
@@ -165871,6 +166255,12 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
     ]
   ],
   "serna": [
@@ -170231,6 +170621,30 @@ window.BOE_SEARCH_SHARDS["se"] = {
       "title3",
       "art-23",
       "Artículo 23. La Red de Vigilancia Epidemiológica de Cas"
+    ]
+  ],
+  "sesgueioles": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "segri": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "sexismos": [
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ]
 };

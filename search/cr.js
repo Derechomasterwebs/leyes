@@ -29561,6 +29561,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "crucen": [
@@ -30763,6 +30769,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-88",
       "Artículo 88. Sesión de constitución de la Junta Vecinal"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-12",
+      "Artículo 12. Proclamación."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-6",
+      "Artículo 6. Proclamación de los senadores."
     ]
   ],
   "creaciones": [
@@ -32147,6 +32171,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-20",
       "Artículo 20. Reconocimiento al profesorado."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "cruzadas": [
@@ -38689,6 +38725,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-18",
       "Artículo 18. Reservas de Caza."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "criminalizacion": [
@@ -40589,6 +40649,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "cruciales": [
@@ -40943,6 +41009,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-29",
       "Artículo 29. Colaboración y coordinación."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-60",
+      "Artículo 60. Estatutos."
     ]
   ],
   "cronico": [
@@ -41577,6 +41649,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-14",
       "Artículo 14. Inventario y simplificación de procedimien"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 16/1999, de 29 de ab"
     ]
   ],
   "creador": [
@@ -42467,6 +42545,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-60",
       "Artículo 60. Tramitación y resolución."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglamento."
     ]
   ],
   "cristal": [
@@ -48511,6 +48595,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-16",
       "Artículo 16. Juegos autorizables y catalogados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "creaf": [

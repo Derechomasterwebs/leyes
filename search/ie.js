@@ -481,6 +481,12 @@ window.BOE_SEARCH_SHARDS["ie"] = {
       "title5",
       "art-34",
       "Artículo 34. Control de las ETG, de la indicación produ"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "iet": [

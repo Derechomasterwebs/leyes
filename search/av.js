@@ -4087,6 +4087,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Catálogo Canario de Especi"
     ]
   ],
   "avocacion": [
@@ -5127,6 +5133,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-15",
       "Artículo 15. Derecho a obtener medicamentos y productos"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "avalados": [
@@ -6099,6 +6111,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-53",
       "Artículo 53. Operaciones de crédito."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "avalar": [
@@ -6901,6 +6919,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-46",
+      "Artículo 46. Libre elección de canales, neutralidad y p"
     ]
   ],
   "avalista": [
@@ -11283,6 +11307,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-88",
       "Artículo 88. Niveles intermedio y avanzado."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de las Tasas aplicables por la"
     ]
   ],
   "avanzar": [
@@ -14965,6 +14995,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-66",
       "Artículo 66. Calidad y evaluación del Sistema Extremeño"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "avisar": [
@@ -20247,6 +20283,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title5",
       "art-21",
       "Artículo 21. Programas de promoción industrial."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
     ]
   ],
   "avituallarse": [
@@ -23175,6 +23217,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-3",
       "Artículo 3. Obligaciones de los particulares y entes pú"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "avive": [
@@ -23577,6 +23625,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de la Ley 4/2012, de 25 de jun"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "avocaciones": [

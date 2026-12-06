@@ -1463,6 +1463,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-17",
       "Artículo 17. El responsable de la Oficina Dental Comuni"
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "odontologia": [
@@ -2017,6 +2023,14 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title2",
       "art-43",
       "Artículo 43. Competencias de la asamblea."
+    ]
+  ],
+  "odeca": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ]
 };

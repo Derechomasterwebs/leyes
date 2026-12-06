@@ -7301,6 +7301,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-40",
       "Artículo 40. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-13",
+      "Artículo 13. Salas de bingo."
     ]
   ],
   "benefico": [
@@ -7807,6 +7819,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-100",
       "Artículo 100. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "becas": [
@@ -10809,6 +10827,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-49",
       "Artículo 49. Apoyo e impulso al sector productor."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "beneficiarse": [
@@ -17625,6 +17649,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-55",
       "Artículo 55. Sanciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "beneficiosas": [
@@ -18601,6 +18631,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-37",
       "Artículo 37. Cerramientos laterales de los caminos."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "beneficiaren": [
@@ -19273,6 +19309,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "bembezar": [
@@ -21211,6 +21253,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "benamargosa": [
@@ -21307,6 +21355,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "becerro": [
@@ -22453,6 +22507,14 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-77",
       "Artículo 77. Actividades cinegéticas y piscícolas y de "
+    ]
+  ],
+  "bergued": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

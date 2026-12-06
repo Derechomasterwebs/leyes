@@ -4021,6 +4021,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-19",
       "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
     ]
   ],
   "droga": [
@@ -4161,6 +4167,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito material."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "drv": [
@@ -4853,6 +4865,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-30",
       "Artículo 30. Actuaciones de asistencia sanitaria ante e"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
     ]
   ],
   "dramaturgia": [
@@ -4945,6 +4963,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "drenando": [

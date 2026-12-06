@@ -36,5 +36,21 @@ window.BOE_SEARCH_SHARDS["nf"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "nfocos": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
+    ]
+  ],
+  "nfocostipo": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
+    ]
   ]
 };

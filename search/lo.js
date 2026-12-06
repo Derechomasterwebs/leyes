@@ -3459,6 +3459,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "localizacion": [
@@ -8831,6 +8837,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-58",
       "Artículo 58. Definición y tratamiento de la historia cl"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "logicos": [
@@ -12849,6 +12861,42 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-52",
       "Artículo 52."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-67",
+      "Artículo 67. Flota e infraestructuras pesqueras."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-89",
+      "Artículo 89. Regulación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-90",
+      "Artículo 90. Primera venta."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "localizados": [
@@ -13977,6 +14025,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "lograrse": [
@@ -14213,6 +14267,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title10",
       "art-67",
       "Artículo 67. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
     ]
   ],
   "logisticas": [
@@ -15599,6 +15659,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad, patrocinio y promoción."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
     ]
   ],
   "logopedas": [
@@ -15769,6 +15841,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración General de"
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "log": [
@@ -17175,6 +17271,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "lograre": [
@@ -18565,6 +18679,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-144",
       "Artículo 144. Contenido."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-14",
+      "Artículo 14. Retribuciones."
     ]
   ],
   "localizado": [
@@ -20369,6 +20489,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-41",
       "Artículo 41. Conservación de Sitios Históricos, Zonas A"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "losas": [
@@ -24931,6 +25057,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-27",
       "Artículo 27. Loterías."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "locuciones": [
@@ -25799,6 +25931,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "lorenzo": [
@@ -26749,6 +26887,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de las Tasas aplicables por la"
     ]
   ],
   "login": [
@@ -26865,6 +27009,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-68",
       "Artículo 68. Cuota."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de las Tasas aplicables por la"
     ]
   ],
   "loco": [

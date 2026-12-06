@@ -4895,6 +4895,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-19",
+      "Artículo 19. Medidas adicionales de control."
     ]
   ],
   "ciudadano": [
@@ -28961,6 +28973,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cine": [
@@ -31267,6 +31285,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-24",
       "Artículo 24. Consejeros generales elegidos por el secto"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title3",
+      "art-10",
+      "Artículo 10. Gastos y subvenciones electorales."
     ]
   ],
   "circunscripcion": [
@@ -32471,6 +32495,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-14",
       "Artículo 14. Información y sensibilización de los actor"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title3",
+      "art-13",
+      "Artículo 13. Régimen jurídico."
     ]
   ],
   "civica": [
@@ -34861,6 +34897,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-15",
       "Artículo 15. Promoción de las obras teatrales y de repr"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
     ]
   ],
   "cibir": [
@@ -45343,6 +45385,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ],
   "ciclomotores": [
@@ -50635,6 +50701,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de las entidades locales disti"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "cinematografia": [
@@ -57193,6 +57265,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title2",
+      "art-6",
+      "Artículo 6. Desarrollo del modelo catalán de administra"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title2",
+      "art-7",
+      "Artículo 7. Cooperación y colaboración entre las admini"
     ]
   ],
   "circulada": [
@@ -58809,6 +58893,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-14",
       "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
     ]
   ],
   "cin": [
@@ -60549,6 +60639,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-54",
       "Artículo 54. Protección de la estructura tradicional de"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "ciemat": [
@@ -61859,6 +61967,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-8",
       "Artículo 8. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-11",
+      "Artículo 11. Consejo Social de la Lengua de Signos Cata"
     ]
   ],
   "ciclistas": [
@@ -69085,6 +69199,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "ciertamente": [
@@ -72467,6 +72587,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-80",
       "Artículo 80. Contenido."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "citaferesis": [

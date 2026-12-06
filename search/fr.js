@@ -4899,6 +4899,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "frontera": [
@@ -8813,6 +8825,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "francas": [
@@ -9731,6 +9749,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios generales y relaciones con la Ad"
     ]
   ],
   "fraudes": [
@@ -11955,6 +11979,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-106",
       "Artículo 106."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-74",
+      "Artículo 74. Fraccionamiento de la liquidación por segu"
     ]
   ],
   "frecuentes": [
@@ -13369,6 +13399,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-56",
+      "Artículo 56. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-48",
+      "Artículo 48. Espacios informativos en los medios de com"
     ]
   ],
   "frio": [
@@ -18477,6 +18525,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-55",
       "Artículo 55. La gestión de las crisis alimentarias."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "fronterizo": [
@@ -22121,6 +22175,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-49",
       "Artículo 49. Derecho de voto."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "franjas": [
@@ -23959,6 +24019,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ],
+    [
+      "BOE-A-2010-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "fraccionara": [
@@ -29309,6 +29375,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "franquicias": [
@@ -29879,6 +29951,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-156",
       "Artículo 156. Devengo y pago."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-146",
+      "Artículo 146. Tipos de sanciones."
     ]
   ],
   "frasco": [
@@ -30733,6 +30811,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Fines."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "franquista": [
@@ -33395,6 +33479,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-53",
       "Artículo 53. Criterios en la prestación de asistencia."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "fragancias": [
@@ -33619,6 +33709,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-10",
       "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-15",
+      "Artículo 15. Hipódromos, canódromos y frontones."
     ]
   ],
   "francobordo": [
@@ -34395,6 +34497,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-78",
       "Artículo 78. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-56",
+      "Artículo 56. Regulación del régimen de franquicia."
     ]
   ],
   "franquiciada": [
@@ -34421,6 +34529,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-92",
       "Artículo 92. Concepto y condiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-56",
+      "Artículo 56. Regulación del régimen de franquicia."
     ]
   ],
   "fruticolas": [
@@ -35675,6 +35789,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-56",
+      "Artículo 56. Regulación del régimen de franquicia."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "fresnedas": [
@@ -35683,6 +35809,20 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ]
+  ],
+  "fronton": [
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-15",
+      "Artículo 15. Hipódromos, canódromos y frontones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ]
 };

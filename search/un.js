@@ -3139,6 +3139,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-26",
       "Artículo 26. Prevención en el ámbito de la salud."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "unicamente": [
@@ -33239,6 +33245,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-6",
       "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-56",
+      "Artículo 56. Funcionarios en prácticas."
     ]
   ],
   "unit": [
@@ -34607,6 +34619,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "uniran": [
@@ -37395,6 +37431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-50",
       "Artículo 50. Impulso de la I+D+i empresarial."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-46",
+      "Artículo 46. Administración electoral."
     ]
   ],
   "unira": [
@@ -38803,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-7",
       "Artículo 7. Causas de incompatibilidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "unificadas": [
@@ -40653,6 +40701,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-41",
       "Artículo 41. Acceso y contenido unificados de las prest"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-49",
+      "Artículo 49. Selección."
     ]
   ],
   "unitarias": [
@@ -42125,6 +42179,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-3",
       "Artículo 3. Objeto de la universalización de la atenció"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "uns": [
@@ -43065,6 +43125,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title8",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "unado": [

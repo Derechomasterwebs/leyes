@@ -7225,6 +7225,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-7",
       "Artículo 7. Crédito horario de los representantes del p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-52",
+      "Artículo 52. Vigencia de las autorizaciones y concesion"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-71",
+      "Artículo 71. Sujeción a autorización de las obras de co"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias del Alcalde y de la Asamblea."
     ]
   ],
   "otorgue": [
@@ -10895,6 +10913,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-42",
       "Artículo 42. Extinción de las autorizaciones y concesio"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "otorgaron": [
@@ -11847,6 +11871,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-8",
       "Artículo 8. Documentos públicos y privados."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-57",
+      "Artículo 57. Tarifa."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "otorgandole": [
@@ -12919,6 +12955,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-119-bis",
       "Artículo 119 bis. Disolución, liquidación y extinción s"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-57",
+      "Artículo 57. Tarifa."
     ]
   ],
   "otorgaran": [
@@ -16241,6 +16283,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title3",
       "art-31",
       "Artículo 31. Solicitud de autorización ambiental integr"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido."
     ]
   ],
   "otorgandose": [
@@ -16839,6 +16887,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title1",
       "art-5",
       "Artículo 5. Potestades que, como administración delegan"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-20",
+      "Artículo 20. Contenido y procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-6",
+      "Artículo 6. Modificación de las tasas aplicables por la"
     ]
   ],
   "otorgare": [

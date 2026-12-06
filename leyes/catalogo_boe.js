@@ -1,7 +1,7 @@
 // Catálogo maestro de legislación consolidada BOE.
 window.BOE_CATALOGO = {
-  "actualizado": "2026-12-06T19:05:26.619621+00:00",
-  "totalNormas": 4880,
+  "actualizado": "2026-12-06T20:06:08.789575+00:00",
+  "totalNormas": 4930,
   "meta": {},
   "normas": {
     "BOE-A-2014-318": {
@@ -646840,6 +646840,6424 @@ window.BOE_CATALOGO = {
       "relevancia": 2,
       "alias": [
         "3/2010"
+      ]
+    },
+    "BOE-A-2010-14849": {
+      "idBoe": "BOE-A-2010-14849",
+      "titulo": "Ley 9/2010, de 30 de agosto, del derecho a la vivienda de la Comunidad de Castilla y León.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100830",
+      "fechaPublicacion": "20100928",
+      "fechaActualizacionBoe": "20251219T123815Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100908",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2010/08/30/9",
+      "indiceScript": "leyes/BOE-A-2010-14849/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 109,
+      "totalBloques": 9,
+      "articulosConHistorial": 29,
+      "modificadosUltimaPasada": 109,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios generales de la política de vivienda.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de vivienda y anejos.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Igualdad en el derecho de acceso a una vivienda de protección pública.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Colectivos de especial protección en el acceso a la vivienda de protección pública.",
+          "nota": "Se modifica el apartado 1.d) por el art. 22.1 de la Ley 4/2024, de 9 de mayo. Ref. BOE-A-2024-14546",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Competencias de la Administración de la Comunidad de Castilla y León.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias de las Entidades Locales.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Transmisiones de suelos en el sector público.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. El Plan de Vivienda de Castilla y León.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido.",
+          "nota": "Se deroga por la disposición derogatoria única 1.a) de la Ley 10/2013, de 16 de diciembre. Ref. BOE-A-2014-375#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Tramitación y aprobación.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Los Planes Municipales de Vivienda.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenido de los Planes Municipales de Vivienda.",
+          "nota": "Se deroga por la disposición derogatoria única 1.a) de la Ley 10/2013, de 16 de diciembre. Ref. BOE-A-2014-375#ddunica.",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Tramitación y aprobación de los Planes Municipales de Vivienda.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Los planes de vivienda en áreas rurales.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos de la edificación.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Fomento de accesibilidad.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Garantías de la calidad.",
+          "nota": "Se deroga el apartado 2 por la disposición derogatoria única 1.a) de la Ley 10/2013, de 16 de diciembre. Ref. BOE-A-2014-375#ddunica.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ahorro energético y sostenibilidad.",
+          "nota": "Se deroga el apartado 4 por la disposición derogatoria única 1.a) de la Ley 10/2013, de 16 de diciembre. Ref. BOE-A-2014-375#ddunica.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Concepto y contenido.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Entrega y depósito.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Responsabilidad en el uso y habitabilidad de la vivienda.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. La publicidad de la vivienda.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. La publicidad de los anejos.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Exigibilidad del contenido de la publicidad.",
+          "nota": "Ref. BOE-A-2010-14849 (vigencia 2010-09-08)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2010"
+      ]
+    },
+    "BOE-A-2010-14562": {
+      "idBoe": "BOE-A-2010-14562",
+      "titulo": "Ley 31/2010, de 3 de agosto, del Área Metropolitana de Barcelona.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100803",
+      "fechaPublicacion": "20100923",
+      "fechaActualizacionBoe": "20251219T123813Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/08/03/31",
+      "indiceScript": "leyes/BOE-A-2010-14562/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 48,
+      "totalBloques": 7,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 48,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y naturaleza.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Potestades y prerrogativas.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Órganos metropolitanos de gobierno y administración.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Consejo Metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Composición del Consejo Metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Designación de los consejeros y constitución del Consejo Metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Atribuciones del Consejo Metropolitano.",
+          "nota": "Se modifican los apartados 1.p) y 2 por el art. 175.1 y 2 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisiones del Consejo Metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Grupos metropolitanos.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. El presidente o presidenta y los vicepresidentes.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. La Comisión Especial de Cuentas.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Competencias metropolitanas.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencias generales.",
+          "nota": "Se modifica el apartado B.c) por el art. 3 del Decreto-ley 4/2019, de 29 de enero. Ref. DOGC-f-2019-90273#a3",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Planificación y programación de los servicios metropolitanos.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Alcance de los servicios metropolitanos.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Preceptos para la prestación y el establecimiento de servicios.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Formas de gestión y de financiación de los servicios metropolitanos.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Ordenación del territorio.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Régimen jurídico de las competencias del Área Metropolitana de Barcelona en materia de urbanismo.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Ordenación urbanística integrada del territorio metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Objetivos del Plan director urbanístico metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Determinaciones del Plan director urbanístico metropolitano.",
+          "nota": "Se modifica el apartado 4 por el art. 136.1 de la Ley 5/2020, de 29 de abril. Ref. BOE-A-2020-5569",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Documentación del Plan director urbanístico metropolitano.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Tramitación y aprobación del Plan director urbanístico metropolitano y de las correspondientes modificaciones.",
+          "nota": "Ref. BOE-A-2010-14562 (vigencia 2010-09-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "31/2010"
+      ]
+    },
+    "BOE-A-2010-14561": {
+      "idBoe": "BOE-A-2010-14561",
+      "titulo": "Ley 30/2010, de 3 de agosto, de veguerías.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100803",
+      "fechaPublicacion": "20100923",
+      "fechaActualizacionBoe": "20251219T123812Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100926",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/08/03/30",
+      "indiceScript": "leyes/BOE-A-2010-14561/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza de la veguería.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Organización veguerial.",
+          "nota": "Se modifica el apartado 1 por el art. 1 de la Ley 2/2017, de 15 de febrero. Ref. BOE-A-2017-2465.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación, modificación y supresión de veguerías.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Creación, modificación o supresión de veguerías a propuesta del Gobierno o del Parlamento.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Creación, modificación o supresión de veguerías a propuesta de municipios y veguerías.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Organización territorial de la Generalidad.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Organización de los servicios de la Generalidad en la veguería.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Demarcaciones vegueriales.",
+          "nota": "Se modifica la letra c) por la disposición final 2 de la Ley 7/2023, de 10 de mayo. Ref. BOE-A-2023-13446",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Régimen especial de Arán.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo de veguería.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Carta veguerial.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organización básica.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Organización complementaria.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pleno.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Presidente o presidenta.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Gobierno.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Vicepresidentes.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Comisiones de estudio, de informe y de consulta.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Comisión especial de cuentas.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Comisión de coordinación territorial.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Competencias.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de asistencia y cooperación.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Ejercicio de la potestad.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Iniciativa normativa y procedimiento de elaboración y aprobación de las normas vegueriales.",
+          "nota": "Ref. BOE-A-2010-14561 (vigencia 2010-09-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "30/2010"
+      ]
+    },
+    "BOE-A-2010-13843": {
+      "idBoe": "BOE-A-2010-13843",
+      "titulo": "Ley 29/2010, de 3 de agosto, del uso de los medios electrónicos en el sector público de Cataluña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100803",
+      "fechaPublicacion": "20100907",
+      "fechaActualizacionBoe": "20251219T123808Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100826",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/08/03/29",
+      "indiceScript": "leyes/BOE-A-2010-13843/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 5,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modelo catalán de administración electrónica.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Desarrollo del modelo catalán de administración electrónica.",
+          "nota": "Se declara la desestimación del recurso de inconstitucionalidad 5284/2017 en relación a los apartados 2.e) y 3.g), por Sentencia del TC 142/2018, de 20 de diciembre. Ref. BOE-A-2019-959",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Cooperación y colaboración entre las administraciones públicas catalanas en materia de uso de los medios electrónicos.",
+          "nota": "Se declara la desestimación del recurso de inconstitucionalidad 5284/2017 en relación al apartado 5, por Sentencia del TC 142/2018, de 20 de diciembre. Ref. BOE-A-2019-959",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cooperación y asistencia locales en materia de uso de los medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Calidad de la información del sector público.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Información general del sector público.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Difusión de la información del sector público por medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Participación pública por medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho a un espacio personalizado en las relaciones del sector público de Cataluña con los ciudadanos y las empresas.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Identificación y representación por medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Criterios para la incorporación de los medios electrónicos en la actuación del sector público.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Impulso de la incorporación de los medios electrónicos en las relaciones de las entidades del sector público de Cataluña con las empresas.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Instrumentos para facilitar el uso de los medios electrónicos en las relaciones entre el sector público y los ciudadanos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Reducción de las tasas y los plazos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Marco de interoperabilidad del sector público de Cataluña.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Procedimiento de elaboración del Marco de interoperabilidad del sector público de Cataluña.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Catálogo de datos y documentos interoperables en Cataluña.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Tratamiento de datos de carácter personal por el Consorcio Administración Abierta Electrónica de Cataluña.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Red de comunicaciones electrónicas de las administraciones públicas catalanas.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Comunicación entre las entidades del sector público por medios electrónicos.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Reutilización de las aplicaciones y los servicios.",
+          "nota": "Ref. BOE-A-2010-13843 (vigencia 2010-08-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "29/2010"
+      ]
+    },
+    "BOE-A-2010-13490": {
+      "idBoe": "BOE-A-2010-13490",
+      "titulo": "Ley 6/2010, de 30 de julio, de Medidas urgentes en materia de Ordenación del Territorio y Urbanismo.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100730",
+      "fechaPublicacion": "20100828",
+      "fechaActualizacionBoe": "20251219T123806Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100813",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2010/07/30/6",
+      "indiceScript": "leyes/BOE-A-2010-13490/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 2,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Modificaciones puntuales en el ámbito del Plan de Ordenación del Litoral.",
+          "nota": "Ref. BOE-A-2010-13490 (vigencia 2010-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Usos admisibles en los suelos objeto de modificaciones puntuales.",
+          "nota": "Ref. BOE-A-2010-13490 (vigencia 2010-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Zonificación de los suelos inicialmente excluidos del Plan de Ordenación del Litoral.",
+          "nota": "Ref. BOE-A-2010-13490 (vigencia 2010-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Evaluación ambiental de las modificaciones.",
+          "nota": "Ref. BOE-A-2010-13490 (vigencia 2010-08-13)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley de Cantabria 2/2001, de 25 de junio, de Ordenación Territorial y Régimen Urbanístico del Suelo de Cantabria.",
+          "nota": "Ref. BOE-A-2010-13490 (vigencia 2010-08-13)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2010"
+      ]
+    },
+    "BOE-A-2010-13432": {
+      "idBoe": "BOE-A-2010-13432",
+      "titulo": "Ley 10/2010, de 27 de julio, de medidas urgentes relativas a determinadas infraestructuras y equipamientos de interés general en materia de ordenación territorial, urbanismo y de impulso a la inversión.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100727",
+      "fechaPublicacion": "20100826",
+      "fechaActualizacionBoe": "20251219T123805Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100806",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2010/07/27/10",
+      "indiceScript": "leyes/BOE-A-2010-13432/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 15,
+      "totalBloques": 1,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 15,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ordenación del sistema general de equipamientos e infraestructuras supramunicipal de Sa Coma en la isla de Ibiza.",
+          "nota": "Se modifica el apartado 3 por la disposición final 6 de la Ley 12/2016, de 17 de agosto. Ref. BOE-A-2016-8518#df-6.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Delimitación y declaración de utilidad pública del Centro de Interpretación de la Reserva de la Biosfera de la isla de Menorca en S’Enclusa (Ferreries).",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Regulación de las exenciones del servicio de alcantarillado.",
+          "nota": "Se deroga por la disposición derogatoria única.1.h) de la Ley 2/2014, de 25 de marzo. Ref. BOE-A-2014-6438.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividades de las empresas de alquiler de coches.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Accesos a la finca Planícia.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Nueva redacción del apartado 4 del artículo 19 de la Ley 5/1990, de 24 de mayo, de carreteras de las Illes Balears.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Adición de una disposición adicional sexta a la Ley 5/1990, de 24 de mayo, de carreteras de las Illes Balears.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ubicación del nuevo juzgado de Manacor.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Ampliación del equipamiento de uso deportivo.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Terrenos urbanos en APT de costas en la isla de Ibiza.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Urbanizables ordenados directamente por el planeamiento general.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 7/2012, de 13 de junio. Ref. BOE-A-2012-9374.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Ejecución de las obras de construcción de los nuevos juzgados en Ibiza.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Adición de una nueva disposición adicional al texto de la Ley 12/1998, de 21 de diciembre, del patrimonio histórico de las Illes Balears.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de los artículos 1, 2 y 3 de la Ley 8/1988, de 1 de junio, de edificios e instalaciones fuera de ordenación.",
+          "nota": "Ref. BOE-A-2010-13432 (vigencia 2010-08-06)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Regulación de los establecimientos turísticos en suelo rústico.",
+          "nota": "Se deroga por la disposición derogatoria de la Ley autonómica 8/2012, de 19 de julio. Ref. BOE-A-2012-10610.",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "10/2010"
+      ]
+    },
+    "BOE-A-2010-13217": {
+      "idBoe": "BOE-A-2010-13217",
+      "titulo": "Ley 9/2010, de 15 de julio, de reconocimiento de la universidad privada \"Universidad Europea de Canarias\", con sede en la Villa de La Orotava, Tenerife.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100715",
+      "fechaPublicacion": "20100818",
+      "fechaActualizacionBoe": "20251219T123801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2010/07/15/9",
+      "indiceScript": "leyes/BOE-A-2010-13217/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Reconocimiento de la «Universidad Europea de Canarias».",
+          "nota": "Véase el art. único de la Ley 6/2015, de 26 de marzo, sobre la modificación del reconocimiento de esta Universidad, en el concreto aspecto de las instalaciones y edificaciones para el desarrollo de sus actividades. Ref. BOE-A-2015-4286",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Centros y enseñanzas de la Universidad Europea de Canarias.",
+          "nota": "Ref. BOE-A-2010-13217 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Comunicación de actos y negocios jurídicos.",
+          "nota": "Ref. BOE-A-2010-13217 (vigencia 2010-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2010"
+      ]
+    },
+    "BOE-A-2010-13242": {
+      "idBoe": "BOE-A-2010-13242",
+      "titulo": "Ley 7/2010, de 21 de julio, del sector público instrumental de la Comunidad Autónoma de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100721",
+      "fechaPublicacion": "20100819",
+      "fechaActualizacionBoe": "20251219T123801Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100730",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2010/07/21/7",
+      "indiceScript": "leyes/BOE-A-2010-13242/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 62,
+      "totalBloques": 4,
+      "articulosConHistorial": 20,
+      "modificadosUltimaPasada": 62,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación y naturaleza de los entes.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Principios generales.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Clasificación del sector público instrumental de la comunidad autónoma de las Illes Balears.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Requerimientos previos a la creación de los entes.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen jurídico-financiero aplicable",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Aprobación del primer presupuesto.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de las dotaciones de los entes del sector público empresarial y fundacional.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Compromisos de gastos en ejercicios futuros de los entes del sector público empresarial y fundacional.",
+          "nota": "Se modifica por la disposición final 7.1 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Recursos económicos.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Gestión de la tesorería.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Normas en materia de endeudamiento y financiación de desfases de tesorería.",
+          "nota": "Se modifican los apartado 4 y 6 por la disposición final 11.1 y 2 de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contabilidad y cuentas anuales.",
+          "nota": "Se modifica el apartado 3 por la disposición final 11.3 de la Ley 15/2012, de 27 de diciembre. Ref. BOE-A-2013-631",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Obligación de suministro de información.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Control permanente.",
+          "nota": "Se modifica el apartado 2 por el art. 5 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a5",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comité de auditoría.",
+          "nota": "Se añade un párrafo al apartado 1 por la disposición final 9.2 de la Ley 9/2011, de 23 de diciembre. Ref. BOE-A-2012-2272",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Control de eficacia y eficiencia.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Auditoría interna, informe anual de actividad y declaración de garantía de la gestión.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medidas adicionales de control.",
+          "nota": "Se modifican los apartados b) y c) por la disposición final 9.3 de la Ley 9/2011, de 23 de diciembre. Ref. BOE-A-2012-2272",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Órganos de dirección.",
+          "nota": "Se modifica el apartado 5 por la disposición final 7.2 de la Ley 14/2018, de 28 de diciembre. Ref. BOE-A-2019-996",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Nombramiento, retribuciones y régimen jurídico de la gerencia y de los demás órganos unipersonales de dirección.",
+          "nota": "Se modifica el apartado 1 por la disposición final 6.2 de la Ley 13/2017, de 29 de diciembre. Ref. BOE-A-2018-929",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Régimen del personal directivo profesional.",
+          "nota": "Se modifica el apartado 5 por la disposición final 8 de la Ley 6/2025, de 23 de julio. Ref. BOE-A-2025-22028",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen del personal.",
+          "nota": "Se modifica el apartado 1 por la disposición final 6.1 de la Ley 12/2023, de 29 de diciembre. Ref. BOE-A-2024-1569",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2010-13242 (vigencia 2010-07-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen de patrimonio.",
+          "nota": "Se añade un párrafo al apartado 1 por la disposición final 8.1 de la Ley 18/2016, de 29 de diciembre. Ref. BOE-A-2017-558",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2010"
+      ]
+    },
+    "BOE-A-2010-13203": {
+      "idBoe": "BOE-A-2010-13203",
+      "titulo": "Ley 8/2010, de 15 de julio, de los Juegos y Apuestas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100715",
+      "fechaPublicacion": "20100817",
+      "fechaActualizacionBoe": "20251219T123800Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100728",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2010/07/15/8",
+      "indiceScript": "leyes/BOE-A-2010-13203/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 43,
+      "totalBloques": 5,
+      "articulosConHistorial": 23,
+      "modificadosUltimaPasada": 43,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añade, con efectos desde el 6 de marzo de 2020, una letra c) al apartado 2, por el art. 2.1 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Prohibiciones de uso y acceso.",
+          "nota": "Se modifica, con efectos de 1 de enero de 2024, el párrafo primero por la disposición final 7.1 de la Ley 2/2025, de 26 de junio. Ref. BOE-A-2025-15655#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de los juegos y apuestas.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios generales y relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Instrumentos de intervención administrativa.",
+          "nota": "Téngase en cuenta que se suspende la vigencia de lo dispuesto en el apartado 4.a), respecto a la instalación, apertura y funcionamiento de nuevos salones recreativos y de juegos y locales de apuestas externas, hasta la entrada en vigor tanto de la modificación de la Ley 8/2010, de 15 de julio, de los Juegos y Apuestas, como del nuevo Decreto de Planificación de Juegos y Apuestas en Canarias. La duración de la suspensión no podrá rebasar el 31 de diciembre de 2021 y durante la misma no se podrá otorgar título habilitante alguno para la instalación, apertura y funcionamiento de dichos establecimientos de juego, según establece el art. 1.1 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Autorizaciones.",
+          "nota": "Se añade el apartado 9 por el art. 31.1 de la Ley 4/2012, de 25 de junio. Ref. BOE-A-2012-9282",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Declaración responsable y comunicación previa.",
+          "nota": "Se modifica por la disposición final 20.2 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Inhabilitación para la organización y explotación del juego y apuestas.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Publicidad, patrocinio y promoción.",
+          "nota": "Se modifica por la disposición adicional 6.1 de la Ley 2/2013, de 29 de mayo. Ref. BOE-A-2013-6584#dasexta",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Establecimientos habilitados.",
+          "nota": "Téngase en cuenta que se suspende la vigencia de lo dispuesto en el apartado 5, respecto a la instalación, apertura y funcionamiento de nuevos salones recreativos y de juegos y locales de apuestas externas, hasta la entrada en vigor tanto de la modificación de la Ley 8/2010, de 15 de julio, de los Juegos y Apuestas, como del nuevo Decreto de Planificación de Juegos y Apuestas en Canarias. La duración de la suspensión no podrá rebasar el 31 de diciembre de 2021 y durante la misma no se podrá otorgar título habilitante alguno para la instalación, apertura y funcionamiento de dichos establecimientos de juego, según establece el art. 1.1 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-11-bis",
+          "titulo": "Artículo 11 bis. Zona de influencia entre salones recreativos y de juegos y bingos.",
+          "nota": "Se añade, con efectos de 1 de enero de 2024, por la disposición final 7.3 de la Ley 2/2025, de 26 de junio. Ref. BOE-A-2025-15655#df-7",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Casinos de juego.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Salas de bingo.",
+          "nota": "Se modifica el apartado 1 por la disposición final 7.3 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Salones recreativos y de juegos.",
+          "nota": "Se modifica, con efectos desde el 6 de marzo de 2020, el apartado 1 por el art. 2.3 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Hipódromos, canódromos y frontones.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Apuestas externas.",
+          "nota": "Se modifica por la disposición final 20.5 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Establecimientos de restauración.",
+          "nota": "Se modifica, con efectos desde el 6 de marzo de 2020, por el art. 2.4 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Establecimientos hoteleros y buques de pasaje.",
+          "nota": "Se modifica, con efectos desde el 6 de marzo de 2020, por el art. 2.5 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Máquinas de juego.",
+          "nota": "Se modifica, con efectos desde el 6 de marzo de 2020, el apartado 2, por el art. 2.6 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Juegos y apuestas.",
+          "nota": "Se añade un párrafo al apartado 4 por la disposición final 9 de la Ley 3/2016, de 29 de diciembre. Ref. BOE-A-2017-6861",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Juegos y apuestas prohibidos.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reglamentaciones especiales.",
+          "nota": "Se modifica, con efectos desde el 6 de marzo de 2020, la letra c), por el art. 2.7 de la Ley 2/2020, de 14 de octubre. Ref. BOE-A-2020-14544",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Garantías.",
+          "nota": "Se modifica por la disposición final 20.6 de la Ley 7/2018, de 28 de diciembre. Ref. BOE-A-2019-860",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias del Gobierno.",
+          "nota": "Ref. BOE-A-2010-13203 (vigencia 2010-07-28)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2010"
+      ]
+    },
+    "BOE-A-2010-13131": {
+      "idBoe": "BOE-A-2010-13131",
+      "titulo": "Ley 24/2010, de 22 de julio, de aprobación de la escala autonómica del Impuesto sobre la Renta de las Personas Físicas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100722",
+      "fechaPublicacion": "20100814",
+      "fechaActualizacionBoe": "20251219T123759Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/07/22/24",
+      "indiceScript": "leyes/BOE-A-2010-13131/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-escala-autonomica-del-impuesto-sobre-la-renta",
+          "titulo": "Artículo único. Escala autonómica del impuesto sobre la renta de las personas físicas.",
+          "nota": "Se modifica, con efectos desde el 1 de enero de 2022, por el art. 41 de la Ley 2/2021, de 29 de diciembre. Ref. BOE-A-2022-953",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "24/2010"
+      ]
+    },
+    "BOE-A-2010-12769": {
+      "idBoe": "BOE-A-2010-12769",
+      "titulo": "Ley 8/2010, de 19 de julio, de Actividades Feriales de la Comunidad Autónoma de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100719",
+      "fechaPublicacion": "20100809",
+      "fechaActualizacionBoe": "20251219T123756Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100723",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2010/07/19/8",
+      "indiceScript": "leyes/BOE-A-2010-12769/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 7,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Clasificación de las actividades feriales.",
+          "nota": "Se modifica el apartado 1 por el art. 6 del Decreto-ley 3/2012, de 19 de octubre. Ref. BOE-A-2013-7870.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Lugares de celebración.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Promoción y organización.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Instituciones Feriales de Extremadura.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Otras entidades promotoras y organizadoras.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Articulo 7. Obligaciones de los promotores de actividades feriales.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Ferias comerciales oficiales.",
+          "nota": "Se modifica por el art. 7 del Decreto-ley 3/2012, de 19 de octubre. Ref. BOE-A-2013-7870.",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Reglamento de participación de expositores.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comunicación y reconocimiento.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Comité de Ferias Comerciales Oficiales.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Comunicación previa en materia de actividades feriales.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Procedimiento.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Registro de Actividades Feriales de Extremadura.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Promoción de la actividad ferial de Extremadura.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones administrativas.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Clasificación de las infracciones.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Sanciones.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Reincidencia.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Prescripción.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Órganos competentes.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Procedimiento sancionador.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Recursos.",
+          "nota": "Ref. BOE-A-2010-12769 (vigencia 2010-07-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2010"
+      ]
+    },
+    "BOE-A-2010-12423": {
+      "idBoe": "BOE-A-2010-12423",
+      "titulo": "Ley 9/2010, de 7 de julio, de designación de Senadores o Senadoras en representación de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100707",
+      "fechaPublicacion": "20100803",
+      "fechaActualizacionBoe": "20251219T123752Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2010/07/07/9",
+      "indiceScript": "leyes/BOE-A-2010-12423/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 7,
+      "articulosConHistorial": 8,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Se modifica por el art. 1 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Determinación del número de Senadores o Senadoras.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Propuesta de candidaturas.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Requisitos de las candidaturas.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Examen de las candidaturas.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Dictamen sobre las candidaturas.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Subsanación de las causas de inelegibilidad.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Publicación de las candidaturas.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comparecencia previa.",
+          "nota": "Se suprime por el art. 2 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Del Pleno.",
+          "nota": "Se modifica por el art. 3 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Votación.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Proclamación.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Mandato.",
+          "nota": "Se modifica el apartado 1 y se suprime el 3 por el art. 4 y 5 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Cese.",
+          "nota": "Se suprime el apartado 5 por el art. 6 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": false
+        },
+        {
+          "slug": "art-14-bis",
+          "titulo": "Artículo 14 bis. De la revocación.",
+          "nota": "Se suprime por el art. 7 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vacantes.",
+          "nota": "Se modifica por el art. único.6 de la ley 10/2016, de 28 de octubre. Ref. BOE-A-2016-11023.",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Comparecencias de los senadores o de las senadoras.",
+          "nota": "Se suprimen los apartados 2 y 3 por el art. 8 y 9 de la Ley 8/2019, de 29 de noviembre. Ref. BOE-A-2020-446",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Asistencia en la Cámara.",
+          "nota": "Ref. BOE-A-2010-12423 (vigencia 2010-07-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2010"
+      ]
+    },
+    "BOE-A-2010-12140": {
+      "idBoe": "BOE-A-2010-12140",
+      "titulo": "Ley 4/2010, de 6 de julio, de educación en el tiempo libre.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100706",
+      "fechaPublicacion": "20100728",
+      "fechaActualizacionBoe": "20251219T123750Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20110115",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2010/07/06/4",
+      "indiceScript": "leyes/BOE-A-2010-12140/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 40,
+      "totalBloques": 6,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 40,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Exclusiones.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Definiciones.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios rectores.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administraciones Públicas competentes.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias del Gobierno de Cantabria.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Competencias de la Consejería competente en materia de juventud.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Consejo de la Juventud de Cantabria.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Consejo Asesor de Escuelas de Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Las actividades de educación en el Tiempo Libre.",
+          "nota": "Se modifica por el art. 27.1 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Clasificación de las actividades de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Organizadores de las actividades de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Requisitos mínimos necesarios para el desarrollo de actividades de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Comunicación administrativa.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización administrativa.",
+          "nota": "Se modifica por el art. 94.1 de la Ley 2/2025, de 2 de abril. Ref. BOE-A-2025-10884#a9-6",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Formación de responsables de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Escuelas de Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Titulaciones.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Escuela Oficial de Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Clasificación.",
+          "nota": "Se modifica el apartado 1 por el art. 27.2 de la Ley 11/2021, de 23 de diciembre. Ref. BOE-A-2022-2180",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Características y requisitos mínimos.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Registro de Instalaciones de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Red de Instalaciones de Educación en el Tiempo Libre.",
+          "nota": "Ref. BOE-A-2010-12140 (vigencia 2011-01-15)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Declaración responsable.",
+          "nota": "Se modifica por el art. 94.2 de la Ley 2/2025, de 2 de abril. Ref. BOE-A-2025-10884#a9-6",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-11730": {
+      "idBoe": "BOE-A-2010-11730",
+      "titulo": "Ley 1/2010, de 11 de marzo, de regulación de la tasa para la concesión de la etiqueta ecológica en Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100311",
+      "fechaPublicacion": "20100723",
+      "fechaActualizacionBoe": "20251219T123746Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2010/03/11/1",
+      "indiceScript": "leyes/BOE-A-2010-11730/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 6,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 6,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Hecho imponible.",
+          "nota": "Ref. BOE-A-2010-11730 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sujeto pasivo.",
+          "nota": "Ref. BOE-A-2010-11730 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Cuota.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 9/2012, de 29 de noviembre. Ref. BOE-A-2013-2558#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Bonificaciones.",
+          "nota": "Ref. BOE-A-2010-11730 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Devengo.",
+          "nota": "Ref. BOE-A-2010-11730 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Gestión.",
+          "nota": "Ref. BOE-A-2010-11730 (vigencia 2010-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-11731": {
+      "idBoe": "BOE-A-2010-11731",
+      "titulo": "Ley 2/2010, de 13 de mayo, de comercio de Castilla-La Mancha.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100513",
+      "fechaPublicacion": "20100723",
+      "fechaActualizacionBoe": "20251219T123746Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cm/l/2010/05/13/2",
+      "indiceScript": "leyes/BOE-A-2010-11731/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 71,
+      "totalBloques": 6,
+      "articulosConHistorial": 22,
+      "modificadosUltimaPasada": 71,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actividad comercial minorista.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Actividad comercial mayorista.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Establecimientos comerciales.",
+          "nota": "Se modifica por el art. 1.1 de la Ley 8/2014, de 20 de noviembre. Ref. BOE-A-2015-1627.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen administrativo de la actividad comercial.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligación de facilitar información.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Prohibición de limitar la adquisición de artículos.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Prohibiciones y restricciones al comercio.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Promoción y fomento de la actividad comercial.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Grandes establecimientos comerciales.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concepto de superficie útil para la exposición y venta al público.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Cambio de titularidad.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Horario global.",
+          "nota": "Se modifica el apartado 1 por el art. 6.2 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de domingos y días festivos.",
+          "nota": "Se modifica por el art. 6.3 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Establecimientos con libertad horaria.",
+          "nota": "Se modifica el apartado 1.c) por el art. 6.4 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Tiendas de conveniencia.",
+          "nota": "Se modifica por el art. 6.5 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Declaración de zonas de gran afluencia turística.",
+          "nota": "Se modifica por el art. 6.6 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Limitación de venta de bebidas alcohólicas.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Actividades de promoción de ventas.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Pertenencia previa al inventario.",
+          "nota": "Se modifica por el art. 6.7 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Medios de pago.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-26",
+          "titulo": "Artículo 26. Concurrencia de promociones.",
+          "nota": "Se modifica por el art. 6.8 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-27",
+          "titulo": "Artículo 27. Requisitos generales.",
+          "nota": "Se deja sin contenido el apartado 2 por el art. 6.9 de la Ley 1/2013, de 21 de marzo. Ref. BOE-A-2013-10412.",
+          "derogado": false
+        },
+        {
+          "slug": "art-28",
+          "titulo": "Artículo 28. Artículos promocionados.",
+          "nota": "Ref. BOE-A-2010-11731 (vigencia 2010-05-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-11489": {
+      "idBoe": "BOE-A-2010-11489",
+      "titulo": "Ley 5/2010, de 23 de junio, por la que se establece y regula una red de apoyo a la mujer embarazada.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100623",
+      "fechaPublicacion": "20100719",
+      "fechaActualizacionBoe": "20251219T123744Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100707",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ga/l/2010/06/23/5",
+      "indiceScript": "leyes/BOE-A-2010-11489/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derecho de información.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Prioridad en las políticas sociales de la Xunta.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Beneficiarias.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. De los recursos.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Confidencialidad.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. De la información que se debe facilitar.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. De la información telefónica y a través de internet.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. De la colaboración y coordinación administrativa.",
+          "nota": "Ref. BOE-A-2010-11489 (vigencia 2010-07-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-10829": {
+      "idBoe": "BOE-A-2010-10829",
+      "titulo": "Ley 19/2010, de 7 de junio, de regulación del impuesto sobre sucesiones y donaciones.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100607",
+      "fechaPublicacion": "20100708",
+      "fechaActualizacionBoe": "20251219T123739Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100612",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/06/07/19",
+      "indiceScript": "leyes/BOE-A-2010-10829/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 81,
+      "totalBloques": 6,
+      "articulosConHistorial": 26,
+      "modificadosUltimaPasada": 81,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Base liquidable.",
+          "nota": "Se modifica el apartado 3 por el art. 122.1 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Reducción por parentesco.",
+          "nota": "Se modifica por el art. 122.2 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reducción por discapacidad.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Reducción para personas de la tercera edad.",
+          "nota": "Se modifica el apartado 1 por el art. 122.3 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Reducción por seguros de vida.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Supuestos de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Concepto de actividad empresarial o profesional.",
+          "nota": "Se añade el apartado 3 por el art. 143.1 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-54",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Bienes afectos.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Regla de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supuesto de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Requisitos.",
+          "nota": "Se modifica por el art. 143.2 de la Ley 5/2017, de 28 de marzo. Ref. BOE-A-2017-7353#a1-54",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Concepto de entidad que gestiona un patrimonio mobiliario o inmobiliario.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Actividad económica y bienes afectos.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Regla de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Supuesto de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Requisitos.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Supuesto de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Requisitos.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Regla de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Supuesto de aplicación.",
+          "nota": "Se modifica por el art. 21.1 de la Ley 3/2023, de 16 de marzo. Ref. BOE-A-2023-10344",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Regla de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Supuestos de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Requisitos.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Regla de mantenimiento.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Supuestos de aplicación.",
+          "nota": "Ref. BOE-A-2010-10829 (vigencia 2010-06-12)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "19/2010"
+      ]
+    },
+    "BOE-A-2010-10985": {
+      "idBoe": "BOE-A-2010-10985",
+      "titulo": "Ley 5/2010, de 21 de junio, canaria de fomento a la participación ciudadana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100621",
+      "fechaPublicacion": "20100712",
+      "fechaActualizacionBoe": "20251219T123739Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100720",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2010/06/21/5",
+      "indiceScript": "leyes/BOE-A-2010-10985/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 28,
+      "totalBloques": 5,
+      "articulosConHistorial": 5,
+      "modificadosUltimaPasada": 28,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la ley.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación de la ley.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidad de la ley.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Disposición general.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Información para la participación ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Medios de información para la participación ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Protección de datos de carácter personal.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Audiencia ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho de acceso a archivos y registros.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derecho de propuestas o actuaciones de interés público.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derecho a recabar la colaboración en la realización de actividades ciudadanas.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a la propuesta de iniciativa reglamentaria.",
+          "nota": "Téngase en cuenta que el Gobierno podrá modificar mediante decreto publicado únicamente en el \"Boletín Oficial de Canarias\", el número de firmantes previsto en este artículo, según se establece en la disposición adicional 4 de la presente Ley.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen jurídico.",
+          "nota": "Se suprime la letra d) del apartado 1 por la disposición final 1.1 de la Ley 5/2020, de 11 de diciembre. Ref. BOE-A-2021-432#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derechos de las entidades ciudadanas.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Registro de Participación Ciudadana.",
+          "nota": "Se modifica por la disposición final 1.2 de la Ley 5/2020, de 11 de diciembre. Ref. BOE-A-2021-432#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Red de Participación Ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Instrumentos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Proceso participativo.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Campañas informativas y formativas.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. De las consultas a la ciudadanía.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Foros de consulta.",
+          "nota": "Se suprimen los apartados 2 y 3 por la disposición final 1.3 de la Ley 5/2020, de 11 de diciembre. Ref. BOE-A-2021-432#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Paneles ciudadanos.",
+          "nota": "Se suprimen los apartados 2 a 4 por la disposición final 1.4 de la Ley 5/2020, de 11 de diciembre. Ref. BOE-A-2021-432#df",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Jurados ciudadanos.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Otros órganos de participación ciudadana.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Fomento del asociacionismo.",
+          "nota": "Ref. BOE-A-2010-10985 (vigencia 2010-07-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-10715": {
+      "idBoe": "BOE-A-2010-10715",
+      "titulo": "Ley 5/2010, de 16 de junio, reguladora del Consejo Consultivo de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100616",
+      "fechaPublicacion": "20100706",
+      "fechaActualizacionBoe": "20251219T123738Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100623",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2010/06/16/5",
+      "indiceScript": "leyes/BOE-A-2010-10715/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 30,
+      "totalBloques": 6,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 30,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Definición y naturaleza.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Sede.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Función.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Consulta y carácter del dictamen.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición.",
+          "nota": "Se añade el apartado 2 por el art. único.1 de la Ley 7/2011, de 20 de octubre. Ref. BOE-A-2011-18553",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Elección, designación y nombramiento de los miembros.",
+          "nota": "Se modifica por el art. único.2 de la Ley 7/2011, de 20 de octubre. Ref. BOE-A-2011-18553",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Elección y nombramiento del presidente o presidenta.",
+          "nota": "Se modifican los apartados 1 y 3 por el art. único.3 de la Ley 7/2011, de 20 de octubre. Ref. BOE-A-2011-18553",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Atribuciones del pleno.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Atribuciones del presidente o presidenta.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos y deberes de los consejeros y consejeras.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Nombramiento del consejero secretario o consejera secretaria.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Atribuciones del consejero secretario o consejera secretaria.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Causas de abstención y recusación.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Compensaciones económicas.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Cese de miembros del Consejo Consultivo.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Suspensión cautelar de los consejeros y consejeras.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Consulta preceptiva.",
+          "nota": "Se modifica el apartado 7 por el art. 4.1 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a4",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Consulta facultativa.",
+          "nota": "Se modifica por el art. 4.2 de la Ley 7/2024, de 11 de diciembre. Ref. BOE-A-2025-720#a4",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Memoria.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Legitimados para solicitar el dictamen.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Quórums y adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Publicación de los dictámenes.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Plazos para emitir los dictámenes.",
+          "nota": "Se modifica el apartado 2 por la disposición final 1.2 de la Ley 1/2019, de 31 de enero. Ref. BOE-A-2019-2862",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Documentación que ha de acompañar a la consulta y audiencia a las personas interesadas.",
+          "nota": "Ref. BOE-A-2010-10715 (vigencia 2010-06-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-10602": {
+      "idBoe": "BOE-A-2010-10602",
+      "titulo": "Ley 2/2010, de 7 de junio, del Consejo Audiovisual de las Illes Balears.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100607",
+      "fechaPublicacion": "20100705",
+      "fechaActualizacionBoe": "20251219T123735Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100620",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2010/06/07/2",
+      "indiceScript": "leyes/BOE-A-2010-10602/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 27,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 27,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza jurídica.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Garantía de los principios rectores del modelo audiovisual.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Régimen jurídico.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Régimen de contratación.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Composición.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Elección.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Mandato.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Cese.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estatuto personal.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Organización interna del Consejo Audiovisual.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Régimen de funcionamiento.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Competencias.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Instrucciones.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Potestad sancionadora.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Informe anual.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Presupuesto.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Patrimonio.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Recursos económicos.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Contabilidad y auditoría.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Control de la Sindicatura de Cuentas.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Régimen del personal al servicio del Consejo Audiovisual.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Relaciones con el Parlamento.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Relaciones con el Gobierno.",
+          "nota": "Ref. BOE-A-2010-10602 (vigencia 2010-06-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-10218": {
+      "idBoe": "BOE-A-2010-10218",
+      "titulo": "Ley 7/2010, de 8 de junio, por la que se establece la aplicación al municipio de Orihuela del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100608",
+      "fechaPublicacion": "20100628",
+      "fechaActualizacionBoe": "20251219T123732Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100611",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2010/06/08/7",
+      "indiceScript": "leyes/BOE-A-2010-10218/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-municipio-de-gran-poblacion",
+          "titulo": "Artículo único. Municipio de gran población.",
+          "nota": "Ref. BOE-A-2010-10218 (vigencia 2010-06-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2010"
+      ]
+    },
+    "BOE-A-2010-10216": {
+      "idBoe": "BOE-A-2010-10216",
+      "titulo": "Ley 17/2010, de 3 de junio, de la lengua de signos catalana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100603",
+      "fechaPublicacion": "20100628",
+      "fechaActualizacionBoe": "20251219T123731Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100710",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/06/03/17",
+      "indiceScript": "leyes/BOE-A-2010-10216/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 11,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 11,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidades de la Ley.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El uso de la lengua de signos en los servicios de carácter público.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. El aprendizaje de la lengua de signos catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. La docencia y la investigación en la lengua de signos catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. La interpretación de la lengua de signos catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Fomento y difusión de la lengua de signos catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Dirección, planificación y coordinación interdepartamental de la política lingüística con relación a la lengua de signos catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Autoridad normativa.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Consejo Social de la Lengua de Signos Catalana.",
+          "nota": "Ref. BOE-A-2010-10216 (vigencia 2010-07-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "17/2010"
+      ]
+    },
+    "BOE-A-2010-9719": {
+      "idBoe": "BOE-A-2010-9719",
+      "titulo": "Ley 5/2010, de 28 de mayo, por la que se establece la aplicación al municipio de Gandia del régimen de organización de los municipios de gran población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100528",
+      "fechaPublicacion": "20100619",
+      "fechaActualizacionBoe": "20251219T123728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100604",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2010/05/28/5",
+      "indiceScript": "leyes/BOE-A-2010-9719/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-municipio-de-gran-poblacion",
+          "titulo": "Artículo único. Municipio de gran población",
+          "nota": "Ref. BOE-A-2010-9719 (vigencia 2010-06-04)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-9772": {
+      "idBoe": "BOE-A-2010-9772",
+      "titulo": "Ley 4/2010, de 4 de junio, del Catálogo Canario de Especies Protegidas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100604",
+      "fechaPublicacion": "20100621",
+      "fechaActualizacionBoe": "20251219T123728Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100610",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2010/06/04/4",
+      "indiceScript": "leyes/BOE-A-2010-9772/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 8,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 8,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Catálogo Canario de Especies Protegidas y Banco de Datos de Biodiversidad de Canarias.",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Especies Protegidas de Canarias.",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación del Catálogo Canario de Especies Protegidas.",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Criterios para la catalogación, descatalogación o cambio de categoría de una especie, subespecie o población catalogada «en peligro de extinción» o como «vulnerable».",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Criterios para la catalogación o descatalogación de una especie, subespecie o población declarada como «de interés para los ecosistemas canarios».",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Criterios para la catalogación o descatalogación de una especie, subespecie o población declarada como de «protección especial».",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2010-9772 (vigencia 2010-06-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-9420": {
+      "idBoe": "BOE-A-2010-9420",
+      "titulo": "Ley 12/2010, de 19 de mayo, del Consejo de Gobiernos Locales.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100519",
+      "fechaPublicacion": "20100615",
+      "fechaActualizacionBoe": "20251219T123726Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100617",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/05/19/12",
+      "indiceScript": "leyes/BOE-A-2010-9420/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 24,
+      "totalBloques": 3,
+      "articulosConHistorial": 6,
+      "modificadosUltimaPasada": 24,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza del Consejo de Gobiernos Locales.",
+          "nota": "Se modifica el apartado 2 por el art. 1 de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades del Consejo de Gobiernos Locales",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Constitución.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Composición.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Miembros natos.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Miembros designados.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Pérdida de la condición de miembro del Consejo.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Provisión de vacantes.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Órganos de gobierno.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. El Pleno.",
+          "nota": "Se deroga el apartado 1.d) por la disposición derogatoria.a) de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. La presidencia.",
+          "nota": "Se modifica el apartado 1 por el art. 2 de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Las vicepresidencias.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. La secretaría.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. La Comisión Permanente.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Reglamento de organización y funcionamiento",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen de adopción de acuerdos",
+          "nota": "Se deroga el apartado 2.c) y se modifica el apartado 2.h) por la disposición derogatoria.b) y el art. 3 de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Medios materiales y personales.",
+          "nota": "Se derogan los apartados 2 a 4 por la disposición derogatoria.c) de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Presupuesto.",
+          "nota": "Se deroga por la disposición derogatoria.d) de la Ley 8/2011, de 27 de diciembre. Ref. BOE-A-2012-545.",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Funciones de representación y proposición.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Funciones de participación.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones de defensa de la autonomía local.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Memoria anual.",
+          "nota": "Ref. BOE-A-2010-9420 (vigencia 2010-06-17)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "12/2010"
+      ]
+    },
+    "BOE-A-2010-9108": {
+      "idBoe": "BOE-A-2010-9108",
+      "titulo": "Ley 5/2010, de 14 de mayo, de coordinación de Policías Locales de La Rioja.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100514",
+      "fechaPublicacion": "20100608",
+      "fechaActualizacionBoe": "20251219T123723Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100522",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ri/l/2010/05/14/5",
+      "indiceScript": "leyes/BOE-A-2010-9108/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 68,
+      "totalBloques": 7,
+      "articulosConHistorial": 13,
+      "modificadosUltimaPasada": 68,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Denominación y naturaleza jurídica de los Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Creación de Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Asociación de municipios para la prestación de servicios de Policía Local.",
+          "nota": "Se suprime el apartado 1 por el art. 47.1 de la Ley 6/2015, de 29 de diciembre. Ref. BOE-A-2016-392.",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Uniformidad e identificación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Armamento.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Medios técnicos.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Registro.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Principios básicos de actuación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Funciones de los Cuerpos de Policía Local.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Auxiliares de Policía.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Funciones.",
+          "nota": "Se modifica el apartado 1 por el art. 14.1 de la Ley 6/2025, de 21 de julio. Ref. BOE-A-2025-16835",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Organización, funcionamiento y régimen estatutario.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Ingreso.",
+          "nota": "Se modifica el apartado 2 por el art. 6.1 de la Ley 7/2021, de 27 de diciembre. Ref. BOE-A-2022-341",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Uniformidad y medios técnicos.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Concepto de coordinación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Funciones en materia de coordinación.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. El reglamento marco.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Órganos.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Competencias del Consejo de Gobierno.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Competencias de la Consejería competente en materia de interior.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Comisión de Coordinación de las Policías Locales.",
+          "nota": "Ref. BOE-A-2010-9108 (vigencia 2010-05-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "5/2010"
+      ]
+    },
+    "BOE-A-2010-9159": {
+      "idBoe": "BOE-A-2010-9159",
+      "titulo": "Ley 4/2010, de 14 de mayo, por la que se Establece la Aplicación al Municipo de Torrent del Régimen de Organización de los Municipios de Gran Población.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100514",
+      "fechaPublicacion": "20100609",
+      "fechaActualizacionBoe": "20251219T123723Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100610",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2010/05/14/4",
+      "indiceScript": "leyes/BOE-A-2010-9159/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico-municipio-de-gran-poblacion",
+          "titulo": "Artículo único. Municipio de gran población.",
+          "nota": "Ref. BOE-A-2010-9159 (vigencia 2010-06-10)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-8326": {
+      "idBoe": "BOE-A-2010-8326",
+      "titulo": "Ley 2/2010, de 8 de abril, de derechos y garantías de la dignidad de la persona en el proceso de la muerte.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100408",
+      "fechaPublicacion": "20100525",
+      "fechaActualizacionBoe": "20251219T123716Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100527",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-an/l/2010/04/08/2",
+      "indiceScript": "leyes/BOE-A-2010-8326/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 33,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 33,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios básicos.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Definiciones.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Derecho a la información asistencial.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Derecho a la toma de decisiones y al consentimiento informado.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Derecho al rechazo y a la retirada de una intervención.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Derecho a realizar la declaración de voluntad vital anticipada.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Derechos de las personas en situaciones de incapacidad respecto a la información, la toma de decisiones y el consentimiento informado.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Derechos de los pacientes menores de edad.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho de los pacientes a recibir cuidados paliativos integrales y a la elección del domicilio para recibirlos.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Derecho de los pacientes al tratamiento del dolor.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Derecho de los pacientes a la administración de sedación paliativa.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Derecho a la intimidad personal y familiar y a la confidencialidad.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho al acompañamiento.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Deberes respecto a la información clínica.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Deberes respecto a la toma de decisiones clínicas.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Deberes respecto a la declaración de voluntad vital anticipada.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Deberes respecto a las personas que puedan hallarse en situación de incapacidad de hecho.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Deberes respecto a la limitación del esfuerzo terapéutico.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Garantía de los derechos de los pacientes.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Acompañamiento de los pacientes.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Apoyo a la familia y personas cuidadoras.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Asesoramiento en cuidados paliativos.",
+          "nota": "Ref. BOE-A-2010-8326 (vigencia 2010-05-27)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-7860": {
+      "idBoe": "BOE-A-2010-7860",
+      "titulo": "Ley 4/2010, de 28 de abril, de Denominaciones de Origen e Indicaciones Geográficas de Calidad Agroalimentaria de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100428",
+      "fechaPublicacion": "20100517",
+      "fechaActualizacionBoe": "20251219T123712Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100520",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2010/04/28/4",
+      "indiceScript": "leyes/BOE-A-2010-7860/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 50,
+      "totalBloques": 11,
+      "articulosConHistorial": 18,
+      "modificadosUltimaPasada": 50,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y ámbito.",
+          "nota": "Se modifica por el art. 1.2 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Definiciones.",
+          "nota": "Se modifica el apartado 1 por el art. 1.2 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3.",
+          "nota": "Se derogan por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4.",
+          "nota": "Se derogan por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección.",
+          "nota": "Se deroga por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Protección de las denominaciones geográficas frente a otros derechos de propiedad incorporal concurrentes.",
+          "nota": "Se deroga por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Obligaciones de protección de las denominaciones frente a otros derechos incompatibles.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Solicitudes de registro o de protección.",
+          "nota": "Se deroga por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Protección nacional transitoria y protección por la Unión Europea.",
+          "nota": "Se deroga por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10.",
+          "nota": "Se derogan por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11.",
+          "nota": "Se derogan por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12.",
+          "nota": "Se derogan por el art. 1.5 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Naturaleza jurídica de los órganos de gestión.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Personalidad jurídica y capacidad de obrar de los órganos de gestión.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Composición, estructura y funcionamiento de los órganos de gestión.",
+          "nota": "Se modifica el apartado 4 por el art. 8 del Decreto-ley 12/2020, de 19 de junio. Ref. BOE-A-2020-8303#a8",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Fines y funciones de los órganos de gestión.",
+          "nota": "Se modifica la letra p) del apartado 2 por el art. 1.3 de la Ley 2/2016, de 17 de marzo. Ref. BOE-A-2016-3542.",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Recursos de los órganos de gestión.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Régimen presupuestario.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Régimen contable.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Asunción del ejercicio de funciones por delegación o encomienda de gestión.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Actos y resoluciones sujetos a derecho administrativo.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Notificación y publicación.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Causas de nulidad y anulabilidad.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Actos y resoluciones recurribles en alzada ante el titular de la Consejería competente.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Otros procedimientos de revisión.",
+          "nota": "Ref. BOE-A-2010-7860 (vigencia 2010-05-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-6824": {
+      "idBoe": "BOE-A-2010-6824",
+      "titulo": "Ley 2/2010, de 12 de marzo, de integración del \"Hospital del Oriente de Asturias Francisco Grande Covián\" y de su personal en el Servicio de Salud del Principado de Asturias en régimen de gestión directa.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100312",
+      "fechaPublicacion": "20100430",
+      "fechaActualizacionBoe": "20251219T123708Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100320",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2010/03/12/2",
+      "indiceScript": "leyes/BOE-A-2010-6824/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 1,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 1,
+      "ultimosCambios": [
+        {
+          "slug": "articulo-unico",
+          "titulo": "Artículo único.",
+          "nota": "Ref. BOE-A-2010-6824 (vigencia 2010-03-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-6556": {
+      "idBoe": "BOE-A-2010-6556",
+      "titulo": "Ley 6/2010, de 26 de marzo, del procedimiento de designación de los senadores que representan a la Generalidad en el Senado.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100326",
+      "fechaPublicacion": "20100426",
+      "fechaActualizacionBoe": "20251219T123706Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100426",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/03/26/6",
+      "indiceScript": "leyes/BOE-A-2010-6556/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de la Ley.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Requisitos de elegibilidad y causas de incompatibilidad.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Actuaciones preliminares.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Presentación de candidaturas.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Designación de los senadores.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Proclamación de los senadores.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Plazo del mandato.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Cese y designación de sustitutos.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Relaciones de los senadores con el parlamento.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Supletoriedad del Reglamento del Parlamento.",
+          "nota": "Ref. BOE-A-2010-6556 (vigencia 2010-04-26)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2010"
+      ]
+    },
+    "BOE-A-2010-6558": {
+      "idBoe": "BOE-A-2010-6558",
+      "titulo": "Ley 1/2010, de 30 de marzo, de creación del Colegio Oficial de Terapeutas Ocupacionales de la Comunitat Valenciana.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100330",
+      "fechaPublicacion": "20100426",
+      "fechaActualizacionBoe": "20251219T123706Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100407",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-vc/l/2010/03/30/1",
+      "indiceScript": "leyes/BOE-A-2010-6558/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2010-6558 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-6558 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Ref. BOE-A-2010-6558 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Normativa reguladora.",
+          "nota": "Ref. BOE-A-2010-6558 (vigencia 2010-04-07)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2010-6558 (vigencia 2010-04-07)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-6562": {
+      "idBoe": "BOE-A-2010-6562",
+      "titulo": "Ley 2/2010, de 11 de marzo, de Derechos de los Ciudadanos en sus relaciones con la Administración de la Comunidad de Castilla y León y de Gestión Pública.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100311",
+      "fechaPublicacion": "20100426",
+      "fechaActualizacionBoe": "20251219T123706Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100422",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2010/03/11/2",
+      "indiceScript": "leyes/BOE-A-2010-6562/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 65,
+      "totalBloques": 4,
+      "articulosConHistorial": 11,
+      "modificadosUltimaPasada": 65,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Finalidad.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Principios de actuación de la Administración autonómica.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Administración autonómica y sostenibilidad.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Orientación social de la Administración.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Administración autonómica y desarrollo económico.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Acceso a los servicios públicos.",
+          "nota": "Se modifica por el art. 13.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Atención al ciudadano.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Sistema de ventanilla única.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Derecho a recibir información de la Administración.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Sistema de Información al Ciudadano.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Catálogo de servicios de la Administración de la Comunidad de Castilla y León.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Proactividad de la Administración.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Derecho a un tratamiento imparcial y objetivo.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Derecho a identificar a los responsables de la tramitación de los procedimientos.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Presentación de documentos.",
+          "nota": "Se modifica por el art. 13.2 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Resolución expresa.",
+          "nota": "Se deroga el apartado 3 por la disposición derogatoria única.1 de la Ley 2/2017, de 4 de julio. Ref. BOE-A-2017-9778",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Notificación.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Derecho de acceso a documentación administrativa.",
+          "nota": "Se deroga, con efectos de 10 de diciembre de 2015, por la disposición derogatoria única de la Ley 3/2015, de 4 de marzo. Ref. BOE-A-2015-3281#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Reutilización de la información.",
+          "nota": "Se deroga, con efectos de 10 de diciembre de 2015, por la disposición derogatoria única de Ley 3/2015, de 4 de marzo. Ref. BOE-A-2015-3281#dd",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Finalidad.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Formulación y contestación.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Responsabilidad en la tramitación de los procedimientos.",
+          "nota": "Ref. BOE-A-2010-6562 (vigencia 2010-04-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-6105": {
+      "idBoe": "BOE-A-2010-6105",
+      "titulo": "Ley 4/2010, de 17 de marzo, de consultas populares por vía de referéndum.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100317",
+      "fechaPublicacion": "20100417",
+      "fechaActualizacionBoe": "20251219T123702Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100414",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/03/17/4",
+      "indiceScript": "leyes/BOE-A-2010-6105/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 59,
+      "totalBloques": 5,
+      "articulosConHistorial": 34,
+      "modificadosUltimaPasada": 59,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Concepto de consulta popular por vía de referéndum.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Cuerpo electoral.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Personas legitimadas para firmar.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Limitación del objeto de las consultas populares.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Documentación que debe acompañar la propuesta de consulta.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Retirada de la propuesta de consulta.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Nueva formulación de una consulta propuesta o celebrada.",
+          "nota": "Se declara inconstitucional y nulo, en los términos señalados en el fundamente jurídico 7, por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Objeto y ámbito de la consulta.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modalidades de consultas populares por vía de referéndum de ámbito de Cataluña.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Naturaleza de la consulta.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Tramitación para la autorización.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Períodos inhábiles para la formulación de propuestas de consulta popular por vía de referéndum.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Iniciativa.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Tramitación de la iniciativa del Gobierno.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Tramitación de la iniciativa del Parlamento.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Aprobación de la iniciativa.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Tramitación de la iniciativa.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Aprobación de la iniciativa.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Iniciativa.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Materias excluidas.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Comisión promotora.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Presentación y admisión de la propuesta de consulta.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Recogida de firmas.",
+          "nota": "Se declara inconstitucional y nulo por Sentencia del TC 51/2017, de 10 de mayo. Ref. BOE-A-2017-6847",
+          "derogado": true
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2010"
+      ]
+    },
+    "BOE-A-2010-4677": {
+      "idBoe": "BOE-A-2010-4677",
+      "titulo": "Ley 2/2010, de 26 de febrero, de creación del Colegio Profesional de Logopedas de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100322",
+      "fechaActualizacionBoe": "20251219T123651Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2010/02/26/2",
+      "indiceScript": "leyes/BOE-A-2010-4677/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2010-4677 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2010-4677 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Se declara la inconstitucionaldad y nulidad del apartado 2, por Sentencia 144/2013, de 11 de julio. Ref. BOE-A-2013-8502.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-4677 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2010-4677 (vigencia 2010-03-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-4679": {
+      "idBoe": "BOE-A-2010-4679",
+      "titulo": "Ley 1/2010, de 2 de marzo, de declaración del parque natural de \"Laguna Negra y Circos Glaciares de Urbión\" (Soria).",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100302",
+      "fechaPublicacion": "20100322",
+      "fechaActualizacionBoe": "20251219T123651Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100311",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cl/l/2010/03/02/1",
+      "indiceScript": "leyes/BOE-A-2010-4679/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 4,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 4,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Finalidad.",
+          "nota": "Ref. BOE-A-2010-4679 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Objetivos.",
+          "nota": "Ref. BOE-A-2010-4679 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-4679 (vigencia 2010-03-11)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Régimen de protección, uso y gestión.",
+          "nota": "Ref. BOE-A-2010-4679 (vigencia 2010-03-11)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-4678": {
+      "idBoe": "BOE-A-2010-4678",
+      "titulo": "Ley 3/2010, de 26 de febrero, de creación del Colegio Profesional de Higienistas Dentales de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100322",
+      "fechaActualizacionBoe": "20251219T123650Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100303",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2010/02/26/3",
+      "indiceScript": "leyes/BOE-A-2010-4678/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 5,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 5,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación.",
+          "nota": "Ref. BOE-A-2010-4678 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Naturaleza y régimen jurídico.",
+          "nota": "Ref. BOE-A-2010-4678 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ámbito personal.",
+          "nota": "Se declara inconstitucional y nulo el apartado 3, por Sentencia del TC de 11 de julio de 2013. Ref. BOE-A-2013-8502.",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Ámbito territorial.",
+          "nota": "Ref. BOE-A-2010-4678 (vigencia 2010-03-03)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Relaciones con la Administración.",
+          "nota": "Ref. BOE-A-2010-4678 (vigencia 2010-03-03)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "3/2010"
+      ]
+    },
+    "BOE-A-2010-4518": {
+      "idBoe": "BOE-A-2010-4518",
+      "titulo": "Ley 1/2010, de 26 de febrero, canaria de igualdad entre mujeres y hombres.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100226",
+      "fechaPublicacion": "20100318",
+      "fechaActualizacionBoe": "20251219T123648Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100306",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2010/02/26/1",
+      "indiceScript": "leyes/BOE-A-2010-4518/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 74,
+      "totalBloques": 5,
+      "articulosConHistorial": 7,
+      "modificadosUltimaPasada": 74,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto y finalidad.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Se añade el apartado 4 por el art. 1 de la Ley 7/2019, de 9 de abril. Ref. BOE-A-2019-6775",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Principios generales que informan la actuación de la Administración pública.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Transversalidad de género.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Informe de evaluación de impacto de género.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Estrategia de igualdad de género.",
+          "nota": "Se modifica por el art. 20.1 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Programas operativos departamentales.",
+          "nota": "Se modifica por el art. 20.2 de la Ley 9/2014, de 6 de noviembre. Ref. BOE-A-2014-11996",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Enfoque de género en el Presupuesto.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Lenguaje no sexista e imagen pública en medios de comunicación social y publicidad.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Estadísticas e investigaciones con perspectiva de género.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Representación equilibrada de los órganos directivos y colegiados.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contratación pública.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Ayudas y subvenciones.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Principio de igualdad en la educación.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Promoción de la igualdad de género en los centros educativos.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Currículo.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Materiales curriculares y libros de texto.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Formación del profesorado.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Consejos escolares.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Inspección educativa.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Igualdad de oportunidades en la Educación Superior.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Proyectos de investigación.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Igualdad de oportunidades en el acceso al empleo.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Perspectivas de género en el Sistema Público de Empleo y Formación de Canarias.",
+          "nota": "Ref. BOE-A-2010-4518 (vigencia 2010-03-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-4181": {
+      "idBoe": "BOE-A-2010-4181",
+      "titulo": "Ley 8/2009, de 21 de diciembre, de Medidas Liberalizadoras y de Apoyo a la Empresa Madrileña.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091221",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123645Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091230",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2009/12/21/8",
+      "indiceScript": "leyes/BOE-A-2010-4181/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 18,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 18,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Principios inspiradores.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de la Ley 16/1999, de 29 de abril, de Comercio Interior de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de la Ley 1/1997, de 8 de enero, reguladora de la Venta Ambulante de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de la Ley 6/2001, de 3 de julio, del Juego en la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de la Ley 11/1998, de 9 de julio, de Protección de los Consumidores de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de la Ley 1/2001, de 29 de marzo, por la que se establece la duración máxima y el régimen de silencio administrativo de determinados procedimientos.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de la Ley 19/1997, de 11 de julio, de Colegios Profesionales de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación de la Ley 11/2002, de 18 de diciembre, de ordenación de la actividad de los centros y servicios de acción social y de mejora de la calidad en la prestación de los servicios sociales en la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley 5/2002, de 27 de junio, sobre drogodependencias y otros trastornos adictivos.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley 16/1995, de 4 de mayo, Forestal y de Protección de la Naturaleza de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley 20/1999, de 3 de mayo, del Parque Regional del Curso Medio del Río Guadarrama y su entorno.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Ley 6/1994, de 28 de junio, sobre el Parque Regional en torno a los ejes de los cursos bajos de los ríos Manzanares y Jarama.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la Ley 6/1990, de 10 de mayo, de Declaración del Parque Natural de la Cumbre, Circo y Lagunas de Peñalara.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de la Ley 1/1985, de 23 de enero, del Parque Regional de la Cuenca Alta del Manzanares.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Modificación de la Ley 17/1997, de 4 de julio, de espectáculos y actividades recreativas de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificación de la Ley 10/1998, de 9 de julio, de Patrimonio Histórico de la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4181 (vigencia 2009-12-30)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "8/2009"
+      ]
+    },
+    "BOE-A-2010-4179": {
+      "idBoe": "BOE-A-2010-4179",
+      "titulo": "Ley 2/2010, de 18 de febrero, de pesca y acción marítimas.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100218",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123644Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100324",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ct/l/2010/02/18/2",
+      "indiceScript": "leyes/BOE-A-2010-4179/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 155,
+      "totalBloques": 9,
+      "articulosConHistorial": 21,
+      "modificadosUltimaPasada": 155,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Definiciones.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Tratamiento del género en las denominaciones referidas a personas.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Finalidades.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Actuaciones en el ámbito de la pesca y la acción marítimas en espacios naturales protegidos.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Objetivos.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Alcance.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Las licencias y el permiso especial de pesca.",
+          "nota": "Se modifican el apartado 1.b) y 2 por el art. 66.1 y 2 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Obligatoriedad de las licencias.",
+          "nota": "Se modifica el apartado 3 por el art. 67 de la Ley 9/2011, de 29 de diciembre. Ref. BOE-A-2012-546.",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Naturaleza de las licencias.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Inscripción en el Registro de Pesca y Acuicultura de Cataluña.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Contenido.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Procedimiento de otorgamiento.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Vigencia de la licencia de marisqueo en embarcación.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificaciones temporales en las condiciones de ejercicio de la licencia de marisqueo en embarcación.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Subrogación de la licencia de marisqueo en embarcación.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Efectos de la falta de actividad de marisqueo por causa no justificada.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Extinción de la licencia de marisqueo en embarcación.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Contenido y procedimiento de otorgamiento.",
+          "nota": "Se modifica el apartado 2 por el art. 204.2 de la Ley 2/2014, de 27 de enero. Ref. BOE-A-2014-2999.",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Vigencia.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Intransmisibilidad.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Extinción.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. Autorización de las artes, los aparejos y los instrumentos de pesca y marisqueo.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Fondos mínimos y vedas.",
+          "nota": "Ref. BOE-A-2010-4179 (vigencia 2010-03-24)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "2/2010"
+      ]
+    },
+    "BOE-A-2010-4180": {
+      "idBoe": "BOE-A-2010-4180",
+      "titulo": "Ley 7/2009, de 15 de diciembre, por la que se liberaliza el régimen jurídico de la actividad de inspección técnica de vehículos en la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091215",
+      "fechaPublicacion": "20100313",
+      "fechaActualizacionBoe": "20251219T123644Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100118",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2009/12/15/7",
+      "indiceScript": "leyes/BOE-A-2010-4180/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Régimen jurídico de la inspección técnica de vehículos en la Comunidad de Madrid.",
+          "nota": "Ref. BOE-A-2010-4180 (vigencia 2010-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Continuidad en la prestación del servicio de inspección técnica de vehículos.",
+          "nota": "Ref. BOE-A-2010-4180 (vigencia 2010-01-18)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Reversión.",
+          "nota": "Ref. BOE-A-2010-4180 (vigencia 2010-01-18)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2009"
+      ]
+    },
+    "BOE-A-2010-3377": {
+      "idBoe": "BOE-A-2010-3377",
+      "titulo": "Ley 6/2009, de 29 de diciembre, de Evaluación de la Función Docente y sus Incentivos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091229",
+      "fechaPublicacion": "20100302",
+      "fechaActualizacionBoe": "20251219T123640Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-as/l/2009/12/29/6",
+      "indiceScript": "leyes/BOE-A-2010-3377/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Planes de evaluación de la función docente.",
+          "nota": "Ref. BOE-A-2010-3377 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito subjetivo de aplicación.",
+          "nota": "Se modifica por la disposición final 1 de la Ley 6/2016, de 30 de diciembre. Ref. BOE-A-2017-1576.",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Incentivo para el reconocimiento de la función pública docente.",
+          "nota": "Ref. BOE-A-2010-3377 (vigencia 2010-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2010-2162": {
+      "idBoe": "BOE-A-2010-2162",
+      "titulo": "Ley 11/2009, de 30 de diciembre, de la Cámara de Cuentas de Aragón.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091230",
+      "fechaPublicacion": "20100210",
+      "fechaActualizacionBoe": "20251219T123629Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100120",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2009/12/30/11",
+      "indiceScript": "leyes/BOE-A-2010-2162/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 32,
+      "totalBloques": 5,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 32,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de actuación.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Funciones de la Cámara de Cuentas.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Competencias de la Cámara de Cuentas.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Programa anual de fiscalización.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Contenido.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Finalidad.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Iniciativa.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Colaboración.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Remisión de Cuentas.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Audiencia.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Contenido de los informes.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. lnformes definitivos.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Memoria anual.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Miembros.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Elección, nombramiento y duración del mandato.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Abstención y recusación.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Cese.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Facultades de organización.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Órganos.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. El Consejo.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-23",
+          "titulo": "Artículo 23. Funciones del Consejo.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-24",
+          "titulo": "Artículo 24. El Presidente.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        },
+        {
+          "slug": "art-25",
+          "titulo": "Artículo 25. Régimen económico, patrimonial, de contratación y de personal.",
+          "nota": "Ref. BOE-A-2010-2162 (vigencia 2010-01-20)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2009"
+      ]
+    },
+    "BOE-A-2010-2187": {
+      "idBoe": "BOE-A-2010-2187",
+      "titulo": "Ley 6/2009, de 16 de noviembre, de Libertad de Elección en la Sanidad de la Comunidad de Madrid.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091116",
+      "fechaPublicacion": "20100211",
+      "fechaActualizacionBoe": "20251219T123629Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091119",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-md/l/2009/11/16/6",
+      "indiceScript": "leyes/BOE-A-2010-2187/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 3,
+      "totalBloques": 1,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 3,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-2187 (vigencia 2009-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-2187 (vigencia 2009-11-19)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Ejercicio de la libertad de elección.",
+          "nota": "Ref. BOE-A-2010-2187 (vigencia 2009-11-19)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
+      ]
+    },
+    "BOE-A-2010-1710": {
+      "idBoe": "BOE-A-2010-1710",
+      "titulo": "Ley 9/2009, de 22 de diciembre, reguladora de los Concejos Abiertos.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091222",
+      "fechaPublicacion": "20100204",
+      "fechaActualizacionBoe": "20251219T123627Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091231",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ar/l/2009/12/22/9",
+      "indiceScript": "leyes/BOE-A-2010-1710/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 17,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 17,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Régimen especial de Concejo abierto.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Aplicación del régimen de Concejo abierto.",
+          "nota": "Téngase en cuenta que se declara la desestimación del recurso de inconstitucionalidad núm. 2725/2010 por Sentencia del TC 210/2014, de 18 de diciembre. Ref. BOE-A-2015-1006",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. El Alcalde.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. La Asamblea.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Representación de los miembros de la Asamblea.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Competencias del Alcalde y de la Asamblea.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Tenientes de Alcalde.",
+          "nota": "Téngase en cuenta que se declara la desestimación del recurso de inconstitucionalidad núm. 2725/2010 por Sentencia del TC 210/2014, de 18 de diciembre. Ref. BOE-A-2015-1006",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Comisión informativa.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Comisión de cuentas.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funcionamiento de la Asamblea.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Adopción de acuerdos.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Desempeño de las funciones públicas necesarias.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Consecuencias de un funcionamiento defectuoso.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Pervivencia de la Asamblea como órgano de participación.",
+          "nota": "Ref. BOE-A-2010-1710 (vigencia 2009-12-31)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Autorización de funcionamiento en régimen de Concejo abierto.",
+          "nota": "Se declara inconstitucional y nulo el apartado 2 por Sentencia del TC 210/2014, de 18 de diciembre. Ref. BOE-A-2015-1006",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Autorización de funcionamiento con Ayuntamiento o Junta vecinal.",
+          "nota": "Téngase en cuenta que se declara la desestimación del recurso de inconstitucionalidad núm. 2725/2010 por Sentencia del TC 210/2014, de 18 de diciembre. Ref. BOE-A-2015-1006",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "9/2009"
+      ]
+    },
+    "BOE-A-2010-1712": {
+      "idBoe": "BOE-A-2010-1712",
+      "titulo": "Ley 1/2010, de 7 de enero, del Consejo Social de la Universidad de Extremadura.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20100107",
+      "fechaPublicacion": "20100204",
+      "fechaActualizacionBoe": "20251219T123627Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100201",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ex/l/2010/01/07/1",
+      "indiceScript": "leyes/BOE-A-2010-1712/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 14,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 14,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Naturaleza del Consejo Social de la Universidad de Extremadura.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Fines y medios.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Competencias y funciones del Consejo Social de la Universidad de Extremadura.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Composición del Consejo Social de la Universidad de Extremadura.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Ejercicio del cargo de los vocales del Consejo Social.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Renovación y vacantes.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Presidencia del Consejo Social de la Universidad de Extremadura.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Secretaría del Consejo Social de la Universidad de Extremadura.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Reglamento.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Ejecución y publicación de los acuerdos.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Recursos.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Medios y presupuesto.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Retribuciones.",
+          "nota": "Ref. BOE-A-2010-1712 (vigencia 2010-02-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "1/2010"
+      ]
+    },
+    "BOE-A-2010-1399": {
+      "idBoe": "BOE-A-2010-1399",
+      "titulo": "Ley 7/2009, de 11 de diciembre, electoral de los Consejos Insulares.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091211",
+      "fechaPublicacion": "20100130",
+      "fechaActualizacionBoe": "20251219T123625Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091223",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-ib/l/2009/12/11/7",
+      "indiceScript": "leyes/BOE-A-2010-1399/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 10,
+      "totalBloques": 3,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 10,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Derecho de sufragio activo.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Derecho de sufragio pasivo.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Incompatibilidades.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Administración electoral.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Convocatoria de elecciones.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Sistema electoral.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Procedimiento electoral.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Administrador de candidatura y administrador general.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Gastos y subvenciones electorales.",
+          "nota": "Ref. BOE-A-2010-1399 (vigencia 2009-12-23)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "7/2009"
+      ]
+    },
+    "BOE-A-2010-1397": {
+      "idBoe": "BOE-A-2010-1397",
+      "titulo": "Ley 11/2009, de 15 de diciembre, reguladora de la Ordenación Territorial de las Telecomunicaciones de Canarias.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091215",
+      "fechaPublicacion": "20100130",
+      "fechaActualizacionBoe": "20251219T123624Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091222",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cn/l/2009/12/15/11",
+      "indiceScript": "leyes/BOE-A-2010-1397/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 19,
+      "totalBloques": 4,
+      "articulosConHistorial": 0,
+      "modificadosUltimaPasada": 19,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Finalidades.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Condiciones generales de las instalaciones y funcionamiento de las actividades.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Protección de la salud ante la exposición de los ciudadanos a campos electromagnéticos.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Normas de protección ambiental.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Conservación y revisión.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Sobre los planes territoriales especiales de infraestructuras de telecomunicaciones.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Determinaciones mínimas de los instrumentos de planificación en materia de telecomunicaciones.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Contenido de los instrumentos de ordenación de las infraestructuras de telecomunicación.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Uso compartido de las infraestructuras.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Control e inspección periódica de las instalaciones.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Infracciones y sanciones.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Infracciones leves.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Infracciones graves.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Infracciones muy graves.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-17",
+          "titulo": "Artículo 17. Sujetos responsables.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Ejecución subsidiaria.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. De la prescripción.",
+          "nota": "Ref. BOE-A-2010-1397 (vigencia 2009-12-22)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "11/2009"
+      ]
+    },
+    "BOE-A-2010-929": {
+      "idBoe": "BOE-A-2010-929",
+      "titulo": "Ley 4/2009, de 1 de diciembre, de participación institucional de los Agentes Sociales en el ámbito de la Comunidad Autónoma.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091201",
+      "fechaPublicacion": "20100121",
+      "fechaActualizacionBoe": "20251219T123621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20091225",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2009/12/01/4",
+      "indiceScript": "leyes/BOE-A-2010-929/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 12,
+      "totalBloques": 4,
+      "articulosConHistorial": 1,
+      "modificadosUltimaPasada": 12,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Objeto de regulación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Ámbito de aplicación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Criterios de representatividad y participación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Funciones atribuidas a los órganos de participación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Ejercicio de la participación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Fomento de la participación.",
+          "nota": "Ref. BOE-A-2010-929 (vigencia 2009-12-25)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Compensaciones económicas. Financiación.",
+          "nota": "Se suprime el apartado 3 por el art. 20 de la Ley 10/2012, de 26 de diciembre. Ref. BOE-A-2013-627",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Creación del Consejo del Diálogo Social.",
+          "nota": "Se añade por el art. 10 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Naturaleza.",
+          "nota": "Se añade por el art. 10 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Composición.",
+          "nota": "Se añade por el art. 10 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Funciones.",
+          "nota": "Se añade por el art. 10 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Reglamento de organización y funcionamiento.",
+          "nota": "Se añade por el art. 10 de la Ley 11/2018, de 21 de diciembre. Ref. BOE-A-2019-1632",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "4/2009"
+      ]
+    },
+    "BOE-A-2010-931": {
+      "idBoe": "BOE-A-2010-931",
+      "titulo": "Ley 6/2009, de 28 de diciembre, de Medidas Fiscales y de Contenido Financiero.",
+      "rango": "Ley",
+      "ambito": "Autonómico",
+      "fechaDisposicion": "20091228",
+      "fechaPublicacion": "20100121",
+      "fechaActualizacionBoe": "20251219T123621Z",
+      "estatusDerogacion": "",
+      "fechaDerogacion": "",
+      "estatusAnulacion": "",
+      "fechaAnulacion": "",
+      "fechaVigencia": "20100101",
+      "vigenciaAgotada": "N",
+      "urlEli": "https://www.boe.es/eli/es-cb/l/2009/12/28/6",
+      "indiceScript": "leyes/BOE-A-2010-931/indice.js",
+      "actualizadoLocal": "2026-12-06",
+      "esNuevaAlta": true,
+      "totalArticulos": 21,
+      "totalBloques": 2,
+      "articulosConHistorial": 2,
+      "modificadosUltimaPasada": 21,
+      "ultimosCambios": [
+        {
+          "slug": "art-1",
+          "titulo": "Artículo 1. Creación del Impuesto sobre el depósito de residuos en vertedero.",
+          "nota": "Se deroga por el art. 1 de la Ley 11/2022, de 28 de diciembre. Ref. BOE-A-2023-3297",
+          "derogado": true
+        },
+        {
+          "slug": "art-2",
+          "titulo": "Artículo 2. Modificación de la Ley 2/2002, de 29 de abril de Saneamiento y Depuración de las Aguas Residuales de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-3",
+          "titulo": "Artículo 3. Modificación de las tasas aplicables por la Consejería de Medio Ambiente.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-4",
+          "titulo": "Artículo 4. Modificación de las tasas aplicables por la Consejería de Desarrollo Rural, Ganadería, Pesca y Biodiversidad.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-5",
+          "titulo": "Artículo 5. Modificación de las tasas aplicables por la Oficina de Calidad Alimentaria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-6",
+          "titulo": "Artículo 6. Modificación de las tasas aplicables por la Consejería de Obras Públicas, Ordenación del Territorio, Vivienda y Urbanismo.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-7",
+          "titulo": "Artículo 7. Modificación de las Tasas aplicables por la Entidad Pública Empresarial Puertos de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-8",
+          "titulo": "Artículo 8. Modificación de las Tasas aplicables por la Consejería de Presidencia y Justicia.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-9",
+          "titulo": "Artículo 9. Modificación de las Tasas aplicables por la Consejería de Educación.",
+          "nota": "Redactado conforme a la corrección de errores publicada en el BOCT núm. 21, de 2 de febrero de 2010. Ref. BOE-A-2010-2531",
+          "derogado": false
+        },
+        {
+          "slug": "art-10",
+          "titulo": "Artículo 10. Modificación del Texto Refundido de la Ley de Cantabria 11/2002, de 23 de diciembre, de Medidas Fiscales en materia de Tributos cedidos por el Estado, aprobado mediante Decreto Legislativo 62/2008, de 19 de junio.",
+          "nota": "Redactado el apartado 2 conforme a la corrección de errores publicada en el BOCT núm. 21, de 2 de febrero de 2010. Ref. BOE-A-2010-2531",
+          "derogado": false
+        },
+        {
+          "slug": "art-11",
+          "titulo": "Artículo 11. Modificación de la Ley de Cantabria 9/2006, de 29 de junio, de creación de la Entidad Pública Empresarial Puertos de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-12",
+          "titulo": "Artículo 12. Modificación de la Ley de Cantabria 2/2001, de 25 de junio, de Ordenación Territorial y Régimen Urbanístico del Suelo de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-13",
+          "titulo": "Artículo 13. Modificación de la Ley de Cantabria 2/2007, de 27 de marzo, de Derechos y Servicios Sociales.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-14",
+          "titulo": "Artículo 14. Modificación de la Ley de Cantabria 6/2002, de 10 de diciembre, de Régimen Jurídico del Gobierno y de la Administración de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-15",
+          "titulo": "Artículo 15. Modificación de la Ley de Cantabria 7/2002, de 10 de diciembre, de Ordenación Sanitaria de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-16",
+          "titulo": "Artículo 16. Modificación de la Ley de Cantabria 7/2001, de 19 de diciembre, de Ordenación Farmacéutica de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-18",
+          "titulo": "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de julio, de Subvenciones de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-19",
+          "titulo": "Artículo 19. Servicio de Abastecimiento de Agua.",
+          "nota": "Se deroga por la disposición derogatoria única.1 de la Ley 2/2014, de 26 de noviembre. Ref. BOE-A-2014-13624#ddunica",
+          "derogado": true
+        },
+        {
+          "slug": "art-20",
+          "titulo": "Artículo 20. Modificaciones a la Ley de Cantabria 2/2008, de 11 de julio, por la que se crea el Instituto de Finanzas de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-21",
+          "titulo": "Artículo 21. Modificación de la Ley de Cantabria 3/2006, de 18 de abril, del Patrimonio de la Comunidad Autónoma de Cantabria.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        },
+        {
+          "slug": "art-22",
+          "titulo": "Artículo 22. Modificación del artículo 8 de la Ley de Cantabria 8/1993, de 18 de noviembre, del Plan de Gestión de Residuos Sólidos Urbanos.",
+          "nota": "Ref. BOE-A-2010-931 (vigencia 2010-01-01)",
+          "derogado": false
+        }
+      ],
+      "proximaVigenciaBoe": "",
+      "historialCompleto": true,
+      "remisionesPendientes": false,
+      "seoPendiente": false,
+      "busquedaIndexada": true,
+      "metadatosAuditados": false,
+      "relevancia": 2,
+      "alias": [
+        "6/2009"
       ]
     }
   }

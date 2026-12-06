@@ -33757,6 +33757,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-8",
       "Artículo 8. Responsabilidad y reparación de daños."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "soporta": [
@@ -34271,6 +34277,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-40",
       "Artículo 40. Condiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
     ]
   ],
   "solicitada": [
@@ -46921,6 +46933,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-29",
       "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-37",
+      "Artículo 37. Extinción y liquidación."
     ]
   ],
   "sola": [
@@ -70979,6 +70997,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-140",
       "Artículo 140. Auditoría."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de la potestad."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-10",
+      "Artículo 10. Comisión de cuentas."
     ]
   ],
   "sobrepase": [
@@ -71797,6 +71827,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-163",
       "Artículo 163. Órgano autonómico competente."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-15",
+      "Artículo 15. Control permanente."
     ]
   ],
   "sobrepasara": [
@@ -75811,6 +75847,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-35",
       "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad normativa y evaluación del impacto"
     ]
   ],
   "solicitarlos": [
@@ -79123,6 +79165,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Participación ciudadana."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-20",
+      "Artículo 20. De las consultas a la ciudadanía."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-27",
+      "Artículo 27. Derecho de consulta."
     ]
   ],
   "solicitase": [
@@ -79611,6 +79665,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title9",
       "art-128",
       "Artículo 128. Sanciones."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido de las peticiones."
     ]
   ],
   "solicitarla": [
@@ -84715,6 +84775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "solido": [
@@ -85765,6 +85831,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-20",
       "Artículo 20. Acceso a los bienes y servicios a disposic"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "sociolaborales": [
@@ -85935,6 +86007,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Directrices de actuación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-102",
+      "Artículo 102. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-107",
+      "Artículo 107. Escuela de Capacitación Náutico-pesquera "
     ]
   ],
   "socioformativo": [
@@ -89239,6 +89329,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-24",
       "Artículo 24. Personas con discapacidad."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-4",
+      "Artículo 4. El uso de la lengua de signos en los servic"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-6",
+      "Artículo 6. La docencia y la investigación en la lengua"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-9",
+      "Artículo 9. Dirección, planificación y coordinación int"
     ]
   ],
   "sobrevengan": [
@@ -90233,6 +90359,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-125",
       "Artículo 125. Los centros de educación especial."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "societario": [
@@ -90643,6 +90775,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-124",
       "Artículo 124. Régimen de prestación del trabajo."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-53",
+      "Artículo 53. Estatutos."
     ]
   ],
   "soberana": [
@@ -92161,6 +92299,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-23",
       "Artículo 23. Derecho a la vivienda."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "sod": [
@@ -95101,6 +95245,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-10",
       "Artículo 10. Consejo Autonómico de Turismo de Castilla "
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad y participac"
     ]
   ],
   "sobreexplotados": [
@@ -96855,6 +97005,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title6",
       "art-36",
       "Artículo 36. Horario hábil de pesca."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "solemnidades": [
@@ -98081,6 +98237,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-4",
       "Artículo 4. Materias susceptibles de mediación."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del pleno."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones susceptibles de afectar a los "
     ]
   ],
   "sordociegas": [
@@ -98533,6 +98701,42 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-16",
       "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-4",
+      "Artículo 4. El uso de la lengua de signos en los servic"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-6",
+      "Artículo 6. La docencia y la investigación en la lengua"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-9",
+      "Artículo 9. Dirección, planificación y coordinación int"
     ]
   ],
   "sostuviere": [
@@ -99457,6 +99661,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Catálogo de Juegos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-105",
+      "Artículo 105. Sanciones y graduación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrumentos de intervención administrativa"
     ]
   ],
   "sobrepasare": [
@@ -101167,6 +101389,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-34",
       "Artículo 34. Conciliación y arbitraje."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-80",
+      "Artículo 80. Calificación o declaración de actuación pr"
     ]
   ],
   "sospechas": [
@@ -102435,6 +102663,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Colaboración con la Comunidad Autónoma de "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "socioeducativo": [
@@ -107381,6 +107615,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto de la presente Ley Foral."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-10",
+      "Artículo 10. De la colaboración y coordinación administ"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
     ]
   ],
   "sociosanitarias": [
@@ -111031,6 +111277,24 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-67",
       "Artículo 67. Medidas para erradicar la violencia ejerci"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-8",
+      "Artículo 8. Bienes afectos."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-17",
+      "Artículo 17. Currículo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-49",
+      "Artículo 49. Mujeres mayores."
     ]
   ],
   "solados": [
@@ -113897,6 +114161,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title8",
       "art-58",
       "Artículo 58. Del Tesorero."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-8",
+      "Artículo 8. Declaración responsable y comunicación prev"
     ]
   ],
   "soria": [
@@ -113995,6 +114271,18 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición y ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "sobordo": [
@@ -115291,6 +115579,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title11",
       "art-92",
       "Artículo 92. De los decomisos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "solipedos": [
@@ -115635,6 +115929,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-6",
       "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-49",
+      "Artículo 49. Mujeres mayores."
     ]
   ],
   "sofritos": [
@@ -117479,6 +117779,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de la cuota."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "solicitaciones": [
@@ -120445,6 +120751,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-32",
       "Artículo 32. Condiciones de accesibilidad en la comunic"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "sometiendoselo": [
@@ -121013,6 +121325,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title2",
       "art-11",
       "Artículo 11. Delimitación de zonas de vuelo, lugares de"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "sobresale": [
@@ -122973,6 +123291,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de oficio de la licencia de a"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "sometiendole": [
@@ -124513,6 +124837,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title4",
       "art-44",
       "Artículo 44. Protección territorial, ambiental y paisaj"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "soli": [
@@ -125373,6 +125703,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title5",
       "art-58",
       "Artículo 58. Servicios sociocomunitarios."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ],
   "sobremedicalizacion": [
@@ -125395,6 +125731,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title1",
       "art-54",
       "Artículo 54. Reducción por sobreimposición decenal."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
     ]
   ],
   "sostenerse": [
@@ -128009,6 +128351,12 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title3",
       "art-18",
       "Artículo 18. Cotos sociales de caza."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
     ]
   ],
   "sobresee": [
@@ -128033,6 +128381,22 @@ window.BOE_SEARCH_SHARDS["so"] = {
       "title10",
       "art-61",
       "Artículo 61. Criterios para la graduación de las sancio"
+    ]
+  ],
+  "sobir": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "solson": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

@@ -3211,6 +3211,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title5",
       "art-30",
       "Artículo 30. Competencia para el ejercicio de la potest"
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-12",
+      "Artículo 12. Recursos."
     ]
   ],
   "agrupar": [
@@ -20139,6 +20145,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-123",
       "Artículo 123. Sistema de recursos administrativos."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-35",
+      "Artículo 35. Estatutos."
     ]
   ],
   "agrupaciones": [
@@ -28071,6 +28083,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-47",
       "Artículo 47. Garantía de participación."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-41",
+      "Artículo 41. Simplificación administrativa."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-53",
+      "Artículo 53. Personas prostituidas."
     ]
   ],
   "agregadas": [
@@ -29095,6 +29125,18 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title3",
       "art-25",
       "Artículo 25. Personas con enfermedades crónicas."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-16",
+      "Artículo 16. Impulso de la incorporación de los medios "
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-41",
+      "Artículo 41. Simplificación administrativa."
     ]
   ],
   "agrupa": [
@@ -29475,6 +29517,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-4677",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "agenda": [
@@ -43469,6 +43529,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-3",
       "Artículo 3. Tribunal Administrativo de Contratación Púb"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-60",
+      "Artículo 60. Estatutos."
     ]
   ],
   "agruparan": [
@@ -44807,6 +44873,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title6",
       "art-33",
       "Artículo 33. Disminución crítica de aguas y vaciados."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "agricultora": [
@@ -55883,6 +55955,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "agueda": [
@@ -60339,6 +60417,12 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title4",
       "art-29",
       "Artículo 29. Régimen funcional de los Síndicos."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de incompatibilidades."
     ]
   ],
   "agravaciones": [
@@ -60905,6 +60989,24 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-13",
       "Artículo 13. Derecho de las personas a recibir cuidados"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho de los pacientes a recibir cuidado"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de los pacientes a la administraci"
     ]
   ],
   "aglo": [
@@ -61789,6 +61891,22 @@ window.BOE_SEARCH_SHARDS["ag"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido mínimo."
+    ]
+  ],
+  "agraciadas": [
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
+    ]
+  ],
+  "aguanaz": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ]
 };

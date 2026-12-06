@@ -5533,6 +5533,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-6",
       "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-18",
+      "Artículo 18. Reducción de las tasas y los plazos."
     ]
   ],
   "oficinas": [
@@ -13803,6 +13809,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-35",
       "Artículo 35. Obligaciones de las empresarias y empresar"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-31",
+      "Artículo 31. Concepto."
     ]
   ],
   "ofrecerse": [
@@ -14405,6 +14417,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-24",
+      "Artículo 24. La publicidad de los anejos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "ofertadas": [
@@ -16517,6 +16541,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-22",
       "Artículo 22. Negativa a recibir un procedimiento sanita"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "ofrecido": [
@@ -22143,6 +22179,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-26",
       "Artículo 26. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "ofreceran": [
@@ -25345,6 +25387,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-10",
       "Artículo 10. Oferta de plazas y acceso de estudiantes."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "ofendido": [
@@ -27663,6 +27711,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "ofreciese": [
@@ -29139,6 +29193,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a la limitación del esfue"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la limitación del esfue"
     ]
   ],
   "ofenda": [

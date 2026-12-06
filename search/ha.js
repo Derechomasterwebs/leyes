@@ -15551,6 +15551,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "hacerlo": [
@@ -29843,6 +29849,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "habilitados": [
@@ -31269,6 +31281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Comisiones liquidadoras."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "habilidades": [
@@ -32839,6 +32857,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Ley 10/2002, de 21 de diciembre, por la que"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-104",
+      "Artículo 104. Formación para el ejercicio de actividade"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-106",
+      "Artículo 106. Formación para el ejercicio de actividade"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-107",
+      "Artículo 107. Escuela de Capacitación Náutico-pesquera "
     ]
   ],
   "habilita": [
@@ -40037,6 +40073,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "habidas": [
@@ -52907,6 +52949,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-23",
+      "Artículo 23. Publicación de los dictámenes."
     ]
   ],
   "habrian": [
@@ -53467,6 +53515,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-68",
       "Artículo 68. Modificación de oficio de la licencia de a"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "habida": [
@@ -55383,6 +55437,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-43",
+      "Artículo 43. Conceptos."
     ]
   ],
   "harinas": [
@@ -58287,6 +58347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-33",
       "Artículo 33. Compensación por razón de servicio público"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "hallada": [
@@ -59363,6 +59429,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-28",
       "Artículo 28. Ayudas compensatorias."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-52",
+      "Artículo 52. Voto por correo."
     ]
   ],
   "habitan": [
@@ -59767,6 +59839,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-36",
       "Artículo 36. Protección de los corredores ecológicos (P"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
     ]
   ],
   "habilitando": [
@@ -60135,6 +60213,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-9",
+      "Artículo 9. Acceso a los servicios públicos."
     ]
   ],
   "habilitaran": [
@@ -63787,6 +63871,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-28",
       "Artículo 28. Concepto."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "hacerla": [
@@ -64659,6 +64749,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación ambiental de las modificaciones."
     ]
   ],
   "hablantes": [
@@ -65577,6 +65673,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-60",
       "Artículo 60. Embarazo, maternidad y paternidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "habilito": [
@@ -66255,6 +66357,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-121",
       "Artículo 121. Medida provisional de suspensión y cese d"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-35",
+      "Artículo 35. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-53",
+      "Artículo 53. Regla de mantenimiento de los bienes o der"
     ]
   ],
   "habitacional": [
@@ -67501,6 +67621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Competencias de las entidades locales disti"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-27",
+      "Artículo 27. Grupos políticos."
     ]
   ],
   "habitando": [
@@ -67707,6 +67833,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "habito": [
@@ -69385,6 +69517,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-6",
       "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "habitada": [
@@ -69609,6 +69747,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
     ]
   ],
   "hac": [
@@ -70353,6 +70497,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-27",
       "Artículo 27. Creación, funciones y medios de la Unidad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-16",
+      "Artículo 16. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "habilitarla": [
@@ -72355,6 +72511,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones y conceptos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de vivienda y anejos."
     ]
   ],
   "habitaculos": [
@@ -73773,6 +73935,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "haciendolas": [
@@ -74689,6 +74857,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-2",
       "Artículo 2. Definición de fractura hidráulica."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos."
     ]
   ],
   "hacha": [
@@ -75107,6 +75281,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Exclusiones del ámbito de aplicación de la "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "habilitabilidad": [
@@ -75269,6 +75449,22 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-13",
       "Artículo 13. Inicio de actividades de los organismos de"
+    ]
+  ],
+  "harmonico": [
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
+    ]
+  ],
+  "hayedos": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

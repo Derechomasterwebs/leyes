@@ -11248,5 +11248,13 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
     ]
+  ],
+  "osona": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
   ]
 };

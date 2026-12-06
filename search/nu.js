@@ -6617,6 +6617,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "numerica": [
@@ -7393,6 +7399,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-40",
       "Artículo 40. Contenidos educativos y requisitos de los "
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-14",
+      "Artículo 14. Organización complementaria."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión especial de cuentas."
     ]
   ],
   "nulo": [
@@ -20809,6 +20827,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-22",
       "Artículo 22. Autorización, inscripción, suspensión, rev"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "nutren": [
@@ -21703,6 +21727,24 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-35",
       "Artículo 35. Mejora de la reducción estatal de la base "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-32",
+      "Artículo 32. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-52",
+      "Artículo 52. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-73",
+      "Artículo 73. Aplazamiento y fraccionamiento por los órg"
     ]
   ],
   "nudo": [
@@ -22143,6 +22185,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "numeral": [
@@ -24985,6 +25033,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-1",
       "Artículo segundo. Modificaciones del Reglamento del Imp"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-41",
+      "Artículo 41. Procedimiento de recogida, autenticación, "
     ]
   ],
   "nutrirse": [
@@ -25411,6 +25465,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 9/2001, de "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "numerarios": [

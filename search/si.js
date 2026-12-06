@@ -11955,6 +11955,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "sindical": [
@@ -17307,6 +17313,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-66",
       "Artículo 66. Principios generales."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "significar": [
@@ -23807,6 +23819,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-37",
       "Artículo 37. El órgano presidencial."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de incompatibilidades."
     ]
   ],
   "silvestre": [
@@ -38935,6 +38953,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-85",
       "Artículo 85. Presentación y proclamación de candidatos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-26",
+      "Artículo 26. Concurrencia de promociones."
     ]
   ],
   "singularmente": [
@@ -45329,6 +45353,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
     ]
   ],
   "siendole": [
@@ -45829,6 +45859,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-25",
       "Artículo 25. Enclaves."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen especial de Arán."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-14",
+      "Artículo 14. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-16",
+      "Artículo 16. Infracciones muy graves."
     ]
   ],
   "similares": [
@@ -48475,6 +48523,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-95",
       "Artículo 95. Contabilidad."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-31",
+      "Artículo 31. Aplicación de los principios generales de "
     ]
   ],
   "situa": [
@@ -57119,6 +57173,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title7",
       "art-50",
       "Artículo 50. Vinculación de los poderes públicos."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de sufragio pasivo."
     ]
   ],
   "sindica": [
@@ -57721,6 +57787,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-70",
       "Artículo 70. Modificación de la Ley 18/2010."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de incompatibilidades."
     ]
   ],
   "sindicatura": [
@@ -70977,6 +71049,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title8",
       "art-62",
       "Artículo 62. Comercio exterior."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "sistematizada": [
@@ -71141,6 +71219,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-34",
       "Artículo 34. Censo de equipamientos y servicios juvenil"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de Información al Ciudadano."
     ]
   ],
   "sintetizarse": [
@@ -75091,6 +75175,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-166",
       "Artículo 166. Reconocimiento de responsabilidad."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los instrumentos de ordenació"
     ]
   ],
   "sitos": [
@@ -76541,6 +76631,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title9",
       "art-34",
       "Artículo 34. Destino del patrimonio sobrante."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonificación de los suelos inicialmente exc"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitación de venta de bebidas alcohólicas"
     ]
   ],
   "sistematicamente": [
@@ -77095,6 +77197,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-7",
       "Artículo 7. Perspectiva de género en las estadísticas y"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
     ]
   ],
   "situen": [
@@ -80131,6 +80245,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title6",
       "art-56",
       "Artículo 56. Planes locales de orientación comercial."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones graves."
     ]
   ],
   "significa": [
@@ -84869,6 +84989,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title4",
       "art-24",
       "Artículo 24. Escenarios deportivo-sociales de pesca."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-54",
+      "Artículo 54. Supuesto de aplicación."
     ]
   ],
   "sintesis": [
@@ -88141,6 +88279,18 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-37",
       "Artículo 37. Concertación social y dialogo social."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades de la Ley."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-10",
+      "Artículo 10. Autoridad normativa."
     ]
   ],
   "sistematicas": [
@@ -93453,6 +93603,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "silicatos": [
@@ -96823,6 +96991,30 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-4",
+      "Artículo 4. El uso de la lengua de signos en los servic"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title3",
+      "art-9",
+      "Artículo 9. Dirección, planificación y coordinación int"
     ]
   ],
   "sirviendole": [
@@ -97479,6 +97671,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "simuladamente": [
@@ -97778,6 +97976,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
     ],
     [
       "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -98213,6 +98417,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-14",
       "Artículo 14. Derecho de las personas al alivio del sufr"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "sintomatico": [
@@ -99233,6 +99443,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "silum": [
@@ -99421,6 +99637,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-8",
       "Artículo 8. Criterios sobre la implantación de titulaci"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title4",
+      "art-18",
+      "Artículo 18. Presupuesto."
     ]
   ],
   "sidenor": [
@@ -102055,6 +102277,24 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title2",
       "art-15",
       "Artículo 15. La iniciativa de oficio."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title2",
+      "art-3",
+      "Artículo 3. Propuesta de candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "sindicas": [
@@ -102333,6 +102573,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
       "title3",
       "art-28",
       "Artículo 28. Tarifa en los usos no domésticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "simbolizan": [
@@ -102856,6 +103102,12 @@ window.BOE_SEARCH_SHARDS["si"] = {
   "silicea": [
     [
       "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."

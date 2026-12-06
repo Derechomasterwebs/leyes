@@ -2237,6 +2237,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title6",
       "art-38",
       "Artículo 38. Funciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-19",
+      "Artículo 19. Titulaciones."
     ]
   ],
   "homologacion": [
@@ -8521,6 +8527,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto de coordinación."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "homogeneidad": [
@@ -22875,6 +22893,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "hostales": [
@@ -31071,6 +31095,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title3",
       "art-82",
       "Artículo 82. Las enseñanzas profesionales de música y d"
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "homologada": [
@@ -40153,6 +40183,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-40",
       "Artículo 40. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "homologarse": [
@@ -43091,6 +43127,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-5",
       "Artículo 5. Principios y valores"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de los principios rectores del mod"
     ]
   ],
   "hollin": [
@@ -43663,6 +43705,18 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title5",
       "art-33",
       "Artículo 33. Especialización."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros y buques de pas"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "homogeneizados": [
@@ -44107,6 +44161,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "homogeneamente": [
@@ -45217,6 +45277,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-7",
       "Artículo 7. Requisitos de productores y establecimiento"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
     ]
   ],
   "homologandolo": [
@@ -48149,6 +48215,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "horcajuelo": [
@@ -49409,6 +49481,12 @@ window.BOE_SEARCH_SHARDS["ho"] = {
       "title2",
       "art-69",
       "Artículo 69. Comisión de Obra Social"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
     ]
   ],
   "honorem": [

@@ -2046,5 +2046,13 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
     ]
+  ],
+  "zambullendose": [
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
+    ]
   ]
 };

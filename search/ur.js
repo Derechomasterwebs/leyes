@@ -13617,6 +13617,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
     ]
   ],
   "urbanas": [
@@ -20083,6 +20089,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title2",
       "art-47",
       "Artículo 47. Transformación urbanística de la finca."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title2",
+      "art-8",
+      "Artículo 8. Transmisiones de suelos en el sector públic"
     ]
   ],
   "urgel": [
@@ -20247,6 +20259,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "uranio": [
@@ -20711,6 +20729,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "urretxu": [
@@ -21401,6 +21425,32 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-19",
       "Artículo 19."
+    ]
+  ],
+  "urbion": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-4",
+      "Artículo 4. Régimen de protección, uso y gestión."
     ]
   ]
 };

@@ -15207,6 +15207,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-19",
       "Artículo 19. Derecho a la libertad de pensamiento, conc"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "identificarse": [
@@ -30011,6 +30017,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-54",
       "Artículo 54. Modalidades."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-52",
+      "Artículo 52. Archivo electrónico."
     ]
   ],
   "idiomaticos": [

@@ -12301,6 +12301,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos del personal docente."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento de la Asamblea."
     ]
   ],
   "tasacion": [
@@ -16041,6 +16047,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
     ]
   ],
   "tardar": [
@@ -20965,6 +20989,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "tarjetas": [
@@ -28509,6 +28539,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "tacticos": [
@@ -30325,6 +30361,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "taximetro": [
@@ -33269,6 +33311,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrumentos de intervención administrativa"
     ]
   ],
   "tarifarios": [
@@ -39061,6 +39109,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-127",
       "Artículo 127. Acceso y utilización de los recursos gené"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "tariamente": [
@@ -39779,6 +39845,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "tando": [
@@ -40551,6 +40635,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title5",
       "art-68",
       "Artículo 68. Especies Silvestres en Régimen de Protecci"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "tamega": [
@@ -42889,6 +42979,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-16",
       "Artículo 16. Ordenación territorial en ámbitos paisajís"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "tafalla": [
@@ -43805,6 +43901,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "tanatologica": [
@@ -44529,6 +44631,22 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ]
+  ],
+  "tarragon": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "tab": [
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

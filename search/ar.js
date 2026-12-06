@@ -1733,6 +1733,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arsenales": [
@@ -8819,6 +8825,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-61",
       "Artículo 61. Extinción de la Agencia de Protección de D"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-70",
+      "Artículo 70. Bajas equivalentes."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-81",
+      "Artículo 81. Cambio del puerto base."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "armador": [
@@ -10443,6 +10473,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-28",
       "Artículo 28. Presentación y elección de candidatos a la"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "armas": [
@@ -13849,6 +13891,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-159",
       "Artículo 159. Finalidad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisión de coordinación territorial."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia de igualdad de género."
     ]
   ],
   "articule": [
@@ -21895,6 +21949,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-11",
       "Artículo 11. Utilización de medios electrónicos por órg"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-53",
+      "Artículo 53. Utilización de medios electrónicos por órg"
     ]
   ],
   "artistas": [
@@ -37049,6 +37109,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción y fomento de la calidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "archiveros": [
@@ -39773,6 +39839,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-129",
       "Artículo 129. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-51",
+      "Artículo 51. Inclusión social."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "armonizadas": [
@@ -41163,6 +41247,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan de Seguridad Personal."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "armonizada": [
@@ -44303,6 +44393,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-20",
       "Artículo 20. Armamento."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-8",
+      "Artículo 8. Armamento."
     ]
   ],
   "aritmetico": [
@@ -45279,6 +45375,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-50",
       "Artículo 50. Respuesta a la diversidad."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-43",
+      "Artículo 43. Administración electrónica de Castilla y L"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-52",
+      "Artículo 52. Archivo electrónico."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-33",
+      "Artículo 33. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "arquitectura": [
@@ -51947,6 +52067,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-16",
       "Artículo 16. Designación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-21",
+      "Artículo 21. Entrega y depósito."
     ]
   ],
   "arrendamientos": [
@@ -53157,6 +53283,24 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-56",
       "Artículo 56. Adquisiciones a título gratuito."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-29",
+      "Artículo 29. Información para el arrendamiento."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligatoriedad del depósito."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-38",
+      "Artículo 38. Realización del depósito."
     ]
   ],
   "arrendados": [
@@ -58313,6 +58457,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "arquitectonicamente": [
@@ -58809,6 +58959,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-25",
+      "Artículo 25. Supuestos de aplicación."
     ]
   ],
   "arancelarios": [
@@ -60312,6 +60468,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
@@ -63251,6 +63419,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto de las ayudas y subvenciones."
     ]
   ],
   "artesanas": [
@@ -65365,6 +65539,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "aragones": [
@@ -71951,6 +72131,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-2",
       "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arrastren": [
@@ -75051,6 +75237,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-77",
       "Artículo 77. Participaciones obligatorias."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "arrendataria": [
@@ -76207,6 +76399,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title12",
       "art-234",
       "Artículo 234. T-9. Servicios diversos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "arrastre": [
@@ -76605,6 +76803,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-37",
       "Artículo 37. Protección de ríos y arroyos (B)."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "arboladas": [
@@ -78425,6 +78629,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-41",
       "Artículo 41. Transmisión y división de la finca."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-64-bis",
+      "Artículo 64 bis. Procedimientos de selección de adquire"
     ]
   ],
   "artificiosos": [
@@ -82907,6 +83117,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-49",
       "Artículo 49. Modelos de memorandos de entendimiento."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title3",
+      "art-18",
+      "Artículo 18. Consulta preceptiva."
     ]
   ],
   "arquitectonica": [
@@ -83503,6 +83719,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title7",
       "art-73",
       "Artículo 73. Actividades de deportes de invierno (B)."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-16",
+      "Artículo 16. Requisitos de la edificación."
     ]
   ],
   "armonica": [
@@ -88753,6 +88975,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-135",
       "Artículo 135. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "arrendando": [
@@ -91423,6 +91651,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-12",
       "Artículo 12. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de incompatibilidades."
     ]
   ],
   "archivistas": [
@@ -91609,6 +91843,18 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-31",
+      "Artículo 31. Zonas de acondicionamiento marino."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "armados": [
@@ -92235,6 +92481,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-4",
       "Artículo 4. Requisitos para su concesión."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación y naturaleza jurídica de los C"
     ]
   ],
   "armazon": [
@@ -93287,6 +93539,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title6",
       "art-38",
       "Artículo 38. Arrecifes artificiales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "arrumaje": [
@@ -93669,6 +93927,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "arrancado": [
@@ -94997,6 +95261,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-6",
       "Artículo 6. Actividad comercial minorista."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
     ]
   ],
   "arreglistas": [
@@ -95513,6 +95783,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title4",
       "art-29",
       "Artículo 29. Apuestas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "archipielagico": [
@@ -96553,6 +96829,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "articulo102": [
@@ -102527,6 +102809,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-1",
       "Artículo 1. Objeto del seguro."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "arrastran": [
@@ -104957,6 +105245,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-7",
       "Artículo 7. Protección de la familia."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "arpa": [
@@ -105155,6 +105449,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title2",
       "art-10",
       "Artículo 10. Modificaciones sobre prohibiciones y limit"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-72",
+      "Artículo 72. Prohibiciones y limitaciones en las vivien"
     ]
   ],
   "arrojadizos": [
@@ -110611,6 +110911,12 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "artificializacion": [
@@ -111109,6 +111415,30 @@ window.BOE_SEARCH_SHARDS["ar"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "arrrendatarios": [
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ]
+  ],
+  "articulo17": [
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
+    ]
+  ],
+  "articulo18": [
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ]
 };

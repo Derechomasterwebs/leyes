@@ -18845,6 +18845,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-124",
+      "Artículo 124. Disposiciones generales."
     ]
   ],
   "tiendan": [
@@ -19627,6 +19645,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-13",
       "Artículo 13. Mejora de la regulación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones de los Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-3",
+      "Artículo 3. Actuaciones preliminares."
     ]
   ],
   "ticu": [
@@ -22071,6 +22101,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title2",
       "art-12",
       "Artículo 12. Inventario de productos alimentarios tradi"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "tic": [
@@ -24133,6 +24175,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-5",
       "Artículo 5. Tasas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "tierras": [
@@ -26765,6 +26813,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-7",
       "Artículo 7. Bandera, escudo, fiesta e himno."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "timbrar": [
@@ -28969,6 +29023,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-38",
       "Artículo 38. Otras prohibiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto, modalidades y régimen jurídico."
     ]
   ],
   "tipologicas": [
@@ -29145,6 +29205,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "tipifican": [
@@ -29825,6 +29891,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-153",
       "Artículo 153. Infracciones y sanciones en materia verti"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-60",
+      "Artículo 60. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-30",
+      "Artículo 30. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-31",
+      "Artículo 31. Infracciones muy graves."
     ]
   ],
   "titularidades": [
@@ -31555,6 +31639,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-49",
       "Artículo 49. Señalización de batidas, líneas de tiro y "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-8",
+      "Artículo 8. Armamento."
     ]
   ],
   "titeres": [
@@ -33787,6 +33877,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-157",
       "Artículo 157. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-29",
+      "Artículo 29. Infracciones leves."
     ]
   ],
   "tirfaa": [
@@ -33995,6 +34091,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "tias": [

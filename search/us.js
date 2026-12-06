@@ -5623,6 +5623,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-81",
+      "Artículo 81. Actuaciones protegidas."
     ]
   ],
   "usados": [
@@ -11651,6 +11657,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title3",
       "art-95",
       "Artículo 95. Fianza del usufructuario."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-23",
+      "Artículo 23. Requisitos."
     ]
   ],
   "usufructos": [
@@ -11931,6 +11943,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-26",
       "Artículo 26. Universidad."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-18",
+      "Artículo 18. Reducción de las tasas y los plazos."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-22",
+      "Artículo 22. Tratamiento de datos de carácter personal "
     ]
   ],
   "usado": [
@@ -13201,6 +13231,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la participación."
     ]
   ],
   "usa": [
@@ -13553,6 +13589,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title5",
       "art-24",
       "Artículo 24. Preferencia del uso de los medios electrón"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title1",
+      "art-4",
+      "Artículo 4. Consulta y carácter del dictamen."
     ]
   ],
   "usurarios": [
@@ -13979,6 +14021,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-22",
       "Artículo 22. Toponimia."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
     ]
   ],
   "usb": [

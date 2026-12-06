@@ -16249,6 +16249,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-48",
+      "Artículo 48. Personalidad jurídica y potestades."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-38",
+      "Artículo 38. Supuestos de aplicación."
     ]
   ],
   "aprecie": [
@@ -41129,6 +41147,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-45",
       "Artículo 45. De la producción forestal."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-3",
+      "Artículo 3. Prohibiciones de uso y acceso."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos de restauración."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-23",
+      "Artículo 23. Garantías."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
     ]
   ],
   "apreciara": [
@@ -60385,6 +60427,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-59",
       "Artículo 59. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-121",
+      "Artículo 121. Régimen de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "aplicarse": [
@@ -62015,6 +62069,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5. Los ejes básicos del sistema educativo."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-36",
+      "Artículo 36. Concurrencia de infracciones."
     ]
   ],
   "aprobatorio": [
@@ -64829,6 +64889,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-29",
       "Artículo 29. Contrato programa."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-17",
+      "Artículo 17. Control de eficacia y eficiencia."
     ]
   ],
   "aportadas": [
@@ -66549,6 +66615,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-52",
       "Artículo 52. Conflicto de intereses con la cooperativa."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "aplicandolos": [
@@ -82649,6 +82721,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-153",
       "Artículo 153. Infracciones y sanciones en materia verti"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-35",
+      "Artículo 35. Extracción de flora y fauna sin finalidade"
     ]
   ],
   "aparicion": [
@@ -85899,6 +85977,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-37",
       "Artículo 37. Categorías."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "apartamento": [
@@ -91981,6 +92065,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-19",
+      "Artículo 19. Cese."
     ]
   ],
   "aparentemente": [
@@ -95091,6 +95181,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-79",
       "Artículo 79. Registro Electrónico de Apoderamientos."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-48",
+      "Artículo 48. Personalidad jurídica y potestades."
     ]
   ],
   "apelacion": [
@@ -100797,6 +100893,24 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title9",
       "art-98",
       "Artículo 98. Fomento del voluntariado social."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title5",
+      "art-25",
+      "Artículo 25. Fomento del asociacionismo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-30",
+      "Artículo 30. Perspectiva de género en los ámbitos labor"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "aportarlo": [
@@ -102557,6 +102671,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-72",
       "Artículo 72. Órganos competentes para la imposición de "
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "aproxime": [
@@ -104501,6 +104621,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Catálogo Canario de Especi"
     ]
   ],
   "aplazarse": [
@@ -110691,6 +110817,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title5",
       "art-64",
       "Artículo 64. Recogida e introducción de huevos de espec"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ],
   "apelante": [
@@ -114263,6 +114401,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-87",
       "Artículo 87. Red de corredores verdes (B)."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
     ]
   ],
   "aprehendidas": [
@@ -115351,6 +115495,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title6",
       "art-132",
       "Artículo 132. Cooperación con el Ministerio competente "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "apego": [
@@ -117793,6 +117943,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-20",
       "Artículo 20. Información para la venta."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-27",
+      "Artículo 27. Información para la venta en primera trans"
     ]
   ],
   "apartaba": [
@@ -119033,6 +119189,72 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-24",
+      "Artículo 24. Autorización de las artes, los aparejos y "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-124",
+      "Artículo 124. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-144",
+      "Artículo 144. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-146",
+      "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-150",
+      "Artículo 150. Sanciones en materia de pesca profesional"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-151",
+      "Artículo 151. Sanciones en materia de pesca recreativa "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-153",
+      "Artículo 153. Sanciones en materia de ordenación del se"
     ]
   ],
   "aproximar": [
@@ -120937,6 +121159,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "apendices": [
@@ -122597,6 +122825,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-37",
       "Artículo 37. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "apeos": [
@@ -123081,6 +123315,30 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title7",
       "art-60",
       "Artículo 60. La ordenación del sistema agrario en la Mo"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "apartarlo": [
@@ -123199,6 +123457,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
     ]
   ],
   "apurada": [
@@ -123463,6 +123727,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "apogeo": [
@@ -123835,6 +124105,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "apostante": [
@@ -124389,6 +124671,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "aplaza": [
@@ -124987,6 +125275,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-72",
       "Artículo 72. Expansión territorial."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "apm": [
@@ -125069,6 +125363,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-40",
       "Artículo 40. Acceso y tránsito."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de las empresas de alquiler de "
     ]
   ],
   "apreciablemente": [
@@ -126255,6 +126555,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title2",
       "art-22",
       "Artículo 22. Retirada de los vehículos."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividades de las empresas de alquiler de "
     ]
   ],
   "aparecida": [
@@ -126753,6 +127059,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-27",
       "Artículo 27. Ejercicio de la pesca marítima recreativa."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "apoyarla": [
@@ -127989,6 +128301,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title3",
       "art-30",
       "Artículo 30. Resolución o disposición adoptada, notific"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title1",
+      "art-4",
+      "Artículo 4. Consulta y carácter del dictamen."
     ]
   ],
   "aprobaren": [
@@ -129035,6 +129353,12 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-21",
       "Artículo 21. Pérdida del derecho al cobro y reintegro d"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "apoyandolos": [
@@ -130881,6 +131205,18 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title1",
       "art-19",
       "Artículo 19. Modificaciones al régimen de suelos rústic"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "apercibiran": [
@@ -130959,6 +131295,14 @@ window.BOE_SEARCH_SHARDS["ap"] = {
       "title4",
       "art-14",
       "Artículo 14. Educación infantil, primaria y secundaria "
+    ]
+  ],
+  "aprenderla": [
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ]
 };

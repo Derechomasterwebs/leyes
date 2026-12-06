@@ -2869,6 +2869,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-99",
       "Artículo 99. Evaluación del desempeño y criterios para "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "millas": [
@@ -34425,6 +34431,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-36",
       "Artículo 36. Incentivos al empleo femenino."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-3",
+      "Artículo 3. Reducción por discapacidad."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "minorias": [
@@ -35117,6 +35141,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-19",
       "Artículo 19. Colectivos específicos."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-51",
+      "Artículo 51. Inclusión social."
     ]
   ],
   "microfilmes": [
@@ -35919,6 +35949,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title13",
       "art-91",
       "Artículo 91. Ámbito de aplicación y concepto de oro de "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "minorado": [
@@ -38461,6 +38497,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
     ]
   ],
   "mia": [
@@ -38553,6 +38595,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Difusión de la cultura y la lengua valencia"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "mic": [
@@ -38705,6 +38753,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-52",
       "Artículo 52. Informes."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "misiones": [
@@ -47199,6 +47253,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-14",
       "Artículo 14. Organización."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-15",
+      "Artículo 15. Composición, estructura y funcionamiento d"
     ]
   ],
   "minorando": [
@@ -47795,6 +47855,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-27",
       "Artículo 27. Prohibición de remuneraciones o pensiones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "minoren": [
@@ -48287,6 +48353,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-69",
       "Artículo 69. Limitaciones generales."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-10",
+      "Artículo 10. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-15",
+      "Artículo 15. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-41",
+      "Artículo 41. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-44",
+      "Artículo 44. Supuesto de aplicación."
     ]
   ],
   "microbuses": [
@@ -52089,6 +52179,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Objetivos."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "minuto": [
@@ -52855,6 +52951,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title8",
       "art-92",
       "Artículo 92. Peligro de movimientos de ladera y desliza"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-41",
+      "Artículo 41. Organización de espacios, horarios y creac"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas de protección ambiental."
     ]
   ],
   "minimizados": [
@@ -53187,6 +53295,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "microfragmentos": [
@@ -55451,6 +55571,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-72",
       "Artículo 72. Interculturalidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-55",
+      "Artículo 55. Mujeres e interculturalidad."
     ]
   ],
   "mitos": [
@@ -57139,6 +57265,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title7",
       "art-79",
       "Artículo 79. Personal del CICYTEX."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-36",
+      "Artículo 36. Política y estrategia."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "microeconomicos": [
@@ -61567,6 +61705,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "mirame": [
@@ -66813,6 +66957,28 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Constituyen la Red de la Dirección de Salud"
+    ]
+  ],
+  "mimetizacion": [
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas de protección ambiental."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-15",
+      "Artículo 15. Infracciones graves."
+    ]
+  ],
+  "minusvalida": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ]
 };

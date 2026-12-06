@@ -1752,5 +1752,13 @@ window.BOE_SEARCH_SHARDS["iv"] = {
       "art-10",
       "Artículo 10."
     ]
+  ],
+  "ivima": [
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ]
   ]
 };

@@ -2517,6 +2517,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title2",
       "art-7",
       "Artículo 7. Tipo impositivo y cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "kioto": [
@@ -4033,6 +4045,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title5",
       "art-33",
       "Artículo 33. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "kioscos": [

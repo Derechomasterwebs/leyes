@@ -38495,6 +38495,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-10",
       "Artículo 10. El precio de los productos y servicios."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitación de venta de bebidas alcohólicas"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-34",
+      "Artículo 34. Venta de saldos."
     ]
   ],
   "veintisiete": [
@@ -39373,6 +39385,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "veintiseis": [
@@ -42111,6 +42129,78 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-35",
       "Artículo 35. Firmas de apoyo."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de la veguería."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-4",
+      "Artículo 4. Creación, modificación y supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-5",
+      "Artículo 5. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización territorial de la Generalidad."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza del Consejo de Gobiernos Locales"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades del Consejo de Gobiernos Locale"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de representación y proposición."
     ]
   ],
   "vehicular": [
@@ -42359,6 +42449,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-56",
       "Artículo 56. Materias y ámbitos."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "veraz": [
@@ -46011,6 +46113,198 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-48",
       "Artículo 48. Competencias."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de la veguería."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización de los servicios de la General"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-11",
+      "Artículo 11. Consejo de veguería."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-12",
+      "Artículo 12. Carta veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-13",
+      "Artículo 13. Organización básica."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-14",
+      "Artículo 14. Organización complementaria."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-15",
+      "Artículo 15. Pleno."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-16",
+      "Artículo 16. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-17",
+      "Artículo 17. Gobierno."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-18",
+      "Artículo 18. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-19",
+      "Artículo 19. Comisiones de estudio, de informe y de con"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión especial de cuentas."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisión de coordinación territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de la potestad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-27",
+      "Artículo 27. Grupos políticos."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-28",
+      "Artículo 28. Personal."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-29",
+      "Artículo 29. Personal directivo."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-30",
+      "Artículo 30. Personal eventual."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title5",
+      "art-31",
+      "Artículo 31. Subrogación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title5",
+      "art-32",
+      "Artículo 32. Integración de personal."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title2",
+      "art-8",
+      "Artículo 8. Cooperación y asistencia locales en materia"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros natos."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de miembro del Cons"
     ]
   ],
   "vegetal": [
@@ -49857,6 +50151,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-54",
       "Artículo 54. Relación con el Espacio Europeo de Investi"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-12",
+      "Artículo 12. Concepto de entidad que gestiona un patrim"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "vencimientos": [
@@ -53257,6 +53563,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de responsabilidad industrial."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "ventajosa": [
@@ -57389,6 +57707,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-9",
       "Artículo 9. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos individuales."
     ]
   ],
   "vencida": [
@@ -60413,6 +60737,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-15",
       "Artículo 15. Elección."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
     ]
   ],
   "verificarse": [
@@ -61725,6 +62055,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-38",
       "Artículo 38. Contratación pública."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-13",
+      "Artículo 13. Contratación pública."
     ]
   ],
   "verbal": [
@@ -66155,6 +66491,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-56",
       "Artículo 56. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "venda": [
@@ -66505,6 +66847,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-18",
       "Artículo 18. Derechos reconocidos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos."
     ]
   ],
   "vendidos": [
@@ -69801,6 +70149,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title7",
       "art-78",
       "Artículo 78. Actividades de ocio y multiaventura (B)."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "versan": [
@@ -70405,6 +70759,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-47",
       "Artículo 47. Derechos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos individuales."
     ]
   ],
   "verificarlos": [
@@ -70583,6 +70943,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title8",
       "art-90",
       "Artículo 90. Directrices en materia de prevención de ri"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "vecinas": [
@@ -70945,6 +71311,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-14",
       "Artículo 14. Directrices para la corrección del déficit"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vertederos": [
@@ -75669,6 +76041,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen administrativo."
     ]
   ],
   "veintiun": [
@@ -76379,6 +76757,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-21",
       "Articulo 21. Comité de Actividad Física y Deporte en Ed"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción por parentesco."
     ]
   ],
   "venza": [
@@ -79733,6 +80117,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-45",
       "Artículo 45. Fomento del asociacionismo juvenil."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "velando": [
@@ -80919,6 +81309,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-106-ter",
       "Artículo 106 ter. Infracciones graves en materia alimen"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Catálogo Canario de Especi"
     ]
   ],
   "verificando": [
@@ -81281,6 +81677,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title5",
       "art-62",
       "Artículo 62. Facultades del departamento competente en "
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad."
     ]
   ],
   "veraces": [
@@ -82083,6 +82491,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-42",
       "Artículo 42. Derecho de adquisición preferente."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "venderse": [
@@ -83667,6 +84081,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "vestirse": [
@@ -84897,6 +85317,36 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-25",
+      "Artículo 25. Fondos mínimos y vedas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-94",
+      "Artículo 94. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones muy graves."
     ]
   ],
   "vendido": [
@@ -85397,6 +85847,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-123",
       "Artículo 123. Reversión de los bienes donados."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "veleros": [
@@ -86045,6 +86501,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title4",
       "art-57",
       "Artículo 57. Tipos de instalaciones juveniles."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
     ]
   ],
   "verazmente": [
@@ -87521,6 +87983,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-7",
       "Artículo 7. Validez de los medios telemáticos, ventanil"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de ventanilla única."
     ]
   ],
   "verticalmente": [
@@ -87721,6 +88189,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-4",
       "Artículo 4. Modificaciones sobre conceptos y clases."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-45",
+      "Artículo 45. Clases de viviendas de protección pública."
     ]
   ],
   "ventanas": [
@@ -89563,6 +90037,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-32",
       "Artículo 32. Actividades en materia de residuos e insta"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "veterinaria": [
@@ -92811,6 +93291,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-8",
       "Artículo 8. Modificaciones sobre requisitos de los dest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-64-bis",
+      "Artículo 64 bis. Procedimientos de selección de adquire"
     ]
   ],
   "venteada": [
@@ -93085,6 +93571,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones de los operadores agroalimenta"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-22",
+      "Artículo 22. Régimen del personal directivo profesional"
     ]
   ],
   "vetos": [
@@ -94255,6 +94747,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title3",
       "art-141",
       "Artículo 141. Garantías especiales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "vertidas": [
@@ -94835,6 +95333,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la falta de actividad de marisq"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-25",
+      "Artículo 25. Fondos mínimos y vedas."
     ]
   ],
   "vestigios": [
@@ -95399,6 +95909,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-6",
       "Artículo 6. Impuesto sobre la contaminación atmosférica"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-37",
+      "Artículo 37. Aprobación de la iniciativa."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación y admisión de la propuesta de"
     ]
   ],
   "venciendo": [
@@ -99017,6 +99539,12 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "veterinarias": [
@@ -100651,6 +101179,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title6",
       "art-98",
       "Artículo 98. Acciones frente a la publicidad ilícita."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title5",
+      "art-74",
+      "Artículo 74. Acción de cesación y rectificación de la p"
     ]
   ],
   "vertebrar": [
@@ -101775,6 +102315,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title11",
       "art-96",
       "Artículo 96."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "veinteavos": [
@@ -103429,6 +103981,18 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "venturimetricos": [
@@ -105219,6 +105783,24 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title10",
       "art-57",
       "Artículo 57. Infracciones menos graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "vecindarios": [
@@ -106511,6 +107093,166 @@ window.BOE_SEARCH_SHARDS["ve"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "vegueriales": [
+    [
+      "BOE-A-2010-14561",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza de la veguería."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión especial de cuentas."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ]
+  ],
+  "veguerial": [
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-3",
+      "Artículo 3. Organización veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-7",
+      "Artículo 7. Organización territorial de la Generalidad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-8",
+      "Artículo 8. Organización de los servicios de la General"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-12",
+      "Artículo 12. Carta veguerial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-13",
+      "Artículo 13. Organización básica."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-15",
+      "Artículo 15. Pleno."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-19",
+      "Artículo 19. Comisiones de estudio, de informe y de con"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-20",
+      "Artículo 20. Comisión especial de cuentas."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-21",
+      "Artículo 21. Comisión de coordinación territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-24",
+      "Artículo 24. Ejercicio de la potestad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ]
+  ],
+  "veciana": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "veguera": [
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-11",
+      "Artículo 11. Consejo de veguería."
+    ]
+  ],
+  "veguer": [
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-11",
+      "Artículo 11. Consejo de veguería."
     ]
   ]
 };

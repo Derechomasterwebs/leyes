@@ -7759,6 +7759,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-10",
       "Artículo 10. Retribuciones del personal de los cuerpos "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "brazoladas": [

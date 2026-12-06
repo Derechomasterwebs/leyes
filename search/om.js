@@ -3881,6 +3881,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title5",
       "art-38",
       "Artículo 38. De los planes anuales de aprovechamientos "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-75",
+      "Artículo 75. Derecho de retracto."
     ]
   ],
   "omitida": [

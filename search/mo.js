@@ -52887,6 +52887,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "mobiliarios": [
@@ -57379,6 +57385,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-49",
       "Artículo 49. Prevención de la discriminación por razón "
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-29",
+      "Artículo 29. Facultades de inspección."
     ]
   ],
   "montadas": [
@@ -79495,6 +79507,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-26",
       "Artículo 26. Zonas de Seguridad."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "molestias": [
@@ -82049,6 +82067,18 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación del Plan director urbanístic"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
     ]
   ],
   "modal": [
@@ -83877,6 +83907,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-66",
       "Artículo 66. Facultades de la Consejería de Economía y "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "modulaciones": [
@@ -85389,6 +85425,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la Ley."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "modifico": [
@@ -86257,6 +86299,36 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "molido": [
@@ -88285,6 +88357,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-83-bis",
       "Artículo 83 bis. Establecimientos singulares."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "modificarlas": [
@@ -90195,6 +90273,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-24",
       "Artículo 24. Actualización de la Cartera de Prestacione"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "mostoles": [
@@ -92279,6 +92363,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de superficie útil para la exposi"
     ]
   ],
   "motorizado": [
@@ -93402,6 +93492,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -94837,6 +94933,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "molinos": [
@@ -99601,6 +99703,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title3",
       "art-17",
       "Artículo 17. Definición de servicios de las bibliotecas"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
     ]
   ],
   "moderniza": [
@@ -100655,6 +100763,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "moralzarzal": [
@@ -100785,6 +100899,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "montejicar": [
@@ -100823,6 +100943,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "mogoda": [
@@ -101785,6 +101911,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title4",
       "art-59",
       "Artículo 59. Acciones cinegéticas que requieren comunic"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "monteria": [
@@ -102899,6 +103031,12 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "monopatental": [
@@ -103059,6 +103197,30 @@ window.BOE_SEARCH_SHARDS["mo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ]
+  ],
+  "moian": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "montsi": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
+    ]
+  ],
+  "monetarizados": [
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ]
 };

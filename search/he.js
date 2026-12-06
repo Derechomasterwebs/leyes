@@ -14795,6 +14795,30 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificaciones relativas al Impuesto sobre "
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-22",
+      "Artículo 22. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58-bis",
+      "Artículo 58 bis. Bonificación de la cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-70",
+      "Artículo 70. Autoliquidaciones parciales a cuenta."
     ]
   ],
   "hereditario": [
@@ -17669,6 +17693,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "helipuerto": [
@@ -20539,6 +20569,12 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title8",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "herbacea": [
@@ -24669,6 +24705,42 @@ window.BOE_SEARCH_SHARDS["he"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "herbazales": [
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y tipos de zonas de protección p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-32",
+      "Artículo 32. Zonas de herbazales de fanerógamas marinas"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ]
+  ],
+  "heredarla": [
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-53",
+      "Artículo 53. Transmisión."
+    ]
+  ],
+  "hermosa": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ]
 };

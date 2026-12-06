@@ -25223,6 +25223,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-74",
       "Artículo 74. Imagen de las mujeres y hombres."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
     ]
   ],
   "atmosferico": [
@@ -25679,6 +25685,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-66",
       "Artículo 66. Potestades y competencias de las Áreas met"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
     ]
   ],
   "atmosfera": [
@@ -28189,6 +28201,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-38",
       "Artículo 38. Principios generales."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-66",
+      "Artículo 66. Incumplimiento de la obligación de present"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "atribuibles": [
@@ -32373,6 +32397,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title6",
       "art-28",
       "Artículo 28. Régimen de otorgamiento."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-91",
+      "Artículo 91. Otras instalaciones vinculadas a los proce"
     ]
   ],
   "atribuyendola": [
@@ -42659,6 +42695,18 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros y buques de pas"
     ]
   ],
   "atarjeas": [
@@ -44597,6 +44645,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title2",
       "art-34",
       "Artículo 34. Acontecimientos con relevancia turística."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "atraer": [
@@ -49765,6 +49819,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title4",
       "art-180",
       "Artículo 180. Destino de los cadáveres."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de los puertos de desembarco."
     ]
   ],
   "atracando": [
@@ -51389,6 +51449,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-14",
       "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-12",
+      "Artículo 12. Funciones de los Cuerpos de Policía Local."
     ]
   ],
   "atenuara": [
@@ -52295,6 +52361,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title5",
       "art-44",
       "Artículo 44. Responsabilidad de las personas intervinie"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-25",
+      "Artículo 25. Comisión de Coordinación de las Policías L"
     ]
   ],
   "atenido": [
@@ -53163,6 +53235,12 @@ window.BOE_SEARCH_SHARDS["at"] = {
       "title3",
       "art-28",
       "Artículo 28. Atribuciones."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
     ]
   ],
   "atacable": [

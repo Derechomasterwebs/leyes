@@ -4745,6 +4745,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-88",
       "Artículo 88. Concepto y requisitos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-104",
+      "Artículo 104. Formación para el ejercicio de actividade"
     ]
   ],
   "navegaciones": [
@@ -9283,6 +9289,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-11",
       "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
     ]
   ],
   "naviero": [
@@ -11463,6 +11481,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-101",
+      "Artículo 101. Profesionales del sector náutico-pesquero"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-113",
+      "Artículo 113. Academias náuticas y centros de enseñanza"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-143",
+      "Artículo 143. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-145",
+      "Artículo 145. Infracciones muy graves."
     ]
   ],
   "naval": [
@@ -14115,6 +14157,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-73",
       "Artículo 73. Abandono de barcos, vehículos y otros ense"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-69",
+      "Artículo 69. Condiciones para la construcción, moderniz"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-72",
+      "Artículo 72. Autorización de las obras de construcción,"
     ]
   ],
   "nacimiento": [
@@ -20423,6 +20477,42 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-16",
       "Artículo 16. La Junta Técnico-Asistencial."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-5",
+      "Artículo 5. Composición."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros natos."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-10",
+      "Artículo 10. Provisión de vacantes."
     ]
   ],
   "nauticos": [
@@ -20923,6 +21013,60 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-106",
+      "Artículo 106. Formación para el ejercicio de actividade"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-111",
+      "Artículo 111. Centros de actividades marítimas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-112",
+      "Artículo 112. Centros náuticos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-116",
+      "Artículo 116. Registro de centros de actividades maríti"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-144",
+      "Artículo 144. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-146",
+      "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-154",
+      "Artículo 154. Sanciones en materia de actividades marít"
     ]
   ],
   "naciones": [
@@ -23992,6 +24136,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
     ],
     [
       "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -30921,6 +31071,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "naeo": [
@@ -31565,6 +31727,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-7",
       "Artículo 7. La Academia Aragonesa de la Lengua."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
     ]
   ],
   "navegando": [
@@ -34005,6 +34173,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
     ]
   ],
   "nacra": [

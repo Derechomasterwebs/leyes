@@ -7005,6 +7005,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title8",
       "art-52",
       "Artículo 52. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-60",
+      "Artículo 60. Sujetos responsables."
     ]
   ],
   "jefa": [
@@ -7289,6 +7295,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-115",
       "Artículo 115. Órganos competentes."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-11",
+      "Artículo 11. Consejo de veguería."
     ]
   ],
   "jergas": [
@@ -7455,6 +7467,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-8",
       "Artículo 8. Bomberos voluntarios."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-3",
+      "Artículo 3. Denominación y naturaleza jurídica de los C"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-30",
+      "Artículo 30. Escalas y categorías."
     ]
   ],
   "jeep": [

@@ -8801,6 +8801,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-54",
       "Artículo 54. Voluntades anticipadas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "donaciones": [
@@ -15855,6 +15861,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-5",
       "Artículo 5. Requisitos mínimos de instalaciones."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-8",
+      "Artículo 8. Programas operativos departamentales."
     ]
   ],
   "doctorado": [
@@ -24533,6 +24545,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. De la publicación del BORM."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen de domingos y días festivos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "domingo": [
@@ -24871,6 +24895,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen de domingos y días festivos."
     ]
   ],
   "domiciliario": [
@@ -25521,6 +25551,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-41",
       "Artículo 41. Autoridad sanitaria."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "dotados": [
@@ -27825,6 +27861,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-19",
+      "Artículo 19. Marco de interoperabilidad del sector públ"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-21",
+      "Artículo 21. Catálogo de datos y documentos interoperab"
     ]
   ],
   "dotada": [
@@ -29383,6 +29431,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-41",
       "Artículo 41. Personas especialmente protegidas."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios básicos."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho de los pacientes al tratamiento de"
     ]
   ],
   "domestico": [
@@ -32891,6 +32957,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-79",
       "Artículo 79. Órganos de gobierno y administración de la"
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-10",
+      "Artículo 10. Reglamento."
     ]
   ],
   "documentar": [
@@ -35895,6 +35967,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-126",
       "Artículo 126. La atención educativa hospitalaria y domi"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "domiciliada": [
@@ -41557,6 +41647,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-38",
       "Artículo 38. Zonas de situación acústica especial."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-5",
+      "Artículo 5. Modificación de las tasas aplicables por la"
     ]
   ],
   "documentada": [
@@ -52125,6 +52227,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-16",
       "Artículo 16. Principios de actuación de los miembros de"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-50",
+      "Artículo 50. Requisitos generales para el ingreso."
     ]
   ],
   "domesticos": [
@@ -53155,6 +53263,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-13",
       "Artículo 13. Modificación de la Ley de Cantabria 5/2004"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "donatario": [
@@ -53895,6 +54009,78 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-40",
+      "Artículo 40. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-43",
+      "Artículo 43. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-45",
+      "Artículo 45. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-46",
+      "Artículo 46. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-48",
+      "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-49",
+      "Artículo 49. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51",
+      "Artículo 51. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-53",
+      "Artículo 53. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-ter",
+      "Artículo 56 ter. Requisitos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "donativo": [
@@ -54241,6 +54427,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "donataria": [
@@ -56319,6 +56511,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-41",
       "Artículo 41. Inspección."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-42",
+      "Artículo 42. Modalidades."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-47",
+      "Artículo 47. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "domina": [
@@ -58265,6 +58481,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-39",
       "Artículo 39. Excepciones."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-40",
+      "Artículo 40. Derecho y deber de la corresponsabilidad d"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-44",
+      "Artículo 44. Conciliación en el empleo público."
     ]
   ],
   "donantes": [
@@ -59799,6 +60039,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-106",
       "Artículo 106. Fiscalización de cuentas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos metropolitanos de gobierno y admini"
     ]
   ],
   "dor": [
@@ -60849,6 +61095,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-48",
+      "Artículo 48. Viviendas colaborativas protegidas."
     ]
   ],
   "doctoradas": [
@@ -65207,6 +65459,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "dozava": [
@@ -66255,6 +66513,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-126",
       "Artículo 126. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "donada": [
@@ -66335,6 +66599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-49",
       "Artículo 49. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "dolores": [
@@ -68603,6 +68873,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-54",
+      "Artículo 54. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-69",
+      "Artículo 69. Plazo de resolución en los procedimientos "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "dona": [
@@ -69485,6 +69779,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "dotales": [
@@ -70461,6 +70761,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos y condiciones."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
     ]
   ],
   "documentalistas": [

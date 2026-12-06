@@ -16985,6 +16985,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-63",
       "Artículo 63. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto, modalidades y régimen jurídico."
     ]
   ],
   "ochenta": [
@@ -18759,6 +18765,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-6",
       "Artículo 6. Instituciones y administraciones públicas e"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "ocurra": [
@@ -22937,6 +22961,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
     ]
   ],
   "ocasiono": [
@@ -24823,6 +24853,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-79",
       "Artículo 79. Personal del CICYTEX."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-57",
+      "Artículo 57. Normativa aplicable y ámbito de aplicación"
     ]
   ],
   "oculten": [
@@ -27927,6 +27963,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de Castill"
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "occitano": [
@@ -28663,6 +28717,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-12",
       "Artículo 12. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ],
   "ocde": [
@@ -29533,6 +29599,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-42",
       "Artículo 42. Igualdad en el trabajo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ],
   "ocultos": [
@@ -31345,6 +31417,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-25",
       "Artículo 25. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 16/1995, de 4 de ma"
     ]
   ],
   "ocupare": [
@@ -33343,6 +33421,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-96",
       "Artículo 96. Participación en los ingresos del municipi"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-59",
+      "Artículo 59. Medidas de promoción y fomento."
     ]
   ],
   "ocasionada": [
@@ -34493,6 +34577,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-91",
       "Artículo 91. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "ocultado": [
@@ -35715,6 +35805,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-9",
       "Artículo 9. Requisitos para ejercer la actividad."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "ocupaba": [
@@ -35939,6 +36035,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-134",
       "Artículo 134. Reconocimiento a la labor policial por da"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-46",
+      "Artículo 46. Causa para pasar a segunda actividad por r"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-47",
+      "Artículo 47. Prestación del servicio en segunda activid"
     ]
   ],
   "ocurrido": [
@@ -38149,6 +38257,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title8",
       "art-57",
       "Artículo 57. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-47",
+      "Artículo 47. Prestación del servicio en segunda activid"
     ]
   ],
   "ocvv": [
@@ -39413,6 +39527,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-24",
       "Artículo 24. Socio de trabajo."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "ocana": [
@@ -39717,6 +39837,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-83",
       "Artículo 83. Centros de transporte (B)."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "ocupo": [

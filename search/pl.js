@@ -20729,6 +20729,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetividad, imparcialidad y sigilo."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-14",
+      "Artículo 14. Causas de abstención y recusación."
     ]
   ],
   "planteara": [
@@ -24381,6 +24387,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-29",
       "Artículo 29. Composición y competencias."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title5",
+      "art-25",
+      "Artículo 25. Documentación que ha de acompañar a la con"
     ]
   ],
   "pluralidad": [
@@ -27439,6 +27457,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-24",
       "Artículo 24. Derechos de las mujeres que viven en el me"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-12",
+      "Artículo 12. Derecho a la propuesta de iniciativa regla"
     ]
   ],
   "plenaria": [
@@ -28901,6 +28925,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-40",
       "Artículo 40. Naturaleza."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-7",
+      "Artículo 7. Composición."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title4",
+      "art-20",
+      "Artículo 20. Facultades de organización."
     ]
   ],
   "pluralismo": [
@@ -29785,6 +29821,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-28",
       "Artículo 28. Acceso social."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-4",
+      "Artículo 4. Garantía de los principios rectores del mod"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspección educativa."
     ]
   ],
   "plen": [
@@ -47249,6 +47303,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-66",
       "Artículo 66. Procedimiento de modificación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
     ]
   ],
   "plural": [
@@ -50075,6 +50135,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-68",
       "Artículo 68. Formalización de los conciertos."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-18",
+      "Artículo 18. Proceso participativo."
     ]
   ],
   "planificadas": [
@@ -50635,6 +50701,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-25",
       "Artículo 25. Vigencia, modificación, revisión y evaluac"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de las diferentes escalas y cate"
     ]
   ],
   "pluviales": [
@@ -51363,6 +51435,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title8",
       "art-46",
       "Artículo 46. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "planificaciones": [
@@ -57695,6 +57773,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-3",
       "Artículo 3. Sede."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "plumas": [
@@ -58919,6 +59003,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "pluridisciplinares": [
@@ -59419,6 +59509,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "pluviometrica": [
@@ -60991,6 +61087,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Contenido del Plan de Carreteras."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-6",
+      "Artículo 6. Nueva redacción del apartado 4 del artículo"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-57",
+      "Artículo 57. Vivienda, urbanismo y planeamiento."
     ]
   ],
   "plantearen": [
@@ -62161,6 +62269,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-85",
       "Artículo 85. Tramitación de los planes de ordenación ur"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de ordenación urbanística metropolita"
     ]
   ],
   "plurifamiliar": [
@@ -62319,6 +62433,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-52",
       "Artículo 52. El servicio público televisivo de ámbito l"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenación urbanística integrada del terri"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias de la Comisión de Urbanismo d"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencias del Área Metropolitana de Bar"
     ]
   ],
   "plantan": [
@@ -63151,6 +63289,14 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-71",
       "Artículo 71. Comisión o comité de recursos."
+    ]
+  ],
+  "planicia": [
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesos a la finca Planícia."
     ]
   ]
 };

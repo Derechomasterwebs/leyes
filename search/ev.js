@@ -12895,6 +12895,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-10",
       "Artículo 10. Análisis del proceso evaluativo y aseguram"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-21",
+      "Artículo 21. Foros de consulta."
     ]
   ],
   "eventual": [
@@ -18507,6 +18513,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-33",
       "Artículo 33. Salud laboral."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia de igualdad de género."
     ]
   ],
   "evita": [
@@ -19197,6 +19209,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Directrices Sectoriales de Equipamiento Co"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-49",
+      "Artículo 49. Selección."
     ]
   ],
   "evaluarse": [
@@ -19553,6 +19571,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-74",
       "Artículo 74. Actividades acuáticas (B)."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
     ]
   ],
   "evacuar": [
@@ -21551,6 +21575,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "evacuados": [
@@ -25621,6 +25651,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-53",
       "Artículo 53. UGP Las Loras (O)."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "evaluarle": [
@@ -31207,6 +31243,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-12",
       "Artículo 12. Propuestas normativas y otras actuaciones."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-59",
+      "Artículo 59. Garantías y transparencia."
     ]
   ],
   "evaluadoras": [
@@ -32181,6 +32229,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-3",
       "Artículo 3. Principio in dubio pro apertura o favor lib"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ],
   "eventualidad": [
@@ -32393,6 +32447,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "evacuarse": [
@@ -32637,6 +32697,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-30",
       "Artículo 30. Promoción de proyectos de investigación e "
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-23",
+      "Artículo 23. Jurados ciudadanos."
     ]
   ],
   "evitarlos": [

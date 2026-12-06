@@ -5943,6 +5943,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-14",
       "Artículo 14. Comité Ético de Investigación de Extremadu"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
     ]
   ],
   "etnologico": [
@@ -11999,6 +12005,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title3",
       "art-22",
       "Artículo 22. La Administración pública consumidora."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "etnica": [
@@ -12719,6 +12731,12 @@ window.BOE_SEARCH_SHARDS["et"] = {
       "title2",
       "art-6",
       "Artículo 6. Zonificación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de las Tasas aplicables por la"
     ]
   ],
   "etanol": [

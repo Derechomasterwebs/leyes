@@ -26817,6 +26817,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-3",
       "Artículo 3. Promoción de las políticas de juventud."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes específicos de gestión para la cons"
     ]
   ],
   "mencion": [
@@ -45739,6 +45745,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title6",
       "art-58",
       "Artículo 58. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "mediacion": [
@@ -53501,6 +53513,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-22",
       "Artículo 22. Revisión de la situación de dependencia."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "medie": [
@@ -57147,6 +57165,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title7",
       "art-27",
       "Artículo 27. Naturaleza de las prestaciones."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-11",
+      "Artículo 11. Audiencia."
     ]
   ],
   "meras": [
@@ -63263,6 +63287,30 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title8",
       "art-123",
       "Artículo 123. Sistema de recursos administrativos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias metropolitanas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos del Plan director urbanístico me"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-40",
+      "Artículo 40. Recursos del Área Metropolitana de Barcelo"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
     ]
   ],
   "medicina": [
@@ -67099,6 +67147,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-26",
       "Artículo 26. Base imponible."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "metodologias": [
@@ -77545,6 +77599,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-29",
       "Artículo 29. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "mencionar": [
@@ -87675,6 +87735,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-39",
       "Artículo 39. Prohibiciones en beneficio de la caza."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-22",
+      "Artículo 22. Garantía de los derechos de los pacientes."
     ]
   ],
   "mensaje": [
@@ -88355,6 +88421,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-29",
       "Artículo 29. Información."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-29",
+      "Artículo 29. Constancia del doble precio."
     ]
   ],
   "mencione": [
@@ -93281,6 +93353,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "metropolitana": [
@@ -94141,6 +94219,48 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-37",
       "Artículo 37. Funcionarias y funcionarios con habilitaci"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-3",
+      "Artículo 3. Potestades y prerrogativas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos metropolitanos de gobierno y admini"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
     ]
   ],
   "menosprecien": [
@@ -98117,6 +98237,210 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-31",
       "Artículo 31. Comisión de Ordenación del Territorio y Ur"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos metropolitanos de gobierno y admini"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-9",
+      "Artículo 9. Comisiones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-15",
+      "Artículo 15. Planificación y programación de los servic"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-16",
+      "Artículo 16. Alcance de los servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-17",
+      "Artículo 17. Preceptos para la prestación y el establec"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenación urbanística integrada del terri"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos del Plan director urbanístico me"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-23",
+      "Artículo 23. Determinaciones del Plan director urbaníst"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación del Plan director urbanístic"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación y aprobación del Plan director"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-26",
+      "Artículo 26. Participación de los ayuntamientos en la f"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de ordenación urbanística metropolita"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias de la Comisión de Urbanismo d"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-32",
+      "Artículo 32. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-33",
+      "Artículo 33. Participación del Área Metropolitana de Ba"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-34",
+      "Artículo 34. Competencias del Área Metropolitana de Bar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-37",
+      "Artículo 37. Aplicación de la legislación urbanística y"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title5",
+      "art-38",
+      "Artículo 38. Participación de los municipios."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title5",
+      "art-39",
+      "Artículo 39. Otros órganos de participación."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-40",
+      "Artículo 40. Recursos del Área Metropolitana de Barcelo"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-41",
+      "Artículo 41. Recargo sobre el impuesto sobre bienes inm"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-42",
+      "Artículo 42. Aportaciones de los municipios."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title7",
+      "art-47",
+      "Artículo 47. Secretaría, intervención y tesorería."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title7",
+      "art-48",
+      "Artículo 48. Personal directivo."
     ]
   ],
   "metas": [
@@ -103659,6 +103983,18 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la política deportiv"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
     ]
   ],
   "metilico": [
@@ -106727,6 +107063,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title10",
       "art-107",
       "Artículo 107. Delegaciones y oficinas exteriores autonó"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ],
   "menoscabara": [
@@ -107605,6 +107947,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "metodologico": [
@@ -108657,6 +109005,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-6",
       "Artículo 6. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "medical": [
@@ -109169,6 +109523,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-20",
       "Artículo 20. Información para la venta."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-27",
+      "Artículo 27. Información para la venta en primera trans"
     ]
   ],
   "mejorarla": [
@@ -110091,6 +110451,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. El Catálogo de Carreteras de la Comunidad A"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-19",
+      "Artículo 19. Marco de interoperabilidad del sector públ"
     ]
   ],
   "mecu": [
@@ -110347,6 +110713,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenidos de la evaluación."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-61",
+      "Artículo 61. Contenido."
     ]
   ],
   "mermado": [
@@ -113833,6 +114205,120 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-35",
       "Artículo 35. Personal directivo."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-4",
+      "Artículo 4. Órganos metropolitanos de gobierno y admini"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-5",
+      "Artículo 5. Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-10",
+      "Artículo 10. Grupos metropolitanos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-12",
+      "Artículo 12. La Comisión Especial de Cuentas."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-15",
+      "Artículo 15. Planificación y programación de los servic"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-16",
+      "Artículo 16. Alcance de los servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-17",
+      "Artículo 17. Preceptos para la prestación y el establec"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-26",
+      "Artículo 26. Participación de los ayuntamientos en la f"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-29",
+      "Artículo 29. Comisión de Urbanismo del Área Metropolita"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title5",
+      "art-39",
+      "Artículo 39. Otros órganos de participación."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-43",
+      "Artículo 43. Potestades tributaria y financiera."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title6",
+      "art-45",
+      "Artículo 45. Tarifas de los servicios prestados por ent"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title7",
+      "art-48",
+      "Artículo 48. Personal directivo."
     ]
   ],
   "mejilloneras": [
@@ -113847,6 +114333,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-75",
       "Artículo 75. Modificación de la Ley 27/1992, de 24 de n"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "memorandum": [
@@ -115587,6 +116079,66 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-130",
       "Artículo 130. Concepto y caracteres."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-50",
+      "Artículo 50. Criterios de otorgamiento de la autorizaci"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-60",
+      "Artículo 60. Canon."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-61",
+      "Artículo 61. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-65",
+      "Artículo 65. Organizaciones de productores pesqueros."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-85",
+      "Artículo 85. Objetivos de las ayudas y subvenciones par"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-86",
+      "Artículo 86. Gestión de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-87",
+      "Artículo 87. Objeto de las ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-88",
+      "Artículo 88. Objetivos para el mejoramiento de la comer"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "mezcladas": [
@@ -116729,6 +117281,24 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-52",
+      "Artículo 52. Concepto, modalidades y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-54",
+      "Artículo 54. Ordenanzas municipales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejercicio de la actividad comercial."
     ]
   ],
   "mejorandolas": [
@@ -119269,6 +119839,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title4",
       "art-37",
       "Artículo 37. Higiene y seguridad de los productos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "metabolica": [
@@ -120719,6 +121295,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title2",
       "art-17",
       "Artículo 17. Suelo rústico protegido."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "mediatico": [
@@ -123293,6 +123875,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-30",
       "Artículo 30. Infraestructuras viarias en los Espacios N"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-17",
+      "Artículo 17. Preceptos para la prestación y el establec"
     ]
   ],
   "member": [
@@ -123377,6 +123965,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas y manifestaciones de la violencia de"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "mercalicante": [
@@ -124083,6 +124677,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title3",
       "art-38",
       "Artículo 38. Observatorio Gallego de Acción Voluntaria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "mediadas": [
@@ -125439,6 +126039,12 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "meteoro": [
@@ -127929,6 +128535,14 @@ window.BOE_SEARCH_SHARDS["me"] = {
       "title5",
       "art-44",
       "Artículo 44. Especialidades."
+    ]
+  ],
+  "megaforbicas": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

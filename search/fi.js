@@ -58687,6 +58687,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-18",
       "Artículo 18. Sostenibilidad de la deuda pública."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "finalizadas": [
@@ -62683,6 +62695,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-16",
       "Artículo 16. Duración del mandato."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo del mandato."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-47",
+      "Artículo 47. Campaña informativa."
     ]
   ],
   "fijando": [
@@ -66623,6 +66647,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-6",
       "Artículo 6. Verificación de la responsabilidad social."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-12",
+      "Artículo 12. Concepto de entidad que gestiona un patrim"
     ]
   ],
   "financieramente": [
@@ -67821,6 +67851,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-157",
       "Artículo 157. Otras modalidades de colaboración económi"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen del ejercicio del derecho petición"
     ]
   ],
   "fiscalizacion": [
@@ -70145,6 +70181,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-14",
       "Artículo 14. Gestión presupuestaria."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-59",
+      "Artículo 59. Autopromotor."
     ]
   ],
   "firmara": [
@@ -70909,6 +70951,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-53",
       "Artículo 53. Negativa a recibir un tratamiento sanitari"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "fiscalizador": [
@@ -71693,6 +71741,66 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-50",
       "Artículo 50. Medios instrumentales."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen presupuestario."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa anual de fiscalización."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-7",
+      "Artículo 7. Finalidad."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-8",
+      "Artículo 8. Iniciativa."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-9",
+      "Artículo 9. Colaboración."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido de los informes."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-13",
+      "Artículo 13. lnformes definitivos."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones del Consejo."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-29",
+      "Artículo 29. Auditores."
     ]
   ],
   "filosoficas": [
@@ -71833,6 +71941,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la Ley."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-18",
+      "Artículo 18. Deberes respecto a la toma de decisiones c"
     ]
   ],
   "fiscalidad": [
@@ -84241,6 +84355,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-52",
       "Artículo 52. Venta ocasional."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-14",
+      "Artículo 14. Identificación y representación por medios"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "fisicamente": [
@@ -85023,6 +85149,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "financien": [
@@ -94013,6 +94151,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-22",
       "Artículo 22. Personal."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "finalizada": [
@@ -97219,6 +97363,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-18",
       "Artículo 18. Estatuto personal."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
     ]
   ],
   "ficticios": [
@@ -97823,6 +97973,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-13",
       "Artículo 13. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-6",
+      "Artículo 6. Contenido."
     ]
   ],
   "fiador": [
@@ -98493,6 +98649,24 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-20",
       "Artículo 20. Colaboración con el Protectorado y con el "
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones de la Cámara de Cuentas."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-30",
+      "Artículo 30. Otro personal."
     ]
   ],
   "finalizaran": [
@@ -101083,6 +101257,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title5",
       "art-47",
       "Artículo 47. Financiación de la Red nacional de emancip"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title6",
+      "art-30",
+      "Artículo 30. Créditos, anteproyecto de presupuestos y c"
     ]
   ],
   "finalizando": [
@@ -101957,6 +102137,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-22",
       "Art. 22."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title4",
+      "art-24",
+      "Artículo 24. El Presidente."
     ]
   ],
   "fiscalizadas": [
@@ -102037,6 +102223,18 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title4",
       "art-34",
       "Artículo 34. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title4",
+      "art-21",
+      "Artículo 21. Contabilidad y auditoría."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido de los informes."
     ]
   ],
   "filtro": [
@@ -113769,6 +113967,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title2",
       "art-27",
       "Artículo 27. Informe de fiscalización."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-8",
+      "Artículo 8. Iniciativa."
     ]
   ],
   "fidedignas": [
@@ -118203,6 +118407,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-60",
       "Artículo 60. Duración de los conciertos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "fika": [
@@ -118657,6 +118867,12 @@ window.BOE_SEARCH_SHARDS["fi"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "finada": [

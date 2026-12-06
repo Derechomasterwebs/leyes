@@ -571,6 +571,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-84",
+      "Artículo 84. Condiciones de los puertos de desembarco."
     ]
   ],
   "municipal": [
@@ -10255,6 +10261,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-16",
       "Artículo 16. Recogida y eliminación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-5",
+      "Artículo 5. Reducción por seguros de vida."
     ]
   ],
   "muestreo": [
@@ -12657,6 +12669,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-42",
       "Artículo 42. Funciones."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos para facilitar el uso de los "
     ]
   ],
   "muestren": [
@@ -13223,6 +13241,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-54",
       "Artículo 54. Vigilancia de la caza."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
     ]
   ],
   "multidisciplinares": [
@@ -25541,6 +25565,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-25",
       "Artículo 25. Enclaves."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "multilaterales": [
@@ -31451,6 +31481,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-36",
+      "Artículo 36. Relaciones de convivencia de ayuda mutua."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-58",
+      "Artículo 58. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "mutual": [
@@ -36585,6 +36633,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-37",
       "Artículo 37. Consejería competente en materia de protec"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
     ]
   ],
   "murcia": [
@@ -39829,6 +39883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Relaciones con redes museísticas y con otr"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "mueble": [
@@ -46021,6 +46081,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-97",
       "Artículo 97. Políticas de apoyo."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "multiplicados": [
@@ -49613,6 +49679,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-70",
       "Artículo 70. Ferrocarriles en desuso (O)."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "multiculturales": [
@@ -50073,6 +50145,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-102",
       "Artículo 102. Determinación del dominio y de los derech"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "mutilados": [
@@ -51805,6 +51883,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-91",
       "Artículo 91. Decomiso."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "multidivisa": [
@@ -54173,6 +54257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-129",
       "Artículo 129. Actas de inspección."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "mudas": [
@@ -60033,6 +60123,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de Información al Ciudadano."
     ]
   ],
   "museografica": [
@@ -60607,6 +60703,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-66",
       "Artículo 66. Cuota."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title6",
+      "art-85",
+      "Artículo 85. Incentivos del programa de fomento del alq"
     ]
   ],
   "muermo": [
@@ -61219,6 +61321,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-127",
       "Artículo 127. Cálculo del lucro cesante."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "mutalidad": [
@@ -61991,6 +62099,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-23",
       "Artículo 23. Consejo Rector."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-6",
+      "Artículo 6. Miembros natos."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Miembros designados."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de adopción de acuerdos"
     ]
   ],
   "multidosis": [

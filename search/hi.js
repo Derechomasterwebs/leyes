@@ -32023,6 +32023,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-123",
       "Artículo 123. Trabajadores/as de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
     ]
   ],
   "hipocarbonicos": [
@@ -33471,6 +33477,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title3",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-130",
+      "Artículo 130. Destino de los productos y bienes decomis"
     ]
   ],
   "hidrologico": [
@@ -39397,6 +39409,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-7",
       "Artículo 7. Régimen general de protección."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
     ]
   ],
   "hibridos": [
@@ -47213,6 +47231,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "hihi305": [
@@ -47921,6 +47945,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title10",
       "art-91",
       "Artículo 91. Concepto."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-110",
+      "Artículo 110. Actividades subacuáticas."
     ]
   ],
   "hidroponia": [
@@ -48089,6 +48119,18 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title2",
       "art-10",
       "Artículo 10. Establecimientos autorizados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-15",
+      "Artículo 15. Hipódromos, canódromos y frontones."
     ]
   ],
   "histidina": [
@@ -48629,6 +48671,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "historiae": [
@@ -48849,6 +48897,12 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "hijar": [
@@ -49005,6 +49059,30 @@ window.BOE_SEARCH_SHARDS["hi"] = {
       "title1",
       "art-6",
       "Artículo 6. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-4678",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "hirio": [

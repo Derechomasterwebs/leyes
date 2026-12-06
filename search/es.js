@@ -83169,6 +83169,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-33",
+      "Artículo 33. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-6",
+      "Artículo 6. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-20",
+      "Artículo 20. Funciones en materia de coordinación."
     ]
   ],
   "escalamiento": [
@@ -83779,6 +83797,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-5",
       "Artículo 5. Hacia un modelo territorial más articulado."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-30",
+      "Artículo 30. Escalas y categorías."
     ]
   ],
   "estudiantado": [
@@ -89331,6 +89355,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Sistema universitario vasco."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title2",
+      "art-4",
+      "Artículo 4. Composición del Consejo Social de la Univer"
     ]
   ],
   "especificar": [
@@ -92579,6 +92609,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-87",
       "Artículo 87."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "estimatoria": [
@@ -130331,6 +130373,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-35",
       "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "estarlo": [
@@ -147467,6 +147515,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-153",
       "Artículo 153. Cooperativas integrales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "estimarse": [
@@ -158347,6 +158401,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-6",
       "Artículo 6. Contenido del pliego de condiciones."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "estandolo": [
@@ -159365,6 +159425,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-102",
       "Artículo 102. Medidas educativas correctoras."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
     ]
   ],
   "estetica": [
@@ -168007,6 +168073,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-16",
+      "Artículo 16. Derecho al acompañamiento."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-23",
+      "Artículo 23. Acompañamiento de los pacientes."
     ]
   ],
   "estimuladores": [
@@ -179501,6 +179579,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-37",
+      "Artículo 37. Colaboración con las Administraciones Loca"
     ]
   ],
   "estampillado": [
@@ -184257,6 +184341,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-23",
       "Artículo 23. Organización territorial del sistema."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
     ]
   ],
   "esperarian": [
@@ -188019,6 +188109,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title9",
       "art-56",
       "Artículo 56. Tarjeta de aparcamiento para personas con "
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "estuvo": [
@@ -189473,6 +189569,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Información sobre los horarios comerciales"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de superficie útil para la exposi"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejercicio de la actividad comercial."
     ]
   ],
   "estacionado": [
@@ -192679,6 +192787,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-40",
       "Artículo 40. Concesiones demaniales."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title3",
+      "art-11",
+      "Artículo 11. Ejecución y publicación de los acuerdos."
     ]
   ],
   "esperado": [
@@ -193717,6 +193831,24 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-31",
+      "Artículo 31. Objeto y ámbito de la consulta."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "escojan": [
@@ -195433,6 +195565,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-44",
       "Artículo 44. Moción de censura."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos para facilitar el uso de los "
     ]
   ],
   "estimulantes": [
@@ -197699,6 +197837,18 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-47",
       "Artículo 47. Libertad de pactos."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-29",
+      "Artículo 29. Contratos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-106",
+      "Artículo 106. Formación para el ejercicio de actividade"
     ]
   ],
   "esth": [
@@ -201301,6 +201451,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-51",
       "Artículo 51. Imagen de las mujeres en la publicidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
     ]
   ],
   "estigmatizantes": [
@@ -204561,6 +204717,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title5",
       "art-40",
       "Artículo 40. Reglas de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title10",
+      "art-48",
+      "Artículo 48. Asistencia de la Administración de la Comu"
     ]
   ],
   "estudiando": [
@@ -206455,6 +206617,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-18",
       "Artículo 18. Importe total del ajuste por impuestos dif"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "escinda": [
@@ -206785,6 +206953,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "estacionadas": [
@@ -207001,6 +207175,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-26",
       "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "escalen": [
@@ -208639,6 +208819,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-16",
       "Artículo 16. Características de la información previa a"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación, calidad y excelencia."
     ]
   ],
   "estimarlo": [
@@ -210469,6 +210655,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-17",
       "Artículo 17. Iluminación artística y comercial."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "escenica": [
@@ -212191,6 +212383,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-4",
       "Artículo 4. Reconocimiento de las Casas de Cantabria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "establecieren": [
@@ -213113,6 +213311,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "esponjas": [
@@ -213823,6 +214027,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-37",
       "Artículo 37. Otras formas de publicidad en materia de t"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "especuladores": [
@@ -214487,6 +214697,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 9/1995, de "
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos del Plan director urbanístico me"
     ]
   ],
   "escasamente": [
@@ -216113,6 +216329,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-49",
       "Artículo 49. Prevención de la discriminación por razón "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
     ]
   ],
   "esoterismo": [
@@ -221205,6 +221427,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del límite de altura de sobrev"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "estivales": [
@@ -225087,6 +225315,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-26",
       "Artículo 26. Órganos del Consell de la Joventut de la C"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "estereo": [
@@ -225587,6 +225821,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title4",
       "art-29",
       "Artículo 29. Deberes de las personas usuarias."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "esparrago": [
@@ -229001,6 +229241,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenidos de la evaluación."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
     ]
   ],
   "esc": [
@@ -230425,6 +230671,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesos a la finca Planícia."
     ]
   ],
   "eskoriatza": [
@@ -230559,6 +230811,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "estellencs": [
@@ -230573,6 +230831,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title6",
       "art-108",
       "Artículo 108. Unidad mínima de cultivo y forestal."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-5",
+      "Artículo 5. Accesos a la finca Planícia."
     ]
   ],
   "estadilla": [
@@ -231525,6 +231789,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title1",
       "art-4",
       "Artículo 4. Clasificación funcional: la red regional de"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
     ]
   ],
   "estratificado": [
@@ -232003,6 +232273,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title7",
       "art-24",
       "Artículo 24. Colaboración con otros territorios de leng"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
     ]
   ],
   "escuche": [
@@ -232283,6 +232559,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "estropear": [
@@ -232915,6 +233197,12 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title2",
       "art-41",
       "Artículo 41."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-94",
+      "Artículo 94. Prohibiciones."
     ]
   ],
   "escolarizara": [
@@ -236121,6 +236409,22 @@ window.BOE_SEARCH_SHARDS["es"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ]
+  ],
+  "escogerse": [
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ]
+  ],
+  "esles": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ]
 };

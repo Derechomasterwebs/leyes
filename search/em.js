@@ -1913,6 +1913,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-25",
       "Artículo 25. Procedimiento de otorgamiento."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones susceptibles de afectar a los "
     ]
   ],
   "embarcacion": [
@@ -16491,6 +16497,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-22",
       "Artículo 22. De los recursos y reclamaciones previas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "emanadas": [
@@ -19176,6 +19188,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
     ],
     [
       "BOE-A-2010-20074",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -31897,6 +31915,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-122",
       "Artículo 122. Sistemas de gestión y auditorías ambienta"
+    ],
+    [
+      "BOE-A-2010-11730",
+      "title1",
+      "art-4",
+      "Artículo 4. Bonificaciones."
     ]
   ],
   "emitidas": [
@@ -34063,6 +34087,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-48",
+      "Artículo 48. Requisitos."
     ]
   ],
   "empleado": [
@@ -35657,6 +35687,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-31",
       "Artículo 31. Conservación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "empleara": [
@@ -43339,6 +43375,30 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-43",
       "Artículo 43. Embarazo, maternidad, paternidad."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-4",
+      "Artículo 4. Prioridad en las políticas sociales de la X"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-32",
+      "Artículo 32. Seguridad y salud laboral."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "embriaguez": [
@@ -56465,6 +56525,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-19",
+      "Artículo 19. Comisiones de estudio, de informe y de con"
     ]
   ],
   "embargables": [
@@ -58349,6 +58415,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-39",
       "Artículo 39."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title4",
+      "art-24",
+      "Artículo 24. Comunicación entre las entidades del secto"
     ]
   ],
   "emisor": [
@@ -69067,6 +69139,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-51",
       "Artículo 51. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
     ]
   ],
   "empadronamiento": [
@@ -70157,6 +70241,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-3",
       "Artículo 3 Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "empadronados": [
@@ -71081,6 +71171,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-58",
       "Artículo 58. Hospederías de Extremadura."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "emocionales": [
@@ -71437,6 +71533,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-77",
       "Artículo 77. Servicio de acogimiento residencial."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-49",
+      "Artículo 49. Mujeres mayores."
     ]
   ],
   "emblemas": [
@@ -75345,6 +75447,42 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-8",
       "Artículo 8. Plan integral de apoyo a la mujer embarazad"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-9",
+      "Artículo 9. De la información telefónica y a través de "
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-10",
+      "Artículo 10. De la colaboración y coordinación administ"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "empadronado": [
@@ -76633,6 +76771,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title9",
       "art-54",
       "Artículo 54. Uso preferente de alojamientos y espacios "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-32",
+      "Artículo 32. Cantidades anticipadas."
     ]
   ],
   "emplazada": [
@@ -76761,6 +76905,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-98",
       "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la política de vivi"
     ]
   ],
   "emplazados": [
@@ -78181,6 +78331,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title6",
       "art-54",
       "Artículo 54. Personas responsables."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "emplazando": [
@@ -80815,6 +80971,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "emigracion": [
@@ -82329,6 +82497,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-20",
       "Artículo 20. Otorgamiento del consentimiento por repres"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos de los pacientes menores de edad."
     ]
   ],
   "empatica": [
@@ -83525,6 +83699,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title4",
       "art-53",
       "Artículo 53. T2: Tasa al pasaje."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-63",
+      "Artículo 63. Requisitos para el ejercicio profesional d"
     ]
   ],
   "embarcada": [
@@ -83733,6 +83913,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title7",
       "art-97",
       "Artículo 97. Modificación del artículo 6 de la Ley 31/1"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "emolumentos": [
@@ -86969,6 +87155,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title2",
       "art-87",
       "Artículo 87. Contabilidad en fábricas de bebidas deriva"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "emparrados": [
@@ -89869,6 +90061,12 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "embarc": [
@@ -90149,6 +90347,18 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title5",
       "art-60",
       "Artículo 60. Registros."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "empene": [
@@ -91335,6 +91545,14 @@ window.BOE_SEARCH_SHARDS["em"] = {
       "title8",
       "art-110",
       "Artículo 110. Entrada del ganado en los rastrojos."
+    ]
+  ],
+  "embalan": [
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ]
 };

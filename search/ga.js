@@ -29141,6 +29141,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-12",
       "Artículo 12. Daños en viviendas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de vivienda y anejos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-46",
+      "Artículo 46. Otros elementos susceptibles de protección"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "galvanicos": [
@@ -30577,6 +30595,30 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-32",
       "Artículo 32. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-24",
+      "Artículo 24. La publicidad de los anejos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-46",
+      "Artículo 46. Otros elementos susceptibles de protección"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "gaseosas": [
@@ -35413,6 +35455,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-4",
+      "Artículo 4. Incompatibilidades."
     ]
   ],
   "garantista": [
@@ -36975,6 +37023,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificación del Decreto 126/2010, de 28 de"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-34",
+      "Artículo 34. Bienes comunes de los cónyuges."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "gastronomia": [
@@ -37157,6 +37217,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-54",
       "Artículo 54. Recursos turísticos estratégicos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "ganados": [
@@ -37797,6 +37863,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "gasolina": [
@@ -42151,6 +42223,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "gaceta": [
@@ -42289,6 +42367,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-44",
       "Artículo 44. Subvenciones corrientes y de capital excep"
+    ],
+    [
+      "BOE-A-2010-9719",
+      "title1",
+      "articulo-unico-municipio-de-gran-poblacion",
+      "Artículo único. Municipio de gran población"
     ]
   ],
   "gav": [
@@ -42321,6 +42405,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "gava": [
@@ -43307,6 +43397,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-24",
       "Artículo 24. Uniformidad."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
     ]
   ],
   "garros": [
@@ -43733,6 +43829,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "galindo": [
@@ -43869,6 +43971,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-17",
+      "Artículo 17. Formación de responsables de Educación en "
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-20",
+      "Artículo 20. Escuela Oficial de Tiempo Libre."
     ]
   ],
   "gasset": [
@@ -44077,6 +44191,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-30",
       "Artículo 30. Ruleta americana, veintiuno o «black jack»"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "ganaderias": [
@@ -44241,6 +44361,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title8",
       "art-107",
       "Artículo 107. Condiciones sanitarias generales."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "galgas": [
@@ -44989,6 +45115,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-56",
       "Artículo 56. Modalidades de caza."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-15",
+      "Artículo 15. Hipódromos, canódromos y frontones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "gasteiz": [
@@ -46045,6 +46183,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-46",
       "Artículo 46. Primera venta."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "galopando": [
@@ -46913,6 +47069,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "garantizadora": [
@@ -47085,6 +47247,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-44",
       "Artículo 44. Especialidades."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "gastronomicos": [
@@ -48227,6 +48395,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-52",
       "Artículo 52. T1: Tasa al buque."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "gay": [
@@ -48337,6 +48511,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "gallecs": [

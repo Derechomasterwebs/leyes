@@ -45475,6 +45475,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-47",
       "Artículo 47. Recuperación de zonas ambientalmente degra"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-35",
+      "Artículo 35. Extracción de flora y fauna sin finalidade"
     ]
   ],
   "existira": [
@@ -57555,6 +57561,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-36",
       "Artículo 36. Prohibición de cazar con determinadas arma"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
     ]
   ],
   "externos": [
@@ -70619,6 +70637,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-160",
       "Artículo 160. Características básicas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title3",
+      "art-19",
+      "Artículo 19. Concepto de coordinación."
     ]
   ],
   "explotaciones": [
@@ -83377,6 +83407,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-38",
       "Artículo 38. Transportes turísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "extremos": [
@@ -103529,6 +103565,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-8",
       "Artículo 8. Extensión de normas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "excluida": [
@@ -115075,6 +115117,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-158",
       "Artículo 158. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-14",
+      "Artículo 14. Personalidad jurídica y capacidad de obrar"
     ]
   ],
   "extinguira": [
@@ -119067,6 +119115,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Línea límite de edificación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-ter",
+      "Artículo 56 ter. Requisitos."
     ]
   ],
   "existiendo": [
@@ -120725,6 +120779,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-36",
       "Artículo 36. Ventas en liquidación."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-36",
+      "Artículo 36. Venta en liquidación."
     ]
   ],
   "extinguirse": [
@@ -121327,6 +121387,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Extinción."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-55",
+      "Artículo 55. Revocación, extinción y caducidad."
     ]
   ],
   "extrapresupuestarias": [
@@ -127321,6 +127387,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-72",
       "Artículo 72. Funciones de la inspección de turismo."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-118",
+      "Artículo 118. Actuaciones inspectoras y de control."
     ]
   ],
   "extenderan": [
@@ -136595,6 +136667,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-10",
       "Artículo 10. Registros públicos."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-5",
+      "Artículo 5. Programa anual de fiscalización."
     ]
   ],
   "excepcionado": [
@@ -148343,6 +148421,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-42",
       "Artículo 42. Servicio turístico de restauración."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "expoliacion": [
@@ -155145,6 +155229,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Integración de las actividades extractivas"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-7",
+      "Artículo 7. Concepto de actividad empresarial o profesi"
     ]
   ],
   "expropiaciones": [
@@ -171527,6 +171617,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-27",
       "Artículo 27. Depuración de aguas residuales (B)."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
     ]
   ],
   "excesos": [
@@ -172565,6 +172667,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-29",
       "Artículo 29. Deberes de la persona mediadora."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación ambiental de las modificaciones."
     ]
   ],
   "explicacion": [
@@ -178263,6 +178371,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-23",
       "Artículo 23. Advertencia del carácter experimental de l"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-48",
+      "Artículo 48. Sujeción al régimen de autorización o de c"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-58",
+      "Artículo 58. Actividades experimentales y complementari"
     ]
   ],
   "explotar": [
@@ -184913,6 +185033,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-111",
       "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
     ]
   ],
   "eximir": [
@@ -187081,6 +187207,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-127",
       "Artículo 127. Infracciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "externalidades": [
@@ -190899,6 +191031,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-77",
       "Artículo 77. Ámbito territorial y patrimonio."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido."
     ]
   ],
   "extraordinariamente": [
@@ -192185,6 +192323,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-45",
       "Artículo 45. Extinción del poder testatorio."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-30",
+      "Artículo 30. Personal eventual."
     ]
   ],
   "exento": [
@@ -193605,6 +193749,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "expresiva": [
@@ -194743,6 +194893,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-8",
       "Artículo 8. Memoria."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "expirado": [
@@ -195441,6 +195597,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-187",
       "Artículo 187. Modificación de la disposición adicional "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "extraidos": [
@@ -196939,6 +197101,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-13",
       "Artículo 13. Confidencialidad."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de superficie útil para la exposi"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-12",
+      "Artículo 12. Representación equilibrada de los órganos "
     ]
   ],
   "expidieron": [
@@ -200467,6 +200641,42 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-9",
+      "Artículo 9. Reglamento de participación de expositores."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "exportados": [
@@ -202633,6 +202843,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "excluirse": [
@@ -209403,6 +209619,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación de las Tasas aplicables por la"
     ]
   ],
   "expulsadas": [
@@ -211717,6 +211939,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "explotadores": [
@@ -212211,6 +212439,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Personas responsables."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title4",
+      "art-17",
+      "Artículo 17. Sujetos responsables."
     ]
   ],
   "expuesta": [
@@ -215111,6 +215345,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-142",
       "Artículo 142. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-126",
+      "Artículo 126. Ejercicio de la potestad sancionadora."
     ]
   ],
   "existido": [
@@ -218499,6 +218739,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-95",
       "Artículo 95. Contabilidad."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento de la Asamblea."
     ]
   ],
   "exigieren": [
@@ -219665,6 +219911,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-53",
       "Artículo 53. Del acoso sexual y por razón de sexo."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias del Gobierno."
     ]
   ],
   "expresaren": [
@@ -221529,6 +221781,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-58",
+      "Artículo 58. Actividades experimentales y complementari"
     ]
   ],
   "extraprocesal": [
@@ -224567,6 +224825,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-31",
       "Artículo 31. Talla mínima de peces."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-53",
+      "Artículo 53. Votación y escrutinio."
     ]
   ],
   "exigirlos": [
@@ -229547,6 +229811,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-28",
       "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-8",
+      "Artículo 8. Bienes afectos."
     ]
   ],
   "expropiatorias": [
@@ -231475,6 +231745,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-22",
       "Artículo 22. Actividades y equipamientos culturales."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad y participac"
     ]
   ],
   "explosion": [
@@ -234975,6 +235251,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-41",
       "Artículo 41. La atención educativa."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title5",
+      "art-26",
+      "Artículo 26. Modificaciones en la propuesta remitida al"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-38",
+      "Artículo 38. Iniciativa."
     ]
   ],
   "excesivos": [
@@ -235873,6 +236161,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-61",
       "Artículo 61. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-23",
+      "Artículo 23. Jurados ciudadanos."
     ]
   ],
   "extremas": [
@@ -239095,6 +239389,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-88",
       "Artículo 88. Aplicación de los excedentes. El retorno c"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-34",
+      "Artículo 34. Venta de saldos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56",
+      "Artículo 56. Supuesto de aplicación."
     ]
   ],
   "extrapresupuestario": [
@@ -241659,6 +241965,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title9",
       "art-75",
       "Artículo 75. Derechos de los profesionales de los centr"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-60",
+      "Artículo 60. Modalidades."
     ]
   ],
   "expongan": [
@@ -242111,6 +242423,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-34",
       "Artículo 34. Cese o separación del cargo de Presidente "
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title2",
+      "art-12",
+      "Artículo 12. Concepto de superficie útil para la exposi"
     ]
   ],
   "examinarlos": [
@@ -243181,6 +243505,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-111",
       "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "expiro": [
@@ -243645,6 +243975,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-29",
       "Artículo 29. Construcciones e Infraestructuras Educativ"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
     ]
   ],
   "extemporaneas": [
@@ -247993,6 +248329,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-37",
       "Artículo 37. Reunión inicial e información."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-61",
+      "Artículo 61. Espacios electorales."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la participación."
     ]
   ],
   "expresivo": [
@@ -250229,6 +250577,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-142",
       "Artículo 142. Servicio de comedor escolar."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "extremadamente": [
@@ -251473,6 +251827,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-23",
       "Artículo 23. Acceso a las actuaciones protegidas en mat"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-73",
+      "Artículo 73. Restablecimiento de la legalidad."
     ]
   ],
   "excederse": [
@@ -256697,6 +257057,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title8",
       "art-72",
       "Artículo 72. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
     ]
   ],
   "expropiatorios": [
@@ -257401,6 +257767,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-12",
       "Artículo 12. Concepto y contenidos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-17",
+      "Artículo 17. Fomento de accesibilidad."
     ]
   ],
   "exteriormente": [
@@ -260449,6 +260821,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y funciones de los museos y colecc"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
     ]
   ],
   "exhibido": [
@@ -262227,6 +262605,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-18",
       "Artículo 18. Financiación de carreteras a explotar en r"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-17",
+      "Artículo 17. Establecimientos de restauración."
     ]
   ],
   "extendiendo": [
@@ -263585,6 +263975,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-72",
       "Artículo 72. Adquisición preferente de los bienes tronc"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción por parentesco."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "extraviados": [
@@ -264719,6 +265121,24 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-23",
+      "Artículo 23. Proyectos de investigación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "extrapolar": [
@@ -265925,6 +266345,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-63",
       "Artículo 63. Responsabilidad de los miembros del órgano"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-18",
+      "Artículo 18. Régimen presupuestario."
     ]
   ],
   "exonerable": [
@@ -266991,6 +267417,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-25",
       "Artículo 25. Otorgamiento."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "eximiendo": [
@@ -267941,6 +268373,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title10",
       "art-111",
       "Artículo 111. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-68",
+      "Artículo 68. Construcción, modernización y reconversión"
     ]
   ],
   "extracomunitarios": [
@@ -270159,6 +270603,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-99",
       "Artículo 99. Excedentes de fondos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "exploratorias": [
@@ -272907,6 +273357,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "expedirlas": [
@@ -278833,6 +279289,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title3",
       "art-21",
       "Artículo 21. Excepciones a la consecución de los objeti"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-47",
+      "Artículo 47. Campaña informativa."
     ]
   ],
   "excreciones": [
@@ -281063,6 +281525,18 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-42",
       "Artículo 42. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
     ]
   ],
   "excavar": [
@@ -285071,6 +285545,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title6",
       "art-56",
       "Artículo 56. Deberes de los inspectores."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-38",
+      "Artículo 38. Licencias."
     ]
   ],
   "expectante": [
@@ -285763,6 +286243,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
     ]
   ],
   "exhortacion": [
@@ -287987,6 +288473,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "expenden": [
@@ -288019,6 +288511,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
     ]
   ],
   "expidiendosele": [
@@ -288445,6 +288943,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title2",
       "art-9",
       "Artículo 9. Mantenimiento de la condición de miembro de"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "exageradas": [
@@ -288957,6 +289461,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title4",
       "art-23",
       "Artículo 23. Utilización de bolsas de plástico, de prod"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-17",
+      "Artículo 17. Horario global."
     ]
   ],
   "eximiera": [
@@ -291145,6 +291655,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title7",
       "art-76",
       "Artículo 76. Aprovechamientos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-12",
+      "Artículo 12. Modificación de la Ley 16/1995, de 4 de ma"
     ]
   ],
   "expoliadora": [
@@ -291545,6 +292061,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
       "title5",
       "art-71",
       "Artículo 71. Actividades sometidas a licencia ambiental"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-22",
+      "Artículo 22. Limitación de venta de bebidas alcohólicas"
     ]
   ],
   "exorno": [
@@ -292804,6 +293326,12 @@ window.BOE_SEARCH_SHARDS["ex"] = {
   "excelentemente": [
     [
       "BOE-A-2017-4447",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."

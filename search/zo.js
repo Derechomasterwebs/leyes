@@ -4395,6 +4395,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-38",
       "Artículo 38. Zonas de situación acústica especial."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-25",
+      "Artículo 25. Fondos mínimos y vedas."
     ]
   ],
   "zoonosis": [

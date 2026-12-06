@@ -50181,6 +50181,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-25",
       "Artículo 25. La Administración pública prestadora de se"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56",
+      "Artículo 56. Supuesto de aplicación."
     ]
   ],
   "discriminacion": [
@@ -57633,6 +57645,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-50",
       "Artículo 50. Objetivos de la RANP."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-9",
+      "Artículo 9. Enfoque de género en el Presupuesto."
     ]
   ],
   "distinta": [
@@ -87725,6 +87743,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-21",
       "Artículo 21. Derechos de los enfermos mentales."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de sufragio activo."
     ]
   ],
   "disponga": [
@@ -99579,6 +99603,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-42",
       "Artículo 42. Obligaciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "digital": [
@@ -113491,6 +113521,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Crédito horario de los representantes del p"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-74",
+      "Artículo 74. Inspección."
     ]
   ],
   "disfrutarse": [
@@ -126147,6 +126183,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-11",
       "Artículo 11. Comisión de la Ciencia, la Tecnología y la"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-9",
+      "Artículo 9. Reglamento de participación de expositores."
     ]
   ],
   "dictamenes": [
@@ -127663,6 +127705,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de información para la participación"
     ]
   ],
   "discrepen": [
@@ -130549,6 +130597,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
     ]
   ],
   "dirigirla": [
@@ -132741,6 +132795,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-32",
       "Artículo 32. Subrogación."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese y designación de sustitutos."
     ]
   ],
   "disolverse": [
@@ -144263,6 +144323,36 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-93",
       "Artículo 93. Comisión de Política Agraria, Alimentaria "
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-11",
+      "Artículo 11. Votación."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-17",
+      "Artículo 17. Incompatibilidades."
     ]
   ],
   "disuelta": [
@@ -144883,6 +144973,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-114",
       "Artículo 114. Liquidación."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
     ]
   ],
   "discurra": [
@@ -148937,6 +149033,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de candidaturas."
     ]
   ],
   "dictaminadoras": [
@@ -151147,6 +151249,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "distritos": [
@@ -159665,6 +159773,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-26",
       "Artículo 26. La realidad LGBTI en el ámbito de la respo"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
     ]
   ],
   "dirija": [
@@ -164347,6 +164461,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-103",
       "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "diferidas": [
@@ -166177,6 +166297,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-15",
       "Artículo 15. Participación política."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "diferenciados": [
@@ -170985,6 +171111,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-49",
       "Artículo 49. Contribuciones especiales."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-39",
+      "Artículo 39. Marca de Excelencia Canaria en igualdad."
     ]
   ],
   "divida": [
@@ -171365,6 +171497,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-13",
       "Artículo 13. De las garantías en los controles y de los"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-51",
+      "Artículo 51. Precio."
     ]
   ],
   "dinamico": [
@@ -174891,6 +175029,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Prevención en el sistema educativo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
     ]
   ],
   "distorsion": [
@@ -175133,6 +175277,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-5",
       "Artículo 5. Formas de violencia."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la política de vivi"
     ]
   ],
   "dispensarle": [
@@ -183907,6 +184057,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-8",
+      "Artículo 8. Prohibición de limitar la adquisición de ar"
     ]
   ],
   "distinguiendo": [
@@ -187513,6 +187669,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-14",
       "Artículo 14. Autorización previa para determinados cont"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-32",
+      "Artículo 32. Jefatura del Cuerpo."
     ]
   ],
   "disenara": [
@@ -193851,6 +194013,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-12",
       "Artículo 12. Ordenación e inspección farmacéutica."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
     ]
   ],
   "disenos": [
@@ -195797,6 +195965,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-24",
       "Artículo 24. Establecimientos con libertad de horario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "dineraria": [
@@ -196657,6 +196837,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Modificación del artículo 47 del texto ref"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-10",
+      "Artículo 10. Recursos económicos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
     ]
   ],
   "diversa": [
@@ -202979,6 +203171,42 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-40",
       "Artículo 40. Apertura de datos."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title1",
+      "art-2",
+      "Artículo 2. Determinación del número de Senadores o Sen"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-5",
+      "Artículo 5. Examen de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-6",
+      "Artículo 6. Dictamen sobre las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-8",
+      "Artículo 8. Publicación de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-10",
+      "Artículo 10. Del Pleno."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, designación y nombramiento de los"
     ]
   ],
   "distribuyendo": [
@@ -207667,6 +207895,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-9",
       "Artículo 9. Requisitos para la autorización deportiva d"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-10",
+      "Artículo 10. Lenguaje no sexista e imagen pública en me"
     ]
   ],
   "dispensaran": [
@@ -209753,6 +209987,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Impuesto sobre sucesiones y donaciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción por parentesco."
     ]
   ],
   "dictarlas": [
@@ -216137,6 +216377,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-53",
       "Artículo 53. Asambleas generales de Delegados y Delegad"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-22",
+      "Artículo 22. Régimen del personal directivo profesional"
     ]
   ],
   "discriminados": [
@@ -217783,6 +218029,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-75",
       "Artículo 75. Deberes de los inspectores de turismo."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la participación."
     ]
   ],
   "disfrutarla": [
@@ -221637,6 +221889,30 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title9",
       "art-93",
       "Artículo 93. Comisión de Política Agraria, Alimentaria "
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title4",
+      "art-11",
+      "Artículo 11. Votación."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-8",
+      "Artículo 8. Incompatibilidades."
     ]
   ],
   "disenar": [
@@ -228075,6 +228351,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-10",
       "Artículo 10. Lenguas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-43",
+      "Artículo 43. Concepto."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "diferenciarse": [
@@ -228467,6 +228755,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-14",
       "Artículo 14. Definiciones sobre la identificación, segu"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-18",
+      "Artículo 18. Uniformidad y medios técnicos."
     ]
   ],
   "disolveran": [
@@ -231897,6 +232191,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Derecho al honor, a la intimidad y a la pr"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-5",
+      "Artículo 5. Información para la participación ciudadana"
     ]
   ],
   "divulgada": [
@@ -233099,6 +233399,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-34",
       "Artículo 34. Actuación sobre los medios de comunicación"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title2",
+      "art-6",
+      "Artículo 6. Convocatoria de elecciones."
     ]
   ],
   "disuelve": [
@@ -233209,6 +233515,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-4",
+      "Artículo 4. Constitución."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
     ]
   ],
   "dispusiese": [
@@ -235543,6 +235861,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-70",
       "Artículo 70. Señalización turística."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "dimensionamiento": [
@@ -235845,6 +236169,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto social y actuaciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de las diferentes escalas y cate"
     ]
   ],
   "distinguiran": [
@@ -240651,6 +240981,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title8",
       "art-49",
       "Artículo 49. Premios y distinciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-35",
+      "Artículo 35. Condecoraciones, premios, honores y distin"
     ]
   ],
   "discrepara": [
@@ -241893,6 +242229,24 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-86",
       "Artículo 86. Modificación de la Ley 3/2005, de 14 de ma"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-34",
+      "Artículo 34. Venta de saldos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "disfrutado": [
@@ -246303,6 +246657,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-13",
       "Artículo 13. Cumplimiento del objetivo de estabilidad p"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-53",
+      "Artículo 53. Permutas."
     ]
   ],
   "dispusiere": [
@@ -246475,6 +246835,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "articulo-segundo-modificacion-de-la-ley-1-2000-de-7-de-enero",
       "Artículo segundo. Modificación de la Ley 1/2000, de 7 d"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-30",
+      "Artículo 30. Régimen del ejercicio del derecho petición"
     ]
   ],
   "dirigirsele": [
@@ -247587,6 +247953,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-11",
       "Artículo 11. Derechos de las personas en situaciones de"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos de las personas en situaciones de"
     ]
   ],
   "discutido": [
@@ -254635,6 +255007,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "distinguirse": [
@@ -257187,6 +257565,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-5",
       "Artículo 5. Objetivos del Plan estratégico de juventud "
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-41",
+      "Artículo 41. Simplificación administrativa."
     ]
   ],
   "diplom": [
@@ -258481,6 +258865,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-153",
       "Artículo 153. Principios y objetivos de la formación pe"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-21",
+      "Artículo 21. Inspección educativa."
     ]
   ],
   "discutidos": [
@@ -265505,6 +265895,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Impuesto sobre las Bolsas de Plástico de un"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "difunden": [
@@ -265699,6 +266095,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
     ]
   ],
   "disidentes": [
@@ -266635,6 +267037,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Sistema de préstamo y banco de libros. Fina"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
     ]
   ],
   "diametros": [
@@ -267215,6 +267623,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos para facilitar el uso de los "
     ]
   ],
   "dismenorrea": [
@@ -269185,6 +269599,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-16",
       "Artículo 16. Planes de actuación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-5",
+      "Artículo 5. Transversalidad de género."
     ]
   ],
   "diversificar": [
@@ -271205,6 +271625,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos generales en el ámbito de la salud"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-11",
+      "Artículo 11. Difusión de la información del sector públ"
     ]
   ],
   "discriminaran": [
@@ -271811,6 +272243,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-7",
+      "Artículo 7. Miembros designados."
     ]
   ],
   "dilatara": [
@@ -273445,6 +273883,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-23",
       "Artículo 23. Procedimientos operativos."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "discente": [
@@ -273771,6 +274215,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-17",
       "Artículo 17. Régimen jurídico aplicable a la resolución"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de adopción de acuerdos"
     ]
   ],
   "digitalizado": [
@@ -276683,6 +277133,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title7",
       "art-76",
       "Artículo 76. Contrato de gestión."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-2",
+      "Artículo 2. Naturaleza jurídica."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
     ]
   ],
   "dirimentes": [
@@ -277611,6 +278073,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-107",
       "Artículo 107. Información pública, informes sectoriales"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title5",
+      "art-74",
+      "Artículo 74. Acción de cesación y rectificación de la p"
     ]
   ],
   "dispensandose": [
@@ -279869,6 +280337,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-9",
+      "Artículo 9. Calidad de la información del sector públic"
     ]
   ],
   "discutan": [
@@ -280767,6 +281241,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-39",
       "Artículo 39. Exenciones y reducciones de precios públic"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56",
+      "Artículo 56. Supuesto de aplicación."
     ]
   ],
   "dirigian": [
@@ -280863,6 +281343,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de la Ley."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-56",
+      "Artículo 56. Sistema de evaluación."
     ]
   ],
   "diana": [
@@ -281751,6 +282237,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
     ]
   ],
   "dira": [
@@ -282367,6 +282859,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-10",
       "Artículo 10. Vocales."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-22",
+      "Artículo 22. Quórums y adopción de acuerdos."
     ]
   ],
   "discrepantes": [
@@ -285987,6 +286485,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-79",
       "Artículo 79. Enajenación de muebles."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
     ]
   ],
   "discriminada": [
@@ -286163,6 +286667,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title1",
       "art-7",
       "Artículo 7. Principios generales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-3",
+      "Artículo 3. Actividad comercial minorista."
     ]
   ],
   "dietoterapicos": [
@@ -291883,6 +292393,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title2",
       "art-65",
       "Artículo 65. Apoderamientos generales. Gerentes y Direc"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "digestato": [
@@ -293345,6 +293861,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title13",
       "art-169",
       "Artículo 169. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "dibenzoparadioxinas": [
@@ -294811,6 +295333,18 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title6",
       "art-60",
       "Artículo 60. Concepto y clasificación."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "divulgan": [
@@ -295175,6 +295709,12 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title4",
       "art-21",
       "Artículo 21. Modificación de la Ley de Cantabria 2/2002"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "difamaciones": [
@@ -297491,6 +298031,22 @@ window.BOE_SEARCH_SHARDS["di"] = {
       "title3",
       "art-37",
       "Artículo 37. Prohibición de cazar en determinadas circu"
+    ]
+  ],
+  "dispersores": [
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
+    ]
+  ],
+  "dinamizaran": [
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
     ]
   ]
 };

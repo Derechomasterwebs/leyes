@@ -12401,6 +12401,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios informadores."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "vinculado": [
@@ -24337,6 +24343,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-21",
       "Artículo 21. Entidades socialmente responsables de la C"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "virtual": [
@@ -39261,6 +39279,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-6",
       "Artículo 6. Creación de un Registro de Órganos de Repre"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
     ]
   ],
   "videoconferencias": [
@@ -49209,6 +49233,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-20",
       "Artículo 20. Municipios y Zonas Singulares."
+    ],
+    [
+      "BOE-A-2010-13217",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Europea d"
     ]
   ],
   "vicepresidentes": [
@@ -50941,6 +50971,24 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-23",
       "Artículo 23. Mutación demanial."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-1",
+      "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-49",
+      "Artículo 49. Selección."
     ]
   ],
   "viviendas": [
@@ -54923,6 +54971,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-4",
       "Artículo 4. Fines."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
     ]
   ],
   "viniendo": [
@@ -55715,6 +55769,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title7",
       "art-26",
       "Artículo 26. Prestaciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-74",
+      "Artículo 74. Fraccionamiento de la liquidación por segu"
     ]
   ],
   "vincula": [
@@ -60733,6 +60793,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-101",
       "Artículo 101. La escolarización en centros públicos y p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-85",
+      "Artículo 85. Objetivos de las ayudas y subvenciones par"
     ]
   ],
   "violentamente": [
@@ -61651,6 +61717,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-15",
       "Artículo 15. Emisores acústicos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-22",
+      "Artículo 22. Objetivos del Plan director urbanístico me"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-4",
+      "Artículo 4. Modificación de la Ley 16/1999, de 29 de ab"
     ]
   ],
   "visitas": [
@@ -64335,6 +64413,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-10",
+      "Artículo 10. Información general del sector público."
     ]
   ],
   "vivas": [
@@ -71181,6 +71265,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-7",
       "Artículo 7. Criterios para el establecimiento de las co"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "vistos": [
@@ -72583,6 +72673,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-18",
       "Artículo 18. Estatuto personal."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
     ]
   ],
   "videocasetes": [
@@ -77999,6 +78095,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-65",
       "Artículo 65. Aportaciones sociales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "viva": [
@@ -80125,6 +80227,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title9",
       "art-108",
       "Artículo 108. Concurrencia de sanciones y vinculaciones"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y naturaleza."
     ]
   ],
   "vinculandose": [
@@ -82537,6 +82651,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title6",
       "art-135",
       "Artículo 135. Colaboración con otras entidades."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-17",
+      "Artículo 17. Currículo."
     ]
   ],
   "virus": [
@@ -88043,6 +88169,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la intimidad."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-20",
+      "Artículo 20. Tiendas de conveniencia."
     ]
   ],
   "victimizacion": [
@@ -98089,6 +98221,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "visitados": [
@@ -98977,6 +99115,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "visitan": [
@@ -103785,6 +103929,18 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-13",
       "Artículo 13. Registro vitícola."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "vides": [
@@ -107743,6 +107899,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Transferencias de derechos de replantación."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "vinilos": [
@@ -109045,6 +109207,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificaciones sobre promoción y financiaci"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-60",
+      "Artículo 60. Promotores para uso propio."
     ]
   ],
   "visen": [
@@ -110651,6 +110819,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title4",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-23",
+      "Artículo 23. Causas de nulidad y anulabilidad."
     ]
   ],
   "vieren": [
@@ -112539,6 +112713,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "vicaria": [
@@ -114107,6 +114287,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-14",
       "Artículo 14. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "victorias": [
@@ -115015,6 +115201,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title3",
       "art-40",
       "Artículo 40. Registro de las Policías Locales."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-13",
+      "Artículo 13. Auxiliares de Policía."
     ]
   ],
   "virtudes": [
@@ -115881,6 +116073,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title1",
       "art-8",
       "Artículo 8. Presidencia y Vicepresidencia."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-15",
+      "Artículo 15. Miembros."
     ]
   ],
   "viroides": [
@@ -120865,6 +121063,12 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "villablanca": [
@@ -123737,6 +123941,14 @@ window.BOE_SEARCH_SHARDS["vi"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación de las infracciones."
+    ]
+  ],
+  "vinuesa": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito territorial."
     ]
   ]
 };

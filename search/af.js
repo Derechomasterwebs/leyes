@@ -16889,6 +16889,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-14",
       "Artículo 14. Recursos económicos de la organización col"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-66",
+      "Artículo 66. Entidades representativas del sector pesqu"
     ]
   ],
   "afirmativo": [
@@ -22311,6 +22317,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-6",
       "Artículo 6. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-20",
+      "Artículo 20. Concepto y contenido."
     ]
   ],
   "afectividad": [
@@ -24037,6 +24049,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "afirmada": [
@@ -25167,6 +25191,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-31",
       "Artículo 31. Quórum de adopción de acuerdos."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-12",
+      "Artículo 12. Adopción de acuerdos."
     ]
   ],
   "aforo": [
@@ -26835,6 +26865,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-28",
       "Artículo 28. Derechos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-39",
+      "Artículo 39. Derechos colectivos."
     ]
   ],
   "afrontarse": [
@@ -33429,6 +33465,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-37",
       "Artículo 37. Criterios generales para la aplicación de "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-49",
+      "Artículo 49. Mujeres mayores."
     ]
   ],
   "afrontando": [
@@ -33476,6 +33518,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
     ],
     [
       "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -34745,6 +34793,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-39",
       "Artículo 39. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-16",
+      "Artículo 16. Alcance de los servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "afeitado": [
@@ -35177,6 +35243,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-3",
       "Artículo 3. Alcance y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-6",
+      "Artículo 6. Derecho a la información asistencial."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-7",
+      "Artículo 7. Derecho a la toma de decisiones y al consen"
     ]
   ],
   "afec": [

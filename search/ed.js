@@ -10949,6 +10949,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-84",
       "Artículo 84. Recuperación de construcciones tradicional"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
     ]
   ],
   "edificar": [
@@ -16241,6 +16247,24 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-18",
       "Artículo 18. Publicidad y Difusión."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title4",
+      "art-12",
+      "Artículo 12. Comunicación previa en materia de activida"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-56",
+      "Artículo 56. Funcionarios en prácticas."
     ]
   ],
   "edictal": [
@@ -17749,6 +17773,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-18",
+      "Artículo 18. Materiales curriculares y libros de texto."
     ]
   ],
   "editara": [
@@ -18679,6 +18709,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-23",
+      "Artículo 23. Determinaciones del Plan director urbaníst"
     ]
   ],
   "editando": [
@@ -23447,6 +23483,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title3",
       "art-15",
       "Artículo 15. Formación en el ámbito educativo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "edu": [

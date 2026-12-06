@@ -41267,6 +41267,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-48",
       "Artículo 48. Régimen general."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title5",
+      "art-41",
+      "Artículo 41. Configuración."
     ]
   ],
   "telematico": [
@@ -67311,6 +67317,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-102",
       "Artículo 102. Fomento."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-86",
+      "Artículo 86. Gestión de las ayudas y subvenciones."
     ]
   ],
   "territorializable": [
@@ -71021,6 +71033,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-20",
       "Artículo 20. Otros medios de comunicación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-23",
+      "Artículo 23. Funciones de asistencia y cooperación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "telematicamente": [
@@ -72387,6 +72411,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-8",
       "Artículo 8. Información y vigilancia epidemiológica."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "tendranla": [
@@ -75657,6 +75693,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-32",
       "Artículo 32. Derechos de las asociaciones de consumidor"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ],
   "telefono": [
@@ -79485,6 +79527,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Reorganización de los instrumentos de gest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-23",
+      "Artículo 23. La publicidad de la vivienda."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-43",
+      "Artículo 43. Conceptos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
     ]
   ],
   "tenedores": [
@@ -91919,6 +91979,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-15",
       "Artículo 15. Formación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-34",
+      "Artículo 34. Empleo en el sector público canario."
     ]
   ],
   "termalismo": [
@@ -92631,6 +92697,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundaciones del sector pú"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos."
     ]
   ],
   "templo": [
@@ -96631,6 +96703,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-42",
       "Artículo 42. Instrumentos de planificación forestal (B)"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-131",
+      "Artículo 131. Infracciones leves."
     ]
   ],
   "ternas": [
@@ -97105,6 +97183,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-170",
       "Artículo 170. Composición."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de adopción de acuerdos"
     ]
   ],
   "teniente": [
@@ -97995,6 +98085,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-36",
       "Artículo 36. Tenientes de Alcalde."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-4",
+      "Artículo 4. El Alcalde."
     ]
   ],
   "telepresencia": [
@@ -98891,6 +98987,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-12",
       "Artículo 12. Teletrabajo."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-42",
+      "Artículo 42. Teletrabajo y trabajo en el domicilio."
     ]
   ],
   "terrorista": [
@@ -100319,6 +100421,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title7",
       "art-112",
       "Artículo 112. Forma de los actos."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-8",
+      "Artículo 8. Tenientes de Alcalde."
     ]
   ],
   "teruel": [
@@ -103931,6 +104039,30 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-85",
       "Artículo 85. Procedimiento de desahucio administrativo."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-10",
+      "Artículo 10. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-15",
+      "Artículo 15. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-41",
+      "Artículo 41. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-44",
+      "Artículo 44. Supuesto de aplicación."
     ]
   ],
   "tematicas": [
@@ -104407,6 +104539,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title9",
       "art-93",
       "Artículo 93. Comisión de Política Agraria, Alimentaria "
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-12",
+      "Artículo 12. Participación pública por medios electróni"
     ]
   ],
   "tenian": [
@@ -107541,6 +107679,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-21",
       "Artículo 21. Centro de Coordinación Operativa de La Rio"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-44",
+      "Artículo 44. Acceso electrónico a la Administración de "
     ]
   ],
   "temeraria": [
@@ -109209,6 +109353,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title8",
       "art-49-bis",
       "Artículo 49 bis. Adopción de medidas preventivas en sit"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-103",
+      "Artículo 103. Infracciones graves."
     ]
   ],
   "terraplenes": [
@@ -109675,6 +109825,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-40",
       "Artículo 40. Directrices específicas sobre la protecció"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "tendria": [
@@ -110349,6 +110505,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "tensionado": [
@@ -110635,6 +110797,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Agencia Gallega de Desar"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "techo": [
@@ -114819,6 +114987,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-16",
       "Artículo 16. Tipología de equipamientos comerciales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-36",
+      "Artículo 36. Otras competencias urbanísticas y en mater"
     ]
   ],
   "teledisparo": [
@@ -117121,6 +117295,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title2",
+      "art-8",
+      "Artículo 8. Competencias de la Consejería competente en"
     ]
   ],
   "teleformacion": [
@@ -118729,6 +118909,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-23",
       "Artículo 23. Tipificación de infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-124",
+      "Artículo 124. Disposiciones generales."
     ]
   ],
   "termicos": [
@@ -119741,6 +119933,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-13217",
+      "title1",
+      "art-1",
+      "Artículo 1. Reconocimiento de la «Universidad Europea d"
     ]
   ],
   "termia": [
@@ -120487,6 +120685,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-14",
       "Artículo 14. Inventario y simplificación de procedimien"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "textuales": [
@@ -121799,6 +122003,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title2",
       "art-20",
       "Artículo 20. Transexualidad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-47",
+      "Artículo 47. Igualdad y perspectiva de género en la pro"
     ]
   ],
   "tecnologos": [
@@ -126313,6 +126523,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "terremoto": [
@@ -127291,6 +127513,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title6",
       "art-19",
       "Artículo 19. Medios de radiodifusión y televisión."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-10",
+      "Artículo 10. Publicidad, patrocinio y promoción."
     ]
   ],
   "tenadas": [
@@ -128069,6 +128297,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title5",
       "art-32",
       "Artículo 32. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
     ]
   ],
   "telepromocion": [
@@ -128751,6 +128991,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title4",
       "art-33",
       "Artículo 33. Compensación por razón de servicio público"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
     ]
   ],
   "tender": [
@@ -128957,6 +129203,18 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title6",
+      "art-100",
+      "Artículo 100. Estructura y funcionamiento."
     ]
   ],
   "temporeros": [
@@ -130509,6 +130767,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "terrario": [
@@ -131289,6 +131553,24 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-5",
       "Artículo 5. Relaciones con la Administración de Castill"
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones con la Administración."
     ]
   ],
   "tensores": [
@@ -131361,6 +131643,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-29",
       "Artículo 29. Inscripción y acreditación de los agentes "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-86",
+      "Artículo 86. Gestión de las ayudas y subvenciones."
     ]
   ],
   "temporizados": [
@@ -133431,6 +133719,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "temporaria": [
@@ -136509,6 +136803,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-4",
       "Artículo 4. Colegiación."
+    ],
+    [
+      "BOE-A-2010-6558",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito personal."
     ]
   ],
   "temporeras": [
@@ -137023,6 +137323,12 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title3",
       "art-15",
       "Artículo 15. Equipamientos culturales y deportivos (B)."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-17",
+      "Artículo 17. Instrumentos para facilitar el uso de los "
     ]
   ],
   "tejadilla": [
@@ -137031,6 +137337,14 @@ window.BOE_SEARCH_SHARDS["te"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "temblonares": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

@@ -64195,6 +64195,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-37",
       "Artículo 37. Información sobre programas y planes sanit"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title4",
+      "art-59",
+      "Artículo 59. Tratamiento fiscal de las parejas estables"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title4",
+      "art-60-bis",
+      "Artículo 60 bis. Acogimiento."
     ]
   ],
   "ascensores": [
@@ -65085,6 +65097,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-35",
       "Artículo 35. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "asesorara": [
@@ -66915,6 +66933,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-5",
       "Artículo 5. Evaluación y calidad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-57",
+      "Artículo 57. Evaluación, calidad y excelencia."
     ]
   ],
   "asignen": [
@@ -76773,6 +76797,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación, naturaleza y adscripción."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-118",
+      "Artículo 118. Actuaciones inspectoras y de control."
     ]
   ],
   "asamblearios": [
@@ -91437,6 +91467,30 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-15",
       "Artículo 15. Concepto."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-5",
+      "Artículo 5. Reducción por seguros de vida."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-47",
+      "Artículo 47. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-54",
+      "Artículo 54. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "asegurarles": [
@@ -94063,6 +94117,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title10",
+      "art-48",
+      "Artículo 48. Asistencia de la Administración de la Comu"
     ]
   ],
   "ascienda": [
@@ -94209,6 +94269,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "ascender": [
@@ -97019,6 +97085,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho a la integración social."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-13",
+      "Artículo 13. Competencias metropolitanas."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-11",
+      "Artículo 11. Estadísticas e investigaciones con perspec"
     ]
   ],
   "asumiendolas": [
@@ -97467,6 +97551,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "asequible": [
@@ -101225,6 +101315,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-94",
       "Artículo 94. Sobre la atención complementaria."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-31",
+      "Artículo 31. Ayuda externa."
     ]
   ],
   "aseis": [
@@ -105073,6 +105169,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-79",
       "Artículo 79. Estructura."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-12",
+      "Artículo 12. Concepto de entidad que gestiona un patrim"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "asistent": [
@@ -107117,6 +107231,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisiones de estudio."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
     ]
   ],
   "asentarse": [
@@ -107451,6 +107571,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-5",
       "Artículo 5. Restricciones al otorgamiento de apoyo fina"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "asilos": [
@@ -110133,6 +110259,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Finalidad."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-1",
+      "Artículo 1. Finalidad."
     ]
   ],
   "asistiesen": [
@@ -110521,6 +110653,24 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-59",
       "Artículo 59. Hotel apartamento."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "aspiradoras": [
@@ -111825,6 +111975,18 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title4",
       "art-39",
       "Artículo 39. Entidades juveniles."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-16",
+      "Artículo 16. Alcance de los servicios metropolitanos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-10",
+      "Artículo 10. Promoción y fomento de la actividad comerc"
     ]
   ],
   "aspiracion": [
@@ -112587,6 +112749,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title5",
       "art-165",
       "Artículo 165. Normas comunes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "asesoraran": [
@@ -115439,6 +115607,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-1",
       "Artículo 1. Instituto Asturiano de Estadística."
+    ],
+    [
+      "BOE-A-2010-3377",
+      "title1",
+      "art-1",
+      "Artículo 1. Planes de evaluación de la función docente."
     ]
   ],
   "asumiere": [
@@ -115863,6 +116037,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "aspersores": [
@@ -119165,6 +119345,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title2",
       "art-23",
       "Artículo 23. Determinaciones de los Proyectos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido."
     ]
   ],
   "asearse": [
@@ -121629,6 +121815,12 @@ window.BOE_SEARCH_SHARDS["as"] = {
       "title1",
       "art-10",
       "Artículo 10. Comisiones de estudio."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento."
     ]
   ],
   "asecla": [

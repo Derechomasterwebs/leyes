@@ -25483,6 +25483,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-23",
       "Artículo 23. Refugios para la Caza."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-75",
+      "Artículo 75. Derecho de retracto."
     ]
   ],
   "ejercerlos": [
@@ -32885,6 +32891,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-56",
+      "Artículo 56. Sistema de evaluación."
     ]
   ],
   "ejercerse": [
@@ -42999,6 +43011,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-71",
       "Artículo 71. Potestades de las entidades locales menore"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
     ]
   ],
   "ejercerlo": [
@@ -44199,6 +44217,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-13",
+      "Artículo 13. Auxiliares de Policía."
     ]
   ],
   "ejemplaridad": [
@@ -49577,6 +49601,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-52",
       "Artículo 52. Situaciones de desamparo."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-42",
+      "Artículo 42. Requisitos."
     ]
   ],
   "ejecutor": [

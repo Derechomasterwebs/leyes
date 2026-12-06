@@ -1433,6 +1433,36 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title1",
       "art-5",
       "Artículo 5. Potestades que, como administración delegan"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-1",
+      "Artículo 1. Ordenación del sistema general de equipamie"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title2",
+      "art-5",
+      "Artículo 5. Administración electoral."
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title2",
+      "art-7",
+      "Artículo 7. Sistema electoral."
     ]
   ],
   "ibc": [

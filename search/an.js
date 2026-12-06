@@ -15665,6 +15665,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-62",
       "Artículo 62. Competencias de otras administraciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
     ]
   ],
   "analogicamente": [
@@ -18127,6 +18133,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-6",
       "Artículo 6. Perspectiva de género e informe de impacto "
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los instrumentos de ordenació"
     ]
   ],
   "animo": [
@@ -28059,6 +28071,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-12",
       "Artículo 12. Licencia de pesca."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "anulados": [
@@ -36531,6 +36549,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-113",
       "Artículo 113. Defensa de los bienes y derechos."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-23",
+      "Artículo 23. Causas de nulidad y anulabilidad."
     ]
   ],
   "aneja": [
@@ -43731,6 +43755,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-18",
       "Artículo 18. Emisión de votos particulares."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-22",
+      "Artículo 22. Quórums y adopción de acuerdos."
     ]
   ],
   "anejo": [
@@ -50313,6 +50343,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
     ]
   ],
   "anticipado": [
@@ -51379,6 +51415,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "anonimas": [
@@ -56169,6 +56211,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title9",
       "art-129",
       "Artículo 129. Obligaciones y prestaciones en materia de"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-23",
+      "Artículo 23. Finalidad."
     ]
   ],
   "analizadas": [
@@ -57597,6 +57645,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen jurídico de sus actos."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-15",
+      "Artículo 15. Pleno."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-33",
+      "Artículo 33. Revisión de oficio y declaración de lesivi"
     ]
   ],
   "anormalmente": [
@@ -60133,6 +60193,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-21",
       "Artículo 21. Reconocimiento."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "anormales": [
@@ -60977,6 +61043,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-9",
       "Artículo 9. Formalización de la iniciativa de constituc"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
     ]
   ],
   "anunciados": [
@@ -61677,6 +61749,36 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title4",
       "art-35",
       "Artículo 35. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-32",
+      "Artículo 32. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-33",
+      "Artículo 33. Temporada de rebajas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-35",
+      "Artículo 35. Información."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-38",
+      "Artículo 38. Información."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-41",
+      "Artículo 41. Prohibiciones y limitaciones."
     ]
   ],
   "anunciado": [
@@ -64377,6 +64479,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-28",
       "Artículo 28. Ventas de bienes de segunda mano."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "anuarios": [
@@ -66207,6 +66315,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-26",
       "Artículo 26. Contenido de la historia clínica."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-30",
+      "Artículo 30. Reserva de viviendas."
     ]
   ],
   "anomalo": [
@@ -72389,6 +72503,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-119",
       "Artículo 119. Extinción."
+    ],
+    [
+      "BOE-A-2010-4180",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Consejo Social"
     ]
   ],
   "andalucia": [
@@ -74183,6 +74309,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Derecho a formular quejas y reclamaciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-36",
+      "Artículo 36. Venta en liquidación."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-39",
+      "Artículo 39. Ventas con precio reducido."
     ]
   ],
   "anuncie": [
@@ -74353,6 +74491,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-46",
       "Artículo 46. Forma de convocatoria."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-22",
+      "Artículo 22. Quórums y adopción de acuerdos."
     ]
   ],
   "anexion": [
@@ -77929,6 +78073,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-5",
       "Artículo 5. Intervención del sector público autonómico "
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "analizando": [
@@ -78663,6 +78813,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "anticipen": [
@@ -82257,6 +82413,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-11",
       "Artículo 11. Líneas de investigación sobre violencia."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-6",
+      "Artículo 6. Normas de protección ambiental."
     ]
   ],
   "anonimizar": [
@@ -83973,6 +84135,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-56",
       "Artículo 56. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-14",
+      "Artículo 14. Personalidad jurídica y capacidad de obrar"
     ]
   ],
   "andamios": [
@@ -84549,6 +84723,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title8",
       "art-39",
       "Artículo 39. Proceso de liquidación."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "antieconomicos": [
@@ -87695,6 +87887,18 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-16",
       "Artículo 16. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-28",
+      "Artículo 28. Artículos promocionados."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-39",
+      "Artículo 39. Ventas con precio reducido."
     ]
   ],
   "anunciadores": [
@@ -87757,6 +87961,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-15",
       "Artículo 15. Lugares en los que se restringe el consumo"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "anulando": [
@@ -96587,6 +96797,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title11",
       "art-106-bis",
       "Artículo 106 bis. Infracciones leves en materia aliment"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "anonimos": [
@@ -97159,6 +97375,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-73",
       "Artículo 73. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title5",
+      "art-74",
+      "Artículo 74. Acción de cesación y rectificación de la p"
     ]
   ],
   "anuncian": [
@@ -97813,6 +98035,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
     ]
   ],
   "anulase": [
@@ -101137,6 +101365,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-46",
       "Artículo 46. Salud y Género."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "analitos": [
@@ -104983,6 +105217,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title6",
       "art-32",
       "Artículo 32. Evaluación de la calidad de los servicios "
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-12",
+      "Artículo 12. La Comisión Especial de Cuentas."
     ]
   ],
   "antiterrorista": [
@@ -106187,6 +106427,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-3",
       "Artículo 3. Criterios de actuación en materia de calida"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-15",
+      "Artículo 15. Proactividad de la Administración."
     ]
   ],
   "antropogenos": [
@@ -107133,6 +107379,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title5",
       "art-37",
       "Artículo 37. Derecho a un espacio personalizado."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
     ]
   ],
   "antirreglamentarios": [
@@ -107225,6 +107477,24 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title10",
       "art-119",
       "Artículo 119. Destino de los productos y bienes decomis"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "antequera": [
@@ -107825,6 +108095,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "andres": [
@@ -107953,6 +108229,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "anievas": [
@@ -108765,6 +109047,12 @@ window.BOE_SEARCH_SHARDS["an"] = {
       "title3",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "anemia": [

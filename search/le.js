@@ -14517,6 +14517,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-52",
       "Artículo 52. Acta de la asamblea."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-40",
+      "Artículo 40. Inspección."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "lenguaje": [
@@ -28055,6 +28067,54 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-18",
       "Artículo 18. Régimen jurídico de sus actos."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-15",
+      "Artículo 15. Pleno."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-16",
+      "Artículo 16. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-33",
+      "Artículo 33. Revisión de oficio y declaración de lesivi"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-30",
+      "Artículo 30. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-25",
+      "Artículo 25. Otros procedimientos de revisión."
     ]
   ],
   "legados": [
@@ -31695,6 +31755,30 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de Dirección."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title5",
+      "art-13",
+      "Artículo 13. Mandato."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo del mandato."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-8",
+      "Artículo 8. Cese y designación de sustitutos."
     ]
   ],
   "legitimos": [
@@ -41205,6 +41289,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-30",
+      "Artículo 30. Perspectiva de género en los ámbitos labor"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ],
   "lesa": [
@@ -45047,6 +45143,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-64",
       "Artículo 64. Acción social e individual de responsabili"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "legitime": [
@@ -48805,6 +48907,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title5",
       "art-51",
       "Artículo 51. Inmovilización de productos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-28",
+      "Artículo 28. Actas de la Inspección del Juego."
     ]
   ],
   "legatarios": [
@@ -57393,6 +57501,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title3",
       "art-139",
       "Artículo 139. Construcciones por fases o promociones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-18",
+      "Artículo 18. Modificación de la Ley 10/1998, de 9 de ju"
     ]
   ],
   "lex": [
@@ -62945,6 +63059,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title7",
       "art-89",
       "Artículo 89. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-137",
+      "Artículo 137. Infracciones leves."
     ]
   ],
   "levedad": [
@@ -66203,6 +66323,18 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title2",
       "art-14",
       "Artículo 14. Investigación biosanitaria y biotecnológic"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la política de vivi"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "leonesa": [
@@ -68867,6 +68999,12 @@ window.BOE_SEARCH_SHARDS["le"] = {
       "title6",
       "art-64",
       "Artículo 64. Medidas de promoción turística."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios generales de la política de vivi"
     ]
   ],
   "lease": [

@@ -32703,6 +32703,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title7",
       "art-67",
       "Artículo 67. Prescripción de las infracciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-36",
+      "Artículo 36. Concurrencia de infracciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-67",
+      "Artículo 67. Reincidencia."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-68",
+      "Artículo 68. Prescripción de las infracciones."
     ]
   ],
   "satisfaga": [
@@ -39181,6 +39199,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-59",
       "Artículo 59. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title5",
+      "art-28",
+      "Artículo 28. Disposiciones generales."
     ]
   ],
   "satisfactoria": [
@@ -48447,6 +48471,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-28",
       "Artículo 28. Pertenencia previa al inventario."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-24",
+      "Artículo 24. Pertenencia previa al inventario."
     ]
   ],
   "satisfagan": [
@@ -52001,6 +52031,54 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-6",
+      "Artículo 6. Instrumentos de intervención administrativa"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Zona de influencia entre salones recre"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-12",
+      "Artículo 12. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-14",
+      "Artículo 14. Salones recreativos y de juegos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-31",
+      "Artículo 31. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "sabia": [
@@ -54221,6 +54299,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-7",
       "Artículo 7. Clasificación de los núcleos a partir de su"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "salvoconductos": [
@@ -60215,6 +60299,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-74",
       "Artículo 74. El capital social."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "saneen": [
@@ -61951,6 +62041,24 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title2",
       "art-13",
       "Artículo 13. Máquinas y sistemas de juego y permisos de"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-27",
+      "Artículo 27. Trabajo doméstico."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "saludables": [
@@ -63545,6 +63653,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salinas": [
@@ -65447,6 +65561,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title6",
       "art-44",
       "Artículo 44. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-14",
+      "Artículo 14. Las vicepresidencias."
     ]
   ],
   "sabor": [
@@ -66605,6 +66725,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-28",
       "Artículo 28. Actuaciones del personal inspector de la c"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "salvaguardas": [
@@ -67587,6 +67713,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-29",
       "Artículo 29. Sanciones al mediador o la mediadora."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-151",
+      "Artículo 151. Sanciones en materia de pesca recreativa "
     ]
   ],
   "sanos": [
@@ -72541,6 +72673,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "saliera": [
@@ -73265,6 +73403,18 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title8",
       "art-176",
       "Artículo 176. Modificación del anexo 2 de la Ley 4/1998"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "sahagun": [
@@ -75103,6 +75253,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-10",
       "Artículo 10. Ámbitos paisajísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "sara": [
@@ -76047,6 +76203,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-65",
       "Artículo 65. Humedales de importancia internacional."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "salmueras": [
@@ -77889,6 +78051,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y categorías."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Zona de influencia entre salones recre"
     ]
   ],
   "sazonadores": [
@@ -79161,6 +79329,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "sanchez": [
@@ -79473,6 +79647,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title3",
       "art-48",
       "Artículo 48. Deberes específicos."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "sarraceno": [
@@ -80643,6 +80823,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "salvia": [
@@ -82453,6 +82639,12 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "salmoneros": [
@@ -83321,6 +83513,14 @@ window.BOE_SEARCH_SHARDS["sa"] = {
       "title10",
       "art-58",
       "Artículo 58. Infracciones graves."
+    ]
+  ],
+  "sallavinera": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

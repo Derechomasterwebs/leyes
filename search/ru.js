@@ -6851,6 +6851,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-38",
       "Artículo 38. Construcciones ruinosas que puedan ocasion"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "ruptura": [
@@ -7669,6 +7675,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-32",
       "Artículo 32. Puntos de encuentro."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-51",
+      "Artículo 51. Inclusión social."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "ruinosas": [
@@ -10693,6 +10711,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-83",
       "Artículo 83. Asistencia a órganos del municipio matriz."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho al rechazo y a la retirada de una i"
     ]
   ],
   "rubricado": [
@@ -12489,6 +12513,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-17",
       "Artículo 17. Promoción de la permuta de suelos agrarios"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-20",
+      "Artículo 20. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-27",
+      "Artículo 27. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-37",
+      "Artículo 37. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51-bis",
+      "Artículo 51 bis. Supuesto de aplicación."
     ]
   ],
   "ruinas": [
@@ -13653,6 +13707,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-22",
       "Artículo 22. Competencias de las corporaciones locales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "rumania": [
@@ -13913,6 +13973,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-29",
       "Artículo 29. Explotación de los servicios integrados zo"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ],
   "russvi": [
@@ -14983,6 +15049,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "rutina": [
@@ -15941,6 +16013,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "rua": [

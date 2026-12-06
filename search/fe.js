@@ -337,6 +337,114 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros y buques de pas"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-3",
+      "Artículo 3. Lugares de celebración."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción y organización."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-5",
+      "Artículo 5. Instituciones Feriales de Extremadura."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-6",
+      "Artículo 6. Otras entidades promotoras y organizadoras."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación y reconocimiento."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-11",
+      "Artículo 11. Comité de Ferias Comerciales Oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title4",
+      "art-12",
+      "Artículo 12. Comunicación previa en materia de activida"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title4",
+      "art-13",
+      "Artículo 13. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title5",
+      "art-14",
+      "Artículo 14. Registro de Actividades Feriales de Extrem"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title6",
+      "art-15",
+      "Artículo 15. Promoción de la actividad ferial de Extrem"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-16",
+      "Artículo 16. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-22",
+      "Artículo 22. Órganos competentes."
     ]
   ],
   "ferroviarias": [
@@ -4649,6 +4757,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Derechos generales en el ámbito de la salud"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "fermentacion": [
@@ -15155,6 +15269,54 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-4",
+      "Artículo 4. Promoción y organización."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title4",
+      "art-12",
+      "Artículo 12. Comunicación previa en materia de activida"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title5",
+      "art-14",
+      "Artículo 14. Registro de Actividades Feriales de Extrem"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title6",
+      "art-15",
+      "Artículo 15. Promoción de la actividad ferial de Extrem"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "feria": [
@@ -15475,6 +15637,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-59",
       "Artículo 59. Actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-10",
+      "Artículo 10. Comunicación y reconocimiento."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-11",
+      "Artículo 11. Comité de Ferias Comerciales Oficiales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title7",
+      "art-18",
+      "Artículo 18. Clasificación de las infracciones."
     ]
   ],
   "ferroviarios": [
@@ -18437,6 +18635,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-39",
       "Artículo 39. Acta."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones del consejero secretario o co"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-15",
+      "Artículo 15. La secretaría."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "federal": [
@@ -19907,6 +20123,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-37",
       "Artículo 37. Competencias."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "feder": [
@@ -21897,6 +22119,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-109",
+      "Artículo 109. Actividades náutico-recreativas de caráct"
     ]
   ],
   "fes": [
@@ -25501,6 +25729,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-55",
       "Artículo 55. Competencias de la Asamblea General."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-12",
+      "Artículo 12. Atribuciones del consejero secretario o co"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-15",
+      "Artículo 15. La secretaría."
     ]
   ],
   "festival": [
@@ -27177,6 +27417,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-18",
+      "Artículo 18. Régimen de domingos y días festivos."
     ]
   ],
   "ferreas": [
@@ -32901,6 +33147,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "fernandez": [
@@ -35131,6 +35383,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-15",
       "Artículo 15. Protocolo de atención integral a personas "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "fenecido": [
@@ -35481,6 +35745,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-53",
       "Artículo 53. Otros permisos."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "ferrosos": [
@@ -36419,6 +36689,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
     ]
   ],
   "fernamental": [
@@ -36711,6 +36987,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-28",
       "Artículo 28. Composición."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ],
   "ferreterias": [
@@ -37425,6 +37707,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-11",
       "Artículo 11. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
     ]
   ],
   "feriantes": [

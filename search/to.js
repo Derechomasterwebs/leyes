@@ -15449,6 +15449,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title3",
       "art-11",
       "Artículo 11. Toponimia."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tomarse": [
@@ -16659,6 +16665,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title7",
       "art-82",
       "Artículo 82. Fondos de garantía y compensación."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-10",
+      "Artículo 10. Información general del sector público."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-18",
+      "Artículo 18. Régimen de adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo del mandato."
     ]
   ],
   "tomadora": [
@@ -23383,6 +23407,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "toponimia": [
@@ -26297,6 +26327,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title6",
       "art-59",
       "Artículo 59. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "totalizados": [
@@ -28765,6 +28801,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-53",
       "Artículo 53. Protección frente al acoso sexual y al aco"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-14",
+      "Artículo 14. Ayudas y subvenciones."
     ]
   ],
   "torre": [
@@ -30129,6 +30171,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title4",
       "art-61",
       "Artículo 61. Disposición general."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-60",
+      "Artículo 60. Sujetos responsables."
     ]
   ],
   "tomate": [
@@ -32717,6 +32765,24 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-20",
+      "Artículo 20. Juegos y apuestas."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-6",
+      "Artículo 6. Modificación de la Ley 6/2001, de 3 de juli"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "torremolinos": [
@@ -33893,6 +33959,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-9159",
+      "title1",
+      "articulo-unico-municipio-de-gran-poblacion",
+      "Artículo único. Municipio de gran población."
     ]
   ],
   "torrenciales": [
@@ -36089,6 +36161,12 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "toxicologicamente": [
@@ -37517,6 +37595,14 @@ window.BOE_SEARCH_SHARDS["to"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "torrelles": [
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ]
 };

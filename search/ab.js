@@ -349,6 +349,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-7",
       "Artículo 7. Tasas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "abanderamiento": [
@@ -23033,6 +23039,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title7",
       "art-174",
       "Artículo 174. La descentralización administrativa y par"
+    ],
+    [
+      "BOE-A-2010-3377",
+      "title1",
+      "art-1",
+      "Artículo 1. Planes de evaluación de la función docente."
     ]
   ],
   "abarca": [
@@ -26541,6 +26553,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-102",
       "Artículo 102. Proyecto de fusión."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-18",
+      "Artículo 18. Abstención y recusación."
     ]
   ],
   "abonada": [
@@ -31181,6 +31199,30 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-12",
       "Artículo 12. Informe sobre el patrimonio histórico y cu"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 20/1999, de 3 de ma"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 6/1994, de 28 de ju"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 1/1985, de 23 de en"
     ]
   ],
   "abiotica": [
@@ -33103,6 +33145,24 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title5",
       "art-65",
       "Artículo 65. Explotación comercial de los resultados."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-59",
+      "Artículo 59. Ámbito material."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-10",
+      "Artículo 10. Contenido de los instrumentos de ordenació"
     ]
   ],
   "abonado": [
@@ -35779,6 +35839,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-30",
       "Artículo 30. Deberes."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "absorbidas": [
@@ -36111,6 +36177,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-156",
       "Artículo 156. Régimen económico y normativa supletoria."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
     ]
   ],
   "abonos": [
@@ -39163,6 +39235,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-43",
       "Artículo 43. Procedimiento previo de adecuación a la le"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "abstractas": [
@@ -40449,6 +40527,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-33",
       "Artículo 33. Declaraciones de actividades, bienes, dere"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-7",
+      "Artículo 7. Modificación de las Tasas aplicables por la"
     ]
   ],
   "abonables": [
@@ -40759,6 +40843,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
     ]
   ],
   "abstenciones": [
@@ -42129,6 +42219,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title3",
       "art-32",
       "Artículo 32. Infracciones de los miembros de las mesas "
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-27",
+      "Artículo 27. Grupos políticos."
     ]
   ],
   "abancalamiento": [
@@ -45441,6 +45537,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-7",
       "Artículo 7. Confidencialidad de otros datos especialmen"
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido de los informes."
     ]
   ],
   "abstendra": [
@@ -49309,6 +49411,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-31",
       "Artículo 31. Plazo de ingreso de los tributos sobre jue"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "abarque": [
@@ -58787,6 +58895,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-59",
+      "Artículo 59. Medidas de promoción y fomento."
     ]
   ],
   "abonaron": [
@@ -59053,6 +59167,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
     ]
   ],
   "abarcan": [
@@ -60473,6 +60593,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title9",
       "art-226",
       "Artículo 226. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "abrevaderos": [
@@ -62355,6 +62481,12 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-20",
       "Artículo 20. Acciones coordinadas de ámbito supramunici"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-33",
+      "Artículo 33. Acoso sexual y acoso por razón de sexo."
     ]
   ],
   "abortos": [
@@ -67359,6 +67491,14 @@ window.BOE_SEARCH_SHARDS["ab"] = {
       "title2",
       "art-11",
       "Artículo 11. Sesión informativa y designación del media"
+    ]
+  ],
+  "abedulares": [
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ]
 };

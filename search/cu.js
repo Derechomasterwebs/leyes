@@ -53631,6 +53631,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Igualdad de derechos y deberes."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
     ]
   ],
   "cumplimentaran": [
@@ -72225,6 +72231,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-32",
       "Artículo 32. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-63",
+      "Artículo 63. Destinatarios de las viviendas de protecci"
     ]
   ],
   "custodiar": [
@@ -85535,6 +85547,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-35",
       "Artículo 35. Retribuciones."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-40",
+      "Artículo 40. Retribuciones."
     ]
   ],
   "cubran": [
@@ -90053,6 +90071,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-26",
       "Artículo 26. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-58",
+      "Artículo 58. Análisis de la demanda y grado de satisfac"
     ]
   ],
   "cualitativas": [
@@ -90403,6 +90427,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title4",
+      "art-58",
+      "Artículo 58. Análisis de la demanda y grado de satisfac"
     ]
   ],
   "cumplimente": [
@@ -91241,6 +91271,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-106",
       "Artículo 106. Ejercicio de funciones públicas necesaria"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "cumpliria": [
@@ -95403,6 +95439,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Estatuto personal de las vocales y los voca"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-6",
+      "Artículo 6. Composición del Consejo Metropolitano."
     ]
   ],
   "curve": [
@@ -97951,6 +97993,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-59",
+      "Artículo 59. Medidas de promoción y fomento."
     ]
   ],
   "cuarter": [
@@ -99501,6 +99549,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-48",
       "Artículo 48. Estructura."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de información para la participación"
     ]
   ],
   "cumplian": [
@@ -103103,6 +103157,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-61",
       "Artículo 61. Duración, cese y vacantes."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
     ]
   ],
   "cubre": [
@@ -103717,6 +103777,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayudas de acción social."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-39",
+      "Artículo 39. Procedimiento de otorgamiento de las licen"
     ]
   ],
   "custodiaran": [
@@ -104727,6 +104793,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-9",
       "Artículo 9. Otras instalaciones y equipamientos."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-1",
+      "Artículo 1. Ordenación del sistema general de equipamie"
     ]
   ],
   "culminen": [
@@ -109257,6 +109329,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-5",
       "Artículo 5. Ley 18/2003, de 29 de diciembre, por la que"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación de la Ley 2/2002, de 29 de abr"
     ]
   ],
   "cup": [
@@ -110449,6 +110527,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-48",
       "Artículo 48. Documentación para la autorización de las "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-57",
+      "Artículo 57. Obligaciones de los titulares de estableci"
     ]
   ],
   "cunetas": [
@@ -110893,6 +110977,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-105",
       "Artículo 105. Autorización de costes de personal."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-42",
+      "Artículo 42. Calidad normativa y evaluación del impacto"
     ]
   ],
   "cuatrienal": [
@@ -111543,6 +111633,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-7",
       "Artículo 7. Modificación parcial de la Ley 7/2007, de 2"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title5",
+      "art-26",
+      "Artículo 26. Plan de desarrollo del uso de los medios e"
     ]
   ],
   "cuadriciclos": [
@@ -113875,6 +113971,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-9",
       "Artículo 9. Declaraciones responsables."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-27",
+      "Artículo 27. Funciones de inspección."
     ]
   ],
   "curativos": [
@@ -115287,6 +115389,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title3",
       "art-6",
       "Artículo 6. Modificación de la Ley 2/2010, de 13 de may"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
     ]
   ],
   "cultivado": [
@@ -118707,6 +118815,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "cumplimientos": [
@@ -120115,6 +120229,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title6",
       "art-52",
       "Artículo 52. Principios de actuación de los profesional"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-50",
+      "Artículo 50. Cuidadoras y cuidadores de personas depend"
     ]
   ],
   "cundo": [
@@ -120663,6 +120783,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-15",
+      "Artículo 15. Modificación de la Ley 6/1990, de 10 de ma"
     ]
   ],
   "cuatrienio": [
@@ -121507,6 +121633,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "curtido": [
@@ -123945,6 +124077,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title2",
       "art-24",
       "Artículo 24. Modernización y profesionalización del sec"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "cuatrocientos": [
@@ -125249,6 +125387,24 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-50",
+      "Artículo 50. Cuidadoras y cuidadores de personas depend"
     ]
   ],
   "cuasi": [
@@ -125619,6 +125775,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title4",
       "art-16",
       "Artículo 16. Culminación del proceso de ejecución de la"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-28",
+      "Artículo 28. Programas de actuación urbanística municip"
     ]
   ],
   "cuadruplicado": [
@@ -127435,6 +127597,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title8",
       "art-48",
       "Artículo 48. Documentación para la autorización de las "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-57",
+      "Artículo 57. Obligaciones de los titulares de estableci"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "cultivan": [
@@ -129183,6 +129357,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title5",
       "art-44",
       "Artículo 44. Abandono de cultivos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-51",
+      "Artículo 51. Contenido."
     ]
   ],
   "cuantificaciones": [
@@ -129317,6 +129497,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "cuerno": [
@@ -130079,6 +130265,18 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de información."
     ]
   ],
   "cuidada": [
@@ -131135,6 +131333,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title7",
       "art-58",
       "Artículo 58. Infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "cugat": [
@@ -131155,6 +131359,12 @@ window.BOE_SEARCH_SHARDS["cu"] = {
       "title1",
       "art-13",
       "Artículo 13. Regulación del Centro de Alto Rendimiento "
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "cudillero": [

@@ -4217,6 +4217,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-27",
       "Artículo 27. Miembros de los órganos colegiados."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-5",
+      "Artículo 5. Colectivos de especial protección en el acc"
     ]
   ],
   "piden": [
@@ -6833,6 +6839,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-37",
       "Artículo 37. Vicepresidente de la mancomunidad."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-13",
+      "Artículo 13. La presidencia."
     ]
   ],
   "pignoracion": [
@@ -6991,6 +7015,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-569-20",
       "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "pignorase": [
@@ -9325,6 +9355,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-67",
       "Artículo 67. Procedimiento para la adopción de acuerdos"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento."
     ]
   ],
   "pidieren": [
@@ -9603,6 +9639,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title10",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "pirineos": [
@@ -11823,6 +11865,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "pivat": [
@@ -16979,6 +17027,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
     ]
   ],
   "pirotecnia": [
@@ -18715,6 +18769,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-16",
       "Artículo 16. Sistemas territoriales ambientales vincula"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "pidiendo": [
@@ -23649,6 +23709,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-10",
       "Artículo 10. Desafectación de los bienes y derechos de "
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-9",
+      "Artículo 9. Pérdida de la condición de miembro del Cons"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-16",
+      "Artículo 16. La Comisión Permanente."
     ]
   ],
   "piadosas": [
@@ -24915,6 +24987,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "picos": [
@@ -25215,6 +25299,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-38",
       "Artículo 38. Infracciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "pisar": [
@@ -25464,6 +25554,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -27537,6 +27633,14 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "pirineu": [
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ]
 };

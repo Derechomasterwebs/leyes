@@ -18997,6 +18997,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-30",
       "Artículo 30. Causas de inelegibilidad e incompatibilida"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "optara": [
@@ -32321,6 +32333,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "optarse": [
@@ -32545,6 +32563,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Constitución."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-54",
+      "Artículo 54. Sesiones electrónicas."
     ]
   ],
   "opera": [
@@ -34133,6 +34157,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso por el paciente."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-136",
+      "Artículo 136. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-139",
+      "Artículo 139. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-145",
+      "Artículo 145. Infracciones muy graves."
     ]
   ],
   "oportunamente": [
@@ -38247,6 +38295,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "optativo": [
@@ -41489,6 +41543,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación parcial del texto refundido de"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-16",
+      "Artículo 16. Apuestas externas."
     ]
   ],
   "operadora": [
@@ -42355,6 +42415,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
     ]
   ],
   "optima": [
@@ -46859,6 +46925,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Ayudas de acción social."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "opcionales": [
@@ -46987,6 +47059,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-9",
       "Artículo 9. Órganos necesarios y opcionales."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "opstetri": [
@@ -51267,6 +51345,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title3",
       "art-57",
       "Artículo 57. Respuesta a la diversidad."
+    ]
+  ],
+  "oponerles": [
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ]
 };

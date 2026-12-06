@@ -8181,6 +8181,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Paz, libertad y convivencia."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
     ]
   ],
   "rastrear": [
@@ -20329,6 +20335,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-56",
       "Artículo 56. Separación voluntaria."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-39",
+      "Artículo 39. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "ratificar": [
@@ -21093,6 +21111,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-109",
       "Artículo 109. Procedimiento de supresión."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "rastrojeras": [
@@ -27755,6 +27779,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title7",
       "art-90",
       "Artículo 90. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-155",
+      "Artículo 155. Suspensión condicional de las sanciones."
     ]
   ],
   "ratificase": [
@@ -29083,6 +29113,24 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-32",
       "Artículo 32. Las agrupaciones de empresas que constituy"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title1",
+      "art-2",
+      "Artículo 2. Clasificación de las actividades feriales."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-8",
+      "Artículo 8. Ferias comerciales oficiales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-28",
+      "Artículo 28. Artículos promocionados."
     ]
   ],
   "razonadamente": [
@@ -32453,6 +32501,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title4",
       "art-14",
       "Artículo 14. Pago en metálico de los costes de la actua"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title6",
+      "art-75",
+      "Artículo 75. Otros supuestos especiales."
     ]
   ],
   "racionalizar": [
@@ -33145,6 +33199,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title6",
       "art-69",
       "Artículo 69. Red de Oficinas de Turismo de Castilla y L"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-19",
+      "Artículo 19. Ahorro energético y sostenibilidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-68",
+      "Artículo 68. Construcción, modernización y reconversión"
     ]
   ],
   "ramos": [
@@ -35123,6 +35189,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-9",
       "Artículo 9. Secciones."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-16",
+      "Artículo 16. Presidente o presidenta."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-121",
+      "Artículo 121. Régimen de las medidas provisionales."
     ]
   ],
   "radiactivas": [
@@ -38435,6 +38513,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-5",
       "Artículo 5. Competencias de los municipios."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación ambiental de las modificaciones."
     ]
   ],
   "racionalidad": [
@@ -40529,6 +40613,42 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-39",
       "Artículo 39. Control de la Sindicatura de Cuentas."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title5",
+      "art-26",
+      "Artículo 26. Relaciones con el ente público de Radiotel"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-65",
+      "Artículo 65. Imagen de las mujeres y de los hombres."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title5",
+      "art-74",
+      "Artículo 74. Acción de cesación y rectificación de la p"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-3",
+      "Artículo 3. Derecho de sufragio pasivo."
     ]
   ],
   "radicado": [
@@ -44285,6 +44405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-20",
       "Artículo 20. Los objetivos ambientales en los casos de "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "ratificando": [
@@ -45703,6 +45829,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-8",
       "Artículo 8. Memoria."
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title6",
+      "art-23",
+      "Artículo 23. Causas de nulidad y anulabilidad."
     ]
   ],
   "radicaren": [
@@ -49395,6 +49527,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title14",
       "art-212",
       "Artículo 212. Infracciones en materia de ordenación de "
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "rampas": [
@@ -49849,6 +49987,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title2",
       "art-18",
       "Artículo 18. Estatuto personal."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-11",
+      "Artículo 11. Estatuto personal."
     ]
   ],
   "rampa": [
@@ -51601,6 +51745,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "radican": [
@@ -55531,6 +55681,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
     ]
   ],
   "radioaficionado": [
@@ -58971,6 +59127,18 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-68",
       "Artículo 68. Especies Silvestres en Régimen de Protecci"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "radicase": [
@@ -60971,6 +61139,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title3",
       "art-47",
       "Artículo 47. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "radiofarmaco": [
@@ -61209,6 +61383,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-46",
       "Artículo 46. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "rancio": [
@@ -63225,6 +63405,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title5",
       "art-73",
       "Artículo 73. Inclusión de infraestructuras de soporte p"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-7",
+      "Artículo 7. Conservación y revisión."
     ]
   ],
   "radiales": [
@@ -63571,6 +63757,12 @@ window.BOE_SEARCH_SHARDS["ra"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "ratificaciones": [

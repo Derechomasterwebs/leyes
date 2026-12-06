@@ -4377,6 +4377,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title9",
       "art-46",
       "Artículo 46. Ubicación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-11",
+      "Artículo 11. Establecimientos habilitados."
     ]
   ],
   "ubicaciones": [
@@ -7965,6 +7971,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-46",
       "Artículo 46. Complejos turísticos."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "ubicado": [
@@ -9145,6 +9157,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "ubicar": [
@@ -9717,6 +9735,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-82",
       "Artículo 82. Infraestructuras para actividades producti"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "ubicara": [
@@ -9983,6 +10007,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-47",
+      "Artículo 47. Sede electrónica."
     ]
   ],
   "ubicuidad": [

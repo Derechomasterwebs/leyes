@@ -34003,6 +34003,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-48",
       "Artículo 48. Constitución y funcionamiento de la asambl"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-7",
+      "Artículo 7. Designación de los consejeros y constitució"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-52",
+      "Artículo 52. Movilidad."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-53",
+      "Artículo 53. Permutas."
     ]
   ],
   "facultativa": [
@@ -37323,6 +37341,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-37",
       "Artículo 37. Concertación social y dialogo social."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "falsa": [
@@ -46261,6 +46291,36 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-6",
+      "Artículo 6. Medios de información para la participación"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-17",
+      "Artículo 17. Deberes respecto a la información clínica."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación y admisión de la propuesta de"
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-46",
+      "Artículo 46. Administración electoral."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "favoreceran": [
@@ -49693,6 +49753,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "falsee": [
@@ -53261,6 +53333,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-6",
       "Artículo 6. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title2",
+      "art-5",
+      "Artículo 5. El aprendizaje de la lengua de signos catal"
     ]
   ],
   "facilitadas": [
@@ -58849,6 +58927,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-12",
       "Artículo 12. Régimen horario del alumbrado exterior."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "fachada": [
@@ -59319,6 +59403,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-42",
       "Artículo 42. Infracciones leves."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-12",
+      "Artículo 12. Ejecución de las obras de construcción de "
     ]
   ],
   "facial": [
@@ -59657,6 +59747,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-5",
       "Artículo 5. Base imponible."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "falte": [
@@ -69481,6 +69577,30 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-90",
       "Artículo 90. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-144",
+      "Artículo 144. Infracciones graves."
     ]
   ],
   "facultativos": [
@@ -72149,6 +72269,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-48",
       "Artículo 48. Régimen general."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-1",
+      "Artículo 1. Ordenación del sistema general de equipamie"
     ]
   ],
   "facilitan": [
@@ -73247,6 +73373,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-53",
       "Artículo 53. Infracciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
     ]
   ],
   "facilitador": [
@@ -75985,6 +76117,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title28",
       "art-174",
       "Artículo 174."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificación de la Ley de Cantabria 7/2001"
     ]
   ],
   "fallecimientos": [
@@ -80529,6 +80673,90 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación del Texto Refundido de las Dis"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-9",
+      "Artículo 9. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-14",
+      "Artículo 14. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-19",
+      "Artículo 19. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-21",
+      "Artículo 21. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-24",
+      "Artículo 24. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-26",
+      "Artículo 26. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-28",
+      "Artículo 28. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-40",
+      "Artículo 40. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-43",
+      "Artículo 43. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-46",
+      "Artículo 46. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-49",
+      "Artículo 49. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51",
+      "Artículo 51. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51-ter",
+      "Artículo 51 ter. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "fallarse": [
@@ -80927,6 +81155,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-61",
       "Artículo 61. Políticas de salud."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "facultarse": [
@@ -87825,6 +88059,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "favorecedora": [
@@ -88167,6 +88407,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title1",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "favorecedores": [
@@ -90113,6 +90359,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title4",
       "art-58-septies",
       "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-119",
+      "Artículo 119. Procedimientos de control e inspección."
     ]
   ],
   "facilidades": [
@@ -90965,6 +91217,24 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title6",
       "art-35",
       "Artículo 35. De las zonas protegidas de interés pesquer"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y tipos de zonas de protección p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-32",
+      "Artículo 32. Zonas de herbazales de fanerógamas marinas"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "falda": [
@@ -92285,6 +92555,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title2",
       "art-8",
       "Artículo 8. Principios programáticos de organización y "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-16",
+      "Artículo 16. Promoción de la igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-29",
+      "Artículo 29. Calidad en el empleo."
     ]
   ],
   "factibilidad": [
@@ -93085,6 +93367,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title7",
       "art-69",
       "Artículo 69. Sanciones accesorias."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-71",
+      "Artículo 71. Sanciones accesorias."
     ]
   ],
   "farolas": [
@@ -95081,6 +95369,18 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-142",
+      "Artículo 142. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-145",
+      "Artículo 145. Infracciones muy graves."
     ]
   ],
   "facturae": [
@@ -98151,6 +98451,12 @@ window.BOE_SEARCH_SHARDS["fa"] = {
       "title3",
       "art-19",
       "Artículo 19. Deberes respecto a las personas que puedan"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "facultandola": [

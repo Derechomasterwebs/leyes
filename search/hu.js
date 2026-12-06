@@ -15647,6 +15647,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "humanidad": [
@@ -16165,6 +16171,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-34",
       "Artículo 34. Promoción de la Igualdad de género en los "
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-21",
+      "Artículo 21. Declaración de zonas de gran afluencia tur"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-17",
+      "Artículo 17. Currículo."
     ]
   ],
   "humillen": [
@@ -17041,6 +17059,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-2",
       "Artículo 2. Cursos y masas de agua."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "huerfanos": [
@@ -18797,6 +18821,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "huerfano": [

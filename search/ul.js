@@ -8035,6 +8035,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-55",
       "Artículo 55. T4: Tasa a la pesca fresca."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "ultimandose": [
@@ -8687,6 +8693,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title7",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-30",
+      "Artículo 30. Competencias de la Comisión de Urbanismo d"
     ]
   ],
   "ultrapasar": [

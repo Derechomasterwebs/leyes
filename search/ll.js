@@ -14317,6 +14317,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-95",
       "Artículo 95. Formación de profesionales e investigación"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-7",
+      "Artículo 7. Estrategia de igualdad de género."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-38",
+      "Artículo 38. Licencias."
     ]
   ],
   "llegasen": [
@@ -14403,6 +14415,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-33",
       "Artículo 33. Requisitos."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title5",
+      "art-29",
+      "Artículo 29. Auditores."
     ]
   ],
   "llevanza": [
@@ -18289,6 +18307,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-8",
       "Artículo 8. Difusión de la cultura y la lengua valencia"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "llevarlo": [
@@ -22511,6 +22535,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Actuaciones y convenios."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "llamaran": [
@@ -23759,6 +23789,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-160",
       "Artículo 160. Infracciones administrativas."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "llenado": [
@@ -25653,6 +25689,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-64",
       "Artículo 64. Apartamentos turísticos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "llevo": [
@@ -27531,6 +27573,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "llobregat": [
@@ -27773,6 +27821,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "llanes": [
@@ -29191,6 +29251,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-13",
       "Artículo 13. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-27",
+      "Artículo 27. Inspección del Juego."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "llamativos": [
@@ -29637,6 +29709,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "llagosta": [
@@ -29951,6 +30029,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-53",
       "Artículo 53. Censos."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "llum": [

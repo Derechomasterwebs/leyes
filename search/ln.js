@@ -364,5 +364,13 @@ window.BOE_SEARCH_SHARDS["ln"] = {
       "art-10",
       "Artículo 10. Tramitación telemática de creación de empr"
     ]
+  ],
+  "lnformes": [
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-13",
+      "Artículo 13. lnformes definitivos."
+    ]
   ]
 };

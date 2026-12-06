@@ -29571,6 +29571,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-9",
       "Artículo 9. Régimen jurídico del ente."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-59",
+      "Artículo 59. Creación, modificación, extinción y fusión"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-61",
+      "Artículo 61.Régimen de personal."
     ]
   ],
   "adscritos": [
@@ -49673,6 +49685,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-46",
       "Artículo 46. Requisitos."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-46",
+      "Artículo 46. Requisitos de las máquinas expendedoras."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-29",
+      "Artículo 29. Supuestos y régimen de aplicación."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-40",
+      "Artículo 40. Presentación y admisión de la propuesta de"
     ]
   ],
   "admitido": [
@@ -53883,6 +53913,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-143",
       "Artículo 143. Socios no adscritos a ninguna promoción."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-5",
+      "Artículo 5. Requerimientos previos a la creación de los"
     ]
   ],
   "adquiridos": [
@@ -56079,6 +56115,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-28",
       "Artículo 28. Vinculación de la actividad de la Administ"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación y aprobación del Plan director"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-55",
+      "Artículo 55. Revocación, extinción y caducidad."
     ]
   ],
   "adquiere": [
@@ -60443,6 +60491,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-62",
       "Artículo 62. Intervención temporal."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-13",
+      "Artículo 13. lnformes definitivos."
     ]
   ],
   "adquirira": [
@@ -75219,6 +75273,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-6",
       "Artículo 6. Contenido."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "adaptarlos": [
@@ -83201,6 +83261,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-31",
       "Artículo 31. Administración de la Comunidad Autónoma, O"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-57",
+      "Artículo 57. Adquisición de derechos relacionados con l"
     ]
   ],
   "adscribe": [
@@ -90723,6 +90789,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación parcial de la Ley 5/2002, de "
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-11",
+      "Artículo 11. Modificación de la Ley 5/2002, de 27 de ju"
     ]
   ],
   "adquieren": [
@@ -94411,6 +94483,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-137",
       "Artículo 137. Disposiciones específicas sobre los socio"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-60",
+      "Artículo 60. Promotores para uso propio."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-64-bis",
+      "Artículo 64 bis. Procedimientos de selección de adquire"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "adjudicatario": [
@@ -100501,6 +100591,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title2",
+      "art-7",
+      "Articulo 7. Obligaciones de los promotores de actividad"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-75",
+      "Artículo 75. Vigencia y revocación de las autorizacione"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "administran": [
@@ -103115,6 +103223,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-18",
       "Artículo 18. Ordenación de los puestos de trabajo docen"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
     ]
   ],
   "admitirse": [
@@ -111511,6 +111625,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-9",
       "Artículo 9. Contratos."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-22",
+      "Artículo 22. Reglamentaciones especiales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "adjudiquen": [
@@ -111957,6 +112083,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "adjudicar": [
@@ -121223,6 +121355,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-56",
       "Artículo 56. Infracciones graves y muy graves."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "adjunte": [
@@ -122841,6 +122979,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Transversalidad de género."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title3",
+      "art-24",
+      "Artículo 24. Competencias del Gobierno."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-68",
+      "Artículo 68. Construcción, modernización y reconversión"
     ]
   ],
   "advertido": [
@@ -123281,6 +123437,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "admitieran": [
@@ -123971,6 +124133,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-11",
       "Artículo 11. Asamblea de ratificación."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-30",
+      "Artículo 30. Prohibición de ventas en pirámide."
     ]
   ],
   "adjudicando": [
@@ -132073,6 +132241,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-19",
+      "Artículo 19. Ahorro energético y sostenibilidad."
     ]
   ],
   "adultas": [
@@ -134719,6 +134893,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-24",
       "Artículo 24. Autorización administrativa de explotación"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
     ]
   ],
   "adjuntado": [
@@ -139257,6 +139437,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "adiciones": [
@@ -139577,6 +139763,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "adolezcan": [
@@ -140425,6 +140617,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-21",
       "Artículo 21. Profesoras y profesores adjuntos."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "aducidos": [
@@ -141009,6 +141207,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-6",
       "Artículo 6. Variación de las condiciones de reconocimie"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-27",
+      "Artículo 27. Requisitos generales."
     ]
   ],
   "adjudico": [
@@ -141715,6 +141919,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title7",
       "art-86",
       "Artículo 86. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-30",
+      "Artículo 30. Clasificación y adscripción de los organis"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
     ]
   ],
   "adoptarla": [
@@ -141983,6 +142199,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-15",
       "Artículo 15. Obligaciones y efectos de los museos y col"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "administraran": [
@@ -147307,6 +147529,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-105",
       "Artículo 105. Entidades colaboradoras de adopción inter"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "adhiera": [
@@ -147763,6 +147991,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title4",
       "art-29",
       "Artículo 29. Modelo de información y orientación académ"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones atribuidas a los órganos de parti"
     ]
   ],
   "adentro": [
@@ -150283,6 +150517,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-75",
       "Artículo 75. Enajenación de varias fincas."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-54",
+      "Artículo 54. Supuesto de aplicación."
     ]
   ],
   "adicionara": [
@@ -151157,6 +151397,24 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-8",
       "Artículo 8. De las licencias y las autorizaciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-32",
+      "Artículo 32. Cantidades anticipadas."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-2",
+      "Artículo 2. Reducción por parentesco."
     ]
   ],
   "adeude": [
@@ -152353,6 +152611,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title3",
       "art-5",
       "Artículo 5. Actuaciones de rehabilitación, regeneración"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de regulación."
     ]
   ],
   "adicionen": [
@@ -153677,6 +153941,18 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-16",
       "Artículo 16. Inscripción registral. Sociedad irregular."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title2",
+      "art-34",
+      "Artículo 34. Creación."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-60",
+      "Artículo 60. Estatutos."
     ]
   ],
   "aditivo": [
@@ -157303,6 +157579,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title9",
       "art-62",
       "Artículo 62. Sistemas de gestión comarcal del agua de u"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title2",
+      "art-15",
+      "Artículo 15. Los planes de vivienda en áreas rurales."
     ]
   ],
   "aditividad": [
@@ -159545,6 +159827,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title5",
       "art-10",
       "Artículo 10. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
     ]
   ],
   "adiprem": [
@@ -163937,6 +164225,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-5",
       "Artículo 5. Modificaciones sobre la duración del régime"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-50",
+      "Artículo 50. Duración del régimen legal de protección."
     ]
   ],
   "adicionando": [
@@ -166817,6 +167111,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-97",
       "Artículo 97. Apertura y valoración de las ofertas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "adjudican": [
@@ -167177,6 +167477,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-1",
       "Artículo 1. Modificación de la Ley de Vivienda de Canar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "admitirlo": [
@@ -169815,6 +170121,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title1",
       "art-52",
       "Artículo 52. Competencias."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "admitirles": [
@@ -171465,6 +171777,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title6",
       "art-59",
       "Artículo 59. Consumo de drogas, estupefacientes y susta"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-41",
+      "Artículo 41. Deberes."
     ]
   ],
   "adelantamiento": [
@@ -174187,6 +174505,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title8",
       "art-168",
       "Artículo 168. Modificación del artículo 42 del texto re"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "adveccion": [
@@ -175609,6 +175933,12 @@ window.BOE_SEARCH_SHARDS["ad"] = {
       "title2",
       "art-76",
       "Artículo 76. Clases de escisión."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-30",
+      "Artículo 30. Escalas y categorías."
     ]
   ],
   "adiestradas": [

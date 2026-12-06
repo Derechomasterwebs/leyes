@@ -3771,6 +3771,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-52",
       "Artículo 52. Informes."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-4",
+      "Artículo 4. Requisitos de las candidaturas."
     ]
   ],
   "economicas": [

@@ -8739,6 +8739,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-63",
       "Artículo 63. Devolución y destrucción de las artes y me"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "tramos": [
@@ -38607,6 +38613,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-98",
       "Artículo 98. Modificación del artículo 8 de la Ley 31/1"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "transferidas": [
@@ -42987,6 +42999,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title12",
       "art-100",
       "Artículo 100."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title4",
+      "art-9",
+      "Artículo 9. Naturaleza."
     ]
   ],
   "trazabilidad": [
@@ -45015,6 +45033,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-10",
       "Artículo 10. Sector privado."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
     ]
   ],
   "trabajadoras": [
@@ -53167,6 +53191,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "trimestralmente": [
@@ -61383,6 +61419,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-30",
       "Artículo 30. Normas, decretos y órdenes forales de caza"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title2",
+      "art-5",
+      "Artículo 5. Modificación de la Ley de Cantabria 2/2001,"
     ]
   ],
   "transferir": [
@@ -74981,6 +75023,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-67",
       "Artículo 67. Declaraciones de interés turístico de Cast"
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
     ]
   ],
   "transitar": [
@@ -76961,6 +77009,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-23",
       "Artículo 23. Tipos y prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-35",
+      "Artículo 35. Sanciones."
     ]
   ],
   "transmisiones": [
@@ -86621,6 +86675,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-100",
       "Artículo 100. Transformación de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "transmitan": [
@@ -113019,6 +113079,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-57",
       "Artículo 57. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-11",
+      "Artículo 11. Gestión de la tesorería."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-12",
+      "Artículo 12. Normas en materia de endeudamiento y finan"
     ]
   ],
   "transferido": [
@@ -124661,6 +124733,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-12",
       "Artículo 12. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-58",
+      "Artículo 58. Inicio del procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title3",
+      "art-49",
+      "Artículo 49. Tramitación de las solicitudes."
     ]
   ],
   "trazado": [
@@ -127827,6 +127911,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-81",
       "Artículo 81. Transmisión de las participaciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-76",
+      "Artículo 76. Transmisión de las autorizaciones de const"
     ]
   ],
   "tributacion": [
@@ -141793,6 +141883,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación del texto refundido de las dis"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "tradiciones": [
@@ -143375,6 +143477,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title10",
       "art-108",
       "Artículo 108. Secciones."
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-4",
+      "Artículo 4. Evaluación ambiental de las modificaciones."
     ]
   ],
   "transitos": [
@@ -146943,6 +147051,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Plan de Ordenación con Incidencia Territori"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificaciones puntuales en el ámbito del P"
+    ],
+    [
+      "BOE-A-2010-13490",
+      "title1",
+      "art-3",
+      "Artículo 3. Zonificación de los suelos inicialmente exc"
     ]
   ],
   "tramitarla": [
@@ -147397,6 +147517,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-101",
       "Artículo 101. Modificación del artículo 3 de la Ley 25/"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-10",
+      "Artículo 10. Información general del sector público."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-15",
+      "Artículo 15. Criterios para la incorporación de los med"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title2",
+      "art-5",
+      "Artículo 5. Información para la participación ciudadana"
     ]
   ],
   "transmitidas": [
@@ -148029,6 +148167,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-11",
       "Artículo 11. Régimen de sesiones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-65",
+      "Artículo 65. Formas de transmisión de las viviendas de "
     ]
   ],
   "transcribirse": [
@@ -157895,6 +158039,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-99",
       "Artículo 99. Transformación de otras sociedades en coop"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "transmitirlos": [
@@ -161349,6 +161499,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-21",
       "Artículo 21. Cotos Sociales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "transcurriesen": [
@@ -168581,6 +168737,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title7",
       "art-116",
       "Artículo 116. Modificación del artículo 98 de la Ley 12"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios inspiradores."
     ]
   ],
   "transcurren": [
@@ -170417,6 +170579,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-20",
       "Artículo 20. Elección y nombramiento."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de funcionamiento."
     ]
   ],
   "transferira": [
@@ -172149,6 +172317,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-38",
       "Artículo 38. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen administrativo."
     ]
   ],
   "transfer": [
@@ -174419,6 +174593,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-31",
       "Artículo 31. Servicio de mediación."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidad de la ley."
     ]
   ],
   "traduzca": [
@@ -175365,6 +175545,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-52",
       "Artículo 52. UGP Piedemonte (O)."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title1",
+      "art-3",
+      "Artículo 3. Aplicación del régimen de Concejo abierto."
     ]
   ],
   "transmitirlas": [
@@ -176267,6 +176453,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-106",
       "Artículo 106. Los compromisos singulares."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-32",
+      "Artículo 32. Jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "traumatologia": [
@@ -178375,6 +178585,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-95",
       "Artículo 95. Formación de profesionales e investigación"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios rectores."
     ]
   ],
   "trasteros": [
@@ -178785,6 +179001,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-18",
       "Artículo 18. Infracciones."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-3",
+      "Artículo 3. Concepto de vivienda y anejos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-24",
+      "Artículo 24. La publicidad de los anejos."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-46",
+      "Artículo 46. Otros elementos susceptibles de protección"
     ]
   ],
   "traen": [
@@ -179267,6 +179501,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-23",
       "Artículo 23. Derechos y obligaciones de las personas us"
+    ],
+    [
+      "BOE-A-2010-4180",
+      "title1",
+      "art-3",
+      "Artículo 3. Reversión."
     ]
   ],
   "traductor": [
@@ -181455,6 +181695,30 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-9",
       "Artículo 9. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-929",
+      "title1",
+      "art-3",
+      "Artículo 3. Criterios de representatividad y participac"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-4",
+      "Artículo 4. Funciones atribuidas a los órganos de parti"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title3",
+      "art-6",
+      "Artículo 6. Fomento de la participación."
     ]
   ],
   "transversa": [
@@ -183519,6 +183783,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-28",
+      "Artículo 28. Tenencia de especies de captura prohibida "
     ]
   ],
   "transbordarse": [
@@ -186153,6 +186423,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-88",
       "Artículo 88. Sesión de constitución de la Junta Vecinal"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-26",
+      "Artículo 26. Constitución."
     ]
   ],
   "transmisoras": [
@@ -188377,6 +188653,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-17",
       "Artículo 17. Modificación de la Tasa 40 por servicios a"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-46",
+      "Artículo 46. Otros elementos susceptibles de protección"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-18",
+      "Artículo 18. Requisitos."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-55",
+      "Artículo 55. Requisitos."
     ]
   ],
   "tramitaciones": [
@@ -188751,6 +189045,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title9",
       "art-178",
       "Artículo 178. Modificación del artículo 10 de la Ley 26"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación y aprobación del Plan director"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de ordenación urbanística metropolita"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios."
     ]
   ],
   "traducen": [
@@ -188789,6 +189101,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-32",
       "Artículo 32. Estabilidad presupuestaria y sostenibilida"
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "triangular": [
@@ -189125,6 +189443,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title4",
       "art-146",
       "Artículo 146. Otras reglas particulares para el caso de"
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title3",
+      "art-9",
+      "Artículo 9. Determinaciones mínimas de los instrumentos"
     ]
   ],
   "tranviaria": [
@@ -190911,6 +191235,18 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-41",
       "Artículo 41. Autorizaciones."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-6",
+      "Artículo 6. Nueva redacción del apartado 4 del artículo"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-7",
+      "Artículo 7. Adición de una disposición adicional sexta "
     ]
   ],
   "tractor": [
@@ -191385,6 +191721,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-38",
       "Artículo 38. Otras limitaciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "traviesas": [
@@ -193083,6 +193425,24 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-18",
       "Artículo 18. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-66",
+      "Artículo 66. Entidades representativas del sector pesqu"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "trashumantes": [
@@ -198733,6 +199093,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "transexual": [
@@ -199339,6 +199705,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title5",
       "art-47",
       "Artículo 47. Puntos presenciales de asistencia en el vo"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-16",
+      "Artículo 16. Cese de miembros del Consejo Consultivo."
     ]
   ],
   "transgenicas": [
@@ -203403,6 +203775,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title3",
       "art-169",
       "Artículo 169. Definición."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ],
   "tranviarios": [
@@ -204491,6 +204869,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title2",
       "art-28",
       "Artículo 28. Impulso a producciones culturales."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-48",
+      "Artículo 48. Igualdad en las políticas de bienestar soc"
     ]
   ],
   "translinoleicos": [
@@ -205499,6 +205883,12 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title6",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "trailla": [
@@ -207407,6 +207797,14 @@ window.BOE_SEARCH_SHARDS["tr"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito territorial."
+    ]
+  ],
+  "tria": [
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
     ]
   ]
 };

@@ -15661,6 +15661,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title12",
       "art-119",
       "Artículo 119. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-10",
+      "Artículo 10. Derechos y deberes de los consejeros y con"
     ]
   ],
   "guiara": [
@@ -16887,6 +16893,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-54",
       "Artículo 54. Guardas de Pesca."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title2",
+      "art-13",
+      "Artículo 13. Auxiliares de Policía."
     ]
   ],
   "guinovart": [
@@ -17723,6 +17735,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-20",
       "Artículo 20. Elaboración de la planificación."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-17",
+      "Artículo 17. Formación de responsables de Educación en "
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-20",
+      "Artículo 20. Escuela Oficial de Tiempo Libre."
     ]
   ],
   "guadalquivir": [
@@ -19971,6 +19995,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen de protección, uso y gestión."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-13",
+      "Artículo 13. Modificación de la Ley 20/1999, de 3 de ma"
     ]
   ],
   "guadiamar": [

@@ -5377,6 +5377,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-76",
       "Artículo 76. Consecuencias del incumplimiento de los pr"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación de los artículos 1, 2 y 3 de "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-150",
+      "Artículo 150. Sanciones en materia de pesca profesional"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-153",
+      "Artículo 153. Sanciones en materia de ordenación del se"
     ]
   ],
   "ilicitos": [
@@ -6195,6 +6213,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title8",
       "art-26",
       "Artículo 26. Infracciones del transporte. Sus clases."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "ilustrisima": [
@@ -9185,6 +9209,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-16",
       "Artículo 16. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
     ]
   ],
   "ilustrada": [

@@ -3451,6 +3451,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-10",
       "Artículo 10. Daños en las viviendas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "entendiendo": [
@@ -35411,6 +35417,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-5",
       "Artículo 5. Período impositivo y devengo."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-52",
+      "Artículo 52. Movilidad."
     ]
   ],
   "encuentran": [
@@ -36767,6 +36779,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "envase": [
@@ -39604,6 +39622,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
     ],
     [
       "BOE-A-2011-7408",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
@@ -48515,6 +48539,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-51",
       "Artículo 51. Financiación del Proyecto joven."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "encargada": [
@@ -62661,6 +62691,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-110",
       "Artículo 110. Causas de la disolución."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title4",
+      "art-16",
+      "Artículo 16. Autorización de funcionamiento en régimen "
     ]
   ],
   "encomiendas": [
@@ -72621,6 +72657,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-23",
       "Artículo 23. Acreditación de trámites."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title4",
+      "art-18",
+      "Artículo 18. Presupuesto."
     ]
   ],
   "enjuiciamiento": [
@@ -75087,6 +75129,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-58",
       "Artículo 58. Efectos de la separación."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title5",
+      "art-24",
+      "Artículo 24. Red de Instalaciones de Educación en el Ti"
     ]
   ],
   "energias": [
@@ -80261,6 +80309,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-33",
       "Artículo 33. Denuncias."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-53",
+      "Artículo 53. Votación y escrutinio."
     ]
   ],
   "encuadraran": [
@@ -92153,6 +92207,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-34",
       "Artículo 34. Acciones y medidas principales."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-50",
+      "Artículo 50. Requisitos generales para el ingreso."
     ]
   ],
   "entregarse": [
@@ -98249,6 +98309,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-9",
       "Artículo 9. Puntos de asesoramiento e inicio de tramita"
+    ],
+    [
+      "BOE-A-2010-13217",
+      "title1",
+      "art-2",
+      "Artículo 2. Centros y enseñanzas de la Universidad Euro"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-10",
+      "Artículo 10. Registro."
     ]
   ],
   "envios": [
@@ -102377,6 +102449,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-28",
       "Artículo 28. Publicidad exterior e interior en materia "
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "entregarlos": [
@@ -103161,6 +103239,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-6824",
+      "title1",
+      "articulo-unico",
+      "Artículo único."
     ]
   ],
   "entiendase": [
@@ -110769,6 +110853,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-29",
       "Artículo 29. Gabinete de Crisis de Salud Pública."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "encontrara": [
@@ -116343,6 +116433,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-89",
       "Artículo 89. Comisión Gestora en entidades locales meno"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title4",
+      "art-68",
+      "Artículo 68. Unidades de igualdad de género."
     ]
   ],
   "enjuiciaran": [
@@ -118161,6 +118257,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-53",
       "Artículo 53. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-79",
+      "Artículo 79. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-9",
+      "Artículo 9. Atribuciones del presidente o presidenta."
     ]
   ],
   "entorpezca": [
@@ -120953,6 +121061,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-16",
       "Artículo 16. Productos enológicos."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
     ]
   ],
   "enclavados": [
@@ -127181,6 +127295,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-61",
       "Artículo 61. Participación de las asociaciones de mujer"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title3",
+      "art-16",
+      "Artículo 16. Red de Participación Ciudadana."
     ]
   ],
   "entrenador": [
@@ -129419,6 +129539,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-34",
+      "Artículo 34. Venta de saldos."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title2",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 1/1999, de 12 de mar"
     ]
   ],
   "enganosos": [
@@ -129843,6 +129975,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-21",
       "Artículo 21. Designación, denominación y presentación."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "entablados": [
@@ -131697,6 +131835,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-39",
       "Artículo 39. Reconocimiento de méritos."
+    ],
+    [
+      "BOE-A-2010-3377",
+      "title1",
+      "art-1",
+      "Artículo 1. Planes de evaluación de la función docente."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de actuación."
     ]
   ],
   "encuadrara": [
@@ -133737,6 +133887,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-8",
       "Artículo 8. Las áreas funcionales estables."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "entable": [
@@ -137257,6 +137413,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-212",
       "Artículo 212. Procedimiento para el establecimiento y a"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-78",
+      "Artículo 78. El procedimiento de desahucio administrati"
     ]
   ],
   "enervada": [
@@ -138791,6 +138953,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-27",
       "Artículo 27. Descalificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-50",
+      "Artículo 50. Duración del régimen legal de protección."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-64-bis",
+      "Artículo 64 bis. Procedimientos de selección de adquire"
     ]
   ],
   "enclavada": [
@@ -140513,6 +140693,24 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-37",
       "Artículo 37. Derecho a un espacio personalizado."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title3",
+      "art-13",
+      "Artículo 13. Derecho a un espacio personalizado en las "
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title3",
+      "art-35",
+      "Artículo 35. Tramitación para la autorización."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-53",
+      "Artículo 53. Votación y escrutinio."
     ]
   ],
   "enfasis": [
@@ -141487,6 +141685,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-7",
       "Artículo 7. Instrucción."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
     ]
   ],
   "envoltorios": [
@@ -142977,6 +143181,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-40",
       "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "entregarselos": [
@@ -143739,6 +143949,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-20",
       "Artículo 20. Deberes respecto a la limitación del esfue"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la limitación del esfue"
     ]
   ],
   "enfermero": [
@@ -144011,6 +144227,30 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Creación de categorías."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-21",
+      "Artículo 21. Deberes respecto a la limitación del esfue"
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-2187",
+      "title1",
+      "art-3",
+      "Artículo 3. Ejercicio de la libertad de elección."
     ]
   ],
   "enfermeros": [
@@ -144627,6 +144867,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-17",
       "Artículo 17. Concepto."
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title2",
+      "art-7",
+      "Artículo 7. Cooperación y colaboración entre las admini"
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-15",
+      "Artículo 15. La secretaría."
     ]
   ],
   "ensayadas": [
@@ -144967,6 +145219,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-23",
       "Artículo 23. Evaluación del impacto de género."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-6",
+      "Artículo 6. Informe de evaluación de impacto de género."
     ]
   ],
   "enfrentan": [
@@ -148813,6 +149071,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-12",
+      "Artículo 12. Casinos de juego."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "enmarcaran": [
@@ -149743,6 +150013,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "endosados": [
@@ -150057,6 +150339,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-26",
       "Artículo 26. Plazo de emisión de los dictámenes."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
     ]
   ],
   "entregarle": [
@@ -150513,6 +150801,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-45",
       "Artículo 45. Responsabilidad por las infracciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "entrego": [
@@ -150911,6 +151211,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-7",
       "Artículo 7. Comunicación de las voluntades anticipadas "
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title2",
+      "art-6",
+      "Artículo 6. Creación, modificación o supresión de vegue"
     ]
   ],
   "encuesta": [
@@ -153939,6 +154245,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-2",
       "Artículo 2. Función de servicio público."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-18",
+      "Artículo 18. Establecimientos hoteleros y buques de pas"
     ]
   ],
   "enajenante": [
@@ -157109,6 +157421,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-35",
       "Artículo 35. El derecho de adquisición. Derechos reales"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-65",
+      "Artículo 65. Formas de transmisión de las viviendas de "
     ]
   ],
   "enviarle": [
@@ -158861,6 +159179,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5. Procedimiento para la emisión de los inform"
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-14",
+      "Artículo 14. Cese."
     ]
   ],
   "enfocada": [
@@ -161477,6 +161801,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-4",
       "Artículo 4. Ámbito temporal."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-27",
+      "Artículo 27. Grupos políticos."
     ]
   ],
   "enjuiciamineto": [
@@ -162075,6 +162405,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-78",
       "Artículo 78. Centros de recuperación de fauna silvestre"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "endogamia": [
@@ -164811,6 +165147,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "entorpecerse": [
@@ -165339,6 +165681,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title6",
       "art-133",
       "Artículo 133."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title6",
+      "art-30",
+      "Artículo 30. Créditos, anteproyecto de presupuestos y c"
     ]
   ],
   "eneficiario": [
@@ -165635,6 +165983,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title2",
       "art-46",
       "Artículo 46. Ejercicio del derecho de recuperación."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-16",
+      "Artículo 16. Comité de auditoría."
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-21",
+      "Artículo 21. Nombramiento, retribuciones y régimen jurí"
     ]
   ],
   "encubiertos": [
@@ -167235,6 +167595,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-62",
       "Artículo 62. Objeto de los conciertos."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "encomendantes": [
@@ -170135,6 +170501,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-65",
+      "Artículo 65. Infracciones graves."
     ]
   ],
   "entrevistado": [
@@ -171615,6 +171987,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "enm": [
@@ -171649,6 +172027,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-29",
       "Artículo 29. Criterios para el establecimiento de la Re"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "energiaen": [
@@ -172369,6 +172759,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title3",
       "art-74",
       "Artículo 74. Especializaciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "entranasen": [
@@ -173079,6 +173475,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-25",
       "Artículo 25. Participación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title5",
+      "art-66",
+      "Artículo 66. Incumplimiento de la obligación de present"
     ]
   ],
   "engranan": [
@@ -173921,6 +174323,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "endocrinologia": [
@@ -174485,6 +174893,18 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-176",
       "Artículo 176. Protección de espacios naturales y declar"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-4679",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
     ]
   ],
   "enervara": [
@@ -175265,6 +175685,12 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title4",
       "art-62",
       "Artículo 62. Investigación biomédica."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-46",
+      "Artículo 46. Investigación biomédica."
     ]
   ],
   "enbuen": [
@@ -176035,6 +176461,38 @@ window.BOE_SEARCH_SHARDS["en"] = {
       "title5",
       "art-23",
       "Artículo 23. Clasificación de las infracciones."
+    ]
+  ],
+  "enclusa": [
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-2",
+      "Artículo 2. Delimitación y declaración de utilidad públ"
+    ]
+  ],
+  "encadenacion": [
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
+    ]
+  ],
+  "endemicidad": [
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
+    ]
+  ],
+  "encubriesen": [
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-60",
+      "Artículo 60. Sujetos responsables."
     ]
   ]
 };

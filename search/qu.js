@@ -9115,6 +9115,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-103",
       "Artículo 103. El proyecto educativo."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-24",
+      "Artículo 24. Documentación del Plan director urbanístic"
     ]
   ],
   "quality": [
@@ -15483,6 +15489,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-33",
       "Artículo 33. Compensación por razón de servicio público"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-6",
+      "Artículo 6. Elección, designación y nombramiento de los"
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-8",
+      "Artículo 8. Elección."
+    ],
+    [
+      "BOE-A-2010-10602",
+      "title2",
+      "art-10",
+      "Artículo 10. Cese."
     ]
   ],
   "queja": [
@@ -18133,6 +18163,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Control parlamentario."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-16",
+      "Artículo 16. Elección, nombramiento y duración del mand"
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-19",
+      "Artículo 19. Cese."
     ]
   ],
   "quieran": [
@@ -26509,6 +26551,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-16",
       "Artículo 16. Cese."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title4",
+      "art-22",
+      "Artículo 22. Quórums y adopción de acuerdos."
     ]
   ],
   "quitas": [
@@ -29631,6 +29679,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-33",
+      "Artículo 33. Sanciones."
     ]
   ],
   "quincena": [
@@ -30867,6 +30921,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-17",
       "Artículo 17. Asistencia sanitaria."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-45",
+      "Artículo 45. Perspectiva de género en el Sistema Sanita"
     ]
   ],
   "queriendo": [
@@ -31472,6 +31532,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
     ],
     [
       "BOE-A-2011-7408",
+      "title4",
+      "art-24",
+      "Artículo 24. Apoyo a la familia y personas cuidadoras."
+    ],
+    [
+      "BOE-A-2010-8326",
       "title4",
       "art-24",
       "Artículo 24. Apoyo a la familia y personas cuidadoras."
@@ -32197,6 +32263,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title6",
       "art-48",
       "Artículo 48. Extinción, remate, vigilancia, investigaci"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "quieren": [
@@ -32577,6 +32649,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-23",
+      "Artículo 23. Determinaciones del Plan director urbaníst"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-105",
+      "Artículo 105. Programa de capacitación profesional náut"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "quemador": [
@@ -32733,6 +32829,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title8",
       "art-42",
       "Artículo 42. El comité ejecutivo del Consejo de Cámaras"
+    ],
+    [
+      "BOE-A-2010-12769",
+      "title3",
+      "art-9",
+      "Artículo 9. Reglamento de participación de expositores."
     ]
   ],
   "quirurgico": [
@@ -34703,6 +34805,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-65",
       "Artículo 65. Registro de capturas."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "qua": [

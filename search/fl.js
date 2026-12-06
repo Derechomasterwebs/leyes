@@ -1263,6 +1263,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title7",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "fletes": [
@@ -2172,6 +2178,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
     ],
     [
       "BOE-A-2016-478",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
+    ],
+    [
+      "BOE-A-2010-931",
       "title1",
       "art-4",
       "Artículo 4. Modificación de las tasas aplicables por la"
@@ -8955,6 +8967,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-20",
       "Artículo 20. Especies objeto de pesca."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-31",
+      "Artículo 31. Competencias del Área Metropolitana de Bar"
     ]
   ],
   "fletamento": [
@@ -9883,6 +9901,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-103",
       "Artículo 103. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
     ]
   ],
   "flete": [
@@ -11119,6 +11143,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title5",
       "art-120",
       "Artículo 120. Principios de equidad."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-5",
+      "Artículo 5. Beneficiarias."
     ]
   ],
   "flexibles": [
@@ -13523,6 +13553,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title4",
       "art-41",
       "Artículo 41. Directrices para la recuperación y conserv"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "flexibilizaciones": [
@@ -16551,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-32",
       "Artículo 32. Modulaciones generales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title3",
+      "art-19",
+      "Artículo 19. Establecimientos con libertad horaria."
     ]
   ],
   "floristerias": [

@@ -30149,6 +30149,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Concepto y funciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-108",
+      "Artículo 108. Ámbito."
     ]
   ],
   "suma": [
@@ -32519,6 +32525,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-31",
       "Artículo 31. Las empresas de base tecnológica (EBT) y l"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-38",
+      "Artículo 38. Entidades colaboradoras."
+    ],
+    [
+      "BOE-A-2010-1712",
+      "title1",
+      "art-3",
+      "Artículo 3. Competencias y funciones del Consejo Social"
     ]
   ],
   "suspension": [
@@ -58641,6 +58659,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-18",
       "Artículo 18. Adscripción del Observatorio Regional de M"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "supondra": [
@@ -60007,6 +60031,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-60",
       "Artículo 60. Fomento de proyectos de capacitación de la"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-14",
+      "Artículo 14. Personalidad jurídica y capacidad de obrar"
     ]
   ],
   "sustituya": [
@@ -90741,6 +90771,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-16",
       "Artículo 16. Reorganización de los instrumentos de gest"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-65",
+      "Artículo 65. Formas de transmisión de las viviendas de "
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title3",
+      "art-56",
+      "Artículo 56. Creación, modificación, transformación, fu"
     ]
   ],
   "subsidiario": [
@@ -93877,6 +93919,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-7",
       "Artículo 7. Modificaciones sobre planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-32",
+      "Artículo 32. Jefatura del Cuerpo."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title2",
+      "art-8",
+      "Artículo 8. Tenientes de Alcalde."
     ]
   ],
   "sufragio": [
@@ -103263,6 +103317,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-49",
       "Artículo 49. Asociación para prestar servicios policial"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-5",
+      "Artículo 5. Asociación de municipios para la prestación"
     ]
   ],
   "sustituto": [
@@ -106717,6 +106777,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-86",
       "Artículo 86. Actuación administrativa."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title4",
+      "art-20",
+      "Artículo 20. Escuela Oficial de Tiempo Libre."
     ]
   ],
   "sustituira": [
@@ -117247,6 +117313,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Funcionamiento."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title5",
+      "art-41",
+      "Artículo 41. Configuración."
     ]
   ],
   "sustituir": [
@@ -133821,6 +133893,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-55",
       "Artículo 55. Delegaciones y Comisiones Delegadas."
+    ],
+    [
+      "BOE-A-2010-1710",
+      "title3",
+      "art-11",
+      "Artículo 11. Funcionamiento de la Asamblea."
     ]
   ],
   "supranacional": [
@@ -135563,6 +135641,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Agencia Tributaria de Galicia."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-19",
+      "Artículo 19. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "suprimido": [
@@ -149113,6 +149203,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title3",
+      "art-18",
+      "Artículo 18. Consulta preceptiva."
     ]
   ],
   "supervisa": [
@@ -150613,6 +150709,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-92",
       "Artículo 92. Obligaciones de información."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-18",
+      "Artículo 18. Vicepresidentes."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-1",
+      "Artículo 1. Base liquidable."
+    ],
+    [
+      "BOE-A-2010-9420",
+      "title2",
+      "art-12",
+      "Artículo 12. El Pleno."
     ]
   ],
   "subrogatoria": [
@@ -153267,6 +153381,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-9",
       "Artículo 9. Funciones de los Jefes de Servicios Asisten"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-8",
+      "Artículo 8. Atribuciones del Consejo Metropolitano."
     ]
   ],
   "sustitutos": [
@@ -167075,6 +167195,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "articulo-tercero-modificacion-de-la-ley-4-2009-de-14-de-mayo",
       "Artículo tercero. Modificación de la Ley 4/2009, de 14 "
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title3",
+      "art-7",
+      "Artículo 7. Subsanación de las causas de inelegibilidad"
     ]
   ],
   "suministrarle": [
@@ -175447,6 +175573,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-5",
       "Artículo 5. Integrantes obligatorias de las entidades d"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-11",
+      "Artículo 11. Modificación de la Ley de Cantabria 9/2006"
     ]
   ],
   "supera": [
@@ -177491,6 +177623,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-45",
       "Artículo 45. Dispensa."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title5",
+      "art-13",
+      "Artículo 13. Mandato."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-7",
+      "Artículo 7. Plazo del mandato."
     ]
   ],
   "subvencionados": [
@@ -180685,6 +180829,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-87",
       "Artículo 87. Determinación de los resultados del ejerci"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title1",
+      "art-7",
+      "Artículo 7. Autorizaciones."
     ]
   ],
   "subvencionado": [
@@ -183553,6 +183703,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-68",
       "Artículo 68. Aportaciones voluntarias."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "subsistiendo": [
@@ -187005,6 +187161,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-29",
       "Artículo 29. Principios generales de ejercicio de la po"
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-4",
+      "Artículo 4. Presentación de candidaturas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-12",
+      "Artículo 12. Modificación de la Ley de Cantabria 2/2001"
     ]
   ],
   "subseccion": [
@@ -188997,6 +189171,36 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-137",
       "Artículo 137. Disposiciones específicas sobre los socio"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-9",
+      "Artículo 9. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-24",
+      "Artículo 24. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-35",
+      "Artículo 35. Regla de mantenimiento de los bienes o der"
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-40",
+      "Artículo 40. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-49",
+      "Artículo 49. Regla de mantenimiento."
     ]
   ],
   "subrogarse": [
@@ -200265,6 +200469,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-22",
       "Artículo 22. La Administración pública consumidora."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title4",
+      "art-27",
+      "Artículo 27. Comités de Ética Asistencial."
     ]
   ],
   "sufriera": [
@@ -200401,6 +200611,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-32",
       "Artículo 32. Elección de los consejeros."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title3",
+      "art-19",
+      "Artículo 19. Cese."
     ]
   ],
   "supervisen": [
@@ -208047,6 +208263,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-10",
       "Artículo 10. Requisitos generales."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title2",
+      "art-6",
+      "Artículo 6. Competencias de la Administración de la Com"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-67",
+      "Artículo 67. El visado de las transmisiones y arrendami"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title6",
+      "art-86",
+      "Artículo 86. Requisitos para acceder al programa de fom"
     ]
   ],
   "supermercados": [
@@ -209859,6 +210093,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-22",
       "Artículo 22. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title6",
+      "art-61",
+      "Artículo 61. Concurrencia de actuaciones con el orden j"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-11",
+      "Artículo 11. Sistema de ventanilla única."
     ]
   ],
   "supranacionales": [
@@ -217611,6 +217857,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios generales de la Ley."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "subvencionada": [
@@ -220107,6 +220359,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-25",
       "Artículo 25. Sistemas de ingreso y provisión."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-4",
+      "Artículo 4. Creación de Cuerpos de Policía Local."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-30",
+      "Artículo 30. Escalas y categorías."
     ]
   ],
   "subsanare": [
@@ -223493,6 +223757,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-54",
       "Artículo 54. Medidas de actuación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "surjan": [
@@ -225557,6 +225833,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-94",
       "Artículo 94. Sustitución del Alcalde Pedáneo."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title2",
+      "art-11",
+      "Artículo 11. El presidente o presidenta y los vicepresi"
     ]
   ],
   "subsanados": [
@@ -229411,6 +229693,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title7",
       "art-79",
       "Artículo 79."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title7",
+      "art-16",
+      "Artículo 16. Comparecencias de los senadores o de las s"
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-21",
+      "Artículo 21. Foros de consulta."
+    ],
+    [
+      "BOE-A-2010-10985",
+      "title4",
+      "art-22",
+      "Artículo 22. Paneles ciudadanos."
     ]
   ],
   "suspendan": [
@@ -230581,6 +230881,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title9",
       "art-121",
       "Artículo 121. Libre designación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-121",
+      "Artículo 121. Régimen de las medidas provisionales."
     ]
   ],
   "subsista": [
@@ -232037,6 +232343,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-12",
       "Artículo 12. Modificación parcial de la Ley 9/2001, de "
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title5",
+      "art-38",
+      "Artículo 38. Derechos individuales."
     ]
   ],
   "suprainsular": [
@@ -232403,6 +232715,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Competencias comarcales."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias."
     ]
   ],
   "sustantividad": [
@@ -233711,6 +234029,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-108",
       "Artículo 108. Análisis técnico del expediente y Declara"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-155",
+      "Artículo 155. Suspensión condicional de las sanciones."
     ]
   ],
   "subescala": [
@@ -235949,6 +236273,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Base imponible."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ],
   "subvencionable": [
@@ -244837,6 +245167,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-8",
       "Artículo 8. Principios rectores de la mediación familia"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title2",
+      "art-31",
+      "Artículo 31. Contenido de las peticiones."
     ]
   ],
   "subestimados": [
@@ -246783,6 +247119,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-25",
+      "Artículo 25. Tramitación y aprobación del Plan director"
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title4",
+      "art-27",
+      "Artículo 27. Plan de ordenación urbanística metropolita"
     ]
   ],
   "subida": [
@@ -247097,6 +247445,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-1",
       "Artículo 1. Texto Refundido de las disposiciones dictad"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "surtido": [
@@ -252853,6 +253207,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-38",
       "Artículo 38. Procedimiento disciplinario."
+    ],
+    [
+      "BOE-A-2010-12423",
+      "title6",
+      "art-15",
+      "Artículo 15. Vacantes."
     ]
   ],
   "surta": [
@@ -254125,6 +254485,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-19",
       "Artículo 19. Requisitos para la calificación como integ"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-45",
+      "Artículo 45. Clases de viviendas de protección pública."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "superviviente": [
@@ -254541,6 +254913,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-6",
       "Artículo 6. Cláusulas generales."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-6",
+      "Artículo 6. Supuestos de aplicación."
     ]
   ],
   "sumado": [
@@ -258783,6 +259161,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-50",
       "Artículo 50. Inicio e instrucción del procedimiento san"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-104",
+      "Artículo 104. Infracciones leves."
     ]
   ],
   "sustrato": [
@@ -259049,6 +259433,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-32",
+      "Artículo 32. Zonas de herbazales de fanerógamas marinas"
     ]
   ],
   "sumatorio": [
@@ -259497,6 +259887,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Promoción del empleo."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title3",
+      "art-40",
+      "Artículo 40. Eliminación y reducción de cargas administ"
     ]
   ],
   "sucesorio": [
@@ -261821,6 +262217,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-52",
       "Artículo 52. Redes de colaboración ciudadana contra la "
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-22",
+      "Artículo 22. Competencias."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title4",
+      "art-25",
+      "Artículo 25. Iniciativa normativa y procedimiento de el"
     ]
   ],
   "superfluas": [
@@ -264769,6 +265177,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-169",
       "Artículo 169. Competencia para la formalización de las "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-122",
+      "Artículo 122. Alcance de las medidas provisionales."
     ]
   ],
   "subastado": [
@@ -265189,6 +265603,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-75",
       "Artículo 75. Transmisión de las aportaciones."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title5",
+      "art-31",
+      "Artículo 31. Subrogación."
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title5",
+      "art-32",
+      "Artículo 32. Integración de personal."
     ]
   ],
   "sujetando": [
@@ -266593,6 +267019,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-33",
       "Artículo 33. Trazabilidad."
+    ],
+    [
+      "BOE-A-2010-10216",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "subestacion": [
@@ -267413,6 +267845,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-45",
       "Artículo 45. Concepto."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-14",
+      "Artículo 14. Competencias generales."
+    ],
+    [
+      "BOE-A-2010-14562",
+      "title3",
+      "art-18",
+      "Artículo 18. Formas de gestión y de financiación de los"
     ]
   ],
   "sustentacion": [
@@ -272105,6 +272549,30 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-69",
       "Artículo 69. Especies silvestres amenazadas."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-7",
+      "Artículo 7. Criterios para la catalogación o descatalog"
     ]
   ],
   "sufragado": [
@@ -274443,6 +274911,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "subacuaticas": [
@@ -274823,6 +275297,42 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title7",
+      "art-106",
+      "Artículo 106. Formación para el ejercicio de actividade"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-108",
+      "Artículo 108. Ámbito."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-110",
+      "Artículo 110. Actividades subacuáticas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title8",
+      "art-114",
+      "Artículo 114. Centros de inmersión."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-128",
+      "Artículo 128. Responsabilidades."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "suplidas": [
@@ -276989,6 +277499,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title3",
+      "art-20",
+      "Artículo 20. Deberes respecto a las personas que puedan"
     ]
   ],
   "subinspeccion": [
@@ -277703,6 +278219,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-27",
       "Artículo 27. Descalificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-50",
+      "Artículo 50. Duración del régimen legal de protección."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-64-bis",
+      "Artículo 64 bis. Procedimientos de selección de adquire"
     ]
   ],
   "suicidio": [
@@ -279543,6 +280077,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-28",
       "Artículo 28. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title4",
+      "art-51",
+      "Artículo 51. Votación."
     ]
   ],
   "subliminal": [
@@ -280043,6 +280583,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-13",
       "Artículo 13. Inscripción de la cooperativa."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-39",
+      "Artículo 39. Procedimiento."
     ]
   ],
   "subrogue": [
@@ -280273,6 +280819,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-67",
       "Artículo 67. Contratos de explotación de bienes o derec"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-72",
+      "Artículo 72. Prohibiciones y limitaciones en las vivien"
     ]
   ],
   "suspensivas": [
@@ -283301,6 +283853,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-4",
       "Artículo 4. Fundamentos básicos del modelo de prevenció"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación del Catálogo Canario de Especi"
     ]
   ],
   "subdelegarse": [
@@ -284495,6 +285053,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-4",
       "Artículo 4. Principio de estabilidad presupuestaria."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title1",
+      "art-4",
+      "Artículo 4. Igualdad en el derecho de acceso a una vivi"
     ]
   ],
   "sufrimiento": [
@@ -286093,6 +286657,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "subdividira": [
@@ -287259,6 +287829,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-82",
       "Artículo 82. Bonificaciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "subastada": [
@@ -291713,6 +292289,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-87",
       "Artículo 87. Infracciones muy graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-1",
+      "Artículo 1. Catálogo Canario de Especies Protegidas y B"
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-3",
+      "Artículo 3. Especies Protegidas de Canarias."
     ]
   ],
   "subalternos": [
@@ -296233,6 +296827,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-12",
       "Artículo 12. Directrices para la mejora de los equipami"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title3",
+      "art-10",
+      "Artículo 10. Gastos y subvenciones electorales."
     ]
   ],
   "subsanarlos": [
@@ -298209,6 +298809,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-10",
       "Artículo 10. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-36",
+      "Artículo 36. Relaciones de convivencia de ayuda mutua."
     ]
   ],
   "subsahariana": [
@@ -298439,6 +299045,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-47",
       "Artículo 47. Plan de infraestructuras de servicios soci"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title4",
+      "art-59",
+      "Artículo 59. Creación, modificación, extinción y fusión"
     ]
   ],
   "sut": [
@@ -301807,6 +302419,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
     ]
   ],
   "sufriran": [
@@ -302763,6 +303381,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-46",
       "Artículo 46. Garantías del sistema de voto electrónico."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "supiese": [
@@ -304685,6 +305309,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title3",
       "art-13",
       "Artículo 13. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-8",
+      "Artículo 8. Modificación de las Tasas aplicables por la"
     ]
   ],
   "sujetandolo": [
@@ -305955,6 +306585,24 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title6",
       "art-39",
       "Artículo 39. Prohibiciones en todas las aguas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-37",
+      "Artículo 37. Modalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-38",
+      "Artículo 38. Licencias."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-14",
+      "Artículo 14. Modificación de la Ley de Cantabria 6/2002"
     ]
   ],
   "sucederse": [
@@ -308367,6 +309015,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-74",
       "Artículo 74. Protección del patrimonio cultural del Mar"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title10",
+      "art-48",
+      "Artículo 48. Asistencia de la Administración de la Comu"
     ]
   ],
   "supieran": [
@@ -309653,6 +310307,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title20",
       "art-389",
       "Artículo 389."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title4",
+      "art-29",
+      "Artículo 29. Constancia del doble precio."
     ]
   ],
   "sugestivas": [
@@ -312285,6 +312945,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación de la agencia."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-10",
+      "Artículo 10. Modificación de la Ley 11/2002, de 18 de d"
     ]
   ],
   "sufriese": [
@@ -312765,6 +313431,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-85",
       "Artículo 85. Modificación de la Ley 5/1999, de 13 de ab"
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title2",
+      "art-19",
+      "Artículo 19. Máquinas de juego."
     ]
   ],
   "subagrupaciones": [
@@ -312949,6 +313621,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-49-sexies",
       "Artículo 49 sexies. Cooperación y colaboración administ"
+    ],
+    [
+      "BOE-A-2010-13242",
+      "title1",
+      "art-27",
+      "Artículo 27. Representación y defensa en juicio."
     ]
   ],
   "subsuperficies": [
@@ -313287,6 +313965,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-24",
       "Artículo 24. Supletoriedad."
+    ],
+    [
+      "BOE-A-2010-6556",
+      "title1",
+      "art-10",
+      "Artículo 10. Supletoriedad del Reglamento del Parlament"
     ]
   ],
   "subordine": [
@@ -313685,6 +314369,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-34",
       "Artículo 34. Modificación de la Ley 1/2013, de 7 de mar"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title4",
+      "art-32",
+      "Artículo 32. Jefatura del Cuerpo."
     ]
   ],
   "sup": [
@@ -314659,6 +315349,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title8",
       "art-111",
       "Artículo 111. Fases de ejecución."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-18",
+      "Artículo 18. Modificaciones de la Ley 10/2006, de 17 de"
     ]
   ],
   "sucedieron": [
@@ -314807,6 +315503,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title5",
       "art-30",
       "Artículo 30. Modificación de la Ley 9/2010, de 30 de ag"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title4",
+      "art-37",
+      "Artículo 37. Obligatoriedad del depósito."
     ]
   ],
   "subcomarcal": [
@@ -315019,6 +315721,12 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-29",
       "Artículo 29. Acceso por el paciente."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales que informan la actuac"
     ]
   ],
   "subdesarrollo": [
@@ -316351,6 +317059,18 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title4",
       "art-55",
       "Artículo 55. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-26",
+      "Artículo 26. Incentivos a la contratación de mujeres."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-39",
+      "Artículo 39. Marca de Excelencia Canaria en igualdad."
     ]
   ],
   "sumidos": [
@@ -317711,6 +318431,14 @@ window.BOE_SEARCH_SHARDS["su"] = {
       "title2",
       "art-78",
       "Artículo 78. Participaciones voluntarias."
+    ]
+  ],
+  "sublista": [
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de las tasas aplicables por la"
     ]
   ]
 };

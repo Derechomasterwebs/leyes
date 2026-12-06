@@ -10267,6 +10267,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-152",
       "Artículo 152. Modificación del artículo 2 de la Ley 10/"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "mantiene": [
@@ -20473,6 +20479,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title11",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "maniobra": [
@@ -26663,6 +26675,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-65",
       "Artículo 65. Comercialización y transporte de piezas de"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-85",
+      "Artículo 85. Objetivos de las ayudas y subvenciones par"
     ]
   ],
   "matricula": [
@@ -45573,6 +45591,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 8/1997, de 23 de dic"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "mantendran": [
@@ -51483,6 +51507,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-21",
       "Artículo 21. Becas y ayudas al estudio."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-22",
+      "Artículo 22. Igualdad de oportunidades en la Educación "
     ]
   ],
   "maximos": [
@@ -73655,6 +73685,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-26",
       "Artículo 26. Medidas del sector público."
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title2",
+      "art-9",
+      "Artículo 9. Derecho a realizar la declaración de volunt"
     ]
   ],
   "magistrados": [
@@ -82873,6 +82909,24 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-18",
       "Artículo 18. Procedimiento de tasación conjunta."
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title5",
+      "art-53",
+      "Artículo 53. Procedimiento de calificación."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-7",
+      "Artículo 7. Uniformidad e identificación."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "mantenidos": [
@@ -90861,6 +90915,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-91",
       "Artículo 91. Fondo de Promoción y Formación Cooperativa"
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
     ]
   ],
   "marcan": [
@@ -90893,6 +90953,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-76",
       "Artículo 76. Emprendimiento."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-15",
+      "Artículo 15. Principio de igualdad en la educación."
     ]
   ],
   "margenes": [
@@ -98559,6 +98625,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-71",
       "Artículo 71. Potestades de las entidades locales menore"
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "maquetas": [
@@ -104839,6 +104911,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-25",
       "Artículo 25. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-13203",
+      "title4",
+      "art-30",
+      "Artículo 30. Infracciones muy graves."
     ]
   ],
   "marital": [
@@ -108011,6 +108089,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-37",
       "Artículo 37. Formación en materia de violencia sobre la"
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title2",
+      "art-13",
+      "Artículo 13. Régimen de incompatibilidades."
     ]
   ],
   "magistrada": [
@@ -109549,6 +109633,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-85",
       "Artículo 85. La red de senderos (B)."
+    ],
+    [
+      "BOE-A-2010-1397",
+      "title2",
+      "art-4",
+      "Artículo 4. Condiciones generales de las instalaciones "
     ]
   ],
   "mantenida": [
@@ -112389,6 +112479,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "materializa": [
@@ -118095,6 +118191,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title1",
+      "art-34",
+      "Artículo 34. Bienes comunes de los cónyuges."
     ]
   ],
   "marisquera": [
@@ -118265,6 +118367,84 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-9",
+      "Artículo 9. Las licencias y el permiso especial de pesc"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza de las licencias."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-18",
+      "Artículo 18. Efectos de la falta de actividad de marisq"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-23",
+      "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y tipos de zonas de protección p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-33",
+      "Artículo 33. Declaración de zona de protección pesquera"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-34",
+      "Artículo 34. Actuaciones susceptibles de afectar a los "
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title5",
+      "art-96",
+      "Artículo 96. Naturaleza y contenido del Registro."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "mancomunada": [
@@ -119563,6 +119743,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-40",
       "Artículo 40. Procedimiento iniciado mediante convocator"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title5",
+      "art-96",
+      "Artículo 96. Naturaleza y contenido del Registro."
     ]
   ],
   "matriculas": [
@@ -125533,6 +125719,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title7",
       "art-64",
       "Artículo 64. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title1",
+      "art-4",
+      "Artículo 4. Actividad comercial mayorista."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-47",
+      "Artículo 47. Concepto."
     ]
   ],
   "manejen": [
@@ -126181,6 +126379,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-6",
       "Artículo 6. Obligaciones con respecto a los animales de"
+    ],
+    [
+      "BOE-A-2010-929",
+      "title2",
+      "art-5",
+      "Artículo 5. Ejercicio de la participación."
     ]
   ],
   "maestro": [
@@ -128829,6 +129033,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title6",
       "art-57",
       "Artículo 57. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-6105",
+      "title5",
+      "art-56",
+      "Artículo 56. Principios generales."
     ]
   ],
   "manipular": [
@@ -129557,6 +129767,36 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title8",
       "art-86",
       "Artículo 86. Infracciones graves y sus sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-135",
+      "Artículo 135. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-138",
+      "Artículo 138. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-144",
+      "Artículo 144. Infracciones graves."
     ]
   ],
   "marquista": [
@@ -130393,6 +130633,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-13",
       "Artículo 13. Informes."
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title3",
+      "art-56",
+      "Artículo 56. Derecho al embarazo y la maternidad."
     ]
   ],
   "marginales": [
@@ -131991,6 +132237,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-7",
       "Artículo 7. Principios generales de actuación administr"
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title3",
+      "art-22",
+      "Artículo 22. Responsabilidad en el uso y habitabilidad "
+    ],
+    [
+      "BOE-A-2010-14849",
+      "title9",
+      "art-102",
+      "Artículo 102. Infracciones muy graves."
     ]
   ],
   "matematico": [
@@ -136111,6 +136369,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto y formas de violencia de género."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "matroneria": [
@@ -139807,6 +140071,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-79",
       "Artículo 79. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title6",
+      "art-33",
+      "Artículo 33. Infracciones graves."
     ]
   ],
   "manipuladas": [
@@ -143903,6 +144173,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title5",
       "art-60",
       "Artículo 60. Infracciones por incumplimiento de los req"
+    ],
+    [
+      "BOE-A-2010-7860",
+      "title5",
+      "art-16",
+      "Artículo 16. Fines y funciones de los órganos de gestió"
     ]
   ],
   "marchamadores": [
@@ -145533,6 +145809,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-10",
       "Artículo 10. Lenguaje no sexista e imagen pública de la"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-4",
+      "Artículo 4. Tratamiento del género en las denominacione"
     ]
   ],
   "manteniendolos": [
@@ -145819,6 +146101,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-14",
       "Artículo 14. Modificación de la Ley 4/2011, de 10 de ma"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-14",
+      "Artículo 14. Modificación de la Ley 6/1994, de 28 de ju"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title4",
+      "art-16",
+      "Artículo 16. Modificación de la Ley 1/1985, de 23 de en"
     ]
   ],
   "mataro": [
@@ -145921,6 +146215,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. Transformación de fundaciones del sector pú"
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-8",
+      "Artículo 8. Ubicación del nuevo juzgado de Manacor."
+    ],
+    [
+      "BOE-A-2010-13432",
+      "title1",
+      "art-9",
+      "Artículo 9. Ampliación del equipamiento de uso deportiv"
     ]
   ],
   "marmoleria": [
@@ -148815,6 +149121,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-1",
       "Artículo 1. De los créditos iniciales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-15",
+      "Artículo 15. Modificación de la Ley de Cantabria 7/2002"
     ]
   ],
   "martin": [
@@ -149103,6 +149415,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la catalogación, descataloga"
     ]
   ],
   "masificada": [
@@ -152077,6 +152395,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title4",
+      "art-95",
+      "Artículo 95. Medidas de fomento."
     ]
   ],
   "matematicos": [
@@ -153243,6 +153567,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-76",
       "Artículo 76. Modificación de la Ley 6/2002, de 18 de oc"
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-55",
+      "Artículo 55. Ejercicio de la actividad comercial."
     ]
   ],
   "marchar": [
@@ -155707,6 +156043,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-9",
       "Artículo 9. Medios personales asociados a la delegación"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title2",
+      "art-5",
+      "Artículo 5. Administración electoral."
     ]
   ],
   "maya": [
@@ -156359,6 +156701,54 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-25",
+      "Artículo 25. Fondos mínimos y vedas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-29",
+      "Artículo 29. Finalidad y tipos de zonas de protección p"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-30",
+      "Artículo 30. Reservas pesqueras o marisqueras."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-141",
+      "Artículo 141. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-146",
+      "Artículo 146. Tipos de sanciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-150",
+      "Artículo 150. Sanciones en materia de pesca profesional"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-153",
+      "Artículo 153. Sanciones en materia de ordenación del se"
     ]
   ],
   "martillos": [
@@ -157575,6 +157965,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-7",
       "Artículo 7. Prohibiciones."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
     ]
   ],
   "mandare": [
@@ -158092,6 +158488,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
     ],
     [
       "BOE-A-2011-404",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4679",
       "title1",
       "art-2",
       "Artículo 2. Objetivos."
@@ -159975,6 +160377,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-8",
       "Artículo 8. El equipo de atención temprana: composición"
+    ],
+    [
+      "BOE-A-2010-13843",
+      "title2",
+      "art-5",
+      "Artículo 5. Modelo catalán de administración electrónic"
     ]
   ],
   "mandoles": [
@@ -160827,6 +161235,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title2",
       "art-12",
       "Artículo 12. Domicilio y ámbito territorial de actuació"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "maniobrados": [
@@ -161721,6 +162135,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-23",
       "Artículo 23. Extinción del Instituto Madrileño de Admin"
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "masculinizadas": [
@@ -162045,6 +162465,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title4",
       "art-132",
       "Artículo 132. Apoyo al movimiento asociativo de mujeres"
+    ],
+    [
+      "BOE-A-2010-4518",
+      "title2",
+      "art-5",
+      "Artículo 5. Transversalidad de género."
     ]
   ],
   "masoveria": [
@@ -162139,6 +162565,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Aprobación de los presupuestos de la Genera"
+    ],
+    [
+      "BOE-A-2010-14561",
+      "title3",
+      "art-9",
+      "Artículo 9. Demarcaciones vegueriales."
     ]
   ],
   "maltratados": [
@@ -162423,6 +162855,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title1",
       "art-2",
       "Artículo 2. Obligaciones y prohibiciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "maroma": [
@@ -163185,6 +163623,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-6",
       "Artículo 6. Funciones."
+    ],
+    [
+      "BOE-A-2010-4181",
+      "title3",
+      "art-8",
+      "Artículo 8. Modificación de la Ley 1/2001, de 29 de mar"
     ]
   ],
   "madrilena": [
@@ -163613,6 +164057,12 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-9",
+      "Artículo 9. Las licencias y el permiso especial de pesc"
     ]
   ],
   "mariscador": [
@@ -163633,6 +164083,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-148",
       "Artículo 148. Tarifas."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-23",
+      "Artículo 23. Extinción."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "madereras": [
@@ -164337,6 +164799,18 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-36",
       "Artículo 36. Régimen."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-4",
+      "Artículo 4. Modificación de las tasas aplicables por la"
     ]
   ],
   "maltrechos": [
@@ -164427,6 +164901,66 @@ window.BOE_SEARCH_SHARDS["ma"] = {
       "title3",
       "art-51",
       "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-7",
+      "Artículo 7. Objetivos."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-8",
+      "Artículo 8. Alcance."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-16",
+      "Artículo 16. Modificaciones temporales en las condicion"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-26",
+      "Artículo 26. Planes específicos de gestión para la cons"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-27",
+      "Artículo 27. Otras medidas destinadas a la conservación"
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-30",
+      "Artículo 30. Reservas pesqueras o marisqueras."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title2",
+      "art-31",
+      "Artículo 31. Zonas de acondicionamiento marino."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-132",
+      "Artículo 132. Infracciones graves."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-133",
+      "Artículo 133. Infracciones muy graves."
     ]
   ],
   "matriculaciones": [

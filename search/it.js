@@ -2069,6 +2069,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title3",
       "art-28",
       "Artículo 28. Gestión y tratamiento de residuos (B)."
+    ],
+    [
+      "BOE-A-2010-11489",
+      "title1",
+      "art-6",
+      "Artículo 6. De los recursos."
     ]
   ],
   "italia": [
@@ -3799,6 +3805,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title5",
       "art-47",
       "Artículo 47. Modalidades."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-53",
+      "Artículo 53. Régimen administrativo."
     ]
   ],
   "ites": [

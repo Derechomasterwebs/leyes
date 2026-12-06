@@ -6025,6 +6025,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Principios informadores."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-56-bis",
+      "Artículo 56 bis. Supuesto de aplicación."
     ]
   ],
   "equidad": [
@@ -9063,6 +9069,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-55",
       "Artículo 55. Marca de Excelencia en Igualdad."
+    ],
+    [
+      "BOE-A-2010-6562",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de actuación de la Administració"
     ]
   ],
   "equivalentes": [
@@ -17477,6 +17489,78 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-26",
       "Artículo 26. Declaración responsable."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-38",
+      "Artículo 38. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-40",
+      "Artículo 40. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-41",
+      "Artículo 41. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-43",
+      "Artículo 43. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-44",
+      "Artículo 44. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-46",
+      "Artículo 46. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-49",
+      "Artículo 49. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-50",
+      "Artículo 50. Supuestos de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51",
+      "Artículo 51. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51-bis",
+      "Artículo 51 bis. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title2",
+      "art-51-ter",
+      "Artículo 51 ter. Regla de mantenimiento."
+    ],
+    [
+      "BOE-A-2010-10829",
+      "title3",
+      "art-57",
+      "Artículo 57. Tarifa."
     ]
   ],
   "equiparado": [
@@ -19425,6 +19509,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-28",
       "Artículo 28. Cazadores participantes en la Oferta Públi"
+    ],
+    [
+      "BOE-A-2010-1399",
+      "title1",
+      "art-4",
+      "Artículo 4. Incompatibilidades."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "equiparadas": [
@@ -19647,6 +19743,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-9",
       "Artículo 9. De las personas mediadoras."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "equipaje": [
@@ -20835,6 +20937,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-64",
       "Artículo 64. Concurso de provisión de los puestos de tr"
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title6",
+      "art-54",
+      "Artículo 54. De la formación de los Policías Locales."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title2",
+      "art-13",
+      "Artículo 13. Modificación de la Ley de Cantabria 2/2007"
     ]
   ],
   "eqf": [
@@ -23099,6 +23213,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-64",
       "Artículo 64. Zonas de acampada de titularidad pública."
+    ],
+    [
+      "BOE-A-2010-12140",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "equiparse": [
@@ -26033,6 +26153,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-29",
       "Artículo 29. Definición."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "equipe": [

@@ -3381,6 +3381,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-79",
       "Artículo 79. Carácter irrecurrible de la resolución."
+    ],
+    [
+      "BOE-A-2010-10715",
+      "title5",
+      "art-25",
+      "Artículo 25. Documentación que ha de acompañar a la con"
     ]
   ],
   "irrenunciable": [
@@ -3871,6 +3877,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-19",
       "Artículo 19. Procedimiento."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title7",
+      "art-59",
+      "Artículo 59. Principios disciplinarios."
     ]
   ],
   "irregulares": [
@@ -4455,6 +4467,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title6",
       "art-33",
       "Artículo 33. Obra bibliográfica."
+    ],
+    [
+      "BOE-A-2010-2162",
+      "title2",
+      "art-12",
+      "Artículo 12. Contenido de los informes."
     ]
   ],
   "irregularidades": [
@@ -7735,6 +7753,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-108",
       "Artículo 108. Clases."
+    ],
+    [
+      "BOE-A-2010-9108",
+      "title1",
+      "art-11",
+      "Artículo 11. Principios básicos de actuación."
     ]
   ],
   "irrelevante": [
@@ -9291,6 +9315,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Personas legitimadas para intervenir en un "
+    ],
+    [
+      "BOE-A-2010-9772",
+      "title1",
+      "art-6",
+      "Artículo 6. Criterios para la catalogación o descatalog"
+    ],
+    [
+      "BOE-A-2010-8326",
+      "title1",
+      "art-5",
+      "Artículo 5. Definiciones."
     ]
   ],
   "irrogarian": [
@@ -10743,6 +10779,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-25",
       "Artículo 25. Inversores privados o business angels."
+    ],
+    [
+      "BOE-A-2010-931",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del Texto Refundido de la Ley"
     ]
   ],
   "irrogase": [
@@ -11761,6 +11803,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-57",
       "Artículo 57. Concepto."
+    ],
+    [
+      "BOE-A-2010-11731",
+      "title5",
+      "art-50",
+      "Artículo 50. Concepto."
     ]
   ],
   "irrision": [
@@ -13231,6 +13279,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11. Criterios de graduación."
+    ],
+    [
+      "BOE-A-2010-4179",
+      "title9",
+      "art-147",
+      "Artículo 147. Criterios de graduación de las sanciones."
     ]
   ],
   "irradiaran": [
