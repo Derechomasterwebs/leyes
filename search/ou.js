@@ -140,5 +140,13 @@ window.BOE_SEARCH_SHARDS["ou"] = {
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
     ]
+  ],
+  "outing": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ]
   ]
 };

@@ -968,5 +968,19 @@ window.BOE_SEARCH_SHARDS["za"] = {
       "art-5",
       "Artículo 5. Obligaciones del capitán del buque."
     ]
+  ],
+  "zare": [
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona acústica de régimen especial."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipificación."
+    ]
   ]
 };

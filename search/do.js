@@ -1169,6 +1169,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Requisitos generales exigibles a los fabric"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-20",
+      "Artículo 20. Modificación del artículo 57 del texto ref"
     ]
   ],
   "dominio": [
@@ -8279,6 +8285,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-531-13",
       "Artículo 531-13. Garantía de conformidad."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
     ]
   ],
   "donaciones": [
@@ -14383,6 +14395,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-60",
       "Artículo 60. Tutela antidiscriminatoria."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-48",
+      "Artículo 48. Educación plurilingüe."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-56",
+      "Artículo 56. Las escuelas unitarias."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-60",
+      "Artículo 60. La autonomía de los centros sostenidos con"
     ]
   ],
   "dotaran": [
@@ -14841,6 +14877,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-102",
       "Artículo 102."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-23",
+      "Artículo 23.–Programas y proyectos educativos específic"
     ]
   ],
   "doctorado": [
@@ -15689,6 +15731,60 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-51",
       "Artículo 51. Deducción por el pago de intereses de prés"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-24",
+      "Artículo 24. Marco legal y estructural."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-26",
+      "Artículo 26. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-36",
+      "Artículo 36. Universidades, centros docentes de enseñan"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-12",
+      "Artículo 12. Los estudios de doctorado."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-23",
+      "Artículo 23. Los institutos universitarios de investiga"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-49",
+      "Artículo 49. El profesorado lector."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-64",
+      "Artículo 64. Obligaciones docentes y de investigación."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-68",
+      "Artículo 68. Tipología."
     ]
   ],
   "dominar": [
@@ -15997,6 +16093,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title9",
       "art-104",
       "Artículo 104. La función docente."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-66",
+      "Artículo 66. Medidas de fomento del gobierno abierto."
     ]
   ],
   "doctor": [
@@ -16809,6 +16911,84 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-5",
       "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-25",
+      "Artículo 25. Personal docente e investigador de las uni"
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-8",
+      "Art. 8."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-12",
+      "Artículo 12. Los estudios de doctorado."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-46",
+      "Artículo 46. Profesorado contratado doctor."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-49",
+      "Artículo 49. El profesorado lector."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-54",
+      "Artículo 54. Capacidad docente e investigadora."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-56",
+      "Artículo 56. Licencias y excedencias para el fomento de"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-57",
+      "Artículo 57. Excedencia especial."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-59",
+      "Artículo 59. Composición."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-61",
+      "Artículo 61. Investigadores propios."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-70",
+      "Artículo 70. Los ayudantes."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-78",
+      "Artículo 78. Proceso electoral."
     ]
   ],
   "doctora": [
@@ -19939,6 +20119,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-16",
       "Artículo 16. Fomento de la formación doctoral."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-23",
+      "Artículo 23. Misión en el ámbito de la investigación, e"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-26",
+      "Artículo 26. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
     ]
   ],
   "dobles": [
@@ -22865,6 +23063,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-251-7",
       "Artículo 251-7. Recargos y suplementos en el precio del"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-78",
+      "Artículo 78. Recargos y suplementos en el precio del se"
     ]
   ],
   "domingo": [
@@ -23355,6 +23559,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-82",
       "Artículo 82. Hospitales del Servicio Canario de la Salu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-23",
+      "Artículo 23. Responsables."
     ]
   ],
   "dotados": [
@@ -24949,6 +25165,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-36",
+      "Artículo 36. Universidades, centros docentes de enseñan"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-61",
+      "Artículo 61. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-37",
+      "Artículo 37. Concepto y régimen jurídico."
     ]
   ],
   "dota": [
@@ -25347,6 +25599,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-18",
       "Artículo 18. Dotación del Fondo."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-48",
+      "Artículo 48. Descripción del Fondo para el fomento del "
     ]
   ],
   "dotada": [
@@ -25979,6 +26237,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-59",
       "Artículo 59. Organización."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-31",
+      "Artículo 31. Relación de puestos de trabajo."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "dolor": [
@@ -26967,6 +27237,72 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title7",
+      "art-67",
+      "Artículo 67. Régimen sancionador."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-25",
+      "Artículo 25. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-29",
+      "Artículo 29. Cuota exigible a los consumos de uso domés"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de información a las personas consumi"
     ]
   ],
   "doctrina": [
@@ -28925,6 +29261,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-51",
       "Artículo 51. Funciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en el sistema de inve"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias y recursos para ejercerlas."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-36",
+      "Artículo 36. Universidades, centros docentes de enseñan"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-42",
+      "Artículo 42. Fondo de Contingencia."
     ]
   ],
   "documentar": [
@@ -29539,6 +29911,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-251-8",
       "Artículo 251-8. Refinanciación de créditos y deudas"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-68",
+      "Artículo 68. Aspectos generales de memoria democrática "
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-80",
+      "Artículo 80. Facultades."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-80",
+      "Artículo 80. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "domiciliado": [
@@ -30707,6 +31109,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-42",
       "Artículo 42. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias de las entidades locales."
     ]
   ],
   "dolencia": [
@@ -31011,6 +31419,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de los Servicios Sociales de Ate"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuaciones de la Administración sanitaria"
     ]
   ],
   "domiciliada": [
@@ -31715,6 +32147,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-126-10",
       "Artículo 126-10. Servicios públicos de consumo."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-44",
+      "Artículo 44. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-100",
+      "Artículo 100. Recursos públicos de consumo."
     ]
   ],
   "documentaran": [
@@ -32197,6 +32641,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-55",
       "Artículo 55. Documentación de las actuaciones de contro"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-93",
+      "Artículo 93. Desplazamiento de estructuras arqueológica"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-100",
+      "Artículo 100. Desplazamiento de estructuras etnográfica"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title3",
+      "art-33",
+      "Artículo 33. Actas de inspección."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-106",
+      "Artículo 106. Contenido del control financiero permanen"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-113",
+      "Artículo 113. Actas de la actuación inspectora."
     ]
   ],
   "doloso": [
@@ -34407,6 +34881,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-101",
       "Artículo 101. Servicio de recepción de desechos."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-12",
+      "Artículo 12. Admisión a trámite y traslado a los acreed"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-52",
+      "Artículo 52. Fases de ejecución del presupuesto de gast"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-66",
+      "Artículo 66. Requisitos formales de la documentación."
     ]
   ],
   "dotar": [
@@ -35875,6 +36373,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "documentada": [
@@ -36839,6 +37355,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title10",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-25",
+      "Artículo 621-26. Conocimiento de la falta de conformida"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-29",
+      "Artículo 621-30. Derechos o pretensiones de terceros."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "dotandola": [
@@ -36853,6 +37387,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-77",
       "Artículo 77. Controles en el acceso a inmuebles."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-128",
+      "Artículo 128. Arbitraje de Consumo."
     ]
   ],
   "documentarios": [
@@ -37181,6 +37721,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "donativos": [
@@ -37639,6 +38185,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-73",
       "Artículo 73. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-140",
+      "Artículo 140. Modificación de la Ley 21/2005 en relació"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-11",
+      "Artículo 11. Dotación de la fundación."
     ]
   ],
   "documenten": [
@@ -37881,6 +38439,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-642-10",
       "Artículo 642-10. Bonificación de las escrituras pública"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-47",
+      "Artículo 47. Tipo de gravamen reducido para las escritu"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-47-bis",
+      "Artículo 47 bis. Tipo de gravamen reducido para la adqu"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-49",
+      "Artículo 49. Tipo de gravamen incrementado aplicable a "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-50-ter",
+      "Artículo 50 ter. Tipo de gravamen reducido aplicable a "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-51",
+      "Artículo 51. Tipo de gravamen incrementado aplicable a "
     ]
   ],
   "dominante": [
@@ -40095,6 +40689,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-14",
       "Artículo 14. Modificación del artículo 69 del texto ref"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "domicilios": [
@@ -43439,6 +44039,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-5",
       "Artículo 5. Incorporación al Colegio. Clases."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-12",
+      "Artículo 12. Los estudios de doctorado."
     ]
   ],
   "doctoras": [
@@ -45219,6 +45825,48 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-531-19",
       "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción en la donación de vivienda habit"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción por donación de dinero a parient"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-27",
+      "Artículo 27. Reducción en las donaciones de participaci"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
     ]
   ],
   "donativo": [
@@ -45391,6 +46039,30 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-632-25",
       "Artículo 632-25. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción por donación de dinero a parient"
     ]
   ],
   "donataria": [
@@ -46079,6 +46751,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-556-4",
       "Artículo 556-4. Constitución."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-157",
+      "Artículo 157. Modificación del texto refundido de la Le"
     ]
   ],
   "documentes": [
@@ -46515,6 +47193,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-77",
+      "Artículo 77. Formalización de los avales."
     ]
   ],
   "dondequiera": [
@@ -46615,6 +47299,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title8",
       "art-95",
       "Artículo 95. Actos, informes y certificaciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-109",
+      "Artículo 109. Definición de museo."
     ]
   ],
   "domiciliarias": [
@@ -47805,6 +48495,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-5",
+      "Artículo 5. Condiciones de dispensación."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-30",
+      "Artículo 30. Personal auxiliar."
     ]
   ],
   "domesticas": [
@@ -48053,6 +48761,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-92",
       "Artículo 92. De la conciliación de la vida personal, fa"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-20-ter",
+      "Artículo 20 ter. Personas con especial vinculación."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-26",
+      "Artículo 26. Bonificaciones."
     ]
   ],
   "donantes": [
@@ -48649,6 +49375,66 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-531-22",
       "Artículo 531-22. Pluralidad de donatarios."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-13",
+      "Artículo 13. La ayuda humanitaria: General y de emergen"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-15",
+      "Artículo 15. La cooperación bilateral."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title4",
+      "art-27",
+      "Artículo 27. Relaciones con los países donantes y recep"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title5",
+      "art-29",
+      "Artículo 29. Principio general."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title5",
+      "art-34",
+      "Artículo 34. Ayudas y subvenciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción en la donación de vivienda habit"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción por donación de dinero a parient"
     ]
   ],
   "dote": [
@@ -49191,6 +49977,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-173",
       "Artículo 173."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title5",
+      "art-67",
+      "Artículo 67. Fines."
     ]
   ],
   "dor": [
@@ -49413,6 +50211,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del artículo 65 del texto ref"
     ]
   ],
   "doctoradas": [
@@ -49549,6 +50353,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-25",
       "Artículo 25. Participación de las familias en el proces"
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title1",
+      "art-1",
+      "Artículo 1."
     ]
   ],
   "dotacional": [
@@ -49755,6 +50565,24 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-11",
+      "Artículo 11. Dotación de la fundación."
     ]
   ],
   "dorado": [
@@ -50999,6 +51827,42 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-612-8",
       "Artículo 612-8. Deducción por donaciones a determinadas"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-140",
+      "Artículo 140. Modificación de la Ley 21/2005 en relació"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-29",
+      "Artículo 29. Reducción en las donaciones de dinero para"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Administración pública "
     ]
   ],
   "domain": [
@@ -51753,6 +52617,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-14-bis",
       "Artículo 14 bis. Premio Extraordinario."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-26",
+      "Artículo 26. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-115",
+      "Artículo 115. Museos públicos."
     ]
   ],
   "dominios": [
@@ -52997,6 +53873,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-27",
       "Artículo 27. Mesa electoral y desarrollo de la votación"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-8",
+      "Artículo 621-8. Arras."
     ]
   ],
   "domesticidad": [
@@ -53201,6 +54083,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title6",
       "art-33",
       "Artículo 33. Documentación y registro."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción por donación de dinero a parient"
     ]
   ],
   "dolores": [
@@ -53253,6 +54147,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-11",
       "Artículo 11. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de acompañamiento y prevención "
     ]
   ],
   "dotarlas": [
@@ -53729,6 +54629,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title3",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
     ]
   ],
   "dorada": [
@@ -55013,6 +55919,36 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-531-22",
       "Artículo 531-22. Pluralidad de donatarios."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción en la donación de vivienda habit"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-24",
+      "Artículo 24. Reducción por donación de dinero a parient"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-27",
+      "Artículo 27. Reducción en las donaciones de participaci"
     ]
   ],
   "dona": [
@@ -55073,6 +56009,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title16",
       "art-263",
       "Artículo 263. Procedimientos para la liquidación de los"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-23",
+      "Artículo 23.–Programas y proyectos educativos específic"
     ]
   ],
   "documentando": [
@@ -55613,6 +56555,18 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title5",
       "art-20",
       "Artículo 20. Base liquidable."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción en la donación de vivienda habit"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
     ]
   ],
   "dotales": [
@@ -55971,6 +56925,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-3",
       "Artículo 3. Finalidad de las enseñanzas artísticas de g"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-24",
+      "Artículo 24. Espacios educativos virtuales y nuevos ent"
     ]
   ],
   "domine": [
@@ -56019,6 +56979,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title1",
       "art-2",
       "Artículo 2. Modificación del Real Decreto 263/1996, de "
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de colaboración interadministrativ"
     ]
   ],
   "dolphin": [
@@ -56095,6 +57061,12 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title4",
       "art-632-25",
       "Artículo 632-25. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "dogc": [
@@ -56201,6 +57173,14 @@ window.BOE_SEARCH_SHARDS["do"] = {
       "title2",
       "art-14",
       "Art. 14. Consejo Rector: composición y funciones."
+    ]
+  ],
+  "dotandolo": [
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ]
 };

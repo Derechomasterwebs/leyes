@@ -10117,6 +10117,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-20",
       "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
     ]
   ],
   "cruces": [
@@ -10953,6 +10959,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-12",
       "Artículo 12. Material vegetal."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido básico de los planes especiales "
     ]
   ],
   "cria": [
@@ -12385,6 +12397,30 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title8",
       "art-252-4",
       "Artículo 252-4. Servicios básicos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del Sistema Universitario de Cata"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-24",
+      "Artículo 24. Digitalización cultural."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ],
   "criticos": [
@@ -12969,6 +13005,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-86",
       "Artículo 86. Modificación del Capítulo VII del título X"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "creadas": [
@@ -16073,6 +16115,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-10",
       "Artículo 10. De los registros."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones insulares de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-20",
+      "Artículo 20. Consejos municipales de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos humanos del sistema público de cu"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la administración educativa c"
     ]
   ],
   "crearse": [
@@ -18527,6 +18605,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-66-bis",
       "Artículo 66 bis. Especificaciones en el cese definitivo"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de autonomía."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-48",
+      "Artículo 48. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-63-bis",
+      "Artículo 63 bis. Cese definitivo de la actividad y cier"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-2",
+      "Artículo 2. Sector público foral."
     ]
   ],
   "creados": [
@@ -20673,6 +20781,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-21",
       "Artículo 21. Jóvenes y espíritu emprendedor."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y a los equipamientos "
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-23",
+      "Artículo 23. Dimensión social de la cultura como bien c"
     ]
   ],
   "crueldad": [
@@ -21253,6 +21379,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-553-15",
       "Artículo 553-15. Organización de la comunidad."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-63",
+      "Artículo 63. Políticas de migración y refugio."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-23",
+      "Artículo 23. Datos personales especialmente protegidos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-97",
+      "Artículo 97. Clasificación."
     ]
   ],
   "creatividad": [
@@ -21753,6 +21909,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Objeto."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y a los equipamientos "
     ]
   ],
   "crimen": [
@@ -25431,6 +25593,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-37",
       "Artículo 37."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-33",
+      "Artículo 33. Objeto y características generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación externa."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-35",
+      "Artículo 35. La credencial de departamento excelente en"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-36",
+      "Artículo 36. La credencial de instituto propio excelent"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-37",
+      "Artículo 37. La credencial de centro adscrito excelente"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-38",
+      "Artículo 38. Financiación de las universidades públicas"
     ]
   ],
   "crmf": [
@@ -25931,6 +26129,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-56",
+      "Artículo 56."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-60",
+      "Artículo 60. Incumplimiento de obligaciones y deberes."
     ]
   ],
   "crucen": [
@@ -26019,6 +26229,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title13",
       "art-196",
       "Artículo 196. Concepto de persona extranjera a cargo y "
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
     ]
   ],
   "criminalidad": [
@@ -26393,6 +26609,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title2",
+      "art-21",
+      "Artículo 21. Investigación."
     ]
   ],
   "credenciales": [
@@ -26689,6 +26911,36 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación externa."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-43",
+      "Artículo 43. Dirección científica."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-31",
+      "Artículo 31. Faltas graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "creaciones": [
@@ -26835,6 +27087,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-221-42",
       "Artículo 221-42. Administración de los bienes."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de los bienes de interés cul"
     ]
   ],
   "creibles": [
@@ -26849,6 +27107,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-22",
       "Artículo 22. Países, territorios o jurisdicciones de ri"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-85",
+      "Artículo 85. Procedimiento sancionador."
     ]
   ],
   "creyeren": [
@@ -27237,6 +27501,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-313",
       "Artículo 313-1. Deberes contables."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-59",
+      "Artículo 59. Obligaciones de información."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-21",
+      "Artículo 21. Régimen contable y presupuestario. Auditor"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-123",
+      "Artículo 123. Control de los fondos museísticos."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-121",
+      "Artículo 121. Principios contables públicos."
     ]
   ],
   "creciente": [
@@ -27461,6 +27761,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-32",
       "Artículo 32. Mejora o ampliación de centros educativos "
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-65",
+      "Artículo 65. Medidas para el reconocimiento y la protec"
     ]
   ],
   "cruzadas": [
@@ -27613,6 +27919,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos tributarios."
     ]
   ],
   "creadores": [
@@ -27723,6 +28041,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
     ]
   ],
   "critica": [
@@ -28295,6 +28619,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-126-17",
       "Artículo 126-17. Educación en consumo."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-57",
+      "Artículo 57. Reconocimiento."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-76",
+      "Artículo 76. Transferencia y transmisión del conocimien"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ],
   "crecidas": [
@@ -28959,6 +29319,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de seguridad."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-7",
+      "Artículo 7. Asistencia a personas consumidoras con difi"
     ]
   ],
   "criaderos": [
@@ -29519,6 +29885,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-16",
       "Artículo 16. Autorización de criadores, suministradores"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "croacia": [
@@ -30149,6 +30521,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title5",
       "art-58-bis",
       "Artículo 58 bis. Determinaciones del plan de ordenación"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "crecimientoyalamejora": [
@@ -30357,6 +30735,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-147",
       "Artículo 147. Tipología de las Infracciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "creativa": [
@@ -30873,6 +31257,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-27",
       "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-24",
+      "Artículo 24. Digitalización cultural."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-40",
+      "Artículo 40. Empoderamiento de las personas consumidora"
     ]
   ],
   "cruzamientos": [
@@ -31147,6 +31549,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
     ]
   ],
   "criminalizacion": [
@@ -31155,6 +31569,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. De la sensibilización."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las entidades y personas def"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "crezca": [
@@ -31433,6 +31865,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-36",
       "Artículo 36. Planes de servicios sociales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para la catalogación de bienes i"
     ]
   ],
   "cre": [
@@ -32609,6 +33047,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de Profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases."
     ]
   ],
   "cruciales": [
@@ -32739,6 +33183,42 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title6",
       "art-203",
       "Artículo 203. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-28",
+      "Artículo 28. Devengo."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34",
+      "Artículo 34. Tipo de gravamen y cuota."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34-bis",
+      "Artículo 34 bis. Recargo para la ciudad de Barcelona"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34-ter",
+      "Artículo 34 ter. Recargo para el resto de municipios de"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-46",
+      "Artículo 46. Suministro de información por las autorida"
     ]
   ],
   "creo": [
@@ -32905,6 +33385,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-98",
       "Artículo 98. Red de Hospitales para Crónicos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cronograma": [
@@ -33117,6 +33603,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-22",
       "Artículo 22. Efectos de la declaración."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-56",
+      "Artículo 56. Plan Regional de Servicios Sociales."
     ]
   ],
   "creador": [
@@ -33285,6 +33777,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-3",
       "Artículo 3. Formación del enfermero especialista."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-7",
+      "Artículo 7. Misión del estudio."
     ]
   ],
   "crien": [
@@ -33499,6 +33997,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
     ]
   ],
   "cristalizacion": [
@@ -33859,6 +34363,24 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title7",
       "art-562-8",
       "Artículo 562-8. Usos especiales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-2",
+      "Artículo 625-2. Modalidades y contratos excluidos."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "criadora": [
@@ -34259,6 +34781,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-10",
       "Artículo 10. Módulos profesionales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-22",
+      "Artículo 22. Establecimientos acuícolas."
     ]
   ],
   "credibilidad": [
@@ -34449,6 +34977,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "cruzaron": [
@@ -34825,6 +35359,18 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
     ]
   ],
   "criptograficas": [
@@ -35295,6 +35841,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-3-2013-de-20-",
       "Artículo único. Modificación de la Ley Orgánica 3/2013,"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "cronicos": [
@@ -35829,6 +36381,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-17",
       "Artículo 17. Red Española de Bancos de Germoplasma y ot"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "criopreservado": [
@@ -36341,6 +36899,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-4",
       "Artículo 4. Obligaciones relativas a la prevención de r"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "cruza": [
@@ -36377,6 +36941,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title3",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-9",
+      "Art. 9."
     ]
   ],
   "crme": [
@@ -36697,6 +37267,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-6",
+      "Artículo 6. Obligaciones de transparencia."
     ]
   ],
   "criosfericas": [
@@ -37041,6 +37617,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title1",
       "art-1",
       "Artículo 1. Definición y funciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-20",
+      "Artículo 20. Consejos municipales de patrimonio cultura"
     ]
   ],
   "crearon": [
@@ -37111,6 +37693,12 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido básico de los planes especiales "
     ]
   ],
   "credios": [
@@ -37191,6 +37779,22 @@ window.BOE_SEARCH_SHARDS["cr"] = {
       "title4",
       "art-531-15",
       "Artículo 531-15. Revocación."
+    ]
+  ],
+  "cromosomicos": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "creative": [
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-17",
+      "Artículo 17. Condiciones y modalidades para reutilizar "
     ]
   ]
 };

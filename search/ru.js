@@ -3125,6 +3125,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-56",
+      "Artículo 56. Modificación de la rúbrica de la sección t"
     ]
   ],
   "rurales": [
@@ -4209,6 +4215,60 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-191",
       "Artículo 191. Parcelación urbanística."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623",
+      "Artículo 623-1. Concepto."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-33",
+      "Artículo 623-33. Masovería."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-35",
+      "Artículo 623-35. Arrendamiento para pastos."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-7",
+      "Artículo 7. Urbanización de las parcelas objeto de las "
     ]
   ],
   "ruina": [
@@ -4505,6 +4565,24 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title6",
       "art-553-14",
       "Artículo 553-14. Extinción del régimen."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-66",
+      "Artículo 66. Expedientes de ruina."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
     ]
   ],
   "ruptura": [
@@ -5477,6 +5555,48 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Incompatibilidades y causas de abstención."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623",
+      "Artículo 623-1. Concepto."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-27",
+      "Artículo 623-27. Preferencia adquisitiva del arrendatar"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-29",
+      "Artículo 623-29. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 49 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del artículo 114 del texto re"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
     ]
   ],
   "rusticos": [
@@ -6013,6 +6133,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title6",
+      "art-65",
+      "Artículo 65. Lista de prioridades de actuación en mater"
     ]
   ],
   "ruedas": [
@@ -7835,6 +7961,36 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-5",
+      "Artículo 5. Zonas de sensibilidad acústica."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonas de ruido."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-7",
+      "Artículo 7. Zona de especial protección de la calidad a"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona acústica de régimen especial."
     ]
   ],
   "rumores": [
@@ -8241,6 +8397,30 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title7",
       "art-568-17",
       "Artículo 568-17. Titularidad."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-36",
+      "Artículo 36. Optimización, reutilización y rehabilitaci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-4",
+      "Artículo 623-4. Contratos excluidos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-6",
+      "Artículo 623-6. Cultivador directo y personal."
     ]
   ],
   "ruinas": [
@@ -8787,6 +8967,120 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title8",
       "art-73",
       "Artículo 73. Régimen de los controles periódicos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title6",
+      "art-68",
+      "Artículo 68. Competencias."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-14",
+      "Artículo 14. Niveles de inmisión de las actividades y d"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-19",
+      "Artículo 19. Actividades e infraestructuras sometidas a"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-20",
+      "Artículo 20. Actividades e instalaciones sometidas a li"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-24",
+      "Artículo 24. Información y educación ambiental."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento en materias de su"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-53",
+      "Artículo 53. Solicitud."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-58",
+      "Artículo 58. Dictamen ambiental."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-65",
+      "Artículo 65. Tipología."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "rumania": [
@@ -8897,6 +9191,18 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-25",
       "Artículo 25. Sensibilización e información."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-42",
+      "Artículo 42. Protección civil."
     ]
   ],
   "russvi": [
@@ -9423,6 +9729,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title4",
       "art-19",
       "Artículo 19. Medidas relativas a los incidentes o accid"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "rumana": [
@@ -9653,6 +9965,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "ruleta": [
@@ -10333,6 +10651,12 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title3",
       "art-9",
       "Artículo 9. Objetivos generales."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-54",
+      "Artículo 54. Formación en los centros de atención a las"
     ]
   ],
   "runitaria": [
@@ -10437,6 +10761,26 @@ window.BOE_SEARCH_SHARDS["ru"] = {
       "title1",
       "art-5",
       "Artículo 5. Inspecciones de los vehículos."
+    ]
+  ],
+  "rupestres": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ]
 };

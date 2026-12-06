@@ -779,6 +779,18 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen jurídico de las declaraciones respo"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-61",
+      "Artículo 61. Inicio de la actividad."
     ]
   ],
   "giros": [
@@ -1245,6 +1257,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-175",
       "Artículo 175. Base imponible y cuota."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-93",
+      "Artículo 93. Tramitación de la tasación pericial contra"
     ]
   ],
   "girada": [
@@ -1619,6 +1637,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Especialidades de Enfermería."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "ginecologia": [
@@ -1669,6 +1693,12 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-2",
       "Artículo 2. Composición."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "ginecologie": [
@@ -2347,6 +2377,30 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title3",
       "art-33",
       "Art. 33. Bibliotecas centrales urbanas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-208",
+      "Artículo 208. Modificación de la Ley 34/2010 (Fiestas t"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario de Cataluña."
     ]
   ],
   "giran": [
@@ -3455,6 +3509,14 @@ window.BOE_SEARCH_SHARDS["gi"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ]
+  ],
+  "girandose": [
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-93",
+      "Artículo 93. Tramitación de la tasación pericial contra"
     ]
   ]
 };

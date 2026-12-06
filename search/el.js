@@ -6911,6 +6911,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-66",
       "Artículo 66. El Gobierno en funciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe urbanístico municipal."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-28",
+      "Artículo 28. Transparencia y simetría informativa."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-35",
+      "Artículo 35. Actuaciones de protección."
     ]
   ],
   "elaboracion": [
@@ -10611,6 +10629,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-11",
       "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones."
     ]
   ],
   "elaboraran": [
@@ -17125,6 +17149,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-13",
+      "Artículo 13. Fase de mediación."
     ]
   ],
   "eliminar": [
@@ -26097,6 +26127,42 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-14",
       "Artículo 14. Cartas del paisaje."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-93",
+      "Artículo 93. Informes de evaluación."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-3",
+      "Artículo 3. Fines y beneficiarios."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title8",
+      "art-60",
+      "Artículo 60. Consejo Regional de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title3",
+      "art-28",
+      "Artículo 28. Competencias del Gobierno de Canarias en m"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "elegir": [
@@ -27553,6 +27619,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title9",
       "art-98",
       "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-146",
+      "Artículo 146. Circunstancias agravantes."
     ]
   ],
   "elegiran": [
@@ -29533,6 +29605,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-547-10",
       "Artículo 547-10. Efectos de la extinción."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-12",
+      "Artículo 12. Transparencia en materia de planificación "
+    ],
+    [
+      "BOE-A-2015-470",
+      "title5",
+      "art-60",
+      "Artículo 60. Evaluación permanente de los servicios púb"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-23",
+      "Artículo 23. Mapas estratégicos de ruido y planes de ac"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-75",
+      "Artículo 75. Medidas de protección de bienes muebles ex"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-52",
+      "Artículo 52. El mapa escolar de Canarias y los distrito"
     ]
   ],
   "electoral": [
@@ -33955,6 +34057,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-10",
       "Artículo 10. La Junta de Gobierno y el presidente o pre"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-92",
+      "Artículo 92. Creación, naturaleza y composición."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "electos": [
@@ -34851,6 +34965,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación y sensibilización."
     ]
   ],
   "electronicamente": [
@@ -36103,6 +36223,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-18",
       "Artículo 18. Actuaciones de la UAPE y la CAPE."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-39",
+      "Artículo 39. Dictamen ambiental y propuesta de resoluci"
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-14",
+      "Artículo 14. Medios personales al servicio del Consejo "
     ]
   ],
   "eluda": [
@@ -36301,6 +36433,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-32",
+      "Artículo 32. Estimación objetiva del consumo de agua en"
     ]
   ],
   "elabora": [
@@ -36669,6 +36807,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-28",
       "Art. 28. Mapa de la Lectura Pública de Cataluña."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title3",
+      "art-13",
+      "Artículo 13. La Comisión Interdepartamental de Investig"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-140",
+      "Artículo 140. Modificación de la Ley 21/2005 en relació"
     ]
   ],
   "elevada": [
@@ -38257,6 +38407,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-9",
       "Artículo 9. Composición."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronos."
     ]
   ],
   "els": [
@@ -40525,6 +40681,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-633-2",
       "Artículo 633-2. Tarifa reducida."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-20",
+      "Artículo 20. Órgano colegiado."
     ]
   ],
   "elegible": [
@@ -41885,6 +42047,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title8",
       "art-108",
       "Artículo 108. Estatutos."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-108",
+      "Artículo 108. Informes de actuación y seguimiento de me"
     ]
   ],
   "elevado": [
@@ -43753,6 +43921,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-10",
       "Artículo 10. Compatibilidad con cargos electivos."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "elaborarlo": [
@@ -43791,6 +43977,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-37",
       "Artículo 37. Plan estratégico de servicios sociales."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones graves."
     ]
   ],
   "eliminadas": [
@@ -46081,6 +46273,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
     ]
   ],
   "eludan": [
@@ -46457,6 +46655,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-4",
       "Artículo 4. Autoridades en materia de seguridad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-127",
+      "Artículo 127. Mediación."
     ]
   ],
   "elegidas": [
@@ -46909,6 +47119,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-26",
       "Artículo 26. Constitución del pleno de la cámara."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-6",
+      "Artículo 6. Funcionamiento de la Comisión de coordinaci"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-29",
+      "Artículo 29. Organización y funcionamiento del Consejo "
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title2",
+      "art-21",
+      "Artículo 21. Composición."
     ]
   ],
   "elevados": [
@@ -48279,6 +48507,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-25",
       "Artículo 25. Toma de posesión."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "eliminatorias": [
@@ -50747,6 +50981,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-24",
       "Artículo 24. Obligaciones de las personas gestoras de r"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "eliminando": [
@@ -51013,6 +51253,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-2",
       "Artículo 2. Objetivos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios de ac"
     ]
   ],
   "elegibilidad": [
@@ -51705,6 +51957,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-25",
       "Artículo 25. El director adjunto o directora adjunta."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
     ]
   ],
   "elusion": [
@@ -52309,6 +52567,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-143",
       "Artículo 143. Gestión del impuesto"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title3",
+      "art-29",
+      "Artículo 29. Consejería competente en materia de emerge"
     ]
   ],
   "eliminarse": [
@@ -53475,6 +53751,24 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-7",
       "Artículo 7. Funciones de la Comisión Ejecutiva."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
     ]
   ],
   "elevarlas": [
@@ -53555,6 +53849,36 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-69",
       "Artículo 69. Atribuciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-88",
+      "Artículo 88. Mecenazgo y entidades beneficiarias."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-158",
+      "Artículo 158. Modificación del Estatuto de la empresa p"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-29",
+      "Artículo 29. Funciones."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-9",
+      "Artículo 9. La dirección."
     ]
   ],
   "electrificado": [
@@ -53909,6 +54233,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-74",
       "Artículo 74. Fomento de la composición equilibrada del "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "eliminado": [
@@ -54375,6 +54705,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-74",
       "Artículo 74. Zona Básica de Salud."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza y funciones."
     ]
   ],
   "electromecanicos": [
@@ -54583,6 +54919,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title5",
       "art-52",
       "Artículo 52. Reglas de funcionamiento de equipos e inst"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "elevarle": [
@@ -54837,6 +55179,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-90",
       "Artículo 90. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-30",
+      "Artículo 30. Modalidades de determinación."
     ]
   ],
   "electrodomesticos": [
@@ -54887,6 +55235,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-1",
       "Artículo 1. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
     ]
   ],
   "elevan": [
@@ -55261,6 +55615,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-612-11",
       "Artículo 612-11. Deducción por alquiler de la vivienda "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-28",
+      "Artículo 28. Mejora de la reducción en las donaciones d"
     ]
   ],
   "electromagneticas": [
@@ -55679,6 +56039,18 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title4",
       "art-89",
       "Artículo 89. Principios rectores en materia de promoció"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "electromovilidad": [
@@ -55733,6 +56105,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-19",
       "Artículo 19. Competencias."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-12",
+      "Artículo 12. Transparencia en materia de planificación "
     ]
   ],
   "eligiendo": [
@@ -56661,6 +57039,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-150",
       "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "elaboradoras": [
@@ -57243,6 +57627,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-7",
       "Artículo 7. Planes técnicos nacionales de radiodifusión"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias de los cabildos insulares."
     ]
   ],
   "electoras": [
@@ -57421,6 +57811,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "electroforesis": [
@@ -57689,6 +58085,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
     ]
   ],
   "eliminarlos": [
@@ -58241,6 +58643,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-46",
       "Artículo 46. Audiencia a las partes interesadas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-7",
+      "Artículo 7. Deducción autonómica para los contribuyente"
     ]
   ],
   "elevador": [
@@ -58299,6 +58707,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title6",
       "art-97",
       "Artículo 97. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas provisionales."
     ]
   ],
   "elaeis": [
@@ -59117,6 +59531,12 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title2",
       "art-3",
       "Artículo 3. Elementos que integran la infraestructura f"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "electrogeno": [
@@ -59437,6 +59857,14 @@ window.BOE_SEARCH_SHARDS["el"] = {
       "title3",
       "art-18",
       "Artículo 18. Fomento de la conservación y la rehabilita"
+    ]
+  ],
+  "electrolitos": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ]
 };

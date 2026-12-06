@@ -639,6 +639,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title6",
       "art-554-5",
       "Artículo 554-5. Título de constitución."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "epidemiologica": [
@@ -1151,6 +1157,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-33",
       "Artículo 33. Política autonómica en relación con los me"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-45",
+      "Artículo 45. Efectos de la inclusión."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones sanitarias de los perros de as"
     ]
   ],
   "epigrafes": [
@@ -3245,6 +3281,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-49",
       "Artículo 49. Elaboración y aprobación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "epidemiologicas": [
@@ -3385,6 +3451,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-34",
+      "Artículo 34. El Consejo de Dirección."
     ]
   ],
   "epidemiologicos": [
@@ -3579,6 +3651,36 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title4",
       "art-76",
       "Artículo 76. Delimitación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-21",
+      "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-42",
+      "Artículo 42. Delimitación y coordinación."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuaciones de la Administración sanitaria"
     ]
   ],
   "epizootias": [
@@ -4111,6 +4213,12 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas preventivas."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title6",
+      "art-66",
+      "Artículo 66. Competencias."
     ]
   ],
   "epidemiologico": [
@@ -5399,6 +5507,92 @@ window.BOE_SEARCH_SHARDS["ep"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ]
+  ],
+  "epaf": [
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ]
+  ],
+  "epd": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
+    ]
+  ],
+  "epilepsia": [
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
+    ]
+  ],
+  "epsar": [
+    [
+      "BOE-A-1992-12147",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidad Pública de Saneamiento de Aguas Re"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-24",
+      "Artículo 24. Base imponible."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-25",
+      "Artículo 25. Cuota íntegra."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-26",
+      "Artículo 26. Bonificaciones."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-34",
+      "Artículo 34. Procedimiento para la determinación del co"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-36",
+      "Artículo 36. Procedimiento para la determinación del co"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-47",
+      "Artículo 47. Declaraciones censales de inicio, modifica"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-48",
+      "Artículo 48. Declaración de consumos propios."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title7",
+      "art-57",
+      "Artículo 57. Plan de gestión del riesgo del agua regene"
     ]
   ]
 };

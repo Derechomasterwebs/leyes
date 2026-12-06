@@ -46,5 +46,13 @@ window.BOE_SEARCH_SHARDS["bb"] = {
       "art-18",
       "Artículo 18. Número y placas de matrícula."
     ]
+  ],
+  "bb1": [
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
+    ]
   ]
 };

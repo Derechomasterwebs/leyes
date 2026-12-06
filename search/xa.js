@@ -21,6 +21,12 @@ window.BOE_SEARCH_SHARDS["xa"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ]
 };

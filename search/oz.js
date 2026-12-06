@@ -217,6 +217,12 @@ window.BOE_SEARCH_SHARDS["oz"] = {
       "title1",
       "art-3",
       "Artículo 3. Determinación de las propiedades peligrosas"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-12",
+      "Artículo 12."
     ]
   ],
   "ozonizacion": [

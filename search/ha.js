@@ -12929,6 +12929,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-542-22",
       "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "halle": [
@@ -15089,6 +15101,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-100",
       "Artículo 100. Multas coercitivas."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "hacerlo": [
@@ -17699,6 +17717,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-569-19",
       "Artículo 569-19. Posesión del bien empeñado."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-23",
+      "Artículo 23. Municipios de interés turístico."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-24",
+      "Artículo 24. Lugares, bienes y servicios de interés tur"
     ]
   ],
   "haciendo": [
@@ -23311,6 +23347,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Condiciones de trabajo de los trabajadores "
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-72",
+      "Artículo 72. Prescripción."
     ]
   ],
   "haciendose": [
@@ -26637,6 +26679,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-17",
       "Artículo 17. Biodiversidad."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-57",
+      "Artículo 57. Residuos sólidos en el medio marino."
     ]
   ],
   "habitadas": [
@@ -26759,6 +26807,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-42-bis",
       "Artículo 42 bis. Definición de viviendas deshabitadas."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de ayudas."
     ]
   ],
   "habilitantes": [
@@ -28527,6 +28581,42 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones a desarrollar y limitaciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-52",
+      "Artículo 52. Apoyo y asistencia a los municipios rurale"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-74",
+      "Artículo 74. Autoridad Catalana de Protección de Datos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-113",
+      "Artículo 113. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-235",
+      "Artículo 235. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "hardware": [
@@ -31333,6 +31423,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Régimen administrativo."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-113",
+      "Artículo 113. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "habilita": [
@@ -32363,6 +32465,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-24",
       "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "haberla": [
@@ -34433,6 +34547,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-42",
       "Artículo 42. Interconexión y colaboración entre registr"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "hacersele": [
@@ -38227,6 +38353,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-9-bis",
       "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-127",
+      "Artículo 127. Contenido de las Cuentas anuales de la Ad"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-128",
+      "Artículo 128. Contenido de las Cuentas anuales de las s"
     ]
   ],
   "haberle": [
@@ -40567,6 +40705,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-93",
+      "Artículo 93. Desplazamiento de estructuras arqueológica"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
     ]
   ],
   "habilitada": [
@@ -42233,6 +42383,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-565-33",
       "Artículo 565-33. El disfrute de la finca gravada."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-22",
+      "Artículo 22. Reducción en la donación de vivienda habit"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-23",
+      "Artículo 23. Reducción en la donación a descendientes d"
     ]
   ],
   "habilitarse": [
@@ -42397,6 +42559,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title8",
       "art-252-4",
       "Artículo 252-4. Servicios básicos."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos especiales por motivos urbanístic"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-38",
+      "Artículo 38. Especialidad de los créditos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-86",
+      "Artículo 86. Pobreza energética y vulnerabilidad económ"
     ]
   ],
   "habitaciones": [
@@ -42597,6 +42783,36 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-3",
       "Artículo 3. Depósito de fianzas de contratos de alquile"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-41",
+      "Artículo 41. Clasificación."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-49",
+      "Artículo 49. Concepto."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "haciendas": [
@@ -44161,6 +44377,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-452-6",
       "Artículo 452-6. Extinción de la cuarta viudal."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-93",
+      "Artículo 93. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-91",
+      "Artículo 91. Autorización de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "hallarse": [
@@ -47583,6 +47841,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Período de prueba."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-23",
+      "Artículo 23. Órgano de seguimiento de la renta garantiz"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-19",
+      "Artículo 19. Suspensión del procedimiento sancionador e"
     ]
   ],
   "hacerlas": [
@@ -47783,6 +48053,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-553-40",
       "Artículo 553-39. Restricciones y servidumbres forzosas."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-93",
+      "Artículo 93. Funciones."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-15",
+      "Artículo 15. Transparencia en la actividad subvencional"
     ]
   ],
   "habersela": [
@@ -48935,6 +49217,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-542-19",
       "Artículo 542-19. Utilización de materiales ajenos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-41",
+      "Artículo 621-42. Resolución del contrato."
     ]
   ],
   "habrian": [
@@ -49303,6 +49591,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-46",
       "Artículo 46. Pago de las sanciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-49",
+      "Artículo 49. Extinción, revocación, anulación y suspens"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-64",
+      "Artículo 64. Extinción, revocación, anulación y suspens"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-31",
+      "Artículo 31. Extinción y suspensión."
     ]
   ],
   "habida": [
@@ -50639,6 +50951,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7",
       "Art. 7. Definición."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-68",
+      "Artículo 68. Competencias municipales."
     ]
   ],
   "hayanse": [
@@ -50853,6 +51171,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "harinas": [
@@ -51325,6 +51649,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "habiendolos": [
@@ -53025,6 +53355,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-27",
       "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-44",
+      "Artículo 44. Dotación de contenedores en la Comunitat V"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-29",
+      "Artículo 29. Cuota exigible a los consumos de uso domés"
     ]
   ],
   "hallada": [
@@ -53457,6 +53799,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Cultura e identidad regional."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "hallaran": [
@@ -54015,6 +54363,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-20",
       "Artículo 20. Cultura e identidad regional."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-57",
+      "Artículo 57. Gestión censal de la tasa."
     ]
   ],
   "habilitaran": [
@@ -54539,6 +54893,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-25",
       "Artículo 25. Realización de transporte urbano con otras"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso a la información sobre instalaciones"
     ]
   ],
   "habilitaba": [
@@ -55091,6 +55451,72 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-54",
+      "Artículo 54. Formación en los centros de atención a las"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-7",
+      "Artículo 7. El alumnado."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-27",
+      "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-35",
+      "Artículo 35. Actuaciones de protección."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-40",
+      "Artículo 40. Empoderamiento de las personas consumidora"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-44",
+      "Artículo 44. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-53",
+      "Artículo 53. Responsabilidad de las personas consumidor"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-131",
+      "Artículo 131. Estudios y encuestas sobre hábitos de con"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ],
   "habeas": [
@@ -55335,6 +55761,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-61-bis",
       "Artículo 61 bis. Normas en materia de conexión de causa"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
     ]
   ],
   "habilitarlos": [
@@ -56417,6 +56849,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos generales de acceso a viviendas"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-quater",
+      "Artículo 9 quater. Censo de núcleos de población difere"
     ]
   ],
   "habiten": [
@@ -57063,6 +57501,48 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-564-3",
       "Artículo 564-3. Constitución."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligación de asegurar una protección inte"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-220",
+      "Artículo 220. Modificación de la Ley 22/2010 (Código de"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-34",
+      "Artículo 621-35. Especificación de las características "
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del artículo 167 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-62",
+      "Artículo 62. Modificación del artículo 170 del texto re"
     ]
   ],
   "hablantes": [
@@ -57263,6 +57743,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "hacerles": [
@@ -58083,6 +58569,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-568-12",
       "Artículo 568-12. Ejercicio."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-64",
+      "Artículo 621-65. Efectos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-5",
+      "Artículo 624-5. Pago de la pensión."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-7",
+      "Artículo 624-7. Extinción."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-90",
+      "Artículo 90. Reincidencia."
     ]
   ],
   "habitacional": [
@@ -58331,6 +58841,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-3",
+      "Artículo 3. Del uso residencial y de la vivienda."
     ]
   ],
   "habilitare": [
@@ -58991,6 +59507,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-58",
       "Artículo 58. El juego y la práctica del deporte."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "hacerle": [
@@ -59077,6 +59599,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title4",
       "art-39",
       "Artículo 39. Incumplimiento de las obligaciones de los "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "hallazgo": [
@@ -59313,6 +59841,30 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-542-22",
       "Artículo 542-22. Hallazgos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
     ]
   ],
   "hablen": [
@@ -59487,6 +60039,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-decimosexto-modificacion-del-real-decreto-2060-2008",
       "Artículo decimosexto. Modificación del Real Decreto 206"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-16",
+      "Artículo 16. Naturaleza, contenido y principios informa"
     ]
   ],
   "hallaba": [
@@ -59543,6 +60101,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-568-2",
       "Artículo 568-2. Constitución y eficacia."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-13",
+      "Artículo 621-14. Lugar de cumplimiento de la obligación"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "haciendoles": [
@@ -59679,6 +60249,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-62",
+      "Artículo 62. Tipo de gravamen en la adquisición de la v"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-63",
+      "Artículo 63. Tipo de gravamen en la adquisición de la v"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "hac": [
@@ -60003,6 +60591,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title7",
       "art-569-20",
       "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-43",
+      "Artículo 43. Escolarización en la educación básica."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "habilitarla": [
@@ -60531,6 +61137,24 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-16",
       "Artículo 16. Directrices para el planeamiento urbanísti"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a equipamientos, servicios públicos"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "habitarlas": [
@@ -61217,6 +61841,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
     ]
   ],
   "habitable": [
@@ -61279,6 +61909,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "habitaculos": [
@@ -61305,6 +61941,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-7-bis",
       "Artículo 7 bis. Ferias, exposiciones y concursos, romer"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "hacinamiento": [
@@ -61333,6 +61975,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title6",
       "art-137",
       "Artículo 137. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
     ]
   ],
   "habilitaria": [
@@ -61547,6 +62195,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title1",
       "art-5",
       "Artículo 5. Definición de la situación de vulnerabilida"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-33",
+      "Artículo 623-33. Masovería."
     ]
   ],
   "habilitarian": [
@@ -61737,6 +62391,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title20",
       "art-329",
       "Artículo 329."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-119",
+      "Artículo 119. Museos arqueológicos y de sitio."
     ]
   ],
   "hable": [
@@ -61871,6 +62531,18 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title5",
       "art-57-quater",
       "Artículo 57 quater. Inventario de edificaciones en suel"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglas comunes de las deducciones por adqu"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "haces": [
@@ -61949,6 +62621,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-15",
       "Artículo 15. Atención, tratamiento y orientación psicol"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "habilitadora": [
@@ -62043,6 +62721,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-71",
       "Artículo 71. Bienes y medios culturales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-61",
+      "Artículo 61. Concursos y sorteos."
     ]
   ],
   "haciendolas": [
@@ -62593,6 +63277,12 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title2",
       "art-5",
       "Artículo 5. Mecanismos de flexibilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-76",
+      "Artículo 621-77. Resolución del contrato."
     ]
   ],
   "hangares": [
@@ -62843,6 +63533,14 @@ window.BOE_SEARCH_SHARDS["ha"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ]
+  ],
+  "harmonizacion": [
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-13",
+      "Artículo 13. Títulos propios."
     ]
   ]
 };

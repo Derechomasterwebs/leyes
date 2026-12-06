@@ -719,6 +719,414 @@ window.BOE_SEARCH_SHARDS["lg"] = {
       "title2",
       "art-15",
       "Artículo 15. Igualdad y no discriminación LGTBI en las "
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-40",
+      "Artículo 40. Programa de seguridad rural."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos de aplicación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligación de asegurar una protección inte"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones en relación con la discrimina"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-18",
+      "Artículo 18. Formación y sensibilización."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-19",
+      "Artículo 19. Deber de intervención."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las entidades y personas def"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los entes locales."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-22",
+      "Artículo 22. Mundo rural."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-23",
+      "Artículo 23. Coordinación de las políticas públicas LGB"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de Servicios de Atención Integral LGBT"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de atención integral LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-26",
+      "Artículo 26. Gestión y financiación de la Red de Servic"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-27",
+      "Artículo 27. Consejo Nacional LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-28",
+      "Artículo 28. Fomento de la participación de las entidad"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-29",
+      "Artículo 29. Contratación del sector público."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-30",
+      "Artículo 30. Ayudas públicas."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-31",
+      "Artículo 31. Elaboración de estudios, recogida de datos"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-36",
+      "Artículo 36. Universidades, centros docentes de enseñan"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de la investigación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-38",
+      "Artículo 38. Medidas en el ámbito universitario en rela"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-46",
+      "Artículo 46. Personal sanitario."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-47",
+      "Artículo 47. Integración del derecho a la igualdad de t"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-48",
+      "Artículo 48. Medidas y actuaciones para el empleo."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-50",
+      "Artículo 50. Acceso al empleo público."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-51",
+      "Artículo 51. Disposiciones generales en materia de acci"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-52",
+      "Artículo 52. Acción social relativa a adolescentes y jó"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción social relativa a las personas mayo"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-54",
+      "Artículo 54. Formación en los centros de atención a las"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-55",
+      "Artículo 55. Acción social relativa a las personas LGBT"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-57",
+      "Artículo 57. Vivienda."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-59",
+      "Artículo 59. Cultura."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-60",
+      "Artículo 60. Tiempo libre."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-61",
+      "Artículo 61. Deporte."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-63",
+      "Artículo 63. Políticas de migración y refugio."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-64",
+      "Artículo 64. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-65",
+      "Artículo 65. Cuerpos y fuerzas de seguridad y emergenci"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-66",
+      "Artículo 66. Medidas relativas a la situación de privac"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-67",
+      "Artículo 67. Administración de justicia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-68",
+      "Artículo 68. Aspectos generales de memoria democrática "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-69",
+      "Artículo 69. Visibilización de las lesbianas."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-71",
+      "Artículo 71. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo del Audiovisual de Cataluña."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-73",
+      "Artículo 73. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-74",
+      "Artículo 74. Autoridad Catalana de Protección de Datos."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-75",
+      "Artículo 75. Tutela judicial y administrativa del derec"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-76",
+      "Artículo 76. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-77",
+      "Artículo 77. Derecho a una protección y atención integr"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-78",
+      "Artículo 78. Acusación popular."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-80",
+      "Artículo 80. Derecho a la atención y asistencia jurídic"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-82",
+      "Artículo 82. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-84",
+      "Artículo 84. Responsables."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-88",
+      "Artículo 88. Competencia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-93",
+      "Artículo 93. Medidas accesorias o sustitutorias."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-94",
+      "Artículo 94. Medidas alternativas de resolución de conf"
     ]
   ],
   "lgtbifobico": [

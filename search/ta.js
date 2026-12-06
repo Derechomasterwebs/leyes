@@ -4289,6 +4289,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title10",
       "art-54",
       "Artículo 54."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
     ]
   ],
   "tasa": [
@@ -6575,6 +6581,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-531-25",
       "Artículo 531-25. Interrupción."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-69",
+      "Artículo 69. Normas procedimentales relativas a la apli"
     ]
   ],
   "tareas": [
@@ -8193,6 +8205,78 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-18",
       "Artículo 18. Funciones de control."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-15",
+      "Artículo 15. Personas al servicio de la ciencia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de los destinatarios de la pr"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-182",
+      "Artículo 182. Modificación de la Ley 15/2001 (Meteorolo"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-29",
+      "Artículo 29. Inadmisión de solicitudes."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-92",
+      "Artículo 92. Competencia para evaluar."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-10",
+      "Artículo 10. Especificidades del derecho de acceso al e"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-65",
+      "Artículo 65. Medidas para el reconocimiento y la protec"
     ]
   ],
   "taquillas": [
@@ -9139,6 +9223,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-333-11",
       "Artículo 333-11. Auditoría de cuentas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "tacita": [
@@ -9723,6 +9813,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-569-38",
       "Artículo 569-38. Hipoteca en garantía de pensiones peri"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión de la prestación."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-24",
+      "Artículo 24. Patrimonio."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "tablon": [
@@ -10837,6 +10945,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-262-2",
       "Artículo 262-2. Transparencia con relación a los precio"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones."
     ]
   ],
   "tasacion": [
@@ -13917,6 +14031,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis."
     ]
   ],
   "tardar": [
@@ -15869,6 +15989,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-28",
       "Artículo 28. Liquidación de entidades aseguradoras."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
     ]
   ],
   "tasadora": [
@@ -20533,6 +20659,24 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title9",
       "art-215",
       "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-73",
+      "Artículo 73. Modificación del artículo 213 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-75",
+      "Artículo 75. Modificación del artículo 215 del texto re"
     ]
   ],
   "tampones": [
@@ -24493,6 +24637,102 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-23",
+      "Artículo 23. Misión en el ámbito de la investigación, e"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-24",
+      "Artículo 24. Marco legal y estructural."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-26",
+      "Artículo 26. Personal investigador en formación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-28",
+      "Artículo 28. Personal tecnólogo, técnico y de administr"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-42",
+      "Artículo 42. Organización."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-62",
+      "Artículo 62. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-65",
+      "Artículo 65. Políticas públicas de investigación e inno"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title8",
+      "art-86",
+      "Artículo 86. Promoción científica en el exterior."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title8",
+      "art-87",
+      "Artículo 87. Programas estratégicos de captación de tal"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-14",
+      "Artículo 14. Recursos humanos del sistema público de cu"
     ]
   ],
   "tamanos": [
@@ -25537,6 +25777,60 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title2",
+      "art-8",
+      "Artículo 8. Potestades."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-27",
+      "Artículo 623-27. Preferencia adquisitiva del arrendatar"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-28",
+      "Artículo 623-28. Derecho de tanteo."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-29",
+      "Artículo 623-29. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 18/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de tanteo y retracto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos de tanteo y retracto."
     ]
   ],
   "tangible": [
@@ -25689,6 +25983,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title4",
       "art-15",
       "Artículo 15. Ejecución subsidiaria del depósito legal d"
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "tablados": [
@@ -25883,6 +26183,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-30",
       "Artículo 30. Equipos de seguridad de la navegación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
     ]
   ],
   "tarragona": [
@@ -26185,6 +26491,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-33",
       "Art. 33. Bibliotecas centrales urbanas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
     ]
   ],
   "taximetro": [
@@ -26821,6 +27139,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-81",
       "Artículo 81. Criterios de organización pedagógica de lo"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "tacha": [
@@ -27181,6 +27505,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-240",
       "Artículo 240. Jurado Territorial de Expropiación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de información sobre productos, se"
     ]
   ],
   "taras": [
@@ -27225,6 +27555,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title13",
       "art-159",
       "Artículo 159."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title6",
+      "art-57",
+      "Artículo 57."
     ]
   ],
   "tasado": [
@@ -27359,6 +27695,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title7",
       "art-565-9",
       "Artículo 565-9. Procedimiento judicial sumario."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
     ]
   ],
   "tasan": [
@@ -27917,6 +28259,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-13",
       "Artículo 13. Envíos postales."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-80",
+      "Artículo 80. Obligaciones formales de los operadores qu"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones."
     ]
   ],
   "tarifarios": [
@@ -28501,6 +28855,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-7",
       "Artículo 7. Aparatos y material."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
     ]
   ],
   "tardiamente": [
@@ -29173,6 +29533,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8",
       "Artículo 8. Envasado."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
     ]
   ],
   "tangibles": [
@@ -30047,6 +30413,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-6",
       "Artículo 6. Medidas para evitar la pobreza energética."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-117",
+      "Artículo 117. La financiación universitaria."
     ]
   ],
   "tasarse": [
@@ -30647,6 +31025,30 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title6",
       "art-103",
       "Artículo 103. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-14",
+      "Artículo 14. Zonas de repoblación marina."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-68",
+      "Artículo 68. De los bienes aprehendidos, incautados y d"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "tallas": [
@@ -30667,6 +31069,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-2-ter",
       "Artículo 2 ter. Intensidad de ayuda y cofinanciación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-6",
+      "Artículo 6. Ordenaciones específicas."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-9",
+      "Artículo 9. Ordenaciones específicas."
     ]
   ],
   "tacos": [
@@ -32667,6 +33081,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-3",
       "Artículo 3. Conceptos técnicos."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "tangil": [
@@ -33145,6 +33565,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title3",
       "art-17",
       "Artículo 17. Requisitos para la concesión de la Medalla"
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title3",
+      "art-27",
+      "Artículo 27. Objetivos."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title1",
+      "art-6",
+      "Artículo 6. Relaciones entre los Cuerpos de Policía de "
     ]
   ],
   "tarifadas": [
@@ -33581,6 +34013,12 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title2",
       "art-7",
       "Artículo 7. Información y señalización."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "tanatopraxis": [
@@ -33791,6 +34229,18 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "taburiente": [
@@ -35341,6 +35791,50 @@ window.BOE_SEARCH_SHARDS["ta"] = {
       "title1",
       "art-3",
       "Artículo 3. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ]
+  ],
+  "ta3m": [
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-137",
+      "Artículo 137. Modificación de la tasa de carga, descarg"
+    ]
+  ],
+  "ta5": [
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
+    ]
+  ],
+  "talio": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ]
+  ],
+  "taxifolia": [
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-18",
+      "Artículo 18. Prohibiciones."
     ]
   ]
 };

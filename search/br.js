@@ -1531,6 +1531,24 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-27",
       "Artículo 27. Sociedad de la información."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-78",
+      "Artículo 78. Cultura, educación científica y capacidad "
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-54",
+      "Artículo 54. Servicios digitales para los municipios ru"
     ]
   ],
   "breve": [
@@ -4027,6 +4045,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title2",
       "art-9",
       "Artículo 9. Competencias."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-25",
+      "Artículo 25."
     ]
   ],
   "brigadas": [
@@ -4077,6 +4101,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title1",
       "art-1",
       "Artículo 1. Derechos de los Brigadistas Internacionales"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "brutos": [
@@ -4871,6 +4901,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-652",
       "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
     ]
   ],
   "bruta": [
@@ -5677,6 +5719,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-7",
       "Artículo 7. Tramas urbanas consolidadas (TUC)."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del artículo 58 del texto ref"
     ]
   ],
   "brinda": [
@@ -5973,6 +6027,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title4",
       "art-77",
       "Artículo 77. Informe de la Realidad Social de la Juvent"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de la investigación."
     ]
   ],
   "brinden": [
@@ -6325,6 +6385,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-9",
       "Artículo 9. Compatibilidad con actividades publicas."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-7",
+      "Artículo 7."
     ]
   ],
   "brazoladas": [
@@ -6549,6 +6615,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-421-14",
       "Artículo 421-14. Redacción del testamento cerrado."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de información a las personas consumi"
     ]
   ],
   "brea": [
@@ -6943,6 +7015,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
     ]
   ],
   "bromo": [
@@ -7255,6 +7333,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title3",
       "art-19",
       "Artículo 19. Requisitos para la autorización de los cen"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones sanitarias de los perros de as"
     ]
   ],
   "brucella": [
@@ -8163,6 +8247,18 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title7",
       "art-15",
       "Artículo 15. Pasadores de las condecoraciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "bravura": [
@@ -8209,6 +8305,12 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title6",
       "art-67",
       "Artículo 67. Impuesto sobre Actividades Económicas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
     ]
   ],
   "braquiterapia": [
@@ -8513,6 +8615,26 @@ window.BOE_SEARCH_SHARDS["br"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ]
+  ],
+  "bruc": [
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-15",
+      "Artículo 15. Composición de la Comisión Ejecutiva y des"
     ]
   ]
 };

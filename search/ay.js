@@ -2893,6 +2893,18 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-49",
+      "Artículo 49. El profesorado lector."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-70",
+      "Artículo 70. Los ayudantes."
     ]
   ],
   "ayudar": [
@@ -3447,6 +3459,48 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-31",
+      "Artículo 31. Elaboración de estudios, recogida de datos"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-21",
+      "Artículo 21. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-122",
+      "Artículo 122. Estructura."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-23",
+      "Artículo 23. Dimensión social de la cultura como bien c"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "ayuntamiento": [
@@ -4837,6 +4891,30 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title5",
       "art-51",
       "Artículo 51. Agrupación de funcionarios de carrera."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-68",
+      "Artículo 68. Tipología."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-70",
+      "Artículo 70. Los ayudantes."
     ]
   ],
   "ayudarse": [
@@ -5097,6 +5175,24 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-77",
       "Artículo 77. Informe de la Realidad Social de la Juvent"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-13",
+      "Artículo 13. Principios generales de selección."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-31",
+      "Artículo 31. La educación secundaria obligatoria."
     ]
   ],
   "ayude": [
@@ -5249,6 +5345,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-57",
       "Artículo 57. Educación básica."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-135",
+      "Artículo 135. Actuaciones de promoción."
     ]
   ],
   "ayudara": [
@@ -5399,6 +5501,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title4",
       "art-12",
       "Artículo 12. Funciones de las Cámaras."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-43",
+      "Artículo 43. Sistema de Información de Servicios Social"
     ]
   ],
   "ayudantia": [
@@ -5483,6 +5591,12 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-30",
+      "Artículo 30. Personal auxiliar."
     ]
   ],
   "ayudase": [
@@ -5537,6 +5651,14 @@ window.BOE_SEARCH_SHARDS["ay"] = {
       "title6",
       "art-43",
       "Artículo 43."
+    ]
+  ],
+  "ayudarlas": [
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
     ]
   ]
 };

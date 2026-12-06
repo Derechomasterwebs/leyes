@@ -5833,6 +5833,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
     ]
   ],
   "equidad": [
@@ -7017,6 +7029,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-531-27",
       "Artículo 531-27. Plazos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-144",
+      "Artículo 144. Modificación de la Ley 12/2004 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "eqar": [
@@ -8385,6 +8409,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-29",
       "Artículo 29."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-63",
+      "Artículo 63. Formación profesional reglada y ocupaciona"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-62",
+      "Artículo 62. Investigadores con vinculación a la univer"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-quater",
+      "Artículo 9 quater. Censo de núcleos de población difere"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Reducción por adquisición por causa de"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-27",
+      "Artículo 27. Reducción en las donaciones de participaci"
     ]
   ],
   "equivalentes": [
@@ -11659,6 +11719,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-15",
+      "Artículo 15. Presupuesto."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-64",
+      "Artículo 64. Formación y promoción de la carrera docent"
     ]
   ],
   "equilibrio": [
@@ -13713,6 +13785,42 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-19",
       "Artículo 19. Personal."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a equipamientos, servicios públicos"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-4",
+      "Artículo 4. Características del sistema educativo canar"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
     ]
   ],
   "equiparada": [
@@ -13837,6 +13945,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Protección y promoción del paisaje de olivo"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-71",
+      "Artículo 71. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "equipado": [
@@ -14037,6 +14157,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-554-4",
       "Artículo 554-4. Establecimiento del régimen."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "equivalent": [
@@ -14835,6 +14961,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones específicas, exenciones y equ"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-29",
+      "Artículo 29. Composición."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title4",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 6/1997, de 4 de jul"
     ]
   ],
   "equiparable": [
@@ -15179,6 +15317,30 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-22",
       "Artículo 22. Información estadística."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-61",
+      "Artículo 61. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title4",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-70",
+      "Artículo 70. Plazo de presentación de las declaraciones"
     ]
   ],
   "equiparado": [
@@ -16725,6 +16887,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title2",
       "art-7",
       "Artículo 7. Ejercicio de acciones, derechos y deberes."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-37",
+      "Artículo 37. Tipo de gravamen incrementado de las conce"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos especiales por motivos urbanístic"
     ]
   ],
   "equiparadas": [
@@ -17589,6 +17763,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-554-2",
       "Artículo 554-2. Objeto."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-79",
+      "Artículo 79. Establecimientos comerciales detallistas."
     ]
   ],
   "equipar": [
@@ -18273,6 +18459,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title4",
       "art-332-9",
       "Artículo 332-9. Conflicto de intereses y autocontrataci"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-31",
+      "Artículo 31. Equiparaciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-52",
+      "Artículo 52. Determinación de los conceptos en la aplic"
     ]
   ],
   "equino": [
@@ -18455,6 +18653,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-48",
       "Artículo 48. Modificación del anexo 6 del texto refundi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "equilibrios": [
@@ -18599,6 +18803,36 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title3",
       "art-9",
       "Artículo 9. Dietas y asignaciones para gastos de locomo"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-19",
+      "Artículo 19. Reducción por adquisición por causa de mue"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Reducción por adquisición por causa de"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-25",
+      "Artículo 25. Reducción en las donaciones de empresas in"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-27",
+      "Artículo 27. Reducción en las donaciones de participaci"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-31",
+      "Artículo 31. Equiparaciones."
     ]
   ],
   "equilibrados": [
@@ -18717,6 +18951,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-21",
+      "Artículo 21. Naturaleza."
     ]
   ],
   "equinoccial": [
@@ -19673,6 +19913,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
     ]
   ],
   "equidistribucion": [
@@ -19837,6 +20083,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title5",
       "art-176",
       "Artículo 176. Destino de los bienes integrantes de los "
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-7",
+      "Artículo 7. Urbanización de las parcelas objeto de las "
     ]
   ],
   "equitativamente": [
@@ -20055,6 +20307,18 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title6",
       "art-124",
       "Artículo 124. Objeto de la reparcelación."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 44 del texto ref"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-11",
+      "Artículo 11. Participación social y gestión pública."
     ]
   ],
   "equitacion": [
@@ -20677,6 +20941,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-31",
       "Artículo 31. Modificación del capítulo IV del título IV"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
     ]
   ],
   "equidae": [
@@ -20897,6 +21167,12 @@ window.BOE_SEARCH_SHARDS["eq"] = {
       "title1",
       "art-4",
       "Artículo 4. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases."
     ]
   ],
   "equipe": [

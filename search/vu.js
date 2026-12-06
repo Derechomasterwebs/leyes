@@ -469,6 +469,48 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title8",
       "art-100",
       "Artículo 100. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-78",
+      "Artículo 78. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de actuación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-33",
+      "Artículo 33. Cláusulas abusivas y prácticas comerciales"
     ]
   ],
   "vulnerar": [
@@ -795,6 +837,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title2",
       "art-13",
       "Artículo 13. Jerarquía normativa y coherencia del plane"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación del artículo 13 del texto refu"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "vulnerado": [
@@ -1001,6 +1073,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-79",
+      "Artículo 79. Modificación del artículo 222 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones constitutivas de delito o fal"
     ]
   ],
   "vuelva": [
@@ -1381,6 +1477,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title7",
       "art-566-11",
       "Artículo 566-11. Causas de extinción de la servidumbre."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "vulnera": [
@@ -2503,6 +2605,30 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-207",
       "Artículo 207. Prescripción de la acción de restauración"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones en relación con la discrimina"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-65",
+      "Artículo 65. Modificación del artículo 200 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
     ]
   ],
   "vulnerables": [
@@ -4247,6 +4373,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title6",
       "art-54",
       "Artículo 54. Derechos de los usuarios."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1997, de 20 de may"
     ]
   ],
   "vuelo": [
@@ -5253,6 +5385,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title9",
       "art-212",
       "Artículo 212. Actuaciones que vulneran el ordenamiento "
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-71",
+      "Artículo 71. Recursos."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
     ]
   ],
   "vuelta": [
@@ -6867,6 +7011,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title3",
       "art-121-14",
       "Artículo 121-14. Efectos de la interrupción."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-14",
+      "Artículo 14. Prescripción de las infracciones."
     ]
   ],
   "vulnerada": [
@@ -6907,6 +7057,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title5",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-44",
+      "Artículo 44. Asistencia jurídica."
     ]
   ],
   "vulcanologica": [
@@ -7133,6 +7289,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-10",
       "Artículo 10. Derecho a la información en el ámbito de l"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-71",
+      "Artículo 71. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo del Audiovisual de Cataluña."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-64",
+      "Artículo 64. Infracciones leves."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-121",
+      "Artículo 121. Principios contables públicos."
     ]
   ],
   "vuelvan": [
@@ -7327,6 +7513,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-3",
       "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title5",
+      "art-68",
+      "Artículo 68. Funciones del director técnico."
     ]
   ],
   "vuelen": [
@@ -7967,6 +8159,36 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-22",
       "Artículo 22. Coordinación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-86",
+      "Artículo 86. Pobreza energética y vulnerabilidad económ"
     ]
   ],
   "vui": [
@@ -8069,6 +8291,18 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-del-reglamento-general-sobre-pro",
       "Artículo único. Modificación del Reglamento general sob"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "vulnerabilidades": [
@@ -8305,6 +8539,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title4",
       "art-14",
       "Artículo 14. Agricultura y ganadería."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección prioritaria de los derechos de p"
     ]
   ],
   "vuelven": [
@@ -8523,6 +8763,24 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-163",
+      "Artículo 163. Modificación de la Ley 2/2014 en relación"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "vuelto": [
@@ -8597,6 +8855,12 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-2281-1998-de-23",
       "Artículo único. Modificación del Real Decreto 2281/1998"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-37",
+      "Artículo 621-38. Cumplimiento específico."
     ]
   ],
   "vuelquen": [
@@ -9129,6 +9393,14 @@ window.BOE_SEARCH_SHARDS["vu"] = {
       "title1",
       "art-8",
       "Artículo 8. Métodos de análisis de referencia."
+    ]
+  ],
+  "vulnerarlos": [
+    [
+      "BOE-A-2017-7821",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las infracciones."
     ]
   ]
 };

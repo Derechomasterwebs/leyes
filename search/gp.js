@@ -63,6 +63,12 @@ window.BOE_SEARCH_SHARDS["gp"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "gpotn": [

@@ -7163,6 +7163,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Canales de difusión."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-5",
+      "Artículo 5. Personas usuarias."
     ]
   ],
   "garantizara": [
@@ -11457,6 +11475,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-20",
       "Artículo 20. Información periódica."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen contable y fiscal."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios Rectores."
     ]
   ],
   "garantizando": [
@@ -20779,6 +20809,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "ganaderia": [
@@ -21731,6 +21779,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-13",
       "Artículo 13. Atención a niños, adolescentes, jóvenes, p"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-77",
+      "Artículo 77. Derecho a una protección y atención integr"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-76",
+      "Artículo 76. Comunidades catalanas del exterior."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-8",
+      "Artículo 8. Estructura y contenidos."
     ]
   ],
   "gases": [
@@ -26079,6 +26163,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-8",
       "Artículo 8. Funciones a desarrollar y limitaciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-74",
+      "Artículo 74. Autoridad Catalana de Protección de Datos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-220",
+      "Artículo 220. Modificación de la Ley 22/2010 (Código de"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-80",
+      "Artículo 80. Información previa de las empresas prestad"
     ]
   ],
   "garantes": [
@@ -26363,6 +26465,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-211-13",
       "Artículo 211-13. Concursos y sorteos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-61",
+      "Artículo 61. Concursos y sorteos."
     ]
   ],
   "gasolinas": [
@@ -27647,6 +27755,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-553-53",
       "Artículo 553-52. Comunidades y subcomunidades para gara"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "galvanicos": [
@@ -28873,6 +28999,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-553-53",
       "Artículo 553-52. Comunidades y subcomunidades para gara"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Deducción autonómica para arrendadores "
     ]
   ],
   "gaseosas": [
@@ -30313,6 +30445,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-12",
       "Artículo 12. Retribuciones del personal eventual."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title2",
+      "art-17",
+      "Artículo 17. Gabinetes de apoyo a los servicios policia"
     ]
   ],
   "garantista": [
@@ -30743,6 +30887,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title6",
       "art-58",
       "Artículo 58. Coeficientes de actualización del valor de"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglas comunes de las deducciones por adqu"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "gama": [
@@ -31045,6 +31201,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title9",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-15",
+      "Artículo 15. Producto inseguro."
     ]
   ],
   "gananciales": [
@@ -31523,6 +31697,24 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-18",
       "Artículo 18. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "ganados": [
@@ -31951,6 +32143,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "garantizarlo": [
@@ -31989,6 +32187,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title10",
       "art-56",
       "Artículo 56."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title6",
+      "art-626-4",
+      "Artículo 626-4. Garantías."
     ]
   ],
   "gasolina": [
@@ -33181,6 +33385,42 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title3",
       "art-16",
       "Artículo 16. Diversidad sexual y de género."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
     ]
   ],
   "garantizaba": [
@@ -34991,6 +35231,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title7",
       "art-65",
       "Artículo 65."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-18",
+      "Artículo 18."
     ]
   ],
   "gancho": [
@@ -35161,6 +35407,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title4",
       "art-235-8",
       "Artículo 235-8. La fecundación asistida de la mujer cas"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "garantizandoles": [
@@ -36273,6 +36525,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-38",
       "Artículo 38. Distribución y dispensación de medicamento"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-133",
+      "Artículo 133. Cesión de la tasa por los servicios facul"
     ]
   ],
   "gala": [
@@ -37991,6 +38255,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-11",
       "Artículo 11. Requisitos sanitarios para el traslado de "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "gallinero": [
@@ -38165,6 +38435,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "gasteropodos": [
@@ -38213,6 +38489,18 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title1",
       "art-3",
       "Artículo 3. Obligaciones generales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "galego": [
@@ -38355,6 +38643,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-55",
       "Artículo 55. Concepto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "gastadores": [
@@ -38693,6 +38987,12 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-35",
       "Artículo 35. Adaptación de los compromisos por pensione"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-28",
+      "Artículo 621-29. Notificación y conocimiento de la falt"
     ]
   ],
   "gasificadas": [
@@ -38749,6 +39049,36 @@ window.BOE_SEARCH_SHARDS["ga"] = {
       "title2",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "gayfobia": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ]
+  ],
+  "gayfobicas": [
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ]
+  ],
+  "garantizarle": [
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-11",
+      "Artículo 623-11. Derechos y obligaciones de las partes."
     ]
   ]
 };

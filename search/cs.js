@@ -499,6 +499,12 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title7",
       "art-36",
       "Artículo 36. Infracciones."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "csv": [
@@ -807,6 +813,20 @@ window.BOE_SEARCH_SHARDS["cs"] = {
       "title3",
       "art-12",
       "Artículo 12. Requisitos de información para el transpor"
+    ]
+  ],
+  "csuc": [
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-69",
+      "Artículo 69. Consorcio de Servicios Universitarios de C"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-232",
+      "Artículo 232. Modificación de la Ley 3/2015 en relación"
     ]
   ]
 };

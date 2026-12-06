@@ -12447,6 +12447,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-105",
+      "Artículo 105. Concurrencia de sanciones."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-134",
+      "Artículo 134. Órgano competente y procedimiento."
     ]
   ],
   "tiempos": [
@@ -13825,6 +13843,66 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-53",
       "Artículo 53. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-32",
+      "Artículo 32. Faltas leves."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-93",
+      "Artículo 93. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-106",
+      "Artículo 106. Infracciones leves."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
     ]
   ],
   "titulados": [
@@ -14987,6 +15065,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title19",
       "art-67",
       "Artículo 67. Adaptación de los estatutos por imperativo"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de adaptabilidad."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-39",
+      "Artículo 39. Inserción laboral."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-90",
+      "Artículo 90. Funciones respecto a la comunidad universi"
     ]
   ],
   "tipificacion": [
@@ -15655,6 +15751,72 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-8",
       "Artículo 8. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-82",
+      "Artículo 82. Concepto de infracción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-29",
+      "Artículo 29. Clasificación de infracciones."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipificación."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-32",
+      "Artículo 32. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-2",
+      "Artículo 2. Tipificación y clases de infracciones."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipificación general."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-84",
+      "Artículo 84. Tipificación."
     ]
   ],
   "tipicidad": [
@@ -15753,6 +15915,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-102",
       "Artículo 102. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-87",
+      "Artículo 87. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-144",
+      "Artículo 144. Sanciones."
     ]
   ],
   "tipificar": [
@@ -16497,6 +16671,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-6",
       "Artículo 6. De los presupuestos de los entes referidos "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-43",
+      "Artículo 43. Atención sanitaria a las personas trans."
     ]
   ],
   "tiendas": [
@@ -16793,6 +16973,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-29",
       "Artículo 29. Campings."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tiendan": [
@@ -17125,6 +17317,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-47",
+      "Artículo 47. Colaboración público-privada."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de adaptabilidad."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-41",
+      "Artículo 41. Condiciones técnicas de espectáculos y loc"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "ticu": [
@@ -17777,6 +17999,36 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-157",
       "Artículo 157. Áreas residenciales estratégicas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-157",
+      "Artículo 157. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-42",
+      "Artículo 42. Categorías, especialidades y tipologías."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-quater",
+      "Artículo 9 quater. Censo de núcleos de población difere"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones de ordenación de directa ap"
     ]
   ],
   "tipologia": [
@@ -23597,6 +23849,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title4",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "tintas": [
@@ -23647,6 +23905,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
     ]
   ],
   "tipografico": [
@@ -24541,6 +24811,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-85",
       "Artículo 85. Infracciones graves."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-19",
+      "Artículo 19. La secretaría."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-11",
+      "Artículo 11. Dotación de la fundación."
     ]
   ],
   "ticket": [
@@ -24799,6 +25081,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación del artículo 47 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 67 del texto ref"
     ]
   ],
   "tipologicas": [
@@ -24819,6 +25125,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-41",
       "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipos de intervención."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "tipifican": [
@@ -25013,6 +25331,24 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-218",
       "Artículo 218. Operaciones que tengan por objeto la cons"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-44",
+      "Artículo 44. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "titularidades": [
@@ -25731,6 +26067,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-97",
       "Artículo 97. Criterios de utilización de bienes patrimo"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-24",
+      "Artículo 24. Base imponible."
     ]
   ],
   "tipifi": [
@@ -27745,6 +28087,30 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title9",
       "art-94",
       "Artículo 94. Prescripción de las infracciones y sancion"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-95",
+      "Artículo 95. Prescripción de las infracciones y las san"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "tirfaa": [
@@ -27857,6 +28223,18 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title6",
       "art-56",
       "Artículo 56. Tipificación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "tipo1": [
@@ -28005,6 +28383,12 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para la catalogación de bienes i"
     ]
   ],
   "tipologico": [
@@ -28111,6 +28495,22 @@ window.BOE_SEARCH_SHARDS["ti"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ]
+  ],
+  "tipificaciones": [
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ]
+  ],
+  "tire": [
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ]
 };

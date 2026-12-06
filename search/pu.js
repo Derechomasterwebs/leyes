@@ -21975,6 +21975,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-215",
       "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-75",
+      "Artículo 75. Modificación del artículo 215 del texto re"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "publicara": [
@@ -25485,6 +25515,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-28",
       "Artículo 28. Situaciones de suspensión voluntaria en la"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-19",
+      "Artículo 19. Suspensión del procedimiento sancionador e"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-39",
+      "Artículo 39. Estatutos."
     ]
   ],
   "publicado": [
@@ -28661,6 +28703,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-60",
       "Artículo 60. Publicidad protagonizada por niños y adole"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-14",
+      "Artículo 14. Actividad publicitaria."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
     ]
   ],
   "pura": [
@@ -29907,6 +29967,42 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Criterios generales."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title4",
+      "art-84",
+      "Artículo 84. Funciones de la Tesorería."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-39",
+      "Artículo 39. Arqueta de registro."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-117",
+      "Artículo 117. Compras de prueba, tomas de muestras y pr"
     ]
   ],
   "puestas": [
@@ -30985,6 +31081,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-21-bis",
       "Artículo 21 bis. Criterios generales."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-62",
+      "Artículo 62."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-67",
+      "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-46",
+      "Artículo 46. Absentismo escolar y abandono escolar temp"
     ]
   ],
   "publicandose": [
@@ -31293,6 +31407,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-138",
       "Artículo 138. Base imponible."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-47",
+      "Artículo 47. Cese temporal de la actividad."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-22-bis",
+      "Artículo 22 bis. Escalafón."
     ]
   ],
   "publicaciones": [
@@ -34709,6 +34835,60 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-23",
       "Artículo 23. Concepto, objeto y contenido."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-11",
+      "Artículo 11. La cooperación técnica."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-26",
+      "Artículo 26. Transferencia de tecnología y de conocimie"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-34",
+      "Artículo 34. Cooperación al desarrollo."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
     ]
   ],
   "pueblo": [
@@ -36439,6 +36619,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-83",
       "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-68",
+      "Artículo 68. Concurrencia de sanciones."
     ]
   ],
   "publicarlas": [
@@ -38345,6 +38531,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-35",
       "Artículo 35. Modificación del informe ambiental estraté"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-102",
+      "Artículo 102. Medidas de carácter provisional."
     ]
   ],
   "publicandolos": [
@@ -38993,6 +39191,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
     ]
   ],
   "publicitarios": [
@@ -39673,6 +39877,36 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-563",
       "Artículo 563-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del artículo 53 del texto ref"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-7",
+      "Artículo 7. Publicidad."
     ]
   ],
   "publicitario": [
@@ -40107,6 +40341,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title6",
       "art-162",
       "Artículo 162. Acumulación de sanciones."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-27",
+      "Artículo 27. Información a la persona consumidora."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-88",
+      "Artículo 88. Servicios de marca."
     ]
   ],
   "puros": [
@@ -41043,6 +41295,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-37",
+      "Artículo 37. Envases reutilizables de bebidas."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "puntuales": [
@@ -41621,6 +41897,30 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-4",
+      "Artículo 4. Carácter complementario y subsidiario de la"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title8",
+      "art-172",
+      "Artículo 172. Modificación de la Ley 18/2010 (Sindicatu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-200",
+      "Artículo 200. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-37",
+      "Artículo 37. Urgencia social."
     ]
   ],
   "punible": [
@@ -42465,6 +42765,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title10",
       "art-341",
       "Artículo 341. Vigilancia e inspección de las vías pecua"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title3",
+      "art-37",
+      "Artículo 37. Liquidación y cesión global de las fundaci"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-50",
+      "Artículo 50. Patrimonio y recursos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-119",
+      "Artículo 119. Tipos de medidas de corrección del mercad"
     ]
   ],
   "pudiere": [
@@ -43199,6 +43517,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-26",
       "Artículo 26. Situación de las personas integradas en la"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-72",
+      "Artículo 72. Prescripción."
     ]
   ],
   "publiquen": [
@@ -43717,6 +44047,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-54",
       "Artículo 54. Participación pública en planes y programa"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
     ]
   ],
   "pudo": [
@@ -43953,6 +44289,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-16",
+      "Artículo 16. Prescripción de los derechos de la Haciend"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-25",
+      "Artículo 25. Prescripción de las obligaciones."
     ]
   ],
   "puso": [
@@ -44595,6 +44943,24 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-44",
+      "Artículo 44. Dotación de contenedores en la Comunitat V"
     ]
   ],
   "publicitadas": [
@@ -45911,6 +46277,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-16",
       "Artículo 16. Modificación de la Ley 30/1994, de 24 de n"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "puntualmente": [
@@ -46345,6 +46717,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title5",
       "art-21",
       "Artículo 21. Procedimiento."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-22-bis",
+      "Artículo 22 bis. Escalafón."
     ]
   ],
   "puntuaciones": [
@@ -46689,6 +47067,18 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title9",
       "art-119",
       "Artículo 119. Sistema de ingreso a la función pública d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia en la contratación pública."
     ]
   ],
   "pulverulentos": [
@@ -48213,6 +48603,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "purines": [
@@ -48371,6 +48767,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "publicitarlos": [
@@ -48823,6 +49225,12 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title2",
       "art-8-2",
       "Artículo 8. Agua de alimentación y agua de la caldera."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "pueble": [
@@ -50413,6 +50821,14 @@ window.BOE_SEARCH_SHARDS["pu"] = {
       "title3",
       "art-522-7",
       "Artículo 522-7. Protección."
+    ]
+  ],
+  "puericultores": [
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza y funciones."
     ]
   ]
 };

@@ -1859,6 +1859,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ],
   "italia": [
@@ -3313,6 +3319,12 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-45",
+      "Artículo 45. La compensación de la desigualdad."
     ]
   ],
   "ites": [
@@ -3733,6 +3745,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title7",
       "art-98",
       "Artículo 98."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-116",
+      "Artículo 116. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-27",
+      "Artículo 27. Inspección."
     ]
   ],
   "items": [
@@ -4119,6 +4143,18 @@ window.BOE_SEARCH_SHARDS["it"] = {
       "title1",
       "art-5",
       "Artículo 5. Elaboración de pruebas de certificación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
     ]
   ],
   "itinere": [

@@ -104,5 +104,19 @@ window.BOE_SEARCH_SHARDS["12"] = {
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
     ]
+  ],
+  "120m2": [
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ]
   ]
 };

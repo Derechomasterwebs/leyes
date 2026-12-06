@@ -12751,6 +12751,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
     ]
   ],
   "mientras": [
@@ -15531,6 +15543,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-8",
       "Artículo 8. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
     ]
   ],
   "migratoria": [
@@ -15761,6 +15779,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Competencias."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
     ]
   ],
   "migratorios": [
@@ -15973,6 +15997,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Seguimiento del proceso."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbitos de aplicación."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
     ]
   ],
   "micromodulos": [
@@ -26423,6 +26459,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Tipología de infraestructuras portuarias."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
     ]
   ],
   "mixta": [
@@ -27855,6 +27897,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-29",
       "Artículo 29. Modalidades de financiación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de admisión."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-4",
+      "Artículo 4. Características del sistema educativo canar"
     ]
   ],
   "minoraran": [
@@ -28235,6 +28295,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-357",
       "Artículo 357. Tarifas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-ter",
+      "Artículo 9 ter. Deducción autonómica por inversiones en"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "minusvalias": [
@@ -31695,6 +31767,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-8",
       "Artículo 8. Régimen de adjudicación de las viviendas mi"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-30",
+      "Artículo 30. La educación primaria."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-31",
+      "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-33",
+      "Artículo 33. La formación profesional."
     ]
   ],
   "minorias": [
@@ -31913,6 +32009,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title3",
+      "art-22",
+      "Artículo 22. Competencias de la consejería competente e"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "microfilmes": [
@@ -32195,6 +32303,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minoraciones": [
@@ -32437,6 +32551,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-7",
       "Artículo 7. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-30",
+      "Artículo 30. Fondos universitarios."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
     ]
   ],
   "milesimas": [
@@ -33053,6 +33179,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
       "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "mineralogia": [
@@ -36581,6 +36713,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-59",
       "Artículo 59. Jóvenes, migración e interculturalidad."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-63",
+      "Artículo 63. Políticas de migración y refugio."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-22",
+      "Artículo 22. Diversidad cultural y culturas comunitaria"
     ]
   ],
   "minoria": [
@@ -39531,6 +39681,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title9",
       "art-75",
       "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "minimamente": [
@@ -39563,6 +39725,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-2",
       "Artículo 2. Extinción del contrato de trabajo."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-85",
+      "Artículo 85. Procedimiento sancionador."
     ]
   ],
   "microempresa": [
@@ -40155,6 +40323,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de funcionamiento de "
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-56",
+      "Artículo 56. Residuos textiles."
     ]
   ],
   "microrredes": [
@@ -41705,6 +41891,30 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-632-27",
       "Artículo 632-27. Supuesto de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34-ter",
+      "Artículo 34 ter. Recargo para el resto de municipios de"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-19-bis",
+      "Artículo 19 bis. Reducción por adquisición por causa de"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-27",
+      "Artículo 27. Reducción en las donaciones de participaci"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-47",
+      "Artículo 47. Créditos ampliables."
     ]
   ],
   "microbuses": [
@@ -41895,6 +42105,36 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-217",
       "Artículo 217."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-51",
+      "Artículo 51. Gastos de personal y presupuesto."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-59",
+      "Artículo 59. Deducción por la rehabilitación de la vivi"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglas comunes de las deducciones por adqu"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-47",
+      "Artículo 47. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-50",
+      "Artículo 50. Disposiciones comunes a las modificaciones"
     ]
   ],
   "mililitros": [
@@ -41999,6 +42239,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-76",
+      "Artículo 76. Tipo de gravamen."
     ]
   ],
   "miles": [
@@ -44339,6 +44585,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-48",
       "Artículo 48. Procedimiento para la aprobación de proyec"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-44",
+      "Artículo 44. Transferencias de crédito."
     ]
   ],
   "miercoles": [
@@ -44665,6 +44917,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-19",
       "Artículo 19. Modificación del Real Decreto 178/2004, de"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las entidades y personas def"
     ]
   ],
   "minimice": [
@@ -44823,6 +45081,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-41",
       "Artículo 41. Aspectos urbanísticos de los sistemas tran"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, finalidad y objetivos."
     ]
   ],
   "minuto": [
@@ -45325,6 +45589,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-96",
+      "Artículo 96. Graduación de las sanciones."
     ]
   ],
   "minimizados": [
@@ -45401,6 +45671,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de actuación subjetivo de la Sindica"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-40",
+      "Artículo 40. Los centros CERCA."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title8",
+      "art-87",
+      "Artículo 87. Programas estratégicos de captación de tal"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación del texto refundido de la Le"
     ]
   ],
   "mida": [
@@ -45489,6 +45777,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-97",
       "Artículo 97. Reglas de aplicación del perjuicio psicofí"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonas de ruido."
     ]
   ],
   "microfragmentos": [
@@ -45503,6 +45797,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "microexplotaciones": [
@@ -45875,6 +46175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Salud."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
     ]
   ],
   "minimizaran": [
@@ -46107,6 +46413,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-53",
       "Artículo 53. Líneas de actuación de transición energéti"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-56",
+      "Artículo 56. Acceso a equipamientos, servicios públicos"
     ]
   ],
   "mimeticas": [
@@ -46115,6 +46427,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "articulo-treinta-y-nueve",
       "Artículo treinta y nueve"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "mitades": [
@@ -46399,6 +46717,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-232-4",
       "Artículo 232-4. Titularidades dudosas."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-85",
+      "Artículo 85. Renovación y vacantes."
     ]
   ],
   "milimetro": [
@@ -46601,6 +46925,42 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title4",
       "art-34",
       "Artículo 34. Funciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-63",
+      "Artículo 63. Políticas de migración y refugio."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del Marco de Acción Estratégica d"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-20",
+      "Artículo 20. Patrimonio cultural."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y a los equipamientos "
     ]
   ],
   "mitos": [
@@ -47061,6 +47421,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-116",
+      "Artículo 116. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "mino": [
@@ -47483,6 +47855,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-57",
       "Artículo 57. Fondo para la concesión de microcréditos p"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-22",
+      "Artículo 22. Empoderamiento financiero y digital de las"
     ]
   ],
   "midan": [
@@ -47797,6 +48175,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias del Consejero de Hacienda y Pl"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34-bis",
+      "Artículo 34 bis. Recargo para la ciudad de Barcelona"
     ]
   ],
   "midad": [
@@ -48777,6 +49161,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-27",
       "Artículo 27. Activación de los planes de protección civ"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title3",
+      "art-31",
+      "Artículo 31. Funciones."
     ]
   ],
   "minos": [
@@ -49157,6 +49559,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "migas": [
@@ -49225,6 +49633,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-9",
       "Artículo 9. Obligaciones de las entidades promotoras de"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "minuciosa": [
@@ -50077,6 +50491,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-3",
       "Artículo 3. Clasificación zootécnica de las explotacion"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "microbios": [
@@ -50229,6 +50649,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "microbiologica": [
@@ -50819,6 +51245,24 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-9",
       "Artículo 9. Composición del Patronato del Instituto Cer"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejo del Patrimonio Cultural de Canaria"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones insulares de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "milagros": [
@@ -51153,6 +51597,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "minutaran": [
@@ -51199,6 +51649,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "milagro": [
@@ -51267,6 +51723,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title3",
       "art-11",
       "Artículo 11. Precio de la energía."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
     ]
   ],
   "migrado": [
@@ -51361,6 +51823,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-126",
       "Artículo 126. Mecanismo complementario de distribución "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "mine": [
@@ -52043,6 +52511,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title6",
       "art-140",
       "Artículo 140. Iniciación de oficio."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
     ]
   ],
   "minutara": [
@@ -52185,6 +52659,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-11",
       "Artículo 11. Documentación que acompañe a la solicitud."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-77",
+      "Artículo 77. Modelos de transferencia, transmisión e in"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de las infraestructuras."
     ]
   ],
   "miniatura": [
@@ -52407,6 +52893,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Derechos y deberes de los estudiantes en pr"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-28",
+      "Artículo 28."
     ]
   ],
   "minimizan": [
@@ -52415,6 +52907,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-11",
       "Artículo 11. Procedimiento de obtención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
     ]
   ],
   "minimizarlos": [
@@ -53059,6 +53557,12 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación del título VIII del texto refu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-103",
+      "Artículo 103. Modificación de la tasa por las reproducc"
     ]
   ],
   "minorarlo": [
@@ -53075,6 +53579,18 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title2",
       "art-137",
       "Artículo 137. Modificación de la ley de finanzas públic"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-158",
+      "Artículo 158. Modificación del Estatuto de la empresa p"
     ]
   ],
   "misoginia": [
@@ -53099,6 +53615,60 @@ window.BOE_SEARCH_SHARDS["mi"] = {
       "title1",
       "art-9",
       "Artículo 9. Valores límite de emisión y prescripciones "
+    ]
+  ],
+  "micromecenas": [
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-93",
+      "Artículo 93. Funciones."
+    ]
+  ],
+  "migradas": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de atención integral LGBTI."
+    ]
+  ],
+  "minuteras": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ]
+  ],
+  "minutera": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
+    ]
+  ],
+  "microculturas": [
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-42",
+      "Artículo 42. La Escuela inclusiva."
+    ]
+  ],
+  "micromecenazgo": [
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-22",
+      "Artículo 22. Empoderamiento financiero y digital de las"
     ]
   ]
 };

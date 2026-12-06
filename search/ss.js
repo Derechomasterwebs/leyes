@@ -254,5 +254,13 @@ window.BOE_SEARCH_SHARDS["ss"] = {
       "art-3",
       "Artículo 3. Definiciones."
     ]
+  ],
+  "ssc610": [
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-7",
+      "Artículo 7. Capacitación profesional para el adiestrami"
+    ]
   ]
 };

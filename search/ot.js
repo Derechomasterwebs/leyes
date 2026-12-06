@@ -6901,6 +6901,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-20",
       "Artículo 20."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-64",
+      "Artículo 64. Modificación del artículo 187 del texto re"
     ]
   ],
   "otorgue": [
@@ -10181,6 +10187,36 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title10",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-46",
+      "Artículo 46. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-48",
+      "Artículo 48. Cese definitivo de la actividad y cierre d"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-62",
+      "Artículo 62. Revisión de la licencia ambiental."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-33",
+      "Artículo 33. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "otorgaron": [
@@ -10779,6 +10815,24 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-25",
       "Artículo 25. Resolución."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-75",
+      "Artículo 75. Habilitación legal."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-82-ter",
+      "Artículo 82 ter. Habilitación legal."
     ]
   ],
   "otorgandole": [
@@ -11539,6 +11593,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title4",
       "art-431-30",
       "Artículo 431-30. Efectos de las atribuciones particular"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
     ]
   ],
   "otorgaran": [
@@ -14209,6 +14269,18 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-45",
       "Artículo 45. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-26",
+      "Artículo 26. Resolución administrativa de las solicitud"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-61",
+      "Artículo 61. Inicio de la actividad."
     ]
   ],
   "otorgaren": [
@@ -14745,6 +14817,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-20",
       "Artículo 20. Licencias y limitaciones en el aprovechami"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "otorgare": [
@@ -14859,6 +14937,12 @@ window.BOE_SEARCH_SHARDS["ot"] = {
       "title2",
       "art-3",
       "Artículo 3. Modificación de la Ley 32/2003, de 3 de nov"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-82",
+      "Artículo 82. Avales."
     ]
   ],
   "otorgandoles": [

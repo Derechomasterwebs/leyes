@@ -352,5 +352,13 @@ window.BOE_SEARCH_SHARDS["ct"] = {
       "art-6",
       "Artículo 6. Precio medio previsto del mercado de produc"
     ]
+  ],
+  "ctuc": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ]
   ]
 };

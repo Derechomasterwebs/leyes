@@ -2273,6 +2273,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-210",
       "Artículo 210. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-69",
+      "Artículo 69. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-bis",
+      "Artículo 74 bis. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-ter",
+      "Artículo 74 ter. Infracciones graves."
     ]
   ],
   "nacional": [
@@ -3369,6 +3393,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-218",
       "Artículo 218. Servicios de transporte de personas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "nauticas": [
@@ -10317,6 +10347,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title6",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-136",
+      "Artículo 136. Modificación de la tasa por ocupación pri"
     ]
   ],
   "naval": [
@@ -11705,6 +11741,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title7",
       "art-382",
       "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
     ]
   ],
   "naufragado": [
@@ -12283,6 +12325,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title8",
       "art-224",
       "Artículo 224. Comunicación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "navegabilidad": [
@@ -15087,6 +15135,30 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de licencia ambiental con una deci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de las zonas de recuperación de"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "nacera": [
@@ -16519,6 +16591,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-531-21",
       "Artículo 531-21. Capacidad de los donatarios."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title3",
+      "art-37",
+      "Artículo 37. Liquidación y cesión global de las fundaci"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-3",
+      "Artículo 3. Deducción autonómica por parto o adopción m"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-3-bis",
+      "Artículo 3 bis. Deducción en la cuota íntegra autonómic"
     ]
   ],
   "nacion": [
@@ -18041,6 +18131,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-3",
       "Artículo 3. Régimen de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-83",
+      "Artículo 83. Miembros representantes del consejo de gob"
     ]
   ],
   "nauticos": [
@@ -20691,6 +20793,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-151",
       "Artículo 151. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-3",
+      "Artículo 3. Sistema de fuentes."
     ]
   ],
   "nacionalidades": [
@@ -21651,6 +21759,24 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-546-10",
       "Artículo 546-10. Luces, vistas y ventanas."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-4-bis",
+      "Artículo 4 bis. Derecho a la enseñanza universitaria y "
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-41",
+      "Artículo 41. Becas y créditos."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
     ]
   ],
   "nace": [
@@ -23281,6 +23407,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-4",
+      "Artículo 624-4. Acreedores o beneficiarios."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-8",
+      "Artículo 8. Titulares del derecho."
     ]
   ],
   "nacionalizado": [
@@ -24147,6 +24285,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-429-11",
       "Artículo 429-11. Destino de la herencia a sufragios o a"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-59",
+      "Artículo 621-60. Régimen general."
     ]
   ],
   "narraran": [
@@ -24563,6 +24707,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-55",
       "Artículo 55. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-12",
+      "Artículo 12. Nacimiento, adquisición y extinción de los"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-20",
+      "Artículo 20. Fuentes de las obligaciones."
     ]
   ],
   "naceran": [
@@ -25527,6 +25683,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title5",
       "art-110",
       "Artículo 110. Naves de comercialización de productos pe"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "nazantini": [
@@ -25831,6 +25993,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-9",
       "Artículo 9. Obras audiovisuales europeas objeto de la o"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Fondo de desarrollo para la cooperació"
     ]
   ],
   "natacion": [
@@ -25935,6 +26103,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "naturalizado": [
@@ -25995,6 +26169,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title1",
       "art-1",
       "Art. 1.º Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-71",
+      "Artículo 71. Infracciones muy graves."
     ]
   ],
   "naeo": [
@@ -26683,6 +26863,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-531-19",
       "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "naufragada": [
@@ -27167,6 +27353,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-70",
       "Artículo 70. Jóvenes y memoria democrática."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "nanotecnologia": [
@@ -27175,6 +27367,18 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title4",
       "art-15",
       "Artículo 15. Ámbitos de inversión."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "nanoelectronica": [
@@ -27243,6 +27447,12 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title2",
       "art-7",
       "Artículo 7. Condiciones de bienestar de las aves de cor"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "naranjo": [
@@ -27697,6 +27907,14 @@ window.BOE_SEARCH_SHARDS["na"] = {
       "title3",
       "art-186",
       "Artículo 186. Exenciones."
+    ]
+  ],
+  "naturalizan": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
     ]
   ]
 };

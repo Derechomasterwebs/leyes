@@ -5623,6 +5623,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
     ]
   ],
   "utiles": [
@@ -15835,6 +15841,30 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones leves."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "utilizo": [
@@ -16235,6 +16265,24 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-22-bis",
       "Artículo 22 bis. Canales de difusión."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-32",
+      "Artículo 32. Medios alternativos de resolución de confl"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
     ]
   ],
   "utiliza": [
@@ -18083,6 +18131,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title4",
       "art-41",
       "Artículo 41. Detección de utilizaciones y situaciones a"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-135",
+      "Artículo 135. Actuaciones de promoción."
     ]
   ],
   "uti": [
@@ -18227,6 +18281,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-5",
       "Artículo 5. Delimitación de los distintos tipos de área"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
     ]
   ],
   "utillaje": [
@@ -18361,6 +18421,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title3",
       "art-10",
       "Artículo 10. Modificaciones de vagones cisterna y conte"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos de los locales."
     ]
   ],
   "uterinos": [
@@ -18735,6 +18801,12 @@ window.BOE_SEARCH_SHARDS["ut"] = {
       "title1",
       "articulo-undecimo-ejecucion-de-las-garantias",
       "Artículo undécimo. Ejecución de las garantías."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-76",
+      "Artículo 621-77. Resolución del contrato."
     ]
   ],
   "utif": [

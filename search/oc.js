@@ -1707,6 +1707,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title9",
       "art-228",
       "Artículo 228. Facultades de policía."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title4",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "oceanografia": [
@@ -3735,6 +3753,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-568-31",
       "Artículo 568-31. Ejercicio."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-7",
+      "Artículo 7. Estatuto de los vocales."
     ]
   ],
   "octubre": [
@@ -5281,6 +5311,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "ocasion": [
@@ -7019,6 +7067,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-25",
+      "Artículo 621-26. Conocimiento de la falta de conformida"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-29",
+      "Artículo 621-30. Derechos o pretensiones de terceros."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-25",
+      "Artículo 25. Acceso parcial a la información y a la doc"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "ocupada": [
@@ -7777,6 +7849,48 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe urbanístico municipal."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9",
+      "Artículo 9. Deducción autonómica por arrendamiento de v"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
     ]
   ],
   "ocasione": [
@@ -9307,6 +9421,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-48",
+      "Artículo 48. Emprendimiento, trabajo autónomo, empleo y"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-63",
+      "Artículo 63. Formación profesional reglada y ocupaciona"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo General de Empleo."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-10",
+      "Artículo 10. Los Consejos Insulares de Formación y Empl"
     ]
   ],
   "ocupaciones": [
@@ -10997,6 +11141,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-16",
       "Artículo 16. El órgano de contratación y la composición"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 18/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de tanteo y retracto."
     ]
   ],
   "octies": [
@@ -11335,6 +11509,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-16-octies",
       "Artículo 16 octies. Base imponible."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-octies",
+      "Artículo 11 octies. Deducción destinada a los enfermos "
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-octies",
+      "Artículo 58 octies. Reconocimiento de embarcaciones e i"
     ]
   ],
   "ocupados": [
@@ -13717,6 +13909,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-56",
       "Artículo 56. Medidas específicas de ordenación de los p"
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title2",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title2",
+      "art-21",
+      "Artículo 21. Composición."
     ]
   ],
   "ocupe": [
@@ -16455,6 +16665,54 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-54",
+      "Artículo 54. Personal investigador con funciones de dir"
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-163",
+      "Artículo 163. Modificación de la Ley 2/2014 en relación"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del artículo 53 del texto ref"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-85",
+      "Artículo 85. Renovación y vacantes."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-127",
+      "Artículo 127. La Conferencia General."
     ]
   ],
   "ocurra": [
@@ -20501,6 +20759,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Medidas y actuaciones dirigidas a las vícti"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-novies",
+      "Artículo 58 novies. Seguimiento y control de la activid"
     ]
   ],
   "ocasiono": [
@@ -21197,6 +21461,60 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title4",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-164",
+      "Artículo 164. Modificación de la Ley 10/1994 (Policía d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-181",
+      "Artículo 181. Modificación de la Ley 6/2008 (Consejo Na"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-188",
+      "Artículo 188. Modificación de la Ley 13/2007 (Memorial "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-206",
+      "Artículo 206. Modificación de la Ley 5/1995 (Protección"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-31",
+      "Artículo 623-31. Obligaciones del aparcero."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-62",
+      "Artículo 62. El profesorado y la profesión docente."
     ]
   ],
   "ocupando": [
@@ -21781,6 +22099,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-641-11",
       "Artículo 641-10. Bonificación por la transmisión de viv"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "oculten": [
@@ -21911,6 +22235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "articulo-segundo-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo segundo. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "ocio": [
@@ -23905,6 +24235,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-140",
+      "Artículo 140. Modificación de la Ley 21/2005 en relació"
     ]
   ],
   "ocupacionales": [
@@ -24051,6 +24387,42 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-42",
       "Artículo 42. Niños y adolescentes que encuentran limita"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-10",
+      "Artículo 10. Conocimientos laborales."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-17",
+      "Artículo 17. Calificación y especialización para el eje"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios de organización y funcionamiento"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-5",
+      "Artículo 5. Derechos y deberes de los usuarios del Serv"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title3",
+      "art-12",
+      "Artículo 12. La evaluación."
     ]
   ],
   "occitano": [
@@ -24083,6 +24455,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-57",
       "Artículo 57. Educación básica."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-224",
+      "Artículo 224. Modificación de la Ley 1/1998 (Política l"
     ]
   ],
   "ocupante": [
@@ -24783,6 +25167,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-1",
       "Artículo 1. Puntos de conexión."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "ocurrencia": [
@@ -25049,6 +25439,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title2",
       "art-52",
       "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-13",
+      "Artículo 13."
     ]
   ],
   "ocultas": [
@@ -25245,6 +25641,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-542-21",
       "Artículo 542-21. Hallazgo de objetos de valor extraordi"
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-3",
+      "Art. 3."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-51",
+      "Artículo 51. Criterios para la catalogación de bienes i"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización previa para intervenciones en"
     ]
   ],
   "ocasionalmente": [
@@ -25565,6 +25979,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-5",
+      "Artículo 5."
     ]
   ],
   "octiesdecies": [
@@ -26287,6 +26707,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
     ]
   ],
   "ocupare": [
@@ -26349,6 +26781,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronos."
     ]
   ],
   "ocupasen": [
@@ -26429,6 +26867,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title3",
       "art-15",
       "Artículo 15. Situación administrativa de los Fiscales e"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "ocuparan": [
@@ -26755,6 +27199,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-47",
       "Artículo 47. Estatuto de los Consejeros cesantes."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-63",
+      "Artículo 63. El acceso y el ejercicio de la función púb"
     ]
   ],
   "ocuparen": [
@@ -27665,6 +28115,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title7",
       "art-567-5",
       "Artículo 567-5. Ejercicio."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-157",
+      "Artículo 157. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-20",
+      "Artículo 20. Inspección de las actividades relacionadas"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title5",
+      "art-59",
+      "Artículo 59. Medidas cautelares."
     ]
   ],
   "ocasionadas": [
@@ -29501,6 +29975,30 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-162",
+      "Artículo 162. Modificación de la Ley de la función públ"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "ocurrido": [
@@ -30395,6 +30893,36 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantía del derecho a la igualdad de trat"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-93",
+      "Artículo 93. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
     ]
   ],
   "ocasionara": [
@@ -30751,6 +31279,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "ochoa": [
@@ -30937,6 +31471,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-53",
       "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-50-sexies",
+      "Artículo 50 sexies. Capacidad."
     ]
   ],
   "ocvv": [
@@ -31647,6 +32193,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-114",
       "Artículo 114. Financiación y dotación de medios para el"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title5",
+      "art-61",
+      "Artículo 61. Organización."
     ]
   ],
   "oceanos": [
@@ -31979,6 +32531,12 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title5",
       "art-57",
       "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
     ]
   ],
   "ocana": [
@@ -32703,6 +33261,24 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones generales."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-44",
+      "Artículo 621-45. Ventaja injusta."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
     ]
   ],
   "oct": [
@@ -33461,6 +34037,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title6",
       "art-55",
       "Artículo 55. Limitaciones para ocupar o solicitar deter"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "oca": [
@@ -33469,6 +34057,18 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title4",
       "art-20",
       "Artículo 20. Reglas para la denominación de venta de lo"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe urbanístico municipal."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-54",
+      "Artículo 54. Subsanación de la solicitud."
     ]
   ],
   "ocuparia": [
@@ -33803,6 +34403,14 @@ window.BOE_SEARCH_SHARDS["oc"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ]
+  ],
+  "ocultada": [
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-25",
+      "Artículo 25. Acceso parcial a la información y a la doc"
     ]
   ]
 };

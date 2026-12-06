@@ -1761,6 +1761,12 @@ window.BOE_SEARCH_SHARDS["ah"] = {
       "title5",
       "art-61",
       "Artículo 61. Financiación de equipamientos públicos de "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-23",
+      "Artículo 23. Fondo Ambiental de Política de Residuos y "
     ]
   ],
   "ahorradores": [

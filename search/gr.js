@@ -6049,6 +6049,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Art. 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-55",
+      "Artículo 55. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "gravemente": [
@@ -9519,6 +9549,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-96",
       "Artículo 96. Hospitales concertados incluidos en la Red"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-37",
+      "Artículo 37. Gratuidad y contraprestaciones."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title7",
+      "art-21",
+      "Artículo 21. El Sistema de Empleo de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-20",
+      "Artículo 20. Los servicios educativos complementarios."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-16",
+      "Artículo 16. Derechos y deberes de los ciudadanos."
     ]
   ],
   "gratuita": [
@@ -11445,6 +11499,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-556-11",
       "Artículo 556-11. Extinción."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-13-bis",
+      "Artículo 13 bis."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
     ]
   ],
   "grafica": [
@@ -12603,6 +12681,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-58",
       "Artículo 58. Naturaleza."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-55",
+      "Artículo 55. Constancia de las condiciones de las ofert"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-111",
+      "Artículo 111. Potestades del personal inspector."
     ]
   ],
   "grabacion": [
@@ -14859,6 +14955,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-7",
       "Artículo 7. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización de nuevas of"
     ]
   ],
   "grados": [
@@ -19677,6 +19779,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-73",
       "Artículo 73."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-63",
+      "Artículo 63."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "graduaran": [
@@ -19997,6 +20111,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-65",
       "Artículo 65. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-68",
+      "Artículo 68. Criterios para sancionar."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-139",
+      "Artículo 139. Clasificación y graduación de las infracc"
     ]
   ],
   "grandes": [
@@ -21051,6 +21177,84 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-14",
       "Artículo 14. Registros."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title10",
+      "art-97",
+      "Artículo 97. Funciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligación de asegurar una protección inte"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-23",
+      "Artículo 23. Coordinación de las políticas públicas LGB"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo del Audiovisual de Cataluña."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-88",
+      "Artículo 88. Competencia."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de control."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-75",
+      "Artículo 75. Actuación del Síndic de Greuges, de la Sin"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-78",
+      "Artículo 78. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-79",
+      "Artículo 79. Infracciones leves."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-87",
+      "Artículo 87. Incoación del procedimiento a instancia de"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-92",
+      "Artículo 92. Competencia para evaluar."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-93",
+      "Artículo 93. Informes de evaluación."
     ]
   ],
   "gravamen": [
@@ -22227,6 +22431,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "granel": [
@@ -23419,6 +23629,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-569-33",
       "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-54",
+      "Artículo 621-55. Compraventa a carta de gracia."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-5",
+      "Artículo 623-5. Partes contractuales."
     ]
   ],
   "grava": [
@@ -23793,6 +24015,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-566",
       "Artículo 566-1. Concepto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-6",
+      "Artículo 6. Objeto del impuesto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-23",
+      "Artículo 23. Objeto del impuesto."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-48",
+      "Artículo 621-49. Previsión de financiación por tercero."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-79",
+      "Artículo 79. Obligaciones formales de las entidades de "
     ]
   ],
   "gratuitas": [
@@ -24455,6 +24701,42 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-568-14",
       "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-90",
+      "Artículo 90. Modalidades ordinarias de mecenazgo."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-52",
+      "Artículo 52. Régimen financiero."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-20",
+      "Artículo 20. Los servicios educativos complementarios."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-50",
+      "Artículo 50. Programación general de la enseñanza y esc"
     ]
   ],
   "graficos": [
@@ -24697,6 +24979,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-38",
       "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
     ]
   ],
   "gratuitos": [
@@ -25269,6 +25557,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-567-4",
       "Artículo 567-4. Transmisibilidad."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-43",
+      "Artículo 43. Escolarización en la educación básica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-83",
+      "Artículo 83. Derechos de la víctima en el procedimiento"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
     ]
   ],
   "gramos": [
@@ -25739,6 +26057,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-76",
+      "Artículo 76. Tipo de gravamen."
     ]
   ],
   "gratuitamente": [
@@ -26847,6 +27171,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-2",
       "Art. 2. Concepto de biblioteca."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "gravados": [
@@ -27677,6 +28019,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-569-17",
       "Artículo 569-17. Sustitución del bien empeñado."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Tributaria Canaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-133",
+      "Artículo 133. Cesión de la tasa por los servicios facul"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-79",
+      "Artículo 79. Obligaciones formales de las entidades de "
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-30",
+      "Artículo 30. Modalidades de determinación."
     ]
   ],
   "grasas": [
@@ -28195,6 +28561,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-4",
       "Artículo 4. Etiquetado, presentación y publicidad."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "grano": [
@@ -29365,6 +29737,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-567",
       "Artículo 567-1. Concepto."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-25",
+      "Artículo 25. Cuota íntegra."
     ]
   ],
   "graven": [
@@ -31211,6 +31589,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-566-12",
       "Artículo 566-12. Modificaciones de las fincas y extinci"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-44",
+      "Artículo 44. Actividades en las que se permita el acces"
     ]
   ],
   "grabara": [
@@ -32609,6 +32993,24 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-2",
       "Artículo 2. Patrimonio."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-70",
+      "Artículo 70. Objeto del impuesto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-50",
+      "Artículo 50. Patrimonio y recursos."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-9",
+      "Artículo 9. Límites a los que están sujetos los derecho"
     ]
   ],
   "gravimetrica": [
@@ -33025,6 +33427,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-31",
       "Artículo 31. Precios públicos por la realización de inf"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-25",
+      "Artículo 25. Cuota íntegra."
     ]
   ],
   "gradualmente": [
@@ -33165,6 +33573,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-8",
       "Artículo 8. Adición de una disposición adicional tercer"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 8/2008 en relación c"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-46",
+      "Artículo 46. Objetivos de preparación para la reutiliza"
     ]
   ],
   "granjas": [
@@ -33553,6 +33973,30 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-547-9",
       "Artículo 547-9. Extinción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-12",
+      "Artículo 623-12. Renta."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title5",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "grad": [
@@ -34889,6 +35333,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-3",
       "Artículo 3. Edición digital del DOGC."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "granada": [
@@ -36185,6 +36635,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-5",
+      "Artículo 625-5. Contenido mínimo."
     ]
   ],
   "graciosa": [
@@ -36229,6 +36691,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title3",
       "art-33",
       "Artículo 33. Ayudas a los servicios de transporte marít"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-53",
+      "Artículo 53. Las áreas territoriales."
     ]
   ],
   "graduando": [
@@ -36559,6 +37027,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-96",
       "Artículo 96. Condiciones de concesión."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "grafismos": [
@@ -36579,6 +37053,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-18",
       "Art. 18. Etiquetado y rotulación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "gravosos": [
@@ -37295,6 +37781,36 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-19",
       "Artículo 19. Medidas accesorias."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-84",
+      "Artículo 84. Concepto."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-34",
+      "Artículo 34. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-12",
+      "Artículo 12. Requisitos generales de acceso."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-29",
+      "Artículo 29. Gradación de las faltas."
     ]
   ],
   "grifos": [
@@ -37525,6 +38041,18 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "grabo": [
@@ -37573,6 +38101,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-77",
       "Artículo 77. Criterios que orientan la organización ped"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del Sistema de Servic"
     ]
   ],
   "grupaje": [
@@ -38059,6 +38593,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title6",
       "art-71",
       "Artículo 71. Modificación de la Ley 37/1992, de 28 de d"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación."
     ]
   ],
   "gravasen": [
@@ -38511,6 +39051,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title2",
       "art-126-18",
       "Artículo 126-18. Formación en consumo."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-133",
+      "Artículo 133. Formación en consumo."
     ]
   ],
   "gruista": [
@@ -38637,6 +39183,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title5",
       "art-60",
       "Artículo 60. Oferta para la venta."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
     ]
   ],
   "graneleros": [
@@ -38877,6 +39429,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title4",
       "art-61",
       "Artículo 61. Plan Sanitario del Agua en edificios prior"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "griferias": [
@@ -38961,6 +39519,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title10",
       "art-60",
       "Artículo 60."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-34",
+      "Artículo 34. Gradación de las sanciones."
     ]
   ],
   "grgs": [
@@ -39553,6 +40117,12 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "gravarlas": [
@@ -39593,6 +40163,22 @@ window.BOE_SEARCH_SHARDS["gr"] = {
       "title7",
       "art-567-4",
       "Artículo 567-4. Transmisibilidad."
+    ]
+  ],
+  "grabarlas": [
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-6",
+      "Artículo 625-6. Régimen de tenencia del ganado."
+    ]
+  ],
+  "gravarla": [
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios."
     ]
   ]
 };

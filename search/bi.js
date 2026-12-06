@@ -5315,6 +5315,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-18",
       "Artículo 18. Bosques y gestión forestal."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-23",
+      "Artículo 23. Fondo Ambiental de Política de Residuos y "
     ]
   ],
   "biologica": [
@@ -6181,6 +6199,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-3",
       "Artículo 3. Derecho a la verdad."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bilaterales": [
@@ -8497,6 +8521,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-12",
+      "Artículo 12. Especificidades del ejercicio del derecho "
     ]
   ],
   "billetes": [
@@ -9303,6 +9333,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title8",
       "art-45",
       "Artículo 45."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "bienal": [
@@ -9815,6 +9863,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Artículo 9. Programa de gestión de residuos municipales"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-23",
+      "Artículo 23. Coordinación de las políticas públicas LGB"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-12",
+      "Artículo 12. Modificación y revisión de la prestación."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Protección de la integridad de la funci"
     ]
   ],
   "biblioteca": [
@@ -12833,6 +12899,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-46",
       "Art. 46. Composición y funciones."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición de la Red de Equipamientos Cul"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "bibliografico": [
@@ -13219,6 +13297,60 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-20",
       "Art. 20. Patrimonio bibliográfico de las bibliotecas pú"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-59",
+      "Artículo 59. Cultura."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title9",
+      "art-94",
+      "Artículo 94."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de protección."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-13",
+      "Artículo 13. Sistema de Información del Patrimonio Cult"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen general."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-104",
+      "Artículo 104. Concepto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-105",
+      "Artículo 105. Régimen jurídico."
     ]
   ],
   "bibliograficos": [
@@ -13407,6 +13539,36 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-46",
       "Art. 46. Composición y funciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-39",
+      "Artículo 39. Catálogos insulares de bienes patrimoniale"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-50",
+      "Artículo 50. Catálogos municipales de bienes patrimonia"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title3",
+      "art-22",
+      "Artículo 22. Criterios generales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-45",
+      "Artículo 45. Investigación."
     ]
   ],
   "biometricos": [
@@ -13493,6 +13655,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "articulo-unico-modificacion-del-real-decreto-1060-2015-de-20",
       "Artículo único. Modificación del Real Decreto 1060/2015"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-5",
+      "Artículo 5. Nuevos derechos."
     ]
   ],
   "biometricas": [
@@ -14141,6 +14309,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-126",
       "Artículo 126. Modificación de la Ley 25/1998."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-152",
+      "Artículo 152. Suministro de información por las entidad"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-54",
+      "Artículo 54. Determinación de la base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-55",
+      "Artículo 55. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-56",
+      "Artículo 56. Devengo."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-59",
+      "Artículo 59. Lugar, forma y plazo del ingreso."
     ]
   ],
   "bisuteria": [
@@ -14265,6 +14475,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Comunicación de información por el sujeto p"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "biomedicina": [
@@ -14345,6 +14561,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-17",
       "Artículo 17. Subdirección General de Evaluación y Fomen"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "bidireccional": [
@@ -14527,6 +14749,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-65",
       "Artículo 65. Pesca de litoral."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-31-bis",
+      "Artículo 31 bis. Movilidad interadministrativa entre la"
     ]
   ],
   "biotecnologia": [
@@ -14619,6 +14847,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-8",
       "Artículo 8. Naturaleza y composición de la Comisión Nac"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "bim": [
@@ -14711,6 +14957,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-7",
       "Artículo 7. Normas de funcionamiento."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "biomecanica": [
@@ -15725,6 +15977,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
     ]
   ],
   "bibliotecaria": [
@@ -17331,6 +17595,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-48-bis",
       "Artículo 48 bis. Especificidades de los proyectos de ac"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
     ]
   ],
   "biodegradable": [
@@ -17435,6 +17711,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-10",
       "Artículo 10. Acción de reducción de la producción de lo"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "biocarburante": [
@@ -17677,6 +17965,42 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-42",
       "Artículo 42. Regulación de las infracciones y de la con"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
     ]
   ],
   "bilateralmente": [
@@ -17919,6 +18243,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-28",
       "Artículo 28. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-58",
+      "Artículo 58. Traslado de residuos."
     ]
   ],
   "biorresiduo": [
@@ -17930,6 +18272,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
     ],
     [
       "BOE-A-2022-8121",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
@@ -18055,6 +18403,30 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de los residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
     ]
   ],
   "biorresiduos": [
@@ -18111,6 +18483,48 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes locales de recogida de residuos dom"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-46",
+      "Artículo 46. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
     ]
   ],
   "bisfenol": [
@@ -18119,6 +18533,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-18",
       "Artículo 18. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "biometano": [
@@ -18181,6 +18601,24 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-45",
       "Artículo 45. Planes de movilidad sostenible."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-50",
+      "Artículo 50. De los vehículos de recogida, transporte y"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
     ]
   ],
   "biodegradacion": [
@@ -18225,6 +18663,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
     ]
   ],
   "bioproteccion": [
@@ -19505,6 +19949,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-102",
       "Artículo 102. Integración de la perspectiva de género e"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-66",
+      "Artículo 66. Infraestructuras científico-técnicas singu"
     ]
   ],
   "bilingue": [
@@ -19597,6 +20047,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-16",
       "Artículo 16. El catalán, lengua oficial de la Administr"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-47",
+      "Artículo 47. Fomento del plurilingüismo."
     ]
   ],
   "bilingues": [
@@ -19659,6 +20115,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-6",
       "Artículo 6. Utilización de lenguas cooficiales en señal"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-47",
+      "Artículo 47. Fomento del plurilingüismo."
     ]
   ],
   "bienales": [
@@ -19989,6 +20451,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title3",
       "art-29",
       "Artículo 29. Procedimientos simplificado."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "biopsicosocial": [
@@ -20075,6 +20543,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
     ]
   ],
   "bicicleta": [
@@ -21581,6 +22055,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-129",
+      "Artículo 129. Modificación de la tasa por los servicios"
     ]
   ],
   "biosfera": [
@@ -22835,6 +23315,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "biotoxinas": [
@@ -22869,6 +23355,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "bisemanal": [
@@ -23897,6 +24389,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-66",
       "Artículo 66. Pesca de altura y gran altura."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "bianual": [
@@ -23929,6 +24427,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-44",
       "Artículo 44. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title7",
+      "art-67",
+      "Artículo 67. Finalidad y características de la evaluaci"
     ]
   ],
   "bisabuelo": [
@@ -24019,6 +24529,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-5",
       "Artículo 5. Número de canales de televisión en cada múl"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento administrativo de la identidad"
     ]
   ],
   "bicrucifera": [
@@ -24397,6 +24913,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración."
     ]
   ],
   "binarias": [
@@ -24535,6 +25057,18 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-42",
       "Artículo 42. Regulación de las infracciones y de la con"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
     ]
   ],
   "bison": [
@@ -24657,6 +25191,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-2",
       "Artículo 2. Actuaciones protegibles."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "bigote": [
@@ -25281,6 +25821,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title5",
       "art-70",
       "Artículo 70. Derechos de los sujetos fuente."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-70",
+      "Artículo 70. Servicios científico-técnicos y otras infr"
     ]
   ],
   "bipartitas": [
@@ -25719,6 +26265,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title4",
       "art-64",
       "Artículo 64. Adaptación al cambio climático en el medio"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
     ]
   ],
   "bioconstruccion": [
@@ -25797,6 +26349,12 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "biofisica": [
@@ -25829,6 +26387,46 @@ window.BOE_SEARCH_SHARDS["bi"] = {
       "title2",
       "art-17",
       "Art. 17. Régimen económico."
+    ]
+  ],
+  "biorregion": [
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ]
+  ],
+  "bifobicas": [
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ]
+  ],
+  "biunivoca": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ]
+  ],
+  "bioplasticos": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ]
+  ],
+  "bionomicos": [
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Regional de Ordenación de la Acuicult"
     ]
   ]
 };

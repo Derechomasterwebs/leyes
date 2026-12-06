@@ -165,6 +165,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "ico": [
@@ -2017,6 +2023,12 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title2",
       "art-9",
       "Artículo 9. Obligaciones de información en portales web"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-42",
+      "Artículo 42. Categorías, especialidades y tipologías."
     ]
   ],
   "icjce": [
@@ -2653,6 +2665,14 @@ window.BOE_SEARCH_SHARDS["ic"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ]
+  ],
+  "icrea": [
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-62",
+      "Artículo 62. Naturaleza y objetivos."
     ]
   ]
 };

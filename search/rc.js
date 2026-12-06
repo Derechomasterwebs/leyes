@@ -660,5 +660,13 @@ window.BOE_SEARCH_SHARDS["rc"] = {
       "art-57",
       "Artículo 57. Gasoductos en cascada."
     ]
+  ],
+  "rcd": [
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas e instrumentos económicos."
+    ]
   ]
 };

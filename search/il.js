@@ -589,6 +589,18 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-18",
       "Artículo 18. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-41",
+      "Artículo 41. Condiciones técnicas de espectáculos y loc"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "ilicitas": [
@@ -939,6 +951,36 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title6",
+      "art-64",
+      "Artículo 64. Funciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "ilegal": [
@@ -2643,6 +2685,42 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-81",
+      "Artículo 81. Modificación del artículo 227 del texto re"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-28",
+      "Artículo 28. Denuncias de consumidores y usuarios."
     ]
   ],
   "ilicito": [
@@ -3793,6 +3871,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title3",
       "art-426-42",
       "Artículo 426-42. Procedimiento de notificación y oposic"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-132",
+      "Artículo 132. Hechos que pueden generar responsabilidad"
     ]
   ],
   "ilimitada": [
@@ -3963,6 +4047,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-11",
       "Artículo 11. Seguros."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de acceso al entorno."
     ]
   ],
   "ilegalidades": [
@@ -4207,6 +4297,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-108",
       "Artículo 108. Edificios y usos fuera de ordenación o co"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-93",
+      "Artículo 93. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
     ]
   ],
   "ilicitos": [
@@ -4707,6 +4815,24 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-12",
+      "Artículo 12. Comisión de los elementos de juego y de lo"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
     ]
   ],
   "ilustrisima": [
@@ -6387,6 +6513,54 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title4",
       "art-25",
       "Artículo 25."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-212",
+      "Artículo 212. Modificación de la Ley 38/1991 (Instalaci"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-68",
+      "Artículo 68. Modificación del artículo 206 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-93",
+      "Artículo 93. Criterios para la graduación de las sancio"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "ilegitimamente": [
@@ -6655,6 +6829,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "ilegitimos": [
@@ -6855,6 +7035,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title2",
       "art-123-2",
       "Artículo 123-2. Protección contra los abusos contractua"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-33",
+      "Artículo 33. Cláusulas abusivas y prácticas comerciales"
     ]
   ],
   "ilicitamente": [
@@ -7007,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title5",
       "art-43",
       "Artículo 43. Cálculo de la indemnización de daños y per"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-12",
+      "Artículo 12. Comisión de los elementos de juego y de lo"
     ]
   ],
   "ilustrada": [
@@ -7419,6 +7611,12 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-55",
       "Artículo 55. Conservación de expedientes."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "iluminadores": [
@@ -8491,6 +8689,20 @@ window.BOE_SEARCH_SHARDS["il"] = {
       "title9",
       "art-205",
       "Artículo 205. Órdenes de suspensión de obras y requerim"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del artículo 205 del texto re"
+    ]
+  ],
+  "iluminaran": [
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ]
 };

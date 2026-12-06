@@ -4245,6 +4245,42 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-13",
+      "Artículo 13. La ayuda humanitaria: General y de emergen"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title5",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "hundimiento": [
@@ -4391,6 +4427,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title10",
       "art-247",
       "Artículo 247. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "hundido": [
@@ -4587,6 +4629,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-382",
       "Artículo 382. Buques y embarcaciones de Estado naufraga"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
     ]
   ],
   "hubiere": [
@@ -10269,6 +10317,36 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-38",
       "Artículo 38."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-49",
+      "Artículo 49. Limitación de derechos."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "huespedes": [
@@ -10677,6 +10755,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-95",
       "Artículo 95."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-13-bis",
+      "Artículo 13 bis."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title7",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
     ]
   ],
   "humanitaria": [
@@ -11303,6 +11399,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title6",
       "art-167",
       "Artículo 167. Exenciones."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-10",
+      "Artículo 10. Enumeración de los instrumentos."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Fondo de desarrollo para la cooperació"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-13",
+      "Artículo 13. La ayuda humanitaria: General y de emergen"
     ]
   ],
   "huelgas": [
@@ -11473,6 +11587,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "humanitarias": [
@@ -12377,6 +12503,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-14",
+      "Artículo 14. Zonas de repoblación marina."
     ]
   ],
   "humanidades": [
@@ -13141,6 +13273,30 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios del Sistema."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-114",
+      "Artículo 114. Clasificación."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-22",
+      "Artículo 22. Diversidad cultural y culturas comunitaria"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-27",
+      "Artículo 27. El currículo."
     ]
   ],
   "humillen": [
@@ -14309,6 +14465,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-28",
       "Artículo 28. Garantías de calidad y servicios de refere"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "humanisticos": [
@@ -14419,6 +14581,24 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-57",
       "Artículo 57. Real Patronato sobre Discapacidad."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-23",
+      "Artículo 23. Misión en el ámbito de la investigación, e"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del Sistema Universitario de Cata"
     ]
   ],
   "humanistica": [
@@ -14511,6 +14691,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza, objeto y finalidad."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-7",
+      "Artículo 7. Misión del estudio."
     ]
   ],
   "humedas": [
@@ -14813,6 +14999,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-33",
       "Artículo 33. Régimen de licencia ambiental con una deci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "huerfano": [
@@ -15175,6 +15367,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-443-3",
       "Artículo 443-3. Adopción en la propia familia."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 14/2010 (Derechos "
     ]
   ],
   "huerfanas": [
@@ -15351,6 +15549,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-33",
       "Artículo 33. Control y contabilidad de los materiales n"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para tener derecho a la renta ga"
     ]
   ],
   "huertos": [
@@ -15761,6 +15965,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "hungria": [
@@ -16567,6 +16777,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title7",
       "art-56",
       "Artículo 56. Evaluación de la huella de carbono de prod"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-130",
+      "Artículo 130. Campañas informativas y actividades de di"
     ]
   ],
   "hurtados": [
@@ -16587,6 +16803,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-19",
       "Artículo 19. Subsistencia de la responsabilidad por los"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-70",
+      "Artículo 70. Régimen jurídico de los valores de la Deud"
     ]
   ],
   "humillantes": [
@@ -16749,6 +16971,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
     ]
   ],
   "huertas": [
@@ -16933,6 +17167,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "hules": [
@@ -17079,6 +17319,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title4",
       "art-30",
       "Artículo 30. Procedimiento de registro simplificado."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-133",
+      "Artículo 133. Cesión de la tasa por los servicios facul"
     ]
   ],
   "huron": [
@@ -17263,6 +17515,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-4",
       "Artículo 4. Relaciones con la Administración."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "huerfana": [
@@ -17737,6 +17995,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-10",
       "Artículo 10. Las comisiones de personas expertas."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "huesped": [
@@ -17885,6 +18149,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title3",
       "art-58",
       "Artículo 58. Cálculo de la huella de carbono y planes d"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-130",
+      "Artículo 130. Campañas informativas y actividades de di"
     ]
   ],
   "hurtada": [
@@ -18027,6 +18297,18 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de usos en las zonas de recuperació"
     ]
   ],
   "huercanos": [
@@ -18189,6 +18471,12 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title1",
       "art-6",
       "Artículo 6. Etiquetado común."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "huerva": [
@@ -18309,6 +18597,20 @@ window.BOE_SEARCH_SHARDS["hu"] = {
       "title5",
       "art-138",
       "Artículo 138. Incumplimientos de deberes gravemente per"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ]
+  ],
+  "hunter": [
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-233",
+      "Artículo 233. Modificación de la Ley 3/2016 (Prórroga d"
     ]
   ]
 };

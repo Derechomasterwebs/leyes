@@ -4935,6 +4935,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title1",
       "art-8",
       "Artículo 8. Adjudicación al Estado de la propiedad de l"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-206",
+      "Artículo 206. Modificación de la Ley 5/1995 (Protección"
     ]
   ],
   "euro": [
@@ -6931,6 +6937,12 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "euromediterraneo": [
@@ -8435,6 +8447,14 @@ window.BOE_SEARCH_SHARDS["eu"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ]
+  ],
+  "euforizantes": [
+    [
+      "BOE-A-1985-18553",
+      "title6",
+      "art-31",
+      "Artículo 31."
     ]
   ]
 };

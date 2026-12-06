@@ -1613,6 +1613,12 @@ window.BOE_SEARCH_SHARDS["ib"] = {
       "title2",
       "art-21",
       "Artículo 21. Creación, supresión y funcionamiento."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "iberoamericana": [

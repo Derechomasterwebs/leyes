@@ -5773,6 +5773,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title7",
       "art-566-8",
       "Artículo 566-8. Servidumbre de acceso a una red general"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-91",
+      "Artículo 91. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación."
     ]
   ],
   "bellas": [
@@ -6285,6 +6303,36 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-7",
       "Artículo 7. Instituciones consultivas y órganos asesore"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejo del Patrimonio Cultural de Canaria"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones insulares de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-114",
+      "Artículo 114. Clasificación."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "beneficas": [
@@ -6647,6 +6695,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-531-8",
       "Artículo 531-8. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-68",
+      "Artículo 68. De los bienes aprehendidos, incautados y d"
     ]
   ],
   "benefico": [
@@ -6877,6 +6937,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-531-17",
       "Artículo 531-17. Donación remuneratoria."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos."
     ]
   ],
   "becas": [
@@ -8501,6 +8573,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-146",
       "Artículo 146. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-25",
+      "Artículo 25. Compatibilidad con otros tributos."
     ]
   ],
   "bebidas": [
@@ -11065,6 +11143,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-83",
       "Artículo 83. Sanciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-95",
+      "Artículo 95. Sanciones."
     ]
   ],
   "beneficencia": [
@@ -11537,6 +11621,42 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title2",
       "art-67",
       "Artículo 67. Bebidas alcohólicas y tabaco"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-73",
+      "Artículo 73. Contribuyente."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-75",
+      "Artículo 75. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-76",
+      "Artículo 76. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-77",
+      "Artículo 77. Devengo."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-37",
+      "Artículo 37. Envases reutilizables de bebidas."
     ]
   ],
   "belico": [
@@ -12145,6 +12265,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title5",
+      "art-14",
+      "Artículo 14."
     ]
   ],
   "benefician": [
@@ -12699,6 +12825,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-105",
       "Artículo 105. Sujetos pasivos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-117",
+      "Artículo 117. La financiación universitaria."
     ]
   ],
   "beneficiadas": [
@@ -12919,6 +13057,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-427-8",
       "Artículo 427-8. Pluralidad de personas gravadas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
     ]
   ],
   "beneficos": [
@@ -12963,6 +13107,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title8",
       "art-78",
       "Artículo 78."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
     ]
   ],
   "beca": [
@@ -13739,6 +13889,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-104",
+      "Artículo 104. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-69",
+      "Artículo 69. Los becarios de investigación."
     ]
   ],
   "becarios": [
@@ -13987,6 +14149,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-68",
+      "Artículo 68. Tipología."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-69",
+      "Artículo 69. Los becarios de investigación."
     ]
   ],
   "benefica": [
@@ -14085,6 +14259,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title6",
       "art-50",
       "Artículo 50. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos tributarios."
     ]
   ],
   "belicismo": [
@@ -14247,6 +14427,24 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title4",
       "art-333",
       "Artículo 333-1. Actos de disposición."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-94",
+      "Artículo 94. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-88",
+      "Artículo 88. Sanciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-21",
+      "Artículo 21. Marco legal."
     ]
   ],
   "beneficiosas": [
@@ -14429,6 +14627,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title9",
       "art-261-2",
       "Artículo 261-2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos en materia de consumo para las "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-59",
+      "Artículo 59. Reducción en el precio de los bienes o ser"
     ]
   ],
   "belleza": [
@@ -14509,6 +14719,18 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "becario": [
@@ -15787,6 +16009,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-12",
       "Artículo 12. Prevención y sensibilización en el ámbito "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-115",
+      "Artículo 115. Museos públicos."
     ]
   ],
   "beneficiaban": [
@@ -15983,6 +16211,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "benissanet": [
@@ -16303,6 +16537,12 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
     ]
   ],
   "beps": [
@@ -17093,6 +17333,38 @@ window.BOE_SEARCH_SHARDS["be"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ]
+  ],
+  "bebibles": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ]
+  ],
+  "berilio": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ]
+  ],
+  "benevolamente": [
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-23",
+      "Artículo 23."
+    ]
+  ],
+  "becaria": [
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-49",
+      "Artículo 49. El profesorado lector."
     ]
   ]
 };

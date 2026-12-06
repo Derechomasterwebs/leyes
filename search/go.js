@@ -2899,6 +2899,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-118",
       "Artículo 118. Del régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-32",
+      "Artículo 32. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-47",
+      "Artículo 47. Efecto de la inclusión de un bien en el ca"
     ]
   ],
   "gozar": [
@@ -3465,6 +3477,60 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-561-2",
       "Artículo 561-2. Concepto."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-28",
+      "Artículo 28. Personal tecnólogo, técnico y de administr"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-40",
+      "Artículo 40. Asociacionismo y actividad voluntaria."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-56",
+      "Artículo 56. Licencias y excedencias para el fomento de"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-57",
+      "Artículo 57. Excedencia especial."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-69",
+      "Artículo 69. Los becarios de investigación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-85",
+      "Artículo 85. Derechos de los colectivos profesionales d"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-69",
+      "Artículo 69. Normas procedimentales relativas a la apli"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-39",
+      "Artículo 39. Catálogos insulares de bienes patrimoniale"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-50",
+      "Artículo 50. Catálogos municipales de bienes patrimonia"
     ]
   ],
   "gobiernos": [
@@ -4193,6 +4259,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-9",
       "Artículo 9. El Consejo Asesor de Protección de Datos."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title7",
+      "art-67",
+      "Artículo 67. Garantía de la autonomía local de los muni"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-234",
+      "Artículo 234. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios ordenadores."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-8",
+      "Artículo 8. El plan director."
     ]
   ],
   "goce": [
@@ -4909,6 +5023,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title6",
       "art-552",
       "Artículo 552-1. Concepto."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-19",
+      "Artículo 19. Formación docente y calidad."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-56",
+      "Artículo 56. Licencias y excedencias para el fomento de"
     ]
   ],
   "gozara": [
@@ -6581,6 +6707,78 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-8",
       "Art. 8. Estructura."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-46",
+      "Artículo 46. Régimen de autonomía."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-48",
+      "Artículo 48. Recursos humanos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-51",
+      "Artículo 51. Gastos de personal y presupuesto."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-107",
+      "Artículo 107. Modificación de los supuestos de exención"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-69",
+      "Artículo 69. Los becarios de investigación."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title5",
+      "art-101",
+      "Artículo 101. Creación y reconocimiento de universidade"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-117",
+      "Artículo 117. La financiación universitaria."
     ]
   ],
   "goza": [
@@ -7057,6 +7255,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-17",
       "Art. 17. Régimen económico."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-7",
+      "Artículo 7. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-29",
+      "Artículo 623-29. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios de ac"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-54",
+      "Artículo 54. Capacidad docente e investigadora."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-133",
+      "Artículo 133. Audiencia."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-62",
+      "Artículo 62. El profesorado y la profesión docente."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title4",
+      "art-14",
+      "Artículo 14. Entidad Pública de Saneamiento de Aguas Re"
     ]
   ],
   "gocen": [
@@ -7845,6 +8091,60 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-89",
       "Artículo 89. Composición."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-50",
+      "Artículo 50. Régimen específico y excepciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-58",
+      "Artículo 58. Identificación como centro CERCA."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title13",
+      "art-216",
+      "Artículo 216. Modificación de la Ley 15/1990 (Ordenació"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-11-bis",
+      "Artículo 11 bis."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-13",
+      "Artículo 13. Composición."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-27",
+      "Artículo 27. Solicitud."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-30",
+      "Artículo 30. Trámite de información pública."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-53",
+      "Artículo 53. Solicitud."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-55",
+      "Artículo 55. Información pública y audiencia a colindan"
     ]
   ],
   "gob": [
@@ -9709,6 +10009,54 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto, ámbito de aplicación de la ley y fi"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-3",
+      "Artículo 3. Del uso residencial y de la vivienda."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones de ordenación de directa ap"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-10",
+      "Artículo 10. Limitación temporal de la declaración resp"
     ]
   ],
   "gondola": [
@@ -10273,6 +10621,102 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title3",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-40",
+      "Artículo 40."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-45",
+      "Artículo 45."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-11",
+      "Artículo 11."
     ]
   ],
   "gobernadores": [
@@ -10715,6 +11159,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-27",
       "Artículo 27. Derecho en el ámbito cultural."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "gobierna": [
@@ -10963,6 +11413,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "golpearse": [
@@ -11027,6 +11483,18 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title4",
       "art-10",
       "Articulo 10. Clases de explotaciones rurales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "gonzalo": [
@@ -11429,6 +11897,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-11",
       "Artículo 11. Marcado de fechas."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "gobiernan": [
@@ -11487,6 +11961,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title2",
       "art-19",
       "Artículo 19. Atención a la salud integral de las person"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-45",
+      "Artículo 45. Atención sanitaria a las personas intersex"
     ]
   ],
   "gorda": [
@@ -11727,6 +12207,12 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title7",
       "art-61",
       "Artículo 61."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen patrimonial."
     ]
   ],
   "golpear": [
@@ -11735,6 +12221,20 @@ window.BOE_SEARCH_SHARDS["go"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ]
+  ],
+  "gobernarlos": [
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ]
 };

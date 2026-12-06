@@ -759,6 +759,12 @@ window.BOE_SEARCH_SHARDS["ov"] = {
       "title1",
       "art-30",
       "Artículo 30. Modificación del capítulo III del título I"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "ovalos": [

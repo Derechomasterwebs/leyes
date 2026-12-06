@@ -205,6 +205,48 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-107",
       "Artículo 107. Modificación del capítulo XXI del título "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-125",
+      "Artículo 125. Supresión de la tasa por la formación hig"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-126",
+      "Artículo 126. Modificación de la tasa por el servicio d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-127",
+      "Artículo 127. Modificación de la tasa por la renovación"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ],
   "xxii": [
@@ -467,6 +509,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-96",
       "Artículo 96. Adición de un capítulo III al título XXIII"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-126",
+      "Artículo 126. Modificación de la tasa por el servicio d"
     ]
   ],
   "xxiv": [
@@ -583,6 +631,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-108",
       "Artículo 108. Adición de un capítulo XXIV al título XXV"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-131",
+      "Artículo 131. Supresión de la tasa por la verificación "
     ]
   ],
   "xxvi": [
@@ -639,6 +693,12 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-115",
       "Artículo 115. Modificación del título XXVI bis del text"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-115",
+      "Artículo 115. Creación de la tasa por el servicio de tr"
     ]
   ],
   "xxv": [
@@ -779,6 +839,18 @@ window.BOE_SEARCH_SHARDS["xx"] = {
       "title1",
       "art-110",
       "Artículo 110. Adición de un capítulo XXVI al título XXV"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-114",
+      "Artículo 114. Creación de la tasa por el servicio de tr"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-127",
+      "Artículo 127. Modificación de la tasa por la renovación"
     ]
   ],
   "xxvii": [

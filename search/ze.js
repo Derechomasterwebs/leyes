@@ -117,6 +117,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title4",
       "art-8",
       "Artículo 8. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
     ]
   ],
   "zec": [
@@ -269,6 +275,12 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
     ]
   ],
   "zee": [
@@ -311,6 +323,22 @@ window.BOE_SEARCH_SHARDS["ze"] = {
       "title1",
       "art-4",
       "Artículo 4. Aceites vegetales comestibles."
+    ]
+  ],
+  "zepqa": [
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-7",
+      "Artículo 7. Zona de especial protección de la calidad a"
+    ]
+  ],
+  "zepca": [
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-30",
+      "Artículo 30. Tipificación."
     ]
   ]
 };

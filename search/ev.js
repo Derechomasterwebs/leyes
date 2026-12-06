@@ -763,6 +763,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-47",
       "Artículo 47. Normas generales."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-30",
+      "Artículo 30. Trámite de información pública."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe previo."
     ]
   ],
   "evaluacion": [
@@ -7745,6 +7757,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-41",
       "Artículo 41. Criterios de intervención."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "evaluara": [
@@ -13331,6 +13349,36 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-2",
       "Artículo 2. Finalidades."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-54",
+      "Artículo 54. Formación en los centros de atención a las"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-3",
+      "Artículo 3. Características de las prestaciones de la r"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-18",
+      "Artículo 18. Cuantía de la prestación económica."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-8",
+      "Artículo 8. Derecho de acceso al entorno."
     ]
   ],
   "evidencia": [
@@ -14113,6 +14161,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Principios de gestión."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-41",
+      "Artículo 621-42. Resolución del contrato."
     ]
   ],
   "evaluaran": [
@@ -14745,6 +14811,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-21",
       "Artículo 21. Estudio ambiental estratégico."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "evaluaciones": [
@@ -16339,6 +16417,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de funcionamiento de "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y ámbito de aplicación."
     ]
   ],
   "evaluada": [
@@ -16785,6 +16881,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-15",
       "Artículo 15. Patrimonio."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-26",
+      "Artículo 26. Especialidades procedimentales."
     ]
   ],
   "evita": [
@@ -16841,6 +16949,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-66-ter",
       "Artículo 66 ter. Arrendamiento de habitaciones."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-5",
+      "Artículo 622-25. Autocontratación y conflictos de inter"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "evidentes": [
@@ -16927,6 +17047,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-71",
       "Artículo 71. Modificación del texto articulado de la Le"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-164",
+      "Artículo 164. Modificación de la Ley 10/1994 (Policía d"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "evaluen": [
@@ -17169,6 +17301,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-37",
       "Artículo 37. Medidas para la adaptación de las infraest"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-24",
+      "Artículo 24. Principios del sistema de selección."
     ]
   ],
   "evaluarse": [
@@ -17423,6 +17561,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title4",
       "art-82",
       "Artículo 82. Prevención y control de la contaminación a"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-77",
+      "Artículo 77. Modelos de transferencia, transmisión e in"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-93",
+      "Artículo 93. Informes de evaluación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-56",
+      "Artículo 56. Plan Regional de Servicios Sociales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-27",
+      "Artículo 27. Información a la persona consumidora."
     ]
   ],
   "evacuar": [
@@ -17875,6 +18037,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-9",
       "Artículo 9. Medidas de emergencia para la población."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-20",
+      "Artículo 20. Órgano colegiado."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Regional de Ordenación de la Acuicult"
     ]
   ],
   "evaluadas": [
@@ -18303,6 +18477,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-3",
       "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-27",
+      "Artículo 27. Adscripción de personal investigador."
     ]
   ],
   "evaluables": [
@@ -18835,6 +19015,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-17",
       "Artículo 17. Dictamen de la comisión consultiva del tra"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title2",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-56",
+      "Artículo 56. Informes de otros órganos de la misma u ot"
     ]
   ],
   "evacuara": [
@@ -19511,6 +19703,30 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-218",
       "Artículo 218. Servicios de transporte de personas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-75",
+      "Artículo 75. Responsabilidad patrimonial de la Administ"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "evaporada": [
@@ -21413,6 +21629,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Valores límite de emisión y prescripciones "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-90",
+      "Artículo 90. Funciones respecto a la comunidad universi"
     ]
   ],
   "evitarse": [
@@ -21697,6 +21925,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-546-14",
       "Artículo 546-14. Inmisiones legítimas."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-20",
+      "Artículo 20. Acuerdos de inclusión social y laboral."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-46",
+      "Artículo 621-47. Adaptación del contrato y corrección d"
     ]
   ],
   "evaluarle": [
@@ -22443,6 +22683,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-85",
       "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-44",
+      "Artículo 44. Publicidad de las resoluciones y memoria d"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-92",
+      "Artículo 92. Competencia para evaluar."
     ]
   ],
   "evitable": [
@@ -23227,6 +23485,42 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-18",
       "Artículo 18. Tramitación unificada."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title2",
+      "art-14",
+      "Artículo 14. Procedimiento de elaboración, aprobación y"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de protección."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-83",
+      "Artículo 83. Bienes integrantes."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
     ]
   ],
   "evolucionar": [
@@ -23945,6 +24239,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-19",
       "Artículo 19. Objeto."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-99",
+      "Artículo 99. Obligación de reponer y multas coercitivas"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-41",
+      "Artículo 41. Condiciones técnicas de espectáculos y loc"
     ]
   ],
   "evacuen": [
@@ -24331,6 +24643,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-85",
       "Artículo 85. Modificación del capítulo V del título XXI"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title8",
+      "art-92",
+      "Artículo 92. Competencia para evaluar."
     ]
   ],
   "evaluadores": [
@@ -24923,6 +25241,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-5",
       "Artículo 5. Libre circulación de los equipos."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "evaluando": [
@@ -25231,6 +25555,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-4",
+      "Artículo 4. Supervisión de la actividad económica."
     ]
   ],
   "evacue": [
@@ -25747,6 +26083,24 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title7",
       "art-59",
       "Artículo 59. Intervención administrativa en las modific"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-8",
+      "Artículo 8. El Consejo General de Empleo."
     ]
   ],
   "evaluadoras": [
@@ -26503,6 +26857,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-47",
       "Artículo 47. Establecimiento."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-70",
+      "Artículo 70. Procedimiento."
     ]
   ],
   "evaluativa": [
@@ -26627,6 +26987,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-35",
       "Artículo 35. Instrumentos de gestión."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-6",
+      "Artículo 6. Sujetos responsables."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-19",
+      "Artículo 19. Responsabilidades por la distribución, ven"
     ]
   ],
   "evacuada": [
@@ -27021,6 +27393,18 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-4",
       "Artículo 4. Requisitos de reconocimiento."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-59",
+      "Artículo 59."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "evalua": [
@@ -27269,6 +27653,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-64",
       "Artículo 64. Memorias."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-15",
+      "Artículo 15. Acceso a las categorías de Inspector o Ins"
     ]
   ],
   "evisceracion": [
@@ -27443,6 +27833,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-9",
       "Artículo 9. Preparación de la muestra."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-30",
+      "Artículo 30. Modalidades de determinación."
     ]
   ],
   "evocacion": [
@@ -27677,6 +28073,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-11",
       "Artículo 11. Organización y funciones de los servicios "
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-48",
+      "Artículo 48. Recursos humanos."
     ]
   ],
   "evidenciales": [
@@ -27747,6 +28149,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title5",
       "art-147",
       "Artículo 147. Medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-36",
+      "Artículo 36. Protección de los conjuntos históricos."
     ]
   ],
   "evolucionen": [
@@ -27817,6 +28225,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title6",
       "art-11-2",
       "Artículo 11. Módulo E: Conformidad con el tipo basada e"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de acompañamiento y prevención "
     ]
   ],
   "evacuadas": [
@@ -27921,6 +28335,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-58",
       "Artículo 58. El juego y la práctica del deporte."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
     ]
   ],
   "evitandose": [
@@ -27983,6 +28403,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-107",
+      "Artículo 107. Principios generales."
     ]
   ],
   "evaporaciones": [
@@ -28275,6 +28701,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title1",
       "art-7",
       "Artículo 7. Derecho a ser escuchado."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "evacua": [
@@ -28597,6 +29029,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-24-bis",
       "Artículo 24 bis. Áreas prioritarias de reactivación ind"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "evaluandose": [
@@ -28605,6 +29043,12 @@ window.BOE_SEARCH_SHARDS["ev"] = {
       "title2",
       "art-7",
       "Artículo 7. Limitaciones temporales y territoriales."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-24",
+      "Artículo 24. Base imponible."
     ]
   ],
   "evidenciada": [

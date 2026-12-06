@@ -12279,6 +12279,48 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuaciones de trasvase de arena y de cons"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos turísticos esenciales."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "pleno": [
@@ -17007,6 +17049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-24",
       "Artículo 24. El Consejo de Calidad, Sostenibilidad e In"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "planteadas": [
@@ -19659,6 +19707,36 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-66",
       "Artículo 66."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-47",
+      "Artículo 47. Integración del derecho a la igualdad de t"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-22",
+      "Artículo 22. Mandos."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title2",
+      "art-18",
+      "Artículo 18. Objetivos."
     ]
   ],
   "plantee": [
@@ -19991,6 +20069,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-5",
       "Artículo 5."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-10",
+      "Artículo 10. Coordinación con las autorizaciones u otro"
     ]
   ],
   "planteara": [
@@ -20269,6 +20353,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-56",
       "Artículo 56. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-32",
+      "Artículo 32. Pronunciamiento en materia de evaluación d"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-102",
+      "Artículo 102. Discrepancias."
     ]
   ],
   "planteados": [
@@ -20595,6 +20691,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-88",
+      "Artículo 88. Comité de Ética de los Servicios Sociales "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-14",
+      "Artículo 14. Medios personales al servicio del Consejo "
     ]
   ],
   "plantearse": [
@@ -21149,6 +21269,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-109",
       "Artículo 109. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title3",
+      "art-12",
+      "Artículo 12. La evaluación."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-52",
+      "Artículo 52. Recursos y reclamaciones."
     ]
   ],
   "planteamiento": [
@@ -21883,6 +22015,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-18",
       "Artículo 18. Competencias y facultades."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-50",
+      "Artículo 50. Catálogos municipales de bienes patrimonia"
     ]
   ],
   "planteada": [
@@ -22443,6 +22587,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-102",
+      "Artículo 102. Discrepancias."
     ]
   ],
   "pluralidad": [
@@ -24413,6 +24563,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-6",
       "Artículo 6. Acuerdos."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title7",
+      "art-67",
+      "Artículo 67. Finalidad y características de la evaluaci"
     ]
   ],
   "plenipotenciario": [
@@ -24635,6 +24791,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-16",
       "Artículo 16. Devolución de los documentos aportados al "
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title1",
+      "art-10",
+      "Artículo 10. Junta de Seguridad."
     ]
   ],
   "plenitud": [
@@ -25003,6 +25165,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Derechos específicos de los enfermos menta"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "plenaria": [
@@ -25653,6 +25827,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-9",
       "Artículo 9. Las Juntas Locales de Seguridad."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-6",
+      "Artículo 6. Funcionamiento de la Comisión de coordinaci"
     ]
   ],
   "plenas": [
@@ -25937,6 +26117,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-424-4",
       "Artículo 424-4. Administración de la herencia."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "pluralismo": [
@@ -26305,6 +26491,30 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-19",
       "Artículo 19. Libertad religiosa."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del Sistema Universitario de Cata"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de la vida cultural en el siste"
     ]
   ],
   "plen": [
@@ -30799,6 +31009,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "platino": [
@@ -31325,6 +31547,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-135",
       "Artículo 135. Tipo de gravamen."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "plasticos": [
@@ -31585,6 +31813,60 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-24",
+      "Artículo 24. Programas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-55",
+      "Artículo 55. Residuos de vehículos al final de su vida "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-57",
+      "Artículo 57. Residuos sólidos en el medio marino."
     ]
   ],
   "plasma": [
@@ -31767,6 +32049,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "plasmaticas": [
@@ -32557,6 +32845,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-190",
+      "Artículo 190. Modificación de la Ley 18/2007 (Derecho a"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-39",
+      "Artículo 39. Modalidades."
     ]
   ],
   "plastico": [
@@ -33231,6 +33537,72 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-10",
       "Artículo 10. Acción de reducción de la producción de lo"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-37",
+      "Artículo 37. Envases reutilizables de bebidas."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-46",
+      "Artículo 46. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "plaguicidas": [
@@ -34477,6 +34849,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-564-6",
       "Artículo 564-6. Extinción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-4",
+      "Artículo 623-4. Contratos excluidos."
     ]
   ],
   "plantaciones": [
@@ -36811,6 +37195,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-561-36",
       "Artículo 561-36. Derechos de los usufructuarios."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-80",
+      "Artículo 80. Aplicación del derecho privado a determina"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y acreditación del derecho del s"
     ]
   ],
   "planchas": [
@@ -37715,6 +38111,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-47",
       "Artículo 47. Modificación del capítulo IV del título IX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-105",
+      "Artículo 105. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "platicas": [
@@ -38001,6 +38415,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-6",
       "Artículo 6. Marco estratégico de referencia de mitigaci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
     ]
   ],
   "pluripatologias": [
@@ -40767,6 +41199,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title4",
       "art-43",
       "Artículo 43. Instrumentos."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-39",
+      "Artículo 39."
     ]
   ],
   "plenario": [
@@ -40961,6 +41405,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title10",
       "art-143",
       "Artículo 143."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-181",
+      "Artículo 181. Modificación de la Ley 6/2008 (Consejo Na"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-24",
+      "Artículo 24. Lugares, bienes y servicios de interés tur"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalización del procedimiento."
     ]
   ],
   "plural": [
@@ -41477,6 +41939,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-42",
       "Artículo 42. Modificación de la Ley 7/1985, de 2 de abr"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-8",
+      "Artículo 8. Compatibilidad de las edificaciones con la "
     ]
   ],
   "plurianualidad": [
@@ -42533,6 +43001,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-8",
       "Artículo 8. Licencias de funcionamiento."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title7",
+      "art-69",
+      "Artículo 69. Evaluación de centros, los servicios educa"
     ]
   ],
   "planificadas": [
@@ -42823,6 +43297,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-35",
       "Artículo 35. El Consejo de la Juventud de Navarra."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-47",
+      "Artículo 47. Integración del derecho a la igualdad de t"
     ]
   ],
   "pluviales": [
@@ -43089,6 +43569,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-72",
       "Artículo 72. Proyectos de urbanización."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-32",
+      "Artículo 32. Estimación objetiva del consumo de agua en"
     ]
   ],
   "planificaciones": [
@@ -43223,6 +43709,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Proyecciones climáticas."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios Rectores."
     ]
   ],
   "planificador": [
@@ -44521,6 +45013,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-136",
+      "Artículo 136. Modificación de la tasa por ocupación pri"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "plastica": [
@@ -44973,6 +45477,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-79",
       "Artículo 79. Puntos de recarga de vehículos eléctricos "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-57",
+      "Artículo 57. Residuos sólidos en el medio marino."
     ]
   ],
   "plurinacionales": [
@@ -45045,6 +45555,18 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-23",
+      "Artículo 23.–Programas y proyectos educativos específic"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-48",
+      "Artículo 48. Educación plurilingüe."
     ]
   ],
   "plateadas": [
@@ -45143,6 +45665,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-54",
       "Artículo 54. Actividades específicas de desarrollo pers"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "plc": [
@@ -45563,6 +46091,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title6",
       "art-652",
       "Artículo 652-1. Base imponible y tipos de gravamen gene"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
     ]
   ],
   "platanos": [
@@ -45905,6 +46439,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-129",
       "Artículo 129. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-63",
+      "Artículo 63. Creación del Registro de Productores de Re"
     ]
   ],
   "planificados": [
@@ -47715,6 +48255,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-296",
       "Artículo 296. Cuotas tributarias de la tasa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "planifique": [
@@ -47971,6 +48517,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-47",
       "Artículo 47. Formación de los Catálogos de Bienes y Esp"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-33",
+      "Artículo 33. Objeto y características generales."
     ]
   ],
   "plastificado": [
@@ -48265,6 +48817,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-24",
+      "Artículo 24. Programas de prevención."
     ]
   ],
   "pluviometrica": [
@@ -48761,6 +49319,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-48",
+      "Artículo 48. Educación plurilingüe."
     ]
   ],
   "planificadoras": [
@@ -48837,6 +49401,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title3",
       "art-7",
       "Artículo 7. Tramas urbanas consolidadas (TUC)."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "plurilinguismo": [
@@ -48857,6 +49427,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title7",
       "art-84",
       "Artículo 84. Proyectos de innovación pedagógica."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-47",
+      "Artículo 47. Fomento del plurilingüismo."
     ]
   ],
   "plateada": [
@@ -49393,6 +49969,24 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title1",
       "art-8",
       "Artículo 8. Criterios específicos aplicables por microe"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-89",
+      "Artículo 89. Funciones económicas, presupuestarias y pa"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-117",
+      "Artículo 117. La financiación universitaria."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-120",
+      "Artículo 120. El plan de inversiones universitarias."
     ]
   ],
   "planteasen": [
@@ -49791,6 +50385,12 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title5",
       "art-96",
       "Artículo 96. Modificación de las figuras del planeamien"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-38",
+      "Artículo 38. Modificación del artículo 96 del texto ref"
     ]
   ],
   "plantan": [
@@ -49823,6 +50423,94 @@ window.BOE_SEARCH_SHARDS["pl"] = {
       "title2",
       "art-17",
       "Artículo 17. Presupuesto."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-21",
+      "Artículo 21. Funciones de los entes locales."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-21",
+      "Artículo 21. Fomento de la investigación."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-116",
+      "Artículo 116. La Programación universitaria de Cataluña"
+    ]
+  ],
+  "plurinuclearidad": [
+    [
+      "BOE-A-2025-16833",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de Inversión para Municipios Rurales"
+    ]
+  ],
+  "pluridisciplinarios": [
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ]
+  ],
+  "plafones": [
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ]
+  ],
+  "plantearlas": [
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de los usuarios turísticos."
+    ]
+  ],
+  "plausible": [
+    [
+      "BOE-A-2002-14987",
+      "title5",
+      "art-38",
+      "Artículo 38. Control de las infraestructuras."
+    ]
+  ],
+  "plastic": [
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ]
+  ],
+  "plurinstitucional": [
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y garantías básicas."
+    ]
+  ],
+  "pluriculturales": [
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-23",
+      "Artículo 23.–Programas y proyectos educativos específic"
     ]
   ]
 };

@@ -1419,6 +1419,30 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title1",
       "art-73",
       "Artículo 73. Adición de un capítulo XII al título XIV d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-113",
+      "Artículo 113. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "xiii": [
@@ -2045,6 +2069,18 @@ window.BOE_SEARCH_SHARDS["xi"] = {
       "title2",
       "art-11",
       "Artículo 11. Extinción de las licencias de taxi."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
     ]
   ],
   "xiphias": [

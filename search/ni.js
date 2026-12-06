@@ -4697,6 +4697,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title6",
       "art-556-8",
       "Artículo 556-8. Facultades del propietario formal."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-16",
+      "Artículo 621-17. Transmisión de riesgos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-74",
+      "Artículo 621-75. Incompatibilidad con el entorno digita"
     ]
   ],
   "niegue": [
@@ -4909,6 +4921,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-288",
       "Artículo 288. Contratos de gestión forestal de montes p"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-113",
+      "Artículo 113. Actas de la actuación inspectora."
     ]
   ],
   "ninos": [
@@ -6647,6 +6665,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-213",
+      "Artículo 213. Modificación de la Ley 14/2010 (Derechos "
     ]
   ],
   "nivelacion": [
@@ -7095,6 +7119,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title1",
       "art-9",
       "Artículo 9. Modificación de la Ley 20/1991, de 7 de jun"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "nif": [
@@ -9425,6 +9455,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-102",
       "Artículo 102. Definición y concepto."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "nina": [
@@ -9633,6 +9669,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-569-8",
       "Artículo 569-8. Realización del valor de la finca o del"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-15",
+      "Artículo 621-16. Entrega frustrada."
     ]
   ],
   "nitratos": [
@@ -10001,6 +10043,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-67",
       "Artículo 67. Especificidades de las explotaciones ganad"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "nieve": [
@@ -10419,6 +10467,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-19",
       "Artículo 19. Infracciones."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "nieguen": [
@@ -10591,6 +10645,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title2",
       "art-6",
       "Artículo 6. Registro de instalaciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso a la información sobre instalaciones"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-53",
+      "Artículo 53. Solicitud."
     ]
   ],
   "nitidez": [
@@ -11397,6 +11463,18 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-67",
       "Artículo 67. Especificidades de las explotaciones ganad"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-101",
+      "Artículo 101. Creación de la tasa por la tramitación de"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "niif": [
@@ -12341,6 +12419,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "nid": [
@@ -12509,6 +12593,12 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title8",
       "art-103",
       "Artículo 103. Ejercicio de la autonomía de los centros "
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación educativa y gestión democrát"
     ]
   ],
   "niendo": [
@@ -12715,6 +12805,14 @@ window.BOE_SEARCH_SHARDS["ni"] = {
       "title5",
       "art-33",
       "Artículo 33. Promoción de plazas de educación infantil "
+    ]
+  ],
+  "nivelados": [
+    [
+      "BOE-A-1989-17844",
+      "title4",
+      "art-21",
+      "Artículo 21. Los presupuestos."
     ]
   ]
 };

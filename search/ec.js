@@ -7043,6 +7043,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Acceso y vinculación con otros estudios."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-33",
+      "Artículo 33. La formación profesional."
     ]
   ],
   "ecologia": [
@@ -8141,6 +8147,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title2",
       "art-11",
       "Artículo 11. Organización y funciones de los servicios "
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title5",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
     ]
   ],
   "eco": [
@@ -8341,6 +8365,18 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-532-2",
       "Artículo 532-2. Pérdida del bien."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "ecologicas": [
@@ -8685,6 +8721,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title3",
       "art-14",
       "Artículo 14. Instrumentos o Planes de la Ordenación del"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "ecologicos": [
@@ -9809,6 +9851,24 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-232-12",
       "Artículo 232-12. División de los bienes en comunidad or"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title5",
+      "art-57",
+      "Artículo 57. Deber general de protección y conservación"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-70",
+      "Artículo 70. Prohibición de enajenación de bienes muebl"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-118",
+      "Artículo 118. Política de museos."
     ]
   ],
   "eclesiastica": [
@@ -9853,6 +9913,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-6",
       "Artículo 6. Colaboración de la Iglesia Católica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-30",
+      "Artículo 30. Instrucción y tramitación."
     ]
   ],
   "ecologico": [
@@ -10927,6 +10993,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
     ]
   ],
   "economato": [
@@ -11209,6 +11281,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-20",
       "Artículo 20. Industria, servicios y comercio."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-55",
+      "Artículo 55. Residuos de vehículos al final de su vida "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-56",
+      "Artículo 56. Residuos textiles."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-53",
+      "Artículo 53. Responsabilidad de las personas consumidor"
     ]
   ],
   "eci": [
@@ -11565,6 +11661,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-33",
       "Artículo 33. Medidas."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "ecosistemico": [
@@ -12505,6 +12607,30 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title7",
       "art-563",
       "Artículo 563-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "ecr": [
@@ -14091,6 +14217,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "ecoauditoria": [
@@ -15323,6 +15455,12 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación para la tramitación del régi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "ecoarqueologicas": [
@@ -15379,6 +15517,94 @@ window.BOE_SEARCH_SHARDS["ec"] = {
       "title4",
       "art-14",
       "Artículo 14. Agricultura y ganadería."
+    ]
+  ],
+  "ecoparque": [
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "ecoparques": [
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-46",
+      "Artículo 46. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-54",
+      "Artículo 54. Residuos de aparatos eléctricos y electrón"
+    ]
+  ],
+  "ecolabel": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
+    ]
+  ],
+  "ecomuseos": [
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-114",
+      "Artículo 114. Clasificación."
+    ]
+  ],
+  "economicoadministratiu": [
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-52",
+      "Artículo 52. Recursos y reclamaciones."
     ]
   ]
 };

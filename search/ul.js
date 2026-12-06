@@ -6289,6 +6289,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "ultimados": [
@@ -6921,6 +6927,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "articulo-cuarto-modificacion-de-la-ley-organica-de-financiac",
       "Artículo cuarto. Modificación de la Ley Orgánica de Fin"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "ultrarrapida": [
@@ -7263,6 +7275,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title4",
       "art-14",
       "Artículo 14. Contenido mínimo del contrato de trabajo d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-169",
+      "Artículo 169. Personal laboral al servicio de los conso"
     ]
   ],
   "ultraterrestre": [
@@ -7429,6 +7447,12 @@ window.BOE_SEARCH_SHARDS["ul"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "ultrarrapidas": [

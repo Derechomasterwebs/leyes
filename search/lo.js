@@ -1515,6 +1515,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-133",
       "Artículo 133. Sujeto pasivo."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
     ]
   ],
   "lograr": [
@@ -3009,6 +3033,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9",
+      "Artículo 9. Deducción autonómica por arrendamiento de v"
     ]
   ],
   "localizacion": [
@@ -6253,6 +6283,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-185",
       "Artículo 185. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-28",
+      "Artículo 28. Cataluña como marca turística."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-6",
+      "Artículo 6. Reserva de denominación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-88",
+      "Artículo 88. Servicios de marca."
     ]
   ],
   "lotes": [
@@ -7687,6 +7735,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-195",
       "Artículo 195. Protección de los términos referidos a la"
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title6",
+      "art-34",
+      "Artículo 34. Identidad corporativa."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-76",
+      "Artículo 76. Clasificación de servicios."
     ]
   ],
   "localizara": [
@@ -9293,6 +9359,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-3",
       "Artículo 3. Medidas para evitar actos violentos, racist"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-46",
+      "Artículo 46. Absentismo escolar y abandono escolar temp"
     ]
   ],
   "lograrlos": [
@@ -11303,6 +11375,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-68",
+      "Artículo 68. Competencias municipales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias de los ayuntamientos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
     ]
   ],
   "localizadas": [
@@ -11587,6 +11677,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-6",
       "Artículo 6. Plan de Conservación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Administración pública "
     ]
   ],
   "logra": [
@@ -12079,6 +12175,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title7",
       "art-171",
       "Artículo 171. Derecho de superficie."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-16",
+      "Artículo 16."
     ]
   ],
   "logren": [
@@ -12153,6 +12255,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-48",
+      "Artículo 48. Objetivos de reducción del depósito en ver"
     ]
   ],
   "loterias": [
@@ -12593,6 +12701,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title9",
       "art-209",
       "Artículo 209. Modificación de la Ley 15/1984 (juego)."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
     ]
   ],
   "logopedas": [
@@ -13755,6 +13869,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-135",
       "Artículo 135. Recepción de las obras de urbanización."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "lograre": [
@@ -15995,6 +16115,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title4",
       "art-21",
       "Artículo 21. Procedimiento de tramitación del régimen d"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "losas": [
@@ -16393,6 +16525,24 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title6",
       "art-174",
       "Artículo 174. Modificación de la legislación en materia"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-26",
+      "Artículo 26. Bonificaciones."
     ]
   ],
   "logran": [
@@ -16571,6 +16721,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-7",
       "Artículo 7. Firma electrónica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipos de intervención."
     ]
   ],
   "lon": [
@@ -17279,6 +17435,18 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Convocatoria, instrucción, resolución y pag"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-octies",
+      "Artículo 58 octies. Reconocimiento de embarcaciones e i"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-ter",
+      "Artículo 74 ter. Infracciones graves."
     ]
   ],
   "logos": [
@@ -18985,6 +19153,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-51",
       "Artículo 51. Domicilio durante las salidas y permisos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
     ]
   ],
   "lobon": [
@@ -19185,6 +19359,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title3",
       "art-10",
       "Artículo 10. Excepciones a los requisitos para la comer"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "localizaron": [
@@ -19227,6 +19407,12 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "lorqui": [
@@ -20363,6 +20549,30 @@ window.BOE_SEARCH_SHARDS["lo"] = {
       "title2",
       "art-5",
       "Artículo 5. Disposiciones específicas."
+    ]
+  ],
+  "logopedica": [
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-43",
+      "Artículo 43. Atención sanitaria a las personas trans."
+    ]
+  ],
+  "logaritmo": [
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "localizadoras": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
     ]
   ]
 };

@@ -987,6 +987,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-568-32",
       "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-66",
+      "Artículo 621-67. Ámbito de aplicación."
     ]
   ],
   "oneroso": [
@@ -2431,6 +2437,60 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title4",
       "art-531-15",
       "Artículo 531-15. Revocación."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-64",
+      "Artículo 64. Bonificación por expedientes de dominio, a"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-145",
+      "Artículo 145. Modificación de la Ley 25/1998 en relació"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-22",
+      "Artículo 22. Enajenación y gravamen de los bienes de la"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-36",
+      "Artículo 36. Tipos de gravámenes generales para operaci"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-43",
+      "Artículo 43. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-44",
+      "Artículo 44. Tipo de gravamen reducido aplicable a la t"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-45",
+      "Artículo 45. Tipo de gravamen reducido para las transmi"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-76",
+      "Artículo 76. Obligaciones formales de empresarios dedic"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
     ]
   ],
   "onzas": [
@@ -2915,6 +2975,84 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-568-14",
       "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-52",
+      "Artículo 52. Patrimonio y contratación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-90",
+      "Artículo 90. Modalidades ordinarias de mecenazgo."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-27",
+      "Artículo 623-27. Preferencia adquisitiva del arrendatar"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-58",
+      "Artículo 58. Modificación del artículo 166 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del artículo 167 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-60",
+      "Artículo 60. Modificación del artículo 168 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-61",
+      "Artículo 61. Modificación del artículo 169 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-63",
+      "Artículo 63. Modificación del artículo 171 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-81",
+      "Artículo 81. Deberes."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-20",
+      "Artículo 20. Régimen financiero. Destino de rentas e in"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-37",
+      "Artículo 37. Tipo de gravamen incrementado de las conce"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-38",
+      "Artículo 38. Tipo de gravamen incrementado en la transm"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-10",
+      "Artículo 10. Normas generales."
     ]
   ],
   "onomastica": [
@@ -3003,6 +3141,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title10",
       "art-247",
       "Artículo 247. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-117",
+      "Artículo 117. Medidas provisionales."
     ]
   ],
   "onda": [
@@ -3847,6 +3991,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title5",
       "art-546-13",
       "Artículo 546-13. Inmisiones ilegítimas."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "ondeara": [
@@ -4553,6 +4703,12 @@ window.BOE_SEARCH_SHARDS["on"] = {
       "title7",
       "art-174",
       "Artículo 174. Ejercicio de los derechos de tanteo y de "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623",
+      "Artículo 623-1. Concepto."
     ]
   ],
   "ont": [

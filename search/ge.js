@@ -6127,6 +6127,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-22",
       "Artículo 22. Estudio de viabilidad."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title5",
+      "art-66",
+      "Artículo 66."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-46",
+      "Artículo 46. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-58",
+      "Artículo 58. Gestión y recaudación de tasas por máquina"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title9",
+      "art-131",
+      "Artículo 131. Inversión en patrimonio cultural de Canar"
     ]
   ],
   "gestores": [
@@ -10855,6 +10885,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title3",
+      "art-10",
+      "Artículo 10. Departamento de Sanidad y Seguridad Social"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-59",
+      "Artículo 59. Régimen de impugnación de los actos."
     ]
   ],
   "geograficos": [
@@ -11679,6 +11727,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-11",
+      "Artículo 11. Conocimiento de la sociedad catalana y de "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-21",
+      "Artículo 21. Naturaleza."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-42",
+      "Artículo 42. Delimitación y coordinación."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-10",
+      "Artículo 10. Entorno de protección."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generar": [
@@ -18205,6 +18289,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-4",
       "Artículo 4. Objetivos de financiación."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-14",
+      "Artículo 14. Obligación, formas de prestación y colabor"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-58",
+      "Artículo 58. Traslado de residuos."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las Entidades Locales."
     ]
   ],
   "gestionan": [
@@ -18921,6 +19029,66 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-4",
+      "Artículo 621-4. Prohibiciones."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-58",
+      "Artículo 58. Modificación del artículo 166 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del artículo 167 del texto re"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-17",
+      "Artículo 17. Calificación y especialización para el eje"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title3",
+      "art-31",
+      "Artículo 31. Funciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title8",
+      "art-72",
+      "Artículo 72. Principios de gestión económica y compromi"
     ]
   ],
   "genitales": [
@@ -22155,6 +22323,42 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Deber de abstención."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-83",
+      "Artículo 83. El Plan estratégico de innovación y transf"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglas comunes de las deducciones por adqu"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-100",
+      "Artículo 100. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas en materia de"
     ]
   ],
   "generador": [
@@ -23067,6 +23271,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-20",
       "Artículo 20. Vehículos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-91",
+      "Artículo 91. Autorización de actividades arqueológicas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-63",
+      "Artículo 63. Resguardo de depósito."
     ]
   ],
   "gestionado": [
@@ -24535,6 +24757,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-561-34",
       "Artículo 561-34. El usufructo de participaciones en fon"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-9",
+      "Artículo 9. Transparencia en la organización institucio"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-14-bis",
+      "Artículo 14 bis. Niveles de inmisión de las actividades"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-88",
+      "Artículo 88. Comité de Ética de los Servicios Sociales "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección prioritaria de los derechos de p"
     ]
   ],
   "geolocalizacion": [
@@ -24633,6 +24903,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-34",
       "Artículo 34. Comprobaciones registrales previas a la in"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
     ]
   ],
   "generasen": [
@@ -26651,6 +26927,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "generalizada": [
@@ -26827,6 +27115,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-28",
+      "Artículo 28. Las enseñanzas del sistema educativo no un"
     ]
   ],
   "generalizado": [
@@ -27165,6 +27459,72 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-24",
       "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-66",
+      "Artículo 66. Medidas de fomento del gobierno abierto."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title1",
+      "art-4",
+      "Artículo 4. Colectivos especialmente protegidos."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title3",
+      "art-30",
+      "Artículo 30. La inspección de consumo."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-43",
+      "Artículo 43. Graduación de las sanciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title6",
+      "art-46",
+      "Artículo 46. Competencias de las entidades locales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-6",
+      "Artículo 6. Protección prioritaria de los derechos de p"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-25",
+      "Artículo 25. Revocación de autorización de actividades."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-76",
+      "Artículo 76. Clasificación de servicios."
     ]
   ],
   "generada": [
@@ -28731,6 +29091,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-42-2007-de-13-de-dicie",
       "Artículo único. Modificación de la Ley 42/2007, de 13 d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "generalitat": [
@@ -30381,6 +30747,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-568-23",
       "Artículo 568-23. Requisitos."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-20",
+      "Artículo 20. Recursos económicos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title5",
+      "art-57",
+      "Artículo 57. Deber general de protección y conservación"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-108",
+      "Artículo 108. Régimen de protección."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-43",
+      "Artículo 43. Modificación de los créditos iniciales."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-46",
+      "Artículo 46. Generación de créditos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "generaus": [
@@ -31279,6 +31693,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas."
     ]
   ],
   "gestoras": [
@@ -32411,6 +32831,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-1",
       "Artículo 1. Objetivos y principios."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-53",
+      "Artículo 53. Acción social relativa a las personas mayo"
     ]
   ],
   "generado": [
@@ -33603,6 +34029,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-7",
       "Artículo 7. Competencias de la Comunidad Autónoma."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-71",
+      "Artículo 71. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
     ]
   ],
   "generadora": [
@@ -33815,6 +34253,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-54",
       "Artículo 54. Gestión de los residuos comerciales."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-35",
+      "Artículo 35. Declaraciones de inicio y de modificación "
     ]
   ],
   "gestiones": [
@@ -34477,6 +34921,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-8",
       "Artículo 8. Funciones del Consejo de Administración."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-7",
+      "Artículo 622-27. Ejecución del mandato."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-18",
+      "Artículo 18. Informes sociales de vulnerabilidad en pro"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-61",
+      "Artículo 61. Representación y defensa en juicio."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-8",
+      "Artículo 8. Derechos y obligaciones."
     ]
   ],
   "generica": [
@@ -35313,6 +35787,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-57",
       "Artículo 57. Planes de ordenación urbanística municipal"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-30",
+      "Artículo 30. Fondos universitarios."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-118",
+      "Artículo 118. Estructura de la financiación universitar"
     ]
   ],
   "generalmente": [
@@ -37923,6 +38409,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-34",
       "Artículo 34. Sistemas urbanísticos generales y locales."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del derecho de acceso al e"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-62",
+      "Artículo 62. Finalidades del endeudamiento."
     ]
   ],
   "geotecnico": [
@@ -38973,6 +39471,36 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-28",
       "Artículo 28. El Gobierno."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-71",
+      "Artículo 71. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen de ayudas."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso a la información sobre instalaciones"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-109",
+      "Artículo 109. Definición de museo."
     ]
   ],
   "gerencia": [
@@ -41397,6 +41925,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-103",
       "Artículo 103. Publicidad de los instrumentos de planeam"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-30",
+      "Artículo 30. Fondos universitarios."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-52",
+      "Artículo 52. Patrimonio y contratación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-28",
+      "Artículo 28. Solicitudes imprecisas."
     ]
   ],
   "gestacion": [
@@ -42367,6 +42919,54 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-30",
       "Art. 30. Catálogo Colectivo de la Lectura Pública."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación externa."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title6",
+      "art-73",
+      "Artículo 73. Agencia de Gestión de Ayudas Universitaria"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title4",
+      "art-155",
+      "Artículo 155. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-20",
+      "Artículo 622-40. Fundamento."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title5",
+      "art-59",
+      "Artículo 59. Sistemas de gestión de la calidad de los s"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-10",
+      "Artículo 10. Conocimientos laborales."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-17",
+      "Artículo 17. Calificación y especialización para el eje"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title2",
+      "art-20",
+      "Artículo 20. Competencias del departamento que tiene as"
     ]
   ],
   "geograficamente": [
@@ -42555,6 +43155,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-20",
       "Artículo 20. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
     ]
   ],
   "genital": [
@@ -44437,6 +45043,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-43",
       "Artículo 43. Composición de los residuos municipales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-118",
+      "Artículo 118. Política de museos."
     ]
   ],
   "gestoria": [
@@ -44991,6 +45603,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
     ]
   ],
   "genericamente": [
@@ -45173,6 +45791,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-32",
       "Artículo 32. Subvenciones de concesión directa por razo"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-27",
+      "Artículo 27. Presentación de las solicitudes."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-15",
+      "Artículo 15. Presupuesto."
     ]
   ],
   "geoportal": [
@@ -45775,6 +46411,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-59",
       "Artículo 59. Actuaciones arqueológicas y paleontológica"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-90",
+      "Artículo 90. Actividades arqueológicas."
     ]
   ],
   "geomagnetismo": [
@@ -46201,6 +46843,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. La Dirección."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-42",
+      "Artículo 42. Organización."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-44",
+      "Artículo 44. Dirección gerencial."
     ]
   ],
   "geologicas": [
@@ -46817,6 +47471,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-87",
       "Artículo 87. Informe de las comisiones territoriales de"
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title2",
+      "art-7",
+      "Artículo 7. Enumeración de competencias."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 49 del texto ref"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "geologico": [
@@ -47341,6 +48013,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-231",
+      "Artículo 231. Modificación de la Ley 2/2014 en relación"
     ]
   ],
   "generaran": [
@@ -47691,6 +48375,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
     ]
   ],
   "generarse": [
@@ -47897,6 +48587,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-40",
       "Artículo 40. Garantía financiera en caso de pluralidad "
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title3",
+      "art-22",
+      "Artículo 22. Programación y planificación de las políti"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-58",
+      "Artículo 58. Traslado de residuos."
     ]
   ],
   "generaron": [
@@ -48813,6 +49515,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-20",
       "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-43",
+      "Artículo 43. Comisiones gestoras."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title4",
+      "art-84",
+      "Artículo 84. Funciones de la Tesorería."
     ]
   ],
   "germenes": [
@@ -49389,6 +50103,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-5",
       "Artículo 5. Condiciones generales de funcionamiento de "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
     ]
   ],
   "generalist": [
@@ -49701,6 +50421,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-20",
       "Artículo 20. Actuaciones subvencionables."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "generarle": [
@@ -49843,6 +50569,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-48",
       "Artículo 48. Consentimiento."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-41",
+      "Artículo 41. Atención sanitaria a las personas trans e "
     ]
   ],
   "generalistas": [
@@ -50081,6 +50813,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title7",
       "art-117",
       "Artículo 117. Criterios para la graduación de las sanci"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-4",
+      "Artículo 4. Carácter complementario y subsidiario de la"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-23",
+      "Artículo 23. Órgano de seguimiento de la renta garantiz"
     ]
   ],
   "generalizaran": [
@@ -50287,6 +51031,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title9",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "ged": [
@@ -52261,6 +53011,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-21",
       "Artículo 21. Deslinde de montes de titularidad pública."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe urbanístico municipal."
     ]
   ],
   "geologica": [
@@ -52419,6 +53175,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-50",
       "Artículo 50. Intervenciones arqueológicas y paleontológ"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
     ]
   ],
   "gestcuotas": [
@@ -52509,6 +53271,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones de las zonas de recuperación d"
     ]
   ],
   "generalidades": [
@@ -52823,6 +53591,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
   ],
   "getafe": [
@@ -52911,6 +53685,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-200",
+      "Artículo 200. Modificación del texto refundido de la Le"
     ]
   ],
   "geles": [
@@ -53191,6 +53971,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title3",
       "art-23-bis",
       "Artículo 23 bis. Creación del Registro de ficheros esta"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
     ]
   ],
   "gelida": [
@@ -53269,6 +54055,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Normas a cumplir en el establecimiento de i"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
     ]
   ],
   "geodiversidad": [
@@ -53373,6 +54165,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-38",
       "Artículo 38. Estudio de impacto ambiental."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
     ]
   ],
   "gea": [
@@ -53509,6 +54307,30 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-112",
       "Artículo 112. Modificación del capítulo V del título XX"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-42",
+      "Artículo 42. Organización."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-44",
+      "Artículo 44. Dirección gerencial."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-53",
+      "Artículo 53. Transparencia y gobernanza digital."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-163",
+      "Artículo 163. Modificación de la Ley 2/2014 en relación"
     ]
   ],
   "geotecnica": [
@@ -53559,6 +54381,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-10",
       "Artículo 10. Gestión de estiércoles de la explotación."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones de las zonas de recuperación d"
     ]
   ],
   "geotecnicos": [
@@ -53971,6 +54799,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "gel": [
@@ -54151,6 +54991,18 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-13",
+      "Artículo 13. Condiciones de las zonas de recuperación s"
     ]
   ],
   "geriatricas": [
@@ -54489,6 +55341,24 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title4",
       "art-67",
       "Artículo 67. Jóvenes y medio rural."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-36",
+      "Artículo 36. Optimización, reutilización y rehabilitaci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
     ]
   ],
   "genica": [
@@ -54809,6 +55679,12 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title5",
       "art-35",
       "Artículo 35. Solicitud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-69",
+      "Artículo 69. Visibilización de las lesbianas."
     ]
   ],
   "genealogias": [
@@ -56013,6 +56889,32 @@ window.BOE_SEARCH_SHARDS["ge"] = {
       "title2",
       "art-6",
       "Artículo 6. Tipos de clasificaciones."
+    ]
+  ],
+  "geoturisticas": [
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de recursos turísticos."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-67",
+      "Artículo 67. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-68",
+      "Artículo 68. Competencias municipales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencias comarcales."
     ]
   ]
 };

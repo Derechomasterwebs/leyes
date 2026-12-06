@@ -7135,6 +7135,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-6",
       "Artículo 6. Tramitación."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-17",
+      "Artículo 17. Los centros educativos."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "nulo": [
@@ -8855,6 +8867,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-569-28",
       "Artículo 569-28. Obligaciones garantizadas por una hipo"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title6",
+      "art-72",
+      "Artículo 72. Finalidad."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización previa para intervenciones en"
     ]
   ],
   "nulas": [
@@ -9571,6 +9607,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-553-9",
       "Artículo 553-9. Escritura de constitución y constancia "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-163",
+      "Artículo 163. Modificación de la Ley 2/2014 en relación"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-75",
+      "Artículo 75."
     ]
   ],
   "nulos": [
@@ -11099,6 +11147,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-17",
       "Artículo 17. Impuestos cedidos a la generalidad."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9",
+      "Artículo 9. Deducción autonómica por arrendamiento de v"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Exclusión de los límites de renta para"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las deducciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-41",
+      "Artículo 41. Tipo de gravamen reducido en la adquisició"
     ]
   ],
   "nuclear": [
@@ -13715,6 +13787,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-17",
       "Artículo 17. Impuestos cedidos a la generalidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-104",
+      "Artículo 104. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-105",
+      "Artículo 105. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona acústica de régimen especial."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-13",
+      "Artículo 13. Aplicación de las deducciones."
     ]
   ],
   "nucleo": [
@@ -16833,6 +16929,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title1",
       "art-4",
       "Artículo 4. Las funciones del Instituto son las siguien"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento administrativo de la identidad"
     ]
   ],
   "nupcias": [
@@ -19095,6 +19197,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-29",
       "Artículo 29. Fondo de financiación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-23",
+      "Artículo 23. Fondo Ambiental de Política de Residuos y "
     ]
   ],
   "nubes": [
@@ -19553,6 +19661,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-44",
       "Artículo 44. Fondo de atención solidaria de suministros"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title4",
+      "art-18",
+      "Artículo 18. Patrimonio y bienes."
     ]
   ],
   "nuda": [
@@ -19693,6 +19807,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-561-11",
       "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-19",
+      "Artículo 19. Reducción por adquisición por causa de mue"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-25",
+      "Artículo 25. Reducción en las donaciones de empresas in"
     ]
   ],
   "nudo": [
@@ -20085,6 +20211,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-561-11",
       "Artículo 561-11. Usufructo en situaciones de cotitulari"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-200",
+      "Artículo 200. Modificación del texto refundido de la Le"
     ]
   ],
   "numeral": [
@@ -20859,6 +20991,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-569-32",
       "Artículo 569-32. Hipoteca del usufructo universal."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "numericamente": [
@@ -21115,6 +21253,30 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Educación no universitaria."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title2",
+      "art-20",
+      "Artículo 20. Consejo Universitario de Canarias."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-27",
+      "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-48",
+      "Artículo 48. Derechos de las asociaciones de personas c"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-75",
+      "Artículo 75. Empresas que prestan servicios."
     ]
   ],
   "nube": [
@@ -21243,6 +21405,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-40",
       "Artículo 40. Facultades de inspección."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
     ]
   ],
   "nutritiva": [
@@ -21293,6 +21461,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-12",
       "Artículo 12. Componentes sanguíneos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutrientes": [
@@ -21619,6 +21793,18 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-97",
       "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
     ]
   ],
   "numera": [
@@ -23181,6 +23367,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title4",
       "art-45",
       "Artículo 45. Ámbito."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "nutritivas": [
@@ -23249,6 +23441,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title9",
       "art-98",
       "Artículo 98. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
     ]
   ],
   "nutriran": [
@@ -23447,6 +23645,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "nutricionistas": [
@@ -23541,6 +23745,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title6",
       "art-40",
       "Artículo 40. Objeto y naturaleza."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-31",
+      "Artículo 31. Elaboración de estudios, recogida de datos"
     ]
   ],
   "nules": [
@@ -23817,6 +24027,12 @@ window.BOE_SEARCH_SHARDS["nu"] = {
       "title3",
       "art-6",
       "Artículo 6. El Registro Autonómico de Explotaciones Agr"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title5",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "nucleido": [

@@ -3975,6 +3975,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-93",
       "Artículo 93. Organización de espacios y horarios y crea"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
     ]
   ],
   "ofrecer": [
@@ -6413,6 +6431,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-9-bis",
       "Artículo 9 bis. Medidas de mejora de la aceptación soci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-219",
+      "Artículo 219. Modificación Ley 13/2002 (Turismo)."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-80-bis",
+      "Artículo 80 bis. Obligación de información."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-45",
+      "Artículo 45. Incitación al consumo de alcohol y tabaco."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-60",
+      "Artículo 60. Obsequios."
     ]
   ],
   "oficiales": [
@@ -10605,6 +10659,66 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas de protección de mujeres víctimas "
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-77",
+      "Artículo 77."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-27",
+      "Artículo 27. Reclamaciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-29",
+      "Artículo 29. Obligaciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-28",
+      "Artículo 28. Transparencia y simetría informativa."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-44",
+      "Artículo 44. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-108",
+      "Artículo 108. Vigilancia del mercado."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-125",
+      "Artículo 125. Reclamaciones de las personas consumidora"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-130",
+      "Artículo 130. Campañas informativas y actividades de di"
     ]
   ],
   "oficina": [
@@ -12477,6 +12591,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title1",
+      "art-2",
+      "Artículo 2. Concepto de consumidor y usuario."
     ]
   ],
   "ofrecerse": [
@@ -12767,6 +12887,42 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-43",
       "Artículo 43."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-13",
+      "Artículo 13. Fase de mediación."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-103",
+      "Artículo 103. Reparación."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas de las empresas y otras organizaci"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-39",
+      "Artículo 39. Programación anual de enseñanzas y pruebas"
     ]
   ],
   "ofertadas": [
@@ -13399,6 +13555,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-43",
       "Artículo 43. Cobertura extraordinaria de empleo público"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-70",
+      "Artículo 70."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos en materia de consumo para las "
     ]
   ],
   "ofertada": [
@@ -13599,6 +13779,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-2019-1997-de-",
       "Artículo primero. Modificación del Real Decreto 2019/19"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-ter",
+      "Artículo 9 ter. Deducción autonómica por inversiones en"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
     ]
   ],
   "ofertar": [
@@ -14839,6 +15031,36 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-569-11",
       "Artículo 569-11. Sustitución del bien retenido."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-11",
+      "Artículo 11. Obligaciones de los destinatarios de la pr"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-9",
+      "Artículo 9. Competencias lingüísticas básicas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-58",
+      "Artículo 58. Requisitos en materia de consumo para las "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-80",
+      "Artículo 80. Información previa de las empresas prestad"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "ofensas": [
@@ -16597,6 +16819,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title11",
       "art-331-2",
       "Artículo 331-2. Infracciones por alteración, adulteraci"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-60",
+      "Artículo 60. Obsequios."
     ]
   ],
   "ofrecen": [
@@ -18325,6 +18553,30 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-24",
       "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-32",
+      "Artículo 32. Programas de Servicios Sociales de Atenció"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-3",
+      "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-31",
+      "Artículo 31. La educación secundaria obligatoria."
     ]
   ],
   "ofertado": [
@@ -18729,6 +18981,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-32",
       "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-10",
+      "Artículo 10. Ámbito de actuación."
     ]
   ],
   "ofreceran": [
@@ -19193,6 +19451,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-22",
       "Art. 22. Concepto de biblioteca pública."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "ofreciera": [
@@ -19281,6 +19551,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-34",
       "Artículo 34. Derecho de participación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "ofrecidas": [
@@ -20021,6 +20297,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
     ]
   ],
   "oficinales": [
@@ -20305,6 +20599,60 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-366",
       "Artículo 366. Tarifa."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-30",
+      "Artículo 30. Personal auxiliar."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-33",
+      "Artículo 33. Registros y controles de las oficinas de f"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos de los locales."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-47",
+      "Artículo 47. Registros y controles."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-61",
+      "Artículo 61. Registros y controles."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-77",
+      "Artículo 77. Oficinas de farmacia."
     ]
   ],
   "oferte": [
@@ -20415,6 +20763,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-23",
       "Artículo 23. Eficiencia en la realización del llamamien"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción de la declaración responsable y"
     ]
   ],
   "ofendida": [
@@ -21035,6 +21389,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "ofertarse": [
@@ -21621,6 +21981,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title1",
+      "art-2",
+      "Artículo 2. Fines."
     ]
   ],
   "ofimaticos": [
@@ -22317,6 +22695,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-224-2",
       "Artículo 224-2. Información obligatoria."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los productos, bienes y servi"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
     ]
   ],
   "ofreciese": [
@@ -22879,6 +23269,18 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title4",
       "art-44",
       "Artículo 44. Igualdad de trato y de oportunidades en la"
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title5",
+      "art-27",
+      "Artículo 27. Régimen jurídico del personal."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-31",
+      "Artículo 31. La educación secundaria obligatoria."
     ]
   ],
   "ofrecerles": [
@@ -22977,6 +23379,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-110",
       "Artículo 110. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title2",
+      "art-11",
+      "Artículo 11. La evaluación sistémica."
     ]
   ],
   "ofenda": [
@@ -23105,6 +23513,24 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
     ]
   ],
   "off": [
@@ -24045,6 +24471,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-9",
       "Artículo 9. Derechos y obligaciones de los viajeros."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-16",
+      "Artículo 16. Cooperación con los medios de comunicación"
     ]
   ],
   "ofreciesen": [
@@ -24097,6 +24529,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title5",
       "art-366",
       "Artículo 366. Tarifa."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "ofenden": [
@@ -24517,6 +24955,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-40",
       "Artículo 40. Faltas sancionables."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "oficioal": [
@@ -24633,6 +25077,12 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title7",
       "art-124",
       "Artículo 124. Infracciones graves."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ],
   "oficializacion": [
@@ -24647,6 +25097,34 @@ window.BOE_SEARCH_SHARDS["of"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ]
+  ],
+  "oficiala": [
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-165",
+      "Artículo 165. Modificación de la Ley 17/2003 (Cuerpo de"
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del Cuerpo de Agentes Rurales."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-16",
+      "Artículo 16. Acceso a la categoría de agente mayor y of"
+    ]
+  ],
+  "oferto": [
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-ter",
+      "Artículo 9 ter. Deducción autonómica por inversiones en"
     ]
   ]
 };

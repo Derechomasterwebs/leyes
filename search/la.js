@@ -5967,6 +5967,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title6",
       "art-11",
       "Artículo 11. Etiquetado."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "laboratorios": [
@@ -7705,6 +7717,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-121-14",
       "Artículo 121-14. Efectos de la interrupción."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-53",
+      "Artículo 621-54. Pacto de condición resolutoria."
     ]
   ],
   "laudos": [
@@ -9621,6 +9639,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-19",
       "Artículo 19. Permiso por muerte, accidente, hospitaliza"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "laborable": [
@@ -13255,6 +13285,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-5",
       "Artículo 5. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
     ]
   ],
   "lanzarote": [
@@ -13611,6 +13653,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-19-1994-de-6-de-juli",
       "Artículo primero. Modificación de la Ley 19/1994, de 6 "
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-53",
+      "Artículo 53. Las áreas territoriales."
     ]
   ],
   "lanzamientos": [
@@ -14227,6 +14275,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-232",
       "Artículo 232. Negativa a la entrada y a la prestación d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "lateral": [
@@ -14649,6 +14703,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title4",
       "art-32",
       "Artículo 32. Áreas de servicio."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-septies",
+      "Artículo 11 septies. Deducción por la obtención de ayud"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-octies",
+      "Artículo 11 octies. Deducción destinada a los enfermos "
     ]
   ],
   "laminados": [
@@ -15355,6 +15421,36 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-89",
       "Artículo 89. Concepto, clases y régimen jurídico de los"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-18",
+      "Artículo 18. Informes sociales de vulnerabilidad en pro"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 18/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-59",
+      "Artículo 59. Reducción en el precio de los bienes o ser"
     ]
   ],
   "largas": [
@@ -16055,6 +16151,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title9",
       "art-102",
       "Artículo 102. Ejecución de las sanciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-99",
+      "Artículo 99. Obligación de reponer y multas coercitivas"
     ]
   ],
   "laboratoriales": [
@@ -16999,6 +17101,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "largos": [
@@ -17263,6 +17371,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title2",
       "art-10",
       "Artículo 10. Escudos de la Real y Militar Orden."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
     ]
   ],
   "lacteo": [
@@ -17523,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title5",
       "art-117",
       "Artículo 117. Autorización de cesión de datos sobre la "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lactea": [
@@ -18503,6 +18623,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "lazaretos": [
@@ -19857,6 +19983,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-4",
       "Artículo 4. Medidas y accesorios de la bandera de Españ"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "labios": [
@@ -20049,6 +20181,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title5",
+      "art-65",
+      "Artículo 65. Disposiciones Generales."
     ]
   ],
   "lanos": [
@@ -20699,6 +20837,18 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-10",
       "Artículo 10. Modificación del artículo 2 del texto refu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "lasesa": [
@@ -20985,6 +21135,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title1",
       "art-2",
       "Artículo 2. Títulos de Técnico Básico que se establecen"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "lavable": [
@@ -22231,6 +22387,12 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Derecho de acceso a los establecimient"
     ]
   ],
   "lavaix": [
@@ -22267,6 +22429,28 @@ window.BOE_SEARCH_SHARDS["la"] = {
       "title7",
       "art-565-21",
       "Artículo 565-21. La garantía del laudemio."
+    ]
+  ],
+  "lagunajes": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ]
+  ],
+  "lavanderias": [
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ]
 };

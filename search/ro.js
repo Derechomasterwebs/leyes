@@ -753,6 +753,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
     ]
   ],
   "rojo": [
@@ -2831,6 +2837,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-115",
       "Artículo 115. Modificación del título XXVI bis del text"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-116",
+      "Artículo 116. Modificación de la tasa por la prestación"
     ]
   ],
   "rodio": [
@@ -3123,6 +3135,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title9",
       "art-97",
       "Artículo 97. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "ropas": [
@@ -3785,6 +3809,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title7",
       "art-54",
       "Artículo 54. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-24",
+      "Artículo 24. Lugares, bienes y servicios de interés tur"
     ]
   ],
   "roca": [
@@ -4429,6 +4459,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-150",
       "Artículo 150. Exenciones."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-49",
+      "Artículo 49. Competencias."
     ]
   ],
   "rollos": [
@@ -4595,6 +4631,18 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "royalties": [
@@ -4691,6 +4739,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title5",
       "art-38",
       "Artículo 38. Niveles mínimos de protección física para "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
   ],
   "rotulos": [
@@ -4933,6 +4987,48 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-139",
       "Artículo 139. Supuestos de no sujeción."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-14",
+      "Artículo 14. Derecho de admisión."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-86",
+      "Artículo 86. Posesión de objetos arqueológicos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "rodadura": [
@@ -5453,6 +5549,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title10",
       "art-70",
       "Artículo 70. Procedimiento sancionador."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-199",
+      "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
     ]
   ],
   "rodado": [
@@ -6233,6 +6335,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title3",
       "art-8",
       "Artículo 8. Composición de la Comisión Técnica."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "romper": [
@@ -6375,6 +6483,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title4",
       "art-26",
       "Artículo 26. Actividades en la zona de servicio."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "romanos": [
@@ -6689,6 +6803,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-4",
       "Artículo 4. Determinación de las víctimas."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-70",
+      "Artículo 70. Régimen jurídico de los valores de la Deud"
     ]
   ],
   "roma": [
@@ -8115,6 +8235,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title6",
       "art-74",
       "Artículo 74."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-12",
+      "Artículo 623-12. Renta."
     ]
   ],
   "romfea": [
@@ -10179,6 +10305,12 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-208",
+      "Artículo 208. Modificación de la Ley 34/2010 (Fiestas t"
     ]
   ],
   "robledillo": [
@@ -10361,6 +10493,22 @@ window.BOE_SEARCH_SHARDS["ro"] = {
       "title2",
       "art-13",
       "Artículo 13. Cultivo de la vid."
+    ]
+  ],
+  "romantica": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "rovira": [
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario de Cataluña."
     ]
   ]
 };

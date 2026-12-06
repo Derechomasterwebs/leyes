@@ -229,6 +229,12 @@ window.BOE_SEARCH_SHARDS["hm"] = {
       "title1",
       "art-17",
       "Artículo 17. Adición de un apartado 12 al artículo 71 d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ]
 };

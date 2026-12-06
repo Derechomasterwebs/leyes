@@ -2621,6 +2621,42 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-19",
       "Artículo 19."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title1",
+      "art-7",
+      "Artículo 7. Funciones de la Agencia Tributaria Canaria."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-8",
+      "Artículo 621-8. Arras."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-51",
+      "Artículo 51. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-50",
+      "Artículo 50. Tipo de gravamen reducido aplicable a las "
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title4",
+      "art-18",
+      "Artículo 18. Patrimonio y bienes."
     ]
   ],
   "afectos": [
@@ -12333,6 +12369,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-120",
       "Artículo 120. Igualdad en las actividades artísticas y "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "afinidad": [
@@ -16537,6 +16585,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-46",
       "Artículo 46. Declaración de impacto ambiental."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-17",
+      "Artículo 17. Expropiación del uso."
     ]
   ],
   "afectarse": [
@@ -16665,6 +16719,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-118-bis",
       "Artículo 118 bis. Infraestructuras comunes a varios pol"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
     ]
   ],
   "afiliados": [
@@ -17351,6 +17411,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title9",
       "art-292",
       "Artículo 292. Requisitos de los representantes."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-76",
+      "Artículo 76. Legitimación para la defensa del derecho a"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-39",
+      "Artículo 39. Estatutos."
     ]
   ],
   "afectarles": [
@@ -17515,6 +17587,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-19",
       "Artículo 19. Los planes de autoprotección."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-4",
+      "Artículo 4. Materias que deben regularse por Ley Foral."
     ]
   ],
   "afronta": [
@@ -17559,6 +17637,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-11",
       "Artículo 11. Alternativas propuestas y su solución."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "afirmen": [
@@ -18205,6 +18289,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-60",
       "Artículo 60. Exoneración del pago."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "afectaran": [
@@ -18891,6 +18981,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-12",
       "Artículo 12. Requisitos para obtener la condición de be"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-33",
+      "Artículo 33. Asignación de la cuota tributaria por el I"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-18",
+      "Artículo 18. Desarrollo de la vida cultural en el siste"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización de nuevas of"
     ]
   ],
   "afectiva": [
@@ -19001,6 +19109,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "afloren": [
@@ -19015,6 +19135,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-de-contratos-de-las-ad",
       "Artículo único. Modificación de la Ley de Contratos de "
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-80",
+      "Artículo 80. Modelo de atención y de intervención."
     ]
   ],
   "afectaciones": [
@@ -19209,6 +19335,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-75",
       "Artículo 75. Protección ambiental del dominio público."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-162",
+      "Artículo 162. Modificación de la Ley de la función públ"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title5",
+      "art-59",
+      "Artículo 59. Sistemas de gestión de la calidad de los s"
     ]
   ],
   "afectarlo": [
@@ -19241,6 +19379,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-222-18",
       "Artículo 222-18. Excusas para no ejercer cargos tutelar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
     ]
   ],
   "afianzada": [
@@ -19587,6 +19731,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-2",
       "Artículo 2. Principios rectores de la acción climática "
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de los ciudadanos en materia de se"
     ]
   ],
   "afectividad": [
@@ -20773,6 +20923,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-9",
       "Artículo 9. Localización y ordenación del uso comercial"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
     ]
   ],
   "afirmada": [
@@ -21535,6 +21691,60 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title4",
+      "art-26",
+      "Artículo 26. Fondo de Inversión para Municipios Rurales"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-3",
+      "Artículo 3. Fórmulas de actuación."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-9",
+      "Artículo 9. Los planes anuales."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-64",
+      "Artículo 64. Formación y promoción de la carrera docent"
     ]
   ],
   "afirmativos": [
@@ -22259,6 +22469,54 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-23",
       "Artículo 23. Régimen de intervención administrativa en "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-212",
+      "Artículo 212. Modificación de la Ley 38/1991 (Instalaci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento autorizatorio."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-41",
+      "Artículo 41. Condiciones técnicas de espectáculos y loc"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-32",
+      "Artículo 32. Estimación objetiva del consumo de agua en"
     ]
   ],
   "aficiones": [
@@ -22597,6 +22855,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title4",
       "art-22",
       "Artículo 22."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-4",
+      "Artículo 4. Clases."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-7",
+      "Artículo 7. Clases."
     ]
   ],
   "afiliarse": [
@@ -22915,6 +23185,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-20",
       "Artículo 20. Condiciones y requisitos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "afecciones": [
@@ -23703,6 +23979,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-9",
       "Artículo 9. Valores límite de emisión y prescripciones "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-52",
+      "Artículo 52. Fines."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-58",
+      "Artículo 58. Tribunal médico."
     ]
   ],
   "afectarla": [
@@ -24193,6 +24499,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title7",
       "art-569-20",
       "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipos de intervención."
     ]
   ],
   "afirma": [
@@ -24809,6 +25127,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-19",
+      "Artículo 19."
     ]
   ],
   "afianzar": [
@@ -24997,6 +25321,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-423-14",
       "Artículo 423-14. Facultades del heredero condicional."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la interacción con los agentes s"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-74",
+      "Artículo 74. De los avales."
     ]
   ],
   "afinidades": [
@@ -25265,6 +25601,36 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-38",
       "Artículo 38. Principios informadores de la política sob"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-15",
+      "Artículo 15. Obligación de asegurar una protección inte"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de atención integral LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "afectivas": [
@@ -25345,6 +25711,30 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title6",
       "art-56",
       "Artículo 56. Educación infantil."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-58",
+      "Artículo 58. Familias LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo del Audiovisual de Cataluña."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "afianzando": [
@@ -25675,6 +26065,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-5",
       "Artículo 5. Dirección General de Comercio e Inversiones"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
     ]
   ],
   "aflore": [
@@ -26017,6 +26419,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "articulo-sexto-modificacion-de-la-ley-de-procedimiento-labor",
       "Artículo sexto. Modificación de la Ley de Procedimiento"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "afirmativa": [
@@ -26965,6 +27373,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title5",
       "art-19",
       "Artículo 19. Empresas de servicios energéticos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
     ]
   ],
   "afrontados": [
@@ -27503,6 +27917,24 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title3",
       "art-70",
       "Artículo 70."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-17",
+      "Artículo 17. Funciones."
     ]
   ],
   "afeitado": [
@@ -27609,6 +28041,12 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-123",
+      "Artículo 123. Actuación de las administraciones pública"
     ]
   ],
   "afectandolas": [
@@ -27731,6 +28169,18 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-20",
       "Artículo 20. Publicidad formal, instrumental y continua"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-6",
+      "Artículo 6. Relación entre los instrumentos de interven"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-25",
+      "Artículo 25. Sujeción a evaluación de impacto."
     ]
   ],
   "afilado": [
@@ -27769,6 +28219,44 @@ window.BOE_SEARCH_SHARDS["af"] = {
       "title1",
       "art-37",
       "Artículo 37. Modificación del capítulo tercero del text"
+    ]
+  ],
+  "afligirla": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ]
+  ],
+  "afino": [
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ]
+  ],
+  "afianzadas": [
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-47",
+      "Artículo 47. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-80",
+      "Artículo 80. Información al Parlamento."
+    ]
+  ],
+  "aflorada": [
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligación de instalar y mantener aparatos"
     ]
   ]
 };

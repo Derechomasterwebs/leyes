@@ -13183,6 +13183,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-42",
       "Artículo 42. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-16",
+      "Artículo 623-16. Mejoras obligatorias."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "notorio": [
@@ -13539,6 +13551,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-311-6",
       "Artículo 311-6. Uso de denominaciones no permitidas."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-75",
+      "Artículo 75. Responsabilidad patrimonial de la Administ"
     ]
   ],
   "normalidad": [
@@ -14009,6 +14039,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-34",
       "Artículo 34. Restauración de infraestructuras, servicio"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-42",
+      "Artículo 42. Protección civil."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios generales de los servicios de ac"
     ]
   ],
   "notificado": [
@@ -24697,6 +24739,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-561-8",
       "Artículo 561-8. Daños a los bienes usufructuados."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-82",
+      "Artículo 82. Requerimiento de subsanación de deficienci"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-55",
+      "Artículo 55. Deficiencias de las instalaciones y su sub"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-136",
+      "Artículo 136. Diligencias previas."
     ]
   ],
   "notaria": [
@@ -26985,6 +27045,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-17",
       "Artículo 17. Indemnizaciones por gastos de viaje."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-42",
+      "Artículo 42. Remuneraciones."
     ]
   ],
   "noventa": [
@@ -28255,6 +28321,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Ocio y cultura."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-62",
+      "Artículo 62. Ocio."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-15",
+      "Artículo 15. Valores límites de emisión de vehículos de"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-78",
+      "Artículo 78. Recargos y suplementos en el precio del se"
     ]
   ],
   "noche": [
@@ -35907,6 +35997,54 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-12",
       "Artículo 12. Directrices del paisaje."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title4",
+      "art-25",
+      "Artículo 25. Fondo Específico para Municipios Rurales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-11",
+      "Artículo 11. Funciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-85",
+      "Artículo 85. Derechos de los colectivos profesionales d"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title11",
+      "art-102",
+      "Artículo 102. Actas de inspección."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-34",
+      "Artículo 34. Las enseñanzas de régimen especial."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title7",
+      "art-56",
+      "Artículo 56. Reutilización de las aguas regeneradas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-29",
+      "Artículo 29. Información del precio o contraprestación."
     ]
   ],
   "nombraran": [
@@ -37027,6 +37165,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-569-20",
       "Artículo 569-20. Realización del valor del bien empeñad"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-38",
+      "Artículo 38. Especialidad de los créditos."
     ]
   ],
   "nomenclatura": [
@@ -42899,6 +43043,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-30",
       "Artículo 30. Modificación del régimen de las entidades "
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-70",
+      "Artículo 70. Régimen jurídico de los valores de la Deud"
     ]
   ],
   "notablemente": [
@@ -43129,6 +43279,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title6",
       "art-552-11",
       "Artículo 552-11. Procedimiento de la división."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-66",
+      "Artículo 66. Infraestructuras científico-técnicas singu"
     ]
   ],
   "notificarlo": [
@@ -43647,6 +43803,30 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-569-28",
       "Artículo 569-28. Obligaciones garantizadas por una hipo"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-86",
+      "Artículo 86. Concurrencia con el orden jurisdiccional p"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-18",
+      "Artículo 622-38. Prórroga de la legitimación."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-24",
+      "Artículo 623-24. Sucesión del arrendatario."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos de tanteo y retracto."
     ]
   ],
   "normalizados": [
@@ -45845,6 +46025,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-568-32",
       "Artículo 568-32. Adquisición por el redimente."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-90",
+      "Artículo 90. Modalidades ordinarias de mecenazgo."
     ]
   ],
   "notifican": [
@@ -45913,6 +46099,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-568-14",
       "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-38",
+      "Artículo 621-39. Suspensión del cumplimiento de las obl"
     ]
   ],
   "novar": [
@@ -48103,6 +48295,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-9",
       "Artículo 9. Extensión de los períodos de actividad de v"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "notas": [
@@ -49229,6 +49427,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-29",
       "Artículo 29. Subvenciones nominativas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-52",
+      "Artículo 52. Determinación de los conceptos en la aplic"
     ]
   ],
   "noniesdecies": [
@@ -50031,6 +50247,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
     ]
   ],
   "nonies": [
@@ -50243,6 +50465,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-167-undecies",
       "Artículo 167 undecies. Procedimiento sancionador y pres"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-2",
+      "Artículo 11 nonies. Deducción en la cuota íntegra auton"
     ]
   ],
   "novovicies": [
@@ -51105,6 +51333,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido de los catálogos del paisaje."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-6",
+      "Artículo 622-26. Actuación personal."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "nombrarse": [
@@ -52093,6 +52339,48 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-13",
       "Artículo 13. Composición del Consejo de Administración."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title5",
+      "art-158",
+      "Artículo 158. Modificación del Estatuto de la empresa p"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-224",
+      "Artículo 224. Modificación de la Ley 1/1998 (Política l"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-81",
+      "Artículo 81. Definición y composición."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-82",
+      "Artículo 82. Miembros representativos de la sociedad ca"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-4",
+      "Artículo 4. Comisión de coordinación del sistema públic"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "noticias": [
@@ -53767,6 +54055,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-311-4",
       "Artículo 311-4. Denominación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-107",
+      "Artículo 107. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-159",
+      "Artículo 159. Especialidades en la instrucción del proc"
     ]
   ],
   "normalizadoras": [
@@ -53965,6 +54265,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-20",
       "Artículo 20. Consejo Canario de la Salud."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title10",
+      "art-96",
+      "Artículo 96. Composición."
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-7",
+      "Art. 7."
     ]
   ],
   "nominas": [
@@ -54321,6 +54633,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-4",
       "Artículo 4. Retribución única."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title3",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "notificandolo": [
@@ -54623,6 +54953,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-56",
       "Artículo 56. Efectos de los informes de control financi"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-8",
+      "Artículo 8. Inscripción de la declaración responsable y"
     ]
   ],
   "nomenclator": [
@@ -54895,6 +55231,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-48",
       "Artículo 48. Registro de la denominación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-70",
+      "Artículo 70. Memoria democrática del colectivo trans."
     ]
   ],
   "notificando": [
@@ -55341,6 +55683,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-52",
       "Artículo 52. Solicitud de inicio de la evaluación de im"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias de los ayuntamientos."
     ]
   ],
   "notificarla": [
@@ -56287,6 +56635,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-35",
       "Artículo 35. Ocio y cultura."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title2",
+      "art-4",
+      "Artículo 4."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title6",
+      "art-31",
+      "Artículo 31."
     ]
   ],
   "notifica": [
@@ -56583,6 +56949,42 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-569-4",
       "Artículo 569-4. Obligaciones que pueden originar el der"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión de la prestación."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-28",
+      "Artículo 621-29. Notificación y conocimiento de la falt"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-13",
+      "Artículo 623-13. Duración."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-29",
+      "Artículo 623-29. Derecho de retracto."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-35",
+      "Artículo 35. Silencio administrativo."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-70",
+      "Artículo 70. Derecho a proponer iniciativas normativas."
     ]
   ],
   "notificante": [
@@ -57839,6 +58241,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title4",
       "art-24",
       "Artículo 24. Reconocimiento de la denominación de orige"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-64",
+      "Artículo 64. Bonificación por expedientes de dominio, a"
     ]
   ],
   "nobiliarios": [
@@ -58669,6 +59077,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-49",
       "Artículo 49. Denegación de la ejecución de una orden eu"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-48",
+      "Artículo 48. Cese definitivo de la actividad y cierre d"
     ]
   ],
   "notarialmente": [
@@ -59049,6 +59463,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title7",
       "art-569-5",
       "Artículo 569-5. Constitución."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronos."
     ]
   ],
   "notificase": [
@@ -59339,6 +59759,24 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-43",
       "Artículo 43. Eficiencia energética en el alumbrado exte"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-65",
+      "Artículo 65. Tipología."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "novedosos": [
@@ -59633,6 +60071,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title1",
       "art-8",
       "Artículo 8. Requisitos para la circulación del material"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "nociva": [
@@ -60467,6 +60911,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-103",
+      "Artículo 103. Reparación."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona acústica de régimen especial."
     ]
   ],
   "notificarselo": [
@@ -60517,6 +60973,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-155",
       "Artículo 155. Notificación."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "nominaciones": [
@@ -61709,6 +62171,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title8",
       "art-95",
       "Artículo 95. Bases y tipos de cotización a la Seguridad"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-40",
+      "Artículo 40. Tipificación de las infracciones."
     ]
   ],
   "noia": [
@@ -61773,6 +62241,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-61",
       "Artículo 61. Competencias específicas de los Colegios O"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-54",
+      "Artículo 54. Funciones de los depósitos de medicamentos"
     ]
   ],
   "notificadora": [
@@ -61975,6 +62449,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title5",
       "art-108",
       "Artículo 108. Edificios y usos fuera de ordenación o co"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
     ]
   ],
   "novillas": [
@@ -63251,6 +63731,12 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title2",
       "art-8",
       "Artículo 8. Restricciones a la prestación de servicios "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-17",
+      "Artículo 17. Competencias de los ayuntamientos."
     ]
   ],
   "nombran": [
@@ -64055,6 +64541,18 @@ window.BOE_SEARCH_SHARDS["no"] = {
       "title3",
       "art-16-decies",
       "Artículo 16 decies. Cuota íntegra."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-novies",
+      "Artículo 58 novies. Seguimiento y control de la activid"
     ]
   ],
   "norminativa": [

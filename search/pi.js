@@ -1623,6 +1623,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones de la Agencia de Calidad y Evalua"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "piensos": [
@@ -3243,6 +3249,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-222-34",
       "Artículo 222-34. Nombramiento de nuevo cargo tutelar."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
     ]
   ],
   "pierdan": [
@@ -3533,6 +3545,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-15",
       "Artículo 15. Obligaciones derivadas de la inscripción."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-41",
+      "Artículo 41."
     ]
   ],
   "piden": [
@@ -3589,6 +3607,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-11",
       "Artículo 11. Competencias de la Junta de Gobierno."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-113",
+      "Artículo 113. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto."
     ]
   ],
   "piscicolas": [
@@ -3705,6 +3735,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de vigilancia, inspección y colab"
     ]
   ],
   "pisos": [
@@ -3965,6 +4001,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-542-9",
       "Artículo 542-9. Construcción en suelo ajeno con valor s"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación del Decreto 142/2010 (Carter"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-50",
+      "Artículo 50. Clasificación."
     ]
   ],
   "pignoraticios": [
@@ -4709,6 +4757,84 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title7",
       "art-565-27",
       "Artículo 565-27. Pérdida del derecho de fadiga."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-59",
+      "Artículo 59. Mantenimiento o pérdida de la condición de"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title6",
+      "art-60",
+      "Artículo 60. Reglas comunes de las deducciones por adqu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-8",
+      "Artículo 621-8. Arras."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-15",
+      "Artículo 621-16. Entrega frustrada."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-28",
+      "Artículo 621-29. Notificación y conocimiento de la falt"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-5",
+      "Artículo 622-25. Autocontratación y conflictos de inter"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-21",
+      "Artículo 623-21. Pérdida o expropiación parciales de la"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-2",
+      "Artículo 625-2. Modalidades y contratos excluidos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-4",
+      "Artículo 625-4. Forma y duración."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-bis",
+      "Artículo 11 bis. Deducción por adquisición o rehabilita"
     ]
   ],
   "pignoracion": [
@@ -5317,6 +5443,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-160",
       "Artículo 160. Actos no sujetos a título habilitante urb"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
     ]
   ],
   "pintados": [
@@ -6673,6 +6811,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-28",
       "Artículo 28. Plazo para resolver."
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-3",
+      "Art. 3."
     ]
   ],
   "pidieren": [
@@ -6915,6 +7059,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-19",
       "Artículo 19. Subsecretaría de Asuntos Exteriores, Unión"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
     ]
   ],
   "pirineos": [
@@ -7171,6 +7321,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "piedra": [
@@ -7275,6 +7431,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "piezometros": [
@@ -7809,6 +7971,42 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-553-49",
       "Artículo 553-48. Configuración."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-222",
+      "Artículo 222. Modificación de la Ley 3/2008 (Ejercicio "
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "pivat": [
@@ -9819,6 +10017,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-41",
       "Artículo 41. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-26",
+      "Artículo 26."
     ]
   ],
   "pilas": [
@@ -10211,6 +10421,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
     ]
   ],
   "pidan": [
@@ -10507,6 +10735,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-89",
       "Artículo 89. Adición de un capítulo XXV al título XXI d"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title3",
+      "art-50",
+      "Artículo 50."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-47",
+      "Artículo 47. Requisitos."
     ]
   ],
   "pide": [
@@ -10791,6 +11031,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-39-bis",
       "Artículo 39 bis."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-35",
+      "Artículo 35. Silencio administrativo."
     ]
   ],
   "pidiera": [
@@ -11457,6 +11703,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-553-46",
       "Artículo 553-45. Contribución al pago de los gastos com"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación del Decreto 142/2010 (Carter"
     ]
   ],
   "pii": [
@@ -11927,6 +12179,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-del-notariado-de-28-",
       "Artículo primero. Modificación de la Ley del Notariado,"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del Sistema de Servic"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de información a las personas consumi"
     ]
   ],
   "pictograma": [
@@ -13921,6 +14185,24 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-21",
       "Artículo 21. Cuerpos y fuerzas de seguridad."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "picadas": [
@@ -15503,6 +15785,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title4",
       "art-15",
       "Artículo 15. Exigencias básicas de ahorro de energía (H"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de usos en las zonas de recuperació"
     ]
   ],
   "pigmentos": [
@@ -16217,6 +16505,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title6",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-12",
+      "Artículo 12. Especificidades del ejercicio del derecho "
     ]
   ],
   "piezometrica": [
@@ -16375,6 +16669,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-21",
       "Artículo 21. Requisitos específicos para el uso de dete"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-22",
+      "Artículo 22. Establecimientos acuícolas."
     ]
   ],
   "pictografico": [
@@ -16581,6 +16881,18 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title5",
       "art-43",
       "Artículo 43. Clasificación y tipificación de las infrac"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "pistolas": [
@@ -17355,6 +17667,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title3",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-7",
+      "Artículo 7. Requisitos para tener derecho a la renta ga"
     ]
   ],
   "piadosas": [
@@ -18215,6 +18533,12 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title2",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "pignoraticias": [
@@ -19661,6 +19985,38 @@ window.BOE_SEARCH_SHARDS["pi"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "piazos": [
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-50",
+      "Artículo 50. Bienes y derechos."
+    ]
+  ],
+  "pircv": [
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
+    ]
+  ],
+  "pintaderas": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
+    ]
+  ],
+  "pictograficamente": [
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ]
 };

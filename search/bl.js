@@ -4793,6 +4793,12 @@ window.BOE_SEARCH_SHARDS["bl"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
   ],
   "bloqueados": [

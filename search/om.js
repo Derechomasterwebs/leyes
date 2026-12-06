@@ -2443,6 +2443,24 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-4",
       "Artículo 4. Circunstancias determinantes de la califica"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-1-ter",
+      "Artículo 1 ter. Informes y acuerdos."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "omitir": [
@@ -2811,6 +2829,78 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-53",
       "Artículo 53. Usos y obras de carácter provisional."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-16",
+      "Artículo 16. Modificación del artículo 53 del texto ref"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-77",
+      "Artículo 77. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-78",
+      "Artículo 78. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-32",
+      "Artículo 32. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-46",
+      "Artículo 46. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-138",
+      "Artículo 138. Infracciones leves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-139",
+      "Artículo 139. Infracciones graves."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "omitido": [
@@ -3311,6 +3401,30 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title3",
       "art-42",
       "Artículo 42. Procedimiento de comprobación de requisito"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-12",
+      "Artículo 12. Admisión a trámite y traslado a los acreed"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-75",
+      "Artículo 75. Responsabilidad patrimonial de la Administ"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-101",
+      "Artículo 101. Reparos."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-103",
+      "Artículo 103. Omisión de fiscalización."
     ]
   ],
   "omitida": [
@@ -3533,6 +3647,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title4",
       "art-18",
       "Artículo 18. Requisitos para determinadas emisiones dir"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-14",
+      "Artículo 14. Integración y coordinación con el procedim"
     ]
   ],
   "omita": [
@@ -3643,6 +3763,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-35",
+      "Artículo 35. Declaraciones de inicio y de modificación "
     ]
   ],
   "omitan": [
@@ -3723,6 +3849,18 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-88",
       "Artículo 88. Presentación de declaraciones falsas, inco"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-48",
+      "Artículo 48. Declaración de consumos propios."
     ]
   ],
   "omitirse": [
@@ -3995,6 +4133,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title1",
       "art-4",
       "Artículo 4. Condiciones de autorización de tratamiento "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "omitira": [
@@ -4503,6 +4647,12 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title2",
       "art-10",
       "Artículo 10. Entidad administradora de la subasta."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "omitiere": [
@@ -4543,6 +4693,22 @@ window.BOE_SEARCH_SHARDS["om"] = {
       "title6",
       "art-158",
       "Artículo 158. Infracciones graves."
+    ]
+  ],
+  "ombudsperson": [
+    [
+      "BOE-A-2023-467",
+      "title10",
+      "art-97",
+      "Artículo 97. Funciones."
+    ]
+  ],
+  "omic": [
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-102",
+      "Artículo 102. Oficinas Municipales de Información de Co"
     ]
   ]
 };

@@ -28,5 +28,13 @@ window.BOE_SEARCH_SHARDS["dd"] = {
       "art-7",
       "Artículo 7. Cálculo del importe de la ayuda."
     ]
+  ],
+  "dde": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ]
   ]
 };

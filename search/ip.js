@@ -957,6 +957,12 @@ window.BOE_SEARCH_SHARDS["ip"] = {
       "title1",
       "art-3",
       "Artículo 3. Sistema de protección por desempleo."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-5",
+      "Artículo 5. Deducción autonómica por cuidado de familia"
     ]
   ],
   "ipeem": [

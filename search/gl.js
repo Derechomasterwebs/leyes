@@ -313,6 +313,36 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-49",
+      "Artículo 621-50. Indicación de la superficie del inmueb"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title7",
+      "art-82",
+      "Artículo 82."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos turísticos esenciales."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "globales": [
@@ -2257,6 +2287,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title2",
       "art-26",
       "Artículo 26. Criterios de intervención."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
     ]
   ],
   "glp": [
@@ -2831,6 +2867,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title4",
       "art-34",
       "Artículo 34. Características del seguro para la demostr"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "globalizador": [
@@ -3075,6 +3117,12 @@ window.BOE_SEARCH_SHARDS["gl"] = {
       "title1",
       "art-6",
       "Artículo 6. Elementos del currículo."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ],
   "glicerina": [

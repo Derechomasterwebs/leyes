@@ -2495,6 +2495,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-569-7",
       "Artículo 569-7. Realización del valor del bien mueble r"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-55",
+      "Artículo 55. Información pública y audiencia a colindan"
     ]
   ],
   "edicto": [
@@ -8875,6 +8881,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-44",
       "Artículo 44. Derecho a la prevención, la protección y l"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-56",
+      "Artículo 56. Las escuelas unitarias."
     ]
   ],
   "edificio": [
@@ -9965,6 +9977,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-553-54",
       "Artículo 553-53. Concepto y configuración."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de protección."
     ]
   ],
   "edificar": [
@@ -10459,6 +10477,60 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-567-6",
       "Artículo 567-6. Extinción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-57",
+      "Artículo 621-58. Concepto."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-58",
+      "Artículo 621-59. Modalidades."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-61",
+      "Artículo 621-62. Adquisición en la transmisión parcial."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 44 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-11",
+      "Artículo 11. Modificación del artículo 45 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del artículo 99 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-62",
+      "Artículo 62. Modificación del artículo 170 del texto re"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
     ]
   ],
   "edificaciones": [
@@ -12673,6 +12745,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-10",
       "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "edicion": [
@@ -13823,6 +13901,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9",
       "Artículo 9. Consulta, distribución y custodia de la edi"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "edictal": [
@@ -14601,6 +14685,96 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-568-3",
       "Artículo 568-3. Objeto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-21",
+      "Artículo 21. Modificación del artículo 58 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-82",
+      "Artículo 82. Modificación de la disposición adicional s"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de las zonas de recuperación de"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de usos en las zonas de recuperació"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-4",
+      "Artículo 4. Del ejercicio de la potestad de planeamient"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-144",
+      "Artículo 144. Obligación de reparación."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "editoras": [
@@ -15331,6 +15505,42 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title7",
       "art-567-6",
       "Artículo 567-6. Extinción."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-9",
+      "Artículo 9. Modificación del artículo 43 del texto refu"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-23",
+      "Artículo 23. Modificación del artículo 65 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-38",
+      "Artículo 38. Modificación del artículo 96 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-39",
+      "Artículo 39. Modificación del artículo 97 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-40",
+      "Artículo 40. Modificación del artículo 99 del texto ref"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "editando": [
@@ -15641,6 +15851,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title6",
       "art-555-4",
       "Artículo 555-4. Derecho de carga."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 50 del texto ref"
     ]
   ],
   "edificatorio": [
@@ -15987,6 +16203,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-144",
       "Artículo 144. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades y centros de adiestramiento."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-29",
+      "Artículo 29. La educación infantil."
     ]
   ],
   "educadores": [
@@ -16115,6 +16343,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-28",
       "Artículo 28. Medidas de apoyo a niños y adolescentes."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-19",
+      "Artículo 19. Los servicios de apoyo a los centros educa"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "ede": [
@@ -16401,6 +16641,18 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-7",
+      "Artículo 7. Relación entre los instrumentos de interven"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos especiales por motivos urbanístic"
     ]
   ],
   "editen": [
@@ -17279,6 +17531,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title2",
       "art-50",
       "Artículo 50. Niños y adolescentes que encuentran limita"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones."
     ]
   ],
   "edu": [
@@ -17567,6 +17825,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
     ]
   ],
   "edars": [
@@ -17999,6 +18263,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-59",
+      "Artículo 59. Oficinas de turismo."
     ]
   ],
   "edafoclimatico": [
@@ -18247,6 +18517,12 @@ window.BOE_SEARCH_SHARDS["ed"] = {
       "title5",
       "art-144",
       "Artículo 144. Aplicación de la medida."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-6",
+      "Artículo 6. Entidades y centros de adiestramiento."
     ]
   ],
   "edulcorado": [

@@ -23603,6 +23603,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-127",
       "Artículo 127. Modificación de la Ley 21/2001."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 21/2001 en relació"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-55",
+      "Artículo 55. Tipos tributarios y cuotas fijas."
     ]
   ],
   "jugadores": [
@@ -23935,6 +23959,48 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-126",
       "Artículo 126. Modificación de la Ley 25/1998."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 21/2001 en relació"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-55",
+      "Artículo 55. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
     ]
   ],
   "jugada": [
@@ -23943,6 +24009,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-3",
       "Artículo 3. Requisitos de los sistemas técnicos de jueg"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "jugadas": [
@@ -24859,6 +24931,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-12",
       "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-44",
+      "Artículo 44. Educación y formación en materia de consum"
     ]
   ],
   "justifican": [
@@ -27067,6 +27163,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-105",
       "Artículo 105. Promoción profesional, premios y reconoci"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-63",
+      "Artículo 63. El acceso y el ejercicio de la función púb"
     ]
   ],
   "justifique": [
@@ -29419,6 +29521,24 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title8",
       "art-98",
       "Artículo 98. Suspensión y pérdida de la habilitación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-173",
+      "Artículo 173. Supervisión continua de entidades del sec"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-109",
+      "Artículo 109. El personal inspector."
     ]
   ],
   "justificado": [
@@ -30863,6 +30983,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-9",
       "Artículo 9. Compatibilidad con actividades publicas."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-12",
+      "Artículo 12. La Dirección."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-99",
+      "Artículo 99. Fiscalización previa e intervención de pag"
     ]
   ],
   "juntas": [
@@ -36641,6 +36773,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-531-17",
       "Artículo 531-17. Donación remuneratoria."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-56",
+      "Artículo 56. Entidades asociativas y organizaciones sin"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-131",
+      "Artículo 131. Estudios y encuestas sobre hábitos de con"
     ]
   ],
   "jueces": [
@@ -41705,6 +41849,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-68",
       "Artículo 68."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "juventud": [
@@ -42867,6 +43017,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title4",
       "art-34",
       "Artículo 34. Comisión de Protección de Obtenciones Vege"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-40",
+      "Artículo 40. Composición y designación."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title7",
+      "art-89",
+      "Artículo 89. Competencia para resolver el procedimiento"
     ]
   ],
   "jurisdiccionalmente": [
@@ -43369,6 +43531,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-15",
       "Artículo 15. Expedientes expropiatorios por ministerio "
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del artículo 114 del texto re"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-4",
+      "Artículo 4. Ejecución forzosa de las obras necesarias p"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-66",
+      "Artículo 66. Expedientes de ruina."
     ]
   ],
   "judicialmente": [
@@ -44969,6 +45155,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-22",
       "Artículo 22. De las subvenciones."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-11",
+      "Artículo 11. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-31",
+      "Artículo 31. Principios."
     ]
   ],
   "justificandose": [
@@ -45165,6 +45363,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-59",
       "Artículo 59. Documentación de los planes de ordenación "
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "jurada": [
@@ -45521,6 +45731,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-81",
       "Artículo 81. Adición de un capítulo III al título XVIII"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
     ]
   ],
   "justificante": [
@@ -47853,6 +48069,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-7",
       "Artículo 7."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-10",
+      "Artículo 10. Modificación del artículo 44 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-14",
+      "Artículo 14. Modificación del artículo 49 del texto ref"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-61",
+      "Artículo 61. Categorización y distinción turística."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito de aplicación y categorización de la"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-52",
+      "Artículo 52. Contenido de los catálogos municipales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title3",
+      "art-34",
+      "Artículo 34. Obligaciones de los inspeccionados."
     ]
   ],
   "jurado": [
@@ -48437,6 +48707,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-16",
       "Artículo 16. Organización administrativa del jurado."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del artículo 114 del texto re"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-47",
+      "Artículo 47. Créditos ampliables."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-20",
+      "Artículo 20. Responsabilidades comunes a la producción,"
     ]
   ],
   "justifica": [
@@ -49159,6 +49453,60 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-9",
       "Artículo 9. Vigencia y suspensión de las licencias."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-39",
+      "Artículo 621-40. Reducción del precio y resolución del "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-45",
+      "Artículo 621-46. Lesión en más de la mitad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-48",
+      "Artículo 621-49. Previsión de financiación por tercero."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-24",
+      "Artículo 24. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del artículo 167 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-104",
+      "Artículo 104. Medidas cautelares."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title3",
+      "art-25",
+      "Artículo 25. Adscripción a universidades públicas de in"
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title3",
+      "art-26",
+      "Artículo 26. Adscripción a universidades públicas de ce"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-161",
+      "Artículo 161. Caducidad del procedimiento."
     ]
   ],
   "justificaciones": [
@@ -49965,6 +50313,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title3",
       "art-46",
       "Artículo 46. Audiencia a las partes interesadas."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del artículo 205 del texto re"
     ]
   ],
   "justificase": [
@@ -51023,6 +51377,42 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-7",
       "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-59",
+      "Artículo 59. Cultura."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-60",
+      "Artículo 60. Tiempo libre."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-38",
+      "Artículo 38. Identificación de los establecimientos."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-60",
+      "Artículo 60. Concepto."
     ]
   ],
   "juridic": [
@@ -53311,6 +53701,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-105",
       "Artículo 105. Promoción profesional, premios y reconoci"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-52",
+      "Artículo 52. El profesorado emérito."
     ]
   ],
   "jurista": [
@@ -54397,6 +54793,30 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title9",
       "art-681-2",
       "Artículo 681-2. Envío telemático de los documentos auto"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-14",
+      "Artículo 14. Integración y coordinación con el procedim"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-32",
+      "Artículo 32. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-47",
+      "Artículo 47. Efecto de la inclusión de un bien en el ca"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-46",
+      "Artículo 46. Generación de créditos."
     ]
   ],
   "juzguen": [
@@ -54723,6 +55143,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-32",
       "Artículo 32. Consultas a las Administraciones públicas "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-148",
+      "Artículo 148. Conductas constitutivas de ilícito penal."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-111",
+      "Artículo 111. Potestades del personal inspector."
     ]
   ],
   "jurados": [
@@ -56233,6 +56665,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "justos": [
@@ -56693,6 +57131,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title5",
       "art-75",
       "Artículo 75. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-20",
+      "Artículo 20. Órgano colegiado."
     ]
   ],
   "judicatura": [
@@ -57293,6 +57737,18 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-82",
       "Artículo 82. Adición de un capítulo IV al título XVIII "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-224",
+      "Artículo 224. Modificación de la Ley 1/1998 (Política l"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-9",
+      "Artículo 9. No obligatoriedad de presentación de docume"
     ]
   ],
   "junco": [
@@ -57355,6 +57811,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-15",
+      "Artículo 15. Acatamiento a la Constitución y al Estatut"
     ]
   ],
   "justica": [
@@ -57395,6 +57857,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-126",
       "Artículo 126. Modificación de la Ley 25/1998."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-53",
+      "Artículo 53. Base imponible."
     ]
   ],
   "jugar": [
@@ -57435,6 +57903,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title7",
       "art-48",
       "Artículo 48. Impuesto sobre actividades de juego."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
     ]
   ],
   "justrficar": [
@@ -58283,6 +58757,12 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title6",
       "art-652-5",
       "Artículo 652-5. Cuotas fijas de las máquinas recreativa"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 21/2001 en relació"
     ]
   ],
   "junior": [
@@ -58949,6 +59429,22 @@ window.BOE_SEARCH_SHARDS["ju"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "juniores": [
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-32",
+      "Artículo 32. Políticas públicas de la Generalitat."
+    ]
+  ],
+  "jurat": [
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-52",
+      "Artículo 52. Recursos y reclamaciones."
     ]
   ]
 };

@@ -499,6 +499,12 @@ window.BOE_SEARCH_SHARDS["kw"] = {
       "title3",
       "art-55",
       "Artículo 55. Integración de las energías renovables en "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "kwe": [

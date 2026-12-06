@@ -3869,6 +3869,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-4",
       "Artículo 4. Derecho a la tutela judicial."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
     ]
   ],
   "fermentacion": [
@@ -6571,6 +6577,42 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title6",
       "art-162",
       "Artículo 162. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-20-bis",
+      "Artículo 20 bis. Actividades festivas y otros actos en "
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title5",
+      "art-21",
+      "Artículo 21. Licencias y permisos."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-42",
+      "Artículo 42. Remuneraciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-26",
+      "Artículo 26. La educación formal, no formal y los apren"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-78",
+      "Artículo 78. Recargos y suplementos en el precio del se"
     ]
   ],
   "fenomenos": [
@@ -15611,6 +15653,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-261",
       "Artículo 261-1. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-71",
+      "Artículo 71. Suscripción y transmisión de la Deuda de N"
     ]
   ],
   "federal": [
@@ -16465,6 +16513,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-73",
       "Artículo 73. Régimen de los controles periódicos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
     ]
   ],
   "fermentada": [
@@ -17475,6 +17535,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-7",
       "Artículo 7. Lista de ingredientes."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "feto": [
@@ -17979,6 +18045,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title3",
       "art-19",
       "Artículo 19. Participación a través de las organizacion"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
     ]
   ],
   "fes": [
@@ -19485,6 +19557,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title8",
       "art-251-7",
       "Artículo 251-7. Recargos y suplementos en el precio del"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-78",
+      "Artículo 78. Recargos y suplementos en el precio del se"
     ]
   ],
   "ferreas": [
@@ -20021,6 +20105,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-12",
       "Artículo 12. Acciones de formación y concienciación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
     ]
   ],
   "fechado": [
@@ -22925,6 +23021,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-43",
       "Artículo 43. Traslados."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title1",
+      "art-9",
+      "Artículo 9. De las policías locales ejerciendo funcione"
     ]
   ],
   "fein": [
@@ -23139,6 +23241,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title9",
       "art-75",
       "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "ferreteria": [
@@ -23453,6 +23561,24 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-561-27",
       "Artículo 561-27. Conjuntos de árboles que no son bosque"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-41",
+      "Artículo 41. Atención sanitaria a las personas trans e "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-45",
+      "Artículo 45. Atención sanitaria a las personas intersex"
     ]
   ],
   "fechara": [
@@ -24199,6 +24325,30 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title4",
       "art-120",
       "Artículo 120. Igualdad en las actividades artísticas y "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-20-bis",
+      "Artículo 20 bis. Actividades festivas y otros actos en "
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "festividad": [
@@ -24213,6 +24363,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title2",
       "art-8",
       "Artículo 8. Asamblea."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-208",
+      "Artículo 208. Modificación de la Ley 34/2010 (Fiestas t"
     ]
   ],
   "fedes": [
@@ -25755,6 +25911,18 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title7",
       "art-464-2",
       "Artículo 464-2. Suspensión de la partición."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "ferrosos": [
@@ -25945,6 +26113,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title5",
       "art-325",
       "Artículo 325."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-50",
+      "Artículo 50. Régimen especial de las actividades y espe"
     ]
   ],
   "fertilizadas": [
@@ -26077,6 +26251,12 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-2",
       "Artículo 2. Asunción por la pareja."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "ferreos": [
@@ -26461,6 +26641,56 @@ window.BOE_SEARCH_SHARDS["fe"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ]
+  ],
+  "fecam": [
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo para la Dirección y Coordinació"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-4",
+      "Artículo 4. Comisión de coordinación del sistema públic"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-6",
+      "Artículo 6. Funcionamiento de la Comisión de coordinaci"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-15",
+      "Artículo 15. Las administraciones locales."
+    ]
+  ],
+  "ferreterias": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ]
+  ],
+  "fertilizar": [
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623",
+      "Artículo 623-1. Concepto."
+    ]
+  ],
+  "fecai": [
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-15",
+      "Artículo 15. Las administraciones locales."
     ]
   ]
 };

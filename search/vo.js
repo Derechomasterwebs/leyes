@@ -12353,6 +12353,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-69",
       "Artículo 69. Sanciones correspondientes a las infraccio"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-97",
+      "Artículo 97. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-114",
+      "Artículo 114. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-150",
+      "Artículo 150. Prescripción."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-93",
+      "Artículo 93. Prescripción de sanciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-151",
+      "Artículo 151. Prescripción de las sanciones."
     ]
   ],
   "votado": [
@@ -13063,6 +13093,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title6",
       "art-553-32",
       "Artículo 553-31. Impugnación."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronos."
     ]
   ],
   "vote": [
@@ -15493,6 +15529,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-10-bis",
       "Artículo 10 bis. Acceso, utilización e integración de l"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "volcanicas": [
@@ -16031,6 +16085,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-132-2",
       "Artículo 132-2. Principios."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos de la Comisión de Vivienda y Asis"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-13",
+      "Artículo 13. Composición de la Red de Equipamientos Cul"
     ]
   ],
   "volado": [
@@ -16661,6 +16727,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-60",
       "Artículo 60. Efectos de la revocación."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "voluntarios": [
@@ -19235,6 +19307,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title3",
+      "art-16",
+      "Artículo 16. Consejo para la Recuperación Económica y S"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "volumenes": [
@@ -20319,6 +20421,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-32",
+      "Artículo 32. Fluctuación de precios."
     ]
   ],
   "vocaciones": [
@@ -20339,6 +20447,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-19",
       "Artículo 19. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-78",
+      "Artículo 78. Cultura, educación científica y capacidad "
     ]
   ],
   "voladizas": [
@@ -21275,6 +21389,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-6",
       "Artículo 6. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-14",
+      "Artículo 14. El Consejo de Dirección."
     ]
   ],
   "voluminosos": [
@@ -21313,6 +21433,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
     ]
   ],
   "volviendose": [
@@ -21601,6 +21733,24 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-8",
       "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso a la información sobre instalaciones"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-15",
+      "Artículo 15. Integración y coordinación con otros pronu"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-25",
+      "Artículo 25. Fines."
     ]
   ],
   "voltio": [
@@ -21929,6 +22079,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-70",
       "Artículo 70. Planes de mejora urbana."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-15",
+      "Artículo 15. Modificación del artículo 50 del texto ref"
     ]
   ],
   "vota": [
@@ -22301,6 +22457,36 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title7",
       "art-569-15",
       "Artículo 569-15. Pluralidad de prendas e indivisibilida"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión de la prestación."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-14",
+      "Artículo 14. Extinción del derecho a recibir la prestac"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-28",
+      "Artículo 28. Verificación formal y admisión a trámite."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-31",
+      "Artículo 31. Plazo de resolución y declaración de caduc"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-45",
+      "Artículo 45. Plazo de resolución y caducidad."
     ]
   ],
   "volframio": [
@@ -22611,6 +22797,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-14",
       "Artículo 14. Plan director urbanístico portuario."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-8",
+      "Artículo 8. Supuestos especiales por motivos urbanístic"
     ]
   ],
   "voladizos": [
@@ -22651,6 +22843,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title3",
       "art-18",
       "Artículo 18. Los planes especiales."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones de las zonas de recuperación d"
     ]
   ],
   "voluminoso": [
@@ -22721,6 +22919,18 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title3",
+      "art-16",
+      "Artículo 16. Consejo para la Recuperación Económica y S"
     ]
   ],
   "volcanico": [
@@ -23431,6 +23641,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title2",
       "art-38",
       "Artículo 38. Criterios de intervención en Monumentos y "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
     ]
   ],
   "volumetrias": [
@@ -23439,6 +23655,12 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "voladizo": [
@@ -23447,6 +23669,14 @@ window.BOE_SEARCH_SHARDS["vo"] = {
       "title5",
       "art-546-10",
       "Artículo 546-10. Luces, vistas y ventanas."
+    ]
+  ],
+  "volcanes": [
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-14",
+      "Artículo 14. Condiciones de recuperación en espacios na"
     ]
   ]
 };

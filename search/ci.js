@@ -4775,6 +4775,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-44",
       "Artículo 44. Modificación del texto refundido de la Ley"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title9",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "ciudadano": [
@@ -18289,6 +18301,114 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-553-25",
       "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-11",
+      "Artículo 11. Colaboración."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title5",
+      "art-61",
+      "Artículo 61. Derecho a formular propuestas y sugerencia"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-66",
+      "Artículo 66. Medidas de fomento del gobierno abierto."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-68",
+      "Artículo 68. Instrumentos de participación y colaboraci"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-81",
+      "Artículo 81. Publicidad."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title1",
+      "art-4",
+      "Artículo 4. Derechos de los ciudadanos en materia de se"
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title2",
+      "art-7",
+      "Artículo 7. Principios básicos del Sistema Canario de S"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-18",
+      "Artículo 18. Consejo del Patrimonio Cultural de Canaria"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-19",
+      "Artículo 19. Comisiones insulares de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-20",
+      "Artículo 20. Consejos municipales de patrimonio cultura"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-107",
+      "Artículo 107. Principios generales."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-8",
+      "Artículo 8. Contenido del Marco de Acción Estratégica d"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-12",
+      "Artículo 12. Naturaleza y finalidad de la Red de Equipa"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-19",
+      "Artículo 19. Creación e investigación cultural."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y a los equipamientos "
     ]
   ],
   "ciclo": [
@@ -22685,6 +22805,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-547-4",
       "Artículo 547-4. Adquisición y duración."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
     ]
   ],
   "citara": [
@@ -24153,6 +24279,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-423-3",
       "Artículo 423-3. Institución de heredero en cosa cierta."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-126",
+      "Artículo 126. Contenido de las Cuentas anuales de ciert"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-29",
+      "Artículo 29. Información del precio o contraprestación."
     ]
   ],
   "circunscrita": [
@@ -25149,6 +25287,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-8",
       "Artículo 8."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-113",
+      "Artículo 113. Actas de la actuación inspectora."
     ]
   ],
   "ciencia": [
@@ -28489,6 +28633,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-12",
       "Artículo 12. Becas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "cigarritos": [
@@ -30485,6 +30641,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48",
       "Artículo 48. Los canales de participación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-207",
+      "Artículo 207. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
     ]
   ],
   "civica": [
@@ -30667,6 +30835,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-48",
       "Artículo 48. Los canales de participación."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-7",
+      "Artículo 7. Misión del estudio."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-82",
+      "Artículo 82. Miembros representativos de la sociedad ca"
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title1",
+      "art-5",
+      "Artículo 5. Deberes."
     ]
   ],
   "cinegeticos": [
@@ -30837,6 +31029,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-29",
       "Artículo 29. Régimen de las actuaciones en suelo no urb"
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title2",
+      "art-5",
+      "Artículo 5. Funciones de vigilancia, inspección y colab"
     ]
   ],
   "cinematografica": [
@@ -31363,6 +31561,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones para los intercambios intracomu"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "cibir": [
@@ -31673,6 +31877,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-461-15",
       "Artículo 461-15. Toma de inventario."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-71",
+      "Artículo 71. Medios de comunicación."
     ]
   ],
   "circular": [
@@ -33811,6 +34021,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-6",
       "Artículo 6. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "citacion": [
@@ -36381,6 +36597,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "ciegos": [
@@ -37027,6 +37249,60 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Funciones."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title2",
+      "art-7",
+      "Artículo 7. Enumeración de competencias."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-24",
+      "Artículo 24. Red de Servicios de Atención Integral LGBT"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-35",
+      "Artículo 35. Medidas en el ámbito de la educación para "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes locales de recogida de residuos dom"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-5",
+      "Artículo 5. Nuevos derechos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-130",
+      "Artículo 130. Campañas informativas y actividades de di"
     ]
   ],
   "cigarrillos": [
@@ -37533,6 +37809,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-54",
       "Artículo 54. Ajuste a consumo en los Impuestos Especial"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-29",
+      "Artículo 29."
     ]
   ],
   "cientificos": [
@@ -40133,6 +40415,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-58",
       "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-78",
+      "Artículo 78."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-52",
+      "Artículo 52. Fases de ejecución del presupuesto de gast"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-117",
+      "Artículo 117. Compras de prueba, tomas de muestras y pr"
     ]
   ],
   "circos": [
@@ -40857,6 +41163,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-34",
       "Artículo 34. Zona de dominio público."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-129",
+      "Artículo 129. Modificación de la tasa por los servicios"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
     ]
   ],
   "cinegeticas": [
@@ -41317,6 +41635,30 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-27",
       "Artículo 27. Jóvenes y cultura."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
     ]
   ],
   "cif": [
@@ -41755,6 +42097,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-45",
       "Artículo 45. Programas y servicios de atención a las fa"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-24",
+      "Artículo 24. Información y educación ambiental."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos del Sistema Universitario de Cata"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-33",
+      "Artículo 33. Reducción de los residuos alimentarios."
     ]
   ],
   "circuito": [
@@ -42429,6 +42789,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-5",
       "Artículo 5. Condiciones generales de las industrias."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de acompañamiento y prevención "
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "circunstanciada": [
@@ -43203,6 +43575,24 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-58",
       "Artículo 58."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "cifrada": [
@@ -43283,6 +43673,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-200",
       "Artículo 200."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-26",
+      "Artículo 26. Definición."
     ]
   ],
   "circulo": [
@@ -44163,6 +44559,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-70",
       "Artículo 70. Modificación de la Ley 17/1994, de 8 de ju"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "circunscriban": [
@@ -44237,6 +44639,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-26",
       "Artículo 26. Consultas a la juventud."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-26",
+      "Artículo 26. Zonas Básicas de Servicios Sociales."
     ]
   ],
   "ciclista": [
@@ -44687,6 +45095,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title7",
       "art-46",
       "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-199",
+      "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
     ]
   ],
   "circunscribiran": [
@@ -45507,6 +45921,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-44",
       "Artículo 44. Circulación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-50",
+      "Artículo 50. De los vehículos de recogida, transporte y"
     ]
   ],
   "circenses": [
@@ -47715,6 +48135,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-21",
       "Artículo 21. Derecho a la no-discriminación y a una ate"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-102",
+      "Artículo 102. Discrepancias."
     ]
   ],
   "cite": [
@@ -47955,6 +48381,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title5",
       "art-102",
       "Artículo 102. Especificidades de los planes urbanístico"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-17",
+      "Artículo 17. Condiciones y modalidades para reutilizar "
     ]
   ],
   "citando": [
@@ -48805,6 +49237,72 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7-bis",
       "Artículo 7 bis. Suspensión del régimen de liberalizació"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-1",
+      "Artículo 1. Creación, naturaleza jurídica y régimen jur"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title2",
+      "art-3",
+      "Artículo 3. Órganos de gobierno."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title2",
+      "art-4",
+      "Artículo 4. El Consejo de Administración."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title2",
+      "art-5",
+      "Artículo 5. La Dirección."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title2",
+      "art-6",
+      "Artículo 6. Estatutos."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-7",
+      "Artículo 7. Régimen económico y financiero."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-8",
+      "Artículo 8. Régimen de contratación."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-9",
+      "Artículo 9. Régimen de personal."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title3",
+      "art-10",
+      "Artículo 10. Régimen de control."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title4",
+      "art-11",
+      "Artículo 11. Contrato programa."
     ]
   ],
   "circulada": [
@@ -49767,6 +50265,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-7",
       "Artículo 7. Gestión integrada del litoral."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "cin": [
@@ -50119,6 +50629,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-16",
       "Artículo 16. Medidas correctoras ante conductas perjudi"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "cinta": [
@@ -50515,6 +51031,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-2",
       "Artículo 2. Funciones."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito."
     ]
   ],
   "cierres": [
@@ -50781,6 +51303,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-60",
       "Artículo 60. Atribuciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "ciemat": [
@@ -51409,6 +51937,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title10",
+      "art-95",
+      "Artículo 95. Finalidad y naturaleza."
     ]
   ],
   "circunscritas": [
@@ -51671,6 +52205,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-40",
+      "Artículo 40. Asociacionismo y actividad voluntaria."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title4",
+      "art-87",
+      "Artículo 87. Foro de participación."
     ]
   ],
   "ciclistas": [
@@ -53651,6 +54197,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-42",
       "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "cibrao": [
@@ -54133,6 +54685,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del artículo 114 del texto re"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "ciclismo": [
@@ -54483,6 +55047,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "ciero": [
@@ -54883,6 +55453,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-13",
       "Artículo 13. La Dirección."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "ciclable": [
@@ -55121,6 +55697,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-5",
       "Artículo 5. Requisitos esenciales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "cinca": [
@@ -55907,6 +56489,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-9",
       "Artículo 9. Medidas educativas."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "circense": [
@@ -56657,6 +57251,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-29",
       "Artículo 29. Concepto y enumeración de la provisiones t"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-16",
+      "Artículo 16. Medidas de adaptabilidad."
     ]
   ],
   "circunden": [
@@ -56777,6 +57377,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-41",
       "Artículo 41. Centro de Operaciones de Seguridad 5G de r"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "cirbe": [
@@ -56899,6 +57505,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title8",
       "art-125-bis",
       "Artículo 125 bis."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-40",
+      "Artículo 40. Asociacionismo y actividad voluntaria."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-12",
+      "Artículo 12. Misión del Cuerpo General de la Policía Ca"
     ]
   ],
   "ciberamenaza": [
@@ -56923,6 +57541,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-11",
       "Artículo 11. Reprocesamiento de productos de un solo us"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones."
     ]
   ],
   "citodiagnostico": [
@@ -57081,6 +57705,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title4",
       "art-11",
       "Artículo 11. Plataforma Nacional de Notificación y Segu"
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
     ]
   ],
   "cimera": [
@@ -57097,6 +57727,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "articulo-primero-modificacion-del-reglamento-de-armas-aproba",
       "Artículo primero. Modificación del Reglamento de Armas,"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-10",
+      "Artículo 10. Coordinación con las autorizaciones u otro"
     ]
   ],
   "ciberespacial": [
@@ -57139,6 +57775,18 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-64",
       "Artículo 64. Adición de un capítulo XIX al título XII d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "cibernetica": [
@@ -57213,6 +57861,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title3",
       "art-7",
       "Artículo 7. Requisitos."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-105",
+      "Artículo 105. Instrucción y clausura."
     ]
   ],
   "cilindricos": [
@@ -57699,6 +58353,12 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title6",
       "art-33",
       "Artículo 33. Recursos ordinarios."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
     ]
   ],
   "cifuentes": [
@@ -57827,6 +58487,46 @@ window.BOE_SEARCH_SHARDS["ci"] = {
       "title1",
       "art-78",
       "Artículo 78. Modificación del capítulo IV del título XV"
+    ]
+  ],
+  "ciri": [
+    [
+      "BOE-A-2023-467",
+      "title3",
+      "art-13",
+      "Artículo 13. La Comisión Interdepartamental de Investig"
+    ]
+  ],
+  "cisheteronormativo": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "cisheteropatriarcal": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "cibercrimen": [
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ]
+  ],
+  "ciutat": [
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
   ]
 };

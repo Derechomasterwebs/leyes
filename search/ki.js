@@ -2653,6 +2653,12 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-43-bis",
       "Artículo 43 bis. Base imponible."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-32",
+      "Artículo 32. Estimación objetiva del consumo de agua en"
     ]
   ],
   "kilometro": [
@@ -3147,6 +3153,18 @@ window.BOE_SEARCH_SHARDS["ki"] = {
       "title6",
       "art-44",
       "Artículo 44. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-95",
+      "Artículo 95. Tarifa para los ejercicios del 2018 y el 2"
     ]
   ],
   "kilotoneladas": [

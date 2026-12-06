@@ -2423,6 +2423,48 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-6",
+      "Art. 6."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-37",
+      "Artículo 37. El Director del Sector."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title3",
+      "art-9",
+      "Artículo 9. Estructura del Cuerpo de Agentes Rurales."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-26",
+      "Artículo 26. Naturaleza del Consejo Canario de Cultura."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-108",
+      "Artículo 108. Vigilancia del mercado."
     ]
   ],
   "jerarquicamente": [
@@ -3037,6 +3079,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title2",
       "art-18",
       "Artículo 18."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title4",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 6/1997, de 4 de jul"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-9",
+      "Artículo 9. La dirección."
     ]
   ],
   "jerarquico": [
@@ -6087,6 +6141,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-32",
+      "Artículo 32. Competencia para resolver."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "jefa": [
@@ -6221,6 +6293,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-17",
+      "Artículo 17. Cargos de mando."
     ]
   ],
   "jergas": [
@@ -6279,6 +6357,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title3",
       "art-3",
       "Artículo 3. Retribuciones complementarias."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y estructura."
     ]
   ],
   "jeep": [
@@ -7031,6 +7121,24 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title4",
       "art-162",
       "Artículo 162. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-33",
+      "Artículo 33. Naturaleza y funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-42",
+      "Artículo 42. Delimitación y coordinación."
     ]
   ],
   "jei": [
@@ -7085,6 +7193,12 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title6",
       "art-79",
       "Artículo 79. Sustitución de los recursos administrativo"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-39",
+      "Artículo 39. Comisión de Garantía del Derecho de Acceso"
     ]
   ],
   "jeringuillas": [
@@ -7155,6 +7269,18 @@ window.BOE_SEARCH_SHARDS["je"] = {
       "title1",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-51",
+      "Artículo 51."
     ]
   ],
   "jers": [

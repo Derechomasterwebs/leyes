@@ -69,6 +69,12 @@ window.BOE_SEARCH_SHARDS["cf"] = {
       "title2",
       "art-5",
       "Artículo 5. Creación de un Diploma de Acreditación o de"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ]
 };

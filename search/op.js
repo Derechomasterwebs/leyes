@@ -3291,6 +3291,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title8",
       "art-94",
       "Artículo 94."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones sanitarias de los perros de as"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligación de instalar y mantener aparatos"
     ]
   ],
   "optimizacion": [
@@ -10495,6 +10519,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-146",
       "Artículo 146. Medidas en caso de incumplimiento."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title5",
+      "art-29",
+      "Artículo 29. Principio general."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-56",
+      "Artículo 56. Las escuelas unitarias."
     ]
   ],
   "operador": [
@@ -18175,6 +18211,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-31",
+      "Artículo 31. Extinción y suspensión."
     ]
   ],
   "optara": [
@@ -21755,6 +21797,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-50",
       "Artículo 50. Destino de los productos sometidos a inmov"
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title5",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-10",
+      "Artículo 621-10. Obligación de entrega."
     ]
   ],
   "opte": [
@@ -26981,6 +27041,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-42",
       "Artículo 42. Tramitación de la oposición."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "operaran": [
@@ -30901,6 +30967,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-17",
       "Artículo 17. Publicidad de los informes y resoluciones."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-36",
+      "Artículo 36. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-39",
+      "Artículo 39. Destino a puestos de trabajo de superior e"
     ]
   ],
   "opera": [
@@ -31681,6 +31759,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-9",
       "Artículo 9. Prescripciones de seguridad de las naves de"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen del acto presunto."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen del acto presunto."
     ]
   ],
   "opcionalmente": [
@@ -32159,6 +32249,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-553-25",
       "Artículo 553-25. Régimen general de adopción de acuerdo"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-45",
+      "Artículo 621-46. Lesión en más de la mitad."
     ]
   ],
   "oportunamente": [
@@ -32869,6 +32965,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación del título IX del texto refund"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-21",
+      "Artículo 21. Derechos de las asociaciones de consumidor"
     ]
   ],
   "optase": [
@@ -33317,6 +33419,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
     ]
   ],
   "optico": [
@@ -33569,6 +33677,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-5",
       "Artículo 5. Denegación de colegiación."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-13",
+      "Artículo 13. Providencia de apremio y suspensión del pr"
     ]
   ],
   "opongan": [
@@ -34375,6 +34489,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-563",
       "Artículo 563-1. Concepto y régimen jurídico."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title5",
+      "art-25",
+      "Artículo 25. Disposición derogatoria."
     ]
   ],
   "oponga": [
@@ -35619,6 +35739,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-unificacion-de-las-oposiciones-a-las-carrer",
       "Artículo primero. Unificación de las oposiciones a las "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-4",
+      "Artículo 4. Deducción autonómica por acogimiento de men"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-10",
+      "Artículo 10. Deducción autonómica por la compra de mate"
     ]
   ],
   "optativo": [
@@ -37513,6 +37645,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-63",
       "Artículo 63. Principios generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-66",
+      "Artículo 66. Infraestructuras científico-técnicas singu"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-47",
+      "Artículo 47."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title4",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
     ]
   ],
   "optimicen": [
@@ -37781,6 +37943,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-19",
       "Artículo 19. Energía."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
     ]
   ],
   "operadora": [
@@ -38203,6 +38377,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-36",
       "Artículo 36."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 21/2001 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-227",
+      "Artículo 227. Modificación de la Ley 15/1984 (Juego)."
     ]
   ],
   "optima": [
@@ -38547,6 +38733,36 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-66",
+      "Artículo 66. Infraestructuras científico-técnicas singu"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidades."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-14",
+      "Artículo 14. Funciones."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-23",
+      "Artículo 23. Objetivos."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-43",
+      "Artículo 43. Composición."
     ]
   ],
   "oponible": [
@@ -38669,6 +38885,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title2",
       "art-8",
       "Artículo 8. Ley aplicable. Reglas especiales."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-65",
+      "Artículo 621-66. Oposición del contrato ante terceros."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones de ordenación de directa ap"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
     ]
   ],
   "opondra": [
@@ -38825,6 +39059,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-23",
+      "Artículo 23. Resolución."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-24",
+      "Artículo 24. Régimen del acto presunto."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-27",
+      "Artículo 27. Régimen del acto presunto."
     ]
   ],
   "opis": [
@@ -39321,6 +39573,24 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title5",
+      "art-60",
+      "Artículo 60. Fines."
     ]
   ],
   "opusieron": [
@@ -40523,6 +40793,30 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-555-7",
       "Artículo 555-7. Derecho de derribo."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-41",
+      "Artículo 621-42. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-16",
+      "Artículo 622-36. Pacto de irrevocabilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-17",
+      "Artículo 623-17. Mejoras voluntarias."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-8",
+      "Artículo 625-8. Obligaciones del integrado."
     ]
   ],
   "optare": [
@@ -40925,6 +41219,18 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title5",
       "art-253",
       "Artículo 253. Tarifa."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-54",
+      "Artículo 54. Servicios digitales para los municipios ru"
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title3",
+      "art-12",
+      "Artículo 12. La evaluación."
     ]
   ],
   "opcionales": [
@@ -41123,6 +41429,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-2-2006-de-3-d",
       "Artículo único. Modificación de la Ley Orgánica 2/2006,"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
     ]
   ],
   "optativos": [
@@ -41525,6 +41837,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title6",
       "art-156",
       "Artículo 156. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-3",
+      "Artículo 3. Modificación de la Ley 4/1997, de 20 de may"
     ]
   ],
   "optoacoplador": [
@@ -41991,6 +42309,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title4",
       "art-26",
       "Artículo 26. Mantenimiento, inspección y pruebas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-103",
+      "Artículo 103. Convenios de colaboración."
     ]
   ],
   "opinare": [
@@ -42569,6 +42893,12 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-13",
+      "Artículo 13. Normas para las nuevas construcciones en l"
     ]
   ],
   "optaron": [
@@ -44067,6 +44397,14 @@ window.BOE_SEARCH_SHARDS["op"] = {
       "title7",
       "art-568-12",
       "Artículo 568-12. Ejercicio."
+    ]
+  ],
+  "operatibilidad": [
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-38",
+      "Artículo 38. Administración electrónica."
     ]
   ]
 };

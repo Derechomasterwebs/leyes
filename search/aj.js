@@ -3971,6 +3971,18 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title7",
       "art-568-18",
       "Artículo 568-18. Requisitos."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-67",
+      "Artículo 67. Administración de justicia."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "ajena": [
@@ -10971,6 +10983,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Derecho de las personas a no ser perju"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ],
   "ajustandose": [
@@ -11747,6 +11777,24 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title2",
       "art-138",
       "Artículo 138. Modificación de la Ley 6/2012 (estabilida"
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia jurídica."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-90",
+      "Artículo 90. Valores publicados por la Administración A"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-34",
+      "Artículo 34. Procedimiento de elaboración."
     ]
   ],
   "ajusten": [
@@ -15543,6 +15591,12 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title4",
       "art-234-8",
       "Artículo 234-8. Atribución o distribución del uso de la"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "ajustaren": [
@@ -16175,6 +16229,14 @@ window.BOE_SEARCH_SHARDS["aj"] = {
       "title6",
       "art-54",
       "Artículo 54."
+    ]
+  ],
+  "ajustare": [
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-18",
+      "Artículo 18. Admisión a trámite de la solicitud."
     ]
   ]
 };

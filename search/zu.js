@@ -223,6 +223,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title1",
       "art-4",
       "Artículo 4. Promoción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "zumo": [
@@ -315,6 +321,12 @@ window.BOE_SEARCH_SHARDS["zu"] = {
       "title5",
       "art-10",
       "Artículo 10. Cantidad neta."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "zujar": [

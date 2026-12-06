@@ -4589,6 +4589,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-7",
       "Artículo 7. Régimen de control."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-39",
+      "Artículo 39. Potestad sancionadora."
     ]
   ],
   "ejecucion": [
@@ -9281,6 +9287,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title10",
       "art-243",
       "Artículo 243. Prescripción de las sanciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-150",
+      "Artículo 150. Prescripción."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-151",
+      "Artículo 151. Prescripción de las sanciones."
     ]
   ],
   "ejercitar": [
@@ -11207,6 +11225,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-70",
       "Artículo 70. El director."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "ejecuta": [
@@ -11731,6 +11755,36 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title8",
       "art-73",
       "Artículo 73. Régimen de los controles periódicos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title6",
+      "art-74",
+      "Artículo 74. Agencia para la Competitividad de la Empre"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-22",
+      "Artículo 22. Órganos para gestionar la renta garantizad"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-186",
+      "Artículo 186. Modificación de la Ley 31/2002 en relació"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-68",
+      "Artículo 68. Modificación del artículo 206 del texto re"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-18",
+      "Artículo 18. Fianzas."
     ]
   ],
   "ejecutar": [
@@ -13073,6 +13127,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-6",
       "Artículo 6. Ejecutividad."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title6",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-36",
+      "Artículo 36. Modificación del artículo 92 del texto ref"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-43",
+      "Artículo 43. Modificación del artículo 106 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-45",
+      "Artículo 45. Modificación del artículo 114 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-85",
+      "Artículo 85. Infracciones constitutivas de delito o fal"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-34",
+      "Artículo 34. Resolución."
     ]
   ],
   "ejes": [
@@ -13483,6 +13579,48 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-23",
       "Artículo 23. Concepto, objeto y contenido."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title2",
+      "art-9",
+      "Artículo 9. La planificación estratégica."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de atención integral LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-64",
+      "Artículo 64. Cooperación internacional."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-23",
+      "Artículo 23. Mapas estratégicos de ruido y planes de ac"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
     ]
   ],
   "eje": [
@@ -14013,6 +14151,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-39-bis",
       "Artículo 39 bis. Perímetros de protección prioritaria, "
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-45",
+      "Artículo 45. Régimen jurídico."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza y funciones."
     ]
   ],
   "ejecutiva": [
@@ -17489,6 +17639,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-121-21",
       "Artículo 121-21. Prescripción trienal."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-47",
+      "Artículo 47. Créditos ampliables."
     ]
   ],
   "ejercido": [
@@ -22999,6 +23155,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-50-quater",
       "Artículo 50 quater. Causas de revocación, ejercicio de "
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-45",
+      "Artículo 45."
     ]
   ],
   "ejercerlos": [
@@ -23115,6 +23277,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-126-10",
       "Artículo 126-10. Servicios públicos de consumo."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-17",
+      "Artículo 17. Derecho a la educación y formación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-44",
+      "Artículo 44. Educación y formación en materia de consum"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-100",
+      "Artículo 100. Recursos públicos de consumo."
     ]
   ],
   "ejercerla": [
@@ -23333,6 +23513,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-566-11",
       "Artículo 566-11. Causas de extinción de la servidumbre."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la Ley."
     ]
   ],
   "ejecutarse": [
@@ -29423,6 +29609,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Organización y funciones de los servicios "
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-53",
+      "Artículo 53. Solicitud."
     ]
   ],
   "ejercerse": [
@@ -34159,6 +34351,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-11",
       "Artículo 11. Ejecución de varias medidas."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias de los cabildos insulares."
     ]
   ],
   "ejecutase": [
@@ -35053,6 +35251,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-118-bis",
       "Artículo 118 bis. Infraestructuras comunes a varios pol"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-191",
+      "Artículo 191. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-25",
+      "Artículo 25. Modificación del artículo 68 del texto ref"
     ]
   ],
   "ejecute": [
@@ -38537,6 +38747,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title7",
       "art-569-33",
       "Artículo 569-33. Hipoteca sobre los derechos resultante"
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de tanteo y retracto."
     ]
   ],
   "ejecutables": [
@@ -38629,6 +38845,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-86-bis",
       "Artículo 86 bis. Procedimiento de evaluación ambiental "
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-32",
+      "Artículo 32. Adición de un nuevo artículo, el 86 bis, a"
     ]
   ],
   "ejecutoria": [
@@ -39183,6 +39405,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-6",
       "Artículo 6."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidades."
     ]
   ],
   "ejemplaridad": [
@@ -40727,6 +40955,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-45",
       "Artículo 45. Sanciones."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title3",
+      "art-34",
+      "Artículo 34. Prevención."
     ]
   ],
   "ejercitasen": [
@@ -40851,6 +41085,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-24",
       "Artículo 24. Derecho de tanteo y retracto sobre instala"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-31",
+      "Artículo 31. Participación pública y consultas a admini"
     ]
   ],
   "ejercitase": [
@@ -41297,6 +41537,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title11",
       "art-333-3",
       "Artículo 333-3. Reincidencia y reiteración."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-68",
+      "Artículo 68. Criterios para sancionar."
     ]
   ],
   "ejecutaba": [
@@ -42307,6 +42553,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-2",
       "Artículo 2. Responsabilidad por incumplimiento del dere"
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-76",
+      "Artículo 76. Derechos de tanteo y retracto."
     ]
   ],
   "ejercitados": [
@@ -42843,6 +43101,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title4",
       "art-38",
       "Artículo 38. Infracciones graves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-59",
+      "Artículo 59. Responsables."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "ejecutorio": [
@@ -43003,6 +43279,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-23",
+      "Artículo 23. Fondo Ambiental de Política de Residuos y "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-24",
+      "Artículo 24. Programas de prevención."
     ]
   ],
   "ejercerian": [
@@ -43109,6 +43397,24 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias y recursos para ejercerlas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-111",
+      "Artículo 111. Potestades del personal inspector."
     ]
   ],
   "ejecutor": [
@@ -43195,6 +43501,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title1",
       "art-1",
       "Artículo 1. Naturaleza y régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "ejecutores": [
@@ -43727,6 +44039,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title2",
       "art-8",
       "Artículo 8. Ejercicio de actividades de investigación, "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
     ]
   ],
   "ejercitos": [
@@ -46021,6 +46339,18 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title3",
       "art-40",
       "Artículo 40. Acceso a la propiedad."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title5",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1987-28478",
+      "title5",
+      "art-20",
+      "Artículo 20."
     ]
   ],
   "ejecutarlos": [
@@ -46165,6 +46495,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title5",
       "art-71",
       "Artículo 71. Administración pública ejemplarizante."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "ejecutaren": [
@@ -46187,6 +46523,12 @@ window.BOE_SEARCH_SHARDS["ej"] = {
       "title6",
       "art-31",
       "Artículo 31. Información sobre protección de datos pers"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-43",
+      "Artículo 43. Tipo de gravamen reducido aplicable a la t"
     ]
   ],
   "ejecutivamente": [

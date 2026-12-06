@@ -12119,6 +12119,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-27",
       "Artículo 27. Urbanismo y vivienda."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title6",
+      "art-65",
+      "Artículo 65. Lista de prioridades de actuación en mater"
     ]
   ],
   "url": [
@@ -12579,6 +12585,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title9",
       "art-215",
       "Artículo 215. Infracciones urbanísticas leves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-204",
+      "Artículo 204. Modificación de la Ley 5/2003 (Prevención"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-75",
+      "Artículo 75. Modificación del artículo 215 del texto re"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del derecho de acceso al e"
     ]
   ],
   "urbanas": [
@@ -13959,6 +13995,36 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-86",
       "Artículo 86. Director Gerente."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-166",
+      "Artículo 166. Modificación de la Ley 8/2007 (Instituto "
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-2",
+      "Artículo 11 nonies. Deducción en la cuota íntegra auton"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "urbanizado": [
@@ -14387,6 +14453,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-160",
       "Artículo 160. Patrimonios públicos de suelo y de vivien"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-53",
+      "Artículo 53. Modificación del artículo 160 del texto re"
     ]
   ],
   "urbanizables": [
@@ -14883,6 +14955,12 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title7",
       "art-569-42",
       "Artículo 569-42. Hipoteca en garantía de la obligación "
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-51",
+      "Artículo 51. Modificación del artículo 157 del texto re"
     ]
   ],
   "urbanizador": [
@@ -15179,6 +15257,18 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title4",
       "art-63",
       "Artículo 63. Deberes de los técnicos habilitados."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-15",
+      "Artículo 15. Valores límites de emisión de vehículos de"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "urda": [
@@ -15909,6 +15999,14 @@ window.BOE_SEARCH_SHARDS["ur"] = {
       "title1",
       "art-3",
       "Artículo 3. Prototipo racial por encastes."
+    ]
+  ],
+  "urologica": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ]
 };

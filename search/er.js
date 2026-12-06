@@ -3465,6 +3465,36 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title5",
       "art-42",
       "Artículo 42. Regulación de las infracciones y de la con"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-134",
+      "Artículo 134. Nuevos modelos económicos emergentes."
     ]
   ],
   "eran": [
@@ -3695,6 +3725,24 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title6",
       "art-37",
       "Artículo 37. Sujetos infractores."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "erupciones": [
@@ -4079,6 +4127,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-6",
       "Artículo 6. Marcado de conformidad CE."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "erronea": [
@@ -4297,6 +4351,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-569-31",
       "Artículo 569-31. Hipoteca sobre la vivienda familiar o "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
     ]
   ],
   "eruptivos": [
@@ -4781,6 +4841,18 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title10",
       "art-57",
       "Artículo 57."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-143",
+      "Artículo 143. Modificación de la Ley 19/2010 (Impuesto "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-44",
+      "Artículo 621-45. Ventaja injusta."
     ]
   ],
   "erasmus": [
@@ -5491,6 +5563,42 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title2",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title3",
+      "art-16",
+      "Artículo 16. Consejo para la Recuperación Económica y S"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito objetivo."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "erigidos": [
@@ -6101,6 +6209,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title3",
       "art-10",
       "Artículo 10. Líneas de actuación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-36",
+      "Artículo 36. Universidades, centros docentes de enseñan"
     ]
   ],
   "erte": [
@@ -6397,6 +6511,12 @@ window.BOE_SEARCH_SHARDS["er"] = {
       "title7",
       "art-87",
       "Artículo 87. Organización de los espacios escolares y d"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-24",
+      "Artículo 24. Espacios educativos virtuales y nuevos ent"
     ]
   ],
   "ero": [

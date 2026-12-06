@@ -93,6 +93,24 @@ window.BOE_SEARCH_SHARDS["ox"] = {
       "title2",
       "art-10",
       "Artículo 10. Acción de reducción de la producción de lo"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "oxidacion": [
@@ -158,6 +176,12 @@ window.BOE_SEARCH_SHARDS["ox"] = {
     ],
     [
       "BOE-A-2006-9832",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
       "title1",
       "art-2",
       "Artículo 2. Definiciones."

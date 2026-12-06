@@ -163,6 +163,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
     ]
   ],
   "drogas": [
@@ -2065,6 +2071,12 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title3",
       "art-26",
       "Artículo 26. Relación numérica profesor-alumnado."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "drenajes": [
@@ -2327,6 +2339,18 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "art-7",
       "Artículo 7. Situaciones con necesidad de atención espec"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title2",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-10",
+      "Artículo 10. Actuaciones de la Administración sanitaria"
     ]
   ],
   "drogodependientes": [
@@ -2445,6 +2469,24 @@ window.BOE_SEARCH_SHARDS["dr"] = {
       "title1",
       "articulo-primero-modificacion-del-real-decreto-1449-2000-de-",
       "Artículo primero. Modificación del Real Decreto 1449/20"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-47",
+      "Artículo 47. Consumo de drogas, estupefacientes o susta"
     ]
   ],
   "drv": [

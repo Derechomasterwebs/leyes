@@ -5461,6 +5461,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-426-22",
       "Artículo 426-22. Obligaciones respecto a los bienes fid"
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-8",
+      "Artículo 8. Evaluación y acreditación del derecho del s"
     ]
   ],
   "baja": [
@@ -7737,6 +7743,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-73",
       "Artículo 73. Modificaciones de la Ley 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-69",
+      "Artículo 69. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-bis",
+      "Artículo 74 bis. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-ter",
+      "Artículo 74 ter. Infracciones graves."
     ]
   ],
   "balizadas": [
@@ -15113,6 +15143,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-198",
       "Artículo 198. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
     ]
   ],
   "basica": [
@@ -16797,6 +16833,60 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title2",
+      "art-10",
+      "Artículo 10. La financiación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-80",
+      "Artículo 80. Aplicación del derecho privado a determina"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-26",
+      "Artículo 26. Gestión y financiación de la Red de Servic"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-45",
+      "Artículo 45. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-116",
+      "Artículo 116. La Programación universitaria de Cataluña"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-118",
+      "Artículo 118. Estructura de la financiación universitar"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-79",
+      "Artículo 79. Establecimiento de criterios de calidad."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-21",
+      "Artículo 21. Informe de calificación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
     ]
   ],
   "baremar": [
@@ -20493,6 +20583,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-13",
       "Artículo 13. Ayudas para la aplicación de técnicas de r"
+    ],
+    [
+      "BOE-A-1984-9841",
+      "title1",
+      "art-9",
+      "Art. 9."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-11",
+      "Artículo 625-11. Indemnizaciones de la Administración."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-71",
+      "Artículo 71."
     ]
   ],
   "bay": [
@@ -21791,6 +21899,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-32",
+      "Artículo 32. Estimación objetiva del consumo de agua en"
     ]
   ],
   "bancaria": [
@@ -23615,6 +23747,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "articulo-primero-impuesto-sobre-el-valor-de-la-produccion-de",
       "Artículo primero. Impuesto sobre el Valor de la Producc"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-41",
+      "Artículo 41. Información de los bienes, productos y ser"
     ]
   ],
   "barcelona": [
@@ -24969,6 +25107,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-554-2",
       "Artículo 554-2. Objeto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-100",
+      "Artículo 100. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones del productor inicial u otro "
     ]
   ],
   "basa": [
@@ -25817,6 +25979,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-522-8",
       "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
     ]
   ],
   "bastaran": [
@@ -27329,6 +27503,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-6",
       "Artículo 6. De los criterios de coordinación de los Pla"
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-4",
+      "Artículo 4. Supervisión de la actividad económica."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-116",
+      "Artículo 116. Auditoría operativa."
     ]
   ],
   "bancarias": [
@@ -29085,6 +29271,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title8",
       "art-252-10",
       "Artículo 252-10. Garantía de los viajes combinados."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-220",
+      "Artículo 220. Modificación de la Ley 22/2010 (Código de"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-53",
+      "Artículo 621-54. Pacto de condición resolutoria."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-59",
+      "Artículo 621-60. Régimen general."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title4",
+      "art-90",
+      "Artículo 90. Medios de cobro y pago."
     ]
   ],
   "basaran": [
@@ -29705,6 +29927,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores de la ordenación del li"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title3",
+      "art-10",
+      "Artículo 10. Principio de coherencia."
     ]
   ],
   "bastantes": [
@@ -29947,6 +30181,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-10",
       "Artículo 10. Beneficiarios."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-9",
+      "Artículo 9. Procedimiento."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-6",
+      "Artículo 6. Procedimiento."
     ]
   ],
   "baso": [
@@ -34555,6 +34801,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-173",
       "Artículo 173. Tarifas."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title6",
+      "art-63",
+      "Artículo 63. Cuerpo de Agentes de Inspección Pesquera."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-39",
+      "Artículo 39. Programación anual de enseñanzas y pruebas"
     ]
   ],
   "bachillerato": [
@@ -36639,6 +36903,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-23",
       "Artículo 23. Concepto, objeto y contenido."
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-2",
+      "Artículo 2. Derecho de tanteo y retracto."
     ]
   ],
   "barrio": [
@@ -36743,6 +37013,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-132",
       "Artículo 132. Adopción de la medida de acogimiento en c"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-33",
+      "Artículo 33. Base imponible."
     ]
   ],
   "balear": [
@@ -37849,6 +38125,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-37",
       "Artículo 37. Empresas de turismo activo."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "baile": [
@@ -38261,6 +38543,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title6",
+      "art-117",
+      "Artículo 117. La financiación universitaria."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
     ]
   ],
   "bateas": [
@@ -38529,6 +38823,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
     ]
   ],
   "barracas": [
@@ -38587,6 +38905,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title6",
       "art-81",
       "Artículo 81. Conceptos y definiciones del Impuesto sobr"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "bastando": [
@@ -38913,6 +39237,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-44",
       "Artículo 44. Entrega de notificaciones a personas juríd"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-10",
+      "Artículo 10. Coordinación con las autorizaciones u otro"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-30",
+      "Artículo 30. Trámite de información pública."
     ]
   ],
   "baterias": [
@@ -39395,6 +39731,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-15",
       "Artículo 15. Suficiencia e idoneidad, información públi"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-55",
+      "Artículo 55. Residuos de vehículos al final de su vida "
     ]
   ],
   "bajada": [
@@ -40071,6 +40419,42 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title2",
       "art-42",
       "Artículo 42. Obligaciones de los sistemas de responsabi"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes locales de recogida de residuos dom"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas e instrumentos económicos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
     ]
   ],
   "basilea": [
@@ -40663,6 +41047,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-9",
       "Artículo 9. Localización y ordenación del uso comercial"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-42",
+      "Artículo 42. La Escuela inclusiva."
     ]
   ],
   "basar": [
@@ -40749,6 +41139,24 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-8",
+      "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-11",
+      "Artículo 11. La cooperación técnica."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-15",
+      "Artículo 15. La cooperación bilateral."
     ]
   ],
   "bar": [
@@ -41123,6 +41531,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-118",
+      "Artículo 118. Modificación de la tasa por la prestación"
     ]
   ],
   "ballenera": [
@@ -41581,6 +41995,30 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-3",
       "Artículo 3. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-100",
+      "Artículo 100. Modificación de la tasa por la inscripció"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "baremada": [
@@ -42011,6 +42449,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-2",
       "Artículo 2. Certificados de profesionalidad que se esta"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-38",
+      "Artículo 38. Funciones."
     ]
   ],
   "basuras": [
@@ -42883,6 +43327,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-22",
       "Artículo 22. Tipificación de las infracciones en materi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "baca": [
@@ -44005,6 +44455,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-52",
       "Artículo 52. Liquidación."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-16",
+      "Artículo 16. Asistencia jurídica."
     ]
   ],
   "batiduras": [
@@ -44689,6 +45145,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-12",
       "Artículo 12. Elementos de urbanización."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "balsas": [
@@ -45081,6 +45543,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-14-bis",
       "Artículo 14 bis. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-2",
+      "Artículo 2. Interés comunitario."
     ]
   ],
   "banistas": [
@@ -46421,6 +46895,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "batido": [
@@ -46517,6 +46997,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-11",
       "Artículo 11. Descripción de insignias."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-15",
+      "Artículo 15."
     ]
   ],
   "banderines": [
@@ -46707,6 +47193,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-90",
       "Artículo 90."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
     ]
   ],
   "bailes": [
@@ -46857,6 +47355,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title3",
       "art-26",
       "Artículo 26."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "barbara": [
@@ -47143,6 +47647,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title5",
       "art-89",
       "Artículo 89. Concepto, clases y régimen jurídico de los"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-72",
+      "Artículo 72. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-73",
+      "Artículo 73. Infracciones graves."
     ]
   ],
   "balizaje": [
@@ -48143,6 +48659,18 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
     ]
   ],
   "badolatosa": [
@@ -48403,6 +48931,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-26",
       "Artículo 26. Anulación de distinciones, nombramientos, "
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-50",
+      "Artículo 50. Régimen especial de las actividades y espe"
     ]
   ],
   "banada": [
@@ -48433,6 +48967,12 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title4",
       "art-38",
       "Artículo 38. Materiales curriculares."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de información sobre productos, se"
     ]
   ],
   "baserca": [
@@ -48479,6 +49019,54 @@ window.BOE_SEARCH_SHARDS["ba"] = {
       "title7",
       "art-563",
       "Artículo 563-1. Concepto y régimen jurídico."
+    ]
+  ],
+  "batidos": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ]
+  ],
+  "batidas": [
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
+    ]
+  ],
+  "bario": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ]
+  ],
+  "baratos": [
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ]
+  ],
+  "baldosas": [
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
+    ]
+  ],
+  "ballenas": [
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ]
 };

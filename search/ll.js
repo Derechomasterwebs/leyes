@@ -7949,6 +7949,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-32",
       "Artículo 32. Constitución de listas de empleo ordinaria"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-42",
+      "Artículo 42."
     ]
   ],
   "llevando": [
@@ -8617,6 +8623,42 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-20",
       "Artículo 20. Planes de auditoría."
+    ],
+    [
+      "BOE-A-2017-9800",
+      "title1",
+      "art-2",
+      "Artículo 2. Objeto y funciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-36",
+      "Artículo 36. Relación entre los niveles de atención."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-14",
+      "Artículo 14. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-22",
+      "Artículo 22. Régimen general."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title3",
+      "art-32",
+      "Artículo 32. Facultades de la inspección."
     ]
   ],
   "llevan": [
@@ -10265,6 +10307,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-42",
       "Artículo 42. Listas complementarias derivadas de proces"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-72",
+      "Artículo 72. Prescripción."
     ]
   ],
   "llegue": [
@@ -13405,6 +13453,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-16",
+      "Artículo 16. El encargo de gestión."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-46",
+      "Artículo 46. Modificación de la instalación."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-63",
+      "Artículo 63. Modificación de la instalación."
     ]
   ],
   "llegasen": [
@@ -14767,6 +14839,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-569-11",
       "Artículo 569-11. Sustitución del bien retenido."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llegado": [
@@ -15591,6 +15669,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-12",
       "Artículo 12. Acuerdo de justiprecio."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-27",
+      "Artículo 621-28. Examen del bien vendido."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-7",
+      "Artículo 624-7. Extinción."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-14",
+      "Artículo 14. Acuerdos de la Comisión de Vivienda y Asis"
     ]
   ],
   "llevaron": [
@@ -16387,6 +16483,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-11",
       "Artículo 11. Sesión de avenencia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-17",
+      "Artículo 17. Sensibilización, visibilización y promoció"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-228",
+      "Artículo 228. Modificación de la Ley 10/1997 (Renta mín"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-20",
+      "Artículo 20. Misión."
     ]
   ],
   "llegaren": [
@@ -16709,6 +16823,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-40",
       "Artículo 40. Ruina."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-26",
+      "Artículo 26. Funciones."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-19",
+      "Artículo 19. Patrimonio de la fundación. Titularidad de"
     ]
   ],
   "llengua": [
@@ -17675,6 +17801,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-53",
       "Artículo 53. Medidas de protección de mujeres víctimas "
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-23",
+      "Artículo 23. Órgano de seguimiento de la renta garantiz"
     ]
   ],
   "llamamientos": [
@@ -18663,6 +18795,36 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-67",
+      "Artículo 67. Propiedad intelectual e industrial."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-21",
+      "Artículo 21. Exigibilidad de las obligaciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-102",
+      "Artículo 102. Oficinas Municipales de Información de Co"
     ]
   ],
   "llamados": [
@@ -19199,6 +19361,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-462-3",
       "Artículo 462-3. Derecho de acrecer en los legados."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-72",
+      "Artículo 72. Prescripción."
     ]
   ],
   "llamando": [
@@ -19985,6 +20159,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-565-23",
       "Artículo 565-23. El derecho de fadiga."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-13",
+      "Artículo 13. Patronos."
     ]
   ],
   "llamaran": [
@@ -20339,6 +20525,30 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-17",
+      "Artículo 17. Colaboración, asistencia, administración y"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-41",
+      "Artículo 41. Seguridad ciudadana."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-16",
+      "Artículo 623-16. Mejoras obligatorias."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-16",
+      "Artículo 16. Vigencia, modificación y revisión."
     ]
   ],
   "llevare": [
@@ -20717,6 +20927,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title10",
       "art-53",
       "Artículo 53."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-67",
+      "Artículo 67. Modificación del artículo 205 del texto re"
     ]
   ],
   "llenado": [
@@ -21265,6 +21481,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llull": [
@@ -21273,6 +21495,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-16",
       "Artículo 16. Entidades beneficiarias del mecenazgo."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario de Cataluña."
     ]
   ],
   "llles": [
@@ -21505,6 +21733,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title7",
       "art-42",
       "Artículo 42. Condecoraciones de la Gran Cruz y de la Cr"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
     ]
   ],
   "llenadores": [
@@ -21539,6 +21773,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-24",
       "Artículo 24. Toma de muestras."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llevase": [
@@ -23255,6 +23495,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-1",
       "Artículo 1. Comercialización de los gases licuados del "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llenen": [
@@ -23607,6 +23853,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title3",
       "art-33",
       "Art. 33. Bibliotecas centrales urbanas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-2",
+      "Artículo 2. Sistema universitario de Cataluña."
     ]
   ],
   "llobregat": [
@@ -23771,6 +24035,24 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-17",
       "Artículo 17. Presupuesto."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title1",
+      "art-4",
+      "Artículo 4. Entidades representadas."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title3",
+      "art-13",
+      "Artículo 13. Composición del Pleno."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "llanes": [
@@ -24215,6 +24497,18 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title5",
       "art-78",
       "Artículo 78. Declaración de interés general de determin"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "llenador": [
@@ -24303,6 +24597,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title4",
       "art-44",
       "Artículo 44. Prevención de los incendios forestales."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-94",
+      "Artículo 94. Ámbito y ejercicio del control."
     ]
   ],
   "llevaba": [
@@ -24599,6 +24899,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "llapices": [
@@ -24793,6 +25099,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title2",
       "art-19",
       "Artículo 19. Ejecución subsidiaria."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "llamativos": [
@@ -24859,6 +25171,12 @@ window.BOE_SEARCH_SHARDS["ll"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-78",
+      "Artículo 78. Funciones de los servicios de inspección."
     ]
   ],
   "llegaron": [

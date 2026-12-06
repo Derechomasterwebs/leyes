@@ -11155,6 +11155,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-37",
       "Artículo 37. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-87",
+      "Artículo 87. Infracciones leves."
     ]
   ],
   "negarse": [
@@ -11967,6 +11973,90 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title10",
       "art-59",
       "Artículo 59."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-43",
+      "Artículo 43."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-89",
+      "Artículo 89. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-31",
+      "Artículo 31. Faltas graves."
+    ],
+    [
+      "BOE-A-2015-6016",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 18/2007, de 28 de di"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-85",
+      "Artículo 85. Calificación de infracciones leves."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-86",
+      "Artículo 86. Infracciones graves."
     ]
   ],
   "negra": [
@@ -18351,6 +18441,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-62",
       "Artículo 62. Situaciones jurídicas particulares y respo"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-49",
+      "Artículo 49. Incorporaciones de créditos."
     ]
   ],
   "negociar": [
@@ -22943,6 +23045,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-17",
       "Artículo 17. Especialidades de la tramitación de los co"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-79",
+      "Artículo 79. Obligaciones formales de las entidades de "
     ]
   ],
   "negociaran": [
@@ -23471,6 +23579,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-18",
       "Artículo 18. Locales con licencia."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-80",
+      "Artículo 80. Intervenciones en conjuntos históricos."
     ]
   ],
   "negociadores": [
@@ -23983,6 +24097,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-21",
       "Artículo 21. Planes de acogida de buques necesitados de"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-8",
+      "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-15",
+      "Artículo 15. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "negociara": [
@@ -24107,6 +24239,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-332-11",
       "Artículo 332-11. Responsabilidad."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
     ]
   ],
   "neutral": [
@@ -24265,6 +24403,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "articulo-unico-modificacion-de-la-ley-organica-10-1995-de-23",
       "Artículo único. Modificación de la Ley Orgánica 10/1995"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-5",
+      "Artículo 622-25. Autocontratación y conflictos de inter"
     ]
   ],
   "negocian": [
@@ -24875,6 +25019,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-65",
       "Artículo 65. Acoso sexual y acoso por razón de sexo."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-79",
+      "Artículo 79. Obligaciones formales de las entidades de "
     ]
   ],
   "neta": [
@@ -28761,6 +28911,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-75",
       "Artículo 75. Capacidad."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-123",
+      "Artículo 123. Actuación de las administraciones pública"
     ]
   ],
   "negase": [
@@ -30755,6 +30911,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title8",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad y tipos de prestaciones de la ren"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-97",
+      "Artículo 97. Modificación de la tasa por la gestión téc"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title5",
+      "art-48",
+      "Artículo 48. Atención integral de carácter social y san"
     ]
   ],
   "negar": [
@@ -31003,6 +31177,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-40",
       "Artículo 40. Infracciones graves."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantía del derecho a la igualdad de trat"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-37",
+      "Artículo 621-38. Cumplimiento específico."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-140",
+      "Artículo 140. Infracciones leves."
     ]
   ],
   "negociable": [
@@ -31375,6 +31567,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones del Centro Nacional de Inteligenc"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-8",
+      "Artículo 8. Zona acústica de régimen especial."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-118",
+      "Artículo 118. Medidas administrativas para la correcció"
     ]
   ],
   "nes": [
@@ -31867,6 +32071,30 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title6",
       "art-556-6",
       "Artículo 556-6. Facultades del propietario material."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios rectores."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-60",
+      "Artículo 60. La autonomía de los centros sostenidos con"
     ]
   ],
   "negros": [
@@ -31935,6 +32163,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-10",
+      "Artículo 10. Dotación de servicios en las parcelas apta"
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-7",
+      "Artículo 7. Urbanización de las parcelas objeto de las "
     ]
   ],
   "negando": [
@@ -32213,6 +32453,24 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-55",
       "Artículo 55. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-12",
+      "Artículo 621-13. Tiempo de cumplimiento."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-39",
+      "Artículo 621-40. Reducción del precio y resolución del "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-76",
+      "Artículo 621-77. Resolución del contrato."
     ]
   ],
   "negrita": [
@@ -32253,6 +32511,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-24",
       "Artículo 24. Obligaciones de las personas gestoras de r"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones del productor inicial u otro "
     ]
   ],
   "negociantes": [
@@ -32333,6 +32603,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title7",
       "art-37",
       "Artículo 37. Comunicación, autorización y registro de l"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
     ]
   ],
   "negados": [
@@ -32499,6 +32775,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Determinación de los costes previstos para "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "neutro": [
@@ -32771,6 +33053,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-5",
+      "Artículo 5. Discriminación LGBTI-fóbica."
     ]
   ],
   "neonatal": [
@@ -33527,6 +33815,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-102",
+      "Artículo 102. Creación de la tasa por el acceso a las i"
     ]
   ],
   "necesitase": [
@@ -33753,6 +34047,18 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas en materia de"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-116",
+      "Artículo 116. Actuaciones administrativas en materia de"
     ]
   ],
   "negandoles": [
@@ -34157,6 +34463,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-233-20",
       "Artículo 233-20. Atribución o distribución del uso de l"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones y garantías básicas."
     ]
   ],
   "necesitare": [
@@ -35771,6 +36083,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "nevadas": [
@@ -35817,6 +36135,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title4",
       "art-8",
       "Artículo 8. Umbrales de renta familiar."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "nectares": [
@@ -35935,6 +36259,12 @@ window.BOE_SEARCH_SHARDS["ne"] = {
       "title3",
       "art-80",
       "Artículo 80. Servicio en polígonos industriales o urban"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-quater",
+      "Artículo 9 quater. Censo de núcleos de población difere"
     ]
   ],
   "necesitaria": [

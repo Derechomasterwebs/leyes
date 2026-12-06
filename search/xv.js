@@ -259,6 +259,18 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-79",
       "Artículo 79. Adición de un capítulo V al título XVII de"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-120",
+      "Artículo 120. Modificación de la tasa por la licencia d"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "xvi": [
@@ -507,6 +519,12 @@ window.BOE_SEARCH_SHARDS["xv"] = {
       "title1",
       "art-74",
       "Artículo 74. Modificación del título XVI del texto refu"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-101",
+      "Artículo 101. Creación de la tasa por la tramitación de"
     ]
   ],
   "xviii": [

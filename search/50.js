@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["50"] = {
       "art-4",
       "Artículo 4. Clasificación de las tensiones. Frecuencia "
     ]
+  ],
+  "500m2": [
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ]
   ]
 };

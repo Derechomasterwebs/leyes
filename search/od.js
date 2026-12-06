@@ -277,6 +277,12 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title8",
       "art-48",
       "Artículo 48. Composición y cuota de votos."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-41",
+      "Artículo 41. Naturaleza y funciones."
     ]
   ],
   "odio": [
@@ -591,6 +597,24 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-78",
+      "Artículo 78. Acusación popular."
     ]
   ],
   "odontologo": [
@@ -961,6 +985,18 @@ window.BOE_SEARCH_SHARDS["od"] = {
       "title8",
       "art-50",
       "Artículo 50. Competencias."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title5",
+      "art-66",
+      "Artículo 66. Autorizaciones administrativas."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title7",
+      "art-80",
+      "Artículo 80. Disposiciones generales."
     ]
   ],
   "ods": [

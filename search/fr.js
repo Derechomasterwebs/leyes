@@ -307,6 +307,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Exención de la tasa de la pesca fresca."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
     ]
   ],
   "frecuencias": [
@@ -2749,6 +2755,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-15",
+      "Artículo 15. Valores límites de emisión de vehículos de"
     ]
   ],
   "fresco": [
@@ -6627,6 +6645,102 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-6",
       "Artículo 6. Administración del fondo de gestión de resi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 8/2008 en relación c"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-33",
+      "Artículo 33. Base imponible."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes locales de recogida de residuos dom"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-41",
+      "Artículo 41. Preparación para la reutilización, recicla"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-44",
+      "Artículo 44. Dotación de contenedores en la Comunitat V"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-46",
+      "Artículo 46. Objetivos de preparación para la reutiliza"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-49",
+      "Artículo 49. Sistema de control y trazabilidad de los r"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-51",
+      "Artículo 51. Biorresiduos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "fraccionada": [
@@ -6827,6 +6941,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-565-8",
       "Artículo 565-8. La pensión."
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-15",
+      "Artículo 15. Expropiación forzosa de viviendas."
     ]
   ],
   "fraccionaria": [
@@ -9981,6 +10101,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-123",
       "Artículo 123. Aplazamientos y fraccionamiento."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-14",
+      "Artículo 14. Aplazamiento o fraccionamiento de las cant"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-19",
+      "Artículo 19. Derechos de naturaleza privada de la Hacie"
     ]
   ],
   "frecuentes": [
@@ -10289,6 +10421,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-214",
       "Artículo 214. Señalización."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-13",
+      "Artículo 13. Transparencia en la contratación pública."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-135",
+      "Artículo 135. Actuaciones de promoción."
     ]
   ],
   "francesa": [
@@ -11583,6 +11727,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-115",
       "Artículo 115. Programa REDAREX Plus."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-79",
+      "Artículo 79. Establecimientos comerciales detallistas."
     ]
   ],
   "fronteriza": [
@@ -13277,6 +13433,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-3",
       "Artículo 3. Depósito de fianzas de contratos de alquile"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-68",
+      "Artículo 68. Emisiones de deuda de Navarra."
     ]
   ],
   "frutas": [
@@ -14391,6 +14559,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-292",
       "Artículo 292. Hecho imponible."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-60",
+      "Artículo 60. Almacenamiento de estupefacientes y termol"
     ]
   ],
   "franco": [
@@ -14809,6 +14983,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-10",
       "Artículo 10. Contenido."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "fronteras": [
@@ -16407,6 +16587,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-5",
       "Artículo 5. Establecimientos con régimen especial de ho"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "fraudulenta": [
@@ -16859,6 +17045,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-24",
       "Artículo 24. Modificación del artículo 77.4 del texto r"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "fraccionados": [
@@ -18957,6 +19161,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-17",
       "Artículo 17. Ejercicio de los derechos propios por los "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-114",
+      "Artículo 114. Diligencias."
     ]
   ],
   "fraccionamiento": [
@@ -20503,6 +20713,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-32",
       "Artículo 32. La familia en el ámbito de la escuela."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title7",
+      "art-67",
+      "Artículo 67. Finalidad y características de la evaluaci"
     ]
   ],
   "framework": [
@@ -20737,6 +20953,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-1",
       "Artículo 1. Normas de referencia y definiciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-61",
+      "Artículo 61. Registros y controles."
     ]
   ],
   "frigorificas": [
@@ -21335,6 +21557,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-15",
       "Artículo 15. Pesca y acuicultura."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title3",
+      "art-21",
+      "Artículo 21. Mecanismo Rural de Garantía."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "frutales": [
@@ -21613,6 +21847,18 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-70",
       "Artículo 70. Juegos de suerte, envite o azar y máquinas"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ],
   "fruto": [
@@ -21927,6 +22173,24 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-42",
+      "Artículo 42. Procedimiento de reclamación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-61",
+      "Artículo 61. Concursos y sorteos."
     ]
   ],
   "fracturacion": [
@@ -21993,6 +22257,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-77",
       "Artículo 77. Normas generales sobre bases técnicas."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-65",
+      "Artículo 65. Aplicación de ingresos y gastos."
     ]
   ],
   "fraccionario": [
@@ -22013,6 +22283,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-39",
       "Artículo 39. Prima por vaca nodriza."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-65",
+      "Artículo 65. Aplicación de ingresos y gastos."
     ]
   ],
   "fragmentarse": [
@@ -23257,6 +23533,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-411-9",
       "Artículo 411-9. Herencia yacente."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-15",
+      "Artículo 621-16. Entrega frustrada."
     ]
   ],
   "fracasado": [
@@ -23363,6 +23645,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-25",
       "Artículo 25. Análisis técnico del expediente."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
     ]
   ],
   "franquicias": [
@@ -23485,6 +23773,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title2",
       "art-15",
       "Artículo 15. Despacho de equipajes personales."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-4",
+      "Artículo 4. Naturaleza."
     ]
   ],
   "fruncirse": [
@@ -23967,6 +24261,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-29",
       "Artículo 29. Procedimiento electoral."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-9",
+      "Artículo 9. Deber de información a las personas consumi"
     ]
   ],
   "freila": [
@@ -24061,6 +24361,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-45",
+      "Artículo 45. La compensación de la desigualdad."
     ]
   ],
   "fraccionandose": [
@@ -24321,6 +24627,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title1",
       "art-12",
       "Artículo 12. Impuesto General Indirecto Canario y Arbit"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "freir": [
@@ -24639,6 +24951,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-28",
       "Artículo 28. Investigación científica y divulgación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-69",
+      "Artículo 69. Visibilización de las lesbianas."
     ]
   ],
   "franquistas": [
@@ -24759,6 +25077,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title5",
       "art-106",
       "Artículo 106. Declaración."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title4",
+      "art-40",
+      "Artículo 40. Modificación de la Ley 6/1997, de 4 de jul"
     ]
   ],
   "fragmentarios": [
@@ -25451,6 +25775,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title4",
       "art-3",
       "Artículo 3. Manipulaciones permitidas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
     ]
   ],
   "frri": [
@@ -26635,6 +26965,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title3",
       "art-47",
       "Artículo 47. Seguridad de las instalaciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
     ]
   ],
   "fragmentables": [
@@ -27053,6 +27389,12 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title6",
       "art-32",
       "Artículo 32. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-15",
+      "Artículo 621-16. Entrega frustrada."
     ]
   ],
   "fructifero": [
@@ -27061,6 +27403,20 @@ window.BOE_SEARCH_SHARDS["fr"] = {
       "title7",
       "art-569-23",
       "Artículo 569-23. Concepto de derecho de anticresis."
+    ]
+  ],
+  "frustrarse": [
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-82-bis",
+      "Artículo 82 bis. Informes de inspección."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-109",
+      "Artículo 109. El personal inspector."
     ]
   ]
 };

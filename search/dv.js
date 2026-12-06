@@ -126,5 +126,13 @@ window.BOE_SEARCH_SHARDS["dv"] = {
       "art-18",
       "Artículo 18. Documento comercial y certificado sanitari"
     ]
+  ],
+  "dvr": [
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
+    ]
   ]
 };

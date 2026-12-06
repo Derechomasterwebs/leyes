@@ -103,6 +103,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "articulo-quinto-modificacion-del-texto-refundido-de-la-ley-d",
       "Artículo quinto. Modificación del texto refundido de la"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-16",
+      "Artículo 16. Obras, instalaciones y demás actividades e"
     ]
   ],
   "dara": [
@@ -11153,6 +11159,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-138",
       "Artículo 138. Base imponible."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-110",
+      "Artículo 110. Funciones de los museos."
     ]
   ],
   "dada": [
@@ -12405,6 +12417,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-33",
       "Artículo 33. Medida de cierre de establecimientos en si"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-57-bis",
+      "Artículo 57 bis. Propuesta de dictamen ambiental."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-26",
+      "Artículo 26. Códigos de buenas prácticas."
     ]
   ],
   "danoso": [
@@ -13171,6 +13195,30 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-65",
       "Artículo 65. Regulación de las enseñanzas artísticas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "darsele": [
@@ -14655,6 +14703,24 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-2",
       "Artículo 2."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title6",
+      "art-67",
+      "Artículo 67. Garantías para la efectividad del gobierno"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-45",
+      "Artículo 45. Selección del profesorado contratado."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-58",
+      "Artículo 58. Gestión y recaudación de tasas por máquina"
     ]
   ],
   "dacion": [
@@ -14957,6 +15023,36 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title7",
       "art-568-23",
       "Artículo 568-23. Requisitos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-27",
+      "Artículo 623-27. Preferencia adquisitiva del arrendatar"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-16",
+      "Artículo 16. Obligación de realojamiento en determinado"
+    ],
+    [
+      "BOE-A-2017-522",
+      "title3",
+      "art-17",
+      "Artículo 17. Expropiación del uso."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title9",
+      "art-129",
+      "Artículo 129. Pago con bienes culturales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-33",
+      "Artículo 33. Cláusulas abusivas y prácticas comerciales"
     ]
   ],
   "danosa": [
@@ -15221,6 +15317,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-97",
       "Artículo 97. Medidas provisionales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-67",
+      "Artículo 67. Medidas provisionales."
     ]
   ],
   "danar": [
@@ -15457,6 +15559,42 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title4",
       "art-64",
       "Artículo 64. Otorgamiento de la licencia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-20",
+      "Artículo 623-20. Resolución del contrato."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-8",
+      "Artículo 8. Deber de preservación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios de la política de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-38",
+      "Artículo 38. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
     ]
   ],
   "danando": [
@@ -16685,6 +16823,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title6",
       "art-553-41",
       "Artículo 553-40. Prohibiciones y restricciones de uso d"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-3",
+      "Artículo 3. Ámbito de aplicación."
     ]
   ],
   "danada": [
@@ -16881,6 +17025,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title3",
       "art-34",
       "Artículo 34. Restauración de infraestructuras, servicio"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-19",
+      "Artículo 19. Pérdida de la condición de perro de asiste"
     ]
   ],
   "damasquinados": [
@@ -17633,6 +17783,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title2",
       "art-17",
       "Artículo 17. Identificador único del establecimiento."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-13",
+      "Artículo 623-13. Duración."
     ]
   ],
   "davis": [
@@ -17835,6 +17991,18 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
     ]
   ],
   "daimiel": [
@@ -17993,6 +18161,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-350",
       "Artículo 350. Infracciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "damnificado": [
@@ -18159,6 +18333,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title8",
       "art-252-6",
       "Artículo 252-6. Servicios de marca."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-88",
+      "Artículo 88. Servicios de marca."
     ]
   ],
   "dadiva": [
@@ -19099,6 +19279,12 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "datacion": [
@@ -19193,6 +19379,38 @@ window.BOE_SEARCH_SHARDS["da"] = {
       "title10",
       "art-55",
       "Artículo 55."
+    ]
+  ],
+  "danarlo": [
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-36",
+      "Artículo 36. Acceso a la información."
+    ]
+  ],
+  "danzas": [
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ]
+  ],
+  "darlas": [
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-58",
+      "Artículo 58. Gestión y recaudación de tasas por máquina"
+    ]
+  ],
+  "damnificada": [
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-74",
+      "Artículo 74. Obligación de reponer y responsabilidad pa"
     ]
   ]
 };

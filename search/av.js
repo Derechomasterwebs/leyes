@@ -4895,6 +4895,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-130",
       "Artículo 130."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-76",
+      "Artículo 76. Acuerdo de concesión de avales."
     ]
   ],
   "avanza": [
@@ -5223,6 +5229,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias del Consejero de Hacienda y Pl"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-75",
+      "Artículo 75. Habilitación legal."
     ]
   ],
   "avalar": [
@@ -7669,6 +7681,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title8",
       "art-187-bis",
       "Artículo 187 bis. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-135",
+      "Artículo 135. Actuaciones de promoción."
     ]
   ],
   "aviones": [
@@ -9615,6 +9633,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title6",
       "art-552-8",
       "Artículo 552-8. Participación en los gastos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-24",
+      "Artículo 24. Digitalización cultural."
     ]
   ],
   "avanzar": [
@@ -9971,6 +10001,54 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title4",
       "art-24",
       "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-7",
+      "Artículo 7. Perspectiva de género en el sistema de inve"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-32",
+      "Artículo 32. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-37",
+      "Artículo 37. Promoción de la investigación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "averiguacion": [
@@ -10603,6 +10681,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-88",
+      "Artículo 88. Actuaciones previas."
     ]
   ],
   "avenidas": [
@@ -11831,6 +11915,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-55-bis",
       "Artículo 55 bis."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-2",
+      "Artículo 2. Objetivos generales."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-23",
+      "Artículo 23. Misión en el ámbito de la investigación, e"
     ]
   ],
   "avanzados": [
@@ -12187,6 +12289,66 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-101",
       "Artículo 101."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-27",
+      "Artículo 27. Adscripción de personal investigador."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-54",
+      "Artículo 54. Personal investigador con funciones de dir"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-62",
+      "Artículo 62. Naturaleza y objetivos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-63",
+      "Artículo 63. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-81",
+      "Artículo 81. Objetivo y desarrollo."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title3",
+      "art-33",
+      "Artículo 33. Movilidad."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ],
   "avisar": [
@@ -12315,6 +12477,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title9",
       "art-76",
       "Artículo 76. Facultades del personal inspector."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-31",
+      "Artículo 623-31. Obligaciones del aparcero."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-12",
+      "Artículo 625-12. Extinción."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "avenencia": [
@@ -13089,6 +13275,24 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title12",
       "art-341-2",
       "Artículo 341-2. Diligencias previas."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title2",
+      "art-6",
+      "Artículo 6. Funciones de investigación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-19",
+      "Artículo 19. Responsabilidades por la distribución, ven"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-143",
+      "Artículo 143. Infracciones graves o muy graves por conc"
     ]
   ],
   "avalistas": [
@@ -14107,6 +14311,60 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title10",
       "art-55",
       "Artículo 55."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-7",
+      "Artículo 7. Del régimen de intervención administrativa "
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title3",
+      "art-37",
+      "Artículo 37. Información."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-43",
+      "Artículo 43. Publicidad exterior."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-5",
+      "Artículo 5. Requisitos de los productos, bienes y servi"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-8",
+      "Artículo 8. Actuaciones administrativas."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-10",
+      "Artículo 10. Obligaciones de las empresas en materia de"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-14",
+      "Artículo 14. Producto seguro."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-18",
+      "Artículo 18. Responsabilidades de las empresas producto"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-119",
+      "Artículo 119. Tipos de medidas de corrección del mercad"
     ]
   ],
   "avisado": [
@@ -15047,6 +15305,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title3",
       "art-20",
       "Artículo 20. Vehículos."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-33",
+      "Artículo 33. Estimación del consumo en los casos de sum"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligación de instalar y mantener aparatos"
     ]
   ],
   "avanzaran": [
@@ -16445,6 +16715,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-2-bis",
       "Artículo 2 bis. Excepciones a la prohibición de tala."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title6",
+      "art-127",
+      "Artículo 127. Contenido de las Cuentas anuales de la Ad"
     ]
   ],
   "avise": [
@@ -16495,6 +16771,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Características técnicas de los vehículos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-13",
+      "Artículo 623-13. Duración."
     ]
   ],
   "avanzando": [
@@ -16515,6 +16797,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title7",
       "art-569-35",
       "Artículo 569-35. Hipoteca sobre los derechos de adquisi"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-9",
+      "Artículo 9. Habilidades y competencias."
     ]
   ],
   "avituallarse": [
@@ -18531,6 +18825,18 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-11",
+      "Artículo 11. Garantía del derecho a la igualdad de trat"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
     ]
   ],
   "avestruces": [
@@ -18545,6 +18851,12 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "avancarga": [
@@ -18773,6 +19085,30 @@ window.BOE_SEARCH_SHARDS["av"] = {
       "title2",
       "art-5",
       "Artículo 5. Derecho a la reparación."
+    ]
+  ],
+  "aversivas": [
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ]
+  ],
+  "avalador": [
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "avocara": [
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-116",
+      "Artículo 116. Órganos competentes."
     ]
   ]
 };

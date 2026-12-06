@@ -2087,6 +2087,30 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-555-3",
       "Artículo 555-3. Características."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-15",
+      "Artículo 621-16. Entrega frustrada."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Derecho de acceso a los establecimient"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-61",
+      "Artículo 61. Operaciones de endeudamiento."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title3",
+      "art-78",
+      "Artículo 78. Limitación de riesgos."
     ]
   ],
   "uso": [
@@ -5221,6 +5245,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title6",
       "art-83-bis",
       "Artículo 83 bis. Determinación del precio de venta máxi"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "usados": [
@@ -9981,6 +10011,24 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title2",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de colaboración interadministrativ"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-52",
+      "Artículo 52. Apoyo y asistencia a los municipios rurale"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
     ]
   ],
   "usufructuario": [
@@ -10869,6 +10917,12 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-104",
+      "Artículo 104. Modificación de la tasa por la prestación"
     ]
   ],
   "usado": [
@@ -11255,6 +11309,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title1",
       "art-13",
       "Artículo 13. Modificación del artículo 67 del texto ref"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-42",
+      "Artículo 42. Recogida separada de residuos para su valo"
     ]
   ],
   "usual": [
@@ -11509,6 +11575,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-18",
       "Artículo 561-18. Usufructo de bienes asegurados."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-16",
+      "Artículo 621-17. Transmisión de riesgos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-42",
+      "Artículo 42. Derecho de información sobre productos, se"
     ]
   ],
   "usura": [
@@ -12727,6 +12805,18 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-567-3",
       "Artículo 567-3. Legitimación."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-5",
+      "Artículo 623-5. Partes contractuales."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-9-bis",
+      "Artículo 9 bis. Deducción autonómica para arrendadores "
     ]
   ],
   "usufructuarias": [
@@ -13661,6 +13751,14 @@ window.BOE_SEARCH_SHARDS["us"] = {
       "title7",
       "art-561-36",
       "Artículo 561-36. Derechos de los usufructuarios."
+    ]
+  ],
+  "usos1": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ]
 };

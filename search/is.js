@@ -5110,5 +5110,21 @@ window.BOE_SEARCH_SHARDS["is"] = {
       "art-28",
       "Artículo 28. Planificación estratégica para la igualdad"
     ]
+  ],
+  "isofona": [
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-6",
+      "Artículo 6. Zonas de ruido."
+    ]
+  ],
+  "iscc": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ]
   ]
 };

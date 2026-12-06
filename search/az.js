@@ -357,6 +357,18 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-8",
       "Artículo 8. Indicación cuantitativa de ciertos ingredie"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-76",
+      "Artículo 76. Tipo de gravamen."
     ]
   ],
   "azar": [
@@ -1049,6 +1061,72 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title5",
       "art-542-21",
       "Artículo 542-21. Hallazgo de objetos de valor extraordi"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-154",
+      "Artículo 154. Modificación de la Ley 21/2001 en relació"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-55",
+      "Artículo 55. Tipos tributarios y cuotas fijas."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-56",
+      "Artículo 56. Devengo."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-57",
+      "Artículo 57. Gestión censal de la tasa."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-59",
+      "Artículo 59. Lugar, forma y plazo del ingreso."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-44",
+      "Artículo 44. Actividades en las que se permita el acces"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-85",
+      "Artículo 85. Dominio público."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-94",
+      "Artículo 94. Hallazgos casuales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-61",
+      "Artículo 61. Concursos y sorteos."
     ]
   ],
   "azucares": [
@@ -2453,6 +2531,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-2",
       "Artículo 2. Definiciones y denominación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
     ]
   ],
   "azud": [
@@ -2657,6 +2741,12 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title11",
       "art-46",
       "Artículo 46. Ámbitos distintos de la producción primari"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "azucareros": [
@@ -2869,6 +2959,54 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title6",
       "art-39",
       "Artículo 39. Creación de impuestos ambientales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-69",
+      "Artículo 69. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-70",
+      "Artículo 70. Objeto del impuesto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-71",
+      "Artículo 71. Compatibilidad con otros tributos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-74",
+      "Artículo 74. Sustituto del contribuyente."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-80",
+      "Artículo 80. Infracciones y sanciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-81",
+      "Artículo 81. Recursos y reclamaciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-82",
+      "Artículo 82. Datos estadísticos."
     ]
   ],
   "azucarar": [
@@ -2945,6 +3083,24 @@ window.BOE_SEARCH_SHARDS["az"] = {
       "title3",
       "art-3",
       "Art. 3. Clases de horchata de chufa."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-73",
+      "Artículo 73. Contribuyente."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-75",
+      "Artículo 75. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-77",
+      "Artículo 77. Devengo."
     ]
   ],
   "azucareras": [

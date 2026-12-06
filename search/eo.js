@@ -373,6 +373,12 @@ window.BOE_SEARCH_SHARDS["eo"] = {
       "title4",
       "art-23",
       "Artículo 23. Modificaciones de parques eólicos y planta"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-194",
+      "Artículo 194. Modificación de la Ley 12/2006 (Medioambi"
     ]
   ],
   "eolicas": [

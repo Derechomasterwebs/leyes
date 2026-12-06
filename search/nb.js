@@ -16,5 +16,13 @@ window.BOE_SEARCH_SHARDS["nb"] = {
       "art-84",
       "Artículo 84. Autoridades competentes."
     ]
+  ],
+  "nbe": [
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-13",
+      "Artículo 13. Normas para las nuevas construcciones en l"
+    ]
   ]
 };

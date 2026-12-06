@@ -4188,5 +4188,13 @@ window.BOE_SEARCH_SHARDS["jo"] = {
       "art-111",
       "Artículo 111. Declaración de interés general de determi"
     ]
+  ],
+  "jonquera": [
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
+    ]
   ]
 };

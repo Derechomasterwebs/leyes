@@ -5739,6 +5739,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-26",
       "Artículo 26. Valorización de los residuos en el origen "
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-34",
+      "Artículo 34. La Bolsa de vivienda rural."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-11",
+      "Artículo 11. Dotación de la fundación."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-22",
+      "Artículo 22. Enajenación y gravamen de los bienes de la"
     ]
   ],
   "bolsas": [
@@ -8415,6 +8439,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-53",
       "Artículo 53. Función."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-86",
+      "Artículo 86. Pobreza energética y vulnerabilidad económ"
     ]
   ],
   "botanicos": [
@@ -8489,6 +8519,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title2",
       "art-26",
       "Artículo 26. Clases."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-23",
+      "Artículo 23. Clasificación de los bienes de interés cul"
     ]
   ],
   "botella": [
@@ -9691,6 +9727,30 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-79",
       "Artículo 79. Tarifas."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-72",
+      "Artículo 72. Hecho imponible."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-35",
+      "Artículo 35. Film no envase y embalajes no reutilizable"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
     ]
   ],
   "borja": [
@@ -9907,6 +9967,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title8",
       "art-53",
       "Artículo 53. Competencias."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-29",
+      "Artículo 29. Inadmisión de solicitudes."
     ]
   ],
   "borrara": [
@@ -10451,6 +10517,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-25",
       "Artículo 25. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title3",
+      "art-19",
+      "Artículo 19. Plan de Acción Anual."
     ]
   ],
   "bonificara": [
@@ -11215,6 +11287,42 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-1",
+      "Artículo 1. Ámbito."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-38",
+      "Artículo 38. Disposición General."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-39",
+      "Artículo 39. Provisión de botiquines."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-42",
+      "Artículo 42. Horario."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-74",
+      "Artículo 74. Establecimientos de dispensación, venta y "
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title7",
+      "art-80",
+      "Artículo 80. Disposiciones generales."
     ]
   ],
   "bocas": [
@@ -11399,6 +11507,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-136",
+      "Artículo 136. Modificación de la tasa por ocupación pri"
     ]
   ],
   "bombones": [
@@ -12121,6 +12235,276 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-29",
       "Artículo 29. Valor probatorio de las actas de inspecció"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-1",
+      "Artículo 1."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-5",
+      "Artículo 5."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-7",
+      "Artículo 7."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-9",
+      "Artículo 9."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-11",
+      "Artículo 11."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-12",
+      "Artículo 12."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-14",
+      "Artículo 14."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-16",
+      "Artículo 16."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17-bis",
+      "Artículo 17 bis. Escala de apoyo."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-20",
+      "Artículo 20."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-20-bis",
+      "Artículo 20 bis."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-21",
+      "Artículo 21."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-22",
+      "Artículo 22."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-23",
+      "Artículo 23."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-26",
+      "Artículo 26."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-27",
+      "Artículo 27."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-28",
+      "Artículo 28."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-29",
+      "Artículo 29."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-30",
+      "Artículo 30."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-31",
+      "Artículo 31."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-32",
+      "Artículo 32."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-33",
+      "Artículo 33."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-34",
+      "Artículo 34."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-35",
+      "Artículo 35."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-37",
+      "Artículo 37."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-38",
+      "Artículo 38."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-39",
+      "Artículo 39."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-41",
+      "Artículo 41."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title3",
+      "art-49",
+      "Artículo 49."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-51",
+      "Artículo 51."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title5",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title6",
+      "art-58",
+      "Artículo 58. Plan de carrera profesional del Cuerpo de "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-128",
+      "Artículo 128. Modificación de la tasa por la habilitaci"
     ]
   ],
   "borde": [
@@ -12561,6 +12945,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title3",
       "art-13",
       "Artículo 13. Delimitación."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-6",
+      "Artículo 6. Condiciones de las zonas de recuperación de"
     ]
   ],
   "bombas": [
@@ -14415,6 +14811,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title7",
       "art-58",
       "Artículo 58. Responsabilidad de las infracciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-209",
+      "Artículo 209. Modificación de la 18/2001 (Orientación a"
     ]
   ],
   "bolsos": [
@@ -14685,6 +15087,12 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-75",
       "Artículo 75. Formación y fomento de la transferencia te"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-7",
+      "Artículo 7. Régimen de usos en las zonas de recuperació"
     ]
   ],
   "boyas": [
@@ -15405,6 +15813,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-631",
       "Artículo 631-1. Base liquidable."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-105-bis",
+      "Artículo 105 bis. Reconocimiento de responsabilidad y p"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-32",
+      "Artículo 32. Reducciones en la base imponible."
     ]
   ],
   "bolonia": [
@@ -16239,6 +16659,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
     ]
   ],
   "bocadillos": [
@@ -17255,6 +17687,54 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title5",
       "art-362",
       "Artículo 362. Tarifa."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-20",
+      "Artículo 20. Titularidad."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización de nuevas of"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-27",
+      "Artículo 27. Farmacéutico regente."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-38",
+      "Artículo 38. Disposición General."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-40",
+      "Artículo 40. Solicitudes."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-41",
+      "Artículo 41. Requisitos de los establecimientos."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-42",
+      "Artículo 42. Horario."
     ]
   ],
   "borrado": [
@@ -18467,6 +18947,54 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title1",
       "art-91",
       "Artículo 91. Modificación del capítulo III del título X"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title1",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-15",
+      "Artículo 15."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18",
+      "Artículo 18."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title5",
+      "art-53",
+      "Artículo 53."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title6",
+      "art-57",
+      "Artículo 57."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-128",
+      "Artículo 128. Modificación de la tasa por la habilitaci"
     ]
   ],
   "bompus": [
@@ -19177,6 +19705,18 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title9",
       "art-214",
       "Artículo 214. Infracciones urbanísticas graves."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-73",
+      "Artículo 73. Modificación del artículo 213 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
     ]
   ],
   "bocana": [
@@ -19199,6 +19739,36 @@ window.BOE_SEARCH_SHARDS["bo"] = {
       "title4",
       "art-84",
       "Artículo 84. Actuaciones de trasvase de arena y de cons"
+    ]
+  ],
+  "bombera": [
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-18-bis",
+      "Artículo 18 bis."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-19",
+      "Artículo 19."
+    ]
+  ],
+  "bomberas": [
+    [
+      "BOE-A-1994-12665",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ]
+  ],
+  "botica": [
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-35",
+      "Artículo 35. Requisitos de los locales."
     ]
   ]
 };

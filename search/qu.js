@@ -6501,6 +6501,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-89",
       "Artículo 89. Faltas leves."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title1",
+      "art-14",
+      "Artículo 14. Aplazamiento o fraccionamiento de las cant"
     ]
   ],
   "quedara": [
@@ -8689,6 +8695,36 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-23",
       "Artículo 23."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-73",
+      "Artículo 73. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-39",
+      "Artículo 621-40. Reducción del precio y resolución del "
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title3",
+      "art-623-31",
+      "Artículo 623-31. Obligaciones del aparcero."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-12",
+      "Artículo 625-12. Extinción."
     ]
   ],
   "quality": [
@@ -8891,6 +8927,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-23-bis",
       "Artículo 23 bis. Prestación única para atender necesida"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
     ]
   ],
   "quinientos": [
@@ -9241,6 +9283,18 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-12-bis",
       "Artículo 12 bis. Recargos por depósitos de fianzas fuer"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "quorum": [
@@ -14175,6 +14229,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-5",
       "Artículo 5. El Consejo General."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-40",
+      "Artículo 40. Composición y designación."
     ]
   ],
   "queja": [
@@ -17391,6 +17451,42 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-14",
       "Artículo 14."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-34",
+      "Artículo 34. La Bolsa de vivienda rural."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-35",
+      "Artículo 35. Vivienda asequible y protegida para el equ"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-5",
+      "Artículo 625-5. Contenido mínimo."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title5",
+      "art-31",
+      "Artículo 31. Registro de Organizaciones no Gubernamenta"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-50",
+      "Artículo 50. Clasificación."
     ]
   ],
   "quebrantos": [
@@ -17495,6 +17591,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-6",
       "Artículo 6. Competencias del Consejero de Hacienda y Pl"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title5",
+      "art-101",
+      "Artículo 101. Reparos."
     ]
   ],
   "quebrados": [
@@ -17793,6 +17895,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-24",
       "Artículo 24. Eficiencia en el nombramiento como persona"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-46",
+      "Artículo 46."
     ]
   ],
   "quedado": [
@@ -19303,6 +19411,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-34",
       "Artículo 34. Clasificación de los residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "quimicos": [
@@ -20469,6 +20583,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-6",
+      "Artículo 6. Sanciones administrativas."
     ]
   ],
   "quepa": [
@@ -21329,6 +21449,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Artículo 9. Tramitación de urgencia."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title9",
+      "art-96",
+      "Artículo 96."
     ]
   ],
   "quaterdecies": [
@@ -22245,6 +22371,30 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión de la prestación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-234",
+      "Artículo 234. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-22",
+      "Artículo 622-42. Resarcimiento e indemnización por la g"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-14",
+      "Artículo 14. Ámbito objetivo de las licencias de instal"
     ]
   ],
   "quisiera": [
@@ -23361,6 +23511,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-68",
+      "Artículo 68. Criterios para sancionar."
     ]
   ],
   "quebrantado": [
@@ -23799,6 +23955,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-11",
       "Artículo 11. Administración del Fondo para Operaciones "
+    ],
+    [
+      "BOE-A-2017-522",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
     ]
   ],
   "quimica": [
@@ -26385,6 +26547,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title3",
       "art-39",
       "Artículo 39. Sanciones administrativas y criterios para"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-42",
+      "Artículo 42. Sanciones."
     ]
   ],
   "quincena": [
@@ -26567,6 +26735,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title9",
       "art-216",
       "Artículo 216. Modificación de la Ley 7/2011."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-77",
+      "Artículo 77. Suministro de información por las entidade"
     ]
   ],
   "quirurgicos": [
@@ -26809,6 +26983,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al libre desarrollo de la personal"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-42",
+      "Artículo 42. Modelo de atención a la salud de las perso"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-44",
+      "Artículo 44. Atención sanitaria a las personas trans me"
     ]
   ],
   "quirurgicas": [
@@ -26997,6 +27189,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-99",
       "Artículo 99. Prevalencia del derecho a la salud."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-2",
+      "Artículo 11 nonies. Deducción en la cuota íntegra auton"
     ]
   ],
   "queriendo": [
@@ -27595,6 +27793,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-20",
       "Artículo 20. Prohibición de derribo."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-38",
+      "Artículo 38."
     ]
   ],
   "quita": [
@@ -27759,6 +27963,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title2",
       "art-24",
       "Artículo 24. Causas de extinción de los contratos."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-26",
+      "Artículo 26. Hecho imponible."
     ]
   ],
   "quebrantare": [
@@ -27811,6 +28021,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-7",
       "Artículo 7. Condiciones mínimas del derecho de acceso, "
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "qualifications": [
@@ -28155,6 +28371,24 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title5",
       "art-542-18",
       "Artículo 542-18. Unión voluntaria."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-93",
+      "Artículo 93. Funciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "quemador": [
@@ -30803,6 +31037,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title1",
       "art-10",
       "Artículo 10. De las medidas preventivas."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-47",
+      "Artículo 47. Eliminación de residuos."
     ]
   ],
   "quinquenios": [
@@ -31133,6 +31373,12 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title7",
       "art-59",
       "Artículo 59. Sanciones."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-8",
+      "Artículo 8. Graduación de las sanciones."
     ]
   ],
   "quebraren": [
@@ -31751,6 +31997,14 @@ window.BOE_SEARCH_SHARDS["qu"] = {
       "title4",
       "art-20",
       "Artículo 20. Documentación para la tramitación del régi"
+    ]
+  ],
+  "querria": [
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-6",
+      "Artículo 6. Finalidades."
     ]
   ]
 };

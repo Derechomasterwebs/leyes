@@ -2285,6 +2285,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-569-42",
       "Artículo 569-42. Hipoteca en garantía de la obligación "
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-3",
+      "Artículo 3. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
     ]
   ],
   "uniformes": [
@@ -2791,6 +2803,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title6",
+      "art-159",
+      "Artículo 159. Medidas para promover la libre concurrenc"
     ]
   ],
   "unicamente": [
@@ -4903,6 +4921,30 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-30",
       "Art. 30. Catálogo Colectivo de la Lectura Pública."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-12",
+      "Artículo 12. Medidas de colaboración interadministrativ"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-51",
+      "Artículo 51. Simplificación normativa y administrativa."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-53",
+      "Artículo 53. Medidas de apoyo en la tramitación de los "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-199",
+      "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
     ]
   ],
   "universal": [
@@ -14743,6 +14785,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-569-39",
       "Artículo 569-39. Hipoteca por razón de tutela o adminis"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-141",
+      "Artículo 141. Infracciones graves."
     ]
   ],
   "unilaterales": [
@@ -15273,6 +15321,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-12",
       "Artículo 12. Adopción de acuerdos. Acta del Consejo."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-9",
+      "Artículo 9. Escritura de constitución."
     ]
   ],
   "uniones": [
@@ -17357,6 +17411,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-39",
       "Artículo 39. Objetivos de ordenación."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-23",
+      "Artículo 23.–Programas y proyectos educativos específic"
     ]
   ],
   "unanimidad": [
@@ -17863,6 +17923,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title7",
       "art-567-3",
       "Artículo 567-3. Legitimación."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-6",
+      "Artículo 6. Funcionamiento de la Comisión de coordinaci"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-29",
+      "Artículo 29. Organización y funcionamiento del Consejo "
     ]
   ],
   "unidas": [
@@ -19891,6 +19963,48 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-531-11",
       "Artículo 531-11. Objeto."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title1",
+      "art-4",
+      "Artículo 4. Principios informadores."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios Rectores."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los Se"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title6",
+      "art-53",
+      "Artículo 53. Participación económica de las personas us"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title11",
+      "art-98",
+      "Artículo 98. Funciones de la Inspección."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto y finalidad de la ley."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "unificacion": [
@@ -20409,6 +20523,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-24",
+      "Artículo 24."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
     ]
   ],
   "unitario": [
@@ -23305,6 +23431,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-1",
       "Artículo 1."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-26",
+      "Artículo 26. Denominaciones de ámbito supramunicipal o "
     ]
   ],
   "unida": [
@@ -23757,6 +23889,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-17",
       "Artículo 17. Presentación de la información obligatoria"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-60",
+      "Artículo 60. La autonomía de los centros sostenidos con"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "unido": [
@@ -25183,6 +25327,60 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-553-15",
       "Artículo 553-15. Organización de la comunidad."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-12",
+      "Artículo 12. La Dirección."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-13",
+      "Artículo 13. El Consejo para la Dirección y Coordinació"
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-14",
+      "Artículo 14. El Comité Asesor."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-15",
+      "Artículo 15. Estructura orgánica."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-122",
+      "Artículo 122. Estructura."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title2",
+      "art-6",
+      "Artículo 6. Estructura básica."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title5",
+      "art-18",
+      "Artículo 18. Actos y recursos administrativos."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-1-bis",
+      "Artículo 1 bis. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-3-ter",
+      "Artículo 3 ter. Programación de la actividad económica."
     ]
   ],
   "unspsc": [
@@ -26653,6 +26851,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-22",
       "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-17",
+      "Artículo 17. Uso del uniforme."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-65",
+      "Artículo 65. Faltas leves."
     ]
   ],
   "univoca": [
@@ -27071,6 +27281,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
     ]
   ],
   "unifamiliares": [
@@ -27585,6 +27801,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-531-24",
       "Artículo 531-24. Posesión para usucapir."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-71",
+      "Artículo 71. Centros tecnológicos."
     ]
   ],
   "undecies": [
@@ -27707,6 +27929,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-16-undecies",
       "Artículo 16 undecies. Exenciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-1",
+      "Artículo 1. Modificación de la Ley 8/2008 en relación c"
     ]
   ],
   "unvicies": [
@@ -28271,6 +28499,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-41",
       "Artículo 41. Unificación de los títulos habilitantes."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-199",
+      "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
     ]
   ],
   "unit": [
@@ -29453,6 +29687,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
     ]
   ],
   "uniran": [
@@ -30647,6 +30887,18 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-71",
       "Artículo 71. Alzada ante la Dirección General de los Re"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-12-bis",
+      "Artículo 12 bis. Fondo de desarrollo para la cooperació"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "unicas": [
@@ -31531,6 +31783,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-34",
       "Artículo 34."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-7",
+      "Artículo 7. Acceso a la información sobre instalaciones"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-10",
+      "Artículo 10. Especificidades del derecho de acceso al e"
     ]
   ],
   "unificar": [
@@ -31713,6 +31983,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-8",
       "Artículo 8. La Comisión Interinsular de Protección de M"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-91",
+      "Artículo 91. Modificación de la disposición final quint"
     ]
   ],
   "unira": [
@@ -32857,6 +33133,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title5",
       "art-542-18",
       "Artículo 542-18. Unión voluntaria."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "unificadas": [
@@ -33071,6 +33353,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-14",
       "Artículo 14. Composición."
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title5",
+      "art-22",
+      "Artículo 22. Sustitución de las Diputaciones catalanas."
     ]
   ],
   "unicameral": [
@@ -34113,6 +34401,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title4",
       "art-17",
       "Artículo 17."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones."
     ]
   ],
   "unitarias": [
@@ -34505,6 +34799,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-11",
       "Artículo 11. Nueva regulación de la tasa de aterrizaje."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title4",
+      "art-56",
+      "Artículo 56. Las escuelas unitarias."
     ]
   ],
   "unifilar": [
@@ -34563,6 +34863,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-2",
       "Artículo 2. Concepto de patrimonio cultural inmaterial."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "unificador": [
@@ -34919,6 +35225,24 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-73",
       "Artículo 73. Adición de un capítulo XII al título XIV d"
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones de las zonas de recuperación d"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-5",
+      "Artículo 5. Determinaciones de ordenación de directa ap"
     ]
   ],
   "uniformados": [
@@ -34979,6 +35303,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y principios de la ley."
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios informadores."
     ]
   ],
   "uns": [
@@ -35431,6 +35761,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title2",
       "art-10",
       "Artículo 10. Seguridad viaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-200",
+      "Artículo 200. Modificación del texto refundido de la Le"
     ]
   ],
   "univoco": [
@@ -35521,6 +35857,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-11",
       "Artículo 11. Organización básica."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title4",
+      "art-16",
+      "Artículo 16. Tesorería."
     ]
   ],
   "unguiculata": [
@@ -35931,6 +36273,12 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title3",
       "art-144",
       "Artículo 144. Modificación de la Ley 3/1995 (Universita"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-168",
+      "Artículo 168. Modificación de la Ley 3/1995 (Universita"
     ]
   ],
   "univocas": [
@@ -35955,6 +36303,28 @@ window.BOE_SEARCH_SHARDS["un"] = {
       "title6",
       "art-170",
       "Artículo 170. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-137",
+      "Artículo 137. Modificación de la tasa de carga, descarg"
+    ]
+  ],
+  "universalizaciones": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
+    ]
+  ],
+  "universalizar": [
+    [
+      "BOE-A-2014-9901",
+      "title1",
+      "art-5",
+      "Artículo 5. Finalidad y objetivos del sistema educativo"
     ]
   ]
 };

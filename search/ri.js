@@ -3169,6 +3169,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-169",
+      "Artículo 169. Personal laboral al servicio de los conso"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-90",
+      "Artículo 90. Modificación de la disposición transitoria"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-57",
+      "Artículo 57. Remisión de documentación en caso de evalu"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-11",
+      "Artículo 11. Naturaleza y estructura."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "rinones": [
@@ -7377,6 +7407,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-41",
       "Art. 41. Competencias de la Administración de la Genera"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "riego": [
@@ -8829,6 +8865,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-422-4",
       "Artículo 422-4. Consecuencias de la nulidad y la caduci"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-169",
+      "Artículo 169. Personal laboral al servicio de los conso"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title2",
+      "art-29",
+      "Artículo 29. Autorización de inicio de la actividad en "
     ]
   ],
   "rite": [
@@ -10321,6 +10369,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-19",
+      "Artículo 19. Funciones."
     ]
   ],
   "riadas": [
@@ -10585,6 +10645,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-4",
       "Artículo 4. Funciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-14",
+      "Artículo 14. Integración y coordinación con el procedim"
     ]
   ],
   "riberas": [
@@ -11555,6 +11621,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title7",
       "art-205",
       "Artículo 205. Modificación de la Ley 22/2009 (pesca en "
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-5",
+      "Artículo 5. Relaciones interadministrativas."
     ]
   ],
   "riberenos": [
@@ -11793,6 +11865,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-39",
       "Artículo 39. Condiciones para acogerse a este régimen e"
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-10",
+      "Artículo 10."
     ]
   ],
   "rieles": [
@@ -12469,6 +12553,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
     ]
   ],
   "ritmos": [
@@ -12579,6 +12669,18 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title6",
       "art-62",
       "Artículo 62. Formación profesional."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-19",
+      "Artículo 19. Los servicios de apoyo a los centros educa"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
     ]
   ],
   "rindan": [
@@ -12755,6 +12857,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-39",
       "Artículo 39. Asistencia religiosa."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "riia": [
@@ -13125,6 +13233,36 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title1",
       "art-128",
       "Artículo 128. Modificación de la Ley 21/2005."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-60",
+      "Artículo 60. Base imponible."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-61",
+      "Artículo 61. Tipos tributarios."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-62",
+      "Artículo 62. Exenciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title6",
+      "art-63",
+      "Artículo 63. Devengo."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-61",
+      "Artículo 61. Concursos y sorteos."
     ]
   ],
   "rinda": [
@@ -13187,6 +13325,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-225-5",
       "Artículo 225-5. Extinción."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-11",
+      "Artículo 11. El Consejo Rector."
     ]
   ],
   "ribadeo": [
@@ -13337,6 +13481,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Regla de gasto de las administraciones públ"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title6",
+      "art-159",
+      "Artículo 159. Medidas para promover la libre concurrenc"
     ]
   ],
   "rina": [
@@ -14895,6 +15045,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-25",
+      "Artículo 25. Clasificación de los bienes de interés cul"
     ]
   ],
   "riola": [
@@ -15053,6 +15209,12 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
     ]
   ],
   "riaza": [
@@ -15999,6 +16161,22 @@ window.BOE_SEARCH_SHARDS["ri"] = {
       "title3",
       "art-30",
       "Artículo 30."
+    ]
+  ],
+  "ridiculizaciones": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ]
+  ],
+  "rizocompost": [
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ]
 };

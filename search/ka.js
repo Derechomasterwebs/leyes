@@ -118,5 +118,13 @@ window.BOE_SEARCH_SHARDS["ka"] = {
       "art-2",
       "Artículo 2. Definiciones."
     ]
+  ],
+  "kan": [
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ]
   ]
 };

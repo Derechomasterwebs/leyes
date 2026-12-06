@@ -121,6 +121,18 @@ window.BOE_SEARCH_SHARDS["mt"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-26",
+      "Artículo 26. Valores límite de emisión y medidas técnic"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-45",
+      "Artículo 45. Revisión de la autorización ambiental inte"
     ]
   ],
   "mtds": [

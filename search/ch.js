@@ -337,6 +337,30 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-89",
       "Artículo 89."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-21",
+      "Artículo 21. Reducción en las donaciones a descendiente"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title4",
+      "art-30",
+      "Artículo 30. Bonificación en la cuota en las adquisicio"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title5",
+      "art-52",
+      "Artículo 52. Determinación de los conceptos en la aplic"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title4",
+      "art-90",
+      "Artículo 90. Medios de cobro y pago."
     ]
   ],
   "cheques": [
@@ -955,6 +979,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title8",
       "art-282",
       "Artículo 282. Registros de cooperativas, empresas e ind"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chocolaterias": [
@@ -1147,6 +1177,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-20",
       "Artículo 20. Ausencia de control de la doble tipificaci"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
     ]
   ],
   "ch4": [
@@ -2291,6 +2327,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title4",
       "art-17",
       "Artículo 17. Información previa de seguridad a las pers"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "chasis": [
@@ -2949,6 +2991,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title2",
       "art-27",
       "Artículo 27. Instalaciones radioeléctricas, equipos y a"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-38",
+      "Artículo 38. Contenido básico de los planes especiales "
     ]
   ],
   "chequeos": [
@@ -3087,6 +3135,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas de seguridad."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "charters": [
@@ -3633,6 +3687,12 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "chicle": [
@@ -3929,6 +3989,14 @@ window.BOE_SEARCH_SHARDS["ch"] = {
       "title5",
       "art-106",
       "Artículo 106. Chárter náutico."
+    ]
+  ],
+  "chupados": [
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-24",
+      "Artículo 24."
     ]
   ]
 };

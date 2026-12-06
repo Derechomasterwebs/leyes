@@ -19,6 +19,12 @@ window.BOE_SEARCH_SHARDS["r0"] = {
       "title8",
       "art-95",
       "Artículo 95. Normas generales de aplicación del impuest"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title2",
+      "art-23",
+      "Artículo 23. Fondo Ambiental de Política de Residuos y "
     ]
   ],
   "r09": [

@@ -2513,6 +2513,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title4",
       "art-96",
       "Artículo 96. Hospitales concertados incluidos en la Red"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto de la ley."
     ]
   ],
   "lugares": [
@@ -4495,6 +4501,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-297",
       "Artículo 297. Conceptos objeto de deducción."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-123",
+      "Artículo 123. Modificación de la tasa por actividades d"
     ]
   ],
   "lucrativos": [
@@ -5645,6 +5657,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores del Decreto-ley."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title1",
+      "art-2",
+      "Artículo 2. Finalidad."
     ]
   ],
   "lugano": [
@@ -6227,6 +6245,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-102",
       "Artículo 102. Servicio de carga, estiba, descarga, dese"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lubrificantes": [
@@ -7211,6 +7235,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title7",
       "art-566-5",
       "Artículo 566-5. Servidumbres de luces y vistas."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "lucrativas": [
@@ -7477,6 +7507,24 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-141",
       "Artículo 141. Exenciones."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-12",
+      "Artículo 12. Promoción de fundaciones."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-26",
+      "Artículo 26. Liquidación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title9",
+      "art-67",
+      "Artículo 67. Fomento de la iniciativa social."
     ]
   ],
   "luminica": [
@@ -7515,6 +7563,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title6",
       "art-46",
       "Artículo 46."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "lucrativamente": [
@@ -8169,6 +8223,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title5",
       "art-34",
       "Artículo 34. Gestión de las tareas de mantenimiento de "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "luminancia": [
@@ -8295,6 +8355,30 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación del número de licencias."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-7",
+      "Artículo 7. Ámbitos de la LGBTI-fobia."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-62",
+      "Artículo 62. Ocio."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-97",
+      "Artículo 97. Clasificación."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-106",
+      "Artículo 106. Concepto."
     ]
   ],
   "lujo": [
@@ -8345,6 +8429,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-8",
       "Artículo 8. Prospectiva del título en el sector o secto"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34",
+      "Artículo 34. Tipo de gravamen y cuota."
     ]
   ],
   "luchando": [
@@ -8799,6 +8889,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title1",
       "art-12",
       "Artículo 12. Mantenimiento de la eficiencia energética "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-79",
+      "Artículo 79. Normas comunes."
     ]
   ],
   "luchas": [
@@ -9927,6 +10023,12 @@ window.BOE_SEARCH_SHARDS["lu"] = {
       "title2",
       "art-7",
       "Artículo 7. Declaraciones responsables, autorizaciones "
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-6",
+      "Artículo 6. Deducción autonómica por cuidado de hijos m"
     ]
   ],
   "luminicas": [

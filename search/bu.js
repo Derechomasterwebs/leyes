@@ -7315,6 +7315,18 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title7",
       "art-204",
       "Artículo 204. Modificación de la ley 2/2010 (pesca y ac"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-70",
+      "Artículo 70. Infracciones graves."
     ]
   ],
   "bursatil": [
@@ -7641,6 +7653,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-53",
       "Artículo 53. Deducción por inversión en acciones de ent"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title3",
+      "art-141",
+      "Artículo 141. Modificación de la Ley 26/2009 para la su"
     ]
   ],
   "busquen": [
@@ -7693,6 +7711,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-32",
       "Artículo 32. Citas y reseñas e ilustración con fines ed"
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones generales."
     ]
   ],
   "busingen": [
@@ -8941,6 +8965,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-44",
       "Artículo 44. Publicidad de los informes."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-34-bis",
+      "Artículo 34 bis. Recargo para la ciudad de Barcelona"
     ]
   ],
   "busquedas": [
@@ -9591,6 +9621,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
     ]
   ],
   "buscando": [
@@ -9797,6 +9833,42 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title4",
       "art-7",
       "Artículo 7. Criterios generales para la implantación de"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-71",
+      "Artículo 71. Centros tecnológicos."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title9",
+      "art-91",
+      "Artículo 91. Acciones institucionales de la Generalitat"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-7",
+      "Artículo 7. Principios Rectores."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title5",
+      "art-48",
+      "Artículo 48. Atención integral de carácter social y san"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-88",
+      "Artículo 88. Comité de Ética de los Servicios Sociales "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-132",
+      "Artículo 132. Educación en materia de consumo."
     ]
   ],
   "buscaran": [
@@ -10181,6 +10253,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "articulo-primero",
       "Artículo primero."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-14",
+      "Artículo 14. La coordinación."
     ]
   ],
   "burgos": [
@@ -10785,6 +10863,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-4",
       "Artículo 4. Principios rectores."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "bujias": [
@@ -12039,6 +12123,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-46",
+      "Artículo 46. Concepto."
     ]
   ],
   "buteno": [
@@ -12351,6 +12441,12 @@ window.BOE_SEARCH_SHARDS["bu"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores de las políticas de juv"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "bulimia": [

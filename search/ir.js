@@ -265,6 +265,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-116",
       "Artículo 116. Ejecución."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-23",
+      "Artículo 23. Dimensión social de la cultura como bien c"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title4",
+      "art-37",
+      "Artículo 37. Procedimiento."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-111",
+      "Artículo 111. Potestades del personal inspector."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-120",
+      "Artículo 120. Procedimiento de adopción de medidas caut"
     ]
   ],
   "iran": [
@@ -3161,6 +3185,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad y ejercicio de la competencia."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-7",
+      "Artículo 7. Competencias y recursos para ejercerlas."
     ]
   ],
   "irretroactividad": [
@@ -3229,6 +3259,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title9",
       "art-102",
       "Artículo 102. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-87",
+      "Artículo 87. Procedimiento."
     ]
   ],
   "irregulares": [
@@ -3525,6 +3561,24 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-45",
       "Artículo 45. Retirada o pérdida de la condición de técn"
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title4",
+      "art-25",
+      "Artículo 25. Régimen de control de la gestión."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-49",
+      "Artículo 49. Obligaciones de las asociaciones de person"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-53",
+      "Artículo 53. Responsabilidad de las personas consumidor"
     ]
   ],
   "irregularidades": [
@@ -4567,6 +4621,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-461",
       "Artículo 461-1. Ejercicio de la delación."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
     ]
   ],
   "irrevocabilidad": [
@@ -4671,6 +4731,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-531-8",
       "Artículo 531-8. Irrevocabilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-15",
+      "Artículo 622-35. Revocación del mandato."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-16",
+      "Artículo 622-36. Pacto de irrevocabilidad."
     ]
   ],
   "irregularidad": [
@@ -5357,6 +5429,36 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-60",
       "Artículo 60. Gradación de las sanciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title8",
+      "art-172",
+      "Artículo 172. Modificación de la Ley 18/2010 (Sindicatu"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-18",
+      "Artículo 18. Medidas provisionales del Protectorado."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-85",
+      "Artículo 85. Calificación de infracciones leves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-117",
+      "Artículo 117. Compras de prueba, tomas de muestras y pr"
     ]
   ],
   "irrevocable": [
@@ -5845,6 +5947,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title5",
       "art-19",
       "Artículo 19. Formulación y aprobación de las cuentas an"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-16",
+      "Artículo 622-36. Pacto de irrevocabilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-18",
+      "Artículo 622-38. Prórroga de la legitimación."
     ]
   ],
   "irse": [
@@ -6061,6 +6175,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-11",
       "Artículo 11."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-18",
+      "Artículo 18. Principios básicos de actuación."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-46",
+      "Artículo 46. Obligación de instalar y mantener aparatos"
     ]
   ],
   "irrelevante": [
@@ -6311,6 +6437,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-135",
+      "Artículo 135. Régimen jurídico de los perjuicios irroga"
     ]
   ],
   "irregularmente": [
@@ -6915,6 +7047,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-16",
       "Artículo 16. Agua."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-47",
+      "Artículo 47. Eliminación de residuos."
     ]
   ],
   "irrogarian": [
@@ -7235,6 +7373,18 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-112-3",
       "Artículo 112-3. Irrenunciabilidad de los derechos."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-17",
+      "Artículo 17. Funcionamiento del sistema público de cult"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title1",
+      "art-3",
+      "Artículo 3. Derechos de los consumidores y usuarios."
     ]
   ],
   "irrelevantes": [
@@ -7473,6 +7623,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-53",
       "Artículo 53. Ineficacia de los actos de disposición o g"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-135",
+      "Artículo 135. Régimen jurídico de los perjuicios irroga"
     ]
   ],
   "irresponsables": [
@@ -7481,6 +7637,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title3",
       "art-28",
       "Artículo 28. Obligación de evaluar la solvencia del con"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-53",
+      "Artículo 53. Responsabilidad de las personas consumidor"
     ]
   ],
   "irreivindicabilidad": [
@@ -7845,6 +8007,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-45",
       "Artículo 45. Pagos anticipados y a cuenta."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-6",
+      "Artículo 6. Deducción autonómica por cuidado de hijos m"
     ]
   ],
   "irrogase": [
@@ -7951,6 +8119,30 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title4",
       "art-116",
       "Artículo 116. Ejecución."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-85",
+      "Artículo 85. Medidas provisionales en supuestos de urge"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title1",
+      "art-5",
+      "Artículo 5. Criterios para la determinación del régimen"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-56",
+      "Artículo 56. Medidas provisionales en supuestos de urge"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title10",
+      "art-140",
+      "Artículo 140. Infracciones muy graves."
     ]
   ],
   "irrecuperable": [
@@ -8663,6 +8855,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-569-38",
       "Artículo 569-38. Hipoteca en garantía de pensiones peri"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title6",
+      "art-626-7",
+      "Artículo 626-7. Redención."
     ]
   ],
   "irresistible": [
@@ -9183,6 +9381,12 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title1",
       "art-5",
       "Artículo 5. Medidas para evitar los desahucios que pued"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación del Decreto 142/2010 (Carter"
     ]
   ],
   "irredimibilidad": [
@@ -9191,6 +9395,20 @@ window.BOE_SEARCH_SHARDS["ir"] = {
       "title7",
       "art-565-30",
       "Artículo 565-30. Irredimibilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title6",
+      "art-626-2",
+      "Artículo 626-2. Forma y contenido."
+    ]
+  ],
+  "iriscat": [
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-64",
+      "Artículo 64. Investigación, desarrollo e innovación."
     ]
   ]
 };

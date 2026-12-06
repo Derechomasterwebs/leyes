@@ -685,6 +685,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-48",
       "Artículo 48."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-47",
+      "Artículo 47. Consumo de drogas, estupefacientes o susta"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-60",
+      "Artículo 60. Almacenamiento de estupefacientes y termol"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-72",
+      "Artículo 72. Disposiciones generales."
     ]
   ],
   "psicologicos": [
@@ -927,6 +975,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title6",
       "art-157",
       "Artículo 157. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al libre desarrollo de la personal"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-48",
+      "Artículo 48. Obligación de exámenes médicos o psicológi"
     ]
   ],
   "psicologica": [
@@ -1535,6 +1601,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto y finalidad."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-52",
+      "Artículo 52. Acción social relativa a adolescentes y jó"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-10",
+      "Artículo 10. El personal no docente."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-65",
+      "Artículo 65. Medidas para el reconocimiento y la protec"
     ]
   ],
   "psiquiatricos": [
@@ -2403,6 +2493,60 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-6",
       "Artículo 6. Derechos de los ciudadanos."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-6",
+      "Artículo 6. Formas de violencia LGBTI-fóbica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y principios."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title7",
+      "art-30",
+      "Artículo 30. Faltas muy graves."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-44",
+      "Artículo 44. Actividades en las que se permita el acces"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-62",
+      "Artículo 62. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-36",
+      "Artículo 36. Traslado forzoso."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-54",
+      "Artículo 54. Causas."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-45",
+      "Artículo 45. La compensación de la desigualdad."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-4",
+      "Artículo 4. Derechos básicos."
     ]
   ],
   "psicologos": [
@@ -3061,6 +3205,54 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-7",
       "Artículo 7. Obligaciones de los poderes públicos."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento administrativo de la identidad"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-13",
+      "Artículo 13. Derecho al libre desarrollo de la personal"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-20",
+      "Artículo 20. Protección de las entidades y personas def"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-25",
+      "Artículo 25. Servicios de atención integral LGBTI."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-34",
+      "Artículo 34. Protocolos de acompañamiento y prevención "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-43",
+      "Artículo 43. Atención sanitaria a las personas trans."
+    ],
+    [
+      "BOE-A-2007-10411",
+      "title2",
+      "art-17",
+      "Artículo 17. Gabinetes de apoyo a los servicios policia"
     ]
   ],
   "psiquico": [
@@ -3363,6 +3555,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-9",
       "Artículo 9."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los Se"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title12",
+      "art-108",
+      "Artículo 108. Infracciones muy graves."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-19",
+      "Artículo 19. Los servicios de apoyo a los centros educa"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "psiquicamente": [
@@ -3625,6 +3841,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-45",
       "Artículo 45. Medidas de apoyo y protección."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title2",
+      "art-19",
+      "Artículo 19. Prestaciones de gestión directa."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-31",
+      "Artículo 31. Funciones de los Servicios Sociales de Ate"
     ]
   ],
   "psiquicas": [
@@ -3885,6 +4113,42 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-36",
+      "Artículo 36."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-79",
+      "Artículo 79."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title6",
+      "art-27",
+      "Artículo 27. Supuestos."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-57",
+      "Artículo 57. Agente de la autoridad."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-58",
+      "Artículo 58. Tribunal médico."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-14",
+      "Artículo 14. Funciones de la administración educativa c"
     ]
   ],
   "psiquicos": [
@@ -4285,6 +4549,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title2",
       "art-21",
       "Artículo 21."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title4",
+      "art-13",
+      "Artículo 13. Principios generales de selección."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-24",
+      "Artículo 24. Principios del sistema de selección."
     ]
   ],
   "ps40": [
@@ -4415,6 +4691,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-123",
       "Artículo 123."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-19",
+      "Artículo 19. Los servicios de apoyo a los centros educa"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "psicofisica": [
@@ -4999,6 +5287,18 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-44",
       "Artículo 44."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title7",
+      "art-164",
+      "Artículo 164. Modificación de la Ley 10/1994 (Policía d"
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-53",
+      "Artículo 53. Concepto de segunda actividad."
     ]
   ],
   "psicofisicas": [
@@ -6119,6 +6419,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-77",
       "Artículo 77. Participación de las provincias, Comunidad"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
     ]
   ],
   "psicosocial": [
@@ -6301,6 +6607,30 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-147",
       "Artículo 147. Medida de acogimiento preadoptivo."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-16",
+      "Artículo 16. Obligaciones en relación con la discrimina"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-77",
+      "Artículo 77. Derecho a una protección y atención integr"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-8",
+      "Artículo 8."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-23",
+      "Artículo 23."
     ]
   ],
   "psicofisico": [
@@ -6429,6 +6759,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title7",
       "art-46",
       "Artículo 46. Normas de seguridad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-199",
+      "Artículo 199. Modificación de la Ley 4/2006 (Ferroviari"
     ]
   ],
   "psicoactivas": [
@@ -6897,6 +7233,24 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title4",
       "art-236-8",
       "Artículo 236-8. Ejercicio conjunto de la potestad paren"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-39",
+      "Artículo 39. Salud."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title2",
+      "art-15",
+      "Artículo 15. Tipos de prestaciones."
     ]
   ],
   "psicopedagogia": [
@@ -7539,6 +7893,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-109",
       "Artículo 109. Coordinación de la educación con la sanid"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title2",
+      "art-8",
+      "Artículo 8. Actividades."
     ]
   ],
   "psiquiatria": [
@@ -7693,6 +8053,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-34",
       "Artículo 34. La red de coordinación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-40",
+      "Artículo 40. Protección del derecho a la salud física, "
     ]
   ],
   "psics": [
@@ -7837,6 +8203,48 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title10",
       "art-111",
       "Artículo 111. Cuantía."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-33",
+      "Artículo 33. Registros y controles de las oficinas de f"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-47",
+      "Artículo 47. Registros y controles."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-61",
+      "Artículo 61. Registros y controles."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title5",
+      "art-68",
+      "Artículo 68. Funciones del director técnico."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-76",
+      "Artículo 76. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
     ]
   ],
   "psitacidas": [
@@ -8151,6 +8559,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title9",
       "art-109",
       "Artículo 109. Formación inicial."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title6",
+      "art-64",
+      "Artículo 64. Formación y promoción de la carrera docent"
     ]
   ],
   "psico": [
@@ -8171,6 +8585,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title5",
       "art-54",
       "Artículo 54. Cribado genético."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-17",
+      "Artículo 17."
     ]
   ],
   "psicotecnico": [
@@ -8237,6 +8657,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-9",
       "Artículo 9. Ejercicios prácticos."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-73",
+      "Artículo 73."
     ]
   ],
   "psap": [
@@ -8275,6 +8701,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title1",
       "art-2",
       "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title6",
+      "art-32",
+      "Artículo 32."
     ]
   ],
   "psicotropas": [
@@ -8479,6 +8911,12 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-42",
       "Artículo 42. Sistema de Información Social."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title9",
+      "art-184",
+      "Artículo 184. Modificación de la Ley 7/2007 (Agencia Tr"
     ]
   ],
   "pseudonimitzacion": [
@@ -8487,6 +8925,44 @@ window.BOE_SEARCH_SHARDS["ps"] = {
       "title3",
       "art-40-quater",
       "Artículo 40 quater. Intercambio y uso compartido de dat"
+    ]
+  ],
+  "psicoorganico": [
+    [
+      "BOE-A-1985-18553",
+      "title1",
+      "art-3",
+      "Artículo 3."
+    ]
+  ],
+  "psicoorganicas": [
+    [
+      "BOE-A-1985-18553",
+      "title3",
+      "art-10",
+      "Artículo 10."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-21",
+      "Artículo 21."
+    ]
+  ],
+  "psicoorganica": [
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-30",
+      "Artículo 30."
+    ]
+  ],
+  "psicotropico": [
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-47",
+      "Artículo 47. Consumo de drogas, estupefacientes o susta"
     ]
   ]
 };

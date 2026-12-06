@@ -4387,6 +4387,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title3",
       "art-10",
       "Artículo 10. Deberes."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-33",
+      "Artículo 33."
     ]
   ],
   "guardadoras": [
@@ -4811,6 +4817,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-28",
       "Artículo 28. Medidas de apoyo a niños y adolescentes."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-44",
+      "Artículo 44. Actividades en las que se permita el acces"
     ]
   ],
   "guardador": [
@@ -5483,6 +5495,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-22",
       "Artículo 22. Comunicaciones sobre el desplazamiento de "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title8",
+      "art-91",
+      "Artículo 91. Graduación."
     ]
   ],
   "guardar": [
@@ -8209,6 +8233,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title4",
       "art-16",
       "Artículo 16. Inicio de actuaciones."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-36",
+      "Artículo 36. Las enseñanzas artísticas."
     ]
   ],
   "guie": [
@@ -10703,6 +10733,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Numeración de los artículos."
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-10",
+      "Artículo 10. Estatutos."
     ]
   ],
   "guarderia": [
@@ -10903,6 +10939,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title7",
       "art-75",
       "Artículo 75. Denominación de los centros públicos."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-43",
+      "Artículo 43. Escolarización en la educación básica."
     ]
   ],
   "gubernamental": [
@@ -11509,6 +11551,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Procedimiento."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-56",
+      "Artículo 56. Medidas provisionales en supuestos de urge"
     ]
   ],
   "gubernativos": [
@@ -13273,6 +13321,18 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-6",
       "Artículo 6. Tipología de actuaciones sobre el paisaje."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title1",
+      "art-4",
+      "Artículo 4. Tipología."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-4-ter",
+      "Artículo 4 ter. Protección de la integridad de la funci"
     ]
   ],
   "guardas": [
@@ -13731,6 +13791,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-6",
+      "Artículo 6. Deducción autonómica por cuidado de hijos m"
     ]
   ],
   "guarismos": [
@@ -15021,6 +15087,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title1",
       "art-4",
       "Artículo 4. Otros supuestos de destrucción de sustancia"
+    ],
+    [
+      "BOE-A-1989-17844",
+      "title2",
+      "art-7",
+      "Artículo 7. Enumeración de competencias."
     ]
   ],
   "guardacostas": [
@@ -15609,6 +15681,12 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title5",
       "art-24",
       "Artículo 24. Calidad de la formación."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title1",
+      "art-9",
+      "Artículo 9. Principios de actuación."
     ]
   ],
   "guardados": [
@@ -17067,6 +17145,22 @@ window.BOE_SEARCH_SHARDS["gu"] = {
       "title9",
       "art-227",
       "Artículo 227. Inspección y vigilancia."
+    ]
+  ],
+  "guerras": [
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-13",
+      "Artículo 13. La ayuda humanitaria: General y de emergen"
+    ]
+  ],
+  "guaguas": [
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
     ]
   ]
 };

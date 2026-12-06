@@ -1191,6 +1191,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-15",
       "Artículo 15. Determinación del número de autorizaciones"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-22",
+      "Artículo 22. Establecimientos acuícolas."
     ]
   ],
   "fletes": [
@@ -1741,6 +1747,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-120",
+      "Artículo 120. Modificación de la tasa por la licencia d"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "flote": [
@@ -3891,6 +3909,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-4",
       "Artículo 4. Principios del Sistema."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title2",
+      "art-8",
+      "Artículo 8. Aprobación y definición."
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-131",
+      "Artículo 131. Funciones de la Junta."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title7",
+      "art-21",
+      "Artículo 21. El Sistema de Empleo de la Comunidad Autón"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-40",
+      "Artículo 40. La educación semipresencial y a distancia."
     ]
   ],
   "flexible": [
@@ -4553,6 +4607,42 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title2",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-195",
+      "Artículo 195. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-27",
+      "Artículo 27. El currículo."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-28",
+      "Artículo 28. Las enseñanzas del sistema educativo no un"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "flora": [
@@ -6329,6 +6419,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title10",
       "art-235",
       "Artículo 235. Tipificación."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-13",
+      "Artículo 13."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
     ]
   ],
   "flujo": [
@@ -7611,6 +7713,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title8",
       "art-224",
       "Artículo 224. Comunicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
     ]
   ],
   "fletamento": [
@@ -9163,6 +9271,24 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-11",
       "Artículo 11. Especialidades en la tramitación de subven"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-3",
+      "Artículo 3. Objetivos específicos."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "flexibles": [
@@ -9471,6 +9597,18 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-22-ter",
       "Artículo 22 ter. Derecho de las personas a no ser perju"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-25",
+      "Artículo 25. El aprendizaje a lo largo de la vida."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "fluye": [
@@ -10501,6 +10639,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "articulo-segundo-impuesto-sobre-los-gases-fluorados-de-efect",
       "Artículo segundo. Impuesto sobre los Gases Fluorados de"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-55",
+      "Artículo 55. Residuos de vehículos al final de su vida "
     ]
   ],
   "fluorado": [
@@ -10871,6 +11015,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title9",
       "art-262-4",
       "Artículo 262-4. Información previa al contrato de crédi"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-32",
+      "Artículo 32. Fluctuación de precios."
     ]
   ],
   "flexibilizaciones": [
@@ -11139,6 +11289,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-25",
       "Artículo 25. Derechos y deberes de los usuarios."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-90",
+      "Artículo 90. Servicios de las empresas concesionarias d"
     ]
   ],
   "flamenco": [
@@ -11345,6 +11501,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-3",
       "Artículo 3. Principios rectores y fines de la ordenació"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "flexibilizada": [
@@ -11579,6 +11741,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title3",
       "art-50",
       "Artículo 50. Promoción de la movilidad eléctrica y cero"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-45",
+      "Artículo 45. Funciones."
     ]
   ],
   "flojamente": [
@@ -12545,6 +12713,12 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-13",
       "Artículo 13. Atención a la diversidad."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-44",
+      "Artículo 44. Necesidades específicas de apoyo educativo"
     ]
   ],
   "flamearan": [
@@ -13375,6 +13549,20 @@ window.BOE_SEARCH_SHARDS["fl"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
+    ]
+  ],
+  "fljacion": [
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-36",
+      "Artículo 36. Régimen de funcionamiento."
     ]
   ]
 };

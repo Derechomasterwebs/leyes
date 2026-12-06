@@ -2597,6 +2597,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title3",
       "art-48",
       "Artículo 48. Contenido sustantivo."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title7",
+      "art-57",
+      "Artículo 57. Mapa de Servicios Sociales de la Región de"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-36",
+      "Artículo 36. Criterios de planificación."
     ]
   ],
   "aisladamente": [
@@ -3037,6 +3049,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-18",
       "Artículo 18. Financiación de las actividades subvencion"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-5",
+      "Artículo 5. Recursos turísticos esenciales."
     ]
   ],
   "aislada": [
@@ -4613,6 +4631,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title6",
       "art-116",
       "Artículo 116. Concepto de ejecución urbanística. Partic"
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aislando": [
@@ -5357,6 +5381,18 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title1",
       "art-3",
       "Artículo 3."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title3",
+      "art-12",
+      "Artículo 12. Régimen de las infraestructuras."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "aires": [
@@ -5745,6 +5781,12 @@ window.BOE_SEARCH_SHARDS["ai"] = {
       "title4",
       "art-98",
       "Artículo 98. Almacenes auxiliares asociados a talleres."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
     ]
   ],
   "aitat": [

@@ -134,5 +134,13 @@ window.BOE_SEARCH_SHARDS["lp"] = {
       "art-6",
       "Artículo 6. Evaluación de los riesgos."
     ]
+  ],
+  "lpcaa": [
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ]
   ]
 };

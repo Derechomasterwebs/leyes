@@ -233,6 +233,12 @@ window.BOE_SEARCH_SHARDS["tm"] = {
       "title1",
       "art-6",
       "Artículo 6. Documento de movimiento."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-98",
+      "Artículo 98. Modificación de la tasa por la gestión téc"
     ]
   ],
   "tmv554": [

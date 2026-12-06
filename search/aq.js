@@ -105,6 +105,20 @@ window.BOE_SEARCH_SHARDS["aq"] = {
       "title9",
       "art-133",
       "Artículo 133. Otros reconocimientos de la carrera profe"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-34",
+      "Artículo 34. Evaluación externa."
+    ]
+  ],
+  "aquas": [
+    [
+      "BOE-A-2023-467",
+      "title6",
+      "art-75",
+      "Artículo 75. Agencia de Calidad y Evaluación Sanitarias"
     ]
   ]
 };

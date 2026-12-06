@@ -309,6 +309,12 @@ window.BOE_SEARCH_SHARDS["eb"] = {
       "title4",
       "art-157",
       "Artículo 157. Modificación de la regulación del Institu"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-20",
+      "Artículo 20. Órgano colegiado."
     ]
   ],
   "ebu": [

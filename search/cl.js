@@ -457,6 +457,60 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-5",
       "Artículo 5. Definiciones."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-71",
+      "Artículo 71. Modificación del artículo 210 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-73",
+      "Artículo 73. Modificación del artículo 213 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-81",
+      "Artículo 81. Modificación del artículo 227 del texto re"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-53",
+      "Artículo 53. Residuos de construcción, demolición y des"
+    ],
+    [
+      "BOE-A-1999-1367",
+      "title1",
+      "art-4",
+      "Artículo 4. Personalidad jurídica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-11",
+      "Artículo 11. Tipos de intervención."
     ]
   ],
   "clasificacion": [
@@ -3515,6 +3569,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title2",
       "art-11",
       "Artículo 11. Contenido del proyecto de construcción."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "clase": [
@@ -17171,6 +17231,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-1",
       "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
     ]
   ],
   "claramente": [
@@ -19809,6 +19875,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-10",
       "Artículo 10. Información ambiental."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title5",
+      "art-62",
+      "Artículo 62. Principios generales."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-60",
+      "Artículo 60. Obsequios."
     ]
   ],
   "clasificaciones": [
@@ -20435,6 +20513,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-15",
       "Artículo 15."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-4",
+      "Artículo 4. Sistema de investigación, desarrollo e inno"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-30",
+      "Artículo 30. Créditos y programas presupuestarios."
     ]
   ],
   "clemencia": [
@@ -23261,6 +23351,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title9",
       "art-262-9",
       "Artículo 262-9. Prácticas vinculadas y combinadas."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-13",
+      "Artículo 13. Suspensión de la prestación."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "claro": [
@@ -23995,6 +24097,30 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-22",
       "Artículo 22. Derecho a una buena administración."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-6",
+      "Artículo 6. Principios rectores."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title1",
+      "art-9",
+      "Artículo 9. Derechos de las personas usuarias de los Se"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-25",
+      "Artículo 25. Revocación de autorización de actividades."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-80",
+      "Artículo 80. Información previa de las empresas prestad"
     ]
   ],
   "clinicos": [
@@ -25259,6 +25385,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title11",
       "art-164",
       "Artículo 164. Conservación, mantenimiento y vigilancia "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-2",
+      "Artículo 2. Modificación del texto refundido de la legi"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-21",
+      "Artículo 21. Exenciones."
     ]
   ],
   "clinicas": [
@@ -29489,6 +29627,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-9",
       "Artículo 9. Valores límite de emisión y prescripciones "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-34",
+      "Artículo 34. El Consejo de Dirección."
     ]
   ],
   "climaticamente": [
@@ -30093,6 +30237,18 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title10",
       "art-155",
       "Artículo 155. El claustro del profesorado."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-57",
+      "Artículo 57. La organización y el funcionamiento de los"
     ]
   ],
   "clasico": [
@@ -30379,6 +30535,48 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title6",
       "art-186",
       "Artículo 186. Elementos de cuantificación de la tasa."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-69",
+      "Artículo 69. Modificación del artículo 207 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-71",
+      "Artículo 71. Modificación del artículo 210 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-73",
+      "Artículo 73. Modificación del artículo 213 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-74",
+      "Artículo 74. Modificación del artículo 214 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-81",
+      "Artículo 81. Modificación del artículo 227 del texto re"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y clases."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-102",
+      "Artículo 102. Clasificación."
     ]
   ],
   "clasifiquen": [
@@ -30555,6 +30753,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-153",
       "Artículo 153."
+    ],
+    [
+      "BOE-A-2003-11270",
+      "title7",
+      "art-21",
+      "Artículo 21. El Sistema de Empleo de la Comunidad Autón"
     ]
   ],
   "clasifique": [
@@ -31207,6 +31411,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-22",
       "Artículo 22. Ámbito y disposiciones específicas de las "
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-21",
+      "Artículo 21. Naturaleza."
     ]
   ],
   "cloro": [
@@ -31753,6 +31963,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-42",
       "Artículo 42."
+    ],
+    [
+      "BOE-A-1984-1552",
+      "title3",
+      "art-8",
+      "Artículo 8."
     ]
   ],
   "clarificar": [
@@ -31803,6 +32019,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-43",
       "Artículo 43. Acta de inspección."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-119",
+      "Artículo 119. Tipos de medidas de corrección del mercad"
     ]
   ],
   "cluster": [
@@ -32107,6 +32329,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Comprobación de datos."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-120",
+      "Artículo 120. Procedimiento de adopción de medidas caut"
     ]
   ],
   "clerigos": [
@@ -32289,6 +32517,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title1",
       "art-3",
       "Artículo 3. Dirección General de Estrategia Industrial "
+    ],
+    [
+      "BOE-A-2023-467",
+      "title1",
+      "art-5",
+      "Artículo 5. Agentes del sistema de investigación, desar"
     ]
   ],
   "clinometrico": [
@@ -32437,6 +32671,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-521-2",
       "Artículo 521-2. Adquisición de la posesión."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
     ]
   ],
   "clausurar": [
@@ -32795,6 +33035,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-23",
       "Artículo 23. Mesa de diálogo competitivo."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title3",
+      "art-21",
+      "Artículo 21. Plan Regional de Ordenación de la Acuicult"
     ]
   ],
   "climas": [
@@ -33713,6 +33959,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-43",
       "Artículo 43. Infracciones graves."
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-13",
+      "Artículo 13. Infracciones cometidas por jugadores y vis"
     ]
   ],
   "cl2006m": [
@@ -33917,6 +34169,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title3",
       "art-8",
       "Artículo 8. Lugares a los que se debe facilitar el acce"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-38",
+      "Artículo 38. Disposición General."
     ]
   ],
   "climate": [
@@ -33949,6 +34207,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title12",
       "art-62",
       "Artículo 62. Relaciones con los clientes y las clientas"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ],
   "clasificadores": [
@@ -34109,6 +34373,12 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title4",
       "art-41",
       "Artículo 41. Plan Nacional de Actuaciones Prioritarias "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
     ]
   ],
   "cl2012m": [
@@ -34327,6 +34597,14 @@ window.BOE_SEARCH_SHARDS["cl"] = {
       "title7",
       "art-566-5",
       "Artículo 566-5. Servidumbres de luces y vistas."
+    ]
+  ],
+  "clips": [
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
     ]
   ]
 };

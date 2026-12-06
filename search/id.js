@@ -10781,6 +10781,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-57",
+      "Artículo 621-58. Concepto."
     ]
   ],
   "idioma": [
@@ -14155,6 +14161,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-41",
       "Artículo 41. Infracciones leves."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-73",
+      "Artículo 73. Tratamiento de datos personales."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-octies",
+      "Artículo 58 octies. Reconocimiento de embarcaciones e i"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-bis",
+      "Artículo 74 bis. Infracciones leves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-ter",
+      "Artículo 74 ter. Infracciones graves."
     ]
   ],
   "ideas": [
@@ -14451,6 +14481,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-42",
       "Artículo 42. Concepto."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title3",
+      "art-14",
+      "Artículo 14. El Consejo para la Investigación y la Inno"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-58",
+      "Artículo 58."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-63",
+      "Artículo 63. Faltas muy graves."
     ]
   ],
   "identificarse": [
@@ -16129,6 +16183,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-63",
       "Artículo 63."
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title2",
+      "art-40",
+      "Artículo 40."
     ]
   ],
   "identica": [
@@ -17717,6 +17777,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title7",
       "art-56",
       "Artículo 56. Infracciones y sanciones de las entidades "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-39",
+      "Artículo 39. Obligaciones del productor inicial u otro "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-40",
+      "Artículo 40. Obligaciones de los gestores de los residu"
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title5",
+      "art-42",
+      "Artículo 42. Sanciones."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la interacción con los agentes s"
     ]
   ],
   "identificativa": [
@@ -18259,6 +18343,36 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-83",
       "Artículo 83. Deber de colaboración."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-9",
+      "Artículo 9. Documentación administrativa y comunicación"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title3",
+      "art-32",
+      "Artículo 32. Actualización de archivos, bases de datos "
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-17",
+      "Artículo 17. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-35",
+      "Artículo 35. Declaraciones de inicio y de modificación "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-113",
+      "Artículo 113. Actas de la actuación inspectora."
     ]
   ],
   "idoneo": [
@@ -18897,6 +19011,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-40",
       "Artículo 40. Verificación formal y suficiencia del proy"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-19",
+      "Artículo 19. Políticas públicas de la Generalitat."
     ]
   ],
   "ideologicas": [
@@ -20175,6 +20295,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-32",
       "Artículo 32. Medidas provisionales."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-44",
+      "Artículo 44."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-84",
+      "Artículo 84. Formación y cualificación de los colectivo"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-79",
+      "Artículo 79. Establecimientos comerciales detallistas."
     ]
   ],
   "identifique": [
@@ -21505,6 +21649,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-3",
       "Artículo 3. Capital mínimo."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-12",
+      "Artículo 12. Información de bienes, productos y servici"
     ]
   ],
   "idiomas": [
@@ -22657,6 +22807,48 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-69",
       "Artículo 69. Jóvenes en el exterior."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-4",
+      "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title2",
+      "art-12",
+      "Artículo 12. Derechos y principios."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-49",
+      "Artículo 49. Destino de los recursos del Fondo para el "
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-5",
+      "Artículo 5. Prioridades."
     ]
   ],
   "identificadores": [
@@ -23043,6 +23235,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title4",
       "art-28",
       "Artículo 28."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-79",
+      "Artículo 79. Información y transmisión del conocimiento"
     ]
   ],
   "identificador": [
@@ -23597,6 +23795,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-21",
       "Artículo 21. Contratación del servicio."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-42",
+      "Artículo 42. La Tarjeta de Información Social."
     ]
   ],
   "identificables": [
@@ -24013,6 +24217,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title6",
       "art-554-2",
       "Artículo 554-2. Objeto."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-71",
+      "Artículo 71. Medios de comunicación."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title2",
+      "art-5",
+      "Artículo 5. Disposiciones generales."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-31",
+      "Artículo 31. Afectación de derechos o intereses de terc"
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title2",
+      "art-30",
+      "Artículo 30. Créditos y programas presupuestarios."
     ]
   ],
   "ida": [
@@ -25923,6 +26151,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-80",
       "Artículo 80. Competencias de las intervenciones sociale"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title5",
+      "art-89",
+      "Artículo 89. Infracciones."
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title1",
+      "art-2",
+      "Artículo 2. Ámbito territorial."
     ]
   ],
   "identificandose": [
@@ -26463,6 +26703,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title3",
       "art-29",
       "Artículo 29. Fomento de la cooperación."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title9",
+      "art-68",
+      "Artículo 68. Fórmulas de colaboración."
     ]
   ],
   "ideales": [
@@ -26863,6 +27109,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-10",
       "Artículo 10. Catálogos del paisaje."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title4",
+      "art-20",
+      "Artículo 20. Criterios de actuación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-66",
+      "Artículo 66. Medidas relativas a la situación de privac"
     ]
   ],
   "identification": [
@@ -26945,6 +27203,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Documentación técnica."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-10",
+      "Artículo 10. Tratamiento administrativo de la identidad"
     ]
   ],
   "identificativas": [
@@ -27043,6 +27307,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-2",
       "Artículo 2. Infracciones."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-39",
+      "Artículo 39. Modalidades."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title4",
+      "art-38",
+      "Artículo 38. Procedimiento autorizatorio."
     ]
   ],
   "idi": [
@@ -27083,6 +27359,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title5",
       "art-34",
       "Artículo 34. Derecho a la información."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-35",
+      "Artículo 35. Las enseñanzas de idiomas."
     ]
   ],
   "ideologica": [
@@ -27393,6 +27675,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title1",
       "art-9",
       "Artículo 9. Derecho de acceso a los servicios sociales."
+    ],
+    [
+      "BOE-A-2015-470",
+      "title3",
+      "art-23",
+      "Artículo 23. Datos personales especialmente protegidos."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
     ]
   ],
   "identificarlas": [
@@ -27419,6 +27713,12 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title9",
       "art-211",
       "Artículo 211. Clasificación de las infracciones urbanís"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-29",
+      "Artículo 29. Información del precio o contraprestación."
     ]
   ],
   "identificarlo": [
@@ -27769,6 +28069,18 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-39",
       "Artículo 39. Planes Especiales de protección."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-17",
+      "Artículo 17. Identificación como perro de asistencia."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-17",
+      "Artículo 17. Los centros educativos."
     ]
   ],
   "idem": [
@@ -28279,6 +28591,30 @@ window.BOE_SEARCH_SHARDS["id"] = {
       "title2",
       "art-7",
       "Artículo 7."
+    ]
+  ],
+  "idolos": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
+    ]
+  ],
+  "idiomatica": [
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-35",
+      "Artículo 35. Las enseñanzas de idiomas."
+    ]
+  ],
+  "idiomatico": [
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-48",
+      "Artículo 48. Educación plurilingüe."
     ]
   ]
 };

@@ -25,6 +25,12 @@ window.BOE_SEARCH_SHARDS["r1"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "r12": [
@@ -57,6 +63,12 @@ window.BOE_SEARCH_SHARDS["r1"] = {
       "title3",
       "art-9",
       "Artículo 9. Oposición al traslado."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "r1c1": [
@@ -105,6 +117,14 @@ window.BOE_SEARCH_SHARDS["r1"] = {
       "title2",
       "art-14",
       "Artículo 14. Residuos valorizables: valor agronómico y "
+    ]
+  ],
+  "r10": [
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-58",
+      "Artículo 58. Traslado de residuos."
     ]
   ]
 };

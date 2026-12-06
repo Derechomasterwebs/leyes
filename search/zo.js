@@ -2117,6 +2117,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-100",
       "Artículo 100. Hecho imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-207",
+      "Artículo 207. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title4",
+      "art-19",
+      "Artículo 19."
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title5",
+      "art-25",
+      "Artículo 25."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-9",
+      "Artículo 9. Determinación de los espacios, transportes "
     ]
   ],
   "zoologia": [
@@ -2229,6 +2253,36 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-32",
       "Artículo 32."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title3",
+      "art-11",
+      "Artículo 11. Conflictos."
     ]
   ],
   "zonificacion": [
@@ -2573,6 +2627,18 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title4",
       "art-21",
       "Artículo 21. Procedimiento de tramitación del régimen d"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-205",
+      "Artículo 205. Modificación de la Ley 12/1985 (Espacios "
+    ],
+    [
+      "BOE-A-2022-4979",
+      "title1",
+      "art-4",
+      "Artículo 4. Autorización para la construcción y reconst"
     ]
   ],
   "zonificaran": [
@@ -2709,6 +2775,78 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title2",
       "art-6",
       "Artículo 6. Titularidad de las carreteras."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-200",
+      "Artículo 200. Modificación del texto refundido de la Le"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-7",
+      "Artículo 7. Competencias y órganos competentes."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-25",
+      "Artículo 25. Plan integral de residuos de la Comunitat "
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-26",
+      "Artículo 26. Planes zonales de residuos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-27",
+      "Artículo 27. Planes locales de recogida de residuos dom"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-28",
+      "Artículo 28. Proyectos de gestión de residuos de los co"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-30",
+      "Artículo 30. Medidas de educación ambiental."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-49",
+      "Artículo 49. Sistema de control y trazabilidad de los r"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title1",
+      "art-4",
+      "Artículo 4. Competencias de las Entidades Locales."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title2",
+      "art-6",
+      "Artículo 6. Planes sujetos a la Ley."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title2",
+      "art-8",
+      "Artículo 8. Planes Zonales de Saneamiento y Depuración."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title3",
+      "art-12",
+      "Artículo 12. Informe previo."
     ]
   ],
   "zoonosis": [
@@ -2921,6 +3059,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-23",
       "Artículo 23. Funciones de la estructura sanitaria públi"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title3",
+      "art-18",
+      "Artículo 18. Condiciones sanitarias de los perros de as"
     ]
   ],
   "zootecnica": [
@@ -4019,6 +4163,30 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title1",
       "art-1",
       "Artículo 1. Departamentos ministeriales competentes."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-5",
+      "Artículo 625-5. Contenido mínimo."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-9",
+      "Artículo 625-9. Constancia expresa de las obligaciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-76",
+      "Artículo 76. Farmacéutico responsable."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
     ]
   ],
   "zoosanitario": [
@@ -4165,6 +4333,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title3",
       "art-46",
       "Artículo 46. Competencias de los Cabildos."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title6",
+      "art-78",
+      "Artículo 78. Entidades o agrupaciones ganaderas."
     ]
   ],
   "zoologico": [
@@ -4311,6 +4485,12 @@ window.BOE_SEARCH_SHARDS["zo"] = {
       "title5",
       "art-16",
       "Artículo 16. Medidas por cierre."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title11",
+      "art-207",
+      "Artículo 207. Modificación del texto refundido de la Le"
     ]
   ],
   "zoo": [

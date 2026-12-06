@@ -6189,6 +6189,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-161",
       "Artículo 161. Modificación de la Ley 15/1990 en relació"
+    ],
+    [
+      "BOE-A-1990-20304",
+      "title4",
+      "art-46",
+      "Artículo 46. Adscripción funcional."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-96",
+      "Artículo 96. Concepto."
     ]
   ],
   "ostentando": [
@@ -6713,6 +6725,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-104",
       "Artículo 104. Régimen patrimonial."
+    ],
+    [
+      "BOE-A-2014-9902",
+      "title2",
+      "art-10",
+      "Artículo 10. La Presidencia."
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-50",
+      "Artículo 50. Comprobación e investigación del canon de "
     ]
   ],
   "ostentaria": [
@@ -7793,6 +7817,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title2",
       "articulo-tercero-modificacion-de-la-ley-10-2010-de-28-de-abr",
       "Artículo tercero. Modificación de la Ley 10/2010, de 28"
+    ],
+    [
+      "BOE-A-1992-12147",
+      "title5",
+      "art-30",
+      "Artículo 30. Modalidades de determinación."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-119",
+      "Artículo 119. Tipos de medidas de corrección del mercad"
     ]
   ],
   "oscile": [
@@ -7865,6 +7901,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-7",
       "Artículo 7. Iniciación."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-41",
+      "Artículo 41. Creación, fusión y disolución de cofradías"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-46",
+      "Artículo 46. Creación y disolución."
     ]
   ],
   "oscuridad": [
@@ -7897,6 +7945,12 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title1",
       "art-10",
       "Artículo 10. Condiciones de ensayo."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-3",
+      "Artículo 3. Principios informadores."
     ]
   ],
   "osuna": [
@@ -8243,6 +8297,18 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title3",
       "art-69",
       "Artículo 69."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-64",
+      "Artículo 64. Faltas graves."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-156",
+      "Artículo 156. Otros sujetos responsables."
     ]
   ],
   "osce": [
@@ -8621,6 +8687,14 @@ window.BOE_SEARCH_SHARDS["os"] = {
       "title4",
       "art-56",
       "Artículo 56. Jóvenes y salud."
+    ]
+  ],
+  "oseas": [
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
     ]
   ]
 };

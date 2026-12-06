@@ -1583,6 +1583,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-7",
       "Artículo 7. Planes camerales."
+    ],
+    [
+      "BOE-A-2003-10625",
+      "title1",
+      "art-5",
+      "Artículo 5. Fomento de la interacción con los agentes s"
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-33",
+      "Artículo 33. La formación profesional."
     ]
   ],
   "duelo": [
@@ -3151,6 +3163,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title9",
       "art-102",
       "Artículo 102. Principios de la potestad sancionadora."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-9",
+      "Artículo 9. Duplicidad de competencias o funciones."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-25",
+      "Artículo 25. Fines."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-101",
+      "Artículo 101. Competencias propias de las Entidades Loc"
     ]
   ],
   "duplicidades": [
@@ -3507,6 +3537,30 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-13",
       "Artículo 13."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-25",
+      "Artículo 25. Comarcas de interés turístico."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
+    ],
+    [
+      "BOE-A-2003-4932",
+      "title7",
+      "art-128",
+      "Artículo 128. Funciones de la Conferencia."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-43",
+      "Artículo 43. Sistema de Información de Servicios Social"
     ]
   ],
   "duplo": [
@@ -3749,6 +3803,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-67",
       "Artículo 67. Sanciones."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-67",
+      "Artículo 67. Graduación de las sanciones."
     ]
   ],
   "dudas": [
@@ -4857,6 +4917,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-5",
       "Artículo 5. Duración de las comisiones de servicio."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
     ]
   ],
   "duradero": [
@@ -6205,6 +6271,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-37",
       "Art. 37. Servicios de apoyo a la lectura pública."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-116",
+      "Artículo 116. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-122",
+      "Artículo 122. Modificación de la tasa por autorizacione"
     ]
   ],
   "duda": [
@@ -6915,6 +6993,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-531-19",
       "Artículo 531-19. Donación con cláusula de reversión."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-3",
+      "Artículo 624-3. Duración."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-5",
+      "Artículo 624-5. Pago de la pensión."
     ]
   ],
   "duren": [
@@ -7055,6 +7145,18 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-7",
       "Artículo 7. Administración electoral. Funciones de la J"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-63",
+      "Artículo 63. Régimen jurídico."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-37",
+      "Artículo 37. Plazo de permanencia en destino forzoso."
     ]
   ],
   "dueno": [
@@ -9295,6 +9397,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-31",
       "Artículo 31. Principios generales."
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-5",
+      "Artículo 5. Principios de gestión de los servicios de a"
     ]
   ],
   "duraran": [
@@ -9995,6 +10103,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title2",
       "art-2",
       "Artículo 2. Modificación de la Ley 11/2018, de 21 de di"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-197",
+      "Artículo 197. Modificación del texto refundido de la le"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-201",
+      "Artículo 201. Modificación de la Ley 21/2015 (Financiac"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-211",
+      "Artículo 211. Modificación de la Ley 12/2007 (Servicios"
     ]
   ],
   "duplicadas": [
@@ -10613,6 +10739,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title5",
       "art-542-15",
       "Artículo 542-15. Concepto."
+    ],
+    [
+      "BOE-A-2003-4608",
+      "title2",
+      "art-11",
+      "Artículo 11. Derechos reconocidos."
     ]
   ],
   "dudar": [
@@ -12337,6 +12469,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-76",
       "Artículo 76."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-6",
+      "Artículo 625-6. Régimen de tenencia del ganado."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-50-quater",
+      "Artículo 50 quáter. Concepto."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "durabilidad": [
@@ -12555,6 +12705,72 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title7",
       "art-8-3",
       "Artículo 8. Durabilidad."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-19",
+      "Artículo 621-20. Criterios para determinar la conformid"
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-4",
+      "Artículo 4. Finalidades."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title2",
+      "art-8",
+      "Artículo 8. El plan director."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title3",
+      "art-29",
+      "Artículo 29. Medidas e instrumentos económicos."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-34",
+      "Artículo 34. Contratación pública sostenible para la re"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-72",
+      "Artículo 72. Intervenciones en bienes muebles."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-74",
+      "Artículo 74. Intervenciones en bienes inmuebles."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-26",
+      "Artículo 26. Obsolescencia programada."
     ]
   ],
   "duraderos": [
@@ -12599,6 +12815,24 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title6",
       "art-556-2",
       "Artículo 556-2. Objeto."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-32",
+      "Artículo 32. Medidas de prevención."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title4",
+      "art-36",
+      "Artículo 36. Fomento de la durabilidad de los productos"
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-56",
+      "Artículo 56. Residuos textiles."
     ]
   ],
   "duales": [
@@ -14031,6 +14265,12 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title3",
       "art-14",
       "Artículo 14. Organismos independientes de control."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-59",
+      "Artículo 59. Obligaciones de información."
     ]
   ],
   "duro": [
@@ -14569,6 +14809,14 @@ window.BOE_SEARCH_SHARDS["du"] = {
       "title4",
       "art-9",
       "Artículo 9. Criterios específicos para la implantación "
+    ]
+  ],
+  "dublin": [
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-26",
+      "Artículo 26. Personal investigador en formación."
     ]
   ]
 };

@@ -409,6 +409,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-187",
       "Artículo 187. Cuota tributaria."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title2",
+      "art-16",
+      "Artículo 16. Obras, instalaciones y demás actividades e"
     ]
   ],
   "municipal": [
@@ -9171,6 +9177,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "muladares": [
@@ -9529,6 +9547,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-546-11",
       "Artículo 546-11. Edificaciones en mal estado y árboles "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-138",
+      "Artículo 138. Modificación de la tasa de la pesca fresc"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-139",
+      "Artículo 139. Modificación de la tasa de las embarcacio"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-11",
+      "Artículo 625-11. Indemnizaciones de la Administración."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
     ]
   ],
   "muestreo": [
@@ -10847,6 +10889,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-118",
+      "Artículo 118. Política de museos."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-14",
+      "Artículo 14. Limitaciones al derecho de acceso al entor"
     ]
   ],
   "multidisciplinar": [
@@ -11365,6 +11419,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-35",
       "Artículo 35. Autorización de intervenciones."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-88",
+      "Artículo 88. Comité de Ética de los Servicios Sociales "
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-43",
+      "Artículo 43. Plan Estratégico de Atención a la Diversid"
     ]
   ],
   "multilingues": [
@@ -11687,6 +11753,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Medios de comunicación social y sociedad d"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-72",
+      "Artículo 72. Consejo del Audiovisual de Cataluña."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title2",
+      "art-7",
+      "Artículo 7. Funciones de información y asesoramiento a "
     ]
   ],
   "multidisciplinares": [
@@ -11893,6 +11971,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-16",
       "Artículo 16. Subdirección General de Servicios Aplicado"
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-83",
+      "Artículo 83. Principios de actuación de los colectivos "
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title3",
+      "art-82",
+      "Artículo 82. Información suplementaria."
     ]
   ],
   "mundial": [
@@ -13295,6 +13385,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-114",
       "Artículo 114."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-218",
+      "Artículo 218. Modificación de la Ley 11/2009 (Espectácu"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-21",
+      "Artículo 21. Ordenanzas reguladoras de la contaminación"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-48",
+      "Artículo 48. Horario de actividades y espectáculos."
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-21",
+      "Artículo 21. Acceso a la cultura y a los equipamientos "
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-32",
+      "Artículo 32. El bachillerato."
     ]
   ],
   "mutuo": [
@@ -22835,6 +22955,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title8",
       "art-187-bis",
       "Artículo 187 bis. Actos sujetos a comunicación previa."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title2",
+      "art-9",
+      "Artículo 9. Niveles de protección."
     ]
   ],
   "multilaterales": [
@@ -25289,6 +25415,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-12",
       "Artículo 12."
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title4",
+      "art-26",
+      "Artículo 26. Información entre administraciones."
     ]
   ],
   "mutua": [
@@ -28499,6 +28631,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-122",
       "Artículo 122. Modificación de la Ley 19/2010."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-89",
+      "Artículo 89. Valores publicados por la Administración A"
     ]
   ],
   "mutual": [
@@ -30683,6 +30821,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-63",
       "Artículo 63. Material audiovisual."
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title2",
+      "art-11-quinquies",
+      "Artículo 11 quinquies. Deducción en la cuota íntegra au"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title2",
+      "art-27",
+      "Artículo 27. Composición del Consejo Canario de Cultura"
     ]
   ],
   "murales": [
@@ -34063,6 +34213,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-2",
       "Artículo 2. Representación de la marca."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-49",
+      "Artículo 49. Régimen de cierre."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title6",
+      "art-63",
+      "Artículo 63. Infracciones graves."
     ]
   ],
   "municipalizacion": [
@@ -35649,6 +35823,42 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-569-13",
       "Artículo 569-13. Requisitos de constitución."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-10",
+      "Artículo 621-10. Obligación de entrega."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title1",
+      "art-3",
+      "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-24",
+      "Artículo 24. Clasificación de los bienes de interés cul"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-27",
+      "Artículo 27. Iniciación del procedimiento de declaració"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title4",
+      "art-32",
+      "Artículo 32. Finalización del procedimiento."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-87",
+      "Artículo 87. Bienes arqueológicos de interés cultural."
     ]
   ],
   "mutualista": [
@@ -37893,6 +38103,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-561-30",
       "Artículo 561-30. Árboles muertos y dañados."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title5",
+      "art-625-11",
+      "Artículo 625-11. Indemnizaciones de la Administración."
     ]
   ],
   "multiplicada": [
@@ -38443,6 +38659,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-76",
       "Artículo 76. Participación de los municipios en los tri"
+    ],
+    [
+      "BOE-A-2018-8159",
+      "title9",
+      "art-89",
+      "Artículo 89. Valores publicados por la Administración A"
     ]
   ],
   "multigrupo": [
@@ -38889,6 +39111,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-82",
       "Artículo 82. Revocación de la autorización de la mutual"
+    ],
+    [
+      "BOE-A-2023-467",
+      "title7",
+      "art-82",
+      "Artículo 82. Finalidades."
     ]
   ],
   "multiplos": [
@@ -41507,6 +41735,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-8",
       "Artículo 8. Funciones del Pleno."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-120",
+      "Artículo 120. Creación de los museos y colecciones muse"
     ]
   ],
   "museologicos": [
@@ -41745,6 +41979,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-71",
       "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-15",
+      "Artículo 15. Competencias de la Administración pública "
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title3",
+      "art-16",
+      "Artículo 16. Competencias de los cabildos insulares."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-92",
+      "Artículo 92. Resultados de la actividad arqueológica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-114",
+      "Artículo 114. Clasificación."
     ]
   ],
   "museisticos": [
@@ -41867,6 +42125,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-72",
       "Artículo 72. Inclusión en el Inventario General del Pat"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-121",
+      "Artículo 121. Sistema Canario de Museos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-123",
+      "Artículo 123. Control de los fondos museísticos."
     ]
   ],
   "museistico": [
@@ -41935,6 +42205,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-3",
       "Artículo 3. Objetivos y fines."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-120",
+      "Artículo 120. Creación de los museos y colecciones muse"
     ]
   ],
   "museograficos": [
@@ -42163,6 +42439,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-6",
       "Artículo 6. Carácter multidimensional de la interoperab"
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
     ]
   ],
   "multiplicaran": [
@@ -43925,6 +44207,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title10",
       "art-59",
       "Artículo 59. Requisitos de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-109",
+      "Artículo 109. Modificación de la tasa por los permisos "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
     ]
   ],
   "mudanzas": [
@@ -43963,6 +44257,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-primero-modificacion-de-la-ley-16-1987-de-30-de-jul",
       "Artículo primero. Modificación de la Ley 16/1987, de 30"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "mudanza": [
@@ -45063,6 +45363,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-31",
       "Artículo 31. Jóvenes y participación cívica."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title1",
+      "art-3",
+      "Artículo 3. Valores."
     ]
   ],
   "multisectorial": [
@@ -45101,6 +45407,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "articulo-segundo-seguimiento-de-la-evolucion-de-la-morosidad",
       "Artículo segundo. Seguimiento de la evolución de la mor"
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-49",
+      "Artículo 49. Apoyo al desarrollo rural."
     ]
   ],
   "musculatura": [
@@ -46409,6 +46721,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-35",
       "Artículo 35."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title10",
+      "art-90",
+      "Artículo 90. Investigación y desarrollo en servicios so"
     ]
   ],
   "multipantalla": [
@@ -46753,6 +47071,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-565-32",
       "Artículo 565-32. Pago de la pensión."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-11",
+      "Artículo 624-11. Transmisión y extinción de la obligaci"
     ]
   ],
   "multiculturalidad": [
@@ -46865,6 +47189,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-16",
       "Artículo 16. Los servicios sociales básicos."
+    ],
+    [
+      "BOE-A-2017-9799",
+      "title1",
+      "art-22",
+      "Artículo 22. Órganos para gestionar la renta garantizad"
+    ],
+    [
+      "BOE-A-1985-18553",
+      "title7",
+      "art-42",
+      "Artículo 42."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-44",
+      "Artículo 44. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-49",
+      "Artículo 49. Funciones."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title3",
+      "art-54",
+      "Artículo 54. Funciones de los depósitos de medicamentos"
     ]
   ],
   "mucosas": [
@@ -47189,6 +47543,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-240-6",
       "Artículo 240-6. Efectos de la extinción de las relacion"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-7",
+      "Artículo 624-7. Extinción."
     ]
   ],
   "muda": [
@@ -47731,6 +48091,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-136",
+      "Artículo 136. Modificación de la tasa por ocupación pri"
     ]
   ],
   "multinivel": [
@@ -47807,6 +48173,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title5",
       "art-43",
       "Artículo 43. Ejercicio de la Abogacía en régimen de col"
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title6",
+      "art-79",
+      "Artículo 79."
     ]
   ],
   "muestreado": [
@@ -47827,6 +48199,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title3",
       "art-27",
       "Artículo 27. Excepciones a la recogida de suficiente ca"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-117",
+      "Artículo 117. Compras de prueba, tomas de muestras y pr"
     ]
   ],
   "museograficas": [
@@ -47901,6 +48279,36 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-97",
       "Artículo 97. Infracciones."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-111",
+      "Artículo 111. Colección museográfica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-112",
+      "Artículo 112. Funciones de las colecciones museográfica"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-113",
+      "Artículo 113. Deberes generales de los museos y colecci"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-120",
+      "Artículo 120. Creación de los museos y colecciones muse"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-122",
+      "Artículo 122. Registro de Museos y Colecciones de Canar"
     ]
   ],
   "muera": [
@@ -48077,6 +48485,18 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title7",
       "art-561-16",
       "Artículo 561-16. Extinción."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-3",
+      "Artículo 624-3. Duración."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title4",
+      "art-624-4",
+      "Artículo 624-4. Acreedores o beneficiarios."
     ]
   ],
   "multidisciplinaria": [
@@ -48473,6 +48893,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-73",
       "Artículo 73. Depósito y salida de fondos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-111",
+      "Artículo 111. Colección museográfica."
     ]
   ],
   "mutualizar": [
@@ -48625,6 +49051,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title9",
       "art-184",
       "Artículo 184. Prácticas de ventas combinadas y vinculad"
+    ],
+    [
+      "BOE-A-1994-12665",
+      "title7",
+      "art-66",
+      "Artículo 66. Cuota."
     ]
   ],
   "muermo": [
@@ -48947,6 +49379,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title6",
       "art-130",
       "Artículo 130. Cuota tributaria primaria."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-136",
+      "Artículo 136. Modificación de la tasa por ocupación pri"
     ]
   ],
   "multirriesgos": [
@@ -49535,6 +49973,24 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title1",
       "art-4",
       "Artículo 4. Composición."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title1",
+      "art-4",
+      "Artículo 4. Clasificación."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title2",
+      "art-13",
+      "Artículo 13. La cooperación."
+    ],
+    [
+      "BOE-A-2025-16833",
+      "title5",
+      "art-51",
+      "Artículo 51. Simplificación normativa y administrativa."
     ]
   ],
   "multidosis": [
@@ -49765,6 +50221,12 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title4",
       "art-71",
       "Artículo 71. Creación y reconocimiento de museos y cole"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-121",
+      "Artículo 121. Sistema Canario de Museos."
     ]
   ],
   "multiplicandolo": [
@@ -49797,6 +50259,30 @@ window.BOE_SEARCH_SHARDS["mu"] = {
       "title2",
       "art-9",
       "Art. 9. Funciones."
+    ]
+  ],
+  "multicausal": [
+    [
+      "BOE-A-2026-8073",
+      "title1",
+      "art-8",
+      "Artículo 8. Principios orientadores de la actuación de "
+    ]
+  ],
+  "muflones": [
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-110",
+      "Artículo 110. Modificación de la tasa por los permisos "
+    ]
+  ],
+  "municipos": [
+    [
+      "BOE-A-1984-1552",
+      "title6",
+      "art-17",
+      "Artículo 17."
     ]
   ]
 };

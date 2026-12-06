@@ -3969,6 +3969,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Obligaciones empresariales."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title5",
+      "art-29",
+      "Artículo 29. Principio general."
     ]
   ],
   "iguale": [
@@ -4109,6 +4115,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-62",
       "Artículo 62."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-7",
+      "Artículo 7. Hecho imponible."
+    ],
+    [
+      "BOE-A-2003-15895",
+      "title6",
+      "art-27",
+      "Artículo 27. Supuestos."
     ]
   ],
   "igualitario": [
@@ -4689,6 +4707,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito subjetivo."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title1",
+      "art-7",
+      "Artículo 7. Colaboración de la Iglesia católica."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title5",
+      "art-57",
+      "Artículo 57. Deber general de protección y conservación"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-71",
+      "Artículo 71. Autorización previa para intervenciones en"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title6",
+      "art-73",
+      "Artículo 73. Autorización previa para intervenciones en"
     ]
   ],
   "ignorancia": [
@@ -4769,6 +4811,30 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-1",
       "Artículo 1. Naturaleza."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-52",
+      "Artículo 52."
+    ],
+    [
+      "BOE-A-1987-11921",
+      "title4",
+      "art-54",
+      "Artículo 54."
+    ],
+    [
+      "BOE-A-2007-9829",
+      "title7",
+      "art-132",
+      "Artículo 132. Hechos que pueden generar responsabilidad"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title4",
+      "art-147",
+      "Artículo 147. Circunstancias atenuantes."
     ]
   ],
   "igualitaria": [
@@ -4951,6 +5017,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-59",
       "Artículo 59. Publicidad dirigida a los niños y a los ad"
+    ],
+    [
+      "BOE-A-2023-12083",
+      "title1",
+      "art-2",
+      "Artículo 2. Principios rectores de la ley."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title2",
+      "art-7",
+      "Artículo 7. El alumnado."
     ]
   ],
   "igc": [
@@ -5299,6 +5377,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-5",
       "Artículo 5. Régimen especial de las instalaciones en la"
+    ],
+    [
+      "BOE-A-1991-7867",
+      "title1",
+      "art-4",
+      "Artículo 4. Infracciones graves."
     ]
   ],
   "ignorarlas": [
@@ -5743,6 +5827,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title7",
       "art-568-14",
       "Artículo 568-14. Ejercicio."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-41",
+      "Artículo 41. Líneas de acción institucional para atende"
     ]
   ],
   "igualen": [
@@ -5817,6 +5907,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title4",
       "art-24",
       "Artículo 24. Contratos de gestión de servicios públicos"
+    ],
+    [
+      "BOE-A-2010-9107",
+      "title1",
+      "art-16",
+      "Artículo 16. Medidas de las empresas y otras organizaci"
     ]
   ],
   "igd": [
@@ -5937,6 +6033,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title3",
       "art-31",
       "Artículo 31. Subvenciones públicas y contratación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
     ]
   ],
   "igps": [
@@ -6433,6 +6535,12 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title1",
       "art-8-2",
       "Artículo 8. Canales múltiples adjudicados en cada demar"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-232",
+      "Artículo 232. Modificación de la Ley 3/2015 en relación"
     ]
   ],
   "ignoren": [
@@ -6723,6 +6831,18 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title38",
       "art-1819",
       "Artículo 1819."
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-25",
+      "Artículo 621-26. Conocimiento de la falta de conformida"
+    ],
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-28",
+      "Artículo 621-29. Notificación y conocimiento de la falt"
     ]
   ],
   "igic": [
@@ -7119,6 +7239,22 @@ window.BOE_SEARCH_SHARDS["ig"] = {
       "title2",
       "art-19",
       "Artículo 19. Ejecución subsidiaria."
+    ]
+  ],
+  "ignorante": [
+    [
+      "BOE-A-2017-2466",
+      "title1",
+      "art-621-44",
+      "Artículo 621-45. Ventaja injusta."
+    ]
+  ],
+  "ignorada": [
+    [
+      "BOE-A-2017-2466",
+      "title2",
+      "art-622-2",
+      "Artículo 622-22. Actuación extralimitada."
     ]
   ]
 };

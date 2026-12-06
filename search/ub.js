@@ -4011,6 +4011,48 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title7",
       "art-60",
       "Artículo 60. Informe urbanístico."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title1",
+      "art-11",
+      "Artículo 11. Coordinación con el régimen aplicable en m"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title2",
+      "art-22",
+      "Artículo 22. Informe urbanístico municipal."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-27",
+      "Artículo 27. Solicitud."
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title3",
+      "art-34",
+      "Artículo 34. Informe del ayuntamiento en materias de su"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title4",
+      "art-58",
+      "Artículo 58. Dictamen ambiental."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-octies",
+      "Artículo 58 octies. Reconocimiento de embarcaciones e i"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-36",
+      "Artículo 36. Criterios de planificación."
     ]
   ],
   "ubicaciones": [
@@ -6891,6 +6933,18 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title8",
       "art-230",
       "Artículo 230. Monte o terreno forestal."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-62",
+      "Artículo 62. Centros recreativos turísticos."
+    ],
+    [
+      "BOE-A-2021-21315",
+      "title4",
+      "art-29",
+      "Artículo 29. Niveles de atención del Sistema de Servici"
     ]
   ],
   "ubicado": [
@@ -7915,6 +7969,12 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title3",
       "art-33",
       "Artículo 33. Criterios para la constitución de listas d"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-22",
+      "Artículo 22. Procedimiento de autorización de nuevas of"
     ]
   ],
   "ubicar": [
@@ -8115,6 +8175,24 @@ window.BOE_SEARCH_SHARDS["ub"] = {
       "title2",
       "art-20",
       "Artículo 20. Información pública."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title5",
+      "art-43",
+      "Artículo 43. Sistemas complementarios de recogida selec"
+    ],
+    [
+      "BOE-A-2014-9626",
+      "title7",
+      "art-93",
+      "Artículo 93. Clasificación de las infracciones."
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-42",
+      "Artículo 42. Distancias y emplazamientos."
     ]
   ],
   "ubicara": [

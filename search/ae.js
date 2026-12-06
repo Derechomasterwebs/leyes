@@ -2447,6 +2447,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-67",
       "Artículo 67. Medidas provisionales o cautelares."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-202",
+      "Artículo 202. Modificación de la Ley 14/2009 (Aeropuert"
     ]
   ],
   "aereas": [
@@ -12107,6 +12113,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title7",
       "art-61",
       "Artículo 61. Infracciones leves."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title10",
+      "art-202",
+      "Artículo 202. Modificación de la Ley 14/2009 (Aeropuert"
     ]
   ],
   "aerodromos": [
@@ -13913,6 +13925,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title2",
       "art-9-bis",
       "Artículo 9 bis. Normas de aplicación directa sobre inst"
+    ],
+    [
+      "BOE-A-2002-14987",
+      "title2",
+      "art-9",
+      "Artículo 9. Mapas de capacidad acústica."
     ]
   ],
   "aeroespaciales": [
@@ -14293,6 +14311,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title1",
       "art-3",
       "Artículo 3. Definiciones."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "aerogenerador": [
@@ -20891,6 +20915,12 @@ window.BOE_SEARCH_SHARDS["ae"] = {
       "title3",
       "art-7",
       "Artículo 7. El Patronato."
+    ],
+    [
+      "BOE-A-2002-2512",
+      "title3",
+      "art-21",
+      "Artículo 21. La Dirección General competente en materia"
     ]
   ],
   "aeroes": [

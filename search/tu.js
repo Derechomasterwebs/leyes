@@ -889,6 +889,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-566-9",
       "Artículo 566-9. Servidumbre de acueducto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "turismo": [
@@ -3457,6 +3463,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title7",
       "art-569-39",
       "Artículo 569-39. Hipoteca por razón de tutela o adminis"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-53",
+      "Artículo 53. Modificación del artículo 160 del texto re"
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-59",
+      "Artículo 59. Modificación del artículo 167 del texto re"
     ]
   ],
   "tuviere": [
@@ -6375,6 +6393,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-54",
       "Artículo 54. Jóvenes y educación."
+    ],
+    [
+      "BOE-A-2023-467",
+      "title5",
+      "art-65",
+      "Artículo 65. Políticas públicas de investigación e inno"
     ]
   ],
   "tutorizado": [
@@ -10961,6 +10985,30 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title6",
       "art-554-12",
       "Artículo 554-12. Régimen supletorio."
+    ],
+    [
+      "BOE-A-2008-12494",
+      "title2",
+      "art-27",
+      "Artículo 27. Acceso a los empleos de subcomisario y com"
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del derecho de acceso al e"
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-18",
+      "Artículo 18. Asistencia farmacéutica continuada."
+    ],
+    [
+      "BOE-A-2005-14494",
+      "title2",
+      "art-42",
+      "Artículo 42. Horario."
     ]
   ],
   "tuviese": [
@@ -15465,6 +15513,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-522-8",
       "Artículo 522-8. Adquisición de buena fe de bienes muebl"
+    ],
+    [
+      "BOE-A-2019-6772",
+      "title2",
+      "art-12",
+      "Artículo 12. Obligación de comunicación de accidentes."
     ]
   ],
   "tutelado": [
@@ -16311,6 +16365,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Prestación económica sometida al nivel de "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-214",
+      "Artículo 214. Modificación de la Ley 13/2006 (Prestacio"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title12",
+      "art-215",
+      "Artículo 215. Modificación del Decreto 142/2010 (Carter"
     ]
   ],
   "turistico": [
@@ -17703,6 +17769,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Definiciones."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-132",
+      "Artículo 132. Modificación de la tasa por la utilizació"
     ]
   ],
   "turisticas": [
@@ -18329,6 +18401,258 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-6",
       "Artículo 6. Determinación del número de licencias."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-32",
+      "Artículo 32. Asistentes en la recaudación del impuesto."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-48",
+      "Artículo 48. Descripción del Fondo para el fomento del "
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-219",
+      "Artículo 219. Modificación Ley 13/2002 (Turismo)."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title1",
+      "art-3",
+      "Artículo 3. Finalidades."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-4",
+      "Artículo 4. Concepto y clases."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-6",
+      "Artículo 6. Recursos turísticos de interés local."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-7",
+      "Artículo 7. Recursos turísticos potenciales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-11",
+      "Artículo 11. Fomento de recursos turísticos."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-17",
+      "Artículo 17. Actualización."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-24",
+      "Artículo 24. Lugares, bienes y servicios de interés tur"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-25",
+      "Artículo 25. Comarcas de interés turístico."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-27",
+      "Artículo 27. Medios de promoción."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-28",
+      "Artículo 28. Cataluña como marca turística."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-30",
+      "Artículo 30. Derechos de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-31",
+      "Artículo 31. Deberes de los usuarios turísticos."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-32",
+      "Artículo 32. Medios alternativos de resolución de confl"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-33",
+      "Artículo 33. Concepto."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-34",
+      "Artículo 34. Clasificación de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-35",
+      "Artículo 35. Derechos de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-36",
+      "Artículo 36. Deberes de las empresas turísticas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-39-bis",
+      "Artículo 39 bis. Derecho de acceso a los establecimient"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-64",
+      "Artículo 64. Actividades informativas turísticas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-66",
+      "Artículo 66. Administraciones públicas competentes en m"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-67",
+      "Artículo 67. Competencias de la Administración de la Ge"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-68",
+      "Artículo 68. Competencias municipales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-70",
+      "Artículo 70. Competencias comarcales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-71",
+      "Artículo 71. Régimen de las competencias provinciales."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-72",
+      "Artículo 72. Red de Oficinas de Turismo de Cataluña."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-75",
+      "Artículo 75. Relaciones interadministrativas."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title4",
+      "art-76",
+      "Artículo 76. Comunidades catalanas del exterior."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-78",
+      "Artículo 78. Funciones de los servicios de inspección."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-80",
+      "Artículo 80. Facultades."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title5",
+      "art-80-bis",
+      "Artículo 80 bis. Obligación de información."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-88",
+      "Artículo 88. Infracciones graves."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title6",
+      "art-92",
+      "Artículo 92. Clases de sanciones."
+    ],
+    [
+      "BOE-A-2025-26358",
+      "title1",
+      "art-10",
+      "Artículo 10. Limitación temporal de la declaración resp"
+    ],
+    [
+      "BOE-A-2011-8022",
+      "title5",
+      "art-48",
+      "Artículo 48. Horario de actividades y espectáculos."
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title7",
+      "art-95",
+      "Artículo 95. Patrimonio arqueológico subacuático."
+    ],
+    [
+      "BOE-A-2017-7821",
+      "title2",
+      "art-11",
+      "Artículo 11. Especificidades del derecho de acceso al e"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-bis",
+      "Artículo 58 bis. Personas que pueden desarrollar las ac"
     ]
   ],
   "tumbas": [
@@ -19401,6 +19725,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-47",
       "Artículo 47. Derecho a decidir sobre la maternidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-104",
+      "Artículo 104. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-105",
+      "Artículo 105. Modificación de la tasa por la inscripció"
     ]
   ],
   "tutelando": [
@@ -21297,6 +21633,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-24",
       "Artículo 24. Transportes y movilidad."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-95",
+      "Artículo 95. Tarifa para los ejercicios del 2018 y el 2"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-129",
+      "Artículo 129. Modificación de la tasa por los servicios"
     ]
   ],
   "turba": [
@@ -21653,6 +22001,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-222-9",
       "Artículo 222-9. Nombramiento."
+    ],
+    [
+      "BOE-A-2012-3414",
+      "title1",
+      "art-88",
+      "Artículo 88. Modificación de la disposición transitoria"
     ]
   ],
   "tutelante": [
@@ -21847,6 +22201,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-4",
       "Artículo 4. Modificación de la Ley 3/1993, de 22 de mar"
+    ],
+    [
+      "BOE-A-2019-8707",
+      "title8",
+      "art-116",
+      "Artículo 116. Museos concertados."
     ]
   ],
   "tutelantes": [
@@ -22007,6 +22367,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Instalaciones equipadas con caldera mixta."
+    ],
+    [
+      "BOE-A-2023-3348",
+      "title1",
+      "art-2",
+      "Artículo 2. Definiciones."
     ]
   ],
   "tutorial": [
@@ -22297,6 +22663,24 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-10",
       "Artículo 10. Educación."
+    ],
+    [
+      "BOE-A-2026-8073",
+      "title4",
+      "art-33",
+      "Artículo 33. Educación."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title3",
+      "art-31",
+      "Artículo 31. La educación secundaria obligatoria."
+    ],
+    [
+      "BOE-A-2014-9901",
+      "title5",
+      "art-61",
+      "Artículo 61. Planificación educativa y gestión democrát"
     ]
   ],
   "tutoras": [
@@ -22815,6 +23199,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-8",
       "Artículo 8. Modificación de las Leyes 20/1991, de 7 de "
+    ],
+    [
+      "BOE-A-2024-15709",
+      "title2",
+      "art-12",
+      "Artículo 12. Condiciones de las zonas de recuperación d"
     ]
   ],
   "tur": [
@@ -23525,6 +23915,42 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-25",
       "Artículo 25. Turismo."
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title3",
+      "art-29",
+      "Artículo 29. Concepto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title1",
+      "art-1",
+      "Artículo 1. Objeto."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-quater",
+      "Artículo 58 quater. Requisitos para el desarrollo de la"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title4",
+      "art-58-septies",
+      "Artículo 58 septies. Condicionantes del ejercicio de la"
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-ter",
+      "Artículo 74 ter. Infracciones graves."
+    ],
+    [
+      "BOE-A-2003-13619",
+      "title7",
+      "art-74-quater",
+      "Artículo 74 quater. Infracciones muy graves."
     ]
   ],
   "tundido": [
@@ -23825,6 +24251,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title3",
       "art-224",
       "Artículo 224-1. Defensor judicial."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-104",
+      "Artículo 104. Modificación de la tasa por la prestación"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-105",
+      "Artículo 105. Modificación de la tasa por la inscripció"
     ]
   ],
   "turnada": [
@@ -24821,6 +25259,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-2",
       "Artículo 2. Ámbito de aplicación."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-238",
+      "Artículo 238. Modificación de la Ley 16/2015 en relació"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title15",
+      "art-239",
+      "Artículo 239. Modificación de la Ley 16/2015 en relació"
     ]
   ],
   "tutoriza": [
@@ -25037,6 +25487,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title2",
       "art-8",
       "Artículo 8. Requisitos de los gastos, actividades u ope"
+    ],
+    [
+      "BOE-A-2002-14081",
+      "title2",
+      "art-14",
+      "Artículo 14. Contenido."
     ]
   ],
   "tutti": [
@@ -25061,6 +25517,12 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title1",
       "art-88",
       "Artículo 88. Modificación del capítulo XV del título XX"
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title2",
+      "art-124",
+      "Artículo 124. Tasa por la realización de análisis de la"
     ]
   ],
   "tuc": [
@@ -25093,6 +25555,18 @@ window.BOE_SEARCH_SHARDS["tu"] = {
       "title4",
       "art-19",
       "Artículo 19. Objeto y órgano competente."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title1",
+      "art-10",
+      "Artículo 10. Base imponible."
+    ],
+    [
+      "BOE-A-2017-7353",
+      "title14",
+      "art-226",
+      "Artículo 226. Modificación del Decreto ley 1/2009 (Orde"
     ]
   ],
   "tuados": [
